@@ -15,7 +15,7 @@ function render() {
   const scanIn = 30;
   $("head").innerHTML = `
     <div class="tools"><span class="chip">${rt.local ? "SSE 实时连线" : "快照"}</span><span class="chip">${rt.liveArmed ? "实盘已武装" : "👁 只读实时观摩 · 纸面"}</span></div>
-    <h2 style="margin:6px 0">神盾20 (Aegis-20) · 全天候量化交易台</h2>
+    <h2 style="margin:6px 0">神盾20 (Aegis-20) · 全天候量化交易台 ${c.verified ? "" : "<span class='chip amber'>未验证</span>"}</h2>
     <div>OKX 合约高持仓扫描 → 5 层量化共振 → 自动执行与风控盯盘</div>
     <div class="chip">轮次 #${c.scan.cycle || snap.runtime?.cycle || 0} · 距下次全市场高持仓扫描 ${scanIn}s · ${clock()} (UTC+8)</div>`;
   const oiTop = (snap.rows || []).filter((r) => r.oiUsd).slice(0, 12);

@@ -18,7 +18,7 @@ function render() {
   const upl = opens.reduce((s, p) => s + p.upl, 0);
   const syms = opens.slice(0, 2).map((p) => p.symbol).join(" + ") || "—";
   $("head").innerHTML = `
-    <div class="sub">OKX 1H双轨 · USDT 永续终端 / OKX USDT-M Terminal</div>
+    <div class="sub">OKX 1H双轨 · USDT 永续终端 / OKX USDT-M Terminal ${c.verified ? "" : "· 未验证，自动开仓已关闭"}</div>
     <div class="tools"><span class="chip">VIEW ONLY</span><span class="chip">${mode}</span><span class="chip">QUANT</span><span class="chip ${rt.wsConnected ? "" : "amber"}">${ws}</span></div>
     <div class="tools"><span class="chip">◆ OKX USDT-M</span><span class="chip">$100,000</span><span class="chip">1H V2 · 16 POS</span></div>
     <div>running · ${clock()} UTC+8</div>

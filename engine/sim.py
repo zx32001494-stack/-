@@ -19,17 +19,33 @@ TF_15 = 15 * 60 * 1000
 TF_1H = 60 * 60 * 1000
 
 
-def _size(state: dict, channel: str, entry: float, frac: float = 1.0) -> tuple[float, float, int]:
+def _size(state: dict, channel: str, entry: float, sl: float | None = None, frac: float = 1.0) -> tuple[float, float, int]:
+    """按止损距离把单笔亏损封在 riskPct，保证金再封顶。"""
     ch = state["channels"][channel]
     marks = dict(state.get("marks") or {})
     for p in ch["positions"]:
         marks.setdefault(p["instId"], p["entry"])
     eq = max(channel_equity(ch, marks), 1000.0)
     cfg = state["config"][channel]
-    margin = eq * float(cfg["marginPct"]) * frac
     lev = int(cfg["leverage"])
-    qty = margin * lev / entry if entry else 0
+    risk_pct = float(cfg.get("riskPct") or 0.004) * frac
+    if sl and entry and abs(entry - sl) > 0:
+        qty = (eq * risk_pct) / abs(entry - sl)
+    else:
+        qty = eq * float(cfg["marginPct"]) * lev / entry if entry else 0
+    margin = qty * entry / lev if lev and entry else 0
+    cap = eq * float(cfg["marginPct"])
+    if cap > 0 and margin > cap:
+        qty *= cap / margin
+        margin = cap
     return qty, margin, lev
+
+
+def _enabled(state: dict, channel: str) -> bool:
+    """未通过样本外验证的通道默认不开新仓。研究回测会打开 research 开关。"""
+    if state.get("research"):
+        return True
+    return bool(state["config"].get(channel, {}).get("verified"))
 
 
 def _cooling(ch: dict, inst: str, now: int, gap: int) -> bool:
@@ -84,31 +100,33 @@ def consider_entries(state: dict, inst: str, bundle: dict, now: int, *, allow_15
     bars15 = bundle.get("15m") or []
     bars1h = bundle.get("1H") or []
     bars4h = bundle.get("4H") or []
-    if allow_15m and inst in CORE_INST:
-        _try_liquidity(state, inst, bars15, now)
-    if allow_15m and len(bars15) >= 40 and len(bars1h) >= 30:
+    if allow_15m and len(bars15) >= 60 and len(bars1h) >= 60:
+        _try_liquidity(state, inst, bars15, bars1h, bars4h, now)
         _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now)
     if allow_1h and len(bars1h) >= 60:
-        _try_dual(state, inst, bars1h, learning, now, log_reject, symbol, bundle)
-        _try_aegis(state, inst, bars1h, bundle, learning, now, symbol)
+        _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, symbol, bundle)
+        _try_aegis(state, inst, bars15, bars1h, bars4h, bundle, learning, now, symbol)
 
 
-def _try_liquidity(state, inst, bars15, now) -> None:
+def _try_liquidity(state, inst, bars15, bars1h, bars4h, now) -> None:
     ch = state["channels"]["ch01"]
-    if _cooling(ch, inst, now, 8 * TF_1H):
+    if not _enabled(state, "ch01"):
+        return
+    if _cooling(ch, inst, now, 3 * TF_1H):
         return
     if any(p["instId"] == inst for p in ch["positions"]):
         return
-    sig = liquidity_signal(bars15)
+    from .decide import build_feature_rows, decide_liquidity
+
+    rows = build_feature_rows(bars15, bars1h, bars4h)
+    sig = decide_liquidity(rows[-1]) if rows else None
     if not sig:
         return
-    qty, margin, lev = _size(state, "ch01", sig["entry"], 0.40)
+    qty, margin, lev = _size(state, "ch01", sig["entry"], sig["sl"], 1.0)
     if qty <= 0:
         return
-    px2 = sig["layer2"]
-    q2 = (_size(state, "ch01", px2, 0.60)[0]) if px2 else 0
     sig = _enrich(sig, inst, qty, margin, lev, now, now + 6 * TF_1H, False)
-    sig["layer2Qty"] = q2
+    sig["layer2Qty"] = 0
     sig["radar"] = False
     open_from_signal(state, "ch01", sig, now, radar=False)
     learn_watch(state, "ch01", inst, sig["side"], sig["entry"], sig.get("components") or {}, now, 8 * TF_15)
@@ -116,15 +134,20 @@ def _try_liquidity(state, inst, bars15, now) -> None:
 
 def _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now) -> None:
     ch = state["channels"]["ch02"]
-    if _cooling(ch, inst, now, 4 * TF_1H):
+    if not _enabled(state, "ch02"):
+        return
+    if _cooling(ch, inst, now, 3 * TF_1H):
         return
     if any(p["instId"] == inst for p in ch["positions"]) or any(p["instId"] == inst for p in ch["plans"]):
         return
-    extra = {"rvol": bundle.get("rvol"), "rs": bundle.get("rs"), "oiChg": bundle.get("oiChg")}
-    sig = ta_signal(bars15, bars1h, bars4h, extra, learning)
+    from .decide import build_feature_rows, decide_ta
+
+    rows = build_feature_rows(bars15, bars1h, bars4h)
+    sig = decide_ta(rows[-1]) if rows else None
+    _ = (bundle, learning)
     if not sig:
         return
-    qty, margin, lev = _size(state, "ch02", sig["entry"], 1.0)
+    qty, margin, lev = _size(state, "ch02", sig["entry"], sig["sl"], 1.0)
     if qty <= 0:
         return
     sig = _enrich(sig, inst, qty, margin, lev, now, now + 6 * TF_1H, True)
@@ -142,13 +165,22 @@ def _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now) -> None:
     learn_watch(state, "ch02", inst, sig["side"], sig["entry"], sig.get("components") or {}, now, 8 * TF_15)
 
 
-def _try_dual(state, inst, bars1h, learning, now, log_reject, symbol, bundle) -> None:
+def _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, symbol, bundle) -> None:
     ch = state["channels"]["ch03"]
-    if _cooling(ch, inst, now, 10 * TF_1H):
+    if not _enabled(state, "ch03"):
+        return
+    if _cooling(ch, inst, now, 6 * TF_1H):
         return
     if any(p["instId"] == inst for p in ch["positions"]):
         return
-    sig, reject = dual_signal(bars1h, learning)
+    from .decide import build_feature_rows, decide_dual
+
+    rows = build_feature_rows(bars15, bars1h, bars4h)
+    feat = rows[-1] if rows else None
+    sig, reject = (None, None)
+    if feat and feat.get("hour_close"):
+        sig, reject = decide_dual(feat)
+    _ = learning
     if reject:
         ch["scan"]["filtered"] = ch["scan"].get("filtered", 0) + 1
         if log_reject and ("槽位" in reject or "成本" in reject or "止损" in reject):
@@ -158,7 +190,7 @@ def _try_dual(state, inst, bars1h, learning, now, log_reject, symbol, bundle) ->
         return
     if not sig:
         return
-    qty, margin, lev = _size(state, "ch03", sig["entry"], 1.0)
+    qty, margin, lev = _size(state, "ch03", sig["entry"], sig["sl"], 1.0)
     sig = _enrich(sig, inst, qty, margin, lev, now, now + TF_1H, True)
     sig["tier"] = (bundle.get("tier") or sig.get("tier") or "")
     opened = open_from_signal(state, "ch03", sig, now, radar=True)
@@ -166,18 +198,25 @@ def _try_dual(state, inst, bars1h, learning, now, log_reject, symbol, bundle) ->
         learn_watch(state, "ch03", inst, sig["side"], sig["entry"], sig.get("components") or {}, now, 8 * TF_1H)
 
 
-def _try_aegis(state, inst, bars1h, bundle, learning, now, symbol) -> None:
+def _try_aegis(state, inst, bars15, bars1h, bars4h, bundle, learning, now, symbol) -> None:
     ch = state["channels"]["ch04"]
-    if not state["config"]["ch04"].get("autopilot", True):
+    if not _enabled(state, "ch04"):
         return
     if _cooling(ch, inst, now, 8 * TF_1H):
         return
     if any(p["instId"] == inst for p in ch["positions"]):
         return
-    sig = aegis_signal(bars1h, bundle.get("oiChg"), bundle.get("funding"), learning)
+    from .decide import build_feature_rows, decide_aegis
+
+    rows = build_feature_rows(bars15, bars1h, bars4h)
+    feat = rows[-1] if rows else None
+    sig = None
+    if feat and feat.get("hour_close"):
+        sig = decide_aegis(feat, bundle.get("oiChg"), bundle.get("funding"))
+    _ = learning
     if not sig:
         return
-    qty, margin, lev = _size(state, "ch04", sig["entry"], 1.0)
+    qty, margin, lev = _size(state, "ch04", sig["entry"], sig["sl"], 1.0)
     # 杠杆与保证金以配置为准（默认 3x / 18%）
     sig = _enrich(sig, inst, qty, margin, lev, now, now + TF_1H, True)
     note_oi = bundle.get("oiUsd")

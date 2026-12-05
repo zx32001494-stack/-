@@ -53,10 +53,10 @@ def fresh_state() -> dict:
         "channels": {k: fresh_channel() for k in CHANNEL_IDS},
         "learning": {"components": {}, "watch": []},
         "config": {
-            "ch01": {"marginPct": 0.10, "leverage": 5},
-            "ch02": {"marginPct": 0.08, "leverage": 5},
-            "ch03": {"marginPct": 0.045, "leverage": 5},
-            "ch04": {"marginPct": 0.18, "leverage": 3, "autopilot": True},
+            "ch01": {"marginPct": 0.06, "leverage": 5, "riskPct": 0.004, "verified": False, "autopilot": False},
+            "ch02": {"marginPct": 0.06, "leverage": 5, "riskPct": 0.004, "verified": False, "autopilot": False},
+            "ch03": {"marginPct": 0.05, "leverage": 5, "riskPct": 0.0035, "verified": False, "autopilot": False},
+            "ch04": {"marginPct": 0.12, "leverage": 3, "riskPct": 0.004, "verified": False, "autopilot": False},
         },
         "logs": [],
         "cycle": 0,
@@ -108,6 +108,23 @@ def save_state(state: dict, path: Path | None = None) -> None:
     finally:
         if os.path.exists(tmp):
             os.remove(tmp)
+
+
+def apply_channel_status(state: dict) -> None:
+    path = DATA / "channel_status.json"
+    if not path.exists():
+        return
+    try:
+        status = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return
+    for cid, row in status.items():
+        cfg = state["config"].get(cid)
+        if not isinstance(row, dict) or cfg is None:
+            continue
+        ok = bool(row.get("verified"))
+        cfg["verified"] = ok
+        cfg["autopilot"] = ok
 
 
 def load_secrets() -> dict:

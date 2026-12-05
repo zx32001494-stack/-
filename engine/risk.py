@@ -39,20 +39,20 @@ def can_open(
     if channel == "ch04":
         if score is not None and score < CH04_MIN_SCORE:
             return False, f"置信度 {score:.1f} < {CH04_MIN_SCORE:.0f}"
-        if len(ch) >= 5:
-            return False, "已达 5 仓上限"
+        if len(ch) >= 4:
+            return False, "已达 4 仓上限"
         same = [p for p in ch if p["side"] == side]
         if len(same) >= 3:
             return False, "同向已达 3 仓"
     elif channel == "ch03":
-        if len(ch) >= 16:
-            return False, "16 个槽位已满"
+        if len(ch) >= 6:
+            return False, "槽位已满 6/6"
         slot = [p for p in ch if p.get("model") == model]
         if model in ("A", "B") and len(slot) >= CH03_SLOTS:
             track = "趋势" if model == "A" else "回撤"
             return False, f"{track}轨槽位已满 {CH03_SLOTS}/{CH03_SLOTS}"
     else:
-        limit = 4
+        limit = 3
         if len(ch) >= limit:
             return False, f"已达 {limit} 仓上限"
     used = sum(p.get("margin") or 0 for p in ch)

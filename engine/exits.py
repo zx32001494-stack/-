@@ -12,7 +12,9 @@ from .accounting import (
     set_sl,
 )
 from .config import (
+    CH01_TIME_STOP_MS,
     CH02_TIME_STOP_MS,
+    CH03_TIME_STOP_MS,
     CH03_T1_R,
     CH03_TRAIL_ATR,
     CH04_BE_LOCK,
@@ -102,53 +104,28 @@ def ch04_on_bar(pos: dict, bar: dict, now: int) -> list[dict]:
     return events
 
 
-def ch03_on_bar(pos: dict, bar: dict, now: int, atr: float) -> list[dict]:
-    if pos.get("closed") or pos["qty"] <= 0:
-        return []
+def _stop_or_time(pos: dict, bar: dict, now: int, time_ms: int, time_reason: str, reasons: dict) -> list[dict] | None:
     side = pos["side"]
     if hit_sl(side, _adv(side, bar), pos["sl"]):
-        if pos.get("slKind") in ("t1", "trail"):
-            ev = close_all(pos, pos["sl"], "ATR 移动止盈", "TRAIL_STOP", now)
-        else:
-            ev = close_all(pos, pos["sl"], "触及止损", "STOP_LOSS", now)
+        kind = pos.get("slKind") or "hard"
+        reason = reasons.get(kind, reasons.get("hard", "触及止损"))
+        ev = close_all(pos, pos["sl"], reason, reason if pos["channel"] != "ch03" else ("TRAIL_STOP" if kind in ("t1", "trail", "be") else "STOP_LOSS"), now)
+        if pos["channel"] == "ch03" and ev:
+            ev["reason"] = reason
         return [ev] if ev else []
-    fav = _fav(side, bar)
-    _update_peak(pos, fav)
-    risk = _risk(pos)
-    peak_r = abs(pos["peakPx"] - pos["entry"]) / risk if risk else 0
-    if peak_r >= 1.0:
-        lock = pos["entry"] + (CH03_T1_R * risk if side == "long" else -CH03_T1_R * risk)
-        set_sl(pos, lock, "t1")
-        pos["t1Lock"] = True
-        pos["tp1Done"] = True
-    if atr and atr > 0:
-        trail = pos["peakPx"] - CH03_TRAIL_ATR * atr if side == "long" else pos["peakPx"] + CH03_TRAIL_ATR * atr
-        set_sl(pos, trail, "trail")
-        pos["trailOn"] = True
-    return []
+    if time_ms and now - pos["openedAt"] >= time_ms:
+        ev = close_all(pos, bar["c"], time_reason, "TIME_STOP", now)
+        return [ev] if ev else []
+    return None
 
 
-def ch02_on_bar(pos: dict, bar: dict, now: int) -> list[dict]:
-    if pos.get("closed") or pos["qty"] <= 0:
-        return []
-    side = pos["side"]
+def _partial_and_runner(pos: dict, bar: dict, now: int, atr: float, trail_mult: float, partial_reason: str) -> list[dict]:
+    """TP1 先落袋一半，止损抬到开仓价，剩下的用 ATR 追踪，TP2 收掉。"""
     events = []
-    if hit_sl(side, _adv(side, bar), pos["sl"]):
-        kind = pos.get("slKind")
-        if kind == "lock":
-            reason = "阶梯锁盈止盈"
-        elif kind == "be":
-            reason = "保本/移动止盈"
-        else:
-            reason = "触及止损"
-        ev = close_all(pos, pos["sl"], reason, reason, now)
-        return [ev] if ev else []
-    if now - pos["openedAt"] >= CH02_TIME_STOP_MS:
-        ev = close_all(pos, bar["c"], "满12h时间止损离场", "TIME_STOP", now)
-        return [ev] if ev else []
+    side = pos["side"]
     fav = _fav(side, bar)
     if pos.get("tp1") and not pos["tp1Done"] and reached(side, fav, pos["tp1"]):
-        ev = realize(pos, pos["qty"] * 0.40, pos["tp1"], "阶梯锁盈止盈", "LADDER", now)
+        ev = realize(pos, pos["qty"] * float(pos.get("partialFrac") or 0.65), pos["tp1"], partial_reason, "TP1_PARTIAL", now)
         if ev:
             events.append(ev)
         pos["tp1Done"] = True
@@ -156,51 +133,87 @@ def ch02_on_bar(pos: dict, bar: dict, now: int) -> list[dict]:
         pos["beDone"] = True
     if pos["qty"] <= 0:
         return events
-    risk = _risk(pos)
-    if pos["tp1Done"]:
-        r_fav = abs(fav - pos["entry"]) / risk if risk else 0
-        if r_fav >= 2.2:
-            lock = pos["entry"] + (0.8 * risk if side == "long" else -0.8 * risk)
-            set_sl(pos, lock, "lock")
-    if pos.get("tp2") and reached(side, fav, pos["tp2"]):
-        ev = close_all(pos, pos["tp2"], "触及TP2全止盈", "TP2", now)
+    if pos.get("tp2") and pos["tp1Done"] and reached(side, fav, pos["tp2"]):
+        ev = close_all(pos, pos["tp2"], "止盈落袋" if pos["channel"] == "ch01" else ("触及TP2全止盈" if pos["channel"] == "ch02" else "ATR 移动止盈"), "TP2", now)
         if ev:
             events.append(ev)
-    else:
-        _update_peak(pos, fav)
+        return events
+    _update_peak(pos, fav)
+    if pos["tp1Done"] and atr and atr > 0:
+        trail = pos["peakPx"] - trail_mult * atr if side == "long" else pos["peakPx"] + trail_mult * atr
+        set_sl(pos, trail, "trail")
+        pos["trailOn"] = True
     return events
+
+
+def ch03_on_bar(pos: dict, bar: dict, now: int, atr: float) -> list[dict]:
+    if pos.get("closed") or pos["qty"] <= 0:
+        return []
+    stopped = _stop_or_time(
+        pos,
+        bar,
+        now,
+        CH03_TIME_STOP_MS,
+        "超时离场",
+        {"hard": "触及止损", "t1": "ATR 移动止盈", "trail": "ATR 移动止盈", "be": "ATR 移动止盈"},
+    )
+    if stopped is not None:
+        return stopped
+    events = _partial_and_runner(pos, bar, now, atr, CH03_TRAIL_ATR, "阶梯锁盈止盈")
+    if pos.get("qty", 0) <= 0:
+        return events
+    side = pos["side"]
+    risk = _risk(pos)
+    if pos["tp1Done"]:
+        lock = pos["entry"] + (CH03_T1_R * risk if side == "long" else -CH03_T1_R * risk)
+        set_sl(pos, lock, "t1")
+        pos["t1Lock"] = True
+    return events
+
+
+def ch02_on_bar(pos: dict, bar: dict, now: int) -> list[dict]:
+    if pos.get("closed") or pos["qty"] <= 0:
+        return []
+    stopped = _stop_or_time(
+        pos,
+        bar,
+        now,
+        CH02_TIME_STOP_MS,
+        "满6h时间止损离场",
+        {"hard": "触及止损", "be": "保本/移动止盈", "trail": "阶梯锁盈止盈", "lock": "阶梯锁盈止盈"},
+    )
+    if stopped is not None:
+        return stopped
+    return _partial_and_runner(pos, bar, now, pos.get("atr") or 0.0, 1.4, "阶梯锁盈止盈")
 
 
 def ch01_on_bar(pos: dict, bar: dict, now: int, atr: float) -> list[dict]:
     if pos.get("closed") or pos["qty"] <= 0:
         return []
-    side = pos["side"]
-    if hit_sl(side, _adv(side, bar), pos["sl"]):
-        kind = pos.get("slKind")
-        reason = {
+    stopped = _stop_or_time(
+        pos,
+        bar,
+        now,
+        CH01_TIME_STOP_MS,
+        "超时离场",
+        {
+            "hard": "触及止损",
             "trail": "追踪止盈收官",
-            "early": "提前锁定波段",
             "be": "回本/平保离场",
+            "early": "提前锁定波段",
             "scale": "加仓后回本离场",
-        }.get(kind, "触及止损")
-        ev = close_all(pos, pos["sl"], reason, reason, now)
-        return [ev] if ev else []
-    fav = _fav(side, bar)
-    if pos.get("tp2") and reached(side, fav, pos["tp2"]):
-        ev = close_all(pos, pos["tp2"], "止盈落袋", "TP", now)
-        return [ev] if ev else []
-    _update_peak(pos, fav)
-    risk = _risk(pos)
-    peak_r = abs(pos["peakPx"] - pos["entry"]) / risk if risk else 0
-    if peak_r >= 1.5 and atr and atr > 0:
-        trail = pos["peakPx"] - 2 * atr if side == "long" else pos["peakPx"] + 2 * atr
-        set_sl(pos, trail, "trail")
-    elif peak_r >= 1.2:
-        lock = pos["entry"] + (0.45 * risk if side == "long" else -0.45 * risk)
-        set_sl(pos, lock, "early")
-    if pos.get("layers", 1) >= 2 and peak_r >= 0.7:
-        set_sl(pos, pos["entry"], "scale")
-    return []
+        },
+    )
+    if stopped is not None:
+        return stopped
+    events = _partial_and_runner(pos, bar, now, atr, 1.6, "提前锁定波段")
+    if pos.get("qty", 0) > 0 and pos.get("layers", 1) >= 2 and not pos["tp1Done"]:
+        _update_peak(pos, _fav(pos["side"], bar))
+        risk = _risk(pos)
+        peak_r = abs(pos["peakPx"] - pos["entry"]) / risk if risk else 0
+        if peak_r >= 0.7:
+            set_sl(pos, pos["entry"], "scale")
+    return events
 
 
 def on_bar(pos: dict, bar: dict, now: int, atr: float = 0.0) -> list[dict]:
@@ -210,5 +223,6 @@ def on_bar(pos: dict, bar: dict, now: int, atr: float = 0.0) -> list[dict]:
     if ch == "ch03":
         return ch03_on_bar(pos, bar, now, atr)
     if ch == "ch02":
+        pos["atr"] = atr
         return ch02_on_bar(pos, bar, now)
     return ch01_on_bar(pos, bar, now, atr)

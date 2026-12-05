@@ -15,7 +15,7 @@ from .research import quick_best
 from .signals import aegis_signal, dual_signal, feature_row, ta_signal
 from .sim import consider_entries, maintain_symbol
 from .snapshot import build_snapshot
-from .store import load_secrets, load_state, save_state
+from .store import apply_channel_status, load_secrets, load_state, save_state
 from .timeutil import fmt_bj, now_ms
 
 LIQ_VOL = 5_000_000
@@ -52,6 +52,7 @@ class Engine:
         self.specs: dict[str, dict] = {}
         if not self.state.get("bootAt"):
             self.state["bootAt"] = now_ms()
+        apply_channel_status(self.state)
         try:
             self._publish_locked()
         except Exception:

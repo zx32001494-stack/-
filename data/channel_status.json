@@ -1,0 +1,18 @@
+{
+  "ch01": {
+    "verified": false,
+    "name": "策略-流动性"
+  },
+  "ch02": {
+    "verified": false,
+    "name": "策略-Ta模型"
+  },
+  "ch03": {
+    "verified": false,
+    "name": "策略-OKX 1H双轨"
+  },
+  "ch04": {
+    "verified": false,
+    "name": "策略-神盾20"
+  }
+}

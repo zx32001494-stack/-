@@ -98,60 +98,63 @@ class Ch02Rules(unittest.TestCase):
     def test_time_stop(self):
         p = pos("ch02", opened=0)
         ev = ch02_on_bar(p, bar(101, 99, 100.4), CH02_TIME_STOP_MS + 5)
-        self.assertEqual(ev[0]["reason"], "满12h时间止损离场")
+        self.assertEqual(ev[0]["reason"], "满6h时间止损离场")
 
-    def test_ladder_then_breakeven(self):
+    def test_time_stop_label_is_six_hours(self):
+        self.assertEqual(CH02_TIME_STOP_MS, 6 * 3600 * 1000)
+
+    def test_partial_then_breakeven(self):
         p = pos("ch02", tp1=108, tp2=120, sl=95)
         ev = ch02_on_bar(p, bar(108, 100, 107), 1)
         self.assertEqual(ev[0]["reason"], "阶梯锁盈止盈")
-        self.assertAlmostEqual(p["qty"], 6)
+        self.assertAlmostEqual(p["qty"], 3.5)
         self.assertAlmostEqual(p["sl"], 100)
         ev = ch02_on_bar(p, bar(100.5, 100, 100.2), 2)
         self.assertEqual(ev[0]["reason"], "保本/移动止盈")
 
-    def test_ladder_lock_then_tp2(self):
+    def test_runner_to_tp2(self):
         p = pos("ch02", tp1=108, tp2=115, sl=95)
         ch02_on_bar(p, bar(111, 101, 110), 1)
-        # 1.6R 触发减仓，2.2R = 111 触发锁盈
-        self.assertAlmostEqual(p["sl"], 100 + 0.8 * 5)
+        self.assertTrue(p["tp1Done"])
+        self.assertAlmostEqual(p["qty"], 3.5)
         ev = ch02_on_bar(p, bar(115, 112, 114), 2)
         self.assertEqual(ev[-1]["reason"], "触及TP2全止盈")
         self.assertTrue(p["closed"])
 
 
 class Ch03Rules(unittest.TestCase):
-    def test_stop_and_t1_trail(self):
-        p = pos("ch03", sl=96, tp1=110, tp2=120)
+    def test_stop_partial_and_lock(self):
+        p = pos("ch03", sl=96, tp1=104, tp2=120)
         ev = ch03_on_bar(p, bar(100, 96, 97), 1, atr=1)
         self.assertEqual(ev[0]["reasonCode"], "STOP_LOSS")
-        p = pos("ch03", sl=96, tp1=110, tp2=120)
+        p = pos("ch03", sl=96, tp1=104, tp2=120)
         ev = ch03_on_bar(p, bar(104, 100, 103), 1, atr=1)
-        self.assertEqual(ev, [])
+        self.assertEqual(ev[0]["reasonCode"], "TP1_PARTIAL")
+        self.assertAlmostEqual(p["qty"], 3.5)
         self.assertTrue(p["t1Lock"])
-        # T1 锁在 +0.15R = 100.6；3.5ATR 追踪在 104-3.5=100.5，更紧的是 100.6
-        self.assertAlmostEqual(p["sl"], 100.6)
-        ev = ch03_on_bar(p, bar(103, 100.6, 101), 2, atr=1)
+        self.assertGreaterEqual(p["sl"], 100.6)
+        ev = ch03_on_bar(p, bar(103, p["sl"], 101), 2, atr=1)
         self.assertEqual(ev[0]["reason"], "ATR 移动止盈")
         self.assertEqual(ev[0]["reasonCode"], "TRAIL_STOP")
 
 
 class Ch01Rules(unittest.TestCase):
     def test_stop_and_target(self):
-        p = pos("ch01", sl=95, tp2=114)
+        p = pos("ch01", sl=95, tp1=108, tp2=114)
         ev = ch01_on_bar(p, bar(101, 95, 96), 1, atr=1)
         self.assertEqual(ev[0]["reason"], "触及止损")
-        p = pos("ch01", sl=95, tp2=114)
+        p = pos("ch01", sl=95, tp1=108, tp2=114)
         ev = ch01_on_bar(p, bar(114, 100, 112), 1, atr=1)
-        self.assertEqual(ev[0]["reason"], "止盈落袋")
-
-    def test_early_lock(self):
-        p = pos("ch01", sl=95, tp2=130)
-        # 1.2R = 6 点，峰值 106，下一根回落到锁盈位 entry+0.45R=102.25
-        ch01_on_bar(p, bar(106, 100, 105), 1, atr=10)
-        self.assertEqual(p["slKind"], "early")
-        self.assertAlmostEqual(p["sl"], 102.25)
-        ev = ch01_on_bar(p, bar(105, 102.25, 103), 2, atr=10)
         self.assertEqual(ev[0]["reason"], "提前锁定波段")
+        self.assertEqual(ev[-1]["reason"], "止盈落袋")
+        self.assertTrue(p["closed"])
+
+    def test_partial_locks_half(self):
+        p = pos("ch01", sl=95, tp1=105, tp2=130)
+        ev = ch01_on_bar(p, bar(105, 100, 104), 1, atr=10)
+        self.assertEqual(ev[0]["reason"], "提前锁定波段")
+        self.assertAlmostEqual(p["qty"], 3.5)
+        self.assertAlmostEqual(p["sl"], 100)
 
     def test_scale_roundtrip_exit(self):
         p = pos("ch01", sl=95, tp2=130)

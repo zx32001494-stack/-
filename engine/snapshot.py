@@ -380,6 +380,7 @@ def build_snapshot(state: dict, runtime: dict | None = None) -> dict:
                 "lastSync": fmt_bj(ch.get("lastSyncAt"), "%Y-%m-%d %H:%M:%S"),
                 "scan": ch.get("scan") or {},
                 "riskPct": open_risk_pct(ch, eq),
+                "verified": bool((state["config"].get(cid) or {}).get("verified")),
                 "config": state["config"].get(cid) or {},
                 "held": list(held),
             }

@@ -19,8 +19,10 @@ CHANNELS = {
         "radar": "流动性标的池",
         "arch": "自适应状态机 · BTC/ETH/BNB/SOL 核心池 · 双层 40/60 扫流动性入场 · 禁止逆势摊平",
         "leverage": 5,
-        "margin_pct": 0.10,
-        "max_pos": 4,
+        "margin_pct": 0.06,
+        "riskPct": 0.004,
+        "max_pos": 3,
+        "verified": False,
     },
     "ch02": {
         "code": "CH-02",
@@ -30,8 +32,10 @@ CHANNELS = {
         "radar": "动态雷达",
         "arch": "15m 价格行为确认 · A/B 双模型 · 全市场两阶段动态雷达 · TP1 后保本并阶梯锁盈 · 12 小时时间止损",
         "leverage": 5,
-        "margin_pct": 0.08,
-        "max_pos": 4,
+        "margin_pct": 0.06,
+        "riskPct": 0.004,
+        "max_pos": 3,
+        "verified": False,
     },
     "ch03": {
         "code": "CH-03",
@@ -41,8 +45,10 @@ CHANNELS = {
         "radar": "1H 双轨雷达",
         "arch": "OKX USDT 永续 · 1H A 轨 Donchian(48) 突破 / B 轨宏观回撤 · 效率比过滤 · 3.5ATR 追踪 · 8+8 槽位",
         "leverage": 5,
-        "margin_pct": 0.045,
-        "max_pos": 16,
+        "margin_pct": 0.05,
+        "riskPct": 0.0035,
+        "max_pos": 6,
+        "verified": False,
     },
     "ch04": {
         "code": "CH-04",
@@ -52,8 +58,10 @@ CHANNELS = {
         "radar": "OI 雷达",
         "arch": "高持仓量资金流 · OI × 资金费 × 动量 × 统计检验 · 置信度≥56 才开仓 · 3x · 单笔 18% 保证金",
         "leverage": 3,
-        "margin_pct": 0.18,
-        "max_pos": 5,
+        "margin_pct": 0.12,
+        "riskPct": 0.004,
+        "max_pos": 4,
+        "verified": False,
     },
 }
 
@@ -79,7 +87,9 @@ CH04_TP2_FRAC = 0.35
 CH04_TRAIL_ROE = 0.06
 CH04_MIN_SCORE = 56.0
 
-CH02_TIME_STOP_MS = 12 * 3600 * 1000
-CH03_SLOTS = 8
-CH03_TRAIL_ATR = 3.5
+CH02_TIME_STOP_MS = 6 * 3600 * 1000
+CH01_TIME_STOP_MS = 6 * 3600 * 1000
+CH03_TIME_STOP_MS = 18 * 3600 * 1000
+CH03_SLOTS = 6
+CH03_TRAIL_ATR = 2.6
 CH03_T1_R = 0.15

@@ -136,7 +136,7 @@ class OkxPublic:
             got[c["ts"]] = c
         after = None
         guard = 0
-        while len(got) < need and guard < 40:
+        while len(got) < need and guard < 120:
             guard += 1
             params = {"instId": inst, "bar": bar, "limit": "100"}
             if after:

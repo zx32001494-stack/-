@@ -90,7 +90,7 @@ function renderDeck() {
   $("deck").innerHTML = (snap.channels || []).map((c) => `
     <article class="card chcard ${c.id === ui.ch ? "on" : ""}" data-ch="${c.id}">
       <div class="hd"><span class="tag">${c.code}</span><span class="chip ${c.heartbeat.level === "green" ? "" : "amber"}">${esc(c.heartbeat.label)}</span></div>
-      <strong>${esc(c.name)}</strong> <span class="chip gold">${esc(c.badge)}</span>
+      <strong>${esc(c.name)}</strong> <span class="chip gold">${esc(c.badge)}</span> ${c.verified ? "" : `<span class="chip amber">未验证</span>`}
       <div class="row" style="display:flex;justify-content:space-between;align-items:baseline;margin-top:6px">
         <span class="mono" style="font-size:20px">${num(c.equity, 0)}</span>
         <span class="chip ${cls(c.returnPct)}">${pct(c.returnPct)}</span>
@@ -110,7 +110,7 @@ function renderSingle() {
     <section class="card section">
       <div class="hd" style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
         <div><h2 style="margin:0">${esc(c.name)} · 实时交易战报</h2>
-        <div class="sub">${esc(c.arch)}</div>
+        <div class="sub">${esc(c.arch)}${c.verified ? "" : " · 未验证，自动开仓已关闭"}</div>
         <div class="sub">最新同步 ${esc(c.lastSync)} (UTC+8) · ${esc(c.heartbeat.syncLabel)}</div></div>
         <div style="display:flex;gap:8px;align-items:center">${link}<span class="chip ${c.heartbeat.level === "green" ? "" : "amber"}">${esc(c.heartbeat.label)}</span><span class="chip ${cls(c.returnPct)}">${pct(c.returnPct)} (${u(c.returnU, 0)} U)</span></div>
       </div>
