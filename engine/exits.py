@@ -216,8 +216,34 @@ def ch01_on_bar(pos: dict, bar: dict, now: int, atr: float) -> list[dict]:
     return events
 
 
+def ch01_v3_on_bar(pos: dict, bar: dict, now: int) -> list[dict]:
+    """流动性 v3：和走步回测共用 liq3.exit_step。比例按初始数量换算。"""
+    from . import liq3
+
+    st = pos["v3"]
+    p = liq3.params()
+    fills = liq3.exit_step(st, bar["h"], bar["l"], bar["c"], bar["ts"], pos.get("v3Atr1h") or 0.0, int(pos.get("v3Trend") or 0), p)
+    events = []
+    codes = {"触及止损": "STOP_LOSS", "回本/平保离场": "BREAKEVEN", "追踪止盈收官": "TRAIL_STOP", "提前锁定波段": "TP1_PARTIAL", "超时离场": "TIME_STOP", "趋势翻转离场": "TREND_FLIP"}
+    for k, (_ts, q, px, reason) in enumerate(fills):
+        if k == len(fills) - 1 and st["left"] <= 1e-9:
+            ev = close_all(pos, px, reason, codes.get(reason, "EXIT"), now)
+        else:
+            ev = realize(pos, pos["qtyInit"] * q, px, reason, codes.get(reason, "EXIT"), now)
+        if ev:
+            events.append(ev)
+    pos["sl"] = st["sl"]
+    pos["slKind"] = st["kind"]
+    pos["tp1Done"] = st["tp1Done"]
+    pos["beDone"] = st["tp1Done"]
+    pos["trailOn"] = st["kind"] == "trail"
+    return events
+
+
 def on_bar(pos: dict, bar: dict, now: int, atr: float = 0.0) -> list[dict]:
     ch = pos["channel"]
+    if pos.get("v3"):
+        return ch01_v3_on_bar(pos, bar, now)
     if ch == "ch04":
         return ch04_on_bar(pos, bar, now)
     if ch == "ch03":

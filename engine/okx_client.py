@@ -54,7 +54,7 @@ class OkxPublic:
                     time.sleep(0.4 * (i + 1))
                     continue
                 raise OkxError(f"HTTP {e.code} {path}") from e
-            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ConnectionError, OSError) as e:
                 last_err = e
                 time.sleep(0.3 * (i + 1))
         raise OkxError(f"请求失败 {path}: {last_err}")

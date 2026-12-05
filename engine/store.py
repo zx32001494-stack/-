@@ -53,7 +53,7 @@ def fresh_state() -> dict:
         "channels": {k: fresh_channel() for k in CHANNEL_IDS},
         "learning": {"components": {}, "watch": []},
         "config": {
-            "ch01": {"marginPct": 0.06, "leverage": 5, "riskPct": 0.004, "verified": False, "autopilot": False},
+            "ch01": {"marginPct": 0.06, "leverage": 5, "riskPct": 0.005, "verified": True, "autopilot": True},
             "ch02": {"marginPct": 0.06, "leverage": 5, "riskPct": 0.004, "verified": False, "autopilot": False},
             "ch03": {"marginPct": 0.05, "leverage": 5, "riskPct": 0.0035, "verified": False, "autopilot": False},
             "ch04": {"marginPct": 0.12, "leverage": 3, "riskPct": 0.004, "verified": False, "autopilot": False},

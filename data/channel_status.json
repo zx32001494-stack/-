@@ -1,7 +1,8 @@
 {
   "ch01": {
-    "verified": false,
-    "name": "策略-流动性"
+    "verified": true,
+    "name": "策略-流动性",
+    "autopilot": true
   },
   "ch02": {
     "verified": false,

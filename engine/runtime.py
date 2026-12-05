@@ -13,7 +13,7 @@ from .live import live_allowed, place_order
 from .okx_client import OkxPublic
 from .research import quick_best
 from .signals import aegis_signal, dual_signal, feature_row, ta_signal
-from .sim import consider_entries, maintain_symbol
+from .sim import consider_entries, maintain_symbol, try_liquidity_v3
 from .snapshot import build_snapshot
 from .store import apply_channel_status, load_secrets, load_state, save_state
 from .timeutil import fmt_bj, now_ms
@@ -193,6 +193,27 @@ class Engine:
                 continue
             ccy = inst.split("-")[0]
             packs[inst]["lsRatio"] = self.okx.long_short_ratio(ccy)
+        # 流动性 v3：1m 扫单收回，只看配置的标的池；持仓的 1H 方向和 ATR 每轮刷新
+        from . import liq3
+
+        v3_syms = [f"{s}-USDT-SWAP" for s in (liq3.LIVE_SYMBOLS or [i.split("-")[0] for i in CORE_INST])]
+        m1_packs = {}
+        for inst in v3_syms:
+            if inst not in tickers:
+                continue
+            try:
+                pack = packs.get(inst) or {}
+                c4 = pack.get("4H") or []
+                if len(c4) < 60:
+                    c4 = _closed(self.okx.candles(inst, "4H", 100))
+                m1_packs[inst] = {
+                    "1m": _closed(self.okx.candles(inst, "1m", 300)),
+                    "15m": pack.get("15m") or _closed(self.okx.candles(inst, "15m", 200)),
+                    "1H": pack.get("1H") or _closed(self.okx.candles(inst, "1H", 200)),
+                    "4H": c4,
+                }
+            except Exception:  # noqa: BLE001
+                continue
         btc_chg = (tickers.get("BTC-USDT-SWAP") or {}).get("chg") or 0
         rows = []
         opps = []
@@ -207,6 +228,18 @@ class Engine:
                 ch["lastSyncAt"] = now
             btc_pack = packs.get("BTC-USDT-SWAP") or {}
             profile, profile_score, bias = _profile(btc_pack.get("1H") or [])
+            for inst, mp in m1_packs.items():
+                try:
+                    try_liquidity_v3(self.state, inst, mp["1m"], mp["15m"], mp["1H"], mp["4H"], now)
+                except Exception as e:  # noqa: BLE001
+                    self.state.setdefault("logs", []).append({"ts": now, "text": f"流动性 v3 失败 {inst} {e}", "instId": inst, "channel": "ch01"})
+            for pos in self.state["channels"]["ch01"]["positions"]:
+                if pos.get("v3"):
+                    bars = (m1_packs.get(pos["instId"]) or packs.get(pos["instId"]) or {}).get("1H") or []
+                    tr, a1 = liq3.live_trend_atr(bars)
+                    if a1:
+                        pos["v3Atr1h"] = a1
+                        pos["v3Trend"] = tr
             for inst, pack in packs.items():
                 try:
                     self._one(inst, pack, btc_chg, learning, now, rows, opps)
