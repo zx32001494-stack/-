@@ -15,7 +15,7 @@ function guessRaw() {
 
 export async function loadSnapshot() {
   try {
-    const r = await fetch("/api/snapshot", { cache: "no-store" });
+    const r = await fetch("api/snapshot", { cache: "no-store" });
     if (r.ok) return r.json();
   } catch (e) { /* 静态页 */ }
   const raw = guessRaw();
@@ -31,7 +31,7 @@ export async function loadSnapshot() {
 export function subscribe(onSnap) {
   let es;
   try {
-    es = new EventSource("/api/stream");
+    es = new EventSource("api/stream");
   } catch (e) {
     return poll(onSnap);
   }

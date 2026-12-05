@@ -200,7 +200,7 @@ function paintLedger() {
   }
   body.querySelectorAll("[data-close]").forEach((b) => b.onclick = async () => {
     const [channel, id] = b.dataset.close.split("|");
-    await post("/api/close", { channel, id });
+    await post("api/close", { channel, id });
   });
 }
 
@@ -399,7 +399,7 @@ function renderKline() {
 let kbars = [];
 async function loadK() {
   try {
-    const r = await fetch(`/api/klines?instId=${encodeURIComponent(ui.sym)}&bar=${encodeURIComponent(ui.tf)}`);
+    const r = await fetch(`api/klines?instId=${encodeURIComponent(ui.sym)}&bar=${encodeURIComponent(ui.tf)}`);
     if (!r.ok) return;
     const data = await r.json();
     kbars = data.bars || [];
@@ -499,7 +499,7 @@ function renderDrawer() {
   $("close-d").onclick = () => $("drawer").classList.remove("show");
   $("save").onclick = async () => {
     try {
-      const res = await post("/api/settings", {
+      const res = await post("api/settings", {
         apiKey: $("k").value, secret: $("s").value, passphrase: $("p").value,
         leverage: Number($("lev").value), marginPct: Number($("mp").value),
         live: $("live").checked, confirmText: $("confirm").value,

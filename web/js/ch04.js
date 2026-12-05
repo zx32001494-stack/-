@@ -56,7 +56,7 @@ function paintPositions(c) {
       <td>${local() ? `<button type="button" data-x="${esc(p.id)}">平仓</button>` : ""}</td>
     </tr>`).join("")}
   </tbody></table>` : `<div class="cap">当前没有神盾持仓</div>`);
-  $("positions").querySelectorAll("[data-x]").forEach((b) => b.onclick = () => post("/api/close", { channel: "ch04", id: b.dataset.x }));
+  $("positions").querySelectorAll("[data-x]").forEach((b) => b.onclick = () => post("api/close", { channel: "ch04", id: b.dataset.x }));
 }
 
 function paintHub() {
@@ -189,15 +189,15 @@ function paintOps(c) {
     box.dataset.built = "";
     paintOps(ch());
   });
-  $("scan").onclick = () => post("/api/scan", {});
-  $("mark").onclick = () => post("/api/scan", {});
-  $("auto").onclick = () => post("/api/config", { channel: "ch04", autopilot: c.config?.autopilot === false });
+  $("scan").onclick = () => post("api/scan", {});
+  $("mark").onclick = () => post("api/scan", {});
+  $("auto").onclick = () => post("api/config", { channel: "ch04", autopilot: c.config?.autopilot === false });
   $("reset").onclick = async () => {
     const text = prompt("输入 重置 以清空神盾20纸面账本");
-    if (text === "重置") await post("/api/reset", { channel: "ch04", confirm: "重置" });
+    if (text === "重置") await post("api/reset", { channel: "ch04", confirm: "重置" });
   };
-  $("mp").onchange = (e) => post("/api/config", { channel: "ch04", marginPct: Number(e.target.value) / 100 });
-  $("lv").onchange = (e) => post("/api/config", { channel: "ch04", leverage: Number(e.target.value) });
+  $("mp").onchange = (e) => post("api/config", { channel: "ch04", marginPct: Number(e.target.value) / 100 });
+  $("lv").onchange = (e) => post("api/config", { channel: "ch04", leverage: Number(e.target.value) });
   const body = $("opbody");
   if (ui.tab === "lab") body.innerHTML = labHtml();
   else if (ui.tab === "live") body.innerHTML = liveHtml();
@@ -224,20 +224,20 @@ function bindLab() {
   $("runbt").onclick = async () => {
     read();
     $("labout").textContent = "回测中…";
-    const pack = await post("/api/ch04/backtest", { instId: ui.inst, bar: ui.bar, strategy: ui.strat });
+    const pack = await post("api/ch04/backtest", { instId: ui.inst, bar: ui.bar, strategy: ui.strat });
     $("labout").innerHTML = tear(pack);
     loadLog();
   };
   $("rungates").onclick = async () => {
     read();
-    const pack = await post("/api/ch04/gates", { instId: ui.inst, bar: ui.bar, strategy: ui.strat });
+    const pack = await post("api/ch04/gates", { instId: ui.inst, bar: ui.bar, strategy: ui.strat });
     const gates = (pack.gates || []).map((g) => `<div>${g.pass ? "● 通过" : "✕ 未过"} ${esc(g.name)} — ${esc(g.detail)}</div>`).join("");
     $("labout").innerHTML = `<div>通过 ${pack.pass || 0} / ${pack.total || 4}</div>${gates}<div class="sub">OOS Audit：训练与样本外分界 70/30</div>`;
     loadLog();
   };
   $("runic").onclick = async () => {
     read();
-    const pack = await post("/api/ch04/ic", { instId: ui.inst, bar: ui.bar });
+    const pack = await post("api/ch04/ic", { instId: ui.inst, bar: ui.bar });
     $("labout").textContent = pack.detail || "无结果";
     loadLog();
   };
@@ -254,7 +254,7 @@ function tear(p) {
 
 async function loadLog() {
   try {
-    const r = await fetch("/api/research-log");
+    const r = await fetch("api/research-log");
     const data = await r.json();
     const el = $("rlog");
     if (el) el.textContent = (data.rows || []).map((row) => `${row.time_utc8} ${row.action} ${row.instId} ${row.strategy} ${row.detail}`).join("\n") || "日志还是空的";
@@ -265,7 +265,7 @@ function liveHtml() {
   const rt = snap.runtime || {};
   return `<p>交易所：OKX。纸面是默认状态。实盘必须在总看板的设置里输入确认语，密钥只留在本机。</p>
     <div>API 状态：${rt.liveArmed ? "已武装" : "未武装 / 纸面"}</div>
-    <div class="sub">Webhook：POST /api/webhook/signal ，JSON 字段 instId、side、entry、sl、tp1、tp2。默认只记纸面账。</div>
+    <div class="sub">Webhook：POST api/webhook/signal ，JSON 字段 instId、side、entry、sl、tp1、tp2。默认只记纸面账。</div>
     <div class="warn">不要把密钥提交到 git。GitHub Actions 强制 PAPER_ONLY。</div>`;
 }
 

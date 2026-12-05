@@ -202,7 +202,7 @@ async function paintBook() {
   const load = async (inst) => {
     ui.sym = inst;
     try {
-      const r = await fetch("/api/books?instId=" + encodeURIComponent(inst));
+      const r = await fetch("api/books?instId=" + encodeURIComponent(inst));
       const data = await r.json();
       $("bkbody").innerHTML = `<div>Mid ${data.mid ? px(data.mid) : "—"} · Funding/8h ${data.funding != null ? (data.funding * 100).toFixed(4) + "%" : "—"} · OI ${compactUsd(data.oiUsd)} · Spread ${data.spread != null ? (data.spread * 10000).toFixed(2) + " bps" : "—"}</div>
         <table><tr><th>带宽</th><th>BID USD</th><th>ASK USD</th></tr>
@@ -244,7 +244,7 @@ function paintDoctor() {
     <h4>Journal</h4>
     <div class="logbox" style="height:160px">${(ch()?.closed || []).slice(0, 40).map((t) => `${esc(t.closedText)} ${esc(t.symbol)} ${esc(t.reason)} net ${u(t.netPnl, 1)} R ${u(t.R, 2)} fees ${num(t.fees, 2)} process clean`).join("\n")}</div>`;
   const ref = $("ref");
-  if (ref) ref.onclick = async () => { try { await post("/api/scan", {}); } catch (e) { /* ignore */ } };
+  if (ref) ref.onclick = async () => { try { await post("api/scan", {}); } catch (e) { /* ignore */ } };
   $("find").oninput = (e) => {
     const q = e.target.value.trim().toLowerCase();
     const hits = (snap.universe || []).filter((r) => !q || (r.symbol + r.instId).toLowerCase().includes(q)).slice(0, 20);

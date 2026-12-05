@@ -48,16 +48,20 @@ python3 run.py
 
 工作流 `.github/workflows/okx-snapshot.yml` 每 10 分钟以及手动运行一次。它只打 OKX 公共接口，把 `data/snapshot.json`、`data/state.json` 和 `data/history/equity.jsonl` 提交到 `data` 分支。流程里写死了 `PAPER_ONLY=1`，不会下实盘单，也不会提交密钥。
 
+手机浏览器直接打开：<https://zx32001494-stack.github.io/-/>
+
+`.github/workflows/pages.yml` 在每次推到 `main` 时把 `web/` 目录发布成站点根。仓库名是 `-`，所以页面挂在 `/-/` 下面，样式和脚本都用相对路径。
+
 开启步骤：
 
 1. 仓库 Settings → Actions → General，允许 GitHub Actions 读写内容。
-2. 跑一遍「OKX纸面快照」，确认出现 `data` 分支。
-3. Settings → Pages，源选 GitHub Actions 或 `main` 分支的 `/web` 并不适用本仓库的纯静态目录布局。本仓库的页面在 `web/`。若用 Pages，把发布目录指到 `main` 的根目录会把引擎代码一并公开；更干净的做法是用任意静态托管把 `web/` 作为站点根，或在 Pages 里把站点根设成 `web`（若你的 Pages 方案支持）。
-4. 页面若打不开 `/api/snapshot`，会去拉  
-   `https://raw.githubusercontent.com/<owner>/<repo>/data/data/snapshot.json`。  
-   私有仓库的 Pages 需要 GitHub Pro，或者把仓库改成公开，否则访客打不开页面。
+2. Settings → Pages，源选 GitHub Actions。
+3. 跑一遍「OKX纸面快照」，确认 `data` 分支上有 `data/snapshot.json`。
+4. 页面先试相对路径 `api/snapshot`。静态站没有这个接口时，改拉  
+   `https://raw.githubusercontent.com/zx32001494-stack/-/data/data/snapshot.json`。  
+   私有仓库的 Pages 需要 GitHub Pro，公开仓库可以直接看。
 
-`web/config.js` 里的 `snapshotURL` 可以手写这条 raw 地址，覆盖自动判断。
+K 线要本地引擎代理 OKX。只开 Pages 时，K 线交易台没有本地接口，图是空的，总览和两张独立看板仍读快照。
 
 ## 实盘（默认关闭）
 
