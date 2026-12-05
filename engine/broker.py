@@ -1,0 +1,279 @@
+"""纸面成交：开仓、减仓、加仓、资金费、权益。"""
+
+from __future__ import annotations
+
+from .accounting import make_position, mark_upl, scale_in
+from .config import ID_PREFIX
+from .exits import on_bar
+from .risk import can_open, open_positions
+from .timeutil import funding_slot
+
+
+def channel_equity(ch: dict, marks: dict[str, float]) -> float:
+    eq = ch["cash"]
+    for p in ch["positions"]:
+        if p.get("qty", 0) <= 0:
+            continue
+        px = marks.get(p["instId"], p["entry"])
+        eq += mark_upl(p, px)
+    return eq
+
+
+def open_risk_pct(ch: dict, equity: float) -> float:
+    if equity <= 0:
+        return 0.0
+    risk = 0.0
+    for p in open_positions(ch["positions"]):
+        dist = abs(p["entry"] - p["sl"]) / p["entry"] if p["entry"] else 0
+        risk += dist * p["entry"] * p["qty"]
+    return risk / equity
+
+
+def _push_event(ch: dict, now: int, text: str, kind: str, tag: str = "") -> None:
+    ch["events"].append({"ts": now, "type": kind, "tag": tag, "text": text})
+    ch["events"] = ch["events"][-400:]
+    ch["lastEventAt"] = now
+
+
+def _log(ch: dict, state: dict, now: int, text: str, inst: str = "", channel: str = "") -> None:
+    line = {"ts": now, "text": text, "instId": inst, "channel": channel or ""}
+    ch["log"].append(line)
+    ch["log"] = ch["log"][-200:]
+    state["logs"].append(line)
+    state["logs"] = state["logs"][-400:]
+
+
+def record_event(ch: dict, ev: dict, now: int) -> None:
+    ch["seq"] += 1
+    ev["seq"] = ch["seq"]
+    ch["closed"].append(ev)
+    if len(ch["closed"]) > 5000:
+        ch["closed"] = ch["closed"][-5000:]
+    ch["cash"] += ev["cashDelta"]
+    side = "LONG" if ev["side"] == "long" else "SHORT"
+    model = ev.get("model") or "-"
+    text = (
+        f"{model}:{ev['symbol']} {side} 平仓 {ev['netPnl']:+,.1f} U "
+        f"({ev['R']:+.2f}R) · {ev['reason']}"
+    )
+    kind = "EARLY_EXIT" if ev["reasonCode"] in ("TRAIL_STOP", "LADDER", "TIME_STOP") else "FULL_CLOSE"
+    if ev.get("partial"):
+        kind = "EARLY_EXIT"
+    tag = "下单" if ev["channel"] == "ch04" else ""
+    _push_event(ch, now, text, kind, tag)
+
+
+def open_from_signal(state: dict, channel: str, sig: dict, now: int, *, radar: bool = False) -> dict | None:
+    ch = state["channels"][channel]
+    marks = {p["instId"]: p["entry"] for p in ch["positions"]}
+    equity = channel_equity(ch, marks)
+    # 用现金近似，避免标记价还没到时权益被压低；取现金与权益的较大者仅用于保证金判断会放宽风险。
+    # 这里用真实权益。
+    ok, reason = can_open(
+        ch["positions"],
+        channel=channel,
+        inst_id=sig["instId"],
+        side=sig["side"],
+        margin=sig["margin"],
+        equity=max(equity, 1.0),
+        model=sig.get("model") or "",
+        score=sig.get("score"),
+        entry=sig["entry"],
+        tp1=sig["tp1"],
+        qty=sig["qty"],
+    )
+    if not ok:
+        _push_event(ch, now, f"REJECT {sig['instId'].split('-')[0]} · {reason}", "REJECT", "信号" if channel == "ch04" else "")
+        _log(ch, state, now, f"FILTERED {sig['symbol']} {sig.get('setup','')} · {reason}", sig["instId"], channel)
+        ch["scan"]["filtered"] = ch["scan"].get("filtered", 0) + 1
+        return None
+    ch["idSeq"] += 1
+    pid = f"{ID_PREFIX[channel]}-{ch['idSeq']:03d}"
+    pos = make_position(
+        channel=channel,
+        pid=pid,
+        inst_id=sig["instId"],
+        side=sig["side"],
+        entry=sig["entry"],
+        qty=sig["qty"],
+        sl=sig["sl"],
+        tp1=sig["tp1"],
+        tp2=sig["tp2"],
+        leverage=sig["leverage"],
+        opened_at=now,
+        model=sig.get("model") or "",
+        score=sig.get("score") or 0,
+        note=sig.get("note") or "",
+        setup=sig.get("setup") or "",
+        tier=sig.get("tier") or "",
+        radar=radar or bool(sig.get("radar")),
+        components=sig.get("components") or {},
+        margin=sig["margin"],
+    )
+    if sig.get("layer2"):
+        pos["layer2"] = {"price": sig["layer2"], "qty": sig["layer2Qty"], "active": True}
+    ch["cash"] -= pos["entryFeeLeft"]
+    ch["positions"].append(pos)
+    ch["scan"]["passed"] = ch["scan"].get("passed", 0) + 1
+    side = "LONG" if sig["side"] == "long" else "SHORT"
+    text = f"{pos['model'] or '-'}:{pos['symbol']} {side} 开仓 @{pos['entry']:.6g} · {pos['setup'] or pos['note'][:48]}"
+    _push_event(ch, now, text, "OPEN", "下单" if channel == "ch04" else "")
+    _log(ch, state, now, text, pos["instId"], channel)
+    ch["cooldown"][pos["instId"]] = now
+    return pos
+
+
+def manage_position(ch: dict, state: dict, pos: dict, bar: dict, now: int, atr: float) -> None:
+    events = on_bar(pos, bar, now, atr)
+    for ev in events:
+        record_event(ch, ev, now)
+        _log(
+            ch,
+            state,
+            now,
+            f"EXIT {ev['symbol']} {ev['reasonCode']} entry {ev['entry']:.6g} → {ev['exit']:.6g} "
+            f"fees {ev['fees']:.2f} → {ev['netPnl']:+.2f} ({ev['R']:+.2f}R)",
+            ev["instId"],
+            ev["channel"],
+        )
+    ch["positions"] = [p for p in ch["positions"] if p.get("qty", 0) > 0 and not p.get("closed")]
+
+
+def maybe_scale(ch: dict, state: dict, pos: dict, price: float, now: int) -> None:
+    plan = pos.get("layer2")
+    if not plan or not plan.get("active"):
+        return
+    risk = abs(pos["entry"] - pos["sl0"]) or pos["entry"] * 0.01
+    adverse = (pos["entry"] - price) if pos["side"] == "long" else (price - pos["entry"])
+    if adverse > 0.5 * risk:
+        plan["active"] = False
+        _push_event(ch, now, f"REJECT {pos['symbol']} 第二层 · 禁止逆势摊平", "REJECT")
+        _log(ch, state, now, f"取消 {pos['symbol']} 第二层加仓 · 已偏离超过 0.5R", pos["instId"], pos["channel"])
+        return
+    hit = price <= plan["price"] if pos["side"] == "long" else price >= plan["price"]
+    if not hit:
+        return
+    fee = scale_in(pos, plan["price"], plan["qty"])
+    ch["cash"] -= fee
+    plan["active"] = False
+    _push_event(ch, now, f"{pos['symbol']} 第二层成交 60% @{plan['price']:.6g}", "FILL_DONE")
+    _log(ch, state, now, f"FILL_DONE {pos['symbol']} layer2 @{plan['price']:.6g} fee {fee:.2f}", pos["instId"], "ch01")
+
+
+def settle_funding(pos: dict, rate: float, mark: float, now: int) -> float:
+    slot = funding_slot(now)
+    if slot <= 0 or pos.get("lastFundingSlot", 0) >= slot:
+        return 0.0
+    if pos["openedAt"] > slot:
+        pos["lastFundingSlot"] = slot
+        return 0.0
+    from .accounting import apply_funding
+
+    amt = apply_funding(pos, rate, mark)
+    pos["lastFundingSlot"] = slot
+    return amt
+
+
+def manual_close(state: dict, channel: str, pid: str, price: float, now: int) -> dict | None:
+    ch = state["channels"][channel]
+    pos = next((p for p in ch["positions"] if p["id"] == pid and p.get("qty", 0) > 0), None)
+    if not pos:
+        return None
+    from .accounting import close_all
+
+    reason = "手动市价平仓" if channel != "ch04" else "STOP_LOSS"
+    code = "MANUAL" if channel != "ch04" else "STOP_LOSS"
+    if channel == "ch03":
+        reason, code = "触及止损", "STOP_LOSS"
+    ev = close_all(pos, price, reason, code, now)
+    if ev:
+        ev["reason"] = "手动市价平仓"
+        ev["reasonCode"] = "MANUAL"
+        record_event(ch, ev, now)
+    ch["positions"] = [p for p in ch["positions"] if p.get("qty", 0) > 0]
+    return ev
+
+
+def sample_equity(ch: dict, equity: float, ts: int, btc: float | None = None) -> None:
+    if ch["curve"] and ch["curve"][-1]["ts"] == ts:
+        ch["curve"][-1]["eq"] = equity
+        return
+    point = {"ts": ts, "eq": equity}
+    if btc:
+        point["btc"] = btc
+    ch["curve"].append(point)
+    if len(ch["curve"]) > 4000:
+        ch["curve"] = ch["curve"][-4000:]
+    if equity > ch["peak"]:
+        ch["peak"] = equity
+    if ch["peak"] > 0:
+        dd = (ch["peak"] - equity) / ch["peak"]
+        if dd > ch["maxDd"]:
+            ch["maxDd"] = dd
+
+
+def learn_watch(state: dict, channel: str, inst: str, side: str, entry: float, components: dict, now: int, horizon: int) -> None:
+    if not components:
+        return
+    state["learning"]["watch"].append(
+        {
+            "channel": channel,
+            "instId": inst,
+            "side": side,
+            "entry": entry,
+            "components": [k for k, v in components.items() if v],
+            "due": now + horizon,
+        }
+    )
+    state["learning"]["watch"] = state["learning"]["watch"][-800:]
+
+
+def resolve_learning(state: dict, marks: dict[str, float], now: int) -> list[str]:
+    from .config import COST_RATE
+
+    notes = []
+    keep = []
+    changed = False
+    for w in state["learning"]["watch"]:
+        if w["due"] > now:
+            keep.append(w)
+            continue
+        px = marks.get(w["instId"])
+        if not px or not w["entry"]:
+            continue
+        move = (px - w["entry"]) / w["entry"]
+        edge = COST_RATE * 2
+        good = move > edge if w["side"] == "long" else move < -edge
+        for name in w["components"]:
+            rec = state["learning"]["components"].setdefault(name, {"n": 0, "correct": 0, "weight": 1.0})
+            rec["n"] += 1
+            rec["correct"] += 1 if good else 0
+            acc = rec["correct"] / rec["n"]
+            rec["weight"] = min(1.6, max(0.55, 0.55 + acc))
+            changed = True
+        if w["components"] and (state["learning"]["components"][w["components"][0]]["n"] % 8 == 0):
+            top = w["components"][0]
+            rec = state["learning"]["components"][top]
+            notes.append(f"学习 · {top} 权重 {rec['weight']:.2f} · 近{rec['n']}次准确率 {rec['correct']/rec['n']*100:.0f}%")
+    state["learning"]["watch"] = keep
+    return notes if changed else []
+
+
+def fill_plans(state: dict, channel: str, inst: str, bar: dict, now: int) -> None:
+    ch = state["channels"][channel]
+    kept = []
+    for plan in ch["plans"]:
+        if plan["instId"] != inst:
+            kept.append(plan)
+            continue
+        if plan["expiry"] < now:
+            _log(ch, state, now, f"计划过期 {plan['symbol']}", inst, channel)
+            continue
+        side = plan["side"]
+        touched = bar["l"] <= plan["entry"] if side == "long" else bar["h"] >= plan["entry"]
+        confirm = bar["c"] >= bar["o"] if side == "long" else bar["c"] <= bar["o"]
+        if touched and confirm:
+            open_from_signal(state, channel, plan, now, radar=plan.get("radar", False))
+            continue
+        kept.append(plan)
+    ch["plans"] = kept

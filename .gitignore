@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/local_secrets.json
+data/cache/
+data/research_log.csv
+data/.write_probe
+*.tmp
+.DS_Store

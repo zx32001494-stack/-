@@ -1,0 +1,55 @@
+name: OKX纸面快照
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: okx-paper-snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 取回 data 分支上的账本
+        run: |
+          git fetch origin data || true
+          if git rev-parse --verify origin/data >/dev/null 2>&1; then
+            git checkout origin/data -- data/state.json || true
+          fi
+
+      - name: 跑一步 OKX 公共行情纸面引擎
+        env:
+          PAPER_ONLY: "1"
+        run: python scripts/gh_step.py
+
+      - name: 提交到 data 分支
+        run: |
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "okx-paper"
+          git fetch origin data || true
+          if git rev-parse --verify origin/data >/dev/null 2>&1; then
+            git worktree add -B data /tmp/data-branch origin/data
+          else
+            git worktree add -B data /tmp/data-branch
+          fi
+          mkdir -p /tmp/data-branch/data/history
+          cp data/snapshot.json /tmp/data-branch/data/snapshot.json
+          cp data/state.json /tmp/data-branch/data/state.json
+          cp data/history/equity.jsonl /tmp/data-branch/data/history/equity.jsonl || true
+          cd /tmp/data-branch
+          git add data/snapshot.json data/state.json data/history/equity.jsonl
+          git diff --cached --quiet && exit 0
+          git commit -m "更新 OKX 纸面快照"
+          git push origin HEAD:data
