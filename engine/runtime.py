@@ -17,8 +17,8 @@ from .sim import consider_entries, maintain_symbol, try_liquidity_v3
 from .snapshot import build_snapshot
 from .store import apply_channel_status, load_secrets, load_state, save_state
 from .timeutil import fmt_bj, now_ms
-
-LIQ_VOL = 5_000_000
+from .universe import select_deep_scan
+from .verdict import blank_eval, channel_verdict
 
 
 def _fresh_bar(seen: dict, inst: str, tf: str, bars: list[dict]) -> bool:
@@ -142,27 +142,19 @@ class Engine:
             oi_map = self.okx.open_interest()
         except Exception:
             oi_map = {}
-        ranked = sorted(tickers.values(), key=lambda x: x.get("quoteVol") or 0, reverse=True)
-        liquid = [t for t in ranked if (t.get("quoteVol") or 0) >= LIQ_VOL and (t.get("amp") or 0) >= 0.008]
-        top_vol = [t["instId"] for t in ranked[:12]]
         oi_ranked = sorted(
             ((i, d) for i, d in oi_map.items() if i in tickers),
             key=lambda kv: kv[1].get("oiUsd") or 0,
             reverse=True,
         )
-        top_oi = [i for i, _ in oi_ranked[:12]]
-        need = list(CORE_INST) + top_vol + top_oi
         with self.lock:
-            for ch in self.state["channels"].values():
-                for p in ch["positions"]:
-                    need.append(p["instId"])
-        symbols = []
-        seen = set()
-        for s in need:
-            if s in tickers and s not in seen:
-                seen.add(s)
-                symbols.append(s)
-        symbols = symbols[:20]
+            held = [p["instId"] for ch in self.state["channels"].values() for p in ch["positions"]]
+        picked = select_deep_scan(tickers, oi_map, held, CORE_INST)
+        symbols = picked["symbols"]
+        ranked = picked["ranked"]
+        liquid_n = picked["liquid"]
+        mover_set = set(picked["movers"])
+        oi_hist_set = set(picked["head_oi"]) | mover_set
         if self.ws:
             self.ws.set_symbols(symbols)
         packs = {}
@@ -170,15 +162,15 @@ class Engine:
             try:
                 c15 = _closed(self.okx.candles(inst, "15m", 200))
                 c1 = _closed(self.okx.candles(inst, "1H", 200))
-                c4 = _closed(self.okx.candles(inst, "4H", 100)) if inst in set(CORE_INST) | set(top_vol[:8]) | set(top_oi[:8]) else []
+                c4 = _closed(self.okx.candles(inst, "4H", 100))
                 hist = []
-                if inst in top_oi:
+                if inst in oi_hist_set:
                     try:
                         hist = self.okx.oi_history(inst)
                     except Exception:
                         hist = []
                 fund = None
-                if inst in symbols[:14]:
+                if inst in oi_hist_set or inst in set(CORE_INST):
                     try:
                         fund = self.okx.funding(inst)
                     except Exception:
@@ -197,7 +189,7 @@ class Engine:
             except Exception as e:  # noqa: BLE001
                 packs[inst] = {"ticker": tickers.get(inst) or {}, "15m": [], "1H": [], "4H": [], "error": str(e)[:120]}
         # 多空比只拿前 8 个，失败就空着
-        for inst in top_oi[:8]:
+        for inst in list(picked["head_oi"])[:8]:
             if inst not in packs:
                 continue
             ccy = inst.split("-")[0]
@@ -243,12 +235,16 @@ class Engine:
                 px = (tickers.get(inst) or {}).get("last") or 0
                 return float(sp.get("minSz") or 1) * float(sp.get("ctVal") or 0) * float(px or 0)
 
+            ch01_verdicts = {}
             for inst in sorted(m1_packs, key=_min_notional):
                 mp = m1_packs[inst]
+                bag: dict = {}
                 try:
-                    try_liquidity_v3(self.state, inst, mp["1m"], mp["15m"], mp["1H"], mp["4H"], now)
+                    try_liquidity_v3(self.state, inst, mp["1m"], mp["15m"], mp["1H"], mp["4H"], now, verdict=bag)
                 except Exception as e:  # noqa: BLE001
                     self.state.setdefault("logs", []).append({"ts": now, "text": f"流动性 v3 失败 {inst} {e}", "instId": inst, "channel": "ch01"})
+                    bag = channel_verdict(False, None, "本轮计算失败")
+                ch01_verdicts[inst] = bag or channel_verdict(False, None, "K线不足")
             for pos in self.state["channels"]["ch01"]["positions"]:
                 if pos.get("v3"):
                     bars = (m1_packs.get(pos["instId"]) or packs.get(pos["instId"]) or {}).get("1H") or []
@@ -258,9 +254,18 @@ class Engine:
                         pos["v3Trend"] = tr
             for inst, pack in packs.items():
                 try:
-                    self._one(inst, pack, btc_chg, learning, now, rows, opps)
+                    self._one(inst, pack, btc_chg, learning, now, rows, opps, ch01_verdicts.get(inst))
                 except Exception as e:  # noqa: BLE001
-                    rows.append({"instId": inst, "symbol": inst.split("-")[0], "last": (pack.get("ticker") or {}).get("last"), "error": str(e)[:80], "status": "WATCH", "flags": []})
+                    rows.append({
+                        "instId": inst,
+                        "symbol": inst.split("-")[0],
+                        "last": (pack.get("ticker") or {}).get("last"),
+                        "error": str(e)[:80],
+                        "status": "WATCH",
+                        "flags": [],
+                        "eval": blank_eval("本轮计算失败"),
+                        "sig": {cid: None for cid in ("ch01", "ch02", "ch03", "ch04")},
+                    })
             # 没有 K 线的高持仓合约也进矩阵，指标留空
             have = {r["instId"] for r in rows}
             for inst, d in oi_ranked[:40]:
@@ -279,10 +284,15 @@ class Engine:
                         "status": "WATCH",
                         "flags": [],
                         "tier": "T1-大盘" if tk["quoteVol"] >= 200_000_000 else "T2-中盘",
+                        "eval": blank_eval("本轮未做K线评估"),
+                        "sig": {cid: None for cid in ("ch01", "ch02", "ch03", "ch04")},
                     }
                 )
-            self._decorate_rows(rows, ranked, liquid)
-            self._scan_meta(cycle, len(tickers), len(liquid), profile, profile_score, bias, tickers)
+            self._decorate_rows(rows, ranked, [])
+            self._scan_meta(
+                cycle, len(tickers), liquid_n, profile, profile_score, bias, tickers,
+                scanned=len(symbols), movers=len(picked["movers"]),
+            )
             notes = resolve_learning(self.state, self.state["marks"], now)
             for note in notes:
                 self.state["channels"]["ch04"]["events"].append({"ts": now, "type": "OPEN", "tag": "学习", "text": note})
@@ -301,7 +311,7 @@ class Engine:
             save_state(self.state)
             self._publish_locked()
 
-    def _one(self, inst, pack, btc_chg, learning, now, rows, opps) -> None:
+    def _one(self, inst, pack, btc_chg, learning, now, rows, opps, ch01_verdict=None) -> None:
         feat = feature_row(inst, pack)
         c15 = pack.get("15m") or []
         if len(c15) > 96 and c15[-97]["c"]:
@@ -316,7 +326,13 @@ class Engine:
         seen = self.state.setdefault("seenBars", {})
         allow_15m = _fresh_bar(seen, inst, "15m", c15)
         allow_1h = _fresh_bar(seen, inst, "1H", pack.get("1H") or [])
-        consider_entries(self.state, inst, pack, now, allow_15m=allow_15m, allow_1h=allow_1h, log_reject=True)
+        verdicts = {
+            "ch01": ch01_verdict or channel_verdict(False, None, "不在流动性标的池"),
+        }
+        consider_entries(
+            self.state, inst, pack, now,
+            allow_15m=allow_15m, allow_1h=allow_1h, log_reject=True, verdicts=verdicts,
+        )
         ch_pos = {}
         for cid, ch in self.state["channels"].items():
             ch_pos[cid] = next((p for p in ch["positions"] if p["instId"] == inst), None)
@@ -325,12 +341,14 @@ class Engine:
             sig2 = ta_signal(c15, pack["1H"], pack.get("4H") or [], {"rs": feat_rs, "oiChg": pack.get("oiChg")}, learning)
         sig3, _rej = dual_signal(pack.get("1H") or [], learning) if len(pack.get("1H") or []) >= 60 else (None, None)
         sig4 = aegis_signal(pack.get("1H") or [], pack.get("oiChg"), pack.get("funding"), learning) if pack.get("oiChg") is not None else None
+        live_sig = next((item.get("sig") for item in (verdicts.get(cid) for cid in ("ch02", "ch03", "ch04")) if item and item.get("sig")), None)
         status = "WATCH"
         if any(ch_pos.values()):
             status = "HOLD"
-        elif sig3 or sig4 or sig2:
+        elif live_sig or sig3 or sig4 or sig2:
             status = "SIGNAL"
         bars1 = pack.get("1H") or []
+        bt = None
         if len(bars1) >= 80:
             key = f"{inst}:{bars1[-1]['ts']}"
             if key not in self._bt_cache and len(self._bt_cache) < 16:
@@ -340,7 +358,9 @@ class Engine:
                     self._bt_cache[key] = {}
             bt = self._bt_cache.get(key) or None
         score = None
-        if sig3:
+        if live_sig:
+            score = live_sig.get("score")
+        elif sig3:
             score = sig3["score"]
         elif sig4:
             score = sig4["score"]
@@ -350,7 +370,9 @@ class Engine:
             score = max(0, min(70, feat["er"] * 55 + (8 if feat.get("bias") == "UP" else 4)))
         bias = feat.get("bias") or ""
         er = feat.get("er")
-        if sig3:
+        if live_sig:
+            strat = f"{live_sig.get('setup') or ''} · {float(live_sig.get('score') or 0):.0f}分"
+        elif sig3:
             strat = f"{sig3['setup']} · {sig3['score']:.0f}分"
         elif er is not None and bias:
             strat = f"WAIT 1H {bias} · ER {er:.2f}"
@@ -365,21 +387,18 @@ class Engine:
                 "lsRatio", "sparkOi", "tier", "ret4",
             )},
             "score": score,
-            "status": "HOLD" if held_any else ("SIGNAL" if (sig2 or sig3 or sig4) else "WATCH"),
+            "status": "HOLD" if held_any else ("SIGNAL" if (live_sig or sig2 or sig3 or sig4) else "WATCH"),
             "strategy": strat,
-            "side": (sig4 or sig3 or sig2 or {}).get("side") if (sig2 or sig3 or sig4) else None,
-            "setup": (sig4 or sig3 or sig2 or {}).get("setup"),
-            "note": (sig4 or sig3 or sig2 or {}).get("note"),
+            "side": (live_sig or sig4 or sig3 or sig2 or {}).get("side") if (live_sig or sig2 or sig3 or sig4) else None,
+            "setup": (live_sig or sig4 or sig3 or sig2 or {}).get("setup"),
+            "note": (live_sig or sig4 or sig3 or sig2 or {}).get("note"),
             "tags": (sig2 or {}).get("tags") or [],
             "grade": (sig2 or sig4 or sig3 or {}).get("grade"),
             "checks": (sig4 or sig3 or sig2 or {}).get("checks") or [],
             "bestBt": bt if bt else None,
             "flags": flags,
-            "sig": {
-                "ch02": _mini(sig2),
-                "ch03": _mini(sig3),
-                "ch04": _mini(sig4),
-            },
+            "eval": {cid: verdicts.get(cid) or channel_verdict(False, None, "本轮未评估") for cid in ("ch01", "ch02", "ch03", "ch04")},
+            "sig": {cid: (verdicts.get(cid) or {}).get("sig") for cid in ("ch01", "ch02", "ch03", "ch04")},
             "entry": (sig4 or sig3 or sig2 or {}).get("entry"),
             "sl": (sig4 or sig3 or sig2 or {}).get("sl"),
             "tp1": (sig4 or sig3 or sig2 or {}).get("tp1"),
@@ -410,7 +429,7 @@ class Engine:
             row["volRank"] = vol_rank.get(inst, 999)
         rows.sort(key=lambda r: -(r.get("oiUsd") or 0))
 
-    def _scan_meta(self, cycle, universe, liquid, profile, profile_score, bias, tickers) -> None:
+    def _scan_meta(self, cycle, universe, liquid, profile, profile_score, bias, tickers, scanned: int = 0, movers: int = 0) -> None:
         top = [r for r in (self.state["view"].get("rows") or [])]
         # rows 还没写进 view，用参数外的计数在 _full_scan 里 rows 已填完前调用。这里只写通道 scan 元数据。
         for cid, ch in self.state["channels"].items():
@@ -420,7 +439,8 @@ class Engine:
                     "cycle": cycle,
                     "universe": universe,
                     "liquid": liquid,
-                    "top": 45 if liquid >= 45 else liquid,
+                    "top": scanned,
+                    "movers": movers,
                     "profile": profile,
                     "profileScore": profile_score,
                     "btcBias": bias,
@@ -435,7 +455,7 @@ class Engine:
         # top 文字等 rows 写入后由 snapshot 用 rows 生成；这里先写一条扫描摘要
         line = (
             f"{fmt_bj(now_ms(), '%H:%M:%S')} SCAN cycle={cycle} market={universe}->{liquid}->"
-            f"{min(45, liquid)} profile={profile}({profile_score}) signals={ch3['scan'].get('passed', 0)} "
+            f"scan {scanned} movers {movers} profile={profile}({profile_score}) signals={ch3['scan'].get('passed', 0)} "
             f"open={opens} equity=${eq:,.0f}"
         )
         ch3["log"].append({"ts": now_ms(), "text": line, "instId": "", "channel": "ch03"})
@@ -456,7 +476,7 @@ class Engine:
                 "ts": now_ms(),
                 "type": "OPEN",
                 "tag": "信号",
-                "text": f"全市场 USDT 永续 {universe} · 高持仓样本 {n_oi} · 流动性通过 {liquid}",
+                "text": f"全市场 USDT 永续 {universe} · 流动性通过 {liquid} · 深扫 {scanned} · 大幅波动 {movers}",
             }
         )
 

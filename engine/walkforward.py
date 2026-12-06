@@ -11,6 +11,7 @@ from .backtest import summarize
 from .broker import channel_equity, sample_equity
 from .config import BASE_EQUITY, CHANNELS
 from .decide import build_feature_rows, decide_aegis, decide_dual, decide_liquidity, decide_ta
+from .impulse import judge_impulse
 from .metrics import max_drawdown, profit_factor, split_nets
 from .sim import _size, maintain_symbol
 from .store import fresh_state
@@ -139,12 +140,19 @@ def run_window(feats: dict, data: dict, start: int, end: int, params: dict | Non
                 _try(state, "ch01", inst, decide_liquidity(f, **p1), ts)
             if (not only or "ch02" in only) and "ch02" not in blocked:
                 p2 = params.get("ch02") or {}
-                _try(state, "ch02", inst, decide_ta(f, **p2), ts)
-            if f.get("hour_close"):
-                if (not only or "ch03" in only) and "ch03" not in blocked:
+                sig2 = decide_ta(f, **p2)
+                if not sig2:
+                    sig2 = judge_impulse(f, allow=("v_reversal", "momentum"))["signal"]
+                _try(state, "ch02", inst, sig2, ts)
+            if (not only or "ch03" in only) and "ch03" not in blocked:
+                sig3 = None
+                if f.get("hour_close"):
                     p3 = params.get("ch03") or {}
-                    sig, _rej = decide_dual(f, **{k: p3[k] for k in p3 if k in ("er_min", "donchian", "tp1_r", "tp2_r")})
-                    _try(state, "ch03", inst, sig, ts)
+                    sig3, _rej = decide_dual(f, **{k: p3[k] for k in p3 if k in ("er_min", "donchian", "tp1_r", "tp2_r")})
+                if not sig3:
+                    sig3 = judge_impulse(f, allow=("breakout",))["signal"]
+                _try(state, "ch03", inst, sig3, ts)
+            if f.get("hour_close"):
                 if (not only or "ch04" in only) and "ch04" not in blocked:
                     oi = _oi_change(data[inst]["oi"], ts)
                     rate = fund_ptr[inst][1] if len(fund_ptr[inst]) > 1 else None

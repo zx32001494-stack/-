@@ -142,42 +142,76 @@ def maintain_symbol(state: dict, inst: str, bar: dict, now: int, atr15: float, a
         fill_plans(state, channel, inst, bar, now)
 
 
-def consider_entries(state: dict, inst: str, bundle: dict, now: int, *, allow_15m: bool, allow_1h: bool, log_reject: bool) -> None:
+def _latest_feature(bars15, bars1h, bars4h, bundle) -> dict | None:
+    from .decide import build_feature_rows
+
+    rows = build_feature_rows(bars15, bars1h, bars4h)
+    feat = rows[-1] if rows else None
+    if feat is None:
+        return None
+    quote = (bundle.get("ticker") or {}).get("quoteVol")
+    if quote is not None:
+        feat["quoteVol"] = quote
+    return feat
+
+
+def _put(verdicts: dict | None, channel: str, ran: bool, sig: dict | None, reason: str) -> None:
+    if verdicts is None:
+        return
+    from .verdict import channel_verdict
+
+    verdicts[channel] = channel_verdict(ran, sig, reason)
+
+
+def consider_entries(state: dict, inst: str, bundle: dict, now: int, *, allow_15m: bool, allow_1h: bool, log_reject: bool, verdicts: dict | None = None) -> None:
+    from .universe import LIQ_FLOOR
+
     learning = state["learning"]["components"]
     symbol = inst.split("-")[0]
     bars15 = bundle.get("15m") or []
     bars1h = bundle.get("1H") or []
     bars4h = bundle.get("4H") or []
-    if allow_15m and len(bars15) >= 60 and len(bars1h) >= 60:
+    quote = (bundle.get("ticker") or {}).get("quoteVol")
+    if quote is not None and float(quote) < LIQ_FLOOR:
+        for cid in ("ch02", "ch03", "ch04"):
+            _put(verdicts, cid, True, None, "流动性不足")
+        return
+    enough = len(bars15) >= 60 and len(bars1h) >= 60
+    feat = _latest_feature(bars15, bars1h, bars4h, bundle) if enough else None
+    if feat:
         _try_liquidity(state, inst, bars15, bars1h, bars4h, now)
-        _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now)
-    if allow_1h and len(bars1h) >= 60:
-        _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, symbol, bundle)
-        _try_aegis(state, inst, bars15, bars1h, bars4h, bundle, learning, now, symbol)
+        _try_ta(state, inst, feat, bundle, learning, now, open_bar=allow_15m, verdicts=verdicts)
+        _try_dual(
+            state, inst, feat, learning, now, log_reject, symbol, bundle,
+            open_hour=allow_1h, open_bar=allow_15m, verdicts=verdicts,
+        )
+        _try_aegis(state, inst, feat, bundle, learning, now, symbol, open_hour=allow_1h, verdicts=verdicts)
+        return
+    if verdicts is not None:
+        for cid in ("ch02", "ch03", "ch04"):
+            _put(verdicts, cid, False, None, "K线不足")
 
 
-def try_liquidity_v3(state, inst, bars1m, bars15, bars1h, bars4h, now) -> dict | None:
+def try_liquidity_v3(state, inst, bars1m, bars15, bars1h, bars4h, now, verdict: dict | None = None) -> dict | None:
     """流动性 v3 纸面开仓：1m 扫单收回 + 1H 顺势，规则与 scripts/wf_liq3.py 走步回测相同。"""
     from . import liq3
     from .accounting import side_cost
+    from .config import CORE_INST
 
+    def note(ran: bool, sig: dict | None, reason: str) -> None:
+        if verdict is None:
+            return
+        from .verdict import channel_verdict
+
+        verdict.clear()
+        verdict.update(channel_verdict(ran, sig, reason))
+
+    pool = liq3.LIVE_SYMBOLS or [item.split("-")[0] for item in CORE_INST]
+    if inst.split("-")[0] not in pool:
+        note(False, None, "不在流动性标的池")
+        return None
     ch = state["channels"]["ch01"]
-    if not _enabled(state, "ch01"):
-        _bump(ch, "autopilot")
-        return None
-    if liq3.LIVE_SYMBOLS and inst.split("-")[0] not in liq3.LIVE_SYMBOLS:
-        return None
     p = liq3.params()
-    if _loss_cooled(state, "ch01", now) or _cooling(ch, inst, now, int(p["cooldown_min"]) * 60_000):
-        _bump(ch, "cooldown")
-        return None
-    if any(x["instId"] == inst for x in ch["positions"]):
-        _bump(ch, "open")
-        return None
-    slots = int(state["config"]["ch01"].get("maxPos") or 1)
-    if len([x for x in ch["positions"] if x.get("qty", 0) > 0]) >= slots:
-        _bump(ch, "max_pos")
-        return None
     # 上次看过的 1m 收盘时刻。步进间隔常常超过 4 分钟，用水位补上中间的信号，最多回看 3 小时。
     seen = state.setdefault("liq3Seen", {})
     prev = int(seen.get(inst) or 0)
@@ -188,23 +222,66 @@ def try_liquidity_v3(state, inst, bars1m, bars15, bars1h, bars4h, now) -> dict |
     sig, why = liq3.live_signal(inst, bars1m, bars15, bars1h, bars4h, now, since_ms=prev)
     if bars1m:
         seen[inst] = bars1m[-1]["ts"] + 60_000
+    display = None
+    if sig:
+        display = {
+            "side": sig["side"],
+            "entry": sig["entry"],
+            "sl": sig["sl"],
+            "score": 70,
+            "grade": "A",
+            "model": "SWEEP-1m",
+            "setup": "震荡区间扫单收回" if (sig.get("feats") or {}).get("chop") else "1H 顺势 · 1m 扫单收回",
+            "note": f"扫单收回 · 止损 {sig['dist']*100:.2f}%",
+            "checks": [
+                {"name": "扫单收回", "ok": True, "detail": "1m 扫过前高前低后收回"},
+                {"name": "成本倍数", "ok": True, "detail": "TP1 按走步参数"},
+            ],
+        }
+    if why == "data_short":
+        note(False, None, "K线不足")
+    elif why == "learn_gate":
+        note(True, None, "学习门控未通过")
+    else:
+        note(True, display, "")
+    if not _enabled(state, "ch01"):
+        _bump(ch, "autopilot")
+        return None
+    if _loss_cooled(state, "ch01", now) or _cooling(ch, inst, now, int(p["cooldown_min"]) * 60_000):
+        if display:
+            note(True, display, "冷却中，本轮不开新仓")
+        _bump(ch, "cooldown")
+        return None
+    if any(x["instId"] == inst for x in ch["positions"]):
+        if display:
+            note(True, display, "这个合约已有持仓")
+        _bump(ch, "open")
+        return None
+    slots = int(state["config"]["ch01"].get("maxPos") or 1)
+    if len([x for x in ch["positions"] if x.get("qty", 0) > 0]) >= slots:
+        if display:
+            note(True, display, "通道已有持仓")
+        _bump(ch, "max_pos")
+        return None
     if not sig:
-        _bump(ch, why or "no_setup")
+        if why != "data_short":
+            _bump(ch, why or "no_setup")
         return None
     entry, sl = sig["entry"], sig["sl"]
-    qty, margin, lev, why = _size(state, "ch01", entry, sl, inst=inst)
+    qty, margin, lev, why_size = _size(state, "ch01", entry, sl, inst=inst)
     if qty <= 0:
         _bump(ch, "lot")
         from .broker import _log
 
-        _log(ch, state, now, f"SKIP {inst.split('-')[0]} · {why}", inst, "ch01")
+        _log(ch, state, now, f"SKIP {inst.split('-')[0]} · {why_size}", inst, "ch01")
         return None
     st = liq3.exit_state(sig["side"], entry, sl, now, p)
     packed = {
         "side": sig["side"], "entry": entry, "sl": sl, "tp1": st["tp1"], "tp2": 0.0,
         "order": "market", "model": "SWEEP-1m", "grade": "A", "score": 70,
-        "setup": "震荡区间扫单收回" if (sig.get("feats") or {}).get("chop") else "1H 顺势 · 1m 扫单收回",
-        "note": f"扫单收回 · 止损 {sig['dist']*100:.2f}%",
+        "setup": display["setup"],
+        "note": display["note"],
+        "checks": display["checks"],
         "components": {f"ch01.{k}": 1 for k, on in sig["feats"].items() if on},
     }
     packed = _enrich(packed, inst, qty, margin, lev, now, now + int(p["max_hold_min"]) * 60_000, False)
@@ -244,8 +321,24 @@ def _try_liquidity(state, inst, bars15, bars1h, bars4h, now) -> None:
     learn_watch(state, "ch01", inst, sig["side"], sig["entry"], sig.get("components") or {}, now, 8 * TF_15)
 
 
-def _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now) -> None:
+def _try_ta(state, inst, feat, bundle, learning, now, open_bar: bool = True, verdicts: dict | None = None) -> None:
     ch = state["channels"]["ch02"]
+    from .decide import decide_ta
+    from .impulse import judge_impulse
+
+    sig = decide_ta(feat) if feat else None
+    reason = ""
+    if feat and not sig:
+        judged = judge_impulse(feat, allow=("v_reversal", "momentum"))
+        sig = judged["signal"]
+        reason = "" if sig else judged["reason"]
+    if not feat:
+        _put(verdicts, "ch02", False, None, "K线不足")
+        return
+    _put(verdicts, "ch02", True, sig, reason)
+    _ = (bundle, learning)
+    if not open_bar:
+        return
     if not _enabled(state, "ch02"):
         _bump(ch, "autopilot")
         return
@@ -255,11 +348,6 @@ def _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now) -> None:
     if any(p["instId"] == inst for p in ch["positions"]) or any(p["instId"] == inst for p in ch["plans"]):
         _bump(ch, "open")
         return
-    from .decide import build_feature_rows, decide_ta
-
-    rows = build_feature_rows(bars15, bars1h, bars4h)
-    sig = decide_ta(rows[-1]) if rows else None
-    _ = (bundle, learning)
     if not sig:
         _bump(ch, "no_setup")
         return
@@ -286,8 +374,30 @@ def _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now) -> None:
     learn_watch(state, "ch02", inst, sig["side"], sig["entry"], sig.get("components") or {}, now, 8 * TF_15)
 
 
-def _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, symbol, bundle) -> None:
+def _try_dual(state, inst, feat, learning, now, log_reject, symbol, bundle, open_hour: bool = True, open_bar: bool = True, verdicts: dict | None = None) -> None:
     ch = state["channels"]["ch03"]
+    from .decide import decide_dual
+    from .impulse import judge_impulse
+
+    sig, reject = (None, None)
+    if feat and feat.get("hour_close"):
+        sig, reject = decide_dual(feat)
+    judged = judge_impulse(feat, allow=("breakout",)) if feat else None
+    if sig is None and judged and judged["signal"]:
+        sig = judged["signal"]
+        reject = None
+    elif sig is None and judged:
+        reject = judged["reason"] or reject
+    if not feat:
+        _put(verdicts, "ch03", False, None, "K线不足")
+        return
+    _put(verdicts, "ch03", True, sig, "" if sig else (reject or "没有新鲜突破、V型收回或未走完的动量"))
+    _ = learning
+    opening = bool(sig and sig.get("model") == "IMPULSE" and open_bar)
+    opening = opening or bool(sig and sig.get("model") != "IMPULSE" and open_hour)
+    judging_bar = open_bar or (open_hour and bool(feat.get("hour_close")))
+    if not judging_bar:
+        return
     if not _enabled(state, "ch03"):
         _bump(ch, "autopilot")
         return
@@ -297,23 +407,15 @@ def _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, sy
     if any(p["instId"] == inst for p in ch["positions"]):
         _bump(ch, "open")
         return
-    from .decide import build_feature_rows, decide_dual
-
-    rows = build_feature_rows(bars15, bars1h, bars4h)
-    feat = rows[-1] if rows else None
-    sig, reject = (None, None)
-    if feat and feat.get("hour_close"):
-        sig, reject = decide_dual(feat)
-    _ = learning
-    if reject:
-        _bump(ch, "rule")
-        if log_reject and ("槽位" in reject or "成本" in reject or "止损" in reject):
+    if not sig or not opening:
+        if sig and not opening:
+            return
+        interesting = bool(reject) and any(k in reject for k in ("不追", "止损", "成本", "量能", "流动性"))
+        _bump(ch, "rule" if interesting else "no_setup")
+        if log_reject and interesting and any(k in (reject or "") for k in ("槽位", "成本", "止损")):
             from .broker import _log
 
             _log(ch, state, now, f"FILTERED {symbol} · {reject}", inst, "ch03")
-        return
-    if not sig:
-        _bump(ch, "no_setup")
         return
     qty, margin, lev, why = _size(state, "ch03", sig["entry"], sig["sl"], 1.0, inst=inst)
     if qty <= 0:
@@ -329,8 +431,18 @@ def _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, sy
         learn_watch(state, "ch03", inst, sig["side"], sig["entry"], sig.get("components") or {}, now, 8 * TF_1H)
 
 
-def _try_aegis(state, inst, bars15, bars1h, bars4h, bundle, learning, now, symbol) -> None:
+def _try_aegis(state, inst, feat, bundle, learning, now, symbol, open_hour: bool = True, verdicts: dict | None = None) -> None:
     ch = state["channels"]["ch04"]
+    from .decide import decide_aegis
+
+    if bundle.get("oiChg") is None or not feat:
+        _put(verdicts, "ch04", False, None, "无持仓量，未评估" if bundle.get("oiChg") is None else "K线不足")
+        return
+    sig = decide_aegis(feat, bundle.get("oiChg"), bundle.get("funding"))
+    _put(verdicts, "ch04", True, sig, "" if sig else "规则未触发")
+    _ = learning
+    if not open_hour or not feat.get("hour_close"):
+        return
     if not _enabled(state, "ch04"):
         _bump(ch, "autopilot")
         return
@@ -340,14 +452,6 @@ def _try_aegis(state, inst, bars15, bars1h, bars4h, bundle, learning, now, symbo
     if any(p["instId"] == inst for p in ch["positions"]):
         _bump(ch, "open")
         return
-    from .decide import build_feature_rows, decide_aegis
-
-    rows = build_feature_rows(bars15, bars1h, bars4h)
-    feat = rows[-1] if rows else None
-    sig = None
-    if feat and feat.get("hour_close"):
-        sig = decide_aegis(feat, bundle.get("oiChg"), bundle.get("funding"))
-    _ = learning
     if not sig:
         _bump(ch, "no_setup")
         return
