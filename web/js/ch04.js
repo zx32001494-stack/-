@@ -1,4 +1,5 @@
-import { loadSnapshot, subscribe, post } from "./api.js";
+import { loadSnapshot, post } from "./api.js";
+import { watchQuotes } from "./quote.js";
 import { esc, num, u, pct, px, cls, compactUsd, clock } from "./fmt.js";
 import { equityChart, progressBar } from "./charts.js";
 
@@ -27,8 +28,8 @@ function render() {
   const lev = c.equity ? notional / c.equity : 0;
   const opps = snap.opps || [];
   $("kpis").innerHTML = `
-    <article class="card kpi"><div class="k">账户总权益</div><div class="v">${num(c.equity, 0)}</div><div class="s">总收益率 ${pct(c.returnPct)} · 初始 $100,000</div></article>
-    <article class="card kpi ${cls(c.floating)}"><div class="k">当前持仓浮盈/浮亏</div><div class="v">${u(c.floating, 0)}</div><div class="s">OKX 实时同步 ${esc(c.lastSync)}</div></article>
+    <article class="card kpi"><div class="k">账户总权益</div><div class="v" data-live="eq" data-ch="ch04">${num(c.equity, 0)}</div><div class="s">总收益率 <span data-live="ret" data-ch="ch04">${pct(c.returnPct)}</span> · 初始 $100,000</div></article>
+    <article class="card kpi ${cls(c.floating)}"><div class="k">当前持仓浮盈/浮亏</div><div class="v" data-live="flt" data-ch="ch04">${u(c.floating, 0)}</div><div class="s">OKX 实时同步 ${esc(c.lastSync)}</div></article>
     <article class="card kpi"><div class="k">累计已实现盈亏</div><div class="v">${u(c.nav.realized, 0)}</div><div class="s">已平仓 ${c.nav.closed} 笔 · 胜率 ${((c.nav.winRate || 0) * 100).toFixed(1)}%</div></article>
     <article class="card kpi"><div class="k">已开仓位 / 总风险敞口</div><div class="v">${c.openCount} / 5 仓 (${lev.toFixed(2)}x)</div><div class="s">总敞口 ${compactUsd(notional)} · 占保证金 ${pct(c.equity ? margin / c.equity : 0)}</div></article>
     <article class="card kpi"><div class="k">OKX Top 高持仓 OI / 交易机会</div><div class="v">${compactUsd(oiSum)}</div><div class="s">${opps.length} 机会 · Top ${oiTop.length}/${c.scan.universe || "—"} · 多 ${longs} / 空 ${shorts}</div></article>`;
@@ -49,10 +50,10 @@ function paintPositions(c) {
   $("positions").innerHTML = `<h3>已开仓位实时浮盈浮亏</h3>` + (rows.length ? `<table><thead><tr><th>合约/方向</th><th>开仓价 → 实时标记价</th><th>名义仓位</th><th>SL / TP1 / TP2</th><th>实时浮盈 / ROE</th><th></th></tr></thead><tbody>
     ${rows.map((p) => `<tr>
       <td>${esc(p.id)} · ${esc(p.setup || "神盾")}<div>${esc(p.instId)} ${p.side === "long" ? "多" : "空"} ${p.be ? "🛡️ 保本护盾" : ""}</div></td>
-      <td class="mono">${px(p.entry)} → ${px(p.mark)}</td>
+      <td class="mono">${px(p.entry)} → <span data-live="mark" data-pos="ch04:${esc(p.id)}">${px(p.mark)}</span></td>
       <td>${compactUsd(p.notional)}<div class="sub">${p.leverage}x / 保证金 ${compactUsd(p.margin)}</div></td>
-      <td>${progressBar(p.progress)}<div class="sub">${px(p.sl)} / ${px(p.tp1)} / ${px(p.tp2)}</div></td>
-      <td class="${cls(p.upl)}">${u(p.upl, 1)}<div class="sub">${pct(p.roe)} · 峰${pct(p.peakRoe)}</div></td>
+      <td data-live="bar" data-pos="ch04:${esc(p.id)}">${progressBar(p.progress)}<div class="sub">${px(p.sl)} / ${px(p.tp1)} / ${px(p.tp2)} · <span data-prog>${((p.progress || 0) * 100).toFixed(0)}%</span></div></td>
+      <td class="${cls(p.upl)}"><span data-live="upl" data-pos="ch04:${esc(p.id)}">${u(p.upl, 1)}</span><div class="sub"><span data-live="roe" data-pos="ch04:${esc(p.id)}">${pct(p.roe)}</span> · 峰${pct(p.peakRoe)}</div></td>
       <td>${local() ? `<button type="button" data-x="${esc(p.id)}">平仓</button>` : ""}</td>
     </tr>`).join("")}
   </tbody></table>` : `<div class="cap">当前没有神盾持仓</div>`);
@@ -273,5 +274,15 @@ function liveHtml() {
     <div class="warn">不要把密钥提交到 git。GitHub Actions 强制 PAPER_ONLY。</div>`;
 }
 
-subscribe((s) => { snap = s; render(); });
-loadSnapshot().then((s) => { snap = s; render(); }).catch(() => { $("head").textContent = "无法读取快照"; });
+let seenSnap = false;
+watchQuotes({
+  onUpdate(pack) {
+    seenSnap = true;
+    snap = pack.view || pack.raw;
+    if (pack.reason === "tick") return;
+    const quiet = pack.reason === "snapshot" && pack.diff && !pack.diff.first && !pack.diff.generated && !pack.diff.opens.length && !pack.diff.closes.length;
+    if (quiet) return;
+    render();
+  },
+});
+loadSnapshot().then((s) => { if (!seenSnap) { snap = s; render(); } }).catch(() => { if (!seenSnap) $("head").textContent = "无法读取快照"; });
