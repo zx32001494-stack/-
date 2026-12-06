@@ -5,6 +5,7 @@ from __future__ import annotations
 from .accounting import mark_upl, price_move, roe_price
 from .broker import channel_equity, open_risk_pct
 from .config import BASE_EQUITY, CHANNELS, CHANNEL_IDS
+from .store import channel_equity_base
 from .metrics import max_drawdown, profit_factor, split_nets
 from .timeutil import fmt_bj, fmt_hold, fmt_px, now_ms, rel_age, to_bj
 
@@ -294,7 +295,7 @@ def build_snapshot(state: dict, runtime: dict | None = None) -> dict:
         funding += ch_funding
         global_nets.extend(t["netPnl"] for t in ch["closed"])
         long_n += sum(1 for t in ch["closed"] if t["side"] == "long")
-        cv = _curve_stats(ch["curve"], BASE_EQUITY)
+        cv = _curve_stats(ch["curve"], channel_equity_base((state.get("config") or {}).get(cid)))
         if cv["maxDd"] > worst_dd[0]:
             worst_dd = (cv["maxDd"], meta["name"])
         closed_rows = [_closed_row(t, meta["code"], meta["name"]) for t in reversed(ch["closed"])]
@@ -327,6 +328,7 @@ def build_snapshot(state: dict, runtime: dict | None = None) -> dict:
                 }
             )
         held = {p["instId"] for p in ch["positions"]}
+        base_eq = channel_equity_base((state.get("config") or {}).get(cid)) or BASE_EQUITY
         channels_out.append(
             {
                 "id": cid,
@@ -338,9 +340,9 @@ def build_snapshot(state: dict, runtime: dict | None = None) -> dict:
                 "radarName": meta["radar"],
                 "heartbeat": _heartbeat(ch, now, bool(runtime.get("local"))),
                 "equity": eq,
-                "base": BASE_EQUITY,
-                "returnPct": eq / BASE_EQUITY - 1,
-                "returnU": eq - BASE_EQUITY,
+                "base": base_eq,
+                "returnPct": eq / base_eq - 1,
+                "returnU": eq - base_eq,
                 "spark": [p["eq"] for p in _ds(ch["curve"], 48)],
                 "floating": upl,
                 "openCount": len(opens),
@@ -390,8 +392,8 @@ def build_snapshot(state: dict, runtime: dict | None = None) -> dict:
     g_wins, g_losses, g_gp, g_gl = split_nets(global_nets)
     # 全局曲线
     gcurve = _merge(state)
-    gs = _curve_stats(gcurve, BASE_EQUITY * 4)
-    total_base = BASE_EQUITY * 4
+    total_base = sum(channel_equity_base((state.get("config") or {}).get(cid)) for cid in CHANNEL_IDS) or BASE_EQUITY * len(CHANNEL_IDS)
+    gs = _curve_stats(gcurve, total_base)
     snap = {
         "generatedAt": fmt_bj(now, "%Y-%m-%d %H:%M:%S"),
         "generatedAtMs": now,
@@ -462,7 +464,7 @@ def _btc_compare(curve: list[dict]) -> list[dict] | None:
 
 
 def _merge(state: dict) -> list[dict]:
-    last = {cid: BASE_EQUITY for cid in CHANNEL_IDS}
+    last = {cid: channel_equity_base((state.get("config") or {}).get(cid)) for cid in CHANNEL_IDS}
     idx = {cid: 0 for cid in CHANNEL_IDS}
     curves = {cid: state["channels"][cid]["curve"] for cid in CHANNEL_IDS}
     times = sorted({p["ts"] for c in curves.values() for p in c})

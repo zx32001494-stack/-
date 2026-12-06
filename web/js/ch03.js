@@ -55,7 +55,7 @@ function renderAgents(c) {
 function renderFlow(c) {
   const rows = (snap.radar?.ch03 || snap.rows || []).slice(0, 10);
   $("flowstrip").innerHTML = `<div>LIVE FLOW · ${c.scan.universe || 0} → ${c.scan.top || rows.length} · #${c.scan.cycle || 0}</div>
-    <div class="tools">${rows.map((r) => `<button type="button" data-sym="${esc(r.instId)}" class="chip">${esc(r.symbol)} ${pct(r.chg24h)} ${r.score != null ? num(r.score, 0) : ""}</button>`).join("")}</div>`;
+    <div class="tools">${rows.map((r) => `<button type="button" data-sym="${esc(r.instId)}" class="chip">${esc(r.symbol)} ${pct(r.chg24h)} ${r.score != null ? num(r.score, 1) : ""}</button>`).join("")}</div>`;
   $("flowstrip").querySelectorAll("[data-sym]").forEach((b) => b.onclick = () => { ui.sym = b.dataset.sym; renderTrade(c); });
 }
 
@@ -100,7 +100,7 @@ function renderTrade(c) {
     <div>take profit / trail (3.5x ATR · 峰值${u(p.peakR, 2)}R)</div>
     <div>notional / tier ${compactUsd(p.notional)} · ${esc(p.tier || "—")}</div>
     <div>size / margin (${p.leverage}x) ${compactUsd(p.margin)}</div>
-    <div class="foot">${esc(p.setup || p.note)} · ${num(p.score, 0)}分 · ${esc(p.instId)}</div>`;
+    <div class="foot">${esc(p.setup || p.note)} · ${num(p.score, 1)}分 · ${esc(p.instId)}</div>`;
   $("trade").querySelectorAll("[data-i]").forEach((b) => b.onclick = () => { ui.pos = Number(b.dataset.i); ui.sym = opens[ui.pos].instId; renderTrade(c); });
 }
 
@@ -191,7 +191,7 @@ async function paintBook() {
     <h4>止损测算</h4>
     <div class="tools">
       <input id="coin" placeholder="Coin" value="${esc(ui.sym)}" />
-      <input id="eq" type="number" value="100000" />
+      <input id="eq" type="number" value="10" step="0.01" />
       <input id="risk" type="number" value="1" step="0.1" />
       <input id="en" type="number" placeholder="Entry" />
       <input id="st" type="number" placeholder="Stop" />

@@ -173,7 +173,7 @@ def _try(state, channel, inst, sig, ts) -> None:
     gap = 6 * TF_1H if channel in ("ch03", "ch04") else 3 * TF_1H
     if ts - last < gap:
         return
-    qty, margin, lev = _size(state, channel, sig["entry"], sig["sl"])
+    qty, margin, lev, _why = _size(state, channel, sig["entry"], sig["sl"], inst=inst)
     if qty <= 0 or margin <= 0:
         return
     from .sim import _enrich

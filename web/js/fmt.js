@@ -2,12 +2,23 @@ export function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 
-export function num(n, d = 1) {
-  if (n == null || Number.isNaN(Number(n))) return "—";
-  return Number(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+function moneyDigits(v, d) {
+  const a = Math.abs(Number(v) || 0);
+  let digits = d;
+  if (d === 0 && a > 0 && a < 100000) digits = a < 1 ? 4 : 2;
+  if (a > 0 && a < 1) digits = Math.max(digits, 4);
+  while (a > 0 && Number(a.toFixed(digits)) === 0 && digits < 8) digits += 1;
+  return digits;
 }
 
-export function u(n, d = 1) {
+export function num(n, d = 2) {
+  if (n == null || Number.isNaN(Number(n))) return "—";
+  const v = Number(n);
+  const digits = moneyDigits(v, d);
+  return v.toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits });
+}
+
+export function u(n, d = 2) {
   if (n == null || Number.isNaN(Number(n))) return "—";
   const v = Number(n);
   return (v > 0 ? "+" : "") + num(v, d);
@@ -40,7 +51,7 @@ export function compactUsd(n) {
   if (a >= 1e9) return "$" + (n / 1e9).toFixed(2) + "B";
   if (a >= 1e6) return "$" + (n / 1e6).toFixed(2) + "M";
   if (a >= 1e3) return "$" + (n / 1e3).toFixed(1) + "K";
-  return "$" + num(n, 0);
+  return "$" + num(n, 2);
 }
 
 export function cls(n) {

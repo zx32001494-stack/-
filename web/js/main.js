@@ -129,7 +129,7 @@ function renderSingle() {
       </div>
     </section>
     <section class="kpi4">
-      <article class="card kpi"><div class="k">当前账户净值</div><div class="v mono" data-live="eq" data-ch="${c.id}">${num(c.nav.equity, 0)}</div><div class="s">基准 100,000 U → <span data-live="eq" data-ch="${c.id}">${num(c.nav.equity, 0)}</span> · 最大回撤 ${((c.nav.maxDd || 0) * 100).toFixed(2)}%</div></article>
+      <article class="card kpi"><div class="k">当前账户净值</div><div class="v mono" data-live="eq" data-ch="${c.id}">${num(c.nav.equity, 0)}</div><div class="s">基准 ${num(c.base || 10, 2)} U → <span data-live="eq" data-ch="${c.id}">${num(c.nav.equity, 0)}</span> · 最大回撤 ${((c.nav.maxDd || 0) * 100).toFixed(2)}%</div></article>
       <article class="card kpi g"><div class="k">已实现净盈亏</div><div class="v">${u(c.nav.realized, 0)}</div><div class="s">总盈 ${u(c.nav.grossWin, 0)} / 总亏 ${u(c.nav.grossLoss, 0)} · 浮盈 <span data-live="flt" data-ch="${c.id}">${u(c.nav.floating, 0)}</span></div></article>
       <article class="card kpi b"><div class="k">累计胜率 / PF</div><div class="v">${((c.nav.winRate || 0) * 100).toFixed(1)}% · ${pf(c.nav.pf, c.nav.closed)}</div><div class="s">均 R ${u(c.nav.avgR, 2)} · TP1 触达率 ${((c.nav.tp1Rate || 0) * 100).toFixed(1)}% · 共 ${c.nav.closed} 笔平仓</div></article>
       <article class="card kpi a"><div class="k">历史峰值 / 成本与回撤</div><div class="v">${num(c.nav.peak, 0)}</div><div class="s">手续费 ${num(c.nav.fees, 1)} · 资费净收 ${u(c.nav.funding, 2)}</div></article>
@@ -164,7 +164,7 @@ function renderSingle() {
   paintLedger();
   paintAttr(c);
   const cv = $("curve");
-  if (cv) equityChart(cv, c.curve, { baseline: 100000, compare: c.compare, band: c.band });
+  if (cv) equityChart(cv, c.curve, { baseline: c.base || 10, compare: c.compare, band: c.band });
 }
 
 function tabBtn(id, label) {
@@ -320,7 +320,7 @@ function renderWall() {
   box.innerHTML = cols + `<aside class="card mini" id="wall-closed"></aside>`;
   (snap.channels || []).forEach((c) => {
     const canvas = $("wsp-" + c.id);
-    if (canvas) equityChart(canvas, (c.curve || []).slice(-80), { baseline: 100000, band: c.band, compact: true });
+    if (canvas) equityChart(canvas, (c.curve || []).slice(-80), { baseline: c.base || 10, band: c.band, compact: true });
   });
   box.querySelectorAll("[data-open]").forEach((b) => b.onclick = () => { ui.ch = b.dataset.open; ui.view = "single"; render(); });
   box.querySelectorAll("[data-wt]").forEach((b) => b.onclick = () => {
@@ -350,7 +350,7 @@ function wallBody(c, tab) {
     return (c.attribution.slice(0, 4).map((r) => `<div class="sub">${esc(r.reason)} ${u(r.pnl, 0)}</div>`).join("")) || "<div class='cap'>暂无</div>";
   }
   const opens = c.open.slice(0, 3).map((t) => `<div class="sub">在途 ${esc(t.symbol)} <span data-live="upl" data-pos="${esc(c.id + ":" + t.id)}" data-digits="0" class="${cls(t.upl)}">${u(t.upl, 0)}</span></div>`).join("");
-  const plans = c.pending.slice(0, 3).map((t) => `<div class="sub">挂单 ${esc(t.symbol)} ${num(t.score, 0)}分</div>`).join("");
+  const plans = c.pending.slice(0, 3).map((t) => `<div class="sub">挂单 ${esc(t.symbol)} ${num(t.score, 1)}分</div>`).join("");
   return opens + plans || "<div class='cap'>在途与挂单都空着</div>";
 }
 

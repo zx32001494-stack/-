@@ -19,33 +19,58 @@ TF_15 = 15 * 60 * 1000
 TF_1H = 60 * 60 * 1000
 
 
-def _size(state: dict, channel: str, entry: float, sl: float | None = None, frac: float = 1.0) -> tuple[float, float, int]:
-    """按止损距离把单笔亏损封在 riskPct，保证金再封顶。"""
+def _size(state: dict, channel: str, entry: float, sl: float | None = None, frac: float = 1.0, inst: str | None = None) -> tuple[float, float, int, str]:
+    """按止损距离把单笔亏损封在 riskPct。有合约规格时按 OKX 张数取整。"""
+    from .sizing import MAX_LEVERAGE, size_coin
+
     ch = state["channels"][channel]
     marks = dict(state.get("marks") or {})
     for p in ch["positions"]:
         marks.setdefault(p["instId"], p["entry"])
-    eq = max(channel_equity(ch, marks), 1000.0)
+    eq = max(channel_equity(ch, marks), 0.01)
     cfg = state["config"][channel]
-    lev = int(cfg["leverage"])
-    risk_pct = float(cfg.get("riskPct") or 0.004) * frac
+    lev = min(MAX_LEVERAGE, int(cfg["leverage"]))
+    risk_pct = float(cfg.get("riskPct") or 0.01) * frac
     if sl and entry and abs(entry - sl) > 0:
         qty = (eq * risk_pct) / abs(entry - sl)
     else:
         qty = eq * float(cfg["marginPct"]) * lev / entry if entry else 0
     margin = qty * entry / lev if lev and entry else 0
-    cap = eq * float(cfg["marginPct"])
+    # 小账户的保证金上限是本金本身。原来的 6%–18% 比例放不下一张最小合约。
+    cap = eq
     if cap > 0 and margin > cap:
         qty *= cap / margin
         margin = cap
-    return qty, margin, lev
+    spec = (state.get("_specs") or {}).get(inst) if inst else None
+    if inst and spec:
+        coin, why = size_coin(entry, sl or entry, eq, risk_pct, lev, spec)
+        if coin <= 0:
+            return 0.0, 0.0, lev, why
+        qty = coin
+        margin = qty * entry / lev if lev and entry else 0
+        return qty, margin, lev, ""
+    if inst and state.get("_specs") is not None and not spec:
+        return 0.0, 0.0, lev, "没有这个合约的面值"
+    return qty, margin, lev, ""
 
 
 def _enabled(state: dict, channel: str) -> bool:
-    """未通过样本外验证的通道默认不开新仓。研究回测会打开 research 开关。"""
+    """纸面开仓看 autopilot。verified 只表示走步过线，不再单独挡住纸面。
+
+    研究回测会打开 research 开关。实盘下单不走这里，仍要过 live_allowed。
+    """
     if state.get("research"):
         return True
-    return bool(state["config"].get(channel, {}).get("verified"))
+    cfg = state["config"].get(channel, {})
+    if "autopilot" in cfg:
+        return bool(cfg.get("autopilot"))
+    return bool(cfg.get("verified"))
+
+
+def _bump(ch: dict, reason: str) -> None:
+    ch["scan"]["filtered"] = ch["scan"].get("filtered", 0) + 1
+    bag = ch["scan"].setdefault("rejects", {})
+    bag[reason] = bag.get(reason, 0) + 1
 
 
 def _cooling(ch: dict, inst: str, now: int, gap: int) -> bool:
@@ -115,44 +140,50 @@ def try_liquidity_v3(state, inst, bars1m, bars15, bars1h, bars4h, now) -> dict |
 
     ch = state["channels"]["ch01"]
     if not _enabled(state, "ch01"):
+        _bump(ch, "autopilot")
         return None
     if liq3.LIVE_SYMBOLS and inst.split("-")[0] not in liq3.LIVE_SYMBOLS:
         return None
     p = liq3.params()
     if _cooling(ch, inst, now, int(p["cooldown_min"]) * 60_000):
+        _bump(ch, "cooldown")
         return None
     if any(x["instId"] == inst for x in ch["positions"]):
+        _bump(ch, "open")
         return None
     if len([x for x in ch["positions"] if x.get("qty", 0) > 0]) >= int(p["max_pos"]):
+        _bump(ch, "max_pos")
         return None
-    sig = liq3.live_signal(inst, bars1m, bars15, bars1h, bars4h, now)
+    # 上次看过的 1m 收盘时刻。步进间隔常常超过 4 分钟，用水位补上中间的信号，最多回看 3 小时。
+    seen = state.setdefault("liq3Seen", {})
+    prev = int(seen.get(inst) or 0)
+    if prev <= 0:
+        prev = now - 15 * 60_000
+    else:
+        prev = max(prev, now - 180 * 60_000)
+    sig, why = liq3.live_signal(inst, bars1m, bars15, bars1h, bars4h, now, since_ms=prev)
+    if bars1m:
+        seen[inst] = bars1m[-1]["ts"] + 60_000
     if not sig:
+        _bump(ch, why or "no_setup")
         return None
     entry, sl = sig["entry"], sig["sl"]
-    # 风险本金 = 本金 + 已实现盈亏（只用已实现利润放大）
-    realized = sum(t.get("netPnl", 0) for t in ch["closed"])
-    from .config import BASE_EQUITY
+    qty, margin, lev, why = _size(state, "ch01", entry, sl, inst=inst)
+    if qty <= 0:
+        _bump(ch, "lot")
+        from .broker import _log
 
-    risk_base = max(BASE_EQUITY * 0.5, BASE_EQUITY + realized)
-    qty = risk_base * p["risk_pct"] / abs(entry - sl)
-    notional = qty * entry
-    cap = risk_base * p["margin_cap"] * p["lev_cap"]
-    used = sum(x["entry"] * x["qty"] for x in ch["positions"])
-    room = min(cap, risk_base * p["lev_cap"] - used)
-    if room <= 0:
+        _log(ch, state, now, f"SKIP {inst.split('-')[0]} · {why}", inst, "ch01")
         return None
-    if notional > room:
-        qty *= room / notional
-        notional = room
-    lev = int(p["lev_cap"])
     st = liq3.exit_state(sig["side"], entry, sl, now, p)
     packed = {
         "side": sig["side"], "entry": entry, "sl": sl, "tp1": st["tp1"], "tp2": 0.0,
         "order": "market", "model": "SWEEP-1m", "grade": "A", "score": 70,
-        "setup": "1H 顺势 · 1m 扫单收回", "note": f"扫单收回 · 止损 {sig['dist']*100:.2f}%",
+        "setup": "震荡区间扫单收回" if (sig.get("feats") or {}).get("chop") else "1H 顺势 · 1m 扫单收回",
+        "note": f"扫单收回 · 止损 {sig['dist']*100:.2f}%",
         "components": {f"ch01.{k}": 1 for k, on in sig["feats"].items() if on},
     }
-    packed = _enrich(packed, inst, qty, notional / lev, lev, now, now + int(p["max_hold_min"]) * 60_000, False)
+    packed = _enrich(packed, inst, qty, margin, lev, now, now + int(p["max_hold_min"]) * 60_000, False)
     packed["layer2Qty"] = 0
     pos = open_from_signal(state, "ch01", packed, now, radar=False)
     if pos is not None:
@@ -192,10 +223,13 @@ def _try_liquidity(state, inst, bars15, bars1h, bars4h, now) -> None:
 def _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now) -> None:
     ch = state["channels"]["ch02"]
     if not _enabled(state, "ch02"):
+        _bump(ch, "autopilot")
         return
     if _cooling(ch, inst, now, 3 * TF_1H):
+        _bump(ch, "cooldown")
         return
     if any(p["instId"] == inst for p in ch["positions"]) or any(p["instId"] == inst for p in ch["plans"]):
+        _bump(ch, "open")
         return
     from .decide import build_feature_rows, decide_ta
 
@@ -203,9 +237,14 @@ def _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now) -> None:
     sig = decide_ta(rows[-1]) if rows else None
     _ = (bundle, learning)
     if not sig:
+        _bump(ch, "no_setup")
         return
-    qty, margin, lev = _size(state, "ch02", sig["entry"], sig["sl"], 1.0)
+    qty, margin, lev, why = _size(state, "ch02", sig["entry"], sig["sl"], 1.0, inst=inst)
     if qty <= 0:
+        _bump(ch, "lot")
+        from .broker import _log
+
+        _log(ch, state, now, f"SKIP {inst.split('-')[0]} · {why}", inst, "ch02")
         return
     sig = _enrich(sig, inst, qty, margin, lev, now, now + 6 * TF_1H, True)
     if sig["order"] == "limit":
@@ -213,6 +252,7 @@ def _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now) -> None:
         if len(ch["plans"]) >= 12:
             ch["plans"] = ch["plans"][-11:]
         ch["plans"].append(sig)
+        ch["scan"]["passed"] = ch["scan"].get("passed", 0) + 1
         from .broker import _log, _push_event
 
         _push_event(ch, now, f"挂单 {sig['symbol']} {sig['side']} @{sig['entry']:.6g} · {sig['score']:.0f}分", "OPEN")
@@ -225,10 +265,13 @@ def _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now) -> None:
 def _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, symbol, bundle) -> None:
     ch = state["channels"]["ch03"]
     if not _enabled(state, "ch03"):
+        _bump(ch, "autopilot")
         return
     if _cooling(ch, inst, now, 6 * TF_1H):
+        _bump(ch, "cooldown")
         return
     if any(p["instId"] == inst for p in ch["positions"]):
+        _bump(ch, "open")
         return
     from .decide import build_feature_rows, decide_dual
 
@@ -239,15 +282,22 @@ def _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, sy
         sig, reject = decide_dual(feat)
     _ = learning
     if reject:
-        ch["scan"]["filtered"] = ch["scan"].get("filtered", 0) + 1
+        _bump(ch, "rule")
         if log_reject and ("槽位" in reject or "成本" in reject or "止损" in reject):
             from .broker import _log
 
             _log(ch, state, now, f"FILTERED {symbol} · {reject}", inst, "ch03")
         return
     if not sig:
+        _bump(ch, "no_setup")
         return
-    qty, margin, lev = _size(state, "ch03", sig["entry"], sig["sl"], 1.0)
+    qty, margin, lev, why = _size(state, "ch03", sig["entry"], sig["sl"], 1.0, inst=inst)
+    if qty <= 0:
+        _bump(ch, "lot")
+        from .broker import _log
+
+        _log(ch, state, now, f"SKIP {symbol} · {why}", inst, "ch03")
+        return
     sig = _enrich(sig, inst, qty, margin, lev, now, now + TF_1H, True)
     sig["tier"] = (bundle.get("tier") or sig.get("tier") or "")
     opened = open_from_signal(state, "ch03", sig, now, radar=True)
@@ -258,10 +308,13 @@ def _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, sy
 def _try_aegis(state, inst, bars15, bars1h, bars4h, bundle, learning, now, symbol) -> None:
     ch = state["channels"]["ch04"]
     if not _enabled(state, "ch04"):
+        _bump(ch, "autopilot")
         return
     if _cooling(ch, inst, now, 8 * TF_1H):
+        _bump(ch, "cooldown")
         return
     if any(p["instId"] == inst for p in ch["positions"]):
+        _bump(ch, "open")
         return
     from .decide import build_feature_rows, decide_aegis
 
@@ -272,8 +325,15 @@ def _try_aegis(state, inst, bars15, bars1h, bars4h, bundle, learning, now, symbo
         sig = decide_aegis(feat, bundle.get("oiChg"), bundle.get("funding"))
     _ = learning
     if not sig:
+        _bump(ch, "no_setup")
         return
-    qty, margin, lev = _size(state, "ch04", sig["entry"], sig["sl"], 1.0)
+    qty, margin, lev, why = _size(state, "ch04", sig["entry"], sig["sl"], 1.0, inst=inst)
+    if qty <= 0:
+        _bump(ch, "lot")
+        from .broker import _log
+
+        _log(ch, state, now, f"SKIP {symbol} · {why}", inst, "ch04")
+        return
     # 杠杆与保证金以配置为准（默认 3x / 18%）
     sig = _enrich(sig, inst, qty, margin, lev, now, now + TF_1H, True)
     note_oi = bundle.get("oiUsd")

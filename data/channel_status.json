@@ -2,18 +2,33 @@
   "ch01": {
     "verified": true,
     "name": "策略-流动性",
-    "autopilot": true
+    "autopilot": true,
+    "equity": 10,
+    "riskPct": 0.01,
+    "leverage": 10
   },
   "ch02": {
     "verified": false,
-    "name": "策略-Ta模型"
+    "name": "策略-Ta模型",
+    "autopilot": true,
+    "equity": 10,
+    "riskPct": 0.01,
+    "leverage": 10
   },
   "ch03": {
     "verified": false,
-    "name": "策略-OKX 1H双轨"
+    "name": "策略-OKX 1H双轨",
+    "autopilot": true,
+    "equity": 10,
+    "riskPct": 0.01,
+    "leverage": 10
   },
   "ch04": {
     "verified": false,
-    "name": "策略-神盾20"
+    "name": "策略-神盾20",
+    "autopilot": true,
+    "equity": 10,
+    "riskPct": 0.01,
+    "leverage": 10
   }
 }

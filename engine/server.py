@@ -260,7 +260,7 @@ class Handler(BaseHTTPRequestHandler):
         from .broker import open_from_signal
 
         with self.engine.lock:
-            qty, margin, lev = _size(self.engine.state, channel, entry, 1)
+            qty, margin, lev, _why = _size(self.engine.state, channel, entry, sl, inst=inst)
             sig = _enrich(
                 {
                     "side": side,
