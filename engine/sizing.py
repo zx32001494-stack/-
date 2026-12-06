@@ -5,18 +5,19 @@ from __future__ import annotations
 import math
 
 MAX_LEVERAGE = 10
-MAX_POSITIONS = 2
-# 每单保证金 = 已实现权益的一半。本金 10 U 时就是 5 U，所以最多同时 2 单。
+# 每单保证金 = 已实现权益的 50%。本金 10 U 时就是 5 U，同时只开 1 单。
+MAX_POSITIONS = 1
 MARGIN_FRAC = 0.50
-# 止损打满时，单笔亏损不超过已实现权益的这个比例。杠杆按这个上限反推，再封顶到通道原杠杆。
-ORDER_RISK_CAP = 0.018
+# 止损打满时，单笔亏损不超过已实现权益的 2%。10 U 时就是 0.20 U。
+ORDER_RISK_CAP = 0.02
 
 
-def order_margin(realized_equity: float) -> float:
-    """已实现权益的 50%。权益回到 10 U 就是 5 U；亏损后变小，不会加码。"""
+def order_margin(realized_equity: float, margin_frac: float | None = None) -> float:
+    """已实现权益乘保证金比例。25 U 的 20% 是 5 U；亏了变小，不会加码。"""
     if realized_equity <= 0:
         return 0.0
-    return realized_equity * MARGIN_FRAC
+    frac = MARGIN_FRAC if margin_frac is None else float(margin_frac)
+    return realized_equity * frac
 
 
 def size_coin(
@@ -27,10 +28,11 @@ def size_coin(
     spec: dict | None,
     risk_cap: float = ORDER_RISK_CAP,
     max_min_notional: float | None = None,
+    margin_frac: float | None = None,
 ) -> tuple[float, float, int, str]:
     """返回 (币数量, 实际保证金, 实际杠杆, 原因)。原因非空表示跳过。
 
-    保证金固定为已实现权益的一半。杠杆 = 风险上限 / (保证金 × 止损%)，再封顶到通道原杠杆。
+    保证金是已实现权益的 20%。杠杆 = 风险上限 / (保证金 × 止损%)，再封顶到通道原杠杆。
     张数向下取整。1 倍仍超风险、不到最小张数、或最小张数名义超过上限，就跳过。
     """
     spec = spec or {}
@@ -45,7 +47,7 @@ def size_coin(
     if stop <= 0:
         return 0.0, 0.0, 0, "止损距离为 0"
     stop_pct = stop / entry
-    margin = order_margin(realized_equity)
+    margin = order_margin(realized_equity, margin_frac)
     if margin <= 0:
         return 0.0, 0.0, 0, "已实现权益不够支付保证金"
     min_notional = mn * ct * entry

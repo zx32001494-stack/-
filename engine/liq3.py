@@ -387,7 +387,7 @@ def exit_state(side: str, entry: float, sl0: float, opened_ts: int, p: dict) -> 
     R = abs(entry - sl0)
     return {"side": side, "sgn": sgn, "entry": entry, "sl0": sl0, "sl": sl0, "R": R,
             "tp1": entry + sgn * p["tp1_r"] * R, "kind": "hard", "left": 1.0, "peak": entry,
-            "tp1Done": False, "tp1Ts": None, "openedTs": opened_ts}
+            "tp1Done": False, "tp1Ts": None, "openedTs": opened_ts, "beArmed": False, "labelTp": False}
 
 
 STOP_REASON = {"hard": "触及止损", "be": "回本/平保离场", "trail": "追踪止盈收官"}
@@ -406,7 +406,29 @@ def exit_step(st: dict, h: float, l: float, c: float, ts: int, trail_atr: float,
         st["left"] = 0.0
         return [(end, q, st["sl"], STOP_REASON[st["kind"]])]
     out = []
-    if not st["tp1Done"] and (fav - st["tp1"]) * sgn >= 0:
+    R = st["R"]
+    fav_move = (fav - entry) * sgn
+    if p.get("early_be"):
+        # 浮盈到 0.6–1.0R，并且至少盖住两倍往返费用，才把止损挪到开仓价加费用。新止损下一根才生效。
+        round_trip = 2 * COST_RATE * entry
+        arm = max(float(p.get("be_arm_r") or 0.8) * R, 2 * round_trip)
+        if not st.get("beArmed") and fav_move + 1e-12 >= arm:
+            be_px = entry * (1 + sgn * 2 * COST_RATE)
+            if (be_px - st["sl"]) * sgn > 0:
+                st["sl"] = be_px
+                st["kind"] = "be"
+            st["beArmed"] = True
+        if fav_move + 1e-12 >= p["tp1_r"] * R:
+            st["labelTp"] = True
+            if st["tp1Ts"] is None:
+                st["tp1Ts"] = ts
+        if not st["tp1Done"] and fav_move + 1e-12 >= 1.5 * R:
+            q = min(float(p.get("tp1_frac") or 0.5), st["left"])
+            out.append((end, q, entry + sgn * 1.5 * R, "提前锁定波段"))
+            st["left"] -= q
+            st["tp1Done"] = True
+            st["tp1Ts"] = ts
+    elif not st["tp1Done"] and (fav - st["tp1"]) * sgn >= 0:
         q = min(p["tp1_frac"], st["left"])
         out.append((end, q, st["tp1"], "提前锁定波段"))
         st["left"] -= q
@@ -419,7 +441,7 @@ def exit_step(st: dict, h: float, l: float, c: float, ts: int, trail_atr: float,
     if (fav - st["peak"]) * sgn > 0:
         st["peak"] = fav
     held = ts - st["openedTs"]
-    if st["tp1Done"]:
+    if st["tp1Done"] or (p.get("early_be") and st.get("beArmed")):
         if trail_atr:
             mult = p["trail_atr1h"] if p.get("trail_atr1h") else p["trail_atr15"]
             tr = st["peak"] - sgn * mult * trail_atr
@@ -482,7 +504,7 @@ def simulate_path(sig: dict, d: dict, ctx_trend, p: dict, funding: list[tuple[in
         "unit_net": unit_net,
         "unit_fund": fund,
         "unit_cost": cost,
-        "tp1": st["tp1Done"],
+        "tp1": st.get("labelTp") or st["tp1Done"],
         "tp1_ts": st["tp1Ts"],
         "mae": mae,
         "r_net": unit_net / R,
@@ -614,7 +636,7 @@ def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int,
             continue
         if now - last_exit.get(tr["inst"], 0) < p["cooldown_min"] * M1:
             continue
-        pos_cap = 2 if specs is not None else p["max_pos"]
+        pos_cap = int(p["max_pos"])
         if len(open_) >= pos_cap:
             if specs is not None:
                 skips["仓位已满"] = skips.get("仓位已满", 0) + 1
@@ -632,6 +654,7 @@ def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int,
             qty, _margin, _used_lev, _why = size_coin(
                 tr["entry"], tr["sl"], booked, int(p["lev_cap"]), specs.get(tr["inst"]),
                 float(p.get("risk_cap") or 0.02), p.get("max_min_notional"),
+                float(p.get("margin_frac") or 0.20),
             )
             if qty <= 0:
                 key = (_why or "size").split(" ")[0]

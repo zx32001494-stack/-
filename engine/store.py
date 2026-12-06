@@ -62,10 +62,10 @@ def fresh_state() -> dict:
         "channels": {k: fresh_channel() for k in CHANNEL_IDS},
         "learning": {"components": {}, "watch": []},
         "config": {
-            "ch01": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.018, "maxMinNotional": 2.0, "equity": 10.0, "verified": True, "autopilot": True},
-            "ch02": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.018, "maxMinNotional": 2.0, "equity": 10.0, "verified": False, "autopilot": False},
-            "ch03": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.018, "maxMinNotional": 2.0, "equity": 10.0, "verified": False, "autopilot": False},
-            "ch04": {"marginPct": 0.50, "leverage": 3, "riskPct": 0.018, "maxMinNotional": 2.0, "equity": 10.0, "verified": False, "autopilot": False},
+            "ch01": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": True, "autopilot": True},
+            "ch02": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False},
+            "ch03": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False},
+            "ch04": {"marginPct": 0.50, "leverage": 3, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False},
         },
         "logs": [],
         "cycle": 0,
@@ -175,6 +175,8 @@ def apply_channel_status(state: dict, path: Path | None = None) -> None:
             cfg["leverage"] = int(row["leverage"])
         if "maxMinNotional" in row:
             cfg["maxMinNotional"] = float(row["maxMinNotional"])
+        if "maxPos" in row:
+            cfg["maxPos"] = int(row["maxPos"])
 
 
 def load_secrets() -> dict:

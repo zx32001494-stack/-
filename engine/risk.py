@@ -30,6 +30,7 @@ def can_open(
     entry: float = 0,
     tp1: float = 0,
     qty: float = 0,
+    max_positions: int | None = None,
 ) -> tuple[bool, str]:
     if entry and tp1 and qty and not tp_covers_cost(side, entry, tp1, qty):
         return False, "TP1 覆盖不了往返成本"
@@ -38,9 +39,12 @@ def can_open(
         return False, "已持有该合约"
     if channel == "ch04" and score is not None and score < CH04_MIN_SCORE:
         return False, f"置信度 {score:.1f} < {CH04_MIN_SCORE:.0f}"
-    # 每单用掉已实现权益的一半，所以每个策略同时最多 2 单。
-    if len(ch) >= 2:
-        return False, "已达 2 仓上限"
+    # 每单用掉已实现权益的 20%，最多 5 单。
+    from .sizing import MAX_POSITIONS
+
+    limit = int(max_positions or MAX_POSITIONS)
+    if len(ch) >= limit:
+        return False, f"已达 {limit} 仓上限"
     _ = (model, side, CH03_SLOTS)
     used = sum(p.get("margin") or 0 for p in ch)
     if equity <= 0 or used + margin > equity * 1.001:

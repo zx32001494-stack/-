@@ -45,6 +45,7 @@ def _size(state: dict, channel: str, entry: float, sl: float | None = None, frac
             entry, sl or entry, realized, lev, spec,
             float(cfg.get("riskPct") or 0.02),
             cfg.get("maxMinNotional"),
+            float(cfg.get("marginPct") or 0.20),
         )
         if coin <= 0:
             return 0.0, 0.0, lev, why
@@ -53,7 +54,7 @@ def _size(state: dict, channel: str, entry: float, sl: float | None = None, frac
         return 0.0, 0.0, lev, "没有这个合约的面值"
     from .sizing import order_margin
 
-    margin = order_margin(realized)
+    margin = order_margin(realized, float(cfg.get("marginPct") or 0.20))
     qty = margin * lev / entry if entry else 0
     return qty, margin, lev, ""
 
@@ -155,7 +156,8 @@ def try_liquidity_v3(state, inst, bars1m, bars15, bars1h, bars4h, now) -> dict |
     if any(x["instId"] == inst for x in ch["positions"]):
         _bump(ch, "open")
         return None
-    if len([x for x in ch["positions"] if x.get("qty", 0) > 0]) >= 2:
+    slots = int(state["config"]["ch01"].get("maxPos") or 1)
+    if len([x for x in ch["positions"] if x.get("qty", 0) > 0]) >= slots:
         _bump(ch, "max_pos")
         return None
     # 上次看过的 1m 收盘时刻。步进间隔常常超过 4 分钟，用水位补上中间的信号，最多回看 3 小时。

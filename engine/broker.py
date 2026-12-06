@@ -71,6 +71,7 @@ def open_from_signal(state: dict, channel: str, sig: dict, now: int, *, radar: b
     from .sim import realized_equity
 
     booked = realized_equity(state, channel)
+    max_positions = int((state.get("config") or {}).get(channel, {}).get("maxPos") or 1)
     ok, reason = can_open(
         ch["positions"],
         channel=channel,
@@ -83,6 +84,7 @@ def open_from_signal(state: dict, channel: str, sig: dict, now: int, *, radar: b
         entry=sig["entry"],
         tp1=sig["tp1"],
         qty=sig["qty"],
+        max_positions=max_positions,
     )
     if not ok:
         _push_event(ch, now, f"REJECT {sig['instId'].split('-')[0]} · {reason}", "REJECT", "信号" if channel == "ch04" else "")
