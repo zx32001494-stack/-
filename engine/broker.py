@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from .accounting import make_position, mark_upl, scale_in
+from .accounting import make_position, mark_upl
 from .config import ID_PREFIX
 from .exits import on_bar
 from .risk import can_open, open_positions
@@ -50,6 +50,15 @@ def record_event(ch: dict, ev: dict, now: int) -> None:
     if len(ch["closed"]) > 5000:
         ch["closed"] = ch["closed"][-5000:]
     ch["cash"] += ev["cashDelta"]
+    mins = int(ch.get("lossCoolMin") or 0)
+    if mins > 0 and not ev.get("partial"):
+        if ev.get("netPnl", 0) <= 0:
+            ch["lossStreak"] = int(ch.get("lossStreak") or 0) + 1
+        else:
+            ch["lossStreak"] = 0
+        if ch["lossStreak"] >= 2:
+            ch["lossCoolUntil"] = int(ev.get("closedAt") or now) + mins * 60_000
+            ch["lossStreak"] = 0
     side = "LONG" if ev["side"] == "long" else "SHORT"
     model = ev.get("model") or "-"
     text = (
@@ -67,20 +76,24 @@ def open_from_signal(state: dict, channel: str, sig: dict, now: int, *, radar: b
     ch = state["channels"][channel]
     marks = {p["instId"]: p["entry"] for p in ch["positions"]}
     equity = channel_equity(ch, marks)
-    # 用现金近似，避免标记价还没到时权益被压低；取现金与权益的较大者仅用于保证金判断会放宽风险。
-    # 这里用真实权益。
+    # 保证金按已实现权益的一半占用。两笔加起来等于已实现权益，不能被浮动盈亏挤掉第二单，也不能在亏损后加码。
+    from .sim import realized_equity
+
+    booked = realized_equity(state, channel)
+    max_positions = int((state.get("config") or {}).get(channel, {}).get("maxPos") or 1)
     ok, reason = can_open(
         ch["positions"],
         channel=channel,
         inst_id=sig["instId"],
         side=sig["side"],
         margin=sig["margin"],
-        equity=max(equity, 1.0),
+        equity=max(booked, equity, 1.0),
         model=sig.get("model") or "",
         score=sig.get("score"),
         entry=sig["entry"],
         tp1=sig["tp1"],
         qty=sig["qty"],
+        max_positions=max_positions,
     )
     if not ok:
         _push_event(ch, now, f"REJECT {sig['instId'].split('-')[0]} · {reason}", "REJECT", "信号" if channel == "ch04" else "")
@@ -109,9 +122,9 @@ def open_from_signal(state: dict, channel: str, sig: dict, now: int, *, radar: b
         radar=radar or bool(sig.get("radar")),
         components=sig.get("components") or {},
         margin=sig["margin"],
+        entry_rate=sig.get("entryRate"),
     )
-    if sig.get("layer2"):
-        pos["layer2"] = {"price": sig["layer2"], "qty": sig["layer2Qty"], "active": True}
+    pos["layer2"] = None
     ch["cash"] -= pos["entryFeeLeft"]
     ch["positions"].append(pos)
     ch["scan"]["passed"] = ch["scan"].get("passed", 0) + 1
@@ -140,24 +153,12 @@ def manage_position(ch: dict, state: dict, pos: dict, bar: dict, now: int, atr: 
 
 
 def maybe_scale(ch: dict, state: dict, pos: dict, price: float, now: int) -> None:
+    """第二层加仓已关掉。旧计划只作废，不逆势补仓。"""
+    _ = (ch, state, price, now)
     plan = pos.get("layer2")
-    if not plan or not plan.get("active"):
-        return
-    risk = abs(pos["entry"] - pos["sl0"]) or pos["entry"] * 0.01
-    adverse = (pos["entry"] - price) if pos["side"] == "long" else (price - pos["entry"])
-    if adverse > 0.5 * risk:
+    if isinstance(plan, dict):
         plan["active"] = False
-        _push_event(ch, now, f"REJECT {pos['symbol']} 第二层 · 禁止逆势摊平", "REJECT")
-        _log(ch, state, now, f"取消 {pos['symbol']} 第二层加仓 · 已偏离超过 0.5R", pos["instId"], pos["channel"])
-        return
-    hit = price <= plan["price"] if pos["side"] == "long" else price >= plan["price"]
-    if not hit:
-        return
-    fee = scale_in(pos, plan["price"], plan["qty"])
-    ch["cash"] -= fee
-    plan["active"] = False
-    _push_event(ch, now, f"{pos['symbol']} 第二层成交 60% @{plan['price']:.6g}", "FILL_DONE")
-    _log(ch, state, now, f"FILL_DONE {pos['symbol']} layer2 @{plan['price']:.6g} fee {fee:.2f}", pos["instId"], "ch01")
+    pos["layer2"] = None
 
 
 def settle_funding(pos: dict, rate: float, mark: float, now: int) -> float:
@@ -271,8 +272,10 @@ def fill_plans(state: dict, channel: str, inst: str, bar: dict, now: int) -> Non
             continue
         side = plan["side"]
         touched = bar["l"] <= plan["entry"] if side == "long" else bar["h"] >= plan["entry"]
-        confirm = bar["c"] >= bar["o"] if side == "long" else bar["c"] <= bar["o"]
-        if touched and confirm:
+        if touched:
+            from .config import MAKER
+
+            plan["entryRate"] = MAKER
             open_from_signal(state, channel, plan, now, radar=plan.get("radar", False))
             continue
         kept.append(plan)

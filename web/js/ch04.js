@@ -28,14 +28,14 @@ function render() {
   const lev = c.equity ? notional / c.equity : 0;
   const opps = snap.opps || [];
   $("kpis").innerHTML = `
-    <article class="card kpi"><div class="k">账户总权益</div><div class="v" data-live="eq" data-ch="ch04">${num(c.equity, 0)}</div><div class="s">总收益率 <span data-live="ret" data-ch="ch04">${pct(c.returnPct)}</span> · 初始 $100,000</div></article>
+    <article class="card kpi"><div class="k">账户总权益</div><div class="v" data-live="eq" data-ch="ch04">${num(c.equity, 0)}</div><div class="s">总收益率 <span data-live="ret" data-ch="ch04">${pct(c.returnPct)}</span> · 初始 ${num(c.base || 10, 2)} U</div></article>
     <article class="card kpi ${cls(c.floating)}"><div class="k">当前持仓浮盈/浮亏</div><div class="v" data-live="flt" data-ch="ch04">${u(c.floating, 0)}</div><div class="s">OKX 实时同步 ${esc(c.lastSync)}</div></article>
     <article class="card kpi"><div class="k">累计已实现盈亏</div><div class="v">${u(c.nav.realized, 0)}</div><div class="s">已平仓 ${c.nav.closed} 笔 · 胜率 ${((c.nav.winRate || 0) * 100).toFixed(1)}%</div></article>
     <article class="card kpi"><div class="k">已开仓位 / 总风险敞口</div><div class="v">${c.openCount} / 5 仓 (${lev.toFixed(2)}x)</div><div class="s">总敞口 ${compactUsd(notional)} · 占保证金 ${pct(c.equity ? margin / c.equity : 0)}</div></article>
     <article class="card kpi"><div class="k">OKX Top 高持仓 OI / 交易机会</div><div class="v">${compactUsd(oiSum)}</div><div class="s">${opps.length} 机会 · Top ${oiTop.length}/${c.scan.universe || "—"} · 多 ${longs} / 空 ${shorts}</div></article>`;
   $("curvebox").innerHTML = `<h3 style="margin:0">资产净值走势</h3><div class="sub">含浮动盈亏 · ${c.sampleCount} pts</div><div class="curve-wrap"><canvas id="cv"></canvas></div>
     <div class="foot">🛡️ 利润护盾：单笔 18% × 3x · ROE+4.5%保本 · T1止盈35%+锁盈 · T2再止盈35% · 峰值≥6%ROE追踪锁65–75%利润</div>`;
-  equityChart($("cv"), c.curve, { baseline: 100000, band: c.band });
+  equityChart($("cv"), c.curve, { baseline: c.base || 10, band: c.band });
   paintPositions(c);
   paintHub();
   paintOpps(c);
@@ -251,7 +251,7 @@ function bindLab() {
 
 function tear(p) {
   const eq = (p.equity || []).map((v, i) => ({ t: String(i), eq: v }));
-  setTimeout(() => equityChart($("teq"), eq, { baseline: eq[0]?.eq || 100000 }), 0);
+  setTimeout(() => equityChart($("teq"), eq, { baseline: eq[0]?.eq || 10 }), 0);
   return `<div>净利 ${u(p.net, 0)} · 胜率 ${pct(p.winRate)} · PF ${p.pf == null ? "∞" : num(p.pf, 2)} · 回撤 ${pct(p.maxDd)} · 夏普 ${p.sharpe == null ? "—" : num(p.sharpe, 2)} · 索提诺 ${p.sortino == null ? "—" : num(p.sortino, 2)} · ${p.trades} 笔</div>
     <div class="curve-wrap" style="height:160px"><canvas id="teq"></canvas></div>
     <div class="sub">月度 ${(p.monthly || []).map((m) => `${m.month} ${pct(m.ret)}`).join(" · ") || "—"}</div>`;

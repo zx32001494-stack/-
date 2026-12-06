@@ -6,8 +6,9 @@ TAKER = 0.0005
 SLIPPAGE = 0.00015
 COST_RATE = TAKER + SLIPPAGE  # 单边：吃单 + 滑点
 ROUND_TRIP = COST_RATE * 2
+MAKER = 0.0002  # OKX USDT 永续挂单。限价成交用这个，不用 0 手续费。
 
-BASE_EQUITY = 100_000.0
+BASE_EQUITY = 10.0
 CHANNEL_IDS = ("ch01", "ch02", "ch03", "ch04")
 
 CHANNELS = {
@@ -19,9 +20,10 @@ CHANNELS = {
         "radar": "流动性标的池",
         "arch": "1H/4H 顺势 · 1m 扫单收回 · TP1 后保本 + 1H ATR 追踪 · 学习门控 · 仅纸面",
         "leverage": 5,
-        "margin_pct": 0.06,
-        "riskPct": 0.005,
-        "max_pos": 3,
+        "margin_pct": 0.50,
+        "riskPct": 0.02,
+        "equity": 10.0,
+        "max_pos": 1,
         "verified": True,
     },
     "ch02": {
@@ -32,9 +34,10 @@ CHANNELS = {
         "radar": "动态雷达",
         "arch": "15m 价格行为确认 · A/B 双模型 · 全市场两阶段动态雷达 · TP1 后保本并阶梯锁盈 · 12 小时时间止损",
         "leverage": 5,
-        "margin_pct": 0.06,
-        "riskPct": 0.004,
-        "max_pos": 3,
+        "margin_pct": 0.50,
+        "riskPct": 0.02,
+        "equity": 10.0,
+        "max_pos": 1,
         "verified": False,
     },
     "ch03": {
@@ -45,9 +48,10 @@ CHANNELS = {
         "radar": "1H 双轨雷达",
         "arch": "OKX USDT 永续 · 1H A 轨 Donchian(48) 突破 / B 轨宏观回撤 · 效率比过滤 · 3.5ATR 追踪 · 8+8 槽位",
         "leverage": 5,
-        "margin_pct": 0.05,
-        "riskPct": 0.0035,
-        "max_pos": 6,
+        "margin_pct": 0.50,
+        "riskPct": 0.02,
+        "equity": 10.0,
+        "max_pos": 1,
         "verified": False,
     },
     "ch04": {
@@ -56,11 +60,12 @@ CHANNELS = {
         "badge": "神盾20",
         "engine": "AEGIS-20 QUANT",
         "radar": "OI 雷达",
-        "arch": "高持仓量资金流 · OI × 资金费 × 动量 × 统计检验 · 置信度≥56 才开仓 · 3x · 单笔 18% 保证金",
+        "arch": "高持仓量资金流 · OI × 资金费 × 动量 × 统计检验 · 置信度≥56 才开仓 · 3x · 同时 1 单 · 保证金为已实现权益的 50%",
         "leverage": 3,
-        "margin_pct": 0.12,
-        "riskPct": 0.004,
-        "max_pos": 4,
+        "margin_pct": 0.50,
+        "riskPct": 0.02,
+        "equity": 10.0,
+        "max_pos": 1,
         "verified": False,
     },
 }

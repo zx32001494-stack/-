@@ -35,7 +35,8 @@ DEFAULTS = {
     "min_stop": 0.0045,
     "stop_atr1h": 0.0,    # 止损至少 x 个 1H ATR（0 = 只用结构止损）
     "max_stop": 0.04,
-    "need4h": False,      # 4H EMA 也要同向
+    "need4h": False,      # True=4H EMA 必须同向；"soft"=4H 只要不反向；False=不看 4H
+    "chop_mr": False,     # 1H 不成趋势时，在 15m 区间上下沿做扫单收回的均值回归
     # 出场
     "tp1_r": 0.8,
     "tp1_frac": 0.5,
@@ -173,28 +174,95 @@ def build_context(d: dict, p: dict, native: dict | None = None) -> dict:
             "atr1h": atr1, "h4": h4, "ef4": ef4, "es4": es4}
 
 
-def trend_at(ctx: dict, j1: int, j15: int, p: dict) -> int:
-    """j1/j15 是最后一根已收盘高周期 K 的下标。"""
-    if j1 < p["ema_slow"] or j15 < p["ema_slow"]:
-        return 0
+def trend_parts(ctx: dict, j1: int, j15: int, p: dict) -> dict:
+    """拆开趋势条件，方便统计是哪一道把方向挡掉。缺数据时 ready=False。"""
+    out = {
+        "ready": False, "up_ema": False, "dn_ema": False, "slope_up": False, "slope_dn": False,
+        "er_ok": False, "m15_up": False, "m15_dn": False, "h4_ready": False, "h4_up": False, "h4_dn": False,
+    }
+    if j1 < p["ema_slow"] or j15 < p["ema_slow"] or j1 < 3:
+        return out
+    out["ready"] = True
     ef, es, er = ctx["ef1"][j1], ctx["es1"][j1], ctx["er1"][j1]
     c1 = ctx["h1"]["c"][j1]
     slope = ef - ctx["ef1"][j1 - 3]
-    up = ef > es and c1 > es and slope > 0 and er >= p["er_min"]
-    dn = ef < es and c1 < es and slope < 0 and er >= p["er_min"]
-    if p["need15"]:
-        up = up and ctx["ef15"][j15] > ctx["es15"][j15]
-        dn = dn and ctx["ef15"][j15] < ctx["es15"][j15]
-    if p.get("need4h"):
-        j4 = ctx["_j4"]
-        if j4 < 20:
-            return 0
-        up = up and ctx["ef4"][j4] > ctx["es4"][j4]
-        dn = dn and ctx["ef4"][j4] < ctx["es4"][j4]
+    out["up_ema"] = ef > es and c1 > es
+    out["dn_ema"] = ef < es and c1 < es
+    out["slope_up"] = slope > 0
+    out["slope_dn"] = slope < 0
+    out["er_ok"] = er >= p["er_min"]
+    out["m15_up"] = ctx["ef15"][j15] > ctx["es15"][j15]
+    out["m15_dn"] = ctx["ef15"][j15] < ctx["es15"][j15]
+    j4 = ctx.get("_j4", -1)
+    out["h4_ready"] = j4 >= 20
+    if out["h4_ready"]:
+        out["h4_up"] = ctx["ef4"][j4] > ctx["es4"][j4]
+        out["h4_dn"] = ctx["ef4"][j4] < ctx["es4"][j4]
+    return out
+
+
+def trend_block(parts: dict, p: dict) -> str:
+    """第一道没过的条件。空字符串表示多或空方向成立。"""
+    if not parts["ready"]:
+        return "warmup"
+    up = parts["up_ema"] and parts["slope_up"] and parts["er_ok"]
+    dn = parts["dn_ema"] and parts["slope_dn"] and parts["er_ok"]
+    if p.get("need15"):
+        up = up and parts["m15_up"]
+        dn = dn and parts["m15_dn"]
+    mode = p.get("need4h")
+    if mode and not parts["h4_ready"]:
+        return "need4h"
+    if mode == "soft":
+        if up and parts["h4_dn"]:
+            up = False
+        if dn and parts["h4_up"]:
+            dn = False
+    elif mode:
+        up = up and parts["h4_up"]
+        dn = dn and parts["h4_dn"]
+    if up or dn:
+        return ""
+    if not (parts["up_ema"] or parts["dn_ema"]):
+        return "ema"
+    if (parts["up_ema"] and not parts["slope_up"]) or (parts["dn_ema"] and not parts["slope_dn"]):
+        return "slope"
+    if not parts["er_ok"]:
+        return "er_min"
+    if p.get("need15") and ((parts["up_ema"] and not parts["m15_up"]) or (parts["dn_ema"] and not parts["m15_dn"])):
+        return "need15"
+    if mode:
+        return "need4h"
+    return "flat"
+
+
+def parts_ready(ctx: dict, j1: int, j15: int, p: dict) -> bool:
+    return j1 >= p["ema_slow"] and j15 >= p["ema_slow"] and j1 >= 3
+
+
+def trend_at(ctx: dict, j1: int, j15: int, p: dict) -> int:
+    """j1/j15 是最后一根已收盘高周期 K 的下标。"""
+    parts = trend_parts(ctx, j1, j15, p)
+    if trend_block(parts, p):
+        return 0
+    up = parts["up_ema"] and parts["slope_up"] and parts["er_ok"]
+    dn = parts["dn_ema"] and parts["slope_dn"] and parts["er_ok"]
+    if p.get("need15"):
+        up = up and parts["m15_up"]
+        dn = dn and parts["m15_dn"]
+    mode = p.get("need4h")
+    if mode == "soft":
+        if up and parts["h4_dn"]:
+            up = False
+        if dn and parts["h4_up"]:
+            dn = False
+    elif mode:
+        up = up and parts["h4_up"]
+        dn = dn and parts["h4_dn"]
     return 1 if up else -1 if dn else 0
 
 
-def gen_signals(inst: str, d: dict, p: dict, t_start: int, t_end: int, ctx: dict | None = None) -> list[dict]:
+def gen_signals(inst: str, d: dict, p: dict, t_start: int, t_end: int, ctx: dict | None = None, audit: dict | None = None) -> list[dict]:
     ctx = ctx or build_context(d, p)
     h1t, m15t = ctx["h1"]["t"], ctx["m15"]["t"]
     m15 = ctx["m15"]
@@ -221,23 +289,39 @@ def gen_signals(inst: str, d: dict, p: dict, t_start: int, t_end: int, ctx: dict
             continue
         if ts >= t_end:
             break
+        in_win = t_start <= ts < t_end
         tr = trend_at(ctx, j1, j15, p)
-        if tr == 0:
+        parts = trend_parts(ctx, j1, j15, p) if audit is not None and in_win else None
+        chop = bool(p.get("chop_mr")) and tr == 0 and parts_ready(ctx, j1, j15, p)
+        if tr == 0 and not chop:
+            if audit is not None and in_win:
+                audit[trend_block(parts, p)] = audit.get(trend_block(parts, p), 0) + 1
             armed = None
             continue
         lo_lvl = min(m15["l"][j15 - L + 1 : j15 + 1])
         hi_lvl = max(m15["h"][j15 - L + 1 : j15 + 1])
         a15 = ctx["atr15"][j15]
-        if armed and (armed[0] == "long") != (tr == 1):
+        if chop:
+            if armed and len(armed) > 5 and armed[5] != "chop":
+                armed = None
+        elif armed and ((armed[0] == "long") != (tr == 1) or (len(armed) > 5 and armed[5] != "trend")):
             armed = None
         if armed is None:
             if tr == 1 and l[i] < lo_lvl:
-                armed = ["long", lo_lvl, l[i], i, v[i]]
+                armed = ["long", lo_lvl, l[i], i, v[i], "trend"]
             elif tr == -1 and h[i] > hi_lvl:
-                armed = ["short", hi_lvl, h[i], i, v[i]]
+                armed = ["short", hi_lvl, h[i], i, v[i], "trend"]
+            elif chop and l[i] < lo_lvl:
+                armed = ["long", lo_lvl, l[i], i, v[i], "chop"]
+            elif chop and h[i] > hi_lvl:
+                armed = ["short", hi_lvl, h[i], i, v[i], "chop"]
             if armed is None:
+                if audit is not None and in_win:
+                    key = "chop_no_sweep" if chop else "no_sweep"
+                    audit[key] = audit.get(key, 0) + 1
                 continue
-        side, lvl, ext, i0, sv = armed
+        side, lvl, ext, i0, sv = armed[:5]
+        mode = armed[5] if len(armed) > 5 else "trend"
         if side == "long":
             ext = min(ext, l[i])
         else:
@@ -246,9 +330,13 @@ def gen_signals(inst: str, d: dict, p: dict, t_start: int, t_end: int, ctx: dict
         armed[4] = max(sv, v[i])
         depth = abs(lvl - ext)
         if a15 and depth > p["max_depth_atr"] * a15:
+            if audit is not None and in_win:
+                audit["depth"] = audit.get("depth", 0) + 1
             armed = None
             continue
         if i - i0 > p["arm_min"]:
+            if audit is not None and in_win:
+                audit["arm_timeout"] = audit.get("arm_timeout", 0) + 1
             armed = None
             continue
         reclaim = (c[i] > lvl and c[i] > o[i]) if side == "long" else (c[i] < lvl and c[i] < o[i])
@@ -266,7 +354,13 @@ def gen_signals(inst: str, d: dict, p: dict, t_start: int, t_end: int, ctx: dict
             sl = entry * (1 - floor) if side == "long" else entry * (1 + floor)
             dist = floor
         if dist > p["max_stop"]:
+            if audit is not None and in_win:
+                audit["max_stop"] = audit.get("max_stop", 0) + 1
             continue
+        if audit is not None and in_win:
+            audit["signal"] = audit.get("signal", 0) + 1
+            if mode == "chop":
+                audit["signal_chop"] = audit.get("signal_chop", 0) + 1
         # 学习用的特征
         er = ctx["er1"][j1]
         feats = {
@@ -276,6 +370,7 @@ def gen_signals(inst: str, d: dict, p: dict, t_start: int, t_end: int, ctx: dict
             "fast": i - i0 <= 2,
             "us_hours": 13 <= (ts // H1) % 24 <= 20,
             "wide_stop": dist >= 0.008,
+            "chop": mode == "chop",
         }
         sigs.append({
             "inst": inst, "i": i, "ts": ts + M1, "side": side, "entry": entry, "sl": sl,
@@ -292,7 +387,7 @@ def exit_state(side: str, entry: float, sl0: float, opened_ts: int, p: dict) -> 
     R = abs(entry - sl0)
     return {"side": side, "sgn": sgn, "entry": entry, "sl0": sl0, "sl": sl0, "R": R,
             "tp1": entry + sgn * p["tp1_r"] * R, "kind": "hard", "left": 1.0, "peak": entry,
-            "tp1Done": False, "tp1Ts": None, "openedTs": opened_ts}
+            "tp1Done": False, "tp1Ts": None, "openedTs": opened_ts, "beArmed": False, "labelTp": False}
 
 
 STOP_REASON = {"hard": "触及止损", "be": "回本/平保离场", "trail": "追踪止盈收官"}
@@ -311,7 +406,29 @@ def exit_step(st: dict, h: float, l: float, c: float, ts: int, trail_atr: float,
         st["left"] = 0.0
         return [(end, q, st["sl"], STOP_REASON[st["kind"]])]
     out = []
-    if not st["tp1Done"] and (fav - st["tp1"]) * sgn >= 0:
+    R = st["R"]
+    fav_move = (fav - entry) * sgn
+    if p.get("early_be"):
+        # 浮盈到 0.6–1.0R，并且至少盖住两倍往返费用，才把止损挪到开仓价加费用。新止损下一根才生效。
+        round_trip = 2 * COST_RATE * entry
+        arm = max(float(p.get("be_arm_r") or 0.8) * R, 2 * round_trip)
+        if not st.get("beArmed") and fav_move + 1e-12 >= arm:
+            be_px = entry * (1 + sgn * 2 * COST_RATE)
+            if (be_px - st["sl"]) * sgn > 0:
+                st["sl"] = be_px
+                st["kind"] = "be"
+            st["beArmed"] = True
+        if fav_move + 1e-12 >= p["tp1_r"] * R:
+            st["labelTp"] = True
+            if st["tp1Ts"] is None:
+                st["tp1Ts"] = ts
+        if not st["tp1Done"] and fav_move + 1e-12 >= 1.5 * R:
+            q = min(float(p.get("tp1_frac") or 0.5), st["left"])
+            out.append((end, q, entry + sgn * 1.5 * R, "提前锁定波段"))
+            st["left"] -= q
+            st["tp1Done"] = True
+            st["tp1Ts"] = ts
+    elif not st["tp1Done"] and (fav - st["tp1"]) * sgn >= 0:
         q = min(p["tp1_frac"], st["left"])
         out.append((end, q, st["tp1"], "提前锁定波段"))
         st["left"] -= q
@@ -324,7 +441,7 @@ def exit_step(st: dict, h: float, l: float, c: float, ts: int, trail_atr: float,
     if (fav - st["peak"]) * sgn > 0:
         st["peak"] = fav
     held = ts - st["openedTs"]
-    if st["tp1Done"]:
+    if st["tp1Done"] or (p.get("early_be") and st.get("beArmed")):
         if trail_atr:
             mult = p["trail_atr1h"] if p.get("trail_atr1h") else p["trail_atr15"]
             tr = st["peak"] - sgn * mult * trail_atr
@@ -387,7 +504,7 @@ def simulate_path(sig: dict, d: dict, ctx_trend, p: dict, funding: list[tuple[in
         "unit_net": unit_net,
         "unit_fund": fund,
         "unit_cost": cost,
-        "tp1": st["tp1Done"],
+        "tp1": st.get("labelTp") or st["tp1Done"],
         "tp1_ts": st["tp1Ts"],
         "mae": mae,
         "r_net": unit_net / R,
@@ -492,7 +609,7 @@ class Learner:
 
 # ---------- 组合层 ----------
 
-def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int, price_at=None, prior: list[dict] | None = None) -> dict:
+def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int, price_at=None, prior: list[dict] | None = None, specs: dict | None = None) -> dict:
     """按时间撮合：一个标的同时一笔，最多 max_pos 笔；风险本金 = 本金 + 已实现盈亏（只用已实现利润放大）。"""
     paths = sorted(paths, key=lambda x: x["ts"])
     learner = Learner(p)
@@ -505,6 +622,9 @@ def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int,
     taken = []
     last_exit: dict[str, int] = {}
     skipped_learn = 0
+    skips: dict[str, int] = {}
+    streak = 0
+    cool_until = 0
     for tr in paths:
         now = tr["ts"]
         est = learner.estimate(tr["feats"], now)
@@ -513,34 +633,74 @@ def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int,
         for e in [e for e in events if e[0] <= now and not e[2]]:
             realized += e[1]
             e[2] = True
-        open_ = [x for x in open_ if x["exit_ts"] > now]
+        cool_min = int(p.get("loss_cool_min") or 0)
+        if cool_min > 0:
+            closed = [x for x in open_ if x["exit_ts"] <= now]
+            open_ = [x for x in open_ if x["exit_ts"] > now]
+            for x in sorted(closed, key=lambda z: z["exit_ts"]):
+                if x["net"] <= 0:
+                    streak += 1
+                    if streak >= int(p.get("loss_cool_n") or 2):
+                        cool_until = x["exit_ts"] + cool_min * M1
+                        streak = 0
+                else:
+                    streak = 0
+            if now < cool_until:
+                skips["连亏冷静"] = skips.get("连亏冷静", 0) + 1
+                continue
+        else:
+            open_ = [x for x in open_ if x["exit_ts"] > now]
         if tr["inst"] in {x["inst"] for x in open_}:
             continue
         if now - last_exit.get(tr["inst"], 0) < p["cooldown_min"] * M1:
             continue
-        if len(open_) >= p["max_pos"]:
+        pos_cap = int(p["max_pos"])
+        if len(open_) >= pos_cap:
+            if specs is not None:
+                skips["仓位已满"] = skips.get("仓位已满", 0) + 1
             continue
         if p["learn_gate"] > 0 and est is not None and est < p["learn_gate"]:
             skipped_learn += 1
             continue
-        risk_base = max(base * 0.5, base + realized)
-        risk_cash = risk_base * p["risk_pct"]
-        qty = risk_cash / tr["R"]
-        notional = qty * tr["entry"]
-        cap = risk_base * p["margin_cap"] * p["lev_cap"]
-        if notional > cap:
-            qty *= cap / notional
-            notional = cap
-        # 全仓总名义不超过 lev_cap × 风险本金
-        tot = sum(x["notional"] for x in open_)
-        room = risk_base * p["lev_cap"] - tot
-        if room <= 0:
-            continue
-        if notional > room:
-            qty *= room / notional
-            notional = room
+        booked = base + realized
+        risk_base = booked if specs is not None else max(base * 0.5, booked)
+        if specs is not None:
+            from .sizing import MARGIN_FRAC, size_coin
+
+            if booked <= 0:
+                continue
+            qty, _margin, _used_lev, _why = size_coin(
+                tr["entry"], tr["sl"], booked, int(p["lev_cap"]), specs.get(tr["inst"]),
+                float(p.get("risk_cap") or 0.02), p.get("max_min_notional"),
+                float(p.get("margin_frac") or MARGIN_FRAC),
+            )
+            if qty <= 0:
+                key = (_why or "size").split(" ")[0]
+                skips[key] = skips.get(key, 0) + 1
+                continue
+            notional = qty * tr["entry"]
+            # 每单保证金不超过已实现权益的一半，两单加起来不超过已实现权益。
+            used_margin = sum(x["notional"] / max(x.get("lev") or 1, 1) for x in open_)
+            if used_margin + _margin > booked * 1.001:
+                skips["保证金占满"] = skips.get("保证金占满", 0) + 1
+                continue
+        else:
+            risk_cash = risk_base * p["risk_pct"]
+            qty = risk_cash / tr["R"]
+            notional = qty * tr["entry"]
+            cap = risk_base * p["margin_cap"] * p["lev_cap"]
+            if notional > cap:
+                qty *= cap / notional
+                notional = cap
+            tot = sum(x["notional"] for x in open_)
+            room = risk_base * p["lev_cap"] - tot
+            if room <= 0:
+                continue
+            if notional > room:
+                qty *= room / notional
+                notional = room
         net = qty * tr["unit_net"]
-        rec = dict(tr, qty=qty, notional=notional, net=net, est=est)
+        rec = dict(tr, qty=qty, notional=notional, net=net, est=est, lev=_used_lev if specs is not None else int(p["lev_cap"]))
         # 拆成已实现事件（入场费在入场时扣）
         sgn = 1 if tr["side"] == "long" else -1
         events.append([now, -qty * COST_RATE * tr["entry"], False])
@@ -554,7 +714,14 @@ def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int,
         last_exit[tr["inst"]] = tr["exit_ts"]
     # 资金曲线：已实现 + 持仓盯市（按小时）
     curve = mtm_curve(taken, base, t_start, t_end, price_at)
-    return summarize(taken, curve, base, skipped_learn, learner)
+    if learner:
+        learner._resolve(t_end + 1)
+    out = summarize(taken, curve, base, skipped_learn, learner)
+    if learner:
+        out["learnBase"] = [learner.base[0], learner.base[1]]
+    if skips:
+        out["skips"] = skips
+    return out
 
 
 def mtm_curve(taken, base, t_start, t_end, price_at) -> list[tuple[int, float]]:
@@ -666,7 +833,7 @@ class Market:
         return {"IS": (a0, a), "Val": (a, b), "OOS": (b, self.t1 + 1)}
 
 
-def run(mkt: Market, p: dict, start: int, end: int, base: float = 100_000.0, warm: int | None = None, symbols: list[str] | None = None) -> dict:
+def run(mkt: Market, p: dict, start: int, end: int, base: float = 100_000.0, warm: int | None = None, symbols: list[str] | None = None, specs: dict | None = None) -> dict:
     q = dict(DEFAULTS)
     q.update(p)
     paths = []
@@ -687,7 +854,7 @@ def run(mkt: Market, p: dict, start: int, end: int, base: float = 100_000.0, war
         a1f = make_atr15_fn(ctx, "atr1h", "h1", H1)
         for s in sigs:
             paths.append(simulate_path(s, d, tf, q, mkt.fund.get(inst, []), af, a1f))
-    return portfolio(paths, q, base, start, end, mkt.price_at, prior)
+    return portfolio(paths, q, base, start, end, mkt.price_at, prior, specs)
 
 
 # ---------- 实盘纸面接口 ----------
@@ -737,28 +904,39 @@ def live_estimate(feats: dict) -> float | None:
     return b + sum(w.get(k, 0.0) for k, on in feats.items() if on)
 
 
-def live_signal(inst: str, bars1m: list[dict], bars15: list[dict], bars1h: list[dict], bars4h: list[dict], now: int, max_age_ms: int = 4 * M1) -> dict | None:
-    """用最近的已收盘 1m + 原生高周期 K 找刚刚发生的扫单收回。只返回 max_age 内的信号。"""
+def pick_fresh(sigs: list[dict], now: int, since_ms: int | None, max_age_ms: int) -> dict | None:
+    """since_ms 给定时，收下该时刻之后、当前之前的信号。否则只收 max_age 以内的最后一根。"""
+    if since_ms is not None:
+        fresh = [s for s in sigs if since_ms < s["ts"] <= now]
+    else:
+        fresh = [s for s in sigs if 0 <= now - s["ts"] <= max_age_ms]
+    return fresh[-1] if fresh else None
+
+
+def live_signal(inst: str, bars1m: list[dict], bars15: list[dict], bars1h: list[dict], bars4h: list[dict], now: int, max_age_ms: int = 4 * M1, since_ms: int | None = None) -> tuple[dict | None, str]:
+    """用最近的已收盘 1m + 原生高周期 K 找扫单收回。
+
+    纸面步进往往 10 分钟以上才跑一次，只看 4 分钟会把中间的信号全丢掉。
+    传入 since_ms（上次已经看过的收盘时刻）就补上这段缺口。
+    """
     p = params()
     if len(bars1m) < 60 or len(bars1h) < p["ema_slow"] + 5 or len(bars15) < p["ema_slow"] + 5:
-        return None
+        return None, "data_short"
     d = _cols(bars1m)
     ctx = build_context(d, p, {"1H": bars1h, "15m": bars15, "4H": bars4h})
     sigs = gen_signals(inst, d, p, d["t"][0] + 30 * M1, d["t"][-1] + M1, ctx)
-    if not sigs:
-        return None
-    s = sigs[-1]
-    if now - s["ts"] > max_age_ms:
-        return None
+    s = pick_fresh(sigs, now, since_ms, max_age_ms)
+    if not s:
+        return None, ("stale" if sigs else "no_setup")
     gate = p.get("learn_gate") or 0.0
     if gate > 0:
         est = live_estimate(s.get("feats") or {})
         if est is not None and est < gate:
-            return None
+            return None, "learn_gate"
     j1 = len(ctx["h1"]["t"]) - 1
     s["atr1h"] = ctx["atr1h"][j1]
     s["trend"] = trend_now(ctx, p)
-    return s
+    return s, ""
 
 
 def trend_now(ctx: dict, p: dict) -> int:

@@ -53,6 +53,10 @@ class Engine:
         if not self.state.get("bootAt"):
             self.state["bootAt"] = now_ms()
         apply_channel_status(self.state)
+        from .store import ensure_account_base, save_state as _save
+
+        if ensure_account_base(self.state):
+            _save(self.state)
         try:
             self._publish_locked()
         except Exception:
@@ -128,6 +132,11 @@ class Engine:
                     )
 
     def _full_scan(self, tickers: dict) -> None:
+        try:
+            self.specs = self.okx.instruments() or self.specs
+        except Exception:  # noqa: BLE001
+            self.specs = self.specs or {}
+        self.state["_specs"] = self.specs
         now = now_ms()
         try:
             oi_map = self.okx.open_interest()
@@ -225,10 +234,17 @@ class Engine:
             for ch in self.state["channels"].values():
                 ch["scan"]["filtered"] = 0
                 ch["scan"]["passed"] = 0
+                ch["scan"]["rejects"] = {}
                 ch["lastSyncAt"] = now
             btc_pack = packs.get("BTC-USDT-SWAP") or {}
             profile, profile_score, bias = _profile(btc_pack.get("1H") or [])
-            for inst, mp in m1_packs.items():
+            def _min_notional(inst: str) -> float:
+                sp = self.specs.get(inst) or {}
+                px = (tickers.get(inst) or {}).get("last") or 0
+                return float(sp.get("minSz") or 1) * float(sp.get("ctVal") or 0) * float(px or 0)
+
+            for inst in sorted(m1_packs, key=_min_notional):
+                mp = m1_packs[inst]
                 try:
                     try_liquidity_v3(self.state, inst, mp["1m"], mp["15m"], mp["1H"], mp["4H"], now)
                 except Exception as e:  # noqa: BLE001
@@ -281,6 +297,7 @@ class Engine:
                 self.state["view"]["ws"] = self.ws.snapshot()
             self.state["view"]["doctor"] = self._doctor(tickers)
             self.state.pop("marks", None)
+            self.state.pop("_specs", None)
             save_state(self.state)
             self._publish_locked()
 

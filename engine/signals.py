@@ -119,7 +119,6 @@ def liquidity_signal(bars: list[dict]) -> dict | None:
             return None
         tp1 = entry + 1.6 * risk
         tp2 = entry + 2.8 * risk
-        layer2 = entry - 0.40 * risk
     else:
         sl = max(sweep, ph) + 0.15 * a
         entry = last["c"]
@@ -128,7 +127,6 @@ def liquidity_signal(bars: list[dict]) -> dict | None:
             return None
         tp1 = entry - 1.6 * risk
         tp2 = entry - 2.8 * risk
-        layer2 = entry + 0.40 * risk
     if not tp_covers_cost(side, entry, tp1, 1):
         return None
     wick = (min(last["o"], last["c"]) - last["l"]) if side == "long" else (last["h"] - max(last["o"], last["c"]))
@@ -141,19 +139,18 @@ def liquidity_signal(bars: list[dict]) -> dict | None:
         "sl": sl,
         "tp1": tp1,
         "tp2": tp2,
-        "layer2": layer2,
         "score": score,
         "grade": "A" if score >= 80 else "B",
         "model": "SWEEP",
         "setup": "流动性扫单",
-        "note": f"扫{'低' if side=='long' else '高'}点 {sweep:.6g} 后收回 · {zh}头双层 40/60",
+        "note": f"扫{'低' if side=='long' else '高'}点 {sweep:.6g} 后收回 · {zh}头",
         "order": "market",
         "components": {"ch01.sweep": 1, "ch01.reclaim": 1},
         "checks": [
             {"name": "扫流动性", "ok": True, "detail": f"{sweep:.6g}"},
             {"name": "收回区间", "ok": True, "detail": "收盘回到前高/前低之内"},
             {"name": "成本覆盖", "ok": True, "detail": "TP1 净利为正"},
-            {"name": "禁止摊平", "ok": True, "detail": "第二层仅限计划价，亏损超 0.5R 取消"},
+            {"name": "不加仓", "ok": True, "detail": "禁止逆势补仓"},
         ],
     }
 

@@ -16,16 +16,25 @@ SNAPSHOT_PATH = DATA / "snapshot.json"
 SECRETS_PATH = DATA / "local_secrets.json"
 
 
-def fresh_channel() -> dict:
+def channel_equity_base(cfg: dict | None) -> float:
+    cfg = cfg or {}
+    try:
+        return float(cfg.get("equity") or BASE_EQUITY)
+    except (TypeError, ValueError):
+        return BASE_EQUITY
+
+
+def fresh_channel(cash: float | None = None) -> dict:
+    cash = BASE_EQUITY if cash is None else float(cash)
     return {
-        "cash": BASE_EQUITY,
+        "cash": cash,
         "positions": [],
         "plans": [],
         "closed": [],
         "events": [],
         "log": [],
         "curve": [],
-        "peak": BASE_EQUITY,
+        "peak": cash,
         "maxDd": 0.0,
         "lastEventAt": 0,
         "cooldown": {},
@@ -53,14 +62,15 @@ def fresh_state() -> dict:
         "channels": {k: fresh_channel() for k in CHANNEL_IDS},
         "learning": {"components": {}, "watch": []},
         "config": {
-            "ch01": {"marginPct": 0.06, "leverage": 5, "riskPct": 0.005, "verified": True, "autopilot": True},
-            "ch02": {"marginPct": 0.06, "leverage": 5, "riskPct": 0.004, "verified": False, "autopilot": False},
-            "ch03": {"marginPct": 0.05, "leverage": 5, "riskPct": 0.0035, "verified": False, "autopilot": False},
-            "ch04": {"marginPct": 0.12, "leverage": 3, "riskPct": 0.004, "verified": False, "autopilot": False},
+            "ch01": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": True, "autopilot": True},
+            "ch02": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False},
+            "ch03": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False},
+            "ch04": {"marginPct": 0.50, "leverage": 3, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False},
         },
         "logs": [],
         "cycle": 0,
         "bootAt": 0,
+        "accountBase": BASE_EQUITY,
         "view": {"tickers": {}, "rows": [], "doctor": {}, "ws": {"connected": False, "msgs": 0, "error": ""}},
     }
 
@@ -91,9 +101,38 @@ def load_state(path: Path | None = None) -> dict:
     base["logs"] = data.get("logs") or []
     base["cycle"] = int(data.get("cycle") or 0)
     base["bootAt"] = int(data.get("bootAt") or 0)
+    if "accountBase" in data:
+        base["accountBase"] = data["accountBase"]
+    else:
+        base.pop("accountBase", None)
+    if isinstance(data.get("seenBars"), dict):
+        base["seenBars"] = data["seenBars"]
+    if isinstance(data.get("liq3Seen"), dict):
+        base["liq3Seen"] = {str(k): int(v) for k, v in data["liq3Seen"].items()}
     if isinstance(data.get("view"), dict):
         base["view"].update(data["view"])
     return base
+
+
+def ensure_account_base(state: dict) -> bool:
+    """账本还是旧的 10 万 U 起点时，清成每个通道自己的本金。学习权重保留。"""
+    if state.get("accountBase") == BASE_EQUITY:
+        return False
+    learning = state.get("learning") or {"components": {}, "watch": []}
+    for cid in CHANNEL_IDS:
+        cash = channel_equity_base((state.get("config") or {}).get(cid))
+        state["channels"][cid] = fresh_channel(cash)
+    state["learning"] = learning
+    state["logs"] = []
+    state["cycle"] = 0
+    state["accountBase"] = BASE_EQUITY
+    state.pop("seenBars", None)
+    state.pop("liq3Seen", None)
+    state["view"] = {"tickers": {}, "rows": [], "doctor": {}, "ws": {"connected": False, "msgs": 0, "error": ""}}
+    hist = DATA / "history" / "equity.jsonl"
+    if hist.exists():
+        hist.write_text("", encoding="utf-8")
+    return True
 
 
 def save_state(state: dict, path: Path | None = None) -> None:
@@ -110,8 +149,8 @@ def save_state(state: dict, path: Path | None = None) -> None:
             os.remove(tmp)
 
 
-def apply_channel_status(state: dict) -> None:
-    path = DATA / "channel_status.json"
+def apply_channel_status(state: dict, path: Path | None = None) -> None:
+    path = path or (DATA / "channel_status.json")
     if not path.exists():
         return
     try:
@@ -124,7 +163,25 @@ def apply_channel_status(state: dict) -> None:
             continue
         ok = bool(row.get("verified"))
         cfg["verified"] = ok
-        cfg["autopilot"] = ok
+        if "autopilot" in row:
+            cfg["autopilot"] = bool(row.get("autopilot"))
+        else:
+            cfg["autopilot"] = ok
+        if "riskPct" in row:
+            cfg["riskPct"] = float(row["riskPct"])
+        if "equity" in row:
+            cfg["equity"] = float(row["equity"])
+        if "leverage" in row:
+            cfg["leverage"] = int(row["leverage"])
+        if "maxMinNotional" in row:
+            cfg["maxMinNotional"] = float(row["maxMinNotional"])
+        if "maxPos" in row:
+            cfg["maxPos"] = int(row["maxPos"])
+        if "lossCoolMin" in row:
+            cfg["lossCoolMin"] = int(row["lossCoolMin"])
+            ch = state["channels"].get(cid)
+            if ch is not None:
+                ch["lossCoolMin"] = int(row["lossCoolMin"])
 
 
 def load_secrets() -> dict:

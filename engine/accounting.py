@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from .config import COST_RATE
 
-def side_cost(notional: float) -> float:
-    return abs(notional) * COST_RATE
+def side_cost(notional: float, rate: float | None = None) -> float:
+    return abs(notional) * (COST_RATE if rate is None else rate)
 
 
 def gross_pnl(side: str, entry: float, exit_px: float, qty: float) -> float:
@@ -110,11 +110,12 @@ def make_position(
     radar: bool = False,
     components: dict | None = None,
     margin: float | None = None,
+    entry_rate: float | None = None,
 ) -> dict:
     notional = entry * qty
     if margin is None:
         margin = notional / leverage if leverage else notional
-    fee = side_cost(notional)
+    fee = side_cost(notional, entry_rate)
     return {
         "id": pid,
         "channel": channel,
