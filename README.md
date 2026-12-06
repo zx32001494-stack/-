@@ -61,7 +61,7 @@ python3 run.py
    `https://raw.githubusercontent.com/zx32001494-stack/-/data/data/snapshot.json`。  
    私有仓库的 Pages 需要 GitHub Pro，公开仓库可以直接看。
 
-K 线要本地引擎代理 OKX。只开 Pages 时，K 线交易台没有本地接口，图是空的，总览和两张独立看板仍读快照。
+本机 `python3 run.py` 时，K 线仍走本地 `api/klines`。只开 Pages、探测不到本地接口时，浏览器直接请求 OKX 公共 K 线和行情（不下单、不带密钥）。OKX 连不上会显示失败原因，不会用假 K 线填图。买卖点和止损止盈仍来自快照。
 
 ## 实盘（默认关闭）
 
@@ -101,5 +101,5 @@ API Key、Secret、Passphrase 只写在本机 `data/local_secrets.json`（已在
 - 本地盯市用最新价，两次轮询之间的影线可能漏掉。回测用整根 K 线的高低点。
 - 24 小时预测是收盘价线性外推，不是承诺。
 - 高持仓扫描用 OKX 全市场持仓接口排序；1 小时回测列只对已经拉过 K 线的合约计算，样本少于 5 笔就不给夏普。
-- K 线交易台通过本地服务代理 OKX。纯 GitHub Pages 没有这个代理，K 线会空，总览快照仍然能看。
+- 本机 `run.py` 的 K 线走 `api/klines`。纯 GitHub Pages 没有这个代理时，浏览器直连 OKX 公共 K 线和行情（不下单、不带密钥）。连不上就显示原因，不填假 K 线。买卖点和止损止盈仍来自快照。
 - 研究页的四道检验（样本外、蒙特卡洛打乱路径、止损倍数扰动、样本数和 t 统计）只在你按下按钮时跑，不自动改交易权重。

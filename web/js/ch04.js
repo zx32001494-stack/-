@@ -68,7 +68,11 @@ function paintHub() {
     <div class="foot">流转路径：高持仓扫描 → 信号提取 → 量化学习 → 多因子研判 → 回测确认 → 策略自动执行 · 自动轮询 5m · 浮盈 20s</div>
     <div class="logbox" style="height:120px;background:transparent">${(ch()?.events || []).slice(0, 12).map((e) => `<div><span class="chip">${esc(e.tag || "信号")}</span> ${esc(e.text)}</div>`).join("")}</div>`;
   const host = $("star");
-  const cx = 410, cy = 320, R = 250;
+  const w = host.clientWidth || 820;
+  const h = host.clientHeight || 640;
+  const cx = w / 2;
+  const cy = h / 2;
+  const R = Math.min(250, Math.max(56, Math.min(w / 2 - 82, (h / 2 - 78) / 0.82)));
   host.innerHTML = `<div class="card" style="position:absolute;left:${cx - 70}px;top:${cy - 36}px;width:140px;text-align:center;padding:10px">神盾雷达<br><span class="sub">${online} 模块</span></div>` +
     mods.map((m, i) => {
       const a = -Math.PI / 2 + (i / mods.length) * Math.PI * 2;
