@@ -17,6 +17,7 @@ from .config import (
     CH03_TIME_STOP_MS,
     CH03_T1_R,
     CH03_TRAIL_ATR,
+    ROUND_TRIP,
     CH04_BE_LOCK,
     CH04_BE_MOVE,
     CH04_TP1_FRAC,
@@ -104,6 +105,22 @@ def ch04_on_bar(pos: dict, bar: dict, now: int) -> list[dict]:
     return events
 
 
+def _stagnant_exit(pos: dict, bar: dict, now: int) -> list[dict] | None:
+    """持仓满 10 小时、顺向波动从未覆盖 3 倍往返成本，按收盘价离场。
+
+    纸面盯市用最新价，这里同样用本根收盘，不因为影线提前判定横盘。
+    """
+    if now - int(pos.get("openedAt") or 0) < 10 * 3600 * 1000:
+        return None
+    side = pos["side"]
+    fav_move = price_move(side, pos["entry"], _fav(side, bar))
+    peak = max(float(pos.get("peakMove") or 0.0), fav_move)
+    if peak >= 3 * ROUND_TRIP:
+        return None
+    ev = close_all(pos, bar["c"], "横盘未覆盖成本", "TIME_STOP", now)
+    return [ev] if ev else []
+
+
 def _stop_or_time(pos: dict, bar: dict, now: int, time_ms: int, time_reason: str, reasons: dict) -> list[dict] | None:
     side = pos["side"]
     if hit_sl(side, _adv(side, bar), pos["sl"]):
@@ -159,6 +176,9 @@ def ch03_on_bar(pos: dict, bar: dict, now: int, atr: float) -> list[dict]:
     )
     if stopped is not None:
         return stopped
+    stagnant = _stagnant_exit(pos, bar, now)
+    if stagnant is not None:
+        return stagnant
     events = _partial_and_runner(pos, bar, now, atr, CH03_TRAIL_ATR, "阶梯锁盈止盈")
     if pos.get("qty", 0) <= 0:
         return events

@@ -10,7 +10,7 @@ from .accounting import mark_upl
 from .backtest import summarize
 from .broker import channel_equity, sample_equity
 from .config import BASE_EQUITY, CHANNELS
-from .decide import build_feature_rows, decide_aegis, decide_dual, decide_liquidity, decide_ta
+from .decide import build_feature_rows, decide_aegis, decide_dual, decide_impulse, decide_liquidity, decide_ta
 from .metrics import max_drawdown, profit_factor, split_nets
 from .sim import _size, maintain_symbol
 from .store import fresh_state
@@ -139,7 +139,10 @@ def run_window(feats: dict, data: dict, start: int, end: int, params: dict | Non
                 _try(state, "ch01", inst, decide_liquidity(f, **p1), ts)
             if (not only or "ch02" in only) and "ch02" not in blocked:
                 p2 = params.get("ch02") or {}
-                _try(state, "ch02", inst, decide_ta(f, **p2), ts)
+                sig = decide_ta(f, **p2)
+                if not sig:
+                    sig, _why = decide_impulse(f)
+                _try(state, "ch02", inst, sig, ts)
             if f.get("hour_close"):
                 if (not only or "ch03" in only) and "ch03" not in blocked:
                     p3 = params.get("ch03") or {}

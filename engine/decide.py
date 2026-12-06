@@ -14,9 +14,12 @@ from .filters import (
     CH03_TP1_R,
     CH03_TP2_R,
     ER_MIN,
+    MAX_STOP_PCT,
+    MIN_STOP_PCT,
     RVOL_MIN,
     geometry_ok,
     regime_ok,
+    stop_pct,
 )
 from .indicators import (
     atr,
@@ -297,6 +300,62 @@ def squeeze_break(f: dict, tp1_r: float = CH03_TP1_R, tp2_r: float = CH03_TP2_R,
     }
 
 
+def fresh_stop(side: str, entry: float, structural: float, level: float | None, atr: float) -> float | None:
+    """结构止损能放进 0.5%–2.5% 就用它。太宽时，只有破位价还在这个距离里才收紧，否则视为已经走远。"""
+    if entry <= 0:
+        return None
+
+    def fits(sl: float) -> bool:
+        if side == "long" and not sl < entry:
+            return False
+        if side == "short" and not sl > entry:
+            return False
+        dist = stop_pct(entry, sl)
+        return MIN_STOP_PCT - 1e-9 <= dist <= MAX_STOP_PCT + 1e-9
+
+    if fits(structural):
+        return structural
+    if level is None:
+        return None
+    buf = max(entry * 0.0015, 0.12 * (atr or 0.0))
+    if side == "short":
+        if level <= entry:
+            return None
+        sl = level + buf
+    else:
+        if level >= entry:
+            return None
+        sl = level - buf
+    if fits(sl):
+        return sl
+    # 抬到最小止损时多留一点，避免浮点刚好掉到 0.5% 下面。
+    pad = entry * 1e-6
+    if side == "short":
+        sl = entry * (1 + MIN_STOP_PCT) + pad
+        if sl > level and fits(sl):
+            return sl
+    else:
+        sl = entry * (1 - MIN_STOP_PCT) - pad
+        if sl < level and fits(sl):
+            return sl
+    return None
+
+
+def bullish_reversal(f: dict | None) -> bool:
+    """收阳且收在 K 线上半部。这是反弹，不是继续破位。"""
+    if not f:
+        return False
+    c, o = f.get("c"), f.get("o")
+    if c is None or o is None or c <= o:
+        return False
+    loc = f.get("close_loc")
+    if loc is None:
+        h, l = f.get("h"), f.get("l")
+        span = (h - l) if h is not None and l is not None else 0.0
+        loc = (c - l) / span if span else 0.5
+    return float(loc) >= 0.55
+
+
 def decide_dual(f: dict, er_min: float = CH03_ER_MIN, donchian: int = CH03_DONCHIAN, tp1_r: float = CH03_TP1_R, tp2_r: float = CH03_TP2_R) -> tuple[dict | None, str | None]:
     if not f or not f.get("atr"):
         return None, "指标不足"
@@ -325,12 +384,21 @@ def decide_dual(f: dict, er_min: float = CH03_ER_MIN, donchian: int = CH03_DONCH
         side = "short"
     if not side:
         return None, "无顺势回撤"
+    if side == "short" and bullish_reversal(f):
+        return None, "底部反转，不做空"
     if not regime_ok(side, align, er, f.get("rvol"), er_min, 0.8):
         return None, "趋势过滤"
-    if side == "long":
-        sl = c - 1.6 * a
-    else:
-        sl = c + 1.6 * a
+    level = None
+    if model == "A":
+        level = up if side == "long" else dn
+        if level:
+            ext = (c - level) / c if side == "long" else (level - c) / c
+            if ext > 0.018:
+                return None, "突破已走远，不追"
+    structural = (c - 1.6 * a) if side == "long" else (c + 1.6 * a)
+    sl = fresh_stop(side, c, structural, level, a) if model == "A" else structural
+    if sl is None:
+        return None, "止损距离或成本不够"
     risk = abs(c - sl)
     tp1, tp2 = _levels(side, c, risk, tp1_r, tp2_r)
     if not geometry_ok(side, c, sl, tp1):
@@ -377,6 +445,8 @@ def decide_aegis(f: dict, oi_chg: float | None, funding: float | None, min_score
     elif flow == "SHORT_COVERING" and ret4 > 0.004:
         side = "long"
     else:
+        return None
+    if side == "short" and bullish_reversal(f):
         return None
     if require_trend:
         want = 1 if side == "long" else -1
@@ -515,6 +585,14 @@ def build_feature_rows(bars15: list[dict], bars1h: list[dict], bars4h: list[dict
         base = sum(vol_w) / len(vol_w) if vol_w else 0
         rvol = (bar.get("vol") or 0) / base if base else 1.0
         atrs = atr(bars15[max(0, i - 30) : i + 1], 14)
+        prev16 = bars15[max(0, i - 16) : i]
+        prev8 = bars15[max(0, i - 8) : i]
+        span = bar["h"] - bar["l"]
+        close_loc = (bar["c"] - bar["l"]) / span if span > 0 else 0.5
+        window6 = bars15[max(0, i - 5) : i + 1]
+        dn_bars = sum(1 for b in window6 if b["c"] < b["o"])
+        up_bars = sum(1 for b in window6 if b["c"] > b["o"])
+        ret8 = (bar["c"] / bars15[i - 8]["c"] - 1) if i >= 8 and bars15[i - 8]["c"] else 0.0
         out.append(
             {
                 "ts": bar["ts"],
@@ -542,6 +620,202 @@ def build_feature_rows(bars15: list[dict], bars1h: list[dict], bars4h: list[dict
                 "persist": pers1[i1],
                 "hour_close": (bar["ts"] // 60_000) % 60 == 45,
                 "i1": i1,
+                "trend1h": 1 if up1 else -1 if dn1 else 0,
+                "trend4h": 1 if up4 else -1 if dn4 else 0,
+                "fast_high": max(b["h"] for b in prev16) if len(prev16) >= 8 else None,
+                "fast_low": min(b["l"] for b in prev16) if len(prev16) >= 8 else None,
+                "high8": max(b["h"] for b in prev8) if len(prev8) >= 4 else None,
+                "low8": min(b["l"] for b in prev8) if len(prev8) >= 4 else None,
+                "prev_close": bars15[i - 1]["c"] if i else None,
+                "close_loc": close_loc,
+                "dn_bars": dn_bars,
+                "up_bars": up_bars,
+                "ret8": ret8,
             }
         )
     return out
+
+
+# 两小时内已经跌/涨超过这个幅度，就当这段动量走完了，不再追。
+_RET8_CHASE = 0.04
+# 两小时至少走出 1.5%，避免把 0.3% 的平台抖动当成突破。
+_LEG_MIN = 0.015
+_EXT_MAX = 0.018
+_CONT_EXT = 0.008
+_IMPULSE_RVOL = 1.2
+_SMALL_CAP_VOL = 30_000_000
+
+
+def _impulse_level(f: dict, side: str) -> tuple[float | None, bool]:
+    """返回 (被突破的价位, 是否延续)。延续表示上一根收盘已经站在价位外面。"""
+    c = f["c"]
+    prev = f.get("prev_close")
+    if side == "short":
+        level = f.get("fast_low")
+        nearer = f.get("low8")
+        if level is None or c >= level:
+            if nearer is not None and c < nearer:
+                level = nearer
+            else:
+                return None, False
+        cont = prev is not None and prev < level
+        return level, cont
+    level = f.get("fast_high")
+    nearer = f.get("high8")
+    if level is None or c <= level:
+        if nearer is not None and c > nearer:
+            level = nearer
+        else:
+            return None, False
+    cont = prev is not None and prev > level
+    return level, cont
+
+
+def decide_impulse(f: dict, quote_vol: float | None = None) -> tuple[dict | None, str]:
+    """15m 顺势动量。只做还没走远的突破，高周期仍向下时不做多，阳线反弹不做空。
+
+    12 小时新低那一档仍由 decide_ta 负责。这里补的是：高周期已经同向，
+    但价格还没击穿 12 小时极值、只是击穿了近 4 小时平台的那一腿。
+    """
+    if not f or not f.get("atr") or f.get("fast_low") is None or f.get("fast_high") is None:
+        return None, "指标不足"
+    c = float(f["c"])
+    o = float(f["o"])
+    a = float(f["atr"])
+    if c <= 0 or a <= 0:
+        return None, "指标不足"
+    t1 = int(f.get("trend1h") or 0)
+    t4 = int(f.get("trend4h") or 0)
+    rv = float(f.get("rvol") or 0)
+    ret8 = float(f.get("ret8") or 0)
+    small = quote_vol is not None and float(quote_vol) < _SMALL_CAP_VOL
+    atr_pct = a / c
+
+    if (t1 < 0 or t4 < 0) and c > o:
+        return None, "高周期仍向下，不追反弹"
+
+    side = None
+    if t1 < 0 and t4 <= 0 and c <= o:
+        side = "short"
+    elif t1 > 0 and t4 >= 0 and c >= o:
+        side = "long"
+    elif t1 < 0 or t4 < 0:
+        return None, "高周期仍向下，不追反弹"
+    else:
+        return None, "1H 未形成方向"
+
+    if side == "short" and bullish_reversal(f):
+        return None, "底部反转，不做空"
+    if side == "short" and t4 > 0:
+        return None, "4H 仍向上，不逆势做空"
+    if side == "long" and t4 < 0:
+        return None, "4H 仍向下，不逆势做多"
+    need_rv = 1.5 if small else _IMPULSE_RVOL
+    if small and t4 != (-1 if side == "short" else 1):
+        return None, "小盘需要 4H 同向"
+    if rv < need_rv:
+        return None, "量能不足"
+    leg = -ret8 if side == "short" else ret8
+    if leg < max(_LEG_MIN, atr_pct):
+        return None, "这段波动还不够"
+    if leg > _RET8_CHASE:
+        return None, "波动已走完，不追"
+    if side == "short" and int(f.get("dn_bars") or 0) < 4:
+        return None, "下跌 K 线不够连续"
+    if side == "long" and int(f.get("up_bars") or 0) < 4:
+        return None, "上涨 K 线不够连续"
+    level, cont = _impulse_level(f, side)
+    if level is None:
+        return None, "没有击穿近端高低点"
+    ext = (level - c) / c if side == "short" else (c - level) / c
+    # 新鲜破位最多离开平台 1.8%，否则止损放不进 2.5% 的风险上限。
+    # 上一根已经收在平台外时，再离开 0.8% 就算在追。
+    if ext > _EXT_MAX or (cont and ext > _CONT_EXT):
+        return None, "突破已走远，不追"
+    loc = float(f.get("close_loc") if f.get("close_loc") is not None else 0.5)
+    if side == "short" and loc > 0.45:
+        return None, "收盘不在下沿，不追"
+    if side == "long" and loc < 0.55:
+        return None, "收盘不在上沿，不追"
+    h, l = float(f["h"]), float(f["l"])
+    structural = (h + 0.15 * a) if side == "short" else (l - 0.15 * a)
+    sl = fresh_stop(side, c, structural, level, a)
+    if sl is None:
+        return None, "止损放不进风险上限"
+    risk = abs(c - sl)
+    tp1, tp2 = _levels(side, c, risk, CH02_TP1_R, CH02_TP2_R)
+    if not geometry_ok(side, c, sl, tp1):
+        return None, "TP1 覆盖不了往返成本"
+    both = t4 == (-1 if side == "short" else 1)
+    zh = "下跌" if side == "short" else "上涨"
+    return {
+        "side": side,
+        "entry": c,
+        "sl": sl,
+        "tp1": tp1,
+        "tp2": tp2,
+        "order": "market",
+        "model": "IMPULSE",
+        "grade": "A" if both else "B",
+        "score": 74 if both else 68,
+        "setup": f"15m 顺势{zh}",
+        "note": f"近端突破 · 止损 {abs(c - sl) / c * 100:.2f}%",
+        "tags": ["4H/1H共振" if both else "1H同向"],
+        "components": {"ch02.impulse": 1, "ch02.trend": 1},
+        "checks": [
+            {"name": "高周期", "ok": True, "detail": "4H/1H" if both else "1H"},
+            {"name": "近端突破", "ok": True, "detail": "未走远"},
+            {"name": "量能", "ok": rv >= need_rv, "detail": f"RVOL {rv:.2f}"},
+            {"name": "成本倍数", "ok": True, "detail": "TP1 ≥ 3×往返成本"},
+            {"name": "不追反弹" if side == "short" else "顺势", "ok": True, "detail": "收盘确认"},
+        ],
+    }, ""
+
+
+def judge_setups(
+    bars15: list[dict],
+    bars1h: list[dict],
+    bars4h: list[dict],
+    oi_chg: float | None,
+    funding: float | None,
+    quote_vol: float | None = None,
+) -> dict:
+    """和开仓用同一套规则，给信号面板。K 线不够就是没评估。"""
+    from .panel import panel_line
+
+    rows = build_feature_rows(bars15, bars1h, bars4h)
+    f = rows[-1] if rows else None
+    ids = ("ch01", "ch02", "ch03", "ch04")
+    sigs: dict[str, dict | None] = {cid: None for cid in ids}
+    reasons = {cid: "" for cid in ids}
+    evaluated = f is not None
+    if f:
+        sigs["ch01"] = decide_liquidity(f)
+        reasons["ch01"] = "" if sigs["ch01"] else "无顺势扫单收回"
+        ta = decide_ta(f)
+        if ta:
+            sigs["ch02"] = ta
+            reasons["ch02"] = ""
+        else:
+            imp, why = decide_impulse(f, quote_vol=quote_vol)
+            sigs["ch02"] = imp
+            reasons["ch02"] = "" if imp else (why or "无动量结构")
+        if f.get("hour_close"):
+            dual, rej = decide_dual(f)
+            sigs["ch03"] = dual
+            reasons["ch03"] = "" if dual else (rej or "无顺势回撤")
+        else:
+            reasons["ch03"] = "未到 1H 收盘"
+        if oi_chg is None:
+            reasons["ch04"] = "持仓量不足"
+        else:
+            aeg = decide_aegis(f, oi_chg, funding)
+            sigs["ch04"] = aeg
+            reasons["ch04"] = "" if aeg else "持仓量或趋势未确认"
+    return {
+        "evaluated": evaluated,
+        "sig": sigs,
+        "reason": reasons,
+        "panel": {cid: panel_line(evaluated, sigs[cid], reasons[cid]) for cid in ids},
+        "feature": f,
+    }

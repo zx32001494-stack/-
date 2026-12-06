@@ -38,6 +38,7 @@
     "riskPct": 0.02,
     "leverage": 3,
     "marginPct": 0.5,
-    "maxPos": 1
+    "maxPos": 1,
+    "lossCoolMin": 60
   }
 }

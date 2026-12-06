@@ -32,7 +32,7 @@ CHANNELS = {
         "badge": "15m-PA",
         "engine": "TA A/B + RADAR ENGINE",
         "radar": "动态雷达",
-        "arch": "15m 价格行为确认 · A/B 双模型 · 全市场两阶段动态雷达 · TP1 后保本并阶梯锁盈 · 12 小时时间止损",
+        "arch": "15m 价格行为确认 · 顺势突破近端平台 · 高周期向下不做多 · 已走完的波动不追 · TP1 后保本并阶梯锁盈 · 6 小时时间止损",
         "leverage": 5,
         "margin_pct": 0.50,
         "riskPct": 0.02,

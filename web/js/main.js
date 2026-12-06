@@ -619,6 +619,20 @@ function paintBottom() {
   }
 }
 
+function rowEvaluated(row) {
+  if (!row || row.evaluated === false) return false;
+  if (row.evaluated === true) return true;
+  return row.er != null || row.rsi != null;
+}
+
+function signalHeadline(row, id) {
+  if (row && row.panel && row.panel[id]) return row.panel[id];
+  if (!rowEvaluated(row)) return "本轮未评估";
+  const sig = row.sig && row.sig[id];
+  if (!sig) return "当前无信号";
+  return `${sig.side === "long" ? "多" : "空"} · ${num(sig.score, 1)}分 · ${sig.setup || ""}`;
+}
+
 function paintSignal() {
   const el = $("sigp");
   if (!el) return;
@@ -626,12 +640,12 @@ function paintSignal() {
   const blocks = ["ch01", "ch02", "ch03", "ch04"].map((id) => {
     const meta = ((snap && snap.channels) || []).find((c) => c.id === id);
     const sig = row?.sig?.[id];
-    const checks = (sig?.checks || row?.checks || []).map((c) => `<li>${c.ok ? "●" : "○"} ${esc(c.name)} <span class="sub">${esc(c.detail || "")}</span></li>`).join("");
-    return `<div style="margin-bottom:8px"><strong>${esc(meta?.name || id)}</strong><div>${sig ? `${sig.side === "long" ? "多" : "空"} · ${num(sig.score, 1)}分 · ${esc(sig.setup || "")}` : "当前无信号"}</div><ul class="bul">${checks}</ul></div>`;
+    const checks = (sig?.checks || (rowEvaluated(row) ? row?.checks : []) || []).map((c) => `<li>${c.ok ? "●" : "○"} ${esc(c.name)} <span class="sub">${esc(c.detail || "")}</span></li>`).join("");
+    return `<div style="margin-bottom:8px"><strong>${esc(meta?.name || id)}</strong><div>${esc(signalHeadline(row, id))}</div><ul class="bul">${checks}</ul></div>`;
   }).join("");
   const missing = !snap
     ? "<div class='cap'>快照还没读到。止损、止盈和方向判断先空着，不会编造。K 线只来自 OKX 公共接口。</div>"
-    : (row ? "" : "<div class='cap'>这个合约还没进本轮扫描，轴上不会填猜测值</div>");
+    : (rowEvaluated(row) ? "" : "<div class='cap'>这个合约本轮未评估，不能当成没有信号</div>");
   el.innerHTML = `<h3 style="margin-top:0">信号分解 · ${esc(ui.sym)}</h3>${missing}<canvas id="radar" style="width:100%;height:220px"></canvas>${blocks}`;
   radar($("radar"), (row && row.axes) || {});
 }
