@@ -67,15 +67,17 @@ def open_from_signal(state: dict, channel: str, sig: dict, now: int, *, radar: b
     ch = state["channels"][channel]
     marks = {p["instId"]: p["entry"] for p in ch["positions"]}
     equity = channel_equity(ch, marks)
-    # 用现金近似，避免标记价还没到时权益被压低；取现金与权益的较大者仅用于保证金判断会放宽风险。
-    # 这里用真实权益。
+    # 保证金按已实现权益的一半占用。两笔加起来等于已实现权益，不能被浮动盈亏挤掉第二单，也不能在亏损后加码。
+    from .sim import realized_equity
+
+    booked = realized_equity(state, channel)
     ok, reason = can_open(
         ch["positions"],
         channel=channel,
         inst_id=sig["instId"],
         side=sig["side"],
         margin=sig["margin"],
-        equity=max(equity, 1.0),
+        equity=max(booked, equity, 1.0),
         model=sig.get("model") or "",
         score=sig.get("score"),
         entry=sig["entry"],

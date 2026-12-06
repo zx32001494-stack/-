@@ -59,28 +59,30 @@ class AutopilotTests(unittest.TestCase):
 
 
 class TenUsdtTests(unittest.TestCase):
-    def test_btc_min_lot_opens_at_one_percent_risk(self):
-        # ctVal 0.01，minSz 0.01，价格 44000，止损 3%：最小名义约 4.4 U，1% 风险预算 0.10 U 不够一张。
+    def test_five_usdt_margin_rounds_btc(self):
+        # 本金 10 U → 保证金 5 U。5 倍杠杆名义 25 U。ctVal 0.01，lot 0.01。
         spec = {"ctVal": 0.01, "lotSz": 0.01, "minSz": 0.01}
-        entry, sl = 44000.0, 44000.0 * 0.97
-        coin, why = size_coin(entry, sl, 10.0, 0.004, 10, spec)
-        self.assertEqual(coin, 0.0)
-        self.assertIn("不到最小", why)
-        # 1% 风险预算 0.10 U / 3% = 3.33 U 名义，仍不到 4.4 U。
-        coin, why = size_coin(entry, sl, 10.0, 0.01, 10, spec)
-        self.assertEqual(coin, 0.0)
-        # 止损收到 2% 时，1% 预算的名义是 5 U，能覆盖最小一张 4.4 U。
-        coin, why = size_coin(entry, 44000.0 * 0.98, 10.0, 0.01, 10, spec)
+        entry = 44000.0
+        coin, margin, why = size_coin(entry, entry * 0.98, 10.0, 5, spec)
         self.assertEqual(why, "")
-        self.assertAlmostEqual(coin, 0.0001)
-
-    def test_min_lot_risk_above_two_percent_skips(self):
-        spec = {"ctVal": 0.01, "lotSz": 1, "minSz": 1}
-        entry = 800.0
-        # 最小名义 8 U，止损 4% → 亏损 0.32 U > 0.20 U
-        coin, why = size_coin(entry, entry * 0.96, 10.0, 0.01, 10, spec)
+        self.assertAlmostEqual(coin, 0.0005)
+        self.assertAlmostEqual(margin, 4.4)
+        # 止损 6% 时亏损 25U×6%≈1.32U，超过权益的 10%（1U）。
+        coin, margin, why = size_coin(entry, entry * 0.94, 10.0, 5, spec)
         self.assertEqual(coin, 0.0)
-        self.assertIn("2%", why)
+        self.assertIn("10%", why)
+
+    def test_loss_shrinks_margin_and_does_not_increase_it(self):
+        spec = {"ctVal": 1.0, "lotSz": 0.01, "minSz": 0.01}
+        entry = 10.0
+        coin_hi, margin_hi, why = size_coin(entry, entry * 0.99, 20.0, 5, spec)
+        self.assertEqual(why, "")
+        self.assertAlmostEqual(margin_hi, 10.0)
+        coin_lo, margin_lo, why = size_coin(entry, entry * 0.99, 8.0, 5, spec)
+        self.assertEqual(why, "")
+        self.assertAlmostEqual(margin_lo, 4.0)
+        self.assertLess(margin_lo, 5.0)
+        self.assertGreater(coin_hi, coin_lo)
 
     def test_reset_keeps_learning_and_sets_ten(self):
         state = fresh_state()

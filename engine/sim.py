@@ -19,38 +19,38 @@ TF_15 = 15 * 60 * 1000
 TF_1H = 60 * 60 * 1000
 
 
+def realized_equity(state: dict, channel: str) -> float:
+    """本金加上已经落袋的盈亏。浮动盈亏不参与加仓。"""
+    from .store import channel_equity_base
+
+    ch = state["channels"][channel]
+    cfg = state["config"][channel]
+    base = channel_equity_base(cfg)
+    booked = sum(float(t.get("netPnl") or 0) for t in ch.get("closed") or [])
+    return base + booked
+
+
 def _size(state: dict, channel: str, entry: float, sl: float | None = None, frac: float = 1.0, inst: str | None = None) -> tuple[float, float, int, str]:
-    """按止损距离把单笔亏损封在 riskPct。有合约规格时按 OKX 张数取整。"""
+    """每单保证金是已实现权益的一半，名义价值 = 保证金 × 通道杠杆。有规格时按张取整。"""
     from .sizing import MAX_LEVERAGE, size_coin
 
     ch = state["channels"][channel]
-    marks = dict(state.get("marks") or {})
-    for p in ch["positions"]:
-        marks.setdefault(p["instId"], p["entry"])
-    eq = max(channel_equity(ch, marks), 0.01)
     cfg = state["config"][channel]
     lev = min(MAX_LEVERAGE, int(cfg["leverage"]))
-    risk_pct = float(cfg.get("riskPct") or 0.01) * frac
-    if sl and entry and abs(entry - sl) > 0:
-        qty = (eq * risk_pct) / abs(entry - sl)
-    else:
-        qty = eq * float(cfg["marginPct"]) * lev / entry if entry else 0
-    margin = qty * entry / lev if lev and entry else 0
-    # 小账户的保证金上限是本金本身。原来的 6%–18% 比例放不下一张最小合约。
-    cap = eq
-    if cap > 0 and margin > cap:
-        qty *= cap / margin
-        margin = cap
+    _ = frac
+    realized = realized_equity(state, channel)
     spec = (state.get("_specs") or {}).get(inst) if inst else None
     if inst and spec:
-        coin, why = size_coin(entry, sl or entry, eq, risk_pct, lev, spec)
+        coin, margin, why = size_coin(entry, sl or entry, realized, lev, spec, float(cfg.get("riskPct") or 0.10))
         if coin <= 0:
             return 0.0, 0.0, lev, why
-        qty = coin
-        margin = qty * entry / lev if lev and entry else 0
-        return qty, margin, lev, ""
+        return coin, margin, lev, ""
     if inst and state.get("_specs") is not None and not spec:
         return 0.0, 0.0, lev, "没有这个合约的面值"
+    from .sizing import order_margin
+
+    margin = order_margin(realized)
+    qty = margin * lev / entry if entry else 0
     return qty, margin, lev, ""
 
 
@@ -151,7 +151,7 @@ def try_liquidity_v3(state, inst, bars1m, bars15, bars1h, bars4h, now) -> dict |
     if any(x["instId"] == inst for x in ch["positions"]):
         _bump(ch, "open")
         return None
-    if len([x for x in ch["positions"] if x.get("qty", 0) > 0]) >= int(p["max_pos"]):
+    if len([x for x in ch["positions"] if x.get("qty", 0) > 0]) >= 2:
         _bump(ch, "max_pos")
         return None
     # 上次看过的 1m 收盘时刻。步进间隔常常超过 4 分钟，用水位补上中间的信号，最多回看 3 小时。
@@ -210,7 +210,7 @@ def _try_liquidity(state, inst, bars15, bars1h, bars4h, now) -> None:
     sig = decide_liquidity(rows[-1]) if rows else None
     if not sig:
         return
-    qty, margin, lev = _size(state, "ch01", sig["entry"], sig["sl"], 1.0)
+    qty, margin, lev, _why = _size(state, "ch01", sig["entry"], sig["sl"], 1.0)
     if qty <= 0:
         return
     sig = _enrich(sig, inst, qty, margin, lev, now, now + 6 * TF_1H, False)

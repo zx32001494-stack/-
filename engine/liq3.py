@@ -613,33 +613,42 @@ def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int,
             continue
         if now - last_exit.get(tr["inst"], 0) < p["cooldown_min"] * M1:
             continue
-        if len(open_) >= p["max_pos"]:
+        pos_cap = 2 if specs is not None else p["max_pos"]
+        if len(open_) >= pos_cap:
             continue
         if p["learn_gate"] > 0 and est is not None and est < p["learn_gate"]:
             skipped_learn += 1
             continue
         risk_base = max(base * 0.5, base + realized)
-        risk_cash = risk_base * p["risk_pct"]
-        qty = risk_cash / tr["R"]
         if specs is not None:
             from .sizing import size_coin
 
-            qty, _why = size_coin(tr["entry"], tr["sl"], risk_base, p["risk_pct"], int(p["lev_cap"]), specs.get(tr["inst"]))
+            qty, _margin, _why = size_coin(
+                tr["entry"], tr["sl"], risk_base, int(p["lev_cap"]), specs.get(tr["inst"]), float(p.get("risk_cap") or 0.10)
+            )
             if qty <= 0:
                 continue
-        notional = qty * tr["entry"]
-        cap = risk_base * p["margin_cap"] * p["lev_cap"]
-        if notional > cap:
-            qty *= cap / notional
-            notional = cap
-        # 全仓总名义不超过 lev_cap × 风险本金
-        tot = sum(x["notional"] for x in open_)
-        room = risk_base * p["lev_cap"] - tot
-        if room <= 0:
-            continue
-        if notional > room:
-            qty *= room / notional
-            notional = room
+            notional = qty * tr["entry"]
+            # 两笔保证金加起来就是已实现权益，名义合计不超过 杠杆 × 已实现权益。
+            tot = sum(x["notional"] for x in open_)
+            room = risk_base * int(p["lev_cap"]) - tot
+            if notional > room + 1e-6:
+                continue
+        else:
+            risk_cash = risk_base * p["risk_pct"]
+            qty = risk_cash / tr["R"]
+            notional = qty * tr["entry"]
+            cap = risk_base * p["margin_cap"] * p["lev_cap"]
+            if notional > cap:
+                qty *= cap / notional
+                notional = cap
+            tot = sum(x["notional"] for x in open_)
+            room = risk_base * p["lev_cap"] - tot
+            if room <= 0:
+                continue
+            if notional > room:
+                qty *= room / notional
+                notional = room
         net = qty * tr["unit_net"]
         rec = dict(tr, qty=qty, notional=notional, net=net, est=est)
         # 拆成已实现事件（入场费在入场时扣）
