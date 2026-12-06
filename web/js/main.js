@@ -1,4 +1,5 @@
 import { loadSnapshot, subscribe, post } from "./api.js";
+import { fetchCandles, fetchSwapTickers, marketMode, modeLabel } from "./okxpublic.js";
 import { esc, num, u, pct, pf, px, cls, pill, clock, odo, compactUsd } from "./fmt.js";
 import { equityChart, spark, radar, klineChart, findBox, progressBar } from "./charts.js";
 
@@ -41,7 +42,15 @@ function applyView() {
 }
 
 function render() {
-  if (!snap) return;
+  if (!snap) {
+    const live = $("live");
+    if (live) { live.textContent = "快照"; live.classList.add("stale"); }
+    if (ui.view === "kline") {
+      applyView();
+      renderKline();
+    }
+    return;
+  }
   applyView();
   renderTickers();
   renderGlobal();
@@ -349,6 +358,7 @@ function renderKline() {
       </section>
       <section class="card section">
         <div class="tools" id="tfs"></div>
+        <div class="kstatus" id="kstatus"></div>
         <div class="kwrap"><canvas id="kc"></canvas><div class="tip" id="tip" hidden></div></div>
         <div class="tabs" id="btabs">
           <button type="button" data-b="pos" class="on">当前持仓</button>
@@ -387,36 +397,64 @@ function renderKline() {
     };
     drag($("flog"));
     loadK();
+    refreshStaticTickers();
   }
   paintSymbols();
   paintBottom();
   paintSignal();
-  const logs = (snap.logs || []).filter((l) => !ui.sym || !l.instId || l.instId === ui.sym).slice(0, 80);
+  const logs = ((snap && snap.logs) || []).filter((l) => !ui.sym || !l.instId || l.instId === ui.sym).slice(0, 80);
   const pre = $("flogbody");
   if (pre) pre.textContent = logs.map((l) => `${fmtTime(l.ts)} ${l.text}`).join("\n") || "暂无该合约的执行日志";
 }
 
 let kbars = [];
+let kReq = 0;
+let okxList = null;
+let okxListErr = "";
+
 async function loadK() {
+  const req = ++kReq;
+  const sym = ui.sym;
+  const tf = ui.tf;
+  const box = $("kstatus");
+  if (box) box.textContent = "正在读取 K 线…";
   try {
-    const r = await fetch(`api/klines?instId=${encodeURIComponent(ui.sym)}&bar=${encodeURIComponent(ui.tf)}`);
-    if (!r.ok) return;
-    const data = await r.json();
-    kbars = data.bars || [];
+    const { bars, source } = await fetchCandles(sym, tf);
+    if (req !== kReq) return;
+    kbars = bars;
+    if (box) box.textContent = `${modeLabel(source)} · ${sym} · ${tf} · ${bars.length} 根 · 北京时间 (UTC+8)`;
     drawK();
-  } catch (e) { /* 页面模式没有代理 */ }
+  } catch (e) {
+    if (req !== kReq) return;
+    kbars = [];
+    drawK();
+    if (box) box.textContent = `K 线读取失败：${e.message || e}。图上没有填入假数据。`;
+  }
+}
+
+async function refreshStaticTickers() {
+  if ((await marketMode()) !== "static") return;
+  try {
+    okxList = await fetchSwapTickers();
+    okxListErr = "";
+  } catch (e) {
+    okxList = null;
+    okxListErr = e.message || String(e);
+  }
+  if (ui.view === "kline") paintSymbols();
 }
 
 function drawK() {
   const canvas = $("kc");
   if (!canvas) return;
-  const opens = (snap.channels || []).flatMap((c) => c.open.filter((p) => p.instId === ui.sym));
+  const channels = (snap && snap.channels) || [];
+  const opens = channels.flatMap((c) => (c.open || []).filter((p) => p.instId === ui.sym));
   const lines = [];
   opens.forEach((p) => {
     lines.push({ price: p.entry, color: "#f0c36a" }, { price: p.sl, color: "#ff5d73" }, { price: p.tp1, color: "#3ef2a0" }, { price: p.tp2, color: "#8eb7ff" });
   });
   const markers = [];
-  (snap.allClosed || []).filter((t) => t.instId === ui.sym).forEach((t) => {
+  ((snap && snap.allClosed) || []).filter((t) => t.instId === ui.sym).forEach((t) => {
     const i = nearest(kbars, t.closedAt);
     markers.push({ i, side: t.side === "long" ? "sell" : "buy", label: t.reason });
     const j = nearest(kbars, t.openedAt);
@@ -436,11 +474,14 @@ function nearest(bars, ts) {
 function paintSymbols() {
   const list = $("slist");
   if (!list) return;
-  let rows = snap.universe || [];
+  let rows = okxList || (snap && snap.universe) || [];
   if (ui.listTab === "fav") rows = rows.filter((r) => ui.fav.includes(r.instId));
   const q = ui.sq.trim().toLowerCase();
   if (q) rows = rows.filter((r) => (r.instId + r.symbol).toLowerCase().includes(q));
-  list.innerHTML = rows.slice(0, 120).map((r) => `<div class="srow ${r.instId === ui.sym ? "on" : ""}" data-sym="${esc(r.instId)}"><span>${esc(r.symbol)} <span class="sub">${esc(r.instId)}</span></span><span class="mono">${px(r.last)}</span><span class="${cls(r.chg)}">${pct(r.chg)}</span></div>`).join("") || "<div class='cap'>无合约</div>";
+  const empty = okxListErr
+    ? `<div class="warn">合约列表读取失败：${esc(okxListErr)}。没有用假价格填列表。</div>`
+    : "<div class='cap'>无合约</div>";
+  list.innerHTML = rows.slice(0, 120).map((r) => `<div class="srow ${r.instId === ui.sym ? "on" : ""}" data-sym="${esc(r.instId)}"><span>${esc(r.symbol)} <span class="sub">${esc(r.instId)}</span></span><span class="mono">${px(r.last)}</span><span class="${cls(r.chg)}">${pct(r.chg)}</span></div>`).join("") || empty;
   list.querySelectorAll("[data-sym]").forEach((n) => n.onclick = () => {
     ui.sym = n.dataset.sym;
     if (!ui.fav.includes(ui.sym)) { ui.fav.push(ui.sym); ui.fav = ui.fav.slice(-30); localStorage.setItem("okx-fav", JSON.stringify(ui.fav)); }
@@ -453,10 +494,11 @@ function paintSymbols() {
 function paintBottom() {
   const el = $("bb");
   if (!el) return;
-  const opens = (snap.channels || []).flatMap((c) => c.open.filter((p) => p.instId === ui.sym).map((p) => ({ ...p, ch: c.code })));
-  const plans = (snap.channels || []).flatMap((c) => c.pending.filter((p) => p.instId === ui.sym));
-  const hist = (snap.allClosed || []).filter((t) => t.instId === ui.sym).slice(0, 30);
-  const logs = (snap.logs || []).filter((l) => l.instId === ui.sym).slice(0, 40);
+  const channels = (snap && snap.channels) || [];
+  const opens = channels.flatMap((c) => (c.open || []).filter((p) => p.instId === ui.sym).map((p) => ({ ...p, ch: c.code })));
+  const plans = channels.flatMap((c) => (c.pending || []).filter((p) => p.instId === ui.sym));
+  const hist = ((snap && snap.allClosed) || []).filter((t) => t.instId === ui.sym).slice(0, 30);
+  const logs = ((snap && snap.logs) || []).filter((l) => l.instId === ui.sym).slice(0, 40);
   if (ui.bottom === "pos") {
     el.innerHTML = opens.length ? `<table><tr><th>通道</th><th>方向</th><th>开仓</th><th>标记</th><th>浮盈</th></tr>${opens.map((p) => `<tr><td>${esc(p.ch)}</td><td>${pill(p.side)}</td><td>${px(p.entry)}</td><td>${px(p.mark)}</td><td class="${cls(p.upl)}">${u(p.upl, 1)}</td></tr>`).join("")}</table>` : "<div class='cap'>这个合约当前没有持仓</div>";
   } else if (ui.bottom === "plan") {
@@ -471,15 +513,18 @@ function paintBottom() {
 function paintSignal() {
   const el = $("sigp");
   if (!el) return;
-  const row = (snap.rows || []).find((r) => r.instId === ui.sym);
+  const row = ((snap && snap.rows) || []).find((r) => r.instId === ui.sym);
   const blocks = ["ch01", "ch02", "ch03", "ch04"].map((id) => {
-    const meta = (snap.channels || []).find((c) => c.id === id);
+    const meta = ((snap && snap.channels) || []).find((c) => c.id === id);
     const sig = row?.sig?.[id];
     const checks = (sig?.checks || row?.checks || []).map((c) => `<li>${c.ok ? "●" : "○"} ${esc(c.name)} <span class="sub">${esc(c.detail || "")}</span></li>`).join("");
     return `<div style="margin-bottom:8px"><strong>${esc(meta?.name || id)}</strong><div>${sig ? `${sig.side === "long" ? "多" : "空"} · ${num(sig.score, 1)}分 · ${esc(sig.setup || "")}` : "当前无信号"}</div><ul class="bul">${checks}</ul></div>`;
   }).join("");
-  el.innerHTML = `<h3 style="margin-top:0">信号分解 · ${esc(ui.sym)}</h3>${row ? "" : "<div class='cap'>这个合约还没进本轮扫描，轴上不会填猜测值</div>"}<canvas id="radar" style="width:100%;height:220px"></canvas>${blocks}`;
-  radar($("radar"), row?.axes || { 趋势: 0, 动量: 0, 波动: 0, 量能: 0, OI: 0, 资金费: 0 });
+  const missing = !snap
+    ? "<div class='cap'>快照还没读到。止损、止盈和方向判断先空着，不会编造。K 线只来自 OKX 公共接口。</div>"
+    : (row ? "" : "<div class='cap'>这个合约还没进本轮扫描，轴上不会填猜测值</div>");
+  el.innerHTML = `<h3 style="margin-top:0">信号分解 · ${esc(ui.sym)}</h3>${missing}<canvas id="radar" style="width:100%;height:220px"></canvas>${blocks}`;
+  radar($("radar"), (row && row.axes) || {});
 }
 
 function renderDrawer() {
@@ -555,10 +600,16 @@ setInterval(() => {
   ui.ch = ids[(ids.indexOf(ui.ch) + 1) % ids.length];
   render();
 }, 12000);
-setInterval(() => { if (ui.view === "kline") loadK(); }, 20000);
+setInterval(() => {
+  if (ui.view !== "kline") return;
+  loadK();
+  refreshStaticTickers();
+}, 20000);
 
 renderDrawer();
 subscribe((s) => { snap = s; render(); if (ui.view === "kline" && kbars.length) drawK(); });
+render();
 loadSnapshot().then((s) => { snap = s; render(); }).catch(() => {
-  $("gkpi").innerHTML = `<article class="card kpi"><div class="k">正在连接引擎</div><div class="s">如果这是 GitHub Pages，请确认 data 分支上已有 snapshot.json</div></article>`;
+  $("gkpi").innerHTML = `<article class="card kpi"><div class="k">快照还没读到</div><div class="s">K 线仍会直连 OKX 公共行情。持仓线和方向判断要等 snapshot.json。</div></article>`;
+  render();
 });
