@@ -63,7 +63,7 @@ def fresh_channel(cash: float | None = None) -> dict:
 
 
 def fresh_state() -> dict:
-    return {
+    state = {
         "version": 1,
         "channels": {k: fresh_channel() for k in CHANNEL_IDS},
         "learning": {"components": {}, "watch": []},
@@ -71,7 +71,7 @@ def fresh_state() -> dict:
             "ch01": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": True, "autopilot": True},
             "ch02": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False},
             "ch03": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False},
-            "ch04": {"marginPct": 0.50, "leverage": 3, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False},
+            "ch04": {"marginPct": 0.50, "leverage": 3, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False, "lossCoolMin": 60},
         },
         "logs": [],
         "cycle": 0,
@@ -79,6 +79,9 @@ def fresh_state() -> dict:
         "accountBase": BASE_EQUITY,
         "view": {"tickers": {}, "rows": [], "doctor": {}, "ws": {"connected": False, "msgs": 0, "error": ""}},
     }
+    # 连亏两笔后冷静 60 分钟。平仓记账读的是通道上的分钟数。
+    state["channels"]["ch04"]["lossCoolMin"] = 60
+    return state
 
 
 def load_state(path: Path | None = None) -> dict:

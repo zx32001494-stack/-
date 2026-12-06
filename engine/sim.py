@@ -97,6 +97,18 @@ def _cooling(ch: dict, inst: str, now: int, gap: int) -> bool:
     return now - last < gap
 
 
+def _quote_vol(bundle: dict) -> float | None:
+    raw = (bundle.get("ticker") or {}).get("quoteVol")
+    if raw is None:
+        raw = bundle.get("quoteVol")
+    if raw is None:
+        return None
+    try:
+        return float(raw)
+    except (TypeError, ValueError):
+        return None
+
+
 def _loss_cooled(state: dict, channel: str, now: int) -> bool:
     cfg = (state.get("config") or {}).get(channel) or {}
     if int(cfg.get("lossCoolMin") or 0) <= 0:
@@ -255,11 +267,13 @@ def _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now) -> None:
     if any(p["instId"] == inst for p in ch["positions"]) or any(p["instId"] == inst for p in ch["plans"]):
         _bump(ch, "open")
         return
-    from .decide import build_feature_rows, decide_ta
+    from .decide import build_feature_rows, decide_impulse, decide_ta
 
     rows = build_feature_rows(bars15, bars1h, bars4h)
     sig = decide_ta(rows[-1]) if rows else None
-    _ = (bundle, learning)
+    if not sig and rows:
+        sig, _why = decide_impulse(rows[-1], quote_vol=_quote_vol(bundle))
+    _ = learning
     if not sig:
         _bump(ch, "no_setup")
         return
