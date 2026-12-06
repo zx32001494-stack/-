@@ -4,6 +4,8 @@ __pycache__/
 .venv/
 venv/
 data/local_secrets.json
+data/secrets.json
+data/backup/
 data/cache/
 data/cache1m/
 data/liq3_g*.json

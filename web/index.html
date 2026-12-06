@@ -47,6 +47,17 @@
   </div>
   <aside class="drawer" id="drawer"></aside>
   <div class="toasts" id="toasts" aria-live="polite"></div>
+  <div class="pinmask" id="pinmask" hidden>
+    <form class="card pinbox" id="pinform">
+      <h3 style="margin:0 0 6px">输入控制 PIN</h3>
+      <p class="sub">只保存在这台浏览器的本地存储里，随请求头发给本机纸面引擎。不会写入页面，也不会用来下单。</p>
+      <input id="pininput" type="password" autocomplete="current-password" placeholder="控制 PIN" />
+      <div class="tools">
+        <button type="submit">确认</button>
+        <button type="button" id="pincancel">取消</button>
+      </div>
+    </form>
+  </div>
   <script src="config.js"></script>
   <script type="module" src="js/main.js"></script>
 </body>

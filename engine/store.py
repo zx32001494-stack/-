@@ -19,6 +19,12 @@ SECRETS_PATH = DATA / "local_secrets.json"
 def channel_equity_base(cfg: dict | None) -> float:
     cfg = cfg or {}
     try:
+        capital = float(cfg.get("capital") or 0)
+    except (TypeError, ValueError):
+        capital = 0.0
+    if capital > 0:
+        return capital
+    try:
         return float(cfg.get("equity") or BASE_EQUITY)
     except (TypeError, ValueError):
         return BASE_EQUITY
@@ -163,13 +169,15 @@ def apply_channel_status(state: dict, path: Path | None = None) -> None:
             continue
         ok = bool(row.get("verified"))
         cfg["verified"] = ok
-        if "autopilot" in row:
-            cfg["autopilot"] = bool(row.get("autopilot"))
-        else:
-            cfg["autopilot"] = ok
+        # 控制面板改过的开关、本金、保证金优先于 channel_status.json。
+        if not cfg.get("panelAutopilot"):
+            if "autopilot" in row:
+                cfg["autopilot"] = bool(row.get("autopilot"))
+            else:
+                cfg["autopilot"] = ok
         if "riskPct" in row:
             cfg["riskPct"] = float(row["riskPct"])
-        if "equity" in row:
+        if "equity" in row and not cfg.get("panelCapital"):
             cfg["equity"] = float(row["equity"])
         if "leverage" in row:
             cfg["leverage"] = int(row["leverage"])
@@ -182,6 +190,8 @@ def apply_channel_status(state: dict, path: Path | None = None) -> None:
             ch = state["channels"].get(cid)
             if ch is not None:
                 ch["lossCoolMin"] = int(row["lossCoolMin"])
+        if "marginPct" in row and not cfg.get("panelMargin"):
+            cfg["marginPct"] = float(row["marginPct"])
 
 
 def load_secrets() -> dict:

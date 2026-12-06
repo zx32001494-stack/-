@@ -48,7 +48,12 @@ class Handler(BaseHTTPRequestHandler):
             return {}
 
     def do_OPTIONS(self):
-        self._send(204, b"", "text/plain")
+        self.send_response(204)
+        self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("Access-Control-Allow-Methods", "GET, HEAD, POST, OPTIONS")
+        self.send_header("Access-Control-Allow-Headers", "Content-Type, X-Control-PIN")
+        self.send_header("Content-Length", "0")
+        self.end_headers()
 
     def do_GET(self):
         url = urlparse(self.path)
@@ -141,6 +146,9 @@ class Handler(BaseHTTPRequestHandler):
                 self.engine.set_config(body.get("channel") or "ch04", body)
                 self._json({"ok": True})
                 return
+            if url.path.startswith("/api/control/"):
+                self._control(url.path, body)
+                return
             if url.path == "/api/reset":
                 if body.get("confirm") != "重置":
                     self._json({"ok": False, "error": "需要确认语：重置"}, 400)
@@ -168,6 +176,21 @@ class Handler(BaseHTTPRequestHandler):
             return
         except Exception as e:  # noqa: BLE001
             self._json({"error": str(e)[:300], "trace": traceback.format_exc()[-400:]}, 500)
+
+    def _control(self, path: str, body: dict) -> None:
+        from .control import ControlError, check_pin
+
+        channel = path[len("/api/control/") :].strip("/")
+        if "/" in channel or not channel:
+            self._json({"ok": False, "error": "未知通道"}, 404)
+            return
+        try:
+            check_pin(self.headers.get("X-Control-PIN") or "")
+            result = self.engine.apply_control(channel, body)
+        except ControlError as e:
+            self._json({"ok": False, "error": str(e)}, e.status)
+            return
+        self._json(result)
 
     def _settings(self, body: dict) -> None:
         current = load_secrets()
