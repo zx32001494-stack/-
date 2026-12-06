@@ -108,7 +108,64 @@ def consider_entries(state: dict, inst: str, bundle: dict, now: int, *, allow_15
         _try_aegis(state, inst, bars15, bars1h, bars4h, bundle, learning, now, symbol)
 
 
+def try_liquidity_v3(state, inst, bars1m, bars15, bars1h, bars4h, now) -> dict | None:
+    """流动性 v3 纸面开仓：1m 扫单收回 + 1H 顺势，规则与 scripts/wf_liq3.py 走步回测相同。"""
+    from . import liq3
+    from .accounting import side_cost
+
+    ch = state["channels"]["ch01"]
+    if not _enabled(state, "ch01"):
+        return None
+    if liq3.LIVE_SYMBOLS and inst.split("-")[0] not in liq3.LIVE_SYMBOLS:
+        return None
+    p = liq3.params()
+    if _cooling(ch, inst, now, int(p["cooldown_min"]) * 60_000):
+        return None
+    if any(x["instId"] == inst for x in ch["positions"]):
+        return None
+    if len([x for x in ch["positions"] if x.get("qty", 0) > 0]) >= int(p["max_pos"]):
+        return None
+    sig = liq3.live_signal(inst, bars1m, bars15, bars1h, bars4h, now)
+    if not sig:
+        return None
+    entry, sl = sig["entry"], sig["sl"]
+    # 风险本金 = 本金 + 已实现盈亏（只用已实现利润放大）
+    realized = sum(t.get("netPnl", 0) for t in ch["closed"])
+    from .config import BASE_EQUITY
+
+    risk_base = max(BASE_EQUITY * 0.5, BASE_EQUITY + realized)
+    qty = risk_base * p["risk_pct"] / abs(entry - sl)
+    notional = qty * entry
+    cap = risk_base * p["margin_cap"] * p["lev_cap"]
+    used = sum(x["entry"] * x["qty"] for x in ch["positions"])
+    room = min(cap, risk_base * p["lev_cap"] - used)
+    if room <= 0:
+        return None
+    if notional > room:
+        qty *= room / notional
+        notional = room
+    lev = int(p["lev_cap"])
+    st = liq3.exit_state(sig["side"], entry, sl, now, p)
+    packed = {
+        "side": sig["side"], "entry": entry, "sl": sl, "tp1": st["tp1"], "tp2": 0.0,
+        "order": "market", "model": "SWEEP-1m", "grade": "A", "score": 70,
+        "setup": "1H 顺势 · 1m 扫单收回", "note": f"扫单收回 · 止损 {sig['dist']*100:.2f}%",
+        "components": {f"ch01.{k}": 1 for k, on in sig["feats"].items() if on},
+    }
+    packed = _enrich(packed, inst, qty, notional / lev, lev, now, now + int(p["max_hold_min"]) * 60_000, False)
+    packed["layer2Qty"] = 0
+    pos = open_from_signal(state, "ch01", packed, now, radar=False)
+    if pos is not None:
+        pos["v3"] = st
+        pos["v3Atr1h"] = sig.get("atr1h") or 0.0
+        pos["v3Trend"] = sig.get("trend") or 0
+        _ = side_cost
+    return pos
+
+
 def _try_liquidity(state, inst, bars15, bars1h, bars4h, now) -> None:
+    """旧版 15m 流动性已由 v3（runtime 里用 1m 调 try_liquidity_v3）替代。"""
+    return
     ch = state["channels"]["ch01"]
     if not _enabled(state, "ch01"):
         return

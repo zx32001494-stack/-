@@ -1,0 +1,138 @@
+{
+ "g1": {
+  "stop_atr1h": [
+   2.0,
+   2.5,
+   3.0
+  ],
+  "tp1_r": [
+   0.6,
+   0.9
+  ],
+  "er_min": [
+   0.35,
+   0.45
+  ],
+  "time_min": [
+   720,
+   1440
+  ],
+  "learn_gate": [
+   0.0,
+   0.55
+  ],
+  "trail_atr1h": [
+   2.5
+  ],
+  "max_hold_min": [
+   4320
+  ],
+  "cooldown_min": [
+   240
+  ]
+ },
+ "g2": {
+  "stop_atr1h": [
+   2.0,
+   2.5
+  ],
+  "tp1_r": [
+   0.6,
+   0.75,
+   0.9
+  ],
+  "er_min": [
+   0.3,
+   0.35
+  ],
+  "trail_atr1h": [
+   2.0,
+   3.0
+  ],
+  "learn_gate": [
+   0.0,
+   0.5
+  ],
+  "time_min": [
+   1440
+  ],
+  "max_hold_min": [
+   4320
+  ],
+  "cooldown_min": [
+   240
+  ],
+  "_coins": [
+   "all"
+  ]
+ },
+ "g3": {
+  "stop_atr1h": [
+   2.0,
+   2.5
+  ],
+  "tp1_r": [
+   0.6,
+   0.9
+  ],
+  "er_min": [
+   0.3,
+   0.4
+  ],
+  "trail_atr1h": [
+   3.0
+  ],
+  "learn_gate": [
+   0.0,
+   0.5
+  ],
+  "time_min": [
+   1440
+  ],
+  "max_hold_min": [
+   4320
+  ],
+  "cooldown_min": [
+   240
+  ],
+  "_coins": [
+   "is_pos"
+  ]
+ },
+ "g4": {
+  "need4h": [
+   true
+  ],
+  "stop_atr1h": [
+   2.0,
+   2.5
+  ],
+  "tp1_r": [
+   0.6,
+   0.9
+  ],
+  "er_min": [
+   0.25,
+   0.35
+  ],
+  "trail_atr1h": [
+   3.0
+  ],
+  "learn_gate": [
+   0.0,
+   0.5
+  ],
+  "time_min": [
+   1440
+  ],
+  "max_hold_min": [
+   4320
+  ],
+  "cooldown_min": [
+   240
+  ],
+  "_coins": [
+   "all"
+  ]
+ }
+}

@@ -5,6 +5,13 @@ __pycache__/
 venv/
 data/local_secrets.json
 data/cache/
+data/cache1m/
+data/liq3_g*.json
+data/liq3_near_*.json
+data/snapshot.json
+data/state.json
+data/wf_*.json
+data/backtest_report.json
 data/research_log.csv
 data/.write_probe
 *.tmp
