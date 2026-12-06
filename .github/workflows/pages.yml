@@ -3,6 +3,7 @@ name: GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -11,29 +12,41 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  upload:
     runs-on: ubuntu-latest
     steps:
       - name: 取出站点文件
         uses: actions/checkout@v4
 
+      - name: 上传 web 目录
+        id: artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: web
+          # 保留 .nojekyll。v4 默认丢掉点文件，v5 才能打开这个开关。
+          include-hidden-files: true
+
+  deploy:
+    needs: upload
+    if: github.ref == 'refs/heads/main'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: 配置 Pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
 
-      - name: 上传 web 目录
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: web
+      # 上传刚结束时，制品列表经常还是空的。换一台 runner 再等一会儿，发布才能看见 github-pages。
+      - name: 等待制品可被列出
+        run: sleep 20
 
       - name: 发布
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
