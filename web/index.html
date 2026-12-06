@@ -30,6 +30,11 @@
         <button type="button" class="iconbtn" id="full" title="全屏">⛶</button>
         <button type="button" class="iconbtn" id="gear" title="设置">⚙</button>
       </div>
+      <div class="statusbar">
+        <span class="hb off" id="hb"><i></i>实时</span>
+        <span class="rt-msg" id="rt-msg"></span>
+        <span id="decision">交易决策每 10 分钟一轮，上次 --:--（UTC+8）</span>
+      </div>
     </header>
     <section class="kpi4" id="gkpi"></section>
     <section class="deck" id="deck"></section>
@@ -41,6 +46,8 @@
     <div id="view-kline" hidden></div>
   </div>
   <aside class="drawer" id="drawer"></aside>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <script src="config.js"></script>
   <script type="module" src="js/main.js"></script>
 </body>
 </html>

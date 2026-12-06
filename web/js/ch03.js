@@ -1,4 +1,5 @@
-import { loadSnapshot, subscribe, post } from "./api.js";
+import { loadSnapshot, post } from "./api.js";
+import { watchQuotes } from "./quote.js";
 import { esc, num, u, pct, px, cls, compactUsd, clock } from "./fmt.js";
 
 const ui = { tab: localStorage.getItem("ch03-tab") || "radar", sym: "BTC-USDT-SWAP", pos: 0, filter: "全部", q: "", book: null };
@@ -24,7 +25,7 @@ function render() {
     <div>running · ${clock()} UTC+8</div>
     <div class="tools"><span class="chip">SIZER · 1H V2 (8 TREND + 8 PULLBACK · ATR TRAIL)</span>
       <span class="chip">EXECUTOR · ${mode} ${esc(syms)} (${u(upl, 0)})</span></div>
-    <div class="big ${cls(c.returnU)}">${num(c.equity, 2)} <span style="font-size:16px">${c.returnU >= 0 ? "▲" : "▼"} ${u(c.returnU, 2)}</span></div>
+    <div class="big ${cls(c.returnU)}"><span data-live="eq" data-ch="ch03" data-digits="2">${num(c.equity, 2)}</span> <span style="font-size:16px">${c.returnU >= 0 ? "▲" : "▼"} ${u(c.returnU, 2)}</span></div>
     <div class="sub">balance</div>
     <div class="tools"><span>open ${c.openCount}</span><span>closed ${c.nav.closed}</span><span>wins ${c.nav.wins}</span><span>losses ${c.nav.losses}</span></div>
     <div>SCANNER · 1H BTC ${esc(c.scan.btcBias || "FLAT")} · ${c.scan.universe || 0} PERPS → TOP ${c.scan.top || 0}</div>`;
@@ -92,9 +93,9 @@ function renderTrade(c) {
   const slLabel = p.trail ? `trailing SL · T1·保本锁盈(+0.15R)` : "stop loss";
   $("trade").innerHTML = `<div class="tools"><span class="chip">OPEN · ${opens.length}</span>${chips}</div>
     <div class="big">$${esc(p.symbol)} <span class="pill ${p.side === "long" ? "long" : "short"}">${p.side === "long" ? "LONG 做多" : "SHORT 做空"} ${p.leverage}x</span></div>
-    <div class="${cls(p.upl)}">PnL ${u(p.upl, 2)} · ${u(p.rLive, 2)}R</div>
+    <div class="${cls(p.upl)}">PnL <span data-live="upl" data-pos="ch03:${esc(p.id)}" data-digits="2">${u(p.upl, 2)}</span> · ${u(p.rLive, 2)}R</div>
     <div>entry <span class="mono">${px(p.entry)}</span></div>
-    <div>mark (live) <span class="mono">${px(p.mark)}</span></div>
+    <div>mark (live) <span class="mono" data-live="mark" data-pos="ch03:${esc(p.id)}">${px(p.mark)}</span></div>
     <div>${slLabel} <span class="mono">${esc(p.slText)}</span></div>
     <div>take profit / trail (3.5x ATR · 峰值${u(p.peakR, 2)}R)</div>
     <div>notional / tier ${compactUsd(p.notional)} · ${esc(p.tier || "—")}</div>
@@ -258,5 +259,15 @@ function fmt(ts) {
 }
 
 setInterval(() => { agentIx++; const c = ch(); if (c && snap) { renderAgents(c); if ((c.open || []).length) { ui.pos++; renderDiagram(c); } } }, 3000);
-subscribe((s) => { snap = s; render(); });
-loadSnapshot().then((s) => { snap = s; render(); }).catch((e) => { $("head").textContent = "无法读取快照"; });
+let seenSnap = false;
+watchQuotes({
+  onUpdate(pack) {
+    seenSnap = true;
+    snap = pack.view || pack.raw;
+    if (pack.reason === "tick") return;
+    const quiet = pack.reason === "snapshot" && pack.diff && !pack.diff.first && !pack.diff.generated && !pack.diff.opens.length && !pack.diff.closes.length;
+    if (quiet) return;
+    render();
+  },
+});
+loadSnapshot().then((s) => { if (!seenSnap) { snap = s; render(); } }).catch(() => { if (!seenSnap) $("head").textContent = "无法读取快照"; });
