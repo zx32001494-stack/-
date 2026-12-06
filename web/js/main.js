@@ -99,6 +99,98 @@ function renderGlobal() {
   odo($("g-eq"), num(g.equity, 0));
 }
 
+function controlBox(c) {
+  const cfg = c.config || {};
+  const on = !!cfg.autopilot;
+  const local = !!(snap.runtime && snap.runtime.local);
+  if (!local) {
+    return `<div class="ctrl">
+      <label class="switch"><input type="checkbox" disabled ${on ? "checked" : ""}> 自动开单 ${on ? "开" : "关"}</label>
+      <div class="sub">需在实时看板修改</div>
+    </div>`;
+  }
+  const capital = cfg.capital != null ? Number(cfg.capital) : Number(c.base || 100000);
+  const mode = cfg.marginMode === "usdt" ? "usdt" : "pct";
+  const pctShown = ((cfg.marginPct != null ? Number(cfg.marginPct) : 0.06) * 100);
+  const marginValue = mode === "usdt" ? (cfg.marginUSDT != null ? Number(cfg.marginUSDT) : "") : pctShown;
+  return `<form class="ctrl" data-ctrl="${c.id}" data-capital="${capital}">
+    <label class="switch"><input type="checkbox" data-k="auto" ${on ? "checked" : ""}> 自动开单</label>
+    <label>本金 USDT<input data-k="capital" type="number" min="1" step="0.01" value="${capital}"></label>
+    <label class="switch"><input type="checkbox" data-k="reset"> 用新本金重置账本</label>
+    <label>每单保证金
+      <select data-k="mode">
+        <option value="pct" ${mode === "pct" ? "selected" : ""}>已实现权益 %</option>
+        <option value="usdt" ${mode === "usdt" ? "selected" : ""}>USDT</option>
+      </select>
+    </label>
+    <input data-k="margin" type="number" min="0" step="0.01" value="${marginValue}">
+    <button type="button" data-save="${c.id}">保存</button>
+    <div class="sub" data-k="msg"></div>
+  </form>`;
+}
+
+function askPin() {
+  const mask = $("pinmask");
+  const input = $("pininput");
+  const form = $("pinform");
+  if (!mask || !input || !form) return Promise.resolve(null);
+  input.value = localStorage.getItem("okx-board-pin") || "";
+  mask.hidden = false;
+  input.focus();
+  return new Promise((resolve) => {
+    const finish = (val) => {
+      mask.hidden = true;
+      form.onsubmit = null;
+      const cancel = $("pincancel");
+      if (cancel) cancel.onclick = null;
+      resolve(val);
+    };
+    form.onsubmit = (e) => {
+      e.preventDefault();
+      const pin = input.value.trim();
+      if (!pin) return;
+      localStorage.setItem("okx-board-pin", pin);
+      finish(pin);
+    };
+    const cancel = $("pincancel");
+    if (cancel) cancel.onclick = () => finish(null);
+  });
+}
+
+async function saveControl(channel, form) {
+  const msg = form.querySelector("[data-k=msg]");
+  const pin = await askPin();
+  if (!pin) return;
+  const mode = form.querySelector("[data-k=mode]").value;
+  const margin = Number(form.querySelector("[data-k=margin]").value);
+  const capital = Number(form.querySelector("[data-k=capital]").value);
+  const reset = form.querySelector("[data-k=reset]").checked;
+  const body = {
+    autopilot: form.querySelector("[data-k=auto]").checked,
+    reset,
+  };
+  const previous = Number(form.dataset.capital);
+  if (reset || Math.abs(capital - previous) > 1e-6) body.capital = capital;
+  if (mode === "usdt") body.marginUSDT = margin;
+  else body.marginPct = margin / 100;
+  try {
+    const r = await fetch(`api/control/${channel}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Control-PIN": pin },
+      body: JSON.stringify(body),
+    });
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(data.error || "保存失败");
+    const fresh = await loadSnapshot();
+    snap = fresh;
+    render();
+    const again = document.querySelector(`[data-ctrl="${channel}"] [data-k="msg"]`);
+    if (again) again.textContent = `已保存 ${clock()}（UTC+8） · 纸面`;
+  } catch (e) {
+    if (msg) msg.textContent = e.message || "保存失败";
+  }
+}
+
 function renderDeck() {
   $("deck").innerHTML = (snap.channels || []).map((c) => `
     <article class="card chcard ${c.id === ui.ch ? "on" : ""}" data-ch="${c.id}">
@@ -110,6 +202,7 @@ function renderDeck() {
       </div>
       <canvas class="spark" id="sp-${c.id}"></canvas>
       <div class="foot">胜率 ${((c.nav.winRate || 0) * 100).toFixed(1)}% · PF ${pf(c.nav.pf, c.nav.closed)}<br>${c.openCount ? `在途 ${c.openCount} · 挂单 ${c.pendingCount}` : `已结 ${c.nav.closed} 笔 · 回撤 ${((c.nav.maxDd || 0) * 100).toFixed(1)}%`}</div>
+      ${controlBox(c)}
       ${c.id === "ch03" || c.id === "ch04" ? `<div style="margin-top:6px"><a class="chip" href="${c.id === "ch03" ? "ch03.html" : "ch04.html"}">打开独立看板 ↗</a></div>` : ""}
     </article>`).join("");
   (snap.channels || []).forEach((c) => spark($("sp-" + c.id), c.spark || []));
@@ -123,7 +216,7 @@ function renderSingle() {
     <section class="card section">
       <div class="hd" style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
         <div><h2 style="margin:0">${esc(c.name)} · 实时交易战报</h2>
-        <div class="sub">${esc(c.arch)}${c.verified ? "" : " · 未验证，自动开仓已关闭"}</div>
+        <div class="sub">${esc(c.arch)}${c.verified ? "" : " · 未验证"}${c.config?.autopilot ? "" : " · 自动开单已关闭"}</div>
         <div class="sub">最新同步 ${esc(c.lastSync)} (UTC+8) · ${esc(c.heartbeat.syncLabel)}</div></div>
         <div style="display:flex;gap:8px;align-items:center">${link}<span class="chip ${c.heartbeat.level === "green" ? "" : "amber"}">${esc(c.heartbeat.label)}</span><span class="chip ${cls(c.returnPct)}" data-live="retu" data-ch="${c.id}">${pct(c.returnPct)} (${u(c.returnU, 0)} U)</span></div>
       </div>
@@ -599,9 +692,16 @@ $("cycle").onclick = () => { ui.cycle = !ui.cycle; $("cycle").classList.toggle("
 $("reload").onclick = async () => { try { snap = await loadSnapshot(); render(); } catch (e) { /* noop */ } };
 $("full").onclick = () => { if (!document.fullscreenElement) document.documentElement.requestFullscreen(); else document.exitFullscreen(); };
 $("gear").onclick = () => { if (!$("drawer").innerHTML) renderDrawer(); $("drawer").classList.add("show"); };
+$("deck").addEventListener("click", (e) => {
+  if (e.target.closest(".ctrl")) e.stopPropagation();
+  const btn = e.target.closest("[data-save]");
+  if (!btn) return;
+  const form = btn.closest(".ctrl");
+  if (form) saveControl(btn.dataset.save, form);
+});
 document.body.addEventListener("click", (e) => {
   const card = e.target.closest("[data-ch]");
-  if (card && !e.target.closest("a")) { ui.ch = card.dataset.ch; ui.view = "single"; render(); }
+  if (card && !e.target.closest("a, .ctrl")) { ui.ch = card.dataset.ch; ui.view = "single"; render(); }
 });
 document.addEventListener("keydown", (e) => {
   if (e.target.matches("input,textarea")) return;

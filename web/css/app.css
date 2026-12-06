@@ -63,6 +63,12 @@ h1 { font-size: 20px; margin: 0; letter-spacing: .04em; }
 .kpi .s { color: var(--muted); font-size: 12px; }
 .kpi.g .v { color: var(--green); } .kpi.b .v { color: var(--blue); } .kpi.a .v { color: var(--amber); }
 .chcard { padding: 12px; cursor: pointer; }
+.ctrl { margin-top: 8px; display: flex; flex-direction: column; gap: 6px; font-size: 12px; min-width: 0; }
+.ctrl input, .ctrl select, .ctrl button { width: 100%; max-width: 100%; }
+.ctrl .switch { display: flex; align-items: center; gap: 6px; }
+.ctrl .switch input { width: auto; }
+.pinmask { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,.45); display: flex; align-items: center; justify-content: center; padding: 12px; }
+.pinbox { width: min(360px, 100%); padding: 14px; }
 .chcard.on { border-color: var(--green); box-shadow: 0 0 0 1px var(--green), 0 0 24px rgba(62,242,160,.18); }
 .chcard .hd { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
 .tag { font-family: var(--mono); font-size: 12px; color: var(--gold); }

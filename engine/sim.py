@@ -30,22 +30,36 @@ def realized_equity(state: dict, channel: str) -> float:
     return base + booked
 
 
+def _margin_frac(cfg: dict, realized: float) -> float:
+    """默认用通道的保证金比例。控制面板选了固定 USDT 时，按已实现权益折成比例。"""
+    frac = float(cfg.get("marginPct") or 0.20)
+    if cfg.get("marginMode") != "usdt":
+        return frac
+    try:
+        fixed = float(cfg.get("marginUSDT") or 0)
+    except (TypeError, ValueError):
+        return frac
+    if fixed > 0 and realized > 0:
+        return fixed / realized
+    return frac
+
+
 def _size(state: dict, channel: str, entry: float, sl: float | None = None, frac: float = 1.0, inst: str | None = None) -> tuple[float, float, int, str]:
     """每单保证金是已实现权益的一半，名义价值 = 保证金 × 通道杠杆。有规格时按张取整。"""
     from .sizing import MAX_LEVERAGE, size_coin
 
-    ch = state["channels"][channel]
     cfg = state["config"][channel]
     lev = min(MAX_LEVERAGE, int(cfg["leverage"]))
     _ = frac
     realized = realized_equity(state, channel)
+    margin_frac = _margin_frac(cfg, realized)
     spec = (state.get("_specs") or {}).get(inst) if inst else None
     if inst and spec:
         coin, margin, used, why = size_coin(
             entry, sl or entry, realized, lev, spec,
             float(cfg.get("riskPct") or 0.02),
             cfg.get("maxMinNotional"),
-            float(cfg.get("marginPct") or 0.20),
+            margin_frac,
         )
         if coin <= 0:
             return 0.0, 0.0, lev, why
@@ -54,7 +68,7 @@ def _size(state: dict, channel: str, entry: float, sl: float | None = None, frac
         return 0.0, 0.0, lev, "没有这个合约的面值"
     from .sizing import order_margin
 
-    margin = order_margin(realized, float(cfg.get("marginPct") or 0.20))
+    margin = order_margin(realized, margin_frac)
     qty = margin * lev / entry if entry else 0
     return qty, margin, lev, ""
 

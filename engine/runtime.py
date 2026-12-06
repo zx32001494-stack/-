@@ -535,6 +535,16 @@ class Engine:
             self._publish_locked()
             return ev
 
+    def apply_control(self, channel: str, body: dict) -> dict:
+        """纸面控制。调用前必须已经核对 PIN。这里不下单。"""
+        from .control import apply_control
+
+        with self.lock:
+            result = apply_control(self.state, channel, body)
+            save_state(self.state)
+            self._publish_locked()
+            return result
+
     def set_config(self, channel: str, patch: dict) -> None:
         with self.lock:
             cfg = self.state["config"].setdefault(channel, {})
