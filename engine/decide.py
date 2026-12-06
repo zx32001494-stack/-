@@ -18,6 +18,7 @@ from .filters import (
     geometry_ok,
     regime_ok,
 )
+from .impulse import leg_features
 from .indicators import (
     atr,
     closes_of,
@@ -517,6 +518,7 @@ def build_feature_rows(bars15: list[dict], bars1h: list[dict], bars4h: list[dict
         atrs = atr(bars15[max(0, i - 30) : i + 1], 14)
         out.append(
             {
+                **leg_features(bars15, i),
                 "ts": bar["ts"],
                 "close_ts": close_ts,
                 "o": bar["o"],
