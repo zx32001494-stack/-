@@ -32,8 +32,8 @@ def size_coin(
 ) -> tuple[float, float, int, str]:
     """返回 (币数量, 实际保证金, 实际杠杆, 原因)。原因非空表示跳过。
 
-    保证金是已实现权益的 20%。杠杆 = 风险上限 / (保证金 × 止损%)，再封顶到通道原杠杆。
-    张数向下取整。1 倍仍超风险、不到最小张数、或最小张数名义超过上限，就跳过。
+    保证金是已实现权益的 50%。杠杆 = 风险上限 / (保证金 × 止损%)，再封顶到通道原杠杆。
+    先按这个杠杆算名义，再把张数向下取整。取整后不到最小张数时，若最小一张的止损仍不超过风险上限，就开最小一张。
     """
     spec = spec or {}
     ct = float(spec.get("ctVal") or 0)
@@ -54,20 +54,30 @@ def size_coin(
     if max_min_notional is not None and min_notional > float(max_min_notional) + 1e-9:
         return 0.0, 0.0, 0, f"最小一张名义 {min_notional:.2f}U 超过 {float(max_min_notional):.0f}U"
     cap_loss = realized_equity * float(risk_cap)
-    raw_lev = cap_loss / (margin * stop_pct) if margin * stop_pct else 0.0
+    one_x_loss = margin * stop_pct
     lev_cap = min(MAX_LEVERAGE, max(1, int(leverage or 1)))
-    if raw_lev < 1 - 1e-9:
-        return 0.0, 0.0, 0, f"1倍杠杆止损 {margin * stop_pct:.4f}U 超过风险上限 {cap_loss:.4f}U"
-    lev = min(lev_cap, max(1, int(math.floor(raw_lev + 1e-9))))
-    target = margin * lev
-    steps = math.floor((target / entry) / ct / lot + 1e-9)
+    if one_x_loss > cap_loss + 1e-9:
+        return 0.0, 0.0, 0, f"1倍杠杆止损 {one_x_loss:.4f}U 超过风险上限 {cap_loss:.4f}U"
+    raw_lev = cap_loss / one_x_loss if one_x_loss else 0.0
+    lev_exact = min(float(lev_cap), raw_lev)
+    target = margin * lev_exact
+    step_notional = ct * lot * entry
+    if step_notional <= 0:
+        return 0.0, 0.0, 0, "没有合约面值或最小张数"
+    steps = math.floor(target / step_notional + 1e-8)
     cts = steps * lot
+    min_notional = mn * ct * entry
     if cts + 1e-9 < mn:
-        return 0.0, 0.0, lev, f"保证金 {margin:.4f}U × {lev}x 取整后 {cts:g} 张，不到最小 {mn:g} 张"
+        # 向下取整会掉到最小张数下面。最小一张的止损仍在风险上限内就开最小一张。
+        if min_notional * stop_pct <= cap_loss + 1e-9 and min_notional <= margin * lev_cap + 1e-6:
+            cts = mn
+        else:
+            return 0.0, 0.0, 0, f"取整后不到最小 {mn:g} 张，最小一张止损 {min_notional * stop_pct:.4f}U 超过风险上限 {cap_loss:.4f}U"
     coin = cts * ct
     notional = coin * entry
-    actual_margin = notional / lev
-    loss = coin * stop
+    loss = notional * stop_pct
     if loss > cap_loss + 1e-6:
-        return 0.0, 0.0, lev, f"止损亏损 {loss:.4f}U 超过已实现权益的 {float(risk_cap):.1%}（{cap_loss:.4f}U）"
+        return 0.0, 0.0, 0, f"止损亏损 {loss:.4f}U 超过已实现权益的 {float(risk_cap):.1%}（{cap_loss:.4f}U）"
+    lev = min(lev_cap, max(1, int(math.ceil(notional / margin - 1e-8))))
+    actual_margin = notional / lev
     return coin, actual_margin, lev, ""

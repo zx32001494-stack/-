@@ -2,14 +2,14 @@
   "params": {
     "need4h": true,
     "stop_atr1h": 2.5,
-    "tp1_r": 0.9,
+    "tp1_r": 0.8,
     "er_min": 0.2,
     "time_min": 720,
-    "learn_gate": 0.35,
-    "trail_atr1h": 2.5,
+    "learn_gate": 0.25,
+    "trail_atr1h": 1.8,
     "max_hold_min": 4320,
     "cooldown_min": 120,
-    "max_pos": 3
+    "max_pos": 1
   },
   "symbols": [
     "BTC",
@@ -25,45 +25,19 @@
     "NEAR",
     "ADA"
   ],
-  "tag": "n4_er20_g35_cd120",
+  "tag": "g25_tr18_tp08_cool60",
   "learner": {
     "base": [
-      874.0,
-      2783.0
+      1275.0,
+      3368.0
     ],
-    "stats": {
-      "vol_spike": [
-        358.0,
-        1009.0
-      ],
-      "fast": [
-        560.0,
-        1895.0
-      ],
-      "us_hours": [
-        312.0,
-        976.0
-      ],
-      "wide_stop": [
-        867.0,
-        2754.0
-      ],
-      "er_hi": [
-        514.0,
-        1528.0
-      ],
-      "deep": [
-        246.0,
-        708.0
-      ]
-    },
     "weights": {
-      "vol_spike": 0.0405962161324272,
-      "fast": -0.0184960331448914,
-      "us_hours": 0.00559959520998482,
-      "wide_stop": 0.0007641182075884267,
-      "er_hi": 0.02227952441576936,
-      "deep": 0.03322035472188689
+      "vol_spike": 0.0192,
+      "fast": -0.012,
+      "us_hours": -0.0156,
+      "wide_stop": 0.0012,
+      "er_hi": 0.0137,
+      "deep": 0.0072
     }
   },
   "bounds": {
@@ -159,5 +133,37 @@
       "skippedByLearning": 96,
       "final": 103684.84088628685
     }
-  }
+  },
+  "schemeB": {
+    "equity": 10,
+    "marginPct": 0.5,
+    "riskPct": 0.02,
+    "maxPos": 1,
+    "lossCoolMin": 60,
+    "IS": {
+      "net": -0.0426,
+      "trades": 73,
+      "winRate": 0.534,
+      "pf": 0.99,
+      "maxDd": 0.0863,
+      "maxWinShare": 0.054
+    },
+    "Val": {
+      "net": 0.8694,
+      "trades": 35,
+      "winRate": 0.486,
+      "pf": 1.639,
+      "maxDd": 0.0821,
+      "maxWinShare": 0.149
+    },
+    "OOS": {
+      "net": 0.9102,
+      "trades": 31,
+      "winRate": 0.581,
+      "pf": 1.733,
+      "maxDd": 0.0536,
+      "maxWinShare": 0.112
+    }
+  },
+  "segmentsNote": "segments 是 10 万 U 发布结果。schemeB 是 10 U、同时 1 单。"
 }

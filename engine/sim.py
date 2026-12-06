@@ -83,6 +83,13 @@ def _cooling(ch: dict, inst: str, now: int, gap: int) -> bool:
     return now - last < gap
 
 
+def _loss_cooled(state: dict, channel: str, now: int) -> bool:
+    cfg = (state.get("config") or {}).get(channel) or {}
+    if int(cfg.get("lossCoolMin") or 0) <= 0:
+        return False
+    return now < int(state["channels"][channel].get("lossCoolUntil") or 0)
+
+
 def _enrich(sig: dict, inst: str, qty: float, margin: float, lev: int, now: int, expiry: int, radar: bool) -> dict:
     out = dict(sig)
     out.update(
@@ -97,11 +104,8 @@ def _enrich(sig: dict, inst: str, qty: float, margin: float, lev: int, now: int,
             "radar": radar,
         }
     )
-    if sig.get("layer2"):
-        q2, m2, _ = (0, 0, lev)
-        out["layer2"] = sig["layer2"]
-        out["layer2Qty"] = sig.get("layer2Qty") or 0
-        out["layer2Margin"] = m2
+    out["layer2"] = None
+    out["layer2Qty"] = 0
     return out
 
 
@@ -150,7 +154,7 @@ def try_liquidity_v3(state, inst, bars1m, bars15, bars1h, bars4h, now) -> dict |
     if liq3.LIVE_SYMBOLS and inst.split("-")[0] not in liq3.LIVE_SYMBOLS:
         return None
     p = liq3.params()
-    if _cooling(ch, inst, now, int(p["cooldown_min"]) * 60_000):
+    if _loss_cooled(state, "ch01", now) or _cooling(ch, inst, now, int(p["cooldown_min"]) * 60_000):
         _bump(ch, "cooldown")
         return None
     if any(x["instId"] == inst for x in ch["positions"]):
@@ -231,7 +235,7 @@ def _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now) -> None:
     if not _enabled(state, "ch02"):
         _bump(ch, "autopilot")
         return
-    if _cooling(ch, inst, now, 3 * TF_1H):
+    if _loss_cooled(state, "ch02", now) or _cooling(ch, inst, now, 3 * TF_1H):
         _bump(ch, "cooldown")
         return
     if any(p["instId"] == inst for p in ch["positions"]) or any(p["instId"] == inst for p in ch["plans"]):
@@ -273,7 +277,7 @@ def _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, sy
     if not _enabled(state, "ch03"):
         _bump(ch, "autopilot")
         return
-    if _cooling(ch, inst, now, 6 * TF_1H):
+    if _loss_cooled(state, "ch03", now) or _cooling(ch, inst, now, 6 * TF_1H):
         _bump(ch, "cooldown")
         return
     if any(p["instId"] == inst for p in ch["positions"]):
@@ -316,7 +320,7 @@ def _try_aegis(state, inst, bars15, bars1h, bars4h, bundle, learning, now, symbo
     if not _enabled(state, "ch04"):
         _bump(ch, "autopilot")
         return
-    if _cooling(ch, inst, now, 8 * TF_1H):
+    if _loss_cooled(state, "ch04", now) or _cooling(ch, inst, now, 8 * TF_1H):
         _bump(ch, "cooldown")
         return
     if any(p["instId"] == inst for p in ch["positions"]):

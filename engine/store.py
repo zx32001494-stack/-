@@ -177,6 +177,11 @@ def apply_channel_status(state: dict, path: Path | None = None) -> None:
             cfg["maxMinNotional"] = float(row["maxMinNotional"])
         if "maxPos" in row:
             cfg["maxPos"] = int(row["maxPos"])
+        if "lossCoolMin" in row:
+            cfg["lossCoolMin"] = int(row["lossCoolMin"])
+            ch = state["channels"].get(cid)
+            if ch is not None:
+                ch["lossCoolMin"] = int(row["lossCoolMin"])
 
 
 def load_secrets() -> dict:

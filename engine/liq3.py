@@ -623,6 +623,8 @@ def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int,
     last_exit: dict[str, int] = {}
     skipped_learn = 0
     skips: dict[str, int] = {}
+    streak = 0
+    cool_until = 0
     for tr in paths:
         now = tr["ts"]
         est = learner.estimate(tr["feats"], now)
@@ -631,7 +633,23 @@ def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int,
         for e in [e for e in events if e[0] <= now and not e[2]]:
             realized += e[1]
             e[2] = True
-        open_ = [x for x in open_ if x["exit_ts"] > now]
+        cool_min = int(p.get("loss_cool_min") or 0)
+        if cool_min > 0:
+            closed = [x for x in open_ if x["exit_ts"] <= now]
+            open_ = [x for x in open_ if x["exit_ts"] > now]
+            for x in sorted(closed, key=lambda z: z["exit_ts"]):
+                if x["net"] <= 0:
+                    streak += 1
+                    if streak >= int(p.get("loss_cool_n") or 2):
+                        cool_until = x["exit_ts"] + cool_min * M1
+                        streak = 0
+                else:
+                    streak = 0
+            if now < cool_until:
+                skips["连亏冷静"] = skips.get("连亏冷静", 0) + 1
+                continue
+        else:
+            open_ = [x for x in open_ if x["exit_ts"] > now]
         if tr["inst"] in {x["inst"] for x in open_}:
             continue
         if now - last_exit.get(tr["inst"], 0) < p["cooldown_min"] * M1:
@@ -647,14 +665,14 @@ def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int,
         booked = base + realized
         risk_base = booked if specs is not None else max(base * 0.5, booked)
         if specs is not None:
-            from .sizing import size_coin
+            from .sizing import MARGIN_FRAC, size_coin
 
             if booked <= 0:
                 continue
             qty, _margin, _used_lev, _why = size_coin(
                 tr["entry"], tr["sl"], booked, int(p["lev_cap"]), specs.get(tr["inst"]),
                 float(p.get("risk_cap") or 0.02), p.get("max_min_notional"),
-                float(p.get("margin_frac") or 0.20),
+                float(p.get("margin_frac") or MARGIN_FRAC),
             )
             if qty <= 0:
                 key = (_why or "size").split(" ")[0]
@@ -696,7 +714,11 @@ def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int,
         last_exit[tr["inst"]] = tr["exit_ts"]
     # 资金曲线：已实现 + 持仓盯市（按小时）
     curve = mtm_curve(taken, base, t_start, t_end, price_at)
+    if learner:
+        learner._resolve(t_end + 1)
     out = summarize(taken, curve, base, skipped_learn, learner)
+    if learner:
+        out["learnBase"] = [learner.base[0], learner.base[1]]
     if skips:
         out["skips"] = skips
     return out

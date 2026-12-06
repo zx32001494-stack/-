@@ -186,6 +186,117 @@ def decide_ta(f: dict, er_min: float = CH02_ER_MIN, rvol_min: float = CH02_RVOL_
     }
 
 
+def ta_zone_limit(
+    f: dict,
+    rr_min: float = 1.25,
+    max_dev_atr: float = 0.35,
+    tp1_r: float = 1.6,
+    tp2_r: float = 3.0,
+    er_min: float = CH02_ER_MIN,
+    rvol_min: float = CH02_RVOL_MIN,
+) -> dict | None:
+    """15m 收盘确认后在支撑/阻力挂限价。离区太远（追价盈亏比 < 1.25 或偏离 > 0.35 ATR）不追。"""
+    if not f or not f.get("atr") or not f.get("ema20_15"):
+        return None
+    c, o, h, l = f["c"], f["o"], f["h"], f["l"]
+    a = f["atr"]
+    if not a or a <= 0:
+        return None
+    align = f.get("align") or 0
+    ema = f["ema20_15"]
+    ph, pl = f.get("prior_high"), f.get("prior_low")
+    cands: list[tuple[str, float, str]] = []
+    if align == 1 and l <= ema * 1.002 and c > ema and c >= o:
+        cands.append(("long", ema, "回踩 EMA20"))
+    elif align == -1 and h >= ema * 0.998 and c < ema and c <= o:
+        cands.append(("short", ema, "回踩 EMA20"))
+    if align == 1 and ph is not None and c > ph and c >= o:
+        cands.append(("long", ph, "前高回踩"))
+    elif align == -1 and pl is not None and c < pl and c <= o:
+        cands.append(("short", pl, "前低回踩"))
+    for side, zone, setup in cands:
+        if side == "long":
+            sl = min(l, zone) - 0.25 * a
+            if not (sl < zone <= c):
+                continue
+            risk = zone - sl
+        else:
+            sl = max(h, zone) + 0.25 * a
+            if not (c <= zone < sl):
+                continue
+            risk = sl - zone
+        if risk <= 0:
+            continue
+        if not regime_ok(side, align, f.get("er"), f.get("rvol"), er_min, rvol_min):
+            continue
+        tp1, tp2 = _levels(side, zone, risk, tp1_r, tp2_r)
+        if not geometry_ok(side, zone, sl, tp1):
+            continue
+        dev = abs(c - zone) / a
+        chase_risk = abs(c - sl)
+        chase_rr = abs(tp1 - c) / chase_risk if chase_risk else 0.0
+        if dev > max_dev_atr or chase_rr + 1e-12 < rr_min:
+            continue
+        if risk <= 0 or abs(tp1 - zone) / risk + 1e-12 < rr_min:
+            continue
+        return {
+            "side": side,
+            "entry": zone,
+            "sl": sl,
+            "tp1": tp1,
+            "tp2": tp2,
+            "order": "limit",
+            "model": "A",
+            "grade": "A",
+            "score": 74,
+            "setup": setup,
+            "note": f"限价 {setup} · 偏离 {dev:.2f}ATR",
+            "components": {"ch02.zone": 1, "ch02.trend": 1},
+        }
+    return None
+
+
+def squeeze_break(f: dict, tp1_r: float = CH03_TP1_R, tp2_r: float = CH03_TP2_R, er_min: float = CH03_ER_MIN) -> dict | None:
+    """15m 布林挤压后的收盘突破。只顺 4H/1H，不逆势。"""
+    if not f or not f.get("prev_squeeze") or not f.get("atr"):
+        return None
+    up, lo = f.get("prev_bb_up"), f.get("prev_bb_lo")
+    if up is None or lo is None:
+        return None
+    c = f["c"]
+    align = f.get("align") or 0
+    er = f.get("er") or 0.0
+    if er < er_min or align == 0:
+        return None
+    a = f.get("atr1h") or f["atr"]
+    if c > up and align == 1:
+        side, sl = "long", c - 1.6 * a
+    elif c < lo and align == -1:
+        side, sl = "short", c + 1.6 * a
+    else:
+        return None
+    risk = abs(c - sl)
+    if risk <= 0:
+        return None
+    tp1, tp2 = _levels(side, c, risk, tp1_r, tp2_r)
+    if not geometry_ok(side, c, sl, tp1):
+        return None
+    return {
+        "side": side,
+        "entry": c,
+        "sl": sl,
+        "tp1": tp1,
+        "tp2": tp2,
+        "order": "market",
+        "model": "C",
+        "grade": "B",
+        "score": 66,
+        "setup": "15m 布林挤压突破",
+        "note": f"布林挤压 · ER {er:.2f}",
+        "components": {"ch03.squeeze": 1, "ch03.trend": 1},
+    }
+
+
 def decide_dual(f: dict, er_min: float = CH03_ER_MIN, donchian: int = CH03_DONCHIAN, tp1_r: float = CH03_TP1_R, tp2_r: float = CH03_TP2_R) -> tuple[dict | None, str | None]:
     if not f or not f.get("atr"):
         return None, "指标不足"

@@ -6,6 +6,7 @@ TAKER = 0.0005
 SLIPPAGE = 0.00015
 COST_RATE = TAKER + SLIPPAGE  # 单边：吃单 + 滑点
 ROUND_TRIP = COST_RATE * 2
+MAKER = 0.0002  # OKX USDT 永续挂单。限价成交用这个，不用 0 手续费。
 
 BASE_EQUITY = 10.0
 CHANNEL_IDS = ("ch01", "ch02", "ch03", "ch04")
