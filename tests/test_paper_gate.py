@@ -59,26 +59,27 @@ class AutopilotTests(unittest.TestCase):
 
 
 class TenUsdtTests(unittest.TestCase):
-    def test_five_usdt_margin_rounds_btc(self):
-        # 本金 10 U → 保证金 5 U。5 倍杠杆名义 25 U。ctVal 0.01，lot 0.01。
+    def test_leverage_follows_risk_cap(self):
+        # 保证金 5 U，止损 4%，风险上限 2%（0.20 U）→ 杠杆 = 0.20/(5×0.04) = 1。
         spec = {"ctVal": 0.01, "lotSz": 0.01, "minSz": 0.01}
         entry = 44000.0
-        coin, margin, why = size_coin(entry, entry * 0.98, 10.0, 5, spec)
+        coin, margin, lev, why = size_coin(entry, entry * 0.96, 10.0, 5, spec, 0.02)
         self.assertEqual(why, "")
-        self.assertAlmostEqual(coin, 0.0005)
+        self.assertEqual(lev, 1)
         self.assertAlmostEqual(margin, 4.4)
-        # 止损 6% 时亏损 25U×6%≈1.32U，超过权益的 10%（1U）。
-        coin, margin, why = size_coin(entry, entry * 0.94, 10.0, 5, spec)
+        self.assertAlmostEqual(coin * entry * 0.04, 0.176, places=3)
+        # 止损 20% 时 1 倍也会亏 1 U，超过 0.20 U。
+        coin, margin, lev, why = size_coin(entry, entry * 0.80, 10.0, 5, spec, 0.02)
         self.assertEqual(coin, 0.0)
-        self.assertIn("10%", why)
+        self.assertIn("1倍", why)
 
     def test_loss_shrinks_margin_and_does_not_increase_it(self):
         spec = {"ctVal": 1.0, "lotSz": 0.01, "minSz": 0.01}
         entry = 10.0
-        coin_hi, margin_hi, why = size_coin(entry, entry * 0.99, 20.0, 5, spec)
+        coin_hi, margin_hi, lev, why = size_coin(entry, entry * 0.99, 20.0, 5, spec, 0.02)
         self.assertEqual(why, "")
         self.assertAlmostEqual(margin_hi, 10.0)
-        coin_lo, margin_lo, why = size_coin(entry, entry * 0.99, 8.0, 5, spec)
+        coin_lo, margin_lo, lev, why = size_coin(entry, entry * 0.99, 8.0, 5, spec, 0.02)
         self.assertEqual(why, "")
         self.assertAlmostEqual(margin_lo, 4.0)
         self.assertLess(margin_lo, 5.0)

@@ -41,10 +41,14 @@ def _size(state: dict, channel: str, entry: float, sl: float | None = None, frac
     realized = realized_equity(state, channel)
     spec = (state.get("_specs") or {}).get(inst) if inst else None
     if inst and spec:
-        coin, margin, why = size_coin(entry, sl or entry, realized, lev, spec, float(cfg.get("riskPct") or 0.10))
+        coin, margin, used, why = size_coin(
+            entry, sl or entry, realized, lev, spec,
+            float(cfg.get("riskPct") or 0.02),
+            cfg.get("maxMinNotional"),
+        )
         if coin <= 0:
             return 0.0, 0.0, lev, why
-        return coin, margin, lev, ""
+        return coin, margin, used, ""
     if inst and state.get("_specs") is not None and not spec:
         return 0.0, 0.0, lev, "没有这个合约的面值"
     from .sizing import order_margin

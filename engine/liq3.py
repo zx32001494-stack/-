@@ -600,6 +600,7 @@ def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int,
     taken = []
     last_exit: dict[str, int] = {}
     skipped_learn = 0
+    skips: dict[str, int] = {}
     for tr in paths:
         now = tr["ts"]
         est = learner.estimate(tr["feats"], now)
@@ -615,24 +616,32 @@ def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int,
             continue
         pos_cap = 2 if specs is not None else p["max_pos"]
         if len(open_) >= pos_cap:
+            if specs is not None:
+                skips["仓位已满"] = skips.get("仓位已满", 0) + 1
             continue
         if p["learn_gate"] > 0 and est is not None and est < p["learn_gate"]:
             skipped_learn += 1
             continue
-        risk_base = max(base * 0.5, base + realized)
+        booked = base + realized
+        risk_base = booked if specs is not None else max(base * 0.5, booked)
         if specs is not None:
             from .sizing import size_coin
 
-            qty, _margin, _why = size_coin(
-                tr["entry"], tr["sl"], risk_base, int(p["lev_cap"]), specs.get(tr["inst"]), float(p.get("risk_cap") or 0.10)
+            if booked <= 0:
+                continue
+            qty, _margin, _used_lev, _why = size_coin(
+                tr["entry"], tr["sl"], booked, int(p["lev_cap"]), specs.get(tr["inst"]),
+                float(p.get("risk_cap") or 0.02), p.get("max_min_notional"),
             )
             if qty <= 0:
+                key = (_why or "size").split(" ")[0]
+                skips[key] = skips.get(key, 0) + 1
                 continue
             notional = qty * tr["entry"]
-            # 两笔保证金加起来就是已实现权益，名义合计不超过 杠杆 × 已实现权益。
-            tot = sum(x["notional"] for x in open_)
-            room = risk_base * int(p["lev_cap"]) - tot
-            if notional > room + 1e-6:
+            # 每单保证金不超过已实现权益的一半，两单加起来不超过已实现权益。
+            used_margin = sum(x["notional"] / max(x.get("lev") or 1, 1) for x in open_)
+            if used_margin + _margin > booked * 1.001:
+                skips["保证金占满"] = skips.get("保证金占满", 0) + 1
                 continue
         else:
             risk_cash = risk_base * p["risk_pct"]
@@ -650,7 +659,7 @@ def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int,
                 qty *= room / notional
                 notional = room
         net = qty * tr["unit_net"]
-        rec = dict(tr, qty=qty, notional=notional, net=net, est=est)
+        rec = dict(tr, qty=qty, notional=notional, net=net, est=est, lev=_used_lev if specs is not None else int(p["lev_cap"]))
         # 拆成已实现事件（入场费在入场时扣）
         sgn = 1 if tr["side"] == "long" else -1
         events.append([now, -qty * COST_RATE * tr["entry"], False])
@@ -664,7 +673,10 @@ def portfolio(paths: list[dict], p: dict, base: float, t_start: int, t_end: int,
         last_exit[tr["inst"]] = tr["exit_ts"]
     # 资金曲线：已实现 + 持仓盯市（按小时）
     curve = mtm_curve(taken, base, t_start, t_end, price_at)
-    return summarize(taken, curve, base, skipped_learn, learner)
+    out = summarize(taken, curve, base, skipped_learn, learner)
+    if skips:
+        out["skips"] = skips
+    return out
 
 
 def mtm_curve(taken, base, t_start, t_end, price_at) -> list[tuple[int, float]]:
