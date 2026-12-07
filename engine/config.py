@@ -4,9 +4,10 @@ from __future__ import annotations
 
 TAKER = 0.0005
 SLIPPAGE = 0.00015
-COST_RATE = TAKER + SLIPPAGE  # 单边：吃单 + 滑点
+COST_RATE = TAKER + SLIPPAGE  # 单边：吃单 + 滑点。止损、追踪、时间止损都用这个。
 ROUND_TRIP = COST_RATE * 2
-MAKER = 0.0002  # OKX USDT 永续挂单。限价成交用这个，不用 0 手续费。
+MAKER = 0.0002  # OKX USDT 永续挂单标准费率。CH-02 限价开仓的保守默认。
+MAKER_LOW = 0.00005  # 敏感性对照，不是默认。实盘成交可以更低，不拿来当基准。
 
 BASE_EQUITY = 10.0
 CHANNEL_IDS = ("ch01", "ch02", "ch03", "ch04")
@@ -32,7 +33,7 @@ CHANNELS = {
         "badge": "15m-PA",
         "engine": "TA A/B + RADAR ENGINE",
         "radar": "动态雷达",
-        "arch": "15m 只做效率比够的 4 小时平台突破 · 止损在信号K线外并盖住 15m ATR 与 0.6×1H ATR · 扣费后 TP1 仍至少 0.9R · 连亏 2 笔冷静 60 分钟 · 6 小时时间止损",
+        "arch": "15m 信号后挂 post-only 回踩，挂单费默认 0.02% · 止损在K线外且至少 1×15m ATR，止损按吃单+滑点 · 1.5×1H ATR 追踪，1H 趋势翻转离场 · 18 小时兜底 · 连亏 2 笔冷静 60 分钟",
         "leverage": 5,
         "margin_pct": 0.50,
         "riskPct": 0.02,
@@ -92,7 +93,14 @@ CH04_TP2_FRAC = 0.35
 CH04_TRAIL_ROE = 0.06
 CH04_MIN_SCORE = 56.0
 
-CH02_TIME_STOP_MS = 6 * 3600 * 1000
+CH02_TIME_STOP_MS = 18 * 3600 * 1000
+# 样本内网格（回踩 0.382/0.5，挂单 4/8 根，追踪 1.5/2/2.5 倍 1H ATR，6/18 小时，趋势翻转开/关）
+# 里，净利最高的是回踩一半、4 根内成交、1.5 倍 1H ATR 追踪、18 小时兜底。趋势翻转在这段样本里没有改变任何一笔。
+CH02_PULL = 0.5
+CH02_LIMIT_BARS = 4
+CH02_TRAIL_ATR = 1.5
+CH02_ARM_R = 1.0
+CH02_TREND_EXIT = True
 CH01_TIME_STOP_MS = 6 * 3600 * 1000
 CH03_TIME_STOP_MS = 18 * 3600 * 1000
 CH03_SLOTS = 6

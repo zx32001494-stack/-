@@ -126,6 +126,10 @@ def open_from_signal(state: dict, channel: str, sig: dict, now: int, *, radar: b
         entry_rate=sig.get("entryRate"),
     )
     pos["layer2"] = None
+    pos["exitMode"] = sig.get("exitMode") or ""
+    from .config import COST_RATE as _EXIT
+
+    pos["exitRate"] = sig.get("exitRate", _EXIT)
     ch["cash"] -= pos["entryFeeLeft"]
     ch["positions"].append(pos)
     ch["scan"]["passed"] = ch["scan"].get("passed", 0) + 1
@@ -261,6 +265,30 @@ def resolve_learning(state: dict, marks: dict[str, float], now: int) -> list[str
     return notes if changed else []
 
 
+def post_only_touch(plan: dict, bar: dict) -> str:
+    """post-only：价格要穿过挂单价才成交。跳空穿过撤单。信号那根 K 线不成交。
+
+    返回 fill / cancel / wait。
+    """
+    side = plan["side"]
+    entry = float(plan["entry"])
+    o, h, l = float(bar["o"]), float(bar["h"]), float(bar["l"])
+    if plan.get("afterTs") is not None and bar.get("ts") is not None and int(bar["ts"]) <= int(plan["afterTs"]):
+        return "wait"
+    degenerate = h == l == o
+    if side == "long":
+        if degenerate:
+            return "fill" if l < entry else "wait"
+        if o <= entry:
+            return "cancel"
+        return "fill" if l < entry else "wait"
+    if degenerate:
+        return "fill" if h > entry else "wait"
+    if o >= entry:
+        return "cancel"
+    return "fill" if h > entry else "wait"
+
+
 def fill_plans(state: dict, channel: str, inst: str, bar: dict, now: int) -> None:
     ch = state["channels"][channel]
     kept = []
@@ -271,12 +299,28 @@ def fill_plans(state: dict, channel: str, inst: str, bar: dict, now: int) -> Non
         if plan["expiry"] < now:
             _log(ch, state, now, f"计划过期 {plan['symbol']}", inst, channel)
             continue
+        if plan.get("postOnly"):
+            action = post_only_touch(plan, bar)
+            if action == "wait":
+                kept.append(plan)
+                continue
+            if action == "cancel":
+                _log(ch, state, now, f"跳空穿过，撤单 {plan['symbol']}", inst, channel)
+                continue
+            from .config import MAKER
+
+            plan["entryRate"] = float(plan.get("entryRate") or MAKER)
+            pos = open_from_signal(state, channel, plan, now, radar=plan.get("radar", False))
+            if pos is not None:
+                # 成交这根只认止损。有利的影线可能发生在回踩之前，不能拿来锁盈。
+                manage_position(ch, state, pos, bar, now, bar.get("atr15") or 0.0)
+            continue
         side = plan["side"]
         touched = bar["l"] <= plan["entry"] if side == "long" else bar["h"] >= plan["entry"]
         if touched:
             from .config import MAKER
 
-            plan["entryRate"] = MAKER
+            plan["entryRate"] = float(plan.get("entryRate") or MAKER)
             open_from_signal(state, channel, plan, now, radar=plan.get("radar", False))
             continue
         kept.append(plan)

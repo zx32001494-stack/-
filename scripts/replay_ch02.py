@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""CH-02 纸面走步。用 data/cache 里的 OKX 公共 K 线，比较改规则前后。
+"""CH-02 走步。参数已经按样本内网格写死，这里只重跑三个窗口。
 
-每个窗口单独从 10 U 起步。同时只开 1 单，保证金 50%，止损风险 2%，杠杆不超过通道上限。
-费用是吃单 0.05% 加滑点 0.015%。同一根 15 分钟里先看止损。不改动 data/state.json。
+旧规则：收盘吃单，止损也是吃单加滑点。
+新规则：post-only 回踩。开仓费用挂单 0.02%，另一行用 0.005%。止损仍是吃单加滑点。
+不改 data/state.json。
 """
 from __future__ import annotations
 
@@ -13,33 +14,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from engine.broker import channel_equity, open_from_signal, sample_equity
-from engine.decide import build_feature_rows, decide_impulse, decide_ta
+from engine.broker import channel_equity, sample_equity
+from engine.config import MAKER, MAKER_LOW
 from engine.metrics import max_drawdown, profit_factor
-from engine.sim import TF_1H, _cooling, _enrich, _loss_cooled, _size, maintain_symbol
+from engine.sim import maintain_symbol, place_ch02, settle_ch02_bar
 from engine.store import fresh_state
 from engine.timeutil import fmt_bj
+import engine.config as cfg
 
 CACHE = ROOT / "data" / "cache"
-TF_15 = 15 * 60_000
-
-# 改规则之前的动量参数。12 小时突破那一支没有动。
-OLD = dict(
-    er_min=0.0,
-    ret8_max=0.04,
-    ext_max=0.018,
-    cont_ext=0.008,
-    leg_min=0.015,
-    noise_atr=0.0,
-    noise_atr1h=0.0,
-    climax=None,
-    ema_max=None,
-    allow_near=True,
-    tighten=True,
-    tp1_r=1.05,
-    tp2_r=2.1,
-    min_net_r=0.0,
-)
 
 
 def _read(inst: str, suffix: str) -> list:
@@ -66,24 +49,26 @@ def load_market() -> dict:
 
 
 def prepare(data: dict, specs: dict) -> tuple[dict, dict, int, int]:
+    from engine.decide import build_feature_rows
+
     feats, qvol = {}, {}
     t0, t1 = 10**18, 0
+    tf = 15 * 60_000
     for inst, pack in data.items():
         rows = build_feature_rows(pack["15m"], pack["1H"], pack["4H"])
         if len(rows) < 80:
             continue
         feats[inst] = {r["close_ts"]: r for r in rows}
         ct = float((specs.get(inst) or {}).get("ctVal") or 0)
-        by_close = {}
+        by_close, window, acc = {}, [], 0.0
         if ct > 0:
-            window, acc = [], 0.0
             for b in pack["15m"]:
                 usd = b["vol"] * ct * b["c"]
                 window.append(usd)
                 acc += usd
                 if len(window) > 96:
                     acc -= window.pop(0)
-                by_close[b["ts"] + TF_15] = acc
+                by_close[b["ts"] + tf] = acc
         qvol[inst] = by_close
         t0 = min(t0, rows[0]["close_ts"])
         t1 = max(t1, rows[-1]["close_ts"])
@@ -107,81 +92,22 @@ def _asof(series, ts, ptr):
     return rate
 
 
-def _trips(closed: list[dict]) -> list[dict]:
+def _report(state, start, end) -> dict:
+    ch = state["channels"]["ch02"]
     groups: dict[str, dict] = {}
-    for ev in closed:
+    for ev in ch["closed"]:
         g = ev.get("group") or ev.get("id")
-        row = groups.setdefault(g, {"net": 0.0, "fees": 0.0, "R": 0.0, "model": ev.get("model")})
+        row = groups.setdefault(g, {"net": 0.0, "fees": 0.0, "model": ev.get("model")})
         row["net"] += float(ev.get("netPnl") or 0)
         row["fees"] += float(ev.get("fees") or 0)
-        row["R"] += float(ev.get("R") or 0)
-    return list(groups.values())
-
-
-def replay(feats, data, qvol, start, end, params, cool_min: int) -> dict:
-    state = fresh_state()
-    for cid in ("ch01", "ch03", "ch04"):
-        state["config"][cid]["autopilot"] = False
-    state["config"]["ch02"]["autopilot"] = True
-    state["config"]["ch02"]["lossCoolMin"] = cool_min
-    state["channels"]["ch02"]["lossCoolMin"] = cool_min
-    spec = {"ctVal": 0.001, "lotSz": 0.001, "minSz": 0.001, "tickSz": 0.0001}
-    names = list(feats.keys())
-    state["_specs"] = {inst: spec for inst in names}
-    times = sorted({ts for inst in names for ts in feats[inst] if start <= ts < end})
-    fund_ptr = {inst: [0] for inst in names}
-    ch = state["channels"]["ch02"]
-    for ts in times:
-        marks = {}
-        for inst in names:
-            f = feats[inst].get(ts)
-            if not f:
-                continue
-            marks[inst] = f["c"]
-            bar = {"ts": f["ts"], "o": f["o"], "h": f["h"], "l": f["l"], "c": f["c"], "vol": 0}
-            rate = _asof(data[inst]["funding"], ts, fund_ptr[inst])
-            state["marks"] = marks
-            maintain_symbol(state, inst, bar, ts, f["atr"] or 0, f.get("atr1h") or 0, rate)
-        state["marks"] = marks
-        if not marks:
-            continue
-        sample_equity(ch, channel_equity(ch, marks), ts, None)
-        for inst in names:
-            f = feats[inst].get(ts)
-            if not f:
-                continue
-            if _loss_cooled(state, "ch02", ts) or _cooling(ch, inst, ts, 3 * TF_1H):
-                continue
-            if any(p["instId"] == inst for p in ch["positions"]) or any(p["instId"] == inst for p in ch["plans"]):
-                continue
-            sig = decide_ta(f)
-            if not sig:
-                sig, _why = decide_impulse(f, quote_vol=qvol.get(inst, {}).get(ts), **params)
-            if not sig:
-                continue
-            qty, margin, lev, _why = _size(state, "ch02", sig["entry"], sig["sl"], 1.0, inst=inst)
-            if qty <= 0:
-                continue
-            packed = _enrich(sig, inst, qty, margin, lev, ts, ts + 6 * TF_1H, True)
-            open_from_signal(state, "ch02", packed, ts, radar=True)
-    if times:
-        sample_equity(ch, channel_equity(ch, state.get("marks") or {}), times[-1], None)
-    state.pop("marks", None)
-    state.pop("_specs", None)
-    return state
-
-
-def report(state, start, end) -> dict:
-    ch = state["channels"]["ch02"]
-    trips = _trips(ch["closed"])
+    trips = list(groups.values())
     nets = [t["net"] for t in trips]
     wins = sum(1 for n in nets if n > 0)
     curve = [10.0] + [p["eq"] for p in ch["curve"]]
-    final = curve[-1]
     pf = profit_factor(nets) if nets else None
     return {
         "window": f"{fmt_bj(start)} → {fmt_bj(end)}",
-        "net": round(final - 10.0, 4),
+        "net": round(curve[-1] - 10.0, 4),
         "trades": len(trips),
         "impulse": sum(1 for t in trips if t["model"] == "IMPULSE"),
         "ta": sum(1 for t in trips if t["model"] != "IMPULSE"),
@@ -193,9 +119,50 @@ def report(state, start, end) -> dict:
     }
 
 
+def run(feats, data, qvol, start, end, mode: str, maker: float) -> dict:
+    state = fresh_state()
+    for cid in ("ch01", "ch03", "ch04"):
+        state["config"][cid]["autopilot"] = False
+    state["config"]["ch02"]["autopilot"] = True
+    state["config"]["ch02"]["entryMode"] = mode
+    state["config"]["ch02"]["makerRate"] = maker
+    state["config"]["ch02"]["lossCoolMin"] = 60
+    state["channels"]["ch02"]["lossCoolMin"] = 60
+    spec = {"ctVal": 0.001, "lotSz": 0.001, "minSz": 0.001, "tickSz": 0.0000001}
+    names = list(feats)
+    state["_specs"] = {inst: spec for inst in names}
+    times = sorted({ts for inst in names for ts in feats[inst] if start <= ts < end})
+    fund = {inst: [0] for inst in names}
+    ch = state["channels"]["ch02"]
+    for ts in times:
+        marks = {}
+        for inst in names:
+            f = feats[inst].get(ts)
+            if not f:
+                continue
+            marks[inst] = f["c"]
+            bar = {"ts": f["ts"], "o": f["o"], "h": f["h"], "l": f["l"], "c": f["c"]}
+            rate = _asof(data[inst]["funding"], ts, fund[inst])
+            state["marks"] = marks
+            maintain_symbol(state, inst, bar, ts, f.get("atr") or 0, f.get("atr1h") or 0, rate)
+        state["marks"] = marks
+        if marks:
+            sample_equity(ch, channel_equity(ch, marks), ts, None)
+        for inst in names:
+            f = feats[inst].get(ts)
+            if not f:
+                continue
+            if mode == "limit":
+                settle_ch02_bar(state, inst, f, ts)
+            place_ch02(state, inst, f, ts, qvol.get(inst, {}).get(ts))
+    if times:
+        sample_equity(ch, channel_equity(ch, state.get("marks") or {}), times[-1], None)
+    return _report(state, start, end)
+
+
 def main() -> None:
     if not (CACHE / "symbols.json").exists():
-        print("缺少 data/cache。先跑 scripts/fetch_long.py，并让 symbols.json 带上要回放的合约。")
+        print("缺少 data/cache/symbols.json")
         return
     specs = {}
     spec_path = CACHE / "specs.json"
@@ -203,12 +170,15 @@ def main() -> None:
         specs = json.loads(spec_path.read_text(encoding="utf-8"))
     data = load_market()
     feats, qvol, t0, t1 = prepare(data, specs)
-    parts = bounds(t0, t1)
-    print(f"样本 {fmt_bj(t0)} → {fmt_bj(t1)}  合约 {len(feats)}")
-    for seg, (start, end) in parts.items():
-        for name, params, cool in (("baseline", OLD, 0), ("new", {}, 60)):
-            state = replay(feats, data, qvol, start, end, params, cool)
-            row = report(state, start, end)
+    print(f"样本 {fmt_bj(t0)} → {fmt_bj(t1)}  合约 {len(feats)}", flush=True)
+    _ = cfg.CH02_PULL
+    for seg, (start, end) in bounds(t0, t1).items():
+        for name, mode, maker in (
+            ("old", "market", 0.0),
+            ("maker20", "limit", MAKER),
+            ("maker05", "limit", MAKER_LOW),
+        ):
+            row = run(feats, data, qvol, start, end, mode, maker)
             row["name"] = f"{seg}:{name}"
             print(json.dumps(row, ensure_ascii=False), flush=True)
 

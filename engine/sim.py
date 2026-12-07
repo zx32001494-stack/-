@@ -256,48 +256,112 @@ def _try_liquidity(state, inst, bars15, bars1h, bars4h, now) -> None:
     learn_watch(state, "ch01", inst, sig["side"], sig["entry"], sig.get("components") or {}, now, 8 * TF_15)
 
 
-def _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now) -> None:
+def settle_ch02_bar(state, inst: str, f: dict, now: int) -> None:
+    """15 分钟收盘用整根 K 线走出场。每个收盘只跑一次。轮询里的最新价只检查已经挂上的止损。"""
+    from .broker import manage_position
+
     ch = state["channels"]["ch02"]
+    bar_ts = int(f.get("ts") or 0)
+    bar = {
+        "ts": bar_ts,
+        "o": f["o"],
+        "h": f["h"],
+        "l": f["l"],
+        "c": f["c"],
+        "atr1h": f.get("atr1h") or 0.0,
+        "atr15": f.get("atr") or 0.0,
+        "trend1h": f.get("trend1h"),
+    }
+    for pos in list(ch["positions"]):
+        if pos.get("instId") != inst or pos.get("qty", 0) <= 0:
+            continue
+        if int(pos.get("ch02ExitTs") or 0) == bar_ts:
+            continue
+        pos["ch02ExitTs"] = bar_ts
+        manage_position(ch, state, pos, bar, now, f.get("atr") or 0.0)
+
+
+def place_ch02(state, inst: str, f: dict, now: int, quote_vol: float | None = None) -> None:
+    """CH-02 默认挂 post-only 回踩。entryMode=market 时按收盘吃单，给出场对照。"""
+    import engine.config as cfg
+    from .broker import _log, _push_event, open_from_signal
+    from .config import MAKER
+    from .decide import ch02_pullback_limit, decide_impulse, decide_ta
+
+    ch = state["channels"]["ch02"]
+    conf = state["config"]["ch02"]
     if not _enabled(state, "ch02"):
         _bump(ch, "autopilot")
         return
     if _loss_cooled(state, "ch02", now) or _cooling(ch, inst, now, 3 * TF_1H):
         _bump(ch, "cooldown")
         return
-    if any(p["instId"] == inst for p in ch["positions"]) or any(p["instId"] == inst for p in ch["plans"]):
+    mode = conf.get("entryMode") or "limit"
+    if any(p.get("qty", 0) > 0 for p in ch["positions"]):
         _bump(ch, "open")
         return
-    from .decide import build_feature_rows, decide_impulse, decide_ta
-
-    rows = build_feature_rows(bars15, bars1h, bars4h)
-    sig = decide_ta(rows[-1]) if rows else None
-    if not sig and rows:
-        sig, _why = decide_impulse(rows[-1], quote_vol=_quote_vol(bundle))
-    _ = learning
+    if any(p["instId"] == inst for p in ch["plans"]):
+        _bump(ch, "open")
+        return
+    if mode == "limit" and ch["plans"]:
+        _bump(ch, "open")
+        return
+    sig = decide_ta(f)
+    if not sig:
+        sig, _why = decide_impulse(f, quote_vol=quote_vol)
     if not sig:
         _bump(ch, "no_setup")
         return
+    if mode == "limit":
+        sig = ch02_pullback_limit(sig, f)
+        if not sig:
+            _bump(ch, "no_setup")
+            return
+        sig["entryRate"] = float(conf.get("makerRate") or MAKER)
+        sig["afterTs"] = int(f.get("ts") or 0)
+        sig["exitMode"] = "trail"
+        expiry = now + int(cfg.CH02_LIMIT_BARS) * TF_15
+    else:
+        sig["exitMode"] = "partial"
+        sig.pop("entryRate", None)
+        expiry = now + 6 * TF_1H
     qty, margin, lev, why = _size(state, "ch02", sig["entry"], sig["sl"], 1.0, inst=inst)
     if qty <= 0:
         _bump(ch, "lot")
-        from .broker import _log
-
         _log(ch, state, now, f"SKIP {inst.split('-')[0]} · {why}", inst, "ch02")
         return
-    sig = _enrich(sig, inst, qty, margin, lev, now, now + 6 * TF_1H, True)
+    sig = _enrich(sig, inst, qty, margin, lev, now, expiry, True)
+    sig["expiry"] = expiry
     if sig["order"] == "limit":
-        ch["plans"] = [p for p in ch["plans"] if p["instId"] != inst]
-        if len(ch["plans"]) >= 12:
-            ch["plans"] = ch["plans"][-11:]
         ch["plans"].append(sig)
         ch["scan"]["passed"] = ch["scan"].get("passed", 0) + 1
-        from .broker import _log, _push_event
-
         _push_event(ch, now, f"挂单 {sig['symbol']} {sig['side']} @{sig['entry']:.6g} · {sig['score']:.0f}分", "OPEN")
         _log(ch, state, now, f"PLAN {sig['symbol']} {sig['note']}", inst, "ch02")
     else:
         open_from_signal(state, "ch02", sig, now, radar=True)
     learn_watch(state, "ch02", inst, sig["side"], sig["entry"], sig.get("components") or {}, now, 8 * TF_15)
+
+
+def _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now) -> None:
+    _ = learning
+    from .broker import fill_plans
+    from .decide import build_feature_rows
+
+    if bars15:
+        last = bars15[-1]
+        # 先让上一根挂单在这根收盘里成交。新挂单要等下一根。
+        fill_plans(
+            state,
+            "ch02",
+            inst,
+            {"ts": last["ts"], "o": last["o"], "h": last["h"], "l": last["l"], "c": last["c"], "atr15": 0.0},
+            now,
+        )
+    rows = build_feature_rows(bars15, bars1h, bars4h) if bars15 and bars1h else []
+    if not rows:
+        return
+    settle_ch02_bar(state, inst, rows[-1], now)
+    place_ch02(state, inst, rows[-1], now, _quote_vol(bundle))
 
 
 def _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, symbol, bundle) -> None:

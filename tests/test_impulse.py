@@ -78,6 +78,14 @@ def _down_then_leg():
             h = shelf * 1.008
             l = shelf
             px = c
+        elif i == 830:
+            # 跌破之后向上回踩，穿过挂单价，但打不到止损。
+            o = px
+            h = o * 1.028
+            l = o * 0.996
+            c = o * 1.004
+            vol = 220.0
+            px = c
         elif 824 <= i < 832:
             # 收盘跌破平台。高点离收盘约 1.2%，结构止损放得进 2.5%，扣费后 TP1 仍有利润。
             o = px
@@ -360,13 +368,18 @@ class WalkTests(unittest.TestCase):
                 opened.append(now_pos[-1])
         self.assertTrue(opened, "下跌这一腿没有开出空单")
         self.assertTrue(all(p["side"] == "short" for p in opened))
-        self.assertEqual(len(state["channels"]["ch02"]["positions"]), 1)
-        posn = state["channels"]["ch02"]["positions"][0]
-        self.assertEqual(posn["side"], "short")
-        self.assertGreater(posn["feesPaid"], 0)
         self.assertLessEqual(len(state["channels"]["ch02"]["positions"]), 1)
-        # 反弹段没有把空单换成多单。
-        self.assertNotEqual(posn["side"], "long")
+        held = state["channels"]["ch02"]["positions"]
+        closed = state["channels"]["ch02"]["closed"]
+        self.assertTrue(held or closed)
+        for p in held:
+            self.assertEqual(p["side"], "short")
+            self.assertGreater(p["feesPaid"], 0)
+        for ev in closed:
+            self.assertEqual(ev["side"], "short")
+            self.assertGreater(ev["fees"], 0)
+        # 反弹段没有开出多单。
+        self.assertTrue(all(p["side"] == "short" for p in held))
 
     def test_ch03_stagnant_trade_exits_on_the_close(self):
         p = pos("ch03", sl=90, tp1=110, tp2=120, opened=0)

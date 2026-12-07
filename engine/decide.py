@@ -870,6 +870,66 @@ def decide_impulse(
     }, ""
 
 
+def ch02_pullback_limit(sig: dict, f: dict, pull: float | None = None) -> dict | None:
+    """信号收盘之后，在这根 K 线内部挂 post-only 回踩。止损在极值外，并且离挂单价至少 1 倍 15m ATR。"""
+    import engine.config as cfg
+
+    if not sig or not f or not f.get("atr"):
+        return None
+    pull = cfg.CH02_PULL if pull is None else float(pull)
+    if pull <= 0 or pull >= 1:
+        return None
+    side = sig["side"]
+    c, h, l = float(f["c"]), float(f["h"]), float(f["l"])
+    a = float(f["atr"])
+    if c <= 0 or a <= 0 or h <= l:
+        return None
+    if side == "long":
+        limit = c - pull * (c - l)
+        structural = l - 0.15 * a
+        if not (l < limit < c):
+            return None
+    elif side == "short":
+        limit = c + pull * (h - c)
+        structural = h + 0.15 * a
+        if not (c < limit < h):
+            return None
+    else:
+        return None
+    sl, why = _impulse_stop(side, limit, structural, a, 0.0, 1.0, 0.0, False, None)
+    if sl is None:
+        return None
+    # 止损必须在信号 K 线极值的外面，不能只是离挂单价够远、却还落在这根 K 线里。
+    if side == "long" and sl > l:
+        return None
+    if side == "short" and sl < h:
+        return None
+    if stop_pct(limit, sl) + 1e-12 < a / limit:
+        return None
+    risk = abs(limit - sl)
+    tp1, tp2 = _levels(side, limit, risk, 2.0, 4.0)
+    if not geometry_ok(side, limit, sl, tp1):
+        return None
+    fee = cfg.MAKER + COST_RATE * (1.0 + tp1 / limit)
+    net_r = (abs(tp1 - limit) / limit - fee) / (risk / limit)
+    if net_r < 0.9:
+        return None
+    out = dict(sig)
+    out.update(
+        {
+            "entry": limit,
+            "sl": sl,
+            "tp1": tp1,
+            "tp2": tp2,
+            "order": "limit",
+            "postOnly": True,
+            "exitMode": "trail",
+            "note": f"回踩挂单 · 止损 {stop_pct(limit, sl) * 100:.2f}%",
+        }
+    )
+    return out
+
+
 def judge_setups(
     bars15: list[dict],
     bars1h: list[dict],
