@@ -69,7 +69,7 @@ def fresh_state() -> dict:
         "learning": {"components": {}, "watch": []},
         "config": {
             "ch01": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": True, "autopilot": True},
-            "ch02": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False},
+            "ch02": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False, "lossCoolMin": 60},
             "ch03": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False},
             "ch04": {"marginPct": 0.50, "leverage": 3, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False, "lossCoolMin": 60},
         },
@@ -80,6 +80,7 @@ def fresh_state() -> dict:
         "view": {"tickers": {}, "rows": [], "doctor": {}, "ws": {"connected": False, "msgs": 0, "error": ""}},
     }
     # 连亏两笔后冷静 60 分钟。平仓记账读的是通道上的分钟数。
+    state["channels"]["ch02"]["lossCoolMin"] = 60
     state["channels"]["ch04"]["lossCoolMin"] = 60
     return state
 
@@ -129,8 +130,12 @@ def ensure_account_base(state: dict) -> bool:
         return False
     learning = state.get("learning") or {"components": {}, "watch": []}
     for cid in CHANNEL_IDS:
-        cash = channel_equity_base((state.get("config") or {}).get(cid))
-        state["channels"][cid] = fresh_channel(cash)
+        cfg = (state.get("config") or {}).get(cid) or {}
+        cash = channel_equity_base(cfg)
+        ch = fresh_channel(cash)
+        if cfg.get("lossCoolMin"):
+            ch["lossCoolMin"] = int(cfg["lossCoolMin"])
+        state["channels"][cid] = ch
     state["learning"] = learning
     state["logs"] = []
     state["cycle"] = 0

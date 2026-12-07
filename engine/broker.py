@@ -51,12 +51,13 @@ def record_event(ch: dict, ev: dict, now: int) -> None:
         ch["closed"] = ch["closed"][-5000:]
     ch["cash"] += ev["cashDelta"]
     mins = int(ch.get("lossCoolMin") or 0)
+    need = max(1, int(ch.get("lossCoolCount") or 2))
     if mins > 0 and not ev.get("partial"):
         if ev.get("netPnl", 0) <= 0:
             ch["lossStreak"] = int(ch.get("lossStreak") or 0) + 1
         else:
             ch["lossStreak"] = 0
-        if ch["lossStreak"] >= 2:
+        if ch["lossStreak"] >= need:
             ch["lossCoolUntil"] = int(ev.get("closedAt") or now) + mins * 60_000
             ch["lossStreak"] = 0
     side = "LONG" if ev["side"] == "long" else "SHORT"
