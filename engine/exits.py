@@ -243,6 +243,43 @@ def _ch02_htf(pos: dict, bar: dict, now: int) -> list[dict]:
     return []
 
 
+def _ch02_slow(pos: dict, bar: dict, now: int) -> list[dict]:
+    """慢趋势出场：止损优先，日线方向没了就走，浮盈之后用 ATR 追踪。"""
+    import engine.config as cfg
+
+    side = pos["side"]
+    just_opened = int(pos.get("openedAt") or 0) == int(now)
+    if hit_sl(side, _adv(side, bar), pos["sl"]):
+        kind = pos.get("slKind") or "hard"
+        reason = "ATR追踪止盈" if kind == "trail" else "触及止损"
+        ev = close_all(pos, pos["sl"], reason, "TRAIL_STOP" if kind == "trail" else "STOP_LOSS", now)
+        return [ev] if ev else []
+    if just_opened:
+        return []
+    hold = int(cfg.CH02_SLOW_HOLD_MS or 0)
+    if hold and now - int(pos.get("openedAt") or 0) >= hold:
+        days = max(1, hold // (24 * 3600 * 1000))
+        ev = close_all(pos, bar["c"], f"满{days}天时间止损离场", "TIME_STOP", now)
+        return [ev] if ev else []
+    trend = bar.get("trendDaily")
+    if trend is not None:
+        want = 1 if side == "long" else -1
+        if int(trend) != want:
+            ev = close_all(pos, bar["c"], "日线趋势结束", "TREND_FLIP", now)
+            return [ev] if ev else []
+    atr = float(bar.get("atrSlow") or 0.0)
+    mult = float(cfg.CH02_SLOW_TRAIL or pos.get("atrMult") or cfg.CH02_SLOW_ATR)
+    if atr > 0 and mult > 0:
+        _update_peak(pos, _fav(side, bar))
+        risk = abs(float(pos["entry"]) - float(pos.get("sl0") or pos["sl"]))
+        peak = float(pos.get("peakPx") or pos["entry"])
+        if risk > 0 and abs(peak - float(pos["entry"])) + 1e-12 >= risk:
+            trail = peak - mult * atr if side == "long" else peak + mult * atr
+            set_sl(pos, trail, "trail")
+            pos["trailOn"] = True
+    return []
+
+
 def ch02_on_bar(pos: dict, bar: dict, now: int) -> list[dict]:
     if pos.get("closed") or pos["qty"] <= 0:
         return []
@@ -250,6 +287,8 @@ def ch02_on_bar(pos: dict, bar: dict, now: int) -> list[dict]:
         return _ch02_partial(pos, bar, now)
     if pos.get("exitMode") == "htf":
         return _ch02_htf(pos, bar, now)
+    if pos.get("exitMode") == "slow":
+        return _ch02_slow(pos, bar, now)
     import engine.config as cfg
 
     side = pos["side"]

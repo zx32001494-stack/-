@@ -160,14 +160,17 @@ def consider_entries(state: dict, inst: str, bundle: dict, now: int, *, allow_15
     bars15 = bundle.get("15m") or []
     bars1h = bundle.get("1H") or []
     bars4h = bundle.get("4H") or []
-    mode = (state["config"].get("ch02") or {}).get("entryMode") or "htf"
+    mode = (state["config"].get("ch02") or {}).get("entryMode") or "slow"
+    bars1d = bundle.get("1D") or []
     if allow_15m and len(bars15) >= 60 and len(bars1h) >= 60:
         _try_liquidity(state, inst, bars15, bars1h, bars4h, now)
-        if mode != "htf":
+        if mode not in ("htf", "slow"):
             _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now)
     if allow_1h and len(bars1h) >= 60:
         if mode == "htf":
             _try_ch02_htf(state, inst, bars1h, bars4h, bundle.get("funding"), now)
+        if mode == "slow" and len(bars4h) >= 80 and len(bars1d) >= 120:
+            _try_ch02_slow(state, inst, bars4h, bars1d, now)
         _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, symbol, bundle)
         _try_aegis(state, inst, bars15, bars1h, bars4h, bundle, learning, now, symbol)
 
@@ -286,7 +289,7 @@ def settle_ch02_bar(state, inst: str, f: dict, now: int) -> None:
 
 
 def place_ch02(state, inst: str, f: dict, now: int, quote_vol: float | None = None) -> None:
-    """CH-02 默认挂 post-only 回踩。entryMode=market 时按收盘吃单，给出场对照。"""
+    """15 分钟路径。entryMode 为 slow 或 htf 时不从这里开仓。"""
     import engine.config as cfg
     from .broker import _log, _push_event, open_from_signal
     from .config import MAKER
@@ -300,8 +303,8 @@ def place_ch02(state, inst: str, f: dict, now: int, quote_vol: float | None = No
     if _loss_cooled(state, "ch02", now) or _cooling(ch, inst, now, 3 * TF_1H):
         _bump(ch, "cooldown")
         return
-    mode = conf.get("entryMode") or "htf"
-    if mode == "htf":
+    mode = conf.get("entryMode") or "slow"
+    if mode in ("htf", "slow"):
         return
     if any(p.get("qty", 0) > 0 for p in ch["positions"]):
         _bump(ch, "open")
@@ -346,6 +349,79 @@ def place_ch02(state, inst: str, f: dict, now: int, quote_vol: float | None = No
     else:
         open_from_signal(state, "ch02", sig, now, radar=True)
     learn_watch(state, "ch02", inst, sig["side"], sig["entry"], sig.get("components") or {}, now, 8 * TF_15)
+
+
+def _try_ch02_slow(state, inst, bars4h, bars1d, now) -> None:
+    """慢趋势。4 小时回踩或日线对齐，同一根 K 线只处理一次。"""
+    import engine.config as cfg
+    from .broker import _log, fill_plans, manage_position, open_from_signal
+    from .config import MAKER
+    from .slow import build_1d_rows, build_4h_rows, slow_1d_signal, slow_4h_signal, slow_limit
+
+    ch = state["channels"]["ch02"]
+    conf = state["config"]["ch02"]
+    if not _enabled(state, "ch02"):
+        return
+    kind = cfg.CH02_SLOW_KIND
+    fast, mid, slow_n = cfg.CH02_SLOW_FAST, cfg.CH02_SLOW_MID, cfg.CH02_SLOW_SLOW
+    if kind == "1d":
+        rows = build_1d_rows(bars1d, fast, mid, slow_n)
+    else:
+        rows = build_4h_rows(bars4h, bars1d, fast, mid, slow_n)
+    if not rows:
+        return
+    f = rows[-1]
+    if int(f["close_ts"]) > int(now) + 60_000:
+        return
+    seen = state.setdefault("ch02SlowSeen", {})
+    key = f"{inst}:{kind}"
+    if int(seen.get(key) or 0) == int(f["ts"]):
+        return
+    seen[key] = int(f["ts"])
+    bar = {
+        "ts": f["ts"],
+        "o": f["o"],
+        "h": f["h"],
+        "l": f["l"],
+        "c": f["c"],
+        "atrSlow": f["atr"],
+        "trendDaily": f["trend"],
+    }
+    if conf.get("entryStyle") == "maker":
+        fill_plans(state, "ch02", inst, bar, now)
+    for pos in list(ch["positions"]):
+        if pos.get("instId") != inst or pos.get("qty", 0) <= 0 or pos.get("exitMode") != "slow":
+            continue
+        if int(pos.get("ch02ExitTs") or 0) == int(f["ts"]):
+            continue
+        pos["ch02ExitTs"] = int(f["ts"])
+        manage_position(ch, state, pos, bar, now, f["atr"])
+    if _loss_cooled(state, "ch02", now) or _cooling(ch, inst, now, 4 * TF_1H):
+        return
+    if any(p.get("qty", 0) > 0 for p in ch["positions"]) or ch["plans"]:
+        return
+    sig, _why = slow_1d_signal(f) if kind == "1d" else slow_4h_signal(f)
+    if not sig:
+        return
+    if conf.get("entryStyle") == "maker":
+        sig = slow_limit(sig, f)
+        if not sig:
+            return
+        sig["entryRate"] = float(conf.get("makerRate") or MAKER)
+        sig["afterTs"] = int(f["ts"])
+        expiry = now + (2 * 24 * 60 * 60 * 1000 if kind == "1d" else 2 * 4 * 60 * 60 * 1000)
+    else:
+        expiry = now + int(cfg.CH02_SLOW_HOLD_MS)
+    qty, margin, lev, why = _size(state, "ch02", sig["entry"], sig["sl"], 1.0, inst=inst)
+    if qty <= 0:
+        _log(ch, state, now, f"SKIP {inst.split('-')[0]} · {why}", inst, "ch02")
+        return
+    sig = _enrich(sig, inst, qty, margin, lev, now, expiry, True)
+    sig["expiry"] = expiry
+    if sig["order"] == "limit":
+        ch["plans"].append(sig)
+    else:
+        open_from_signal(state, "ch02", sig, now, radar=True)
 
 
 def _try_ch02_htf(state, inst, bars1h, bars4h, funding, now) -> None:

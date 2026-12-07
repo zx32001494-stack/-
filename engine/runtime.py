@@ -171,8 +171,9 @@ class Engine:
                 c15 = _closed(self.okx.candles(inst, "15m", 200))
                 c1 = _closed(self.okx.candles(inst, "1H", 300))
                 # 4H 不齐的话 align 永远是 0，下跌突破会被趋势过滤整段丢掉。
-                # 300 根够 4 小时 10/20/50 均线。
+                # 300 根 4 小时够回踩；300 根日线够 20/50/100。
                 c4 = _closed(self.okx.candles(inst, "4H", 300))
+                c1d = _closed(self.okx.candles(inst, "1D", 300))
                 hist = []
                 try:
                     hist = self.okx.oi_history(inst)
@@ -189,6 +190,7 @@ class Engine:
                     "15m": c15,
                     "1H": c1,
                     "4H": c4,
+                    "1D": c1d,
                     "oiChg": oi_chg,
                     "oiUsd": oi_usd,
                     "sparkOi": spark,
