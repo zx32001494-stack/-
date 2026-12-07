@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from .config import COST_RATE
 from .filters import (
     CH01_TP1_R,
     CH01_TP2_R,
@@ -644,15 +645,24 @@ _EXT_MAX = 0.018
 _CONT_EXT = 0.008
 _IMPULSE_RVOL = 1.2
 _SMALL_CAP_VOL = 30_000_000
+# 止损至少盖住一根 15m ATR，并且盖住 1H ATR 的六成。更窄的止损会被山寨 2–5 分钟影线一次打满。
+_NOISE_ATR = 1.0
+_NOISE_ATR1H = 0.6
+# 扣掉往返吃单和滑点之后，TP1 至少还剩 0.9R。不够就不开，而不是把止损收到成本里面。
+_MIN_NET_R = 0.9
 
 
-def _impulse_level(f: dict, side: str) -> tuple[float | None, bool]:
-    """返回 (被突破的价位, 是否延续)。延续表示上一根收盘已经站在价位外面。"""
+def _impulse_level(f: dict, side: str, allow_near: bool = False) -> tuple[float | None, bool]:
+    """返回 (被突破的 4 小时平台, 是否延续)。
+
+    延续表示上一根收盘已经站在平台外面。默认不用更近的 8 根高低点：
+    那一档只是两小时内的局部低点，价格往往还没离开上一段平台。
+    """
     c = f["c"]
     prev = f.get("prev_close")
     if side == "short":
         level = f.get("fast_low")
-        nearer = f.get("low8")
+        nearer = f.get("low8") if allow_near else None
         if level is None or c >= level:
             if nearer is not None and c < nearer:
                 level = nearer
@@ -661,7 +671,7 @@ def _impulse_level(f: dict, side: str) -> tuple[float | None, bool]:
         cont = prev is not None and prev < level
         return level, cont
     level = f.get("fast_high")
-    nearer = f.get("high8")
+    nearer = f.get("high8") if allow_near else None
     if level is None or c <= level:
         if nearer is not None and c > nearer:
             level = nearer
@@ -671,11 +681,82 @@ def _impulse_level(f: dict, side: str) -> tuple[float | None, bool]:
     return level, cont
 
 
-def decide_impulse(f: dict, quote_vol: float | None = None) -> tuple[dict | None, str]:
-    """15m 顺势动量。只做还没走远的突破，高周期仍向下时不做多，阳线反弹不做空。
+def _impulse_stop(
+    side: str,
+    entry: float,
+    structural: float,
+    atr: float,
+    atr1h: float,
+    noise_atr: float,
+    noise_atr1h: float,
+    tighten: bool,
+    level: float | None,
+) -> tuple[float | None, str]:
+    """结构止损放在信号 K 线极值外面。放不进 2.5% 就放弃，不把止损收进这根 K 线里。
 
-    12 小时新低那一档仍由 decide_ta 负责。这里补的是：高周期已经同向，
-    但价格还没击穿 12 小时极值、只是击穿了近 4 小时平台的那一腿。
+    结构止损比噪音带更近时，才向外放到噪音带。噪音带本身超过 2.5% 说明这个合约
+    的日常波动装不进风险上限。
+    """
+    if entry <= 0:
+        return None, "指标不足"
+    if tighten and noise_atr <= 0 and noise_atr1h <= 0:
+        sl = fresh_stop(side, entry, structural, level, atr)
+        if sl is None:
+            return None, "止损放不进风险上限"
+        return sl, ""
+    if side == "short" and structural <= entry:
+        return None, "止损放不进风险上限"
+    if side == "long" and structural >= entry:
+        return None, "止损放不进风险上限"
+    dist = stop_pct(entry, structural)
+    noise = max(MIN_STOP_PCT, noise_atr * (atr or 0.0) / entry, noise_atr1h * (atr1h or 0.0) / entry)
+    if noise > MAX_STOP_PCT + 1e-9:
+        return None, "波动大于风险上限，不做"
+    if dist > MAX_STOP_PCT + 1e-9:
+        return None, "止损放不进风险上限"
+    if dist + 1e-9 < noise:
+        structural = entry * (1 + noise) if side == "short" else entry * (1 - noise)
+    if side == "short" and structural <= entry:
+        return None, "止损放不进风险上限"
+    if side == "long" and structural >= entry:
+        return None, "止损放不进风险上限"
+    if not (MIN_STOP_PCT - 1e-9 <= stop_pct(entry, structural) <= MAX_STOP_PCT + 1e-9):
+        return None, "止损放不进风险上限"
+    return structural, ""
+
+
+def _net_r(entry: float, sl: float, tp1: float) -> float:
+    stop = stop_pct(entry, sl)
+    if stop <= 0 or entry <= 0:
+        return 0.0
+    reward = abs(tp1 - entry) / entry
+    fee = COST_RATE * (1.0 + tp1 / entry)
+    return (reward - fee) / stop
+
+
+def decide_impulse(
+    f: dict,
+    quote_vol: float | None = None,
+    *,
+    er_min: float = CH02_ER_MIN,
+    ret8_max: float = _RET8_CHASE,
+    ext_max: float = _EXT_MAX,
+    cont_ext: float = _CONT_EXT,
+    leg_min: float = _LEG_MIN,
+    noise_atr: float = _NOISE_ATR,
+    noise_atr1h: float = _NOISE_ATR1H,
+    climax: float | None = None,
+    ema_max: float | None = None,
+    allow_near: bool = False,
+    tighten: bool = False,
+    tp1_r: float = CH02_TP1_R,
+    tp2_r: float = CH02_TP2_R,
+    min_net_r: float = _MIN_NET_R,
+) -> tuple[dict | None, str]:
+    """15m 顺势动量。只做还没走远的 4 小时平台突破。
+
+    高周期效率比不够、止损会落在信号 K 线里面、或者扣费后 TP1 不够 0.9R 时不开。
+    12 小时新低那一档仍由 decide_ta 负责。
     """
     if not f or not f.get("atr") or f.get("fast_low") is None or f.get("fast_high") is None:
         return None, "指标不足"
@@ -688,6 +769,7 @@ def decide_impulse(f: dict, quote_vol: float | None = None) -> tuple[dict | None
     t4 = int(f.get("trend4h") or 0)
     rv = float(f.get("rvol") or 0)
     ret8 = float(f.get("ret8") or 0)
+    er = float(f.get("er") or 0)
     small = quote_vol is not None and float(quote_vol) < _SMALL_CAP_VOL
     atr_pct = a / c
 
@@ -710,27 +792,28 @@ def decide_impulse(f: dict, quote_vol: float | None = None) -> tuple[dict | None
         return None, "4H 仍向上，不逆势做空"
     if side == "long" and t4 < 0:
         return None, "4H 仍向下，不逆势做多"
+    if er < er_min:
+        return None, "效率比不够，震荡不做"
     need_rv = 1.5 if small else _IMPULSE_RVOL
     if small and t4 != (-1 if side == "short" else 1):
         return None, "小盘需要 4H 同向"
     if rv < need_rv:
         return None, "量能不足"
     leg = -ret8 if side == "short" else ret8
-    if leg < max(_LEG_MIN, atr_pct):
+    if leg < max(leg_min, atr_pct):
         return None, "这段波动还不够"
-    if leg > _RET8_CHASE:
+    if leg > ret8_max:
         return None, "波动已走完，不追"
     if side == "short" and int(f.get("dn_bars") or 0) < 4:
         return None, "下跌 K 线不够连续"
     if side == "long" and int(f.get("up_bars") or 0) < 4:
         return None, "上涨 K 线不够连续"
-    level, cont = _impulse_level(f, side)
+    level, cont = _impulse_level(f, side, allow_near=allow_near)
     if level is None:
-        return None, "没有击穿近端高低点"
+        return None, "没有击穿近 4 小时平台"
     ext = (level - c) / c if side == "short" else (c - level) / c
-    # 新鲜破位最多离开平台 1.8%，否则止损放不进 2.5% 的风险上限。
-    # 上一根已经收在平台外时，再离开 0.8% 就算在追。
-    if ext > _EXT_MAX or (cont and ext > _CONT_EXT):
+    # 新鲜破位最多离开平台 ext_max。上一根已经收在平台外时，再离开 cont_ext 就算在追。
+    if ext > ext_max or (cont and ext > cont_ext):
         return None, "突破已走远，不追"
     loc = float(f.get("close_loc") if f.get("close_loc") is not None else 0.5)
     if side == "short" and loc > 0.45:
@@ -738,14 +821,27 @@ def decide_impulse(f: dict, quote_vol: float | None = None) -> tuple[dict | None
     if side == "long" and loc < 0.55:
         return None, "收盘不在上沿，不追"
     h, l = float(f["h"]), float(f["l"])
+    if climax is not None and atr_pct > 0 and (h - l) / c > climax * atr_pct:
+        return None, "这根 K 线已经走完，不追"
+    ema = f.get("ema20_15")
+    if ema_max is not None and a > 0 and ema:
+        stretch = (c - float(ema)) / a if side == "long" else (float(ema) - c) / a
+        if stretch > ema_max:
+            return None, "偏离均线太远，不追"
     structural = (h + 0.15 * a) if side == "short" else (l - 0.15 * a)
-    sl = fresh_stop(side, c, structural, level, a)
+    sl, why = _impulse_stop(
+        side, c, structural, a, float(f.get("atr1h") or 0.0),
+        noise_atr, noise_atr1h, tighten, level,
+    )
     if sl is None:
-        return None, "止损放不进风险上限"
+        return None, why or "止损放不进风险上限"
     risk = abs(c - sl)
-    tp1, tp2 = _levels(side, c, risk, CH02_TP1_R, CH02_TP2_R)
+    tp1, tp2 = _levels(side, c, risk, tp1_r, tp2_r)
     if not geometry_ok(side, c, sl, tp1):
         return None, "TP1 覆盖不了往返成本"
+    net_r = _net_r(c, sl, tp1)
+    if net_r + 1e-12 < min_net_r:
+        return None, "TP1 扣费后利润不够"
     both = t4 == (-1 if side == "short" else 1)
     zh = "下跌" if side == "short" else "上涨"
     return {
@@ -764,12 +860,74 @@ def decide_impulse(f: dict, quote_vol: float | None = None) -> tuple[dict | None
         "components": {"ch02.impulse": 1, "ch02.trend": 1},
         "checks": [
             {"name": "高周期", "ok": True, "detail": "4H/1H" if both else "1H"},
-            {"name": "近端突破", "ok": True, "detail": "未走远"},
+            {"name": "效率比", "ok": er >= er_min, "detail": f"ER {er:.2f}"},
+            {"name": "近端突破", "ok": True, "detail": "4小时平台"},
             {"name": "量能", "ok": rv >= need_rv, "detail": f"RVOL {rv:.2f}"},
-            {"name": "成本倍数", "ok": True, "detail": "TP1 ≥ 3×往返成本"},
+            {"name": "止损", "ok": True, "detail": f"{abs(c - sl) / c * 100:.2f}% 在K线外"},
+            {"name": "成本倍数", "ok": True, "detail": f"TP1 净 {net_r:.2f}R"},
             {"name": "不追反弹" if side == "short" else "顺势", "ok": True, "detail": "收盘确认"},
         ],
     }, ""
+
+
+def ch02_pullback_limit(sig: dict, f: dict, pull: float | None = None) -> dict | None:
+    """信号收盘之后，在这根 K 线内部挂 post-only 回踩。止损在极值外，并且离挂单价至少 1 倍 15m ATR。"""
+    import engine.config as cfg
+
+    if not sig or not f or not f.get("atr"):
+        return None
+    pull = cfg.CH02_PULL if pull is None else float(pull)
+    if pull <= 0 or pull >= 1:
+        return None
+    side = sig["side"]
+    c, h, l = float(f["c"]), float(f["h"]), float(f["l"])
+    a = float(f["atr"])
+    if c <= 0 or a <= 0 or h <= l:
+        return None
+    if side == "long":
+        limit = c - pull * (c - l)
+        structural = l - 0.15 * a
+        if not (l < limit < c):
+            return None
+    elif side == "short":
+        limit = c + pull * (h - c)
+        structural = h + 0.15 * a
+        if not (c < limit < h):
+            return None
+    else:
+        return None
+    sl, why = _impulse_stop(side, limit, structural, a, 0.0, 1.0, 0.0, False, None)
+    if sl is None:
+        return None
+    # 止损必须在信号 K 线极值的外面，不能只是离挂单价够远、却还落在这根 K 线里。
+    if side == "long" and sl > l:
+        return None
+    if side == "short" and sl < h:
+        return None
+    if stop_pct(limit, sl) + 1e-12 < a / limit:
+        return None
+    risk = abs(limit - sl)
+    tp1, tp2 = _levels(side, limit, risk, 2.0, 4.0)
+    if not geometry_ok(side, limit, sl, tp1):
+        return None
+    fee = cfg.MAKER + COST_RATE * (1.0 + tp1 / limit)
+    net_r = (abs(tp1 - limit) / limit - fee) / (risk / limit)
+    if net_r < 0.9:
+        return None
+    out = dict(sig)
+    out.update(
+        {
+            "entry": limit,
+            "sl": sl,
+            "tp1": tp1,
+            "tp2": tp2,
+            "order": "limit",
+            "postOnly": True,
+            "exitMode": "trail",
+            "note": f"回踩挂单 · 止损 {stop_pct(limit, sl) * 100:.2f}%",
+        }
+    )
+    return out
 
 
 def judge_setups(

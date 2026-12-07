@@ -98,28 +98,83 @@ class Ch02Rules(unittest.TestCase):
     def test_time_stop(self):
         p = pos("ch02", opened=0)
         ev = ch02_on_bar(p, bar(101, 99, 100.4), CH02_TIME_STOP_MS + 5)
-        self.assertEqual(ev[0]["reason"], "满6h时间止损离场")
+        hours = CH02_TIME_STOP_MS // (3600 * 1000)
+        self.assertEqual(ev[0]["reason"], f"满{hours}h时间止损离场")
 
-    def test_time_stop_label_is_six_hours(self):
-        self.assertEqual(CH02_TIME_STOP_MS, 6 * 3600 * 1000)
+    def test_time_stop_is_eighteen_hours(self):
+        self.assertEqual(CH02_TIME_STOP_MS, 18 * 3600 * 1000)
 
-    def test_partial_then_breakeven(self):
-        p = pos("ch02", tp1=108, tp2=120, sl=95)
-        ev = ch02_on_bar(p, bar(108, 100, 107), 1)
-        self.assertEqual(ev[0]["reason"], "阶梯锁盈止盈")
-        self.assertAlmostEqual(p["qty"], 3.5)
-        self.assertAlmostEqual(p["sl"], 100)
-        ev = ch02_on_bar(p, bar(100.5, 100, 100.2), 2)
-        self.assertEqual(ev[0]["reason"], "保本/移动止盈")
+    def test_trail_arms_after_one_r_and_uses_one_hour_atr(self):
+        p = pos("ch02", entry=100, sl=98, tp1=110, tp2=120)
+        p["openedAt"] = 0
+        quiet = {"o": 100, "h": 101.5, "l": 99.5, "c": 101, "atr1h": 1.0, "trend1h": 1}
+        self.assertEqual(ch02_on_bar(p, quiet, 1), [])
+        self.assertAlmostEqual(p["sl"], 98)
+        armed = {"o": 101, "h": 103, "l": 100.5, "c": 102.5, "atr1h": 1.0, "trend1h": 1}
+        self.assertEqual(ch02_on_bar(p, armed, 2), [])
+        self.assertAlmostEqual(p["sl"], 101.5)
+        hit = {"o": 102, "h": 102.2, "l": 100.9, "c": 101.2, "atr1h": 1.0, "trend1h": 1}
+        ev = ch02_on_bar(p, hit, 3)
+        self.assertEqual(ev[0]["reason"], "1H追踪止盈")
+        self.assertAlmostEqual(ev[0]["exit"], 101.5)
 
-    def test_runner_to_tp2(self):
-        p = pos("ch02", tp1=108, tp2=115, sl=95)
-        ch02_on_bar(p, bar(111, 101, 110), 1)
-        self.assertTrue(p["tp1Done"])
-        self.assertAlmostEqual(p["qty"], 3.5)
-        ev = ch02_on_bar(p, bar(115, 112, 114), 2)
-        self.assertEqual(ev[-1]["reason"], "触及TP2全止盈")
-        self.assertTrue(p["closed"])
+    def test_trend_flip_exits_at_the_close(self):
+        p = pos("ch02", entry=100, sl=97, tp1=110, tp2=120)
+        p["openedAt"] = 0
+        ev = ch02_on_bar(p, {"o": 100.2, "h": 100.8, "l": 99.6, "c": 99.9, "atr1h": 1.0, "trend1h": -1}, 2)
+        self.assertEqual(ev[0]["reason"], "1H趋势翻转离场")
+        self.assertAlmostEqual(ev[0]["exit"], 99.9)
+
+    def test_fill_bar_does_not_trail_on_the_earlier_high(self):
+        p = pos("ch02", entry=100, sl=98, tp1=110, tp2=120)
+        p["openedAt"] = 5
+        ev = ch02_on_bar(p, {"o": 101, "h": 104, "l": 99.2, "c": 100.1, "atr1h": 1.0, "trend1h": 1}, 5)
+        self.assertEqual(ev, [])
+        self.assertAlmostEqual(p["sl"], 98)
+
+
+class Ch02FeeAndFill(unittest.TestCase):
+    def test_post_only_waits_for_a_later_bar_and_cancels_a_gap(self):
+        from engine.broker import fill_plans, post_only_touch
+        from engine.config import COST_RATE, MAKER
+        from engine.store import fresh_state
+
+        plan = {
+            "instId": "BTC-USDT-SWAP", "symbol": "BTC", "side": "long", "entry": 99.0,
+            "sl": 97.0, "tp1": 103.0, "tp2": 107.0, "qty": 1.0, "margin": 5.0, "leverage": 2,
+            "order": "limit", "postOnly": True, "afterTs": 1_000, "expiry": 9_000_000,
+            "entryRate": MAKER, "exitMode": "trail", "model": "IMPULSE", "score": 70,
+            "setup": "15m 顺势上涨", "note": "", "components": {},
+        }
+        self.assertEqual(post_only_touch(plan, {"ts": 1_000, "o": 100, "h": 101, "l": 98, "c": 99}), "wait")
+        self.assertEqual(post_only_touch(plan, {"ts": 2_000, "o": 98.5, "h": 99.5, "l": 98.0, "c": 99}), "cancel")
+        self.assertEqual(post_only_touch(plan, {"ts": 2_000, "o": 100, "h": 100.4, "l": 99.2, "c": 99.6}), "wait")
+        self.assertEqual(post_only_touch(plan, {"ts": 2_000, "o": 100, "h": 100.2, "l": 98.8, "c": 99.4}), "fill")
+
+        state = fresh_state()
+        state["config"]["ch02"]["autopilot"] = True
+        ch = state["channels"]["ch02"]
+        ch["plans"] = [dict(plan)]
+        fill_plans(state, "ch02", "BTC-USDT-SWAP", {"ts": 1_000, "o": 100, "h": 101, "l": 97, "c": 99}, 1_000 + 15 * 60_000)
+        self.assertEqual(len(ch["positions"]), 0)
+        self.assertEqual(len(ch["plans"]), 1)
+        fill_plans(state, "ch02", "BTC-USDT-SWAP", {"ts": 2_000, "o": 100, "h": 100.5, "l": 98.5, "c": 99.2}, 2_000 + 15 * 60_000)
+        self.assertEqual(len(ch["positions"]), 1)
+        posn = ch["positions"][0]
+        self.assertAlmostEqual(posn["entryFeeLeft"], 99.0 * MAKER)
+        self.assertAlmostEqual(posn["exitRate"], COST_RATE)
+        self.assertGreater(posn["exitRate"], posn["entryFeeLeft"] / (99.0 * posn["qty"]))
+
+    def test_stop_exit_pays_taker_not_maker(self):
+        from engine.config import COST_RATE, MAKER
+
+        p = pos("ch02", entry=100, sl=98, qty=2, opened=0)
+        p["exitRate"] = COST_RATE
+        p["entryFeeLeft"] = 100 * 2 * MAKER
+        ev = ch02_on_bar(p, {"o": 100, "h": 100.2, "l": 97.5, "c": 98.2, "atr1h": 1.0, "trend1h": 1}, 10)
+        self.assertEqual(ev[0]["reason"], "触及止损")
+        exit_fee = 98 * 2 * COST_RATE
+        self.assertAlmostEqual(ev[0]["fees"], 100 * 2 * MAKER + exit_fee)
 
 
 class Ch03Rules(unittest.TestCase):

@@ -169,7 +169,7 @@ def mark_upl(pos: dict, price: float) -> float:
     if pos.get("closed") or pos["qty"] <= 0 or price <= 0:
         return 0.0
     gross = gross_pnl(pos["side"], pos["entry"], price, pos["qty"])
-    exit_fee = side_cost(price * pos["qty"])
+    exit_fee = side_cost(price * pos["qty"], pos.get("exitRate"))
     return gross - exit_fee + pos.get("funding", 0.0)
 
 
@@ -184,7 +184,7 @@ def realize(pos: dict, qty: float, price: float, reason: str, reason_code: str, 
     gross = gross_pnl(pos["side"], pos["entry"], price, qty)
     portion = qty / pos["qty"]
     entry_fee = pos["entryFeeLeft"] * portion
-    exit_fee = side_cost(price * qty)
+    exit_fee = side_cost(price * qty, pos.get("exitRate"))
     fund = pos["funding"] * portion
     fees = entry_fee + exit_fee
     net = net_pnl(gross, fees, fund)

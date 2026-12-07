@@ -13,7 +13,6 @@ from .accounting import (
 )
 from .config import (
     CH01_TIME_STOP_MS,
-    CH02_TIME_STOP_MS,
     CH03_TIME_STOP_MS,
     CH03_T1_R,
     CH03_TRAIL_ATR,
@@ -191,20 +190,136 @@ def ch03_on_bar(pos: dict, bar: dict, now: int, atr: float) -> list[dict]:
     return events
 
 
-def ch02_on_bar(pos: dict, bar: dict, now: int) -> list[dict]:
-    if pos.get("closed") or pos["qty"] <= 0:
-        return []
+def _ch02_partial(pos: dict, bar: dict, now: int) -> list[dict]:
+    """改限价追踪之前的出场：TP1 减仓，剩下的用 15m ATR 跟着。对照回放仍用 6 小时。"""
     stopped = _stop_or_time(
         pos,
         bar,
         now,
-        CH02_TIME_STOP_MS,
+        6 * 3600 * 1000,
         "满6h时间止损离场",
         {"hard": "触及止损", "be": "保本/移动止盈", "trail": "阶梯锁盈止盈", "lock": "阶梯锁盈止盈"},
     )
     if stopped is not None:
         return stopped
     return _partial_and_runner(pos, bar, now, pos.get("atr") or 0.0, 1.4, "阶梯锁盈止盈")
+
+
+def _ch02_htf(pos: dict, bar: dict, now: int) -> list[dict]:
+    """1 小时突破的出场：先止损，趋势没了就走，浮盈之后用 ATR 追踪。"""
+    import engine.config as cfg
+
+    side = pos["side"]
+    just_opened = int(pos.get("openedAt") or 0) == int(now)
+    if hit_sl(side, _adv(side, bar), pos["sl"]):
+        kind = pos.get("slKind") or "hard"
+        reason = "ATR追踪止盈" if kind == "trail" else "触及止损"
+        ev = close_all(pos, pos["sl"], reason, "TRAIL_STOP" if kind == "trail" else "STOP_LOSS", now)
+        return [ev] if ev else []
+    if just_opened:
+        return []
+    hold = int(cfg.CH02_HTF_HOLD_MS or 0)
+    if hold and now - int(pos.get("openedAt") or 0) >= hold:
+        hours = max(1, hold // (3600 * 1000))
+        ev = close_all(pos, bar["c"], f"满{hours}h时间止损离场", "TIME_STOP", now)
+        return [ev] if ev else []
+    trend = bar.get("trend4h")
+    if trend is not None:
+        want = 1 if side == "long" else -1
+        # 横盘只是不再开新仓。已经持有的单要等 4 小时方向反过来才平。
+        if int(trend) == -want:
+            ev = close_all(pos, bar["c"], "4H趋势结束", "TREND_FLIP", now)
+            return [ev] if ev else []
+    atr = float(bar.get("atr1h") or 0.0)
+    mult = float(cfg.CH02_HTF_TRAIL or pos.get("atrMult") or cfg.CH02_HTF_ATR)
+    if atr > 0 and mult > 0:
+        _update_peak(pos, _fav(side, bar))
+        risk = abs(float(pos["entry"]) - float(pos.get("sl0") or pos["sl"]))
+        peak = float(pos.get("peakPx") or pos["entry"])
+        if risk > 0 and abs(peak - float(pos["entry"])) + 1e-12 >= risk:
+            trail = peak - mult * atr if side == "long" else peak + mult * atr
+            set_sl(pos, trail, "trail")
+            pos["trailOn"] = True
+    return []
+
+
+def _ch02_slow(pos: dict, bar: dict, now: int) -> list[dict]:
+    """慢趋势出场：止损优先，日线方向没了就走，浮盈之后用 ATR 追踪。"""
+    import engine.config as cfg
+
+    side = pos["side"]
+    just_opened = int(pos.get("openedAt") or 0) == int(now)
+    if hit_sl(side, _adv(side, bar), pos["sl"]):
+        kind = pos.get("slKind") or "hard"
+        reason = "ATR追踪止盈" if kind == "trail" else "触及止损"
+        ev = close_all(pos, pos["sl"], reason, "TRAIL_STOP" if kind == "trail" else "STOP_LOSS", now)
+        return [ev] if ev else []
+    if just_opened:
+        return []
+    hold = int(cfg.CH02_SLOW_HOLD_MS or 0)
+    if hold and now - int(pos.get("openedAt") or 0) >= hold:
+        days = max(1, hold // (24 * 3600 * 1000))
+        ev = close_all(pos, bar["c"], f"满{days}天时间止损离场", "TIME_STOP", now)
+        return [ev] if ev else []
+    trend = bar.get("trendDaily")
+    if trend is not None:
+        want = 1 if side == "long" else -1
+        if int(trend) != want:
+            ev = close_all(pos, bar["c"], "日线趋势结束", "TREND_FLIP", now)
+            return [ev] if ev else []
+    atr = float(bar.get("atrSlow") or 0.0)
+    mult = float(cfg.CH02_SLOW_TRAIL or pos.get("atrMult") or cfg.CH02_SLOW_ATR)
+    if atr > 0 and mult > 0:
+        _update_peak(pos, _fav(side, bar))
+        risk = abs(float(pos["entry"]) - float(pos.get("sl0") or pos["sl"]))
+        peak = float(pos.get("peakPx") or pos["entry"])
+        if risk > 0 and abs(peak - float(pos["entry"])) + 1e-12 >= risk:
+            trail = peak - mult * atr if side == "long" else peak + mult * atr
+            set_sl(pos, trail, "trail")
+            pos["trailOn"] = True
+    return []
+
+
+def ch02_on_bar(pos: dict, bar: dict, now: int) -> list[dict]:
+    if pos.get("closed") or pos["qty"] <= 0:
+        return []
+    if pos.get("exitMode") == "partial":
+        return _ch02_partial(pos, bar, now)
+    if pos.get("exitMode") == "htf":
+        return _ch02_htf(pos, bar, now)
+    if pos.get("exitMode") == "slow":
+        return _ch02_slow(pos, bar, now)
+    import engine.config as cfg
+
+    side = pos["side"]
+    just_opened = int(pos.get("openedAt") or 0) == int(now)
+    if hit_sl(side, _adv(side, bar), pos["sl"]):
+        kind = pos.get("slKind") or "hard"
+        reason = "1H追踪止盈" if kind == "trail" else "触及止损"
+        ev = close_all(pos, pos["sl"], reason, "TRAIL_STOP" if kind == "trail" else "STOP_LOSS", now)
+        return [ev] if ev else []
+    if just_opened:
+        return []
+    if cfg.CH02_TIME_STOP_MS and now - int(pos.get("openedAt") or 0) >= cfg.CH02_TIME_STOP_MS:
+        hours = max(1, int(cfg.CH02_TIME_STOP_MS // (3600 * 1000)))
+        ev = close_all(pos, bar["c"], f"满{hours}h时间止损离场", "TIME_STOP", now)
+        return [ev] if ev else []
+    trend = bar.get("trend1h")
+    if cfg.CH02_TREND_EXIT and trend in (1, -1):
+        against = (side == "long" and int(trend) < 0) or (side == "short" and int(trend) > 0)
+        if against:
+            ev = close_all(pos, bar["c"], "1H趋势翻转离场", "TREND_FLIP", now)
+            return [ev] if ev else []
+    atr1h = float(bar.get("atr1h") or 0.0)
+    if atr1h > 0:
+        _update_peak(pos, _fav(side, bar))
+        risk = abs(float(pos["entry"]) - float(pos.get("sl0") or pos["sl"]))
+        if risk > 0 and abs(float(pos.get("peakPx") or pos["entry"]) - float(pos["entry"])) + 1e-12 >= cfg.CH02_ARM_R * risk:
+            peak = float(pos["peakPx"])
+            trail = peak - cfg.CH02_TRAIL_ATR * atr1h if side == "long" else peak + cfg.CH02_TRAIL_ATR * atr1h
+            set_sl(pos, trail, "trail")
+            pos["trailOn"] = True
+    return []
 
 
 def ch01_on_bar(pos: dict, bar: dict, now: int, atr: float) -> list[dict]:

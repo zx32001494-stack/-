@@ -4,9 +4,10 @@ from __future__ import annotations
 
 TAKER = 0.0005
 SLIPPAGE = 0.00015
-COST_RATE = TAKER + SLIPPAGE  # 单边：吃单 + 滑点
+COST_RATE = TAKER + SLIPPAGE  # 单边：吃单 + 滑点。止损、追踪、时间止损都用这个。
 ROUND_TRIP = COST_RATE * 2
-MAKER = 0.0002  # OKX USDT 永续挂单。限价成交用这个，不用 0 手续费。
+MAKER = 0.0002  # OKX USDT 永续挂单标准费率。CH-02 限价开仓的保守默认。
+MAKER_LOW = 0.00005  # 敏感性对照，不是默认。实盘成交可以更低，不拿来当基准。
 
 BASE_EQUITY = 10.0
 CHANNEL_IDS = ("ch01", "ch02", "ch03", "ch04")
@@ -32,7 +33,7 @@ CHANNELS = {
         "badge": "15m-PA",
         "engine": "TA A/B + RADAR ENGINE",
         "radar": "动态雷达",
-        "arch": "15m 价格行为确认 · 顺势突破近端平台 · 高周期向下不做多 · 已走完的波动不追 · TP1 后保本并阶梯锁盈 · 6 小时时间止损",
+        "arch": "日线 20/50/100 同向才做 4H 回踩，横盘不开 · ADX≥18 且快线斜率同向 · 止损取 3×4H ATR 与回踩极值中更远的一边，宽过 3.8% 跳过 · 盈利后 3×4H ATR 追踪，日线不再同向按收盘平 · 90 天兜底 · 吃单 0.05%+滑点 0.015% · 连亏 2 笔冷静 60 分钟",
         "leverage": 5,
         "margin_pct": 0.50,
         "riskPct": 0.02,
@@ -92,7 +93,32 @@ CH04_TP2_FRAC = 0.35
 CH04_TRAIL_ROE = 0.06
 CH04_MIN_SCORE = 56.0
 
-CH02_TIME_STOP_MS = 6 * 3600 * 1000
+CH02_TIME_STOP_MS = 18 * 3600 * 1000
+# 1 小时突破。数值先放一组，样本内网格结束后改成选中的那组。
+CH02_HTF_DON = 24
+CH02_HTF_ATR = 3.0
+CH02_HTF_TRAIL = 3.0
+CH02_HTF_FUND = 0.0
+CH02_HTF_EXT = 2.0
+CH02_HTF_HOLD_MS = 168 * 3600 * 1000
+# 慢趋势。只在 2023-11-20 到 2025-05-29 这段样本内比较过，然后写死。
+# 比较过 4 小时回踩和日线开仓、20/50/100 与 10/30/60、ADX 18 与 25、止损 2 倍与 3 倍 ATR。
+# 日线止损大多宽过 3.8%，开不出仓。下面这组是样本内净利最高、并且至少 30 笔的一组。
+CH02_SLOW_KIND = "4h"
+CH02_SLOW_FAST = 20
+CH02_SLOW_MID = 50
+CH02_SLOW_SLOW = 100
+CH02_SLOW_ADX = 18.0
+CH02_SLOW_ATR = 3.0
+CH02_SLOW_TRAIL = 3.0
+CH02_SLOW_HOLD_MS = 90 * 24 * 3600 * 1000
+# 样本内网格（回踩 0.382/0.5，挂单 4/8 根，追踪 1.5/2/2.5 倍 1H ATR，6/18 小时，趋势翻转开/关）
+# 里，净利最高的是回踩一半、4 根内成交、1.5 倍 1H ATR 追踪、18 小时兜底。趋势翻转在这段样本里没有改变任何一笔。
+CH02_PULL = 0.5
+CH02_LIMIT_BARS = 4
+CH02_TRAIL_ATR = 1.5
+CH02_ARM_R = 1.0
+CH02_TREND_EXIT = True
 CH01_TIME_STOP_MS = 6 * 3600 * 1000
 CH03_TIME_STOP_MS = 18 * 3600 * 1000
 CH03_SLOTS = 6

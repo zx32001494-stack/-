@@ -53,9 +53,10 @@ def _agg(bars, n):
 
 
 def _down_then_leg():
-    """慢跌确立 1H/4H 向下，中途留一根深针，使 12 小时低点远低于后来的平台破位。"""
+    """慢跌确立 1H/4H 向下，中途留一根深针，接着横一段，再收盘跌破这段平台。"""
     bars = []
     px = 120.0
+    shelf = None
     for i in range(900):
         vol = 100.0
         if i == 790:
@@ -64,18 +65,40 @@ def _down_then_leg():
             c = px - 0.05
             h = px + 0.02
             px = c
-        elif 824 <= i < 832:
+        elif i == 808:
+            shelf = px
+            o = shelf * 1.002
+            c = shelf * 1.001
+            h = shelf * 1.008
+            l = shelf
+            px = c
+        elif 808 < i < 824:
+            o = shelf * 1.002
+            c = shelf * 1.001
+            h = shelf * 1.008
+            l = shelf
+            px = c
+        elif i == 830:
+            # 跌破之后向上回踩，穿过挂单价，但打不到止损。
             o = px
-            c = px * 0.9965
-            h = o + 0.01
-            l = c - 0.01
+            h = o * 1.028
+            l = o * 0.996
+            c = o * 1.004
+            vol = 220.0
+            px = c
+        elif 824 <= i < 832:
+            # 收盘跌破平台。高点离收盘约 1.2%，结构止损放得进 2.5%，扣费后 TP1 仍有利润。
+            o = px
+            c = px * 0.994
+            h = c * 1.012
+            l = c * 0.998
             vol = 480.0
             px = c
         elif 832 <= i < 840:
             o = px
             c = px * 1.002
-            h = c + 0.04
-            l = o - 0.02
+            h = c * 1.004
+            l = o * 0.998
             vol = 180.0
             px = c
         else:
@@ -249,12 +272,78 @@ class ImpulseTests(unittest.TestCase):
             self.assertNotIn("当前无信号", text)
 
 
+class IncidentTests(unittest.TestCase):
+    """2026-12-07 四笔纸面单的特征。新规则都不应再开。"""
+
+    def test_wld_comp_act_are_chop_and_esp_stop_does_not_fit(self):
+        wld = {
+            "o": 0.2054, "h": 0.2055, "l": 0.2027, "c": 0.2039,
+            "atr": 0.0021785714285714286, "atr1h": 0.0038285714285714333,
+            "rvol": 1.6931392603247053, "er": 0.3113772455089817,
+            "fast_low": 0.2022, "fast_high": 0.2109, "low8": 0.2044, "high8": 0.2096,
+            "prev_close": 0.2054, "close_loc": 0.4285714285714314,
+            "trend1h": -1, "trend4h": -1, "ret8": -0.01734939759036136,
+            "dn_bars": 6, "up_bars": 0, "align": -1,
+        }
+        sig, why = decide_impulse(wld, quote_vol=50_000_000)
+        self.assertIsNone(sig)
+        self.assertIn("效率比", why)
+        # 效率比够的话，这一笔也只击穿了两小时低点，没有击穿 4 小时平台。
+        ranked = dict(wld)
+        ranked["er"] = 0.62
+        sig, why = decide_impulse(ranked, quote_vol=50_000_000)
+        self.assertIsNone(sig)
+        self.assertIn("4 小时", why)
+
+        comp = {
+            "o": 11.3, "h": 11.3, "l": 11.18, "c": 11.21,
+            "atr": 0.11642857142857162, "atr1h": 0.2928571428571427,
+            "rvol": 1.7224627928497966, "er": 0.14537444933920676,
+            "fast_low": 11.27, "fast_high": 11.62, "low8": 11.27, "high8": 11.62,
+            "prev_close": 11.29, "close_loc": 0.2500000000000074,
+            "trend1h": -1, "trend4h": -1, "ret8": -0.01752848378615246,
+            "dn_bars": 4, "up_bars": 2, "align": -1,
+        }
+        sig, why = decide_impulse(comp, quote_vol=50_000_000)
+        self.assertIsNone(sig)
+        self.assertIn("效率比", why)
+
+        act = {
+            "o": 0.010314, "h": 0.010579, "l": 0.01028, "c": 0.010513,
+            "atr": 0.00015864285714285744, "atr1h": 0.0004632857142857142,
+            "rvol": 1.6021509138765224, "er": 0.2739525344271898,
+            "fast_low": 0.010071, "fast_high": 0.010483, "low8": 0.010071, "high8": 0.01035,
+            "prev_close": 0.010311, "close_loc": 0.7792642140468229,
+            "trend1h": 1, "trend4h": 1, "ret8": 0.037706050735366814,
+            "dn_bars": 1, "up_bars": 5, "align": 1,
+        }
+        sig, why = decide_impulse(act, quote_vol=50_000_000)
+        self.assertIsNone(sig)
+        self.assertIn("效率比", why)
+
+        esp = {
+            "o": 0.0971, "h": 0.09997, "l": 0.09685, "c": 0.09975,
+            "atr": 0.0016785714285714281, "atr1h": 0.0032064285714285693,
+            "rvol": 2.496721628651891, "er": 0.5377777777777776,
+            "fast_low": 0.09365, "fast_high": 0.09897, "low8": 0.09466, "high8": 0.09779,
+            "prev_close": 0.09719, "close_loc": 0.9294871794871801,
+            "trend1h": 1, "trend4h": 1, "ret8": 0.027397260273972712,
+            "dn_bars": 2, "up_bars": 4, "align": 1,
+        }
+        sig, why = decide_impulse(esp, quote_vol=50_000_000)
+        self.assertIsNone(sig)
+        self.assertIn("止损", why)
+        # 旧逻辑会把止损收到突破位下面，大约 0.98%，落在这根 K 线内部。
+        self.assertLess(esp["l"], esp["c"] * (1 - 0.012))
+
+
 class WalkTests(unittest.TestCase):
     def test_decline_opens_one_short_and_bounce_does_not_flip_long(self):
         bars = _down_then_leg()
         state = fresh_state()
         state["research"] = True
         state["config"]["ch02"]["autopilot"] = True
+        state["config"]["ch02"]["entryMode"] = "limit"
         state["config"]["ch02"]["maxPos"] = 1
         opened = []
         for i in range(760, len(bars)):
@@ -280,13 +369,18 @@ class WalkTests(unittest.TestCase):
                 opened.append(now_pos[-1])
         self.assertTrue(opened, "下跌这一腿没有开出空单")
         self.assertTrue(all(p["side"] == "short" for p in opened))
-        self.assertEqual(len(state["channels"]["ch02"]["positions"]), 1)
-        posn = state["channels"]["ch02"]["positions"][0]
-        self.assertEqual(posn["side"], "short")
-        self.assertGreater(posn["feesPaid"], 0)
         self.assertLessEqual(len(state["channels"]["ch02"]["positions"]), 1)
-        # 反弹段没有把空单换成多单。
-        self.assertNotEqual(posn["side"], "long")
+        held = state["channels"]["ch02"]["positions"]
+        closed = state["channels"]["ch02"]["closed"]
+        self.assertTrue(held or closed)
+        for p in held:
+            self.assertEqual(p["side"], "short")
+            self.assertGreater(p["feesPaid"], 0)
+        for ev in closed:
+            self.assertEqual(ev["side"], "short")
+            self.assertGreater(ev["fees"], 0)
+        # 反弹段没有开出多单。
+        self.assertTrue(all(p["side"] == "short" for p in held))
 
     def test_ch03_stagnant_trade_exits_on_the_close(self):
         p = pos("ch03", sl=90, tp1=110, tp2=120, opened=0)
@@ -326,6 +420,37 @@ class WalkTests(unittest.TestCase):
                 1_000 + i,
             )
         self.assertGreaterEqual(ch["lossCoolUntil"] - 1_001, 60 * 60_000)
+
+    def test_ch02_two_losses_cool_for_an_hour(self):
+        from engine.broker import record_event
+        from engine.sim import _loss_cooled
+
+        state = fresh_state()
+        self.assertEqual(state["config"]["ch02"]["lossCoolMin"], 60)
+        ch = state["channels"]["ch02"]
+        self.assertEqual(ch["lossCoolMin"], 60)
+        record_event(
+            ch,
+            {
+                "netPnl": -0.2, "partial": False, "closedAt": 5_000, "cashDelta": -0.2,
+                "side": "short", "symbol": "WLD", "reason": "触及止损", "reasonCode": "STOP_LOSS",
+                "R": -1.14, "channel": "ch02", "model": "IMPULSE",
+            },
+            5_000,
+        )
+        self.assertFalse(_loss_cooled(state, "ch02", 5_000 + 30 * 60_000))
+        record_event(
+            ch,
+            {
+                "netPnl": -0.22, "partial": False, "closedAt": 9_000, "cashDelta": -0.22,
+                "side": "short", "symbol": "COMP", "reason": "触及止损", "reasonCode": "STOP_LOSS",
+                "R": -1.14, "channel": "ch02", "model": "IMPULSE",
+            },
+            9_000,
+        )
+        self.assertTrue(_loss_cooled(state, "ch02", 9_000 + 15 * 60_000))
+        self.assertFalse(_loss_cooled(state, "ch02", 9_000 + 60 * 60_000))
+        self.assertFalse(_loss_cooled(state, "ch04", 9_000 + 15 * 60_000))
 
 
 if __name__ == "__main__":
