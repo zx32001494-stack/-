@@ -15,14 +15,14 @@ from engine.store import ensure_account_base, load_state, save_state
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="OKX 纸面看板")
-    parser.add_argument("--reset", action="store_true", help="把四个通道清成各自配置的本金（默认各 10 U），保留学习权重")
+    parser.add_argument("--reset", action="store_true", help="把总账户清成 40 U，四个旧通道清成各自本金（默认各 10 U），保留学习权重")
     args = parser.parse_args()
     if args.reset:
         state = load_state()
         state.pop("accountBase", None)
         ensure_account_base(state)
         save_state(state)
-        print("账本已重置：四个通道各 10 U，合计 40 U。学习权重还在。")
+        print("账本已重置：总账户 40 U，四个旧通道各 10 U。学习权重还在。")
     port = int(os.environ.get("PORT", "8787"))
     host = os.environ.get("HOST", "127.0.0.1")
     engine = Engine()

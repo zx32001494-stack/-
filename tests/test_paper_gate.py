@@ -106,7 +106,8 @@ class TenUsdtTests(unittest.TestCase):
         self.assertEqual(state["channels"]["ch02"]["lossCoolMin"], 60)
         self.assertEqual(state["channels"]["ch04"]["lossCoolMin"], 60)
         self.assertFalse(ensure_account_base(state))
-        self.assertEqual(sum(ch["cash"] for ch in state["channels"].values()), 40.0)
+        self.assertEqual(state["channels"]["ch00"]["cash"], 40.0)
+        self.assertEqual(sum(ch["cash"] for ch in state["channels"].values()), 80.0)
 
 
 class ZoneTests(unittest.TestCase):

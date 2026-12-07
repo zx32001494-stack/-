@@ -235,6 +235,8 @@ def realize(pos: dict, qty: float, price: float, reason: str, reason_code: str, 
         "partial": pos["qty"] > 0,
         "cashDelta": gross - exit_fee + fund,
         "riskPx": risk_px,
+        "source": pos.get("source") or "",
+        "sourceName": pos.get("sourceName") or "",
     }
 
 

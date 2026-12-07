@@ -10,9 +10,38 @@ MAKER = 0.0002  # OKX USDT 永续挂单标准费率。CH-02 限价开仓的保�
 MAKER_LOW = 0.00005  # 敏感性对照，不是默认。实盘成交可以更低，不拿来当基准。
 
 BASE_EQUITY = 10.0
-CHANNEL_IDS = ("ch01", "ch02", "ch03", "ch04")
+POOL_EQUITY = 40.0
+# 总账户最多 4 笔，每笔保证金按已实现权益的 20%，四笔加起来是 80%。
+POOL_MAX_POS = 4
+POOL_MARGIN_FRAC = 0.20
+POOL_MARGIN_CAP = 0.80
+POOL_RISK = 0.02
+CHANNEL_IDS = ("ch00", "ch01", "ch02", "ch03", "ch04")
+LEGACY_IDS = ("ch01", "ch02", "ch03", "ch04")
+SOURCE_NAMES = {
+    "ch01": "流动性",
+    "ch02": "4H回踩",
+    "ch03": "1H双轨",
+    "ch04": "神盾20",
+}
+# 总账户沿用来源策略自己的杠杆上限，再按 2% 风险往下收。
+SOURCE_LEVERAGE = {"ch01": 5, "ch02": 5, "ch03": 5, "ch04": 3}
 
 CHANNELS = {
+    "ch00": {
+        "code": "CH-00",
+        "name": "综合策略",
+        "badge": "总账户",
+        "engine": "POOLED PAPER",
+        "radar": "四策略信号",
+        "arch": "40U 总账户 · 流动性 / 4H回踩 / 1H双轨 / 神盾20 任一合格信号可开 · 最多 4 仓 · 同合约只留 1 个方向 · 单笔风险 ≤ 已实现权益的 2% · 总保证金 ≤ 权益的 80% · 来源和总账户各连亏 2 笔冷静 60 分钟 · 只按已实现盈亏复利 · 仅纸面",
+        "leverage": 5,
+        "margin_pct": POOL_MARGIN_FRAC,
+        "riskPct": POOL_RISK,
+        "equity": POOL_EQUITY,
+        "max_pos": POOL_MAX_POS,
+        "verified": False,
+    },
     "ch01": {
         "code": "CH-01",
         "name": "策略-流动性",
@@ -79,7 +108,7 @@ CORE_INST = (
 )
 TICKER_INST = ("XAU-USDT-SWAP",) + CORE_INST
 
-ID_PREFIX = {"ch01": "LQ", "ch02": "TA", "ch03": "DT", "ch04": "A20"}
+ID_PREFIX = {"ch00": "PX", "ch01": "LQ", "ch02": "TA", "ch03": "DT", "ch04": "A20"}
 
 # 神盾20 风控（价格变动，不是 ROE）
 CH04_MAX_SL = 0.038

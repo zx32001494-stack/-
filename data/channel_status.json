@@ -1,8 +1,19 @@
 {
+  "ch00": {
+    "verified": false,
+    "name": "综合策略",
+    "autopilot": true,
+    "equity": 40,
+    "riskPct": 0.02,
+    "leverage": 5,
+    "marginPct": 0.2,
+    "maxPos": 4,
+    "lossCoolMin": 60
+  },
   "ch01": {
     "verified": true,
     "name": "策略-流动性",
-    "autopilot": true,
+    "autopilot": false,
     "equity": 10,
     "riskPct": 0.02,
     "leverage": 5,
@@ -13,7 +24,7 @@
   "ch02": {
     "verified": false,
     "name": "策略-Ta模型",
-    "autopilot": true,
+    "autopilot": false,
     "equity": 10,
     "riskPct": 0.02,
     "leverage": 5,
@@ -24,17 +35,18 @@
   "ch03": {
     "verified": false,
     "name": "策略-OKX 1H双轨",
-    "autopilot": true,
+    "autopilot": false,
     "equity": 10,
     "riskPct": 0.02,
     "leverage": 5,
     "marginPct": 0.5,
-    "maxPos": 1
+    "maxPos": 1,
+    "lossCoolMin": 60
   },
   "ch04": {
     "verified": false,
     "name": "策略-神盾20",
-    "autopilot": true,
+    "autopilot": false,
     "equity": 10,
     "riskPct": 0.02,
     "leverage": 3,

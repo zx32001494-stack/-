@@ -44,12 +44,14 @@ def _margin_frac(cfg: dict, realized: float) -> float:
     return frac
 
 
-def _size(state: dict, channel: str, entry: float, sl: float | None = None, frac: float = 1.0, inst: str | None = None) -> tuple[float, float, int, str]:
+def _size(state: dict, channel: str, entry: float, sl: float | None = None, frac: float = 1.0, inst: str | None = None, lev_cap: int | None = None) -> tuple[float, float, int, str]:
     """每单保证金是已实现权益的一半，名义价值 = 保证金 × 通道杠杆。有规格时按张取整。"""
     from .sizing import MAX_LEVERAGE, size_coin
 
     cfg = state["config"][channel]
     lev = min(MAX_LEVERAGE, int(cfg["leverage"]))
+    if lev_cap:
+        lev = min(lev, int(lev_cap))
     _ = frac
     realized = realized_equity(state, channel)
     margin_frac = _margin_frac(cfg, realized)
@@ -109,6 +111,36 @@ def _quote_vol(bundle: dict) -> float | None:
         return None
 
 
+def _pool_on(state: dict) -> bool:
+    """总账户开着时，四个来源的信号都记在总账户上。研究回放仍写原来的通道。"""
+    if state.get("research"):
+        return False
+    if "ch00" not in state.get("channels", {}):
+        return False
+    return bool((state.get("config") or {}).get("ch00", {}).get("autopilot"))
+
+
+def _book(state: dict, source: str) -> str | None:
+    if _pool_on(state):
+        return "ch00"
+    if _enabled(state, source):
+        return source
+    return None
+
+
+def _source_cooled(ch: dict, source: str, now: int) -> bool:
+    rec = (ch.get("sourceLoss") or {}).get(source) or {}
+    return now < int(rec.get("until") or 0)
+
+
+def _stamp_source(sig: dict, source: str) -> dict:
+    from .config import SOURCE_NAMES
+
+    sig["source"] = source
+    sig["sourceName"] = SOURCE_NAMES.get(source, source)
+    return sig
+
+
 def _loss_cooled(state: dict, channel: str, now: int) -> bool:
     cfg = (state.get("config") or {}).get(channel) or {}
     if int(cfg.get("lossCoolMin") or 0) <= 0:
@@ -135,22 +167,27 @@ def _enrich(sig: dict, inst: str, qty: float, margin: float, lev: int, now: int,
     return out
 
 
+def _atr_for(pos: dict, channel: str, atr15: float, atr1h: float) -> float:
+    src = pos.get("source") if channel == "ch00" else channel
+    if src in ("ch03", "ch04"):
+        return atr1h or atr15
+    return atr15
+
+
 def maintain_symbol(state: dict, inst: str, bar: dict, now: int, atr15: float, atr1h: float, funding: float | None) -> None:
-    for channel, a in (
-        ("ch01", atr15),
-        ("ch02", atr15),
-        ("ch03", atr1h or atr15),
-        ("ch04", atr1h or atr15),
-    ):
-        ch = state["channels"][channel]
+    for channel in ("ch00", "ch01", "ch02", "ch03", "ch04"):
+        ch = state["channels"].get(channel)
+        if not ch:
+            continue
         for pos in list(ch["positions"]):
             if pos["instId"] != inst or pos.get("qty", 0) <= 0:
                 continue
             if funding is not None:
                 settle_funding(pos, funding, bar["c"], now)
-            if channel == "ch01":
+            src = pos.get("source") if channel == "ch00" else channel
+            if src == "ch01":
                 maybe_scale(ch, state, pos, bar["l"] if pos["side"] == "long" else bar["h"], now)
-            manage_position(ch, state, pos, bar, now, a)
+            manage_position(ch, state, pos, bar, now, _atr_for(pos, channel, atr15, atr1h))
         fill_plans(state, channel, inst, bar, now)
 
 
@@ -180,21 +217,23 @@ def try_liquidity_v3(state, inst, bars1m, bars15, bars1h, bars4h, now) -> dict |
     from . import liq3
     from .accounting import side_cost
 
-    ch = state["channels"]["ch01"]
-    if not _enabled(state, "ch01"):
-        _bump(ch, "autopilot")
+    book = _book(state, "ch01")
+    ch = state["channels"][book] if book else state["channels"]["ch01"]
+    if not book:
+        _bump(state["channels"]["ch01"], "autopilot")
         return None
     if liq3.LIVE_SYMBOLS and inst.split("-")[0] not in liq3.LIVE_SYMBOLS:
         return None
     p = liq3.params()
-    if _loss_cooled(state, "ch01", now) or _cooling(ch, inst, now, int(p["cooldown_min"]) * 60_000):
+    cooled = _loss_cooled(state, book, now) or (book == "ch00" and _source_cooled(ch, "ch01", now))
+    if cooled or _cooling(ch, inst, now, int(p["cooldown_min"]) * 60_000):
         _bump(ch, "cooldown")
         return None
-    if any(x["instId"] == inst for x in ch["positions"]):
+    if any(x["instId"] == inst and x.get("qty", 0) > 0 for x in ch["positions"]):
         _bump(ch, "open")
         return None
-    slots = int(state["config"]["ch01"].get("maxPos") or 1)
-    if len([x for x in ch["positions"] if x.get("qty", 0) > 0]) >= slots:
+    slots = int(state["config"][book].get("maxPos") or 1)
+    if book != "ch00" and len([x for x in ch["positions"] if x.get("qty", 0) > 0]) >= slots:
         _bump(ch, "max_pos")
         return None
     # 上次看过的 1m 收盘时刻。步进间隔常常超过 4 分钟，用水位补上中间的信号，最多回看 3 小时。
@@ -211,12 +250,14 @@ def try_liquidity_v3(state, inst, bars1m, bars15, bars1h, bars4h, now) -> dict |
         _bump(ch, why or "no_setup")
         return None
     entry, sl = sig["entry"], sig["sl"]
-    qty, margin, lev, why = _size(state, "ch01", entry, sl, inst=inst)
+    from .config import SOURCE_LEVERAGE
+
+    qty, margin, lev, why = _size(state, book, entry, sl, inst=inst, lev_cap=SOURCE_LEVERAGE["ch01"])
     if qty <= 0:
         _bump(ch, "lot")
         from .broker import _log
 
-        _log(ch, state, now, f"SKIP {inst.split('-')[0]} · {why}", inst, "ch01")
+        _log(ch, state, now, f"SKIP {inst.split('-')[0]} · {why}", inst, book)
         return None
     st = liq3.exit_state(sig["side"], entry, sl, now, p)
     packed = {
@@ -228,7 +269,8 @@ def try_liquidity_v3(state, inst, bars1m, bars15, bars1h, bars4h, now) -> dict |
     }
     packed = _enrich(packed, inst, qty, margin, lev, now, now + int(p["max_hold_min"]) * 60_000, False)
     packed["layer2Qty"] = 0
-    pos = open_from_signal(state, "ch01", packed, now, radar=False)
+    _stamp_source(packed, "ch01")
+    pos = open_from_signal(state, book, packed, now, radar=False)
     if pos is not None:
         pos["v3"] = st
         pos["v3Atr1h"] = sig.get("atr1h") or 0.0
@@ -351,17 +393,41 @@ def place_ch02(state, inst: str, f: dict, now: int, quote_vol: float | None = No
     learn_watch(state, "ch02", inst, sig["side"], sig["entry"], sig.get("components") or {}, now, 8 * TF_15)
 
 
+def _settle_slow_bar(state, inst: str, f: dict, now: int) -> None:
+    from .broker import manage_position
+
+    bar = {
+        "ts": f["ts"],
+        "o": f["o"],
+        "h": f["h"],
+        "l": f["l"],
+        "c": f["c"],
+        "atrSlow": f["atr"],
+        "trendDaily": f["trend"],
+    }
+    for cid in ("ch02", "ch00"):
+        ch = state["channels"].get(cid)
+        if not ch:
+            continue
+        for pos in list(ch["positions"]):
+            if pos.get("instId") != inst or pos.get("qty", 0) <= 0 or pos.get("exitMode") != "slow":
+                continue
+            if cid == "ch00" and pos.get("source") not in (None, "", "ch02"):
+                continue
+            if int(pos.get("ch02ExitTs") or 0) == int(f["ts"]):
+                continue
+            pos["ch02ExitTs"] = int(f["ts"])
+            manage_position(ch, state, pos, bar, now, f["atr"])
+
+
 def _try_ch02_slow(state, inst, bars4h, bars1d, now) -> None:
     """慢趋势。4 小时回踩或日线对齐，同一根 K 线只处理一次。"""
     import engine.config as cfg
-    from .broker import _log, fill_plans, manage_position, open_from_signal
-    from .config import MAKER
+    from .broker import _log, fill_plans, open_from_signal
+    from .config import MAKER, SOURCE_LEVERAGE
     from .slow import build_1d_rows, build_4h_rows, slow_1d_signal, slow_4h_signal, slow_limit
 
-    ch = state["channels"]["ch02"]
-    conf = state["config"]["ch02"]
-    if not _enabled(state, "ch02"):
-        return
+    book = _book(state, "ch02")
     kind = cfg.CH02_SLOW_KIND
     fast, mid, slow_n = cfg.CH02_SLOW_FAST, cfg.CH02_SLOW_MID, cfg.CH02_SLOW_SLOW
     if kind == "1d":
@@ -387,18 +453,19 @@ def _try_ch02_slow(state, inst, bars4h, bars1d, now) -> None:
         "atrSlow": f["atr"],
         "trendDaily": f["trend"],
     }
-    if conf.get("entryStyle") == "maker":
-        fill_plans(state, "ch02", inst, bar, now)
-    for pos in list(ch["positions"]):
-        if pos.get("instId") != inst or pos.get("qty", 0) <= 0 or pos.get("exitMode") != "slow":
-            continue
-        if int(pos.get("ch02ExitTs") or 0) == int(f["ts"]):
-            continue
-        pos["ch02ExitTs"] = int(f["ts"])
-        manage_position(ch, state, pos, bar, now, f["atr"])
-    if _loss_cooled(state, "ch02", now) or _cooling(ch, inst, now, 4 * TF_1H):
+    _settle_slow_bar(state, inst, f, now)
+    if not book:
         return
-    if any(p.get("qty", 0) > 0 for p in ch["positions"]) or ch["plans"]:
+    ch = state["channels"][book]
+    conf = state["config"]["ch02"]
+    if conf.get("entryStyle") == "maker":
+        fill_plans(state, book, inst, bar, now)
+    cooled = _loss_cooled(state, book, now) or (book == "ch00" and _source_cooled(ch, "ch02", now))
+    if cooled or _cooling(ch, inst, now, 4 * TF_1H):
+        return
+    if book != "ch00" and (any(p.get("qty", 0) > 0 for p in ch["positions"]) or ch["plans"]):
+        return
+    if any(p.get("instId") == inst and p.get("qty", 0) > 0 for p in ch["positions"]):
         return
     sig, _why = slow_1d_signal(f) if kind == "1d" else slow_4h_signal(f)
     if not sig:
@@ -412,16 +479,17 @@ def _try_ch02_slow(state, inst, bars4h, bars1d, now) -> None:
         expiry = now + (2 * 24 * 60 * 60 * 1000 if kind == "1d" else 2 * 4 * 60 * 60 * 1000)
     else:
         expiry = now + int(cfg.CH02_SLOW_HOLD_MS)
-    qty, margin, lev, why = _size(state, "ch02", sig["entry"], sig["sl"], 1.0, inst=inst)
+    qty, margin, lev, why = _size(state, book, sig["entry"], sig["sl"], 1.0, inst=inst, lev_cap=SOURCE_LEVERAGE["ch02"])
     if qty <= 0:
-        _log(ch, state, now, f"SKIP {inst.split('-')[0]} · {why}", inst, "ch02")
+        _log(ch, state, now, f"SKIP {inst.split('-')[0]} · {why}", inst, book)
         return
     sig = _enrich(sig, inst, qty, margin, lev, now, expiry, True)
     sig["expiry"] = expiry
+    _stamp_source(sig, "ch02")
     if sig["order"] == "limit":
         ch["plans"].append(sig)
     else:
-        open_from_signal(state, "ch02", sig, now, radar=True)
+        open_from_signal(state, book, sig, now, radar=True)
 
 
 def _try_ch02_htf(state, inst, bars1h, bars4h, funding, now) -> None:
@@ -516,14 +584,19 @@ def _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now) -> None:
 
 
 def _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, symbol, bundle) -> None:
-    ch = state["channels"]["ch03"]
-    if not _enabled(state, "ch03"):
-        _bump(ch, "autopilot")
+    book = _book(state, "ch03")
+    if not book:
+        _bump(state["channels"]["ch03"], "autopilot")
         return
-    if _loss_cooled(state, "ch03", now) or _cooling(ch, inst, now, 6 * TF_1H):
+    ch = state["channels"][book]
+    cooled = _loss_cooled(state, book, now) or (book == "ch00" and _source_cooled(ch, "ch03", now))
+    if cooled or _cooling(ch, inst, now, 6 * TF_1H):
         _bump(ch, "cooldown")
         return
-    if any(p["instId"] == inst for p in ch["positions"]):
+    if any(p["instId"] == inst and p.get("qty", 0) > 0 for p in ch["positions"]):
+        _bump(ch, "open")
+        return
+    if book != "ch00" and any(p.get("qty", 0) > 0 for p in ch["positions"]):
         _bump(ch, "open")
         return
     from .decide import build_feature_rows, decide_dual
@@ -544,29 +617,37 @@ def _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, sy
     if not sig:
         _bump(ch, "no_setup")
         return
-    qty, margin, lev, why = _size(state, "ch03", sig["entry"], sig["sl"], 1.0, inst=inst)
+    from .config import SOURCE_LEVERAGE
+
+    qty, margin, lev, why = _size(state, book, sig["entry"], sig["sl"], 1.0, inst=inst, lev_cap=SOURCE_LEVERAGE["ch03"])
     if qty <= 0:
         _bump(ch, "lot")
         from .broker import _log
 
-        _log(ch, state, now, f"SKIP {symbol} · {why}", inst, "ch03")
+        _log(ch, state, now, f"SKIP {symbol} · {why}", inst, book)
         return
     sig = _enrich(sig, inst, qty, margin, lev, now, now + TF_1H, True)
     sig["tier"] = (bundle.get("tier") or sig.get("tier") or "")
-    opened = open_from_signal(state, "ch03", sig, now, radar=True)
+    _stamp_source(sig, "ch03")
+    opened = open_from_signal(state, book, sig, now, radar=True)
     if opened:
         learn_watch(state, "ch03", inst, sig["side"], sig["entry"], sig.get("components") or {}, now, 8 * TF_1H)
 
 
 def _try_aegis(state, inst, bars15, bars1h, bars4h, bundle, learning, now, symbol) -> None:
-    ch = state["channels"]["ch04"]
-    if not _enabled(state, "ch04"):
-        _bump(ch, "autopilot")
+    book = _book(state, "ch04")
+    if not book:
+        _bump(state["channels"]["ch04"], "autopilot")
         return
-    if _loss_cooled(state, "ch04", now) or _cooling(ch, inst, now, 8 * TF_1H):
+    ch = state["channels"][book]
+    cooled = _loss_cooled(state, book, now) or (book == "ch00" and _source_cooled(ch, "ch04", now))
+    if cooled or _cooling(ch, inst, now, 8 * TF_1H):
         _bump(ch, "cooldown")
         return
-    if any(p["instId"] == inst for p in ch["positions"]):
+    if any(p["instId"] == inst and p.get("qty", 0) > 0 for p in ch["positions"]):
+        _bump(ch, "open")
+        return
+    if book != "ch00" and any(p.get("qty", 0) > 0 for p in ch["positions"]):
         _bump(ch, "open")
         return
     from .decide import build_feature_rows, decide_aegis
@@ -580,19 +661,22 @@ def _try_aegis(state, inst, bars15, bars1h, bars4h, bundle, learning, now, symbo
     if not sig:
         _bump(ch, "no_setup")
         return
-    qty, margin, lev, why = _size(state, "ch04", sig["entry"], sig["sl"], 1.0, inst=inst)
+    from .config import SOURCE_LEVERAGE
+
+    qty, margin, lev, why = _size(state, book, sig["entry"], sig["sl"], 1.0, inst=inst, lev_cap=SOURCE_LEVERAGE["ch04"])
     if qty <= 0:
         _bump(ch, "lot")
         from .broker import _log
 
-        _log(ch, state, now, f"SKIP {symbol} · {why}", inst, "ch04")
+        _log(ch, state, now, f"SKIP {symbol} · {why}", inst, book)
         return
-    # 杠杆与保证金以配置为准（默认 3x / 18%）
+    # 杠杆与保证金以配置为准。总账户用神盾自己的 3 倍上限。
     sig = _enrich(sig, inst, qty, margin, lev, now, now + TF_1H, True)
+    _stamp_source(sig, "ch04")
     note_oi = bundle.get("oiUsd")
     if note_oi:
         sig["note"] = f"OI ${note_oi/1e6:.0f}M · {sig['note']}"
-    opened = open_from_signal(state, "ch04", sig, now, radar=True)
+    opened = open_from_signal(state, book, sig, now, radar=True)
     if opened:
         from .broker import _log, _push_event
 
