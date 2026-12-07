@@ -169,9 +169,10 @@ class Engine:
         for inst in symbols:
             try:
                 c15 = _closed(self.okx.candles(inst, "15m", 200))
-                c1 = _closed(self.okx.candles(inst, "1H", 200))
+                c1 = _closed(self.okx.candles(inst, "1H", 300))
                 # 4H 不齐的话 align 永远是 0，下跌突破会被趋势过滤整段丢掉。
-                c4 = _closed(self.okx.candles(inst, "4H", 100))
+                # 300 根够 4 小时 10/20/50 均线。
+                c4 = _closed(self.okx.candles(inst, "4H", 300))
                 hist = []
                 try:
                     hist = self.okx.oi_history(inst)
@@ -213,11 +214,11 @@ class Engine:
                 pack = packs.get(inst) or {}
                 c4 = pack.get("4H") or []
                 if len(c4) < 60:
-                    c4 = _closed(self.okx.candles(inst, "4H", 100))
+                    c4 = _closed(self.okx.candles(inst, "4H", 300))
                 m1_packs[inst] = {
                     "1m": _closed(self.okx.candles(inst, "1m", 300)),
                     "15m": pack.get("15m") or _closed(self.okx.candles(inst, "15m", 200)),
-                    "1H": pack.get("1H") or _closed(self.okx.candles(inst, "1H", 200)),
+                    "1H": pack.get("1H") or _closed(self.okx.candles(inst, "1H", 300)),
                     "4H": c4,
                 }
             except Exception:  # noqa: BLE001

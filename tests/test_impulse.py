@@ -343,6 +343,7 @@ class WalkTests(unittest.TestCase):
         state = fresh_state()
         state["research"] = True
         state["config"]["ch02"]["autopilot"] = True
+        state["config"]["ch02"]["entryMode"] = "limit"
         state["config"]["ch02"]["maxPos"] = 1
         opened = []
         for i in range(760, len(bars)):

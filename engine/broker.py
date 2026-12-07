@@ -127,6 +127,8 @@ def open_from_signal(state: dict, channel: str, sig: dict, now: int, *, radar: b
     )
     pos["layer2"] = None
     pos["exitMode"] = sig.get("exitMode") or ""
+    if sig.get("atrMult") is not None:
+        pos["atrMult"] = float(sig["atrMult"])
     from .config import COST_RATE as _EXIT
 
     pos["exitRate"] = sig.get("exitRate", _EXIT)

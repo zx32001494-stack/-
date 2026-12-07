@@ -160,10 +160,14 @@ def consider_entries(state: dict, inst: str, bundle: dict, now: int, *, allow_15
     bars15 = bundle.get("15m") or []
     bars1h = bundle.get("1H") or []
     bars4h = bundle.get("4H") or []
+    mode = (state["config"].get("ch02") or {}).get("entryMode") or "htf"
     if allow_15m and len(bars15) >= 60 and len(bars1h) >= 60:
         _try_liquidity(state, inst, bars15, bars1h, bars4h, now)
-        _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now)
+        if mode != "htf":
+            _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now)
     if allow_1h and len(bars1h) >= 60:
+        if mode == "htf":
+            _try_ch02_htf(state, inst, bars1h, bars4h, bundle.get("funding"), now)
         _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, symbol, bundle)
         _try_aegis(state, inst, bars15, bars1h, bars4h, bundle, learning, now, symbol)
 
@@ -296,7 +300,9 @@ def place_ch02(state, inst: str, f: dict, now: int, quote_vol: float | None = No
     if _loss_cooled(state, "ch02", now) or _cooling(ch, inst, now, 3 * TF_1H):
         _bump(ch, "cooldown")
         return
-    mode = conf.get("entryMode") or "limit"
+    mode = conf.get("entryMode") or "htf"
+    if mode == "htf":
+        return
     if any(p.get("qty", 0) > 0 for p in ch["positions"]):
         _bump(ch, "open")
         return
@@ -340,6 +346,75 @@ def place_ch02(state, inst: str, f: dict, now: int, quote_vol: float | None = No
     else:
         open_from_signal(state, "ch02", sig, now, radar=True)
     learn_watch(state, "ch02", inst, sig["side"], sig["entry"], sig.get("components") or {}, now, 8 * TF_15)
+
+
+def _try_ch02_htf(state, inst, bars1h, bars4h, funding, now) -> None:
+    """1 小时收盘才看突破。同一根小时 K 只处理一次。"""
+    from .broker import _log, fill_plans, open_from_signal
+    from .config import MAKER
+    from .htf import build_htf_rows, htf_retest_limit, htf_signal
+
+    ch = state["channels"]["ch02"]
+    conf = state["config"]["ch02"]
+    if not _enabled(state, "ch02"):
+        return
+    rows = build_htf_rows(bars1h, bars4h)
+    if not rows:
+        return
+    f = rows[-1]
+    seen = state.setdefault("ch02HtfSeen", {})
+    if int(seen.get(inst) or 0) == int(f["ts"]):
+        return
+    seen[inst] = int(f["ts"])
+    bar = {
+        "ts": f["ts"],
+        "o": f["o"],
+        "h": f["h"],
+        "l": f["l"],
+        "c": f["c"],
+        "atr1h": f["atr"],
+        "trend4h": f["trend4h"],
+    }
+    fill_plans(state, "ch02", inst, bar, now)
+    for pos in list(ch["positions"]):
+        if pos.get("instId") != inst or pos.get("qty", 0) <= 0:
+            continue
+        if int(pos.get("ch02ExitTs") or 0) == int(f["ts"]):
+            continue
+        pos["ch02ExitTs"] = int(f["ts"])
+        from .broker import manage_position
+
+        manage_position(ch, state, pos, bar, now, f["atr"])
+    if not _enabled(state, "ch02"):
+        return
+    if _loss_cooled(state, "ch02", now) or _cooling(ch, inst, now, 3 * TF_1H):
+        return
+    if any(p.get("qty", 0) > 0 for p in ch["positions"]) or ch["plans"]:
+        return
+    rate = funding if isinstance(funding, (int, float)) else None
+    sig, _why = htf_signal(f, rate)
+    if not sig:
+        return
+    maker = conf.get("entryStyle") == "maker"
+    if maker:
+        sig = htf_retest_limit(sig, f)
+        if not sig:
+            return
+        sig["entryRate"] = float(conf.get("makerRate") or MAKER)
+        sig["afterTs"] = int(f["ts"])
+        expiry = now + 4 * TF_1H
+    else:
+        expiry = now + 6 * TF_1H
+    qty, margin, lev, why = _size(state, "ch02", sig["entry"], sig["sl"], 1.0, inst=inst)
+    if qty <= 0:
+        _log(ch, state, now, f"SKIP {inst.split('-')[0]} · {why}", inst, "ch02")
+        return
+    sig = _enrich(sig, inst, qty, margin, lev, now, expiry, True)
+    sig["expiry"] = expiry
+    if sig["order"] == "limit":
+        ch["plans"].append(sig)
+    else:
+        open_from_signal(state, "ch02", sig, now, radar=True)
 
 
 def _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now) -> None:
