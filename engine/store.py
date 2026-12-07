@@ -94,6 +94,7 @@ def fresh_state() -> dict:
                 "lossCoolMin": 60,
                 "lossCoolCount": 2,
                 "sources": dict(POOL_SOURCES),
+                "showLegacy": False,
             },
             "ch01": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": True, "autopilot": False, "lossCoolMin": 60},
             "ch02": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False, "lossCoolMin": 60, "entryMode": "slow"},
@@ -183,12 +184,16 @@ def migrate_pool(state: dict) -> bool:
             "lossCoolMin": 60,
             "lossCoolCount": 2,
             "sources": dict(POOL_SOURCES),
+            "showLegacy": False,
         }
         changed = True
     else:
         src = config["ch00"].get("sources")
         if not isinstance(src, dict):
             config["ch00"]["sources"] = dict(POOL_SOURCES)
+            changed = True
+        if "showLegacy" not in config["ch00"]:
+            config["ch00"]["showLegacy"] = False
             changed = True
     if not state.get("poolMigrated"):
         for cid in LEGACY_IDS:

@@ -80,6 +80,14 @@ class PoolSourceTests(unittest.TestCase):
         state["config"]["ch00"]["sources"] = {"ch03": True}
         self.assertEqual(_book(state, "ch03"), "ch00")
         self.assertEqual(_book(state, "ch02"), "ch00")
+        from engine.sim import source_live
+
+        bare = fresh_state()
+        self.assertTrue(source_live(bare, "ch02"))
+        self.assertFalse(source_live(bare, "ch01"))
+        bare["config"]["ch00"]["showLegacy"] = True
+        bare["config"]["ch03"]["autopilot"] = True
+        self.assertTrue(source_live(bare, "ch03"))
 
 
 class PoolSnapshotTests(unittest.TestCase):
@@ -90,8 +98,16 @@ class PoolSnapshotTests(unittest.TestCase):
         self.assertFalse(snap["runtime"]["liveArmed"])
         self.assertEqual(snap["channels"][0]["id"], "ch00")
         self.assertEqual(snap["global"]["base"], 40.0)
+        self.assertEqual([c["id"] for c in snap["channels"]], ["ch00"])
+        self.assertEqual(snap["global"]["base"], 40.0)
         self.assertEqual([row["id"] for row in snap["channels"][0]["sources"]], ["ch01", "ch02", "ch03", "ch04"])
-        self.assertEqual({c["id"] for c in snap["channels"]}, {"ch00", "ch01", "ch02", "ch03", "ch04"})
+        state = fresh_state()
+        state["channels"]["ch01"]["closed"] = [{"netPnl": 1.0, "side": "long", "fees": 0, "funding": 0, "R": 1, "reason": "x", "instId": "BTC-USDT-SWAP", "symbol": "BTC", "channel": "ch01", "closedAt": 1, "entry": 1, "exit": 1, "grossPnl": 1, "holdMs": 1}]
+        state["config"]["ch00"]["showLegacy"] = True
+        shown = build_snapshot(state, {"local": True, "paper": True, "liveArmed": False})
+        self.assertEqual({c["id"] for c in shown["channels"]}, {"ch00", "ch01", "ch02", "ch03", "ch04"})
+        self.assertEqual(shown["global"]["base"], 40.0)
+        self.assertEqual(snap["channels"][0]["id"], "ch00")
 
 
 class PoolRiskTests(unittest.TestCase):
