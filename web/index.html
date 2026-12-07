@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>OKX 四策略量化看板</title>
+  <title>OKX 总账户</title>
   <link rel="stylesheet" href="css/app.css" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%2307111e' width='32' height='32'/%3E%3Crect fill='%233ef2a0' x='4' y='4' width='10' height='10'/%3E%3Crect fill='%233ef2a0' x='18' y='4' width='10' height='10' opacity='.6'/%3E%3Crect fill='%233ef2a0' x='4' y='18' width='10' height='10' opacity='.75'/%3E%3Crect fill='%233ef2a0' x='18' y='18' width='10' height='10' opacity='.4'/%3E%3C/svg%3E" />
 </head>
@@ -14,13 +14,13 @@
         <div class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
         <div>
           <h1>OKX 总账户量化看板</h1>
-          <div class="sub">USDT 永续 · 40U 总账户纸面交易 · 四个旧账本只读 · 时间均为北京时间 (UTC+8)</div>
+          <div class="sub">USDT 永续 · 40U 总账户纸面交易 · 时间均为北京时间 (UTC+8)</div>
         </div>
       </div>
       <div class="tickers" id="tickers"></div>
       <div class="modes">
-        <button type="button" id="m1" class="on">单频道详报 <span class="mono">1</span></button>
-        <button type="button" id="m4">四策略全屏 <span class="mono">4</span></button>
+        <button type="button" id="m1" class="on">总账户 <span class="mono">1</span></button>
+        <button type="button" id="m4" hidden>全部账本 <span class="mono">4</span></button>
         <button type="button" id="m3">K线交易台 <span class="mono">3</span></button>
         <span class="live" id="live">LIVE</span>
         <span class="mono" id="clock">--:--:--</span>

@@ -120,6 +120,21 @@ def _pool_on(state: dict) -> bool:
     return bool((state.get("config") or {}).get("ch00", {}).get("autopilot"))
 
 
+def show_legacy(state: dict) -> bool:
+    """旧四通道仍留在账本里。只有这个开关打开才重新出现在看板上并跑自己的引擎。"""
+    cfg = (state.get("config") or {}).get("ch00") or {}
+    return bool(cfg.get("showLegacy"))
+
+
+def source_live(state: dict, source: str) -> bool:
+    """总账户打开了这个来源，或旧账本被放出来并且自己的自动开单开着。"""
+    if state.get("research"):
+        return True
+    if _pool_on(state) and _pool_sources(state).get(source):
+        return True
+    return bool(show_legacy(state) and _enabled(state, source))
+
+
 def _pool_sources(state: dict) -> dict:
     from .config import POOL_SOURCES
 
@@ -189,7 +204,8 @@ def _atr_for(pos: dict, channel: str, atr15: float, atr1h: float) -> float:
 
 
 def maintain_symbol(state: dict, inst: str, bar: dict, now: int, atr15: float, atr1h: float, funding: float | None) -> None:
-    for channel in ("ch00", "ch01", "ch02", "ch03", "ch04"):
+    channels = ("ch00", "ch01", "ch02", "ch03", "ch04") if show_legacy(state) or state.get("research") else ("ch00",)
+    for channel in channels:
         ch = state["channels"].get(channel)
         if not ch:
             continue
@@ -214,16 +230,19 @@ def consider_entries(state: dict, inst: str, bundle: dict, now: int, *, allow_15
     mode = (state["config"].get("ch02") or {}).get("entryMode") or "slow"
     bars1d = bundle.get("1D") or []
     if allow_15m and len(bars15) >= 60 and len(bars1h) >= 60:
-        _try_liquidity(state, inst, bars15, bars1h, bars4h, now)
-        if mode not in ("htf", "slow"):
+        if source_live(state, "ch01"):
+            _try_liquidity(state, inst, bars15, bars1h, bars4h, now)
+        if mode not in ("htf", "slow") and source_live(state, "ch02"):
             _try_ta(state, inst, bars15, bars1h, bars4h, bundle, learning, now)
     if allow_1h and len(bars1h) >= 60:
-        if mode == "htf":
+        if mode == "htf" and source_live(state, "ch02"):
             _try_ch02_htf(state, inst, bars1h, bars4h, bundle.get("funding"), now)
-        if mode == "slow" and len(bars4h) >= 80 and len(bars1d) >= 120:
+        if mode == "slow" and len(bars4h) >= 80 and len(bars1d) >= 120 and source_live(state, "ch02"):
             _try_ch02_slow(state, inst, bars4h, bars1d, now)
-        _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, symbol, bundle)
-        _try_aegis(state, inst, bars15, bars1h, bars4h, bundle, learning, now, symbol)
+        if source_live(state, "ch03"):
+            _try_dual(state, inst, bars15, bars1h, bars4h, learning, now, log_reject, symbol, bundle)
+        if source_live(state, "ch04"):
+            _try_aegis(state, inst, bars15, bars1h, bars4h, bundle, learning, now, symbol)
 
 
 def try_liquidity_v3(state, inst, bars1m, bars15, bars1h, bars4h, now) -> dict | None:
@@ -419,7 +438,7 @@ def _settle_slow_bar(state, inst: str, f: dict, now: int) -> None:
         "atrSlow": f["atr"],
         "trendDaily": f["trend"],
     }
-    for cid in ("ch02", "ch00"):
+    for cid in (("ch02", "ch00") if show_legacy(state) or state.get("research") else ("ch00",)):
         ch = state["channels"].get(cid)
         if not ch:
             continue

@@ -274,6 +274,13 @@ def _source_stats(ch: dict, sources: dict | None = None) -> list[dict]:
     return rows
 
 
+def _visible_ids(state: dict) -> tuple[str, ...]:
+    shown = bool(((state.get("config") or {}).get("ch00") or {}).get("showLegacy"))
+    if shown:
+        return CHANNEL_IDS
+    return ("ch00",) if "ch00" in (state.get("channels") or {}) else CHANNEL_IDS
+
+
 def build_snapshot(state: dict, runtime: dict | None = None) -> dict:
     now = now_ms()
     runtime = runtime or {"local": True, "paper": True, "liveArmed": False}
@@ -282,7 +289,8 @@ def build_snapshot(state: dict, runtime: dict | None = None) -> dict:
     rows = view.get("rows") or []
     marks = {k: v.get("last") for k, v in tickers.items() if v.get("last")}
     # 持仓标记价优先用行情
-    for cid in CHANNEL_IDS:
+    visible = _visible_ids(state)
+    for cid in visible:
         for p in state["channels"][cid]["positions"]:
             if p["instId"] not in marks:
                 marks[p["instId"]] = p["entry"]
@@ -303,7 +311,7 @@ def build_snapshot(state: dict, runtime: dict | None = None) -> dict:
     global_nets = []
     long_n = 0
     worst_dd = (0.0, "")
-    for cid in CHANNEL_IDS:
+    for cid in visible:
         meta = CHANNELS[cid]
         ch = state["channels"][cid]
         eq = channel_equity(ch, marks)

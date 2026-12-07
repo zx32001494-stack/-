@@ -34,6 +34,8 @@ const $ = (id) => document.getElementById(id);
 function chBy(id) { return (snap?.channels || []).find((c) => c.id === id) || snap?.channels?.[0]; }
 
 function applyView() {
+  const m4 = $("m4");
+  if (m4) m4.hidden = ((snap && snap.channels) || []).length < 2;
   $("view-single").hidden = ui.view !== "single";
   $("view-wall").hidden = ui.view !== "wall";
   $("view-kline").hidden = ui.view !== "kline";
@@ -251,7 +253,7 @@ function renderSingle() {
         <article class="card kpi"><div class="k">峰值 / 回撤</div><div class="v" style="font-size:18px">${((c.nav.maxDd || 0) * 100).toFixed(2)}%</div></article>
       </div>
       <div class="curve-wrap"><canvas id="curve"></canvas></div>
-      <div class="foot">OKX 四策略量化看板 · ${esc(c.engine)} · 更新于 ${esc(snap.generatedAt)} (UTC+8)</div>
+      <div class="foot">OKX 总账户 · ${esc(c.engine)} · 更新于 ${esc(snap.generatedAt)} (UTC+8)</div>
     </section>`;
   $("q").addEventListener("input", (e) => { ui.q = e.target.value; paintLedger(); });
   document.querySelectorAll("#ltabs button").forEach((b) => b.onclick = () => { ui.tab = b.dataset.tab; renderSingle(); });
@@ -613,9 +615,9 @@ function paintBottom() {
   const hist = ((snap && snap.allClosed) || []).filter((t) => t.instId === ui.sym).slice(0, 30);
   const logs = ((snap && snap.logs) || []).filter((l) => l.instId === ui.sym).slice(0, 40);
   if (ui.bottom === "pos") {
-    el.innerHTML = opens.length ? `<table><tr><th>通道</th><th>方向</th><th>开仓</th><th>标记</th><th>浮盈</th></tr>${opens.map((p) => {
+    el.innerHTML = opens.length ? `<table><tr><th>来源</th><th>方向</th><th>开仓</th><th>止损</th><th>止盈</th><th>标记</th><th>浮盈</th></tr>${opens.map((p) => {
       const pk = esc(p.cid + ":" + p.id);
-      return `<tr><td>${esc(p.ch)}</td><td>${pill(p.side)}</td><td>${px(p.entry)}</td><td class="mono" data-live="mark" data-pos="${pk}">${px(p.mark)}</td><td data-live="upl" data-pos="${pk}" class="${cls(p.upl)}">${u(p.upl, 1)}</td></tr>`;
+      return `<tr><td>${esc(p.sourceName || p.ch)}</td><td>${pill(p.side)}</td><td>${px(p.entry)}</td><td>${px(p.sl)}</td><td>${px(p.tp1)}${p.tp2 ? " / " + px(p.tp2) : ""}</td><td class="mono" data-live="mark" data-pos="${pk}">${px(p.mark)}</td><td data-live="upl" data-pos="${pk}" class="${cls(p.upl)}">${u(p.upl, 1)}</td></tr>`;
     }).join("")}</table>` : "<div class='cap'>这个合约当前没有持仓</div>";
   } else if (ui.bottom === "plan") {
     el.innerHTML = plans.length ? plans.map((p) => `<div>${esc(p.symbol)} ${pill(p.side)} 入场 ${px(p.entry)} · ${esc(p.note)}</div>`).join("") : "<div class='cap'>没有委托</div>";
@@ -644,8 +646,10 @@ function paintSignal() {
   const el = $("sigp");
   if (!el) return;
   const row = ((snap && snap.rows) || []).find((r) => r.instId === ui.sym);
-  const blocks = ["ch01", "ch02", "ch03", "ch04"].map((id) => {
-    const meta = ((snap && snap.channels) || []).find((c) => c.id === id);
+  const pool = ((snap && snap.channels) || []).find((c) => c.id === "ch00");
+  const ids = (pool && pool.sources || []).filter((s) => s.enabled).map((s) => s.id);
+  const blocks = (ids.length ? ids : ["ch00"]).map((id) => {
+    const meta = ((snap && snap.channels) || []).find((c) => c.id === id) || { name: (pool && pool.sources || []).find((s) => s.id === id)?.name || id };
     const sig = row?.sig?.[id];
     const checks = (sig?.checks || (rowEvaluated(row) ? row?.checks : []) || []).map((c) => `<li>${c.ok ? "●" : "○"} ${esc(c.name)} <span class="sub">${esc(c.detail || "")}</span></li>`).join("");
     return `<div style="margin-bottom:8px"><strong>${esc(meta?.name || id)}</strong><div>${esc(signalHeadline(row, id))}</div><ul class="bul">${checks}</ul></div>`;

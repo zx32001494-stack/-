@@ -204,27 +204,32 @@ class Engine:
                 continue
             ccy = inst.split("-")[0]
             packs[inst]["lsRatio"] = self.okx.long_short_ratio(ccy)
-        # 流动性 v3：1m 扫单收回，只看配置的标的池；持仓的 1H 方向和 ATR 每轮刷新
+        # 流动性 v3 只在总账户打开这路，或还有未平的扫单仓时才拉 1 分钟。
         from . import liq3
+        from .sim import source_live as _source_live
 
-        v3_syms = [f"{s}-USDT-SWAP" for s in (liq3.LIVE_SYMBOLS or [i.split("-")[0] for i in CORE_INST])]
+        need_liq = _source_live(self.state, "ch01") or any(
+            p.get("v3") and p.get("qty", 0) > 0 for p in self.state["channels"]["ch00"]["positions"]
+        )
         m1_packs = {}
-        for inst in v3_syms:
-            if inst not in tickers:
-                continue
-            try:
-                pack = packs.get(inst) or {}
-                c4 = pack.get("4H") or []
-                if len(c4) < 60:
-                    c4 = _closed(self.okx.candles(inst, "4H", 300))
-                m1_packs[inst] = {
-                    "1m": _closed(self.okx.candles(inst, "1m", 300)),
-                    "15m": pack.get("15m") or _closed(self.okx.candles(inst, "15m", 200)),
-                    "1H": pack.get("1H") or _closed(self.okx.candles(inst, "1H", 300)),
-                    "4H": c4,
-                }
-            except Exception:  # noqa: BLE001
-                continue
+        if need_liq:
+            v3_syms = [f"{s}-USDT-SWAP" for s in (liq3.LIVE_SYMBOLS or [i.split("-")[0] for i in CORE_INST])]
+            for inst in v3_syms:
+                if inst not in tickers:
+                    continue
+                try:
+                    pack = packs.get(inst) or {}
+                    c4 = pack.get("4H") or []
+                    if len(c4) < 60:
+                        c4 = _closed(self.okx.candles(inst, "4H", 300))
+                    m1_packs[inst] = {
+                        "1m": _closed(self.okx.candles(inst, "1m", 300)),
+                        "15m": pack.get("15m") or _closed(self.okx.candles(inst, "15m", 200)),
+                        "1H": pack.get("1H") or _closed(self.okx.candles(inst, "1H", 300)),
+                        "4H": c4,
+                    }
+                except Exception:  # noqa: BLE001
+                    continue
         btc_chg = (tickers.get("BTC-USDT-SWAP") or {}).get("chg") or 0
         rows = []
         opps = []
@@ -233,7 +238,13 @@ class Engine:
             cycle = self.state["cycle"]
             learning = self.state["learning"]["components"]
             self.state["marks"] = {k: v["last"] for k, v in tickers.items()}
-            for ch in self.state["channels"].values():
+            from .sim import show_legacy, source_live
+
+            live_ids = list(self.state["channels"]) if show_legacy(self.state) else ["ch00"]
+            for cid in live_ids:
+                ch = self.state["channels"].get(cid)
+                if not ch:
+                    continue
                 ch["scan"]["filtered"] = 0
                 ch["scan"]["passed"] = 0
                 ch["scan"]["rejects"] = {}
@@ -245,19 +256,28 @@ class Engine:
                 px = (tickers.get(inst) or {}).get("last") or 0
                 return float(sp.get("minSz") or 1) * float(sp.get("ctVal") or 0) * float(px or 0)
 
-            for inst in sorted(m1_packs, key=_min_notional):
-                mp = m1_packs[inst]
-                try:
-                    try_liquidity_v3(self.state, inst, mp["1m"], mp["15m"], mp["1H"], mp["4H"], now)
-                except Exception as e:  # noqa: BLE001
-                    self.state.setdefault("logs", []).append({"ts": now, "text": f"流动性 v3 失败 {inst} {e}", "instId": inst, "channel": "ch01"})
-            for pos in self.state["channels"]["ch01"]["positions"]:
-                if pos.get("v3"):
-                    bars = (m1_packs.get(pos["instId"]) or packs.get(pos["instId"]) or {}).get("1H") or []
-                    tr, a1 = liq3.live_trend_atr(bars)
-                    if a1:
-                        pos["v3Atr1h"] = a1
-                        pos["v3Trend"] = tr
+            if m1_packs:
+                for inst in sorted(m1_packs, key=_min_notional):
+                    mp = m1_packs[inst]
+                    try:
+                        try_liquidity_v3(self.state, inst, mp["1m"], mp["15m"], mp["1H"], mp["4H"], now)
+                    except Exception as e:  # noqa: BLE001
+                        self.state.setdefault("logs", []).append({"ts": now, "text": f"流动性 v3 失败 {inst} {e}", "instId": inst, "channel": "ch01"})
+                for pos in self.state["channels"]["ch00"]["positions"]:
+                    if pos.get("v3") and pos.get("qty", 0) > 0:
+                        bars = (m1_packs.get(pos["instId"]) or packs.get(pos["instId"]) or {}).get("1H") or []
+                        tr, a1 = liq3.live_trend_atr(bars)
+                        if a1:
+                            pos["v3Atr1h"] = a1
+                            pos["v3Trend"] = tr
+                if show_legacy(self.state):
+                    for pos in self.state["channels"]["ch01"]["positions"]:
+                        if pos.get("v3"):
+                            bars = (m1_packs.get(pos["instId"]) or packs.get(pos["instId"]) or {}).get("1H") or []
+                            tr, a1 = liq3.live_trend_atr(bars)
+                            if a1:
+                                pos["v3Atr1h"] = a1
+                                pos["v3Trend"] = tr
             for inst, pack in packs.items():
                 try:
                     self._one(inst, pack, btc_chg, learning, now, rows, opps)
@@ -299,9 +319,11 @@ class Engine:
             self._decorate_rows(rows, ranked, liquid)
             self._scan_meta(cycle, len(tickers), len(liquid), profile, profile_score, bias, tickers, deep=len(symbols))
             notes = resolve_learning(self.state, self.state["marks"], now)
+            learn_ch = "ch04" if show_legacy(self.state) else "ch00"
             for note in notes:
-                self.state["channels"]["ch04"]["events"].append({"ts": now, "type": "OPEN", "tag": "学习", "text": note})
-                self.state["channels"]["ch04"]["log"].append({"ts": now, "text": note, "instId": "", "channel": "ch04"})
+                bag = self.state["channels"][learn_ch]
+                bag["events"].append({"ts": now, "type": "OPEN", "tag": "学习", "text": note})
+                bag["log"].append({"ts": now, "text": note, "instId": "", "channel": learn_ch})
             self._sample(tickers, now)
             self.state["view"]["tickers"] = tickers
             self.state["view"]["universe"] = _universe(tickers)
@@ -434,7 +456,12 @@ class Engine:
 
     def _scan_meta(self, cycle, universe, liquid, profile, profile_score, bias, tickers, deep: int = 0) -> None:
         # rows 还没写进 view。top 用本轮真正拉过 K 线、跑过开仓规则的数量。
-        for cid, ch in self.state["channels"].items():
+        from .sim import show_legacy as _shown
+
+        ids = self.state["channels"].items() if _shown(self.state) else (("ch00", self.state["channels"].get("ch00")),)
+        for cid, ch in ids:
+            if not ch:
+                continue
             eq = channel_equity(ch, self.state.get("marks") or {})
             ch["scan"].update(
                 {
@@ -450,43 +477,49 @@ class Engine:
                     "equity": eq,
                 }
             )
-        # 执行日志
-        ch3 = self.state["channels"]["ch03"]
-        opens = len([p for p in ch3["positions"] if p.get("qty", 0) > 0])
-        eq = channel_equity(ch3, self.state.get("marks") or {})
-        # top 文字等 rows 写入后由 snapshot 用 rows 生成；这里先写一条扫描摘要
+        from .sim import show_legacy
+
+        home = self.state["channels"]["ch03"] if show_legacy(self.state) else self.state["channels"]["ch00"]
+        opens = len([p for p in home["positions"] if p.get("qty", 0) > 0])
+        eq = channel_equity(home, self.state.get("marks") or {})
         line = (
             f"{fmt_bj(now_ms(), '%H:%M:%S')} SCAN cycle={cycle} market={universe}->{liquid}->"
-            f"{deep} profile={profile}({profile_score}) signals={ch3['scan'].get('passed', 0)} "
+            f"{deep} profile={profile}({profile_score}) signals={home['scan'].get('passed', 0)} "
             f"open={opens} equity=${eq:,.0f}"
         )
-        ch3["log"].append({"ts": now_ms(), "text": line, "instId": "", "channel": "ch03"})
-        ch3["log"] = ch3["log"][-200:]
-        ch4 = self.state["channels"]["ch04"]
-        n_oi = min(12, len([i for i in tickers]))
-        ch4["events"].append(
-            {
-                "ts": now_ms(),
-                "type": "OPEN",
-                "tag": "回测",
-                "text": f"已对 {min(12, len(self._bt_cache))} 个高持仓合约完成 1h 无前视回测确认",
-            }
-        )
-        ch4["events"] = ch4["events"][-400:]
-        ch4["events"].append(
-            {
-                "ts": now_ms(),
-                "type": "OPEN",
-                "tag": "信号",
-                "text": f"全市场 USDT 永续 {universe} · 高持仓样本 {n_oi} · 流动性通过 {liquid}",
-            }
-        )
+        home["log"].append({"ts": now_ms(), "text": line, "instId": "", "channel": "ch03" if show_legacy(self.state) else "ch00"})
+        home["log"] = home["log"][-200:]
+        if show_legacy(self.state):
+            ch4 = self.state["channels"]["ch04"]
+            n_oi = min(12, len([i for i in tickers]))
+            ch4["events"].append(
+                {
+                    "ts": now_ms(),
+                    "type": "OPEN",
+                    "tag": "回测",
+                    "text": f"已对 {min(12, len(self._bt_cache))} 个高持仓合约完成 1h 无前视回测确认",
+                }
+            )
+            ch4["events"] = ch4["events"][-400:]
+            ch4["events"].append(
+                {
+                    "ts": now_ms(),
+                    "type": "OPEN",
+                    "tag": "信号",
+                    "text": f"全市场 USDT 永续 {universe} · 高持仓样本 {n_oi} · 流动性通过 {liquid}",
+                }
+            )
 
     def _sample(self, tickers, now) -> None:
+        from .sim import show_legacy
+
         marks = {k: v["last"] for k, v in tickers.items()}
         btc = marks.get("BTC-USDT-SWAP")
-        for cid, ch in self.state["channels"].items():
-            sample_equity(ch, channel_equity(ch, marks), now, btc if cid == "ch01" else None)
+        ids = self.state["channels"] if show_legacy(self.state) else {"ch00": self.state["channels"].get("ch00")}
+        for cid, ch in ids.items():
+            if not ch:
+                continue
+            sample_equity(ch, channel_equity(ch, marks), now, btc if cid == "ch00" else None)
 
     def _doctor(self, tickers) -> dict:
         checks = []
@@ -510,7 +543,7 @@ class Engine:
         else:
             lvl = "fail"
         checks.append({"name": "OKX WS tickers", "level": lvl, "detail": f"msgs {ws['msgs']} {ws.get('error') or ''}".strip()})
-        age = now_ms() - int(self.state["channels"]["ch01"].get("lastSyncAt") or 0)
+        age = now_ms() - int(self.state["channels"]["ch00"].get("lastSyncAt") or 0)
         checks.append({"name": "Quant Engine", "level": "pass" if age < 180_000 else "warn", "detail": f"同步 {age/1000:.0f}s 前"})
         try:
             from .store import DATA
