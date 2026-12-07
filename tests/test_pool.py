@@ -66,6 +66,22 @@ class PoolMigrationTests(unittest.TestCase):
         self.assertTrue(again["poolMigrated"])
 
 
+class PoolSourceTests(unittest.TestCase):
+    def test_dual_track_is_off_and_four_hour_still_reaches_the_pool(self):
+        from engine.sim import _book, _pool_sources
+
+        state = fresh_state()
+        self.assertFalse(_pool_sources(state)["ch03"])
+        self.assertFalse(_pool_sources(state)["ch01"])
+        self.assertFalse(_pool_sources(state)["ch04"])
+        self.assertTrue(_pool_sources(state)["ch02"])
+        self.assertIsNone(_book(state, "ch03"))
+        self.assertEqual(_book(state, "ch02"), "ch00")
+        state["config"]["ch00"]["sources"] = {"ch03": True}
+        self.assertEqual(_book(state, "ch03"), "ch00")
+        self.assertEqual(_book(state, "ch02"), "ch00")
+
+
 class PoolSnapshotTests(unittest.TestCase):
     def test_dashboard_headline_is_the_forty_u_pool(self):
         from engine.snapshot import build_snapshot

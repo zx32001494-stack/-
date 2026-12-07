@@ -120,9 +120,23 @@ def _pool_on(state: dict) -> bool:
     return bool((state.get("config") or {}).get("ch00", {}).get("autopilot"))
 
 
+def _pool_sources(state: dict) -> dict:
+    from .config import POOL_SOURCES
+
+    cfg = (state.get("config") or {}).get("ch00") or {}
+    raw = cfg.get("sources")
+    if not isinstance(raw, dict):
+        return dict(POOL_SOURCES)
+    out = dict(POOL_SOURCES)
+    out.update({k: bool(v) for k, v in raw.items() if k in POOL_SOURCES})
+    return out
+
+
 def _book(state: dict, source: str) -> str | None:
     if _pool_on(state):
-        return "ch00"
+        if _pool_sources(state).get(source):
+            return "ch00"
+        return None
     if _enabled(state, source):
         return source
     return None

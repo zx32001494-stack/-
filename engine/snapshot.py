@@ -246,8 +246,11 @@ def _highlights(ch_closed, opens, plans, meta_id: str) -> dict:
     return {"chips": chips, "bullets": bullets[:4]}
 
 
-def _source_stats(ch: dict) -> list[dict]:
+def _source_stats(ch: dict, sources: dict | None = None) -> list[dict]:
     """总账户按开仓来源拆开的笔数和净利。"""
+    from .config import POOL_SOURCES
+
+    enabled = sources if isinstance(sources, dict) else POOL_SOURCES
     rows = []
     closed = ch.get("closed") or []
     positions = [p for p in ch.get("positions") or [] if p.get("qty", 0) > 0]
@@ -258,6 +261,7 @@ def _source_stats(ch: dict) -> list[dict]:
             {
                 "id": sid,
                 "name": name,
+                "enabled": bool(enabled.get(sid)),
                 "net": stats["net"],
                 "trades": stats["n"],
                 "wins": stats["wins"],
@@ -413,7 +417,7 @@ def build_snapshot(state: dict, runtime: dict | None = None) -> dict:
                 "verified": bool((state["config"].get(cid) or {}).get("verified")),
                 "config": state["config"].get(cid) or {},
                 "held": list(held),
-                "sources": _source_stats(ch) if cid == "ch00" else [],
+                "sources": _source_stats(ch, (state.get("config") or {}).get("ch00", {}).get("sources")) if cid == "ch00" else [],
             }
         )
 

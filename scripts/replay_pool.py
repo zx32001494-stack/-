@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""总账户和单独 4 小时回踩，用同一段 OKX 历史各跑一次。
+"""总账户只接 4 小时回踩，比较最多 2 仓和最多 4 仓。
 
-总账户 40U，最多 4 仓，每笔保证金 20%，风险 2%，总保证金不超过 80%。
-4 小时通道仍是 10U、1 仓、保证金 50%。费用都是吃单 0.05% 加滑点 0.015%。
-1 分钟扫单和神盾需要的持仓量历史不在这批缓存里，这两路不放进这张表。
+40U，每笔保证金 20%，风险 2%，总保证金不超过 80%。
+费用是吃单 0.05% 加滑点 0.015%。1 分钟和持仓量历史不在这批缓存里。
 """
 from __future__ import annotations
 
@@ -39,6 +38,21 @@ def read(inst: str, suffix: str) -> list[dict]:
     return [b for b in json.loads(path.read_text(encoding="utf-8")) if b.get("confirm", True)]
 
 
+def load_4h():
+    rows4 = {}
+    sigs = {"ch02": []}
+    for s in SYMS:
+        inst = f"{s}-USDT-SWAP"
+        built = build_4h_rows(read(inst, "4H"), read(inst, "1D"), FAST, MID, SLOW)
+        rows4[inst] = {r["close_ts"]: r for r in built}
+        for row in built:
+            sig, _why = slow_4h_signal(row, adx_min=ADX, atr_mult=ATR)
+            if sig:
+                sigs["ch02"].append((row["close_ts"], inst, sig))
+    sigs["ch02"].sort(key=lambda x: (x[0], SYMS.index(x[1].split("-")[0])))
+    return rows4, {}, {}, sigs
+
+
 def load():
     rows4, bars15, atr1 = {}, {}, {}
     sigs = {"ch02": [], "ch03": []}
@@ -70,10 +84,12 @@ def load():
     return rows4, bars15, atr1, sigs
 
 
-def replay(channel: str, start: int, end: int, rows4, bars15, atr1, sigs) -> dict:
+def replay(channel: str, start: int, end: int, rows4, bars15, atr1, sigs, max_pos: int | None = None, sources: set[str] | None = None) -> dict:
     state = fresh_state()
     for cid in ("ch00", "ch01", "ch02", "ch03", "ch04"):
         state["config"][cid]["autopilot"] = cid == channel
+    if max_pos:
+        state["config"][channel]["maxPos"] = int(max_pos)
     state["channels"][channel]["lossCoolMin"] = 60
     state["channels"][channel]["lossCoolCount"] = 2
     spec = {"ctVal": 0.001, "lotSz": 0.001, "minSz": 0.001, "tickSz": 1e-8}
@@ -83,12 +99,14 @@ def replay(channel: str, start: int, end: int, rows4, bars15, atr1, sigs) -> dic
     base = float(state["config"][channel]["equity"])
     pending = []
     for src, rows in sigs.items():
+        if sources is not None and src not in sources:
+            continue
         if channel != "ch00" and src != "ch02":
             continue
         pending.extend((ts, src, inst, sig) for ts, inst, sig in rows if start <= ts < end)
     pending.sort(key=lambda x: (x[0], 0 if x[1] == "ch02" else 1, SYMS.index(x[2].split("-")[0])))
     times = {ts for inst in insts for ts in rows4[inst] if start <= ts < end}
-    if channel == "ch00":
+    if channel == "ch00" and sources and "ch03" in sources:
         for inst, book in bars15.items():
             times.update(ts for ts in book if start <= ts < end)
     times = sorted(times)
@@ -190,17 +208,17 @@ def main() -> None:
     if not (CACHE / "BTC-USDT-SWAP_4H.json").exists():
         print("缺少 data/cache 里的 4H K 线")
         return
-    rows4, bars15, atr1, sigs = load()
+    rows4, bars15, atr1, sigs = load_4h()
     btc = rows4["BTC-USDT-SWAP"]
     t0, t1 = min(btc), max(btc)
     is_end = t0 + int((t1 - t0) * 0.50)
     val_end = t0 + int((t1 - t0) * 0.75)
-    print("span", fmt_bj(t0), fmt_bj(t1), "ch02", len(sigs["ch02"]), "ch03", len(sigs["ch03"]), flush=True)
+    print("span", fmt_bj(t0), fmt_bj(t1), "ch02", len(sigs["ch02"]), flush=True)
     legs = {"IS": (t0, is_end), "Val": (is_end, val_end), "OOS": (val_end, t1 + 1)}
-    for seg, (a, b) in legs.items():
-        for name, channel in (("4h", "ch02"), ("pool", "ch00")):
-            row = replay(channel, a, b, rows4, bars15, atr1, sigs)
-            row["name"] = f"{seg}:{name}"
+    for n in (2, 4):
+        for seg, (a, b) in legs.items():
+            row = replay("ch00", a, b, rows4, bars15, atr1, sigs, max_pos=n, sources={"ch02"})
+            row["name"] = f"{seg}:4h:max{n}"
             print(json.dumps(row, ensure_ascii=False), flush=True)
 
 

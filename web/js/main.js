@@ -264,7 +264,7 @@ function renderSingle() {
 function sourceStrip(c) {
   const rows = c.sources || [];
   if (c.id !== "ch00" || !rows.length) return "";
-  return `<div class="deck">${rows.map((s) => `<article class="card kpi"><div class="k">${esc(s.name)}</div><div class="v">${u(s.net, 1)}</div><div class="s">${s.trades || 0} 笔 · 胜率 ${((s.winRate || 0) * 100).toFixed(1)}% · PF ${pf(s.pf, s.trades)} · 在途 ${s.open || 0}</div></article>`).join("")}</div>`;
+  return `<div class="deck">${rows.map((s) => `<article class="card kpi"><div class="k">${esc(s.name)}${s.enabled ? "" : " · 关"}</div><div class="v">${u(s.net, 1)}</div><div class="s">${s.trades || 0} 笔 · 胜率 ${((s.winRate || 0) * 100).toFixed(1)}% · PF ${pf(s.pf, s.trades)} · 在途 ${s.open || 0}</div></article>`).join("")}</div>`;
 }
 
 function tabBtn(id, label) {
