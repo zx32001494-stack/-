@@ -8,7 +8,7 @@ import { rollLastBar } from "./live.js";
 
 const ui = {
   view: location.hash.replace("#", "") || "single",
-  ch: "ch02",
+  ch: "ch00",
   tab: "closed",
   q: "",
   cycle: false,
@@ -92,7 +92,7 @@ function renderTickers() {
 function renderGlobal() {
   const g = snap.global || {};
   $("gkpi").innerHTML = `
-    <article class="card kpi"><div class="k">全频道总权益</div><div class="v mono" id="g-eq" data-live="eq" data-ch="all">${num(g.equity, 0)}</div><div class="s">基准 ${num(g.base, 0)} U · <span data-live="gdelta" class="${cls(g.delta)}">${u(g.delta, 0)} U</span></div></article>
+    <article class="card kpi"><div class="k">总账户权益</div><div class="v mono" id="g-eq" data-live="eq" data-ch="all">${num(g.equity, 0)}</div><div class="s">基准 ${num(g.base, 0)} U · <span data-live="gdelta" class="${cls(g.delta)}">${u(g.delta, 0)} U</span></div></article>
     <article class="card kpi g"><div class="k">累计已实现净盈亏 / 浮盈</div><div class="v">${u(g.realized, 0)}</div><div class="s">当前浮盈 <span data-live="flt" data-ch="all">${u(g.floating, 0)}</span> U（${g.openCount || 0} 仓在途 · ${g.pendingCount || 0} 笔挂单）</div></article>
     <article class="card kpi b"><div class="k">综合胜率 / Profit Factor</div><div class="v">${((g.winRate || 0) * 100).toFixed(1)}% · PF ${pf(g.pf, g.closed)}</div><div class="s">${g.wins || 0} 胜 / ${g.losses || 0} 负（共 ${g.closed || 0} 笔已平仓） · 多头占比 ${((g.longRatio || 0) * 100).toFixed(1)}%</div></article>
     <article class="card kpi a"><div class="k">历史总峰值 / 最大回撤</div><div class="v">${num(g.peak, 0)}</div><div class="s">单频道最大回撤 ${g.maxDdChannel || "—"} ${((g.maxDdChannelPct || 0) * 100).toFixed(1)}% · 累计手续费 ${num(g.fees, 0)} U</div></article>`;
@@ -227,6 +227,7 @@ function renderSingle() {
       <article class="card kpi b"><div class="k">累计胜率 / PF</div><div class="v">${((c.nav.winRate || 0) * 100).toFixed(1)}% · ${pf(c.nav.pf, c.nav.closed)}</div><div class="s">均 R ${u(c.nav.avgR, 2)} · TP1 触达率 ${((c.nav.tp1Rate || 0) * 100).toFixed(1)}% · 共 ${c.nav.closed} 笔平仓</div></article>
       <article class="card kpi a"><div class="k">历史峰值 / 成本与回撤</div><div class="v">${num(c.nav.peak, 0)}</div><div class="s">手续费 ${num(c.nav.fees, 1)} · 资费净收 ${u(c.nav.funding, 2)}</div></article>
     </section>
+    ${sourceStrip(c)}
     <section class="card section">
       <div class="tabs" id="ltabs">
         ${tabBtn("closed", `已平仓完整明细 ${c.closed.length}`)}
@@ -242,7 +243,7 @@ function renderSingle() {
     <section class="card section" id="hl"></section>
     <section class="card section">
       <h3 style="margin:0">${esc(c.name)} · 资产净值曲线</h3>
-      <div class="sub">全周期实时净值走势（100,000 U 起步） · 绿色高亮带标注近期活跃区间 · 共 ${c.sampleCount} 个采样点</div>
+      <div class="sub">全周期实时净值走势（${num(c.base || 10, 0)} U 起步） · 绿色高亮带标注近期活跃区间 · 共 ${c.sampleCount} 个采样点</div>
       <div class="kpi4" style="margin-top:8px">
         <article class="card kpi"><div class="k">账户总权益</div><div class="v" style="font-size:18px" data-live="eq" data-ch="${c.id}">${num(c.equity, 0)}</div></article>
         <article class="card kpi"><div class="k">已实现 / 浮盈</div><div class="v" style="font-size:18px">${u(c.nav.realized, 0)}</div><div class="s">浮盈 <span data-live="flt" data-ch="${c.id}">${u(c.floating, 0)}</span>（${c.openCount} 仓在途）</div></article>
@@ -258,6 +259,12 @@ function renderSingle() {
   paintAttr(c);
   const cv = $("curve");
   if (cv) equityChart(cv, c.curve, { baseline: c.base || 10, compare: c.compare, band: c.band });
+}
+
+function sourceStrip(c) {
+  const rows = c.sources || [];
+  if (c.id !== "ch00" || !rows.length) return "";
+  return `<div class="deck">${rows.map((s) => `<article class="card kpi"><div class="k">${esc(s.name)}${s.enabled ? "" : " · 关"}</div><div class="v">${u(s.net, 1)}</div><div class="s">${s.trades || 0} 笔 · 胜率 ${((s.winRate || 0) * 100).toFixed(1)}% · PF ${pf(s.pf, s.trades)} · 在途 ${s.open || 0}</div></article>`).join("")}</div>`;
 }
 
 function tabBtn(id, label) {
@@ -278,18 +285,18 @@ function paintLedger() {
     const wins = rows.filter((t) => t.netPnl > 0).length;
     const losses = rows.filter((t) => t.netPnl < 0).length;
     body.innerHTML = `<div class="cap">按平仓时间倒序 · 显示 ${rows.length} 笔</div>
-      <table><thead><tr><th>编号</th><th>标的</th><th>方向</th><th>平仓时间</th><th>持仓</th><th>净盈亏</th><th>R</th><th>平仓原因</th></tr></thead><tbody>
-      ${rows.slice(0, 200).map((t) => `<tr data-fresh="close:${esc(closeKey(t))}" class="${isFresh("close:" + closeKey(t)) ? "flash" : ""}"><td class="mono">#${t.seq ?? ""}</td><td class="star">${esc(t.symbol)}${t.radar ? " *" : ""} <span class="sub">${esc(t.instId)}</span></td><td>${pill(t.side)}</td><td class="mono">${esc(t.closedText)}</td><td>${esc(t.hold)}</td><td class="num ${cls(t.netPnl)}">${u(t.netPnl, 1)}</td><td class="num ${cls(t.R)}">${u(t.R, 2)}R</td><td>${esc(t.reason)}</td></tr>`).join("") || `<tr><td colspan="8">当前没有符合筛选的平仓</td></tr>`}
+      <table><thead><tr><th>编号</th><th>标的</th><th>来源</th><th>方向</th><th>平仓时间</th><th>持仓</th><th>净盈亏</th><th>R</th><th>平仓原因</th></tr></thead><tbody>
+      ${rows.slice(0, 200).map((t) => `<tr data-fresh="close:${esc(closeKey(t))}" class="${isFresh("close:" + closeKey(t)) ? "flash" : ""}"><td class="mono">#${t.seq ?? ""}</td><td class="star">${esc(t.symbol)}${t.radar ? " *" : ""} <span class="sub">${esc(t.instId)}</span></td><td>${esc(t.sourceName || t.code || "")}</td><td>${pill(t.side)}</td><td class="mono">${esc(t.closedText)}</td><td>${esc(t.hold)}</td><td class="num ${cls(t.netPnl)}">${u(t.netPnl, 1)}</td><td class="num ${cls(t.R)}">${u(t.R, 2)}R</td><td>${esc(t.reason)}</td></tr>`).join("") || `<tr><td colspan="9">当前没有符合筛选的平仓</td></tr>`}
       </tbody></table>
       <div class="foot">* 标注为动态雷达 / 特殊追踪标的 · ${wins} 胜 / ${losses} 负 · 胜率 ${rows.length ? ((wins / rows.length) * 100).toFixed(1) : "0.0"}%</div>`;
   } else if (ui.tab === "open") {
     const rows = c.open.filter((t) => matchQ(t.symbol + t.instId));
     const sum = rows.reduce((s, t) => s + t.upl, 0);
     body.innerHTML = rows.length ? `<div class="cap">实时逐笔盯市 · 共 ${rows.length} 仓在途</div>
-      <table><thead><tr><th>标的</th><th>方向</th><th>开仓均价</th><th>最新标记</th><th>止损 → 止盈进度</th><th>浮动盈亏</th><th>ROE</th><th>开仓时间</th><th></th></tr></thead><tbody>
+      <table><thead><tr><th>标的</th><th>来源</th><th>方向</th><th>开仓均价</th><th>最新标记</th><th>止损 → 止盈进度</th><th>浮动盈亏</th><th>ROE</th><th>开仓时间</th><th></th></tr></thead><tbody>
       ${rows.map((t) => {
         const pk = `${c.id}:${t.id}`;
-        return `<tr data-fresh="open:${esc(pk)}" class="${isFresh("open:" + pk) ? "flash" : ""}"><td>${esc(t.symbol)} <span class="chip">${t.leverage}×</span><div class="sub">${esc(t.instId)}</div></td><td>${pill(t.side)}</td><td class="mono">${px(t.entry)}</td><td class="mono" data-live="mark" data-pos="${esc(pk)}">${px(t.mark)}</td><td data-live="bar" data-pos="${esc(pk)}">${progressBar(t.progress)}<div class="sub">SL ${px(t.sl)} · <span data-prog>${(t.progress * 100).toFixed(0)}%</span> · TP ${px(t.tp2 || t.tp1)}</div></td><td data-live="upl" data-pos="${esc(pk)}" class="${cls(t.upl)}">${u(t.upl, 1)}</td><td data-live="roe" data-pos="${esc(pk)}" class="${cls(t.roe)}">${pct(t.roe)}</td><td class="mono">${esc(t.openedText)}</td><td>${snap.runtime?.local ? `<button data-close="${c.id}|${esc(t.id)}">市价平仓</button>` : ""}</td></tr>`;
+        return `<tr data-fresh="open:${esc(pk)}" class="${isFresh("open:" + pk) ? "flash" : ""}"><td>${esc(t.symbol)} <span class="chip">${t.leverage}×</span><div class="sub">${esc(t.instId)}</div></td><td>${esc(t.sourceName || "")}</td><td>${pill(t.side)}</td><td class="mono">${px(t.entry)}</td><td class="mono" data-live="mark" data-pos="${esc(pk)}">${px(t.mark)}</td><td data-live="bar" data-pos="${esc(pk)}">${progressBar(t.progress)}<div class="sub">SL ${px(t.sl)} · <span data-prog>${(t.progress * 100).toFixed(0)}%</span> · TP ${px(t.tp2 || t.tp1)}</div></td><td data-live="upl" data-pos="${esc(pk)}" class="${cls(t.upl)}">${u(t.upl, 1)}</td><td data-live="roe" data-pos="${esc(pk)}" class="${cls(t.roe)}">${pct(t.roe)}</td><td class="mono">${esc(t.openedText)}</td><td>${snap.runtime?.local ? `<button data-close="${c.id}|${esc(t.id)}">市价平仓</button>` : ""}</td></tr>`;
       }).join("")}
       </tbody></table><div class="foot">在途合计浮盈 <b data-live="flt" data-ch="${c.id}" data-digits="1" data-suffix=" U" class="${cls(sum)}">${u(sum, 1)} U</b></div>` : `<div class="cap">当前频道空仓观望中，等待高胜率信号触发</div>`;
   } else if (ui.tab === "pending") {
@@ -382,7 +389,7 @@ function renderClosed() {
 function closedCard(t) {
   const fk = "close:" + closeKey(t);
   return `<article class="closed-card ${t.netPnl < 0 ? "loss" : ""} ${isFresh(fk) ? "flash" : ""}" data-fresh="${esc(fk)}">
-    <div class="sub">${esc(t.code)} · ${esc(t.strategy)} | ${esc(t.closedShort)}</div>
+    <div class="sub">${esc(t.sourceName || t.code)} · ${esc(t.strategy)} | ${esc(t.closedShort)}</div>
     <div style="display:flex;justify-content:space-between;gap:8px"><strong>${esc(t.symbol)} ${t.radar ? "☆" : ""}</strong><span class="pill ${t.side === "long" ? "long" : "short"}">${t.side === "long" ? "做多 LONG" : "做空 SHORT"}</span></div>
     <div class="sub">${esc(t.reason)}</div>
     <div class="big ${cls(t.netPnl)}">${u(t.netPnl, 1)} U</div>

@@ -35,7 +35,11 @@ def can_open(
     if entry and tp1 and qty and not tp_covers_cost(side, entry, tp1, qty):
         return False, "TP1 覆盖不了往返成本"
     ch = open_positions(positions, channel)
-    if any(p["instId"] == inst_id for p in ch):
+    for p in ch:
+        if p["instId"] != inst_id:
+            continue
+        if p.get("side") != side:
+            return False, "同一合约不做反向"
         return False, "已持有该合约"
     if channel == "ch04" and score is not None and score < CH04_MIN_SCORE:
         return False, f"置信度 {score:.1f} < {CH04_MIN_SCORE:.0f}"
@@ -47,6 +51,13 @@ def can_open(
         return False, f"已达 {limit} 仓上限"
     _ = (model, side, CH03_SLOTS)
     used = sum(p.get("margin") or 0 for p in ch)
-    if equity <= 0 or used + margin > equity * 1.001:
+    cap = 1.0
+    if channel == "ch00":
+        from .config import POOL_MARGIN_CAP
+
+        cap = float(POOL_MARGIN_CAP)
+    if equity <= 0 or used + margin > equity * cap + 1e-6:
+        if channel == "ch00":
+            return False, "总保证金超过权益的 80%"
         return False, "可用保证金不足"
     return True, ""

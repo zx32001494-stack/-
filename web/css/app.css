@@ -57,6 +57,7 @@ h1 { font-size: 20px; margin: 0; letter-spacing: .04em; }
 .live { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--green); color: var(--green); }
 .live.stale { border-color: var(--amber); color: var(--amber); }
 .kpi4, .deck { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 12px; }
+.deck { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
 .kpi { padding: 12px 14px; }
 .kpi .k { color: var(--muted); font-size: 12px; }
 .kpi .v { font-family: var(--mono); font-size: 26px; margin: 4px 0; }

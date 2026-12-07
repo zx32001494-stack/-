@@ -377,6 +377,8 @@ def ch01_v3_on_bar(pos: dict, bar: dict, now: int) -> list[dict]:
 
 def on_bar(pos: dict, bar: dict, now: int, atr: float = 0.0) -> list[dict]:
     ch = pos["channel"]
+    if ch == "ch00":
+        ch = pos.get("source") or "ch02"
     if pos.get("v3"):
         return ch01_v3_on_bar(pos, bar, now)
     if ch == "ch04":

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from .accounting import mark_upl, price_move, roe_price
 from .broker import channel_equity, open_risk_pct
-from .config import BASE_EQUITY, CHANNELS, CHANNEL_IDS
+from .config import BASE_EQUITY, CHANNELS, CHANNEL_IDS, SOURCE_NAMES
 from .store import channel_equity_base
 from .metrics import max_drawdown, profit_factor, split_nets
 from .timeutil import fmt_bj, fmt_hold, fmt_px, now_ms, rel_age, to_bj
@@ -151,6 +151,8 @@ def _open_row(p: dict, mark: float, now: int) -> dict:
         "margin": p.get("margin") or 0,
         "qty": p["qty"],
         "model": p.get("model") or "",
+        "source": p.get("source") or "",
+        "sourceName": p.get("sourceName") or "",
         "score": p.get("score") or 0,
         "setup": p.get("setup") or "",
         "tier": p.get("tier") or "",
@@ -194,6 +196,8 @@ def _closed_row(t: dict, code: str, name: str) -> dict:
         "margin": t.get("margin") or 0,
         "leverage": t.get("leverage") or 1,
         "model": t.get("model") or "",
+        "source": t.get("source") or "",
+        "sourceName": t.get("sourceName") or "",
         "score": t.get("score") or 0,
         "setup": t.get("setup") or "",
         "partial": bool(t.get("partial")),
@@ -240,6 +244,34 @@ def _highlights(ch_closed, opens, plans, meta_id: str) -> dict:
         shorts = sum(1 for t in ch_closed if t["side"] == "short")
         bullets.append(f"多空已平仓对比：多 {longs} / 空 {shorts}")
     return {"chips": chips, "bullets": bullets[:4]}
+
+
+def _source_stats(ch: dict, sources: dict | None = None) -> list[dict]:
+    """总账户按开仓来源拆开的笔数和净利。"""
+    from .config import POOL_SOURCES
+
+    enabled = sources if isinstance(sources, dict) else POOL_SOURCES
+    rows = []
+    closed = ch.get("closed") or []
+    positions = [p for p in ch.get("positions") or [] if p.get("qty", 0) > 0]
+    for sid, name in SOURCE_NAMES.items():
+        mine = [t for t in closed if t.get("source") == sid]
+        stats = _agg(mine)
+        rows.append(
+            {
+                "id": sid,
+                "name": name,
+                "enabled": bool(enabled.get(sid)),
+                "net": stats["net"],
+                "trades": stats["n"],
+                "wins": stats["wins"],
+                "losses": stats["losses"],
+                "winRate": stats["winRate"],
+                "pf": stats["pf"],
+                "open": sum(1 for p in positions if p.get("source") == sid),
+            }
+        )
+    return rows
 
 
 def build_snapshot(state: dict, runtime: dict | None = None) -> dict:
@@ -385,15 +417,34 @@ def build_snapshot(state: dict, runtime: dict | None = None) -> dict:
                 "verified": bool((state["config"].get(cid) or {}).get("verified")),
                 "config": state["config"].get(cid) or {},
                 "held": list(held),
+                "sources": _source_stats(ch, (state.get("config") or {}).get("ch00", {}).get("sources")) if cid == "ch00" else [],
             }
         )
 
     all_closed.sort(key=lambda t: t["closedAt"] or 0, reverse=True)
     g_wins, g_losses, g_gp, g_gl = split_nets(global_nets)
-    # 全局曲线
-    gcurve = _merge(state)
-    total_base = sum(channel_equity_base((state.get("config") or {}).get(cid)) for cid in CHANNEL_IDS) or BASE_EQUITY * len(CHANNEL_IDS)
-    gs = _curve_stats(gcurve, total_base)
+    # 抬头用总账户。四个旧账本仍在通道卡片里，不把它们的历史资金再加一遍。
+    primary = next((c for c in channels_out if c["id"] == "ch00"), None)
+    if primary:
+        eq_sum = primary["equity"]
+        total_base = primary["base"]
+        realized = primary["nav"]["realized"]
+        floating = primary["floating"]
+        open_n = primary["openCount"]
+        pend_n = primary["pendingCount"]
+        g_wins = primary["nav"]["wins"]
+        g_losses = primary["nav"]["losses"]
+        global_nets = [t["netPnl"] for t in state["channels"]["ch00"]["closed"]]
+        long_n = sum(1 for t in state["channels"]["ch00"]["closed"] if t["side"] == "long")
+        fees = primary["nav"]["fees"]
+        funding = primary["nav"]["funding"]
+        worst_dd = (primary["nav"]["maxDd"], primary["name"])
+        gcurve = state["channels"]["ch00"]["curve"]
+        gs = _curve_stats(gcurve, total_base)
+    else:
+        gcurve = _merge(state)
+        total_base = sum(channel_equity_base((state.get("config") or {}).get(cid)) for cid in CHANNEL_IDS) or BASE_EQUITY * len(CHANNEL_IDS)
+        gs = _curve_stats(gcurve, total_base)
     snap = {
         "generatedAt": fmt_bj(now, "%Y-%m-%d %H:%M:%S"),
         "generatedAtMs": now,

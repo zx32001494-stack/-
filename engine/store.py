@@ -7,7 +7,17 @@ import os
 import tempfile
 from pathlib import Path
 
-from .config import BASE_EQUITY, CHANNEL_IDS
+from .config import (
+    BASE_EQUITY,
+    CHANNEL_IDS,
+    LEGACY_IDS,
+    POOL_EQUITY,
+    POOL_MARGIN_CAP,
+    POOL_MARGIN_FRAC,
+    POOL_MAX_POS,
+    POOL_RISK,
+    POOL_SOURCES,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -44,6 +54,10 @@ def fresh_channel(cash: float | None = None) -> dict:
         "maxDd": 0.0,
         "lastEventAt": 0,
         "cooldown": {},
+        "lossCoolMin": 0,
+        "lossCoolUntil": 0,
+        "lossStreak": 0,
+        "sourceLoss": {},
         "seq": 0,
         "idSeq": 0,
         "scan": {
@@ -68,9 +82,22 @@ def fresh_state() -> dict:
         "channels": {k: fresh_channel() for k in CHANNEL_IDS},
         "learning": {"components": {}, "watch": []},
         "config": {
-            "ch01": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": True, "autopilot": True},
+            "ch00": {
+                "marginPct": POOL_MARGIN_FRAC,
+                "marginCap": POOL_MARGIN_CAP,
+                "leverage": 5,
+                "riskPct": POOL_RISK,
+                "maxPos": POOL_MAX_POS,
+                "equity": POOL_EQUITY,
+                "verified": False,
+                "autopilot": True,
+                "lossCoolMin": 60,
+                "lossCoolCount": 2,
+                "sources": dict(POOL_SOURCES),
+            },
+            "ch01": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": True, "autopilot": False, "lossCoolMin": 60},
             "ch02": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False, "lossCoolMin": 60, "entryMode": "slow"},
-            "ch03": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False},
+            "ch03": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False, "lossCoolMin": 60},
             "ch04": {"marginPct": 0.50, "leverage": 3, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False, "lossCoolMin": 60},
         },
         "logs": [],
@@ -80,8 +107,11 @@ def fresh_state() -> dict:
         "view": {"tickers": {}, "rows": [], "doctor": {}, "ws": {"connected": False, "msgs": 0, "error": ""}},
     }
     # 连亏两笔后冷静 60 分钟。平仓记账读的是通道上的分钟数。
-    state["channels"]["ch02"]["lossCoolMin"] = 60
-    state["channels"]["ch04"]["lossCoolMin"] = 60
+    for cid in ("ch00", "ch01", "ch02", "ch03", "ch04"):
+        state["channels"][cid]["lossCoolMin"] = int(state["config"][cid].get("lossCoolMin") or 60)
+    state["channels"]["ch00"]["cash"] = POOL_EQUITY
+    state["channels"]["ch00"]["peak"] = POOL_EQUITY
+    state["poolMigrated"] = True
     return state
 
 
@@ -121,7 +151,62 @@ def load_state(path: Path | None = None) -> dict:
         base["liq3Seen"] = {str(k): int(v) for k, v in data["liq3Seen"].items()}
     if isinstance(data.get("view"), dict):
         base["view"].update(data["view"])
+    # fresh_state 自己已经是迁过的形状。读旧文件时要按文件里的标记来，缺了就再迁一次。
+    base["poolMigrated"] = bool(data.get("poolMigrated"))
+    migrate_pool(base)
     return base
+
+
+def migrate_pool(state: dict) -> bool:
+    """补上 40U 总账户，并关掉四个旧通道的自动开单。
+
+    不改它们的现金、持仓、平仓和曲线。已经迁过的账本不再改开关。
+    旧账本只要有平仓，就标上 accountBase，避免下次启动把历史清掉。
+    """
+    changed = False
+    channels = state.setdefault("channels", {})
+    config = state.setdefault("config", {})
+    if "ch00" not in channels:
+        channels["ch00"] = fresh_channel(POOL_EQUITY)
+        channels["ch00"]["lossCoolMin"] = 60
+        changed = True
+    if "ch00" not in config:
+        config["ch00"] = {
+            "marginPct": POOL_MARGIN_FRAC,
+            "marginCap": POOL_MARGIN_CAP,
+            "leverage": 5,
+            "riskPct": POOL_RISK,
+            "maxPos": POOL_MAX_POS,
+            "equity": POOL_EQUITY,
+            "verified": False,
+            "autopilot": True,
+            "lossCoolMin": 60,
+            "lossCoolCount": 2,
+            "sources": dict(POOL_SOURCES),
+        }
+        changed = True
+    else:
+        src = config["ch00"].get("sources")
+        if not isinstance(src, dict):
+            config["ch00"]["sources"] = dict(POOL_SOURCES)
+            changed = True
+    if not state.get("poolMigrated"):
+        for cid in LEGACY_IDS:
+            cfg = config.get(cid)
+            if isinstance(cfg, dict):
+                cfg["autopilot"] = False
+        state["poolMigrated"] = True
+        changed = True
+    legacy_closed = False
+    for cid in LEGACY_IDS:
+        ch = channels.get(cid) or {}
+        if ch.get("closed"):
+            legacy_closed = True
+            break
+    if legacy_closed and state.get("accountBase") != BASE_EQUITY:
+        state["accountBase"] = BASE_EQUITY
+        changed = True
+    return changed
 
 
 def ensure_account_base(state: dict) -> bool:

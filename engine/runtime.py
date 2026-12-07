@@ -744,4 +744,4 @@ def _radar(rows: list[dict], state: dict) -> dict:
         ch2 = (ch2 + extra)[:10]
     ch3 = sorted([r for r in rows if r.get("er") is not None], key=lambda r: -(r.get("score") or 0))[:10]
     ch4 = sorted([r for r in rows if r.get("oiUsd")], key=lambda r: -(r.get("oiUsd") or 0))[:10]
-    return {"ch01": ch1, "ch02": ch2, "ch03": ch3, "ch04": ch4}
+    return {"ch00": (ch1[:2] + ch2[:3] + ch3[:3] + ch4[:2])[:10], "ch01": ch1, "ch02": ch2, "ch03": ch3, "ch04": ch4}

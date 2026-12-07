@@ -60,6 +60,17 @@ def record_event(ch: dict, ev: dict, now: int) -> None:
         if ch["lossStreak"] >= need:
             ch["lossCoolUntil"] = int(ev.get("closedAt") or now) + mins * 60_000
             ch["lossStreak"] = 0
+        src = ev.get("source") or ""
+        if src:
+            bag = ch.setdefault("sourceLoss", {})
+            rec = bag.setdefault(src, {"streak": 0, "until": 0})
+            if ev.get("netPnl", 0) <= 0:
+                rec["streak"] = int(rec.get("streak") or 0) + 1
+            else:
+                rec["streak"] = 0
+            if rec["streak"] >= need:
+                rec["until"] = int(ev.get("closedAt") or now) + mins * 60_000
+                rec["streak"] = 0
     side = "LONG" if ev["side"] == "long" else "SHORT"
     model = ev.get("model") or "-"
     text = (
@@ -82,13 +93,15 @@ def open_from_signal(state: dict, channel: str, sig: dict, now: int, *, radar: b
 
     booked = realized_equity(state, channel)
     max_positions = int((state.get("config") or {}).get(channel, {}).get("maxPos") or 1)
+    # 总账户只按已经落袋的权益计算保证金和风险，浮盈不加仓。
+    gate_equity = booked if channel == "ch00" else max(booked, equity, 1.0)
     ok, reason = can_open(
         ch["positions"],
         channel=channel,
         inst_id=sig["instId"],
         side=sig["side"],
         margin=sig["margin"],
-        equity=max(booked, equity, 1.0),
+        equity=gate_equity,
         model=sig.get("model") or "",
         score=sig.get("score"),
         entry=sig["entry"],
@@ -132,11 +145,15 @@ def open_from_signal(state: dict, channel: str, sig: dict, now: int, *, radar: b
     from .config import COST_RATE as _EXIT
 
     pos["exitRate"] = sig.get("exitRate", _EXIT)
+    if sig.get("source"):
+        pos["source"] = sig["source"]
+        pos["sourceName"] = sig.get("sourceName") or ""
     ch["cash"] -= pos["entryFeeLeft"]
     ch["positions"].append(pos)
     ch["scan"]["passed"] = ch["scan"].get("passed", 0) + 1
     side = "LONG" if sig["side"] == "long" else "SHORT"
-    text = f"{pos['model'] or '-'}:{pos['symbol']} {side} 开仓 @{pos['entry']:.6g} · {pos['setup'] or pos['note'][:48]}"
+    src = f"{pos['sourceName']} · " if pos.get("sourceName") else ""
+    text = f"{src}{pos['model'] or '-'}:{pos['symbol']} {side} 开仓 @{pos['entry']:.6g} · {pos['setup'] or pos['note'][:48]}"
     _push_event(ch, now, text, "OPEN", "下单" if channel == "ch04" else "")
     _log(ch, state, now, text, pos["instId"], channel)
     ch["cooldown"][pos["instId"]] = now
