@@ -4,11 +4,14 @@
     "name": "综合策略",
     "autopilot": true,
     "equity": 40,
-    "riskPct": 0.02,
+    "riskPct": 0.03,
     "leverage": 5,
     "marginPct": 0.2,
     "maxPos": 2,
-    "lossCoolMin": 60
+    "lossCoolMin": 60,
+    "sideCap": 1,
+    "pyramid": {"adds": 1, "r": 1.0, "size": 1.0},
+    "eqFilter": {"mode": "lastn", "n": 3, "scale": 0.5}
   },
   "ch01": {
     "verified": true,

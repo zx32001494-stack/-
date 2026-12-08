@@ -12,11 +12,9 @@ from .config import (
     CHANNEL_IDS,
     LEGACY_IDS,
     POOL_EQUITY,
-    POOL_MARGIN_CAP,
-    POOL_MARGIN_FRAC,
-    POOL_MAX_POS,
-    POOL_RISK,
     POOL_SOURCES,
+    POOL_VARIANT,
+    ch00_defaults,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -82,20 +80,7 @@ def fresh_state() -> dict:
         "channels": {k: fresh_channel() for k in CHANNEL_IDS},
         "learning": {"components": {}, "watch": []},
         "config": {
-            "ch00": {
-                "marginPct": POOL_MARGIN_FRAC,
-                "marginCap": POOL_MARGIN_CAP,
-                "leverage": 5,
-                "riskPct": POOL_RISK,
-                "maxPos": POOL_MAX_POS,
-                "equity": POOL_EQUITY,
-                "verified": False,
-                "autopilot": True,
-                "lossCoolMin": 60,
-                "lossCoolCount": 2,
-                "sources": dict(POOL_SOURCES),
-                "showLegacy": False,
-            },
+            "ch00": ch00_defaults(),
             "ch01": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": True, "autopilot": False, "lossCoolMin": 60},
             "ch02": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False, "lossCoolMin": 60, "entryMode": "slow"},
             "ch03": {"marginPct": 0.50, "leverage": 5, "riskPct": 0.02, "maxPos": 1, "equity": 10.0, "verified": False, "autopilot": False, "lossCoolMin": 60},
@@ -146,6 +131,10 @@ def load_state(path: Path | None = None) -> dict:
         base["accountBase"] = data["accountBase"]
     else:
         base.pop("accountBase", None)
+    raw_ch00 = {}
+    raw_cfg = data.get("config")
+    if isinstance(raw_cfg, dict) and isinstance(raw_cfg.get("ch00"), dict):
+        raw_ch00 = raw_cfg["ch00"]
     if isinstance(data.get("seenBars"), dict):
         base["seenBars"] = data["seenBars"]
     if isinstance(data.get("liq3Seen"), dict):
@@ -155,6 +144,7 @@ def load_state(path: Path | None = None) -> dict:
     # fresh_state 自己已经是迁过的形状。读旧文件时要按文件里的标记来，缺了就再迁一次。
     base["poolMigrated"] = bool(data.get("poolMigrated"))
     migrate_pool(base)
+    adopt_variant_b(base, raw_ch00)
     return base
 
 
@@ -172,20 +162,7 @@ def migrate_pool(state: dict) -> bool:
         channels["ch00"]["lossCoolMin"] = 60
         changed = True
     if "ch00" not in config:
-        config["ch00"] = {
-            "marginPct": POOL_MARGIN_FRAC,
-            "marginCap": POOL_MARGIN_CAP,
-            "leverage": 5,
-            "riskPct": POOL_RISK,
-            "maxPos": POOL_MAX_POS,
-            "equity": POOL_EQUITY,
-            "verified": False,
-            "autopilot": True,
-            "lossCoolMin": 60,
-            "lossCoolCount": 2,
-            "sources": dict(POOL_SOURCES),
-            "showLegacy": False,
-        }
+        config["ch00"] = ch00_defaults()
         changed = True
     else:
         src = config["ch00"].get("sources")
@@ -210,6 +187,31 @@ def migrate_pool(state: dict) -> bool:
             break
     if legacy_closed and state.get("accountBase") != BASE_EQUITY:
         state["accountBase"] = BASE_EQUITY
+        changed = True
+    return changed
+
+
+def adopt_variant_b(state: dict, raw_ch00: dict | None) -> bool:
+    """把总账户配置收成纸面变体 B。不改现金、持仓、平仓和曲线。
+
+    已经在账本里标过 variant=B 的配置保持操作员后来改过的风险数字。
+    缺的 sideCap、pyramid、eqFilter 仍补上。旧账本第一次读到新代码时，
+    风险从 2% 改成 3%，并写上加仓、同向上限和近 3 笔减仓。
+    """
+    cfg = state.setdefault("config", {}).setdefault("ch00", {})
+    raw = raw_ch00 if isinstance(raw_ch00, dict) else {}
+    defaults = ch00_defaults()
+    changed = False
+    if raw.get("variant") == POOL_VARIANT:
+        for key in ("sideCap", "pyramid", "eqFilter"):
+            if key not in raw:
+                value = defaults[key]
+                cfg[key] = dict(value) if isinstance(value, dict) else value
+                changed = True
+        return changed
+    for key in ("riskPct", "sideCap", "pyramid", "eqFilter", "variant"):
+        value = defaults[key]
+        cfg[key] = dict(value) if isinstance(value, dict) else value
         changed = True
     return changed
 
@@ -275,6 +277,32 @@ def apply_channel_status(state: dict, path: Path | None = None) -> None:
                 cfg["autopilot"] = ok
         if "riskPct" in row:
             cfg["riskPct"] = float(row["riskPct"])
+        if "sideCap" in row:
+            try:
+                cfg["sideCap"] = int(row["sideCap"])
+            except (TypeError, ValueError):
+                pass
+        if isinstance(row.get("pyramid"), dict):
+            src = row["pyramid"]
+            try:
+                cfg["pyramid"] = {
+                    "adds": int(src.get("adds") or 0),
+                    "r": float(src.get("r") or 0),
+                    "size": float(src.get("size") or 0),
+                }
+            except (TypeError, ValueError):
+                pass
+        if isinstance(row.get("eqFilter"), dict):
+            src = row["eqFilter"]
+            try:
+                scale = src.get("scale")
+                cfg["eqFilter"] = {
+                    "mode": str(src.get("mode") or ""),
+                    "n": int(src.get("n") or 0),
+                    "scale": float(1 if scale is None else scale),
+                }
+            except (TypeError, ValueError):
+                pass
         if "equity" in row and not cfg.get("panelCapital"):
             cfg["equity"] = float(row["equity"])
         if "leverage" in row:
