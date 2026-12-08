@@ -16,7 +16,15 @@ POOL_EQUITY = 40.0
 POOL_MAX_POS = 2
 POOL_MARGIN_FRAC = 0.20
 POOL_MARGIN_CAP = 0.80
-POOL_RISK = 0.02
+# 纸面变体 B：单笔风险是已实现权益的 3%。旧通道仍是 2%。
+POOL_RISK = 0.03
+# 同时最多 1 笔多、1 笔空。总仓位仍受 POOL_MAX_POS 限制。
+POOL_SIDE_CAP = 1
+# pyramid=(加仓次数, 触发用的原始入场 R, 相对首笔的数量)。(1, 1.0, 1) 表示加一次、1R、同等数量。
+POOL_PYRAMID = {"adds": 1, "r": 1.0, "size": 1.0}
+# eqFilter=('lastn', 笔数, 风险倍数)。近 3 笔平仓合计亏损时，下一笔用一半风险。
+POOL_EQ_FILTER = {"mode": "lastn", "n": 3, "scale": 0.5}
+POOL_VARIANT = "B"
 # 总账户来源开关。1 小时双轨默认关。自身走步在可得历史上扣费后为负的来源也关。
 # 流动性的 10U 走步样本内净利为负，且这三年窗口没有 1 分钟 K 线，不能并进同一张表。
 # 神盾的公共持仓量历史只有大约 4 天，不能做这段走步。
@@ -29,8 +37,75 @@ SOURCE_NAMES = {
     "ch03": "1H双轨",
     "ch04": "神盾20",
 }
-# 总账户沿用来源策略自己的杠杆上限，再按 2% 风险往下收。
+# 总账户沿用来源策略自己的杠杆上限，再按总账户的风险比例往下收。
 SOURCE_LEVERAGE = {"ch01": 5, "ch02": 5, "ch03": 5, "ch04": 3}
+
+
+def ch00_defaults() -> dict:
+    """总账户纸面变体 B。每次返回新字典，避免调用方改到常量。"""
+    return {
+        "marginPct": POOL_MARGIN_FRAC,
+        "marginCap": POOL_MARGIN_CAP,
+        "leverage": 5,
+        "riskPct": POOL_RISK,
+        "maxPos": POOL_MAX_POS,
+        "equity": POOL_EQUITY,
+        "verified": False,
+        "autopilot": True,
+        "lossCoolMin": 60,
+        "lossCoolCount": 2,
+        "sources": dict(POOL_SOURCES),
+        "showLegacy": False,
+        "sideCap": POOL_SIDE_CAP,
+        "pyramid": dict(POOL_PYRAMID),
+        "eqFilter": dict(POOL_EQ_FILTER),
+        "variant": POOL_VARIANT,
+    }
+
+
+def side_cap_of(cfg: dict | None) -> int | None:
+    """同向持仓上限。缺省或小于 1 表示不额外限制。"""
+    if not isinstance(cfg, dict) or "sideCap" not in cfg or cfg.get("sideCap") in (None, ""):
+        return None
+    try:
+        cap = int(cfg.get("sideCap"))
+    except (TypeError, ValueError):
+        return None
+    if cap <= 0:
+        return None
+    return cap
+
+
+def pyramid_spec(cfg: dict | None) -> dict | None:
+    """返回 {adds, r, size}。没有配置或次数为 0 时不加仓。"""
+    raw = (cfg or {}).get("pyramid") if isinstance(cfg, dict) else None
+    if not isinstance(raw, dict):
+        return None
+    try:
+        adds = int(raw.get("adds") or 0)
+        trigger = float(raw.get("r") or 0)
+        size = float(raw.get("size") or 0)
+    except (TypeError, ValueError):
+        return None
+    if adds <= 0 or trigger <= 0 or size <= 0:
+        return None
+    return {"adds": adds, "r": trigger, "size": size}
+
+
+def eq_filter_spec(cfg: dict | None) -> dict | None:
+    """返回 {mode, n, scale}。目前只认 lastn：近 n 笔合计亏损时把风险乘上 scale。"""
+    raw = (cfg or {}).get("eqFilter") if isinstance(cfg, dict) else None
+    if not isinstance(raw, dict) or str(raw.get("mode") or "") != "lastn":
+        return None
+    try:
+        n = int(raw.get("n") or 0)
+        scale = float(raw.get("scale"))
+    except (TypeError, ValueError):
+        return None
+    if n <= 0 or scale < 0:
+        return None
+    return {"mode": "lastn", "n": n, "scale": scale}
+
 
 CHANNELS = {
     "ch00": {
@@ -39,7 +114,7 @@ CHANNELS = {
         "badge": "总账户",
         "engine": "POOLED PAPER",
         "radar": "四策略信号",
-        "arch": "40U 总账户 · 默认只接 4H回踩 · 1H双轨、流动性和神盾默认关 · 最多 2 仓 · 同合约只留 1 个方向 · 单笔风险 ≤ 已实现权益的 2% · 总保证金 ≤ 权益的 80% · 来源和总账户各连亏 2 笔冷静 60 分钟 · 只按已实现盈亏复利 · 仅纸面",
+        "arch": "40U 总账户 · 默认只接 4H回踩 · 1H双轨、流动性和神盾默认关 · 最多 2 仓，同向最多 1 仓 · 同合约只留 1 个方向 · 单笔风险 ≤ 已实现权益的 3% · 近 3 笔合计亏损则下一笔风险减半 · 4H 收盘达到原始入场 1R 且日线仍同向时加仓一次并把止损提到均价 · 杠杆上限 5 倍 · 每笔保证金 20% · 总保证金 ≤ 权益的 80% · 来源和总账户各连亏 2 笔冷静 60 分钟 · 只按已实现盈亏复利 · 仅纸面",
         "leverage": 5,
         "margin_pct": POOL_MARGIN_FRAC,
         "riskPct": POOL_RISK,

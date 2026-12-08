@@ -2,6 +2,7 @@
 """总账户只接 4 小时回踩，比较最多 2 仓和最多 4 仓。
 
 40U，每笔保证金 20%，风险 2%，总保证金不超过 80%。
+这支脚本固定变体 B 之前的参数，用来对照最多 2 仓和最多 4 仓。
 费用是吃单 0.05% 加滑点 0.015%。1 分钟和持仓量历史不在这批缓存里。
 """
 from __future__ import annotations
@@ -90,6 +91,12 @@ def replay(channel: str, start: int, end: int, rows4, bars15, atr1, sigs, max_po
         state["config"][cid]["autopilot"] = cid == channel
     if max_pos:
         state["config"][channel]["maxPos"] = int(max_pos)
+    # 实盘默认已经是变体 B。这里仍按写这份对照时的 2%、不加仓、不减半来跑。
+    pinned = state["config"][channel]
+    pinned["riskPct"] = 0.02
+    pinned["sideCap"] = 0
+    pinned["pyramid"] = {"adds": 0, "r": 1.0, "size": 1.0}
+    pinned["eqFilter"] = {"mode": "off", "n": 3, "scale": 0.5}
     state["channels"][channel]["lossCoolMin"] = 60
     state["channels"][channel]["lossCoolCount"] = 2
     spec = {"ctVal": 0.001, "lotSz": 0.001, "minSz": 0.001, "tickSz": 1e-8}

@@ -31,6 +31,7 @@ def can_open(
     tp1: float = 0,
     qty: float = 0,
     max_positions: int | None = None,
+    side_cap: int | None = None,
 ) -> tuple[bool, str]:
     if entry and tp1 and qty and not tp_covers_cost(side, entry, tp1, qty):
         return False, "TP1 覆盖不了往返成本"
@@ -43,7 +44,11 @@ def can_open(
         return False, "已持有该合约"
     if channel == "ch04" and score is not None and score < CH04_MIN_SCORE:
         return False, f"置信度 {score:.1f} < {CH04_MIN_SCORE:.0f}"
-    # 每单用掉已实现权益的 20%，最多 5 单。
+    if side_cap is not None and int(side_cap) > 0:
+        same = sum(1 for p in ch if p.get("side") == side)
+        if same >= int(side_cap):
+            return False, f"同向已达 {int(side_cap)} 仓"
+    # 每单用掉已实现权益的一截保证金。总仓数和同向仓数分开限。
     from .sizing import MAX_POSITIONS
 
     limit = int(max_positions or MAX_POSITIONS)

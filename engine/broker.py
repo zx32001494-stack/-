@@ -88,11 +88,15 @@ def open_from_signal(state: dict, channel: str, sig: dict, now: int, *, radar: b
     ch = state["channels"][channel]
     marks = {p["instId"]: p["entry"] for p in ch["positions"]}
     equity = channel_equity(ch, marks)
-    # 保证金按已实现权益的一半占用。两笔加起来等于已实现权益，不能被浮动盈亏挤掉第二单，也不能在亏损后加码。
+    # 保证金和风险按已实现权益算。浮盈不加仓，亏损后下一笔跟着缩小。
     from .sim import realized_equity
 
     booked = realized_equity(state, channel)
-    max_positions = int((state.get("config") or {}).get(channel, {}).get("maxPos") or 1)
+    cfg = (state.get("config") or {}).get(channel) or {}
+    max_positions = int(cfg.get("maxPos") or 1)
+    from .config import side_cap_of
+
+    side_cap = side_cap_of(cfg)
     # 总账户只按已经落袋的权益计算保证金和风险，浮盈不加仓。
     gate_equity = booked if channel == "ch00" else max(booked, equity, 1.0)
     ok, reason = can_open(
@@ -108,6 +112,7 @@ def open_from_signal(state: dict, channel: str, sig: dict, now: int, *, radar: b
         tp1=sig["tp1"],
         qty=sig["qty"],
         max_positions=max_positions,
+        side_cap=side_cap,
     )
     if not ok:
         _push_event(ch, now, f"REJECT {sig['instId'].split('-')[0]} · {reason}", "REJECT", "信号" if channel == "ch04" else "")
@@ -139,6 +144,9 @@ def open_from_signal(state: dict, channel: str, sig: dict, now: int, *, radar: b
         entry_rate=sig.get("entryRate"),
     )
     pos["layer2"] = None
+    pos["entry0"] = pos["entry"]
+    pos["qty0"] = pos["qty"]
+    pos["pyramidAdds"] = 0
     pos["exitMode"] = sig.get("exitMode") or ""
     if sig.get("atrMult") is not None:
         pos["atrMult"] = float(sig["atrMult"])
@@ -174,6 +182,107 @@ def manage_position(ch: dict, state: dict, pos: dict, bar: dict, now: int, atr: 
             ev["channel"],
         )
     ch["positions"] = [p for p in ch["positions"] if p.get("qty", 0) > 0 and not p.get("closed")]
+
+
+def maybe_pyramid(state: dict, channel: str, pos: dict, bar: dict, now: int) -> bool:
+    """4H 收盘相对原始入场达到设定 R、日线仍同向时，按首笔数量加一次。
+
+    成交价用这根收盘，费用走和市价开仓一样的吃单加滑点。加完把止损收到不低于新均价。
+    只改纸面账本，不下单。止损仍由本根之前的出场检查决定，新止损从下一根开始生效。
+    """
+    if pos.get("closed") or float(pos.get("qty") or 0) <= 0:
+        return False
+    if pos.get("exitMode") != "slow":
+        return False
+    if channel == "ch00" and pos.get("source") not in (None, "", "ch02"):
+        return False
+    if "trendDaily" not in bar:
+        return False
+    from .config import POOL_MARGIN_CAP, pyramid_spec
+
+    cfg = (state.get("config") or {}).get(channel) or {}
+    spec = pyramid_spec(cfg)
+    if not spec:
+        return False
+    done = int(pos.get("pyramidAdds") or 0)
+    if done >= spec["adds"]:
+        return False
+    side = pos.get("side")
+    if side not in ("long", "short"):
+        return False
+    try:
+        trend = int(bar.get("trendDaily"))
+    except (TypeError, ValueError):
+        return False
+    want = 1 if side == "long" else -1
+    if trend != want:
+        return False
+    if not pos.get("entry0"):
+        pos["entry0"] = float(pos["entry"])
+    if not pos.get("qty0"):
+        pos["qty0"] = float(pos.get("qtyInit") or pos["qty"])
+    entry0 = float(pos["entry0"])
+    sl0 = float(pos.get("sl0") or pos["sl"])
+    risk = abs(entry0 - sl0)
+    try:
+        close = float(bar.get("c") or 0)
+    except (TypeError, ValueError):
+        return False
+    if risk <= 0 or close <= 0 or entry0 <= 0:
+        return False
+    move = (close - entry0) if side == "long" else (entry0 - close)
+    if move + 1e-12 < spec["r"] * risk:
+        return False
+    add_qty = float(pos["qty0"]) * spec["size"]
+    if add_qty <= 0:
+        return False
+    from .sim import realized_equity
+
+    ch = state["channels"][channel]
+    equity = realized_equity(state, channel)
+    lev = max(int(pos.get("leverage") or 1), 1)
+    add_margin = (close * add_qty) / lev
+    used = 0.0
+    for held in ch.get("positions") or []:
+        if held.get("closed") or float(held.get("qty") or 0) <= 0:
+            continue
+        used += float(held.get("margin") or 0)
+    cap = float(cfg.get("marginCap") or (POOL_MARGIN_CAP if channel == "ch00" else 1.0))
+    if equity <= 0 or used + add_margin > equity * cap + 1e-6:
+        _log(
+            ch,
+            state,
+            now,
+            f"SKIP 加仓 {pos.get('symbol') or ''} · 总保证金会超过权益的 {cap:.0%}",
+            pos.get("instId") or "",
+            channel,
+        )
+        return False
+    from .accounting import price_move, scale_in, set_sl
+
+    fee = scale_in(pos, close, add_qty)
+    ch["cash"] = float(ch.get("cash") or 0) - fee
+    pos["pyramidAdds"] = done + 1
+    pos["pyramidPx"] = close
+    pos["pyramidAt"] = int(now)
+    if pos.get("peakPx"):
+        pos["peakMove"] = max(0.0, price_move(pos["side"], float(pos["entry"]), float(pos["peakPx"])))
+    set_sl(pos, float(pos["entry"]), "be")
+    _push_event(
+        ch,
+        now,
+        f"加仓 {pos['symbol']} @{close:.6g} · 均价 {pos['entry']:.6g} · 止损 {pos['sl']:.6g}",
+        "OPEN",
+    )
+    _log(
+        ch,
+        state,
+        now,
+        f"PYRAMID {pos['symbol']} +{add_qty:.6g} @{close:.6g} fee {fee:.4f} avg {pos['entry']:.6g} sl {pos['sl']:.6g}",
+        pos.get("instId") or "",
+        channel,
+    )
+    return True
 
 
 def maybe_scale(ch: dict, state: dict, pos: dict, price: float, now: int) -> None:

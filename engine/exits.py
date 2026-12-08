@@ -271,9 +271,11 @@ def _ch02_slow(pos: dict, bar: dict, now: int) -> list[dict]:
     mult = float(cfg.CH02_SLOW_TRAIL or pos.get("atrMult") or cfg.CH02_SLOW_ATR)
     if atr > 0 and mult > 0:
         _update_peak(pos, _fav(side, bar))
-        risk = abs(float(pos["entry"]) - float(pos.get("sl0") or pos["sl"]))
-        peak = float(pos.get("peakPx") or pos["entry"])
-        if risk > 0 and abs(peak - float(pos["entry"])) + 1e-12 >= risk:
+        # 加仓后入场价变成均价。1R 仍按原始入场和原始止损量，避免加仓把追踪门槛抬高。
+        base = float(pos.get("entry0") or pos["entry"])
+        risk = abs(base - float(pos.get("sl0") or pos["sl"]))
+        peak = float(pos.get("peakPx") or base)
+        if risk > 0 and abs(peak - base) + 1e-12 >= risk:
             trail = peak - mult * atr if side == "long" else peak + mult * atr
             set_sl(pos, trail, "trail")
             pos["trailOn"] = True

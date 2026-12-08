@@ -44,8 +44,25 @@ def _margin_frac(cfg: dict, realized: float) -> float:
     return frac
 
 
+def eq_risk_scale(state: dict, channel: str) -> float:
+    """近 n 笔完整平仓合计为亏时，下一笔开仓风险乘上 scale。笔数不够就用满风险。"""
+    from .config import eq_filter_spec
+
+    spec = eq_filter_spec((state.get("config") or {}).get(channel))
+    if not spec:
+        return 1.0
+    closed = [t for t in (state["channels"][channel].get("closed") or []) if not t.get("partial")]
+    n = int(spec["n"])
+    if len(closed) < n:
+        return 1.0
+    net = sum(float(t.get("netPnl") or 0) for t in closed[-n:])
+    if net < 0:
+        return float(spec["scale"])
+    return 1.0
+
+
 def _size(state: dict, channel: str, entry: float, sl: float | None = None, frac: float = 1.0, inst: str | None = None, lev_cap: int | None = None) -> tuple[float, float, int, str]:
-    """每单保证金是已实现权益的一半，名义价值 = 保证金 × 通道杠杆。有规格时按张取整。"""
+    """每单保证金按通道比例，止损亏损不超过已实现权益乘风险比例。有规格时按张取整。"""
     from .sizing import MAX_LEVERAGE, size_coin
 
     cfg = state["config"][channel]
@@ -55,11 +72,12 @@ def _size(state: dict, channel: str, entry: float, sl: float | None = None, frac
     _ = frac
     realized = realized_equity(state, channel)
     margin_frac = _margin_frac(cfg, realized)
+    risk_cap = float(cfg.get("riskPct") or 0.02) * eq_risk_scale(state, channel)
     spec = (state.get("_specs") or {}).get(inst) if inst else None
     if inst and spec:
         coin, margin, used, why = size_coin(
             entry, sl or entry, realized, lev, spec,
-            float(cfg.get("riskPct") or 0.02),
+            risk_cap,
             cfg.get("maxMinNotional"),
             margin_frac,
         )
@@ -427,7 +445,7 @@ def place_ch02(state, inst: str, f: dict, now: int, quote_vol: float | None = No
 
 
 def _settle_slow_bar(state, inst: str, f: dict, now: int) -> None:
-    from .broker import manage_position
+    from .broker import manage_position, maybe_pyramid
 
     bar = {
         "ts": f["ts"],
@@ -451,6 +469,8 @@ def _settle_slow_bar(state, inst: str, f: dict, now: int) -> None:
                 continue
             pos["ch02ExitTs"] = int(f["ts"])
             manage_position(ch, state, pos, bar, now, f["atr"])
+            if float(pos.get("qty") or 0) > 0 and not pos.get("closed"):
+                maybe_pyramid(state, cid, pos, bar, now)
 
 
 def _try_ch02_slow(state, inst, bars4h, bars1d, now) -> None:
