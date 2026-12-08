@@ -1,6 +1,7 @@
 """CH-02 慢趋势。日线三条均线定方向，4 小时回踩顺着做，日线自己也可以在方向刚对齐时进。
 
-横盘不做。ADX 太低不做。止损是 ATR 和回踩低点里更远的一边，最宽不超过 1 倍杠杆还能守住 2% 风险的 3.8%。
+横盘不做。ADX 太低不做。止损优先用 ATR，但必须在回踩极值外面，并且落在 1%–3.8%。
+ATR 放不进这个区间时改用回踩极值；极值太窄、太宽，或 2 倍空间盖不住 6 倍单边成本，就跳过。
 """
 
 from __future__ import annotations
@@ -86,24 +87,35 @@ def _atr(bars: list[dict], n: int = 14) -> list[float]:
     return out
 
 
-def _stop(side: str, entry: float, extreme: float, atr: float, mult: float) -> float | None:
-    if atr <= 0 or entry <= 0:
-        return None
-    if side == "long":
-        sl = min(extreme, entry - mult * atr)
-        if not sl < extreme <= entry:
-            return None
-    else:
-        sl = max(extreme, entry + mult * atr)
-        if not entry <= extreme < sl:
-            return None
+def _fits(entry: float, sl: float) -> bool:
+    """距离在 1%–3.8%，并且 2 倍止损空间盖住 6 倍单边成本。"""
     dist = abs(entry - sl) / entry
     if dist < _SLOW_MIN - 1e-12 or dist > _SLOW_MAX + 1e-12:
+        return False
+    return 2.0 * dist > 6.0 * COST_RATE
+
+
+def _stop(side: str, entry: float, extreme: float, atr: float, mult: float) -> float | None:
+    """ATR 在回踩极值外侧且放得进风险带就用它。否则改用极值，极值不合格就放弃。"""
+    if atr <= 0 or entry <= 0 or extreme <= 0:
         return None
-    reward = 2.0 * dist
-    if reward <= 6.0 * COST_RATE:
+    if side == "long":
+        if extreme > entry:
+            return None
+        atr_sl = entry - mult * atr
+        if atr_sl < extreme and _fits(entry, atr_sl):
+            return atr_sl
+        if extreme < entry and _fits(entry, extreme):
+            return extreme
         return None
-    return sl
+    if entry > extreme:
+        return None
+    atr_sl = entry + mult * atr
+    if atr_sl > extreme and _fits(entry, atr_sl):
+        return atr_sl
+    if extreme > entry and _fits(entry, extreme):
+        return extreme
+    return None
 
 
 def _pack(side: str, entry: float, sl: float, atr_mult: float, kind: str) -> dict:

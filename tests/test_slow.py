@@ -1,6 +1,7 @@
-"""慢趋势：日线方向不明不做，4 小时要回踩后收回，止损在 ATR 外面。"""
+"""慢趋势：日线方向不明不做，4 小时要回踩后收回，止损在风险带里。"""
 
 import unittest
+from unittest.mock import patch
 
 from engine.accounting import make_position
 from engine.exits import ch02_on_bar
@@ -83,10 +84,47 @@ class SlowCausalityTests(unittest.TestCase):
         for row in early:
             self.assertEqual(row, by_ts[row["ts"]])
 
-    def test_wide_atr_stop_is_skipped(self):
+    def test_wide_atr_uses_swing_extreme_inside_band(self):
+        # 3×ATR = 9%，回踩低点 97.5 离收盘 2.5%，落在 1%–3.8%。
         sig, why = slow_4h_signal(_4h(atr=3.0), adx_min=20, atr_mult=3.0)
-        self.assertIsNone(sig)
-        self.assertIn("止损", why)
+        self.assertIsNotNone(sig, why)
+        self.assertEqual(sig["side"], "long")
+        self.assertAlmostEqual(sig["sl"], 97.5)
+        dist = abs(sig["entry"] - sig["sl"]) / sig["entry"]
+        self.assertGreaterEqual(dist, 0.01)
+        self.assertLessEqual(dist, 0.038)
+
+        short, why_s = slow_4h_signal(
+            _4h(c=90, o=91, h=91.5, l=89.4, ema=91.2, trend=-1, slope=-0.3, atr=3.0),
+            adx_min=20,
+            atr_mult=3.0,
+        )
+        self.assertIsNotNone(short, why_s)
+        self.assertEqual(short["side"], "short")
+        self.assertAlmostEqual(short["sl"], 91.5)
+
+    def test_extreme_outside_band_is_still_rejected(self):
+        tight, why_t = slow_4h_signal(
+            _4h(l=99.4, o=99.6, ema=99.5, atr=4.0),
+            adx_min=20,
+            atr_mult=3.0,
+        )
+        self.assertIsNone(tight)
+        self.assertIn("止损", why_t)
+
+        wide, why_w = slow_4h_signal(_4h(l=95.0, atr=3.0), adx_min=20, atr_mult=3.0)
+        self.assertIsNone(wide)
+        self.assertIn("止损", why_w)
+
+    def test_fee_gate_still_rejects_swing_fallback(self):
+        # 极值 2.5% 在风险带里，但 2R 盖不住抬高后的成本。3.5% 的极值过得了同一道门。
+        with patch("engine.slow.COST_RATE", 0.01):
+            blocked, why = slow_4h_signal(_4h(atr=3.0), adx_min=20, atr_mult=3.0)
+            self.assertIsNone(blocked)
+            self.assertIn("止损", why)
+            ok, why_ok = slow_4h_signal(_4h(l=96.5, atr=3.0), adx_min=20, atr_mult=3.0)
+            self.assertIsNotNone(ok, why_ok)
+            self.assertAlmostEqual(ok["sl"], 96.5)
 
 
 class SlowExitTests(unittest.TestCase):
