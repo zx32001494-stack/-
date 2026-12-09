@@ -81,6 +81,17 @@
     return best;
   }
 
+
+  function bjFromUnix(time) {
+    const sec = typeof time === "number" ? time : (time && time.timestamp) || 0;
+    return new Date(sec * 1000).toLocaleTimeString("zh-CN", {
+      hour12: false,
+      timeZone: "Asia/Shanghai",
+      hour: "2-digit",
+      minute: "2-digit",
+    });
+  }
+
   function ensureChart() {
     if (chart) return;
     const el = $("tv");
@@ -95,7 +106,15 @@
         horzLines: { color: "rgba(62,224,255,0.08)" },
       },
       rightPriceScale: { borderColor: "rgba(255,255,255,0.06)" },
-      timeScale: { borderColor: "rgba(255,255,255,0.06)", timeVisible: true, secondsVisible: false },
+      timeScale: {
+        borderColor: "rgba(255,255,255,0.06)",
+        timeVisible: true,
+        secondsVisible: false,
+        tickMarkFormatter: (time) => bjFromUnix(time),
+      },
+      localization: {
+        timeFormatter: (time) => bjFromUnix(time),
+      },
       crosshair: { mode: 0 },
     });
     series = chart.addSeries(LightweightCharts.CandlestickSeries, {
