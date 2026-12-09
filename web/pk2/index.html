@@ -5,121 +5,173 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>PK2 · 主流币超短线纸面交易台</title>
   <link rel="stylesheet" href="css/app.css" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%230a0c10' width='32' height='32' rx='8'/%3E%3Cpath d='M8 22 L16 8 L24 22' fill='none' stroke='%23c8a45a' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='20' r='2' fill='%236ee7b7'/%3E%3C/svg%3E" />
-  <script src="vendor/lightweight-charts-5.0.9.standalone.production.js"></script>
-</head>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23070414' width='32' height='32' rx='8'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23c084fc' stroke-width='2.4'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%2334f5c5'/%3E%3C/svg%3E" />
+  </head>
 <body>
   <div class="shell">
     <header class="topbar">
       <div class="brand">
-        <div class="mark" aria-hidden="true"></div>
+        <div class="mark" aria-hidden="true"><span></span></div>
         <div>
           <div class="title-row">
-            <h1>PK2 超短线交易台</h1>
+            <h1>二号 · 主流币超短线</h1>
             <span class="badge paper">纸面</span>
             <span class="badge duel">vs 一号看板</span>
           </div>
-          <p class="sub">BTC · ETH · SOL · BNB · XRP 永续 · 15m/1h 顺势 · 1m 入场 · 北京时间</p>
+          <p class="sub"><i class="dot"></i> BTC · ETH · SOL · BNB · XRP 永续 <i class="dot"></i> 15m/1h 顺势 · 1m 入场 <i class="dot"></i> 100 倍全仓 · 保证金 25% <i class="dot"></i> 北京时间</p>
         </div>
       </div>
       <div class="top-meta">
         <span class="pulse" id="liveDot"></span>
         <span id="liveLabel">同步中</span>
         <span class="mono" id="clock">--:--:--</span>
+        <span class="runpill">纸面运行</span>
       </div>
     </header>
 
-    <section class="pk" id="pk">
-      <div class="pk-head">
-        <div>
-          <div class="pk-label">纸面 PK 比分</div>
-          <div class="pk-note" id="pkNote">比较开赛后各自新增净利（扣费后）· 未宣称已战胜一号</div>
+    <section class="tiles" id="pk">
+      <article class="tile t-purple">
+        <div class="tile-k">一号 · 赛后净利</div>
+        <div class="tile-v mono" id="s1Delta">+0.00</div>
+        <div class="tile-s">权益 <span class="mono" id="s1Eq">41.18 U</span></div>
+      </article>
+      <article class="tile t-teal">
+        <div class="tile-k">二号 · 赛后净利</div>
+        <div class="tile-v mono" id="s2Delta">+0.00</div>
+        <div class="tile-s">权益 <span class="mono" id="s2Eq">40.00 U</span></div>
+      </article>
+      <article class="tile t-amber">
+        <div class="tile-k">二号 · 浮动盈亏</div>
+        <div class="tile-v mono" id="floatTile">+0.00</div>
+        <div class="tile-s">未平仓浮动</div>
+      </article>
+      <article class="tile t-blue">
+        <div class="tile-k">纸面 PK</div>
+        <div class="tile-v" id="pkLeader">平手</div>
+        <div class="tile-s" id="pkNote">比较开赛后各自新增净利（扣费后）</div>
+      </article>
+    </section>
+
+    <section class="stats3">
+      <article class="stat">
+        <div class="stat-k">二号权益</div>
+        <div class="stat-v mono" id="eq">40.00</div>
+        <div class="stat-side">
+          <div>开赛 <b class="mono" id="s2Base">40.00</b></div>
+          <div>起始 40.00 U · 纸面</div>
         </div>
-        <div class="pk-leader" id="pkLeader">—</div>
-      </div>
-      <div class="pk-grid">
-        <article class="pk-card a">
-          <div class="pk-name">一号 · 总账户</div>
-          <div class="pk-eq mono" id="s1Eq">41.18 <small>U</small></div>
-          <div class="pk-row"><span>开赛权益</span><b class="mono" id="s1Base">41.18</b></div>
-          <div class="pk-row"><span>赛后净利</span><b class="mono" id="s1Delta">+0.00</b></div>
-          <div class="pk-row"><span>持仓 / 平仓</span><b class="mono" id="s1Pos">—</b></div>
-        </article>
-        <div class="pk-vs">PK</div>
-        <article class="pk-card b">
-          <div class="pk-name">二号 · 超短线</div>
-          <div class="pk-eq mono" id="s2Eq">40.00 <small>U</small></div>
-          <div class="pk-row"><span>开赛权益</span><b class="mono" id="s2Base">40.00</b></div>
-          <div class="pk-row"><span>赛后净利</span><b class="mono" id="s2Delta">+0.00</b></div>
-          <div class="pk-row"><span>持仓 / 平仓</span><b class="mono" id="s2Pos">0 / 0</b></div>
-        </article>
-      </div>
+      </article>
+      <article class="stat">
+        <div class="stat-k">已实现 / 浮动</div>
+        <div class="stat-v mono" id="pnl">0.00 / 0.00</div>
+        <div class="stat-side">扣费后净利优先</div>
+      </article>
+      <article class="stat">
+        <div class="stat-k">胜率 / 平仓</div>
+        <div class="stat-v mono" id="wr">— / 0</div>
+        <div class="stat-side">
+          <div>峰值 / 回撤 <b class="mono" id="dd">40.00 / 0%</b></div>
+          <div>多空都做 · 震荡不开</div>
+        </div>
+      </article>
     </section>
 
-    <section class="quotes" id="quotes">
-      <div class="q" data-sym="BTC"><span class="s">BTC</span><span class="p mono">—</span><span class="c mono">—</span></div>
-      <div class="q" data-sym="ETH"><span class="s">ETH</span><span class="p mono">—</span><span class="c mono">—</span></div>
-      <div class="q" data-sym="SOL"><span class="s">SOL</span><span class="p mono">—</span><span class="c mono">—</span></div>
-      <div class="q" data-sym="BNB"><span class="s">BNB</span><span class="p mono">—</span><span class="c mono">—</span></div>
-      <div class="q" data-sym="XRP"><span class="s">XRP</span><span class="p mono">—</span><span class="c mono">—</span></div>
-    </section>
-
-    <section class="kpi">
-      <article><div class="k">二号权益</div><div class="v mono" id="eq">40.00</div><div class="s">起始 40.00 U · 纸面</div></article>
-      <article><div class="k">已实现 / 浮动</div><div class="v mono" id="pnl">0.00 / 0.00</div><div class="s">扣费后净利优先</div></article>
-      <article><div class="k">胜率 / 平仓</div><div class="v mono" id="wr">— / 0</div><div class="s">多空都做 · 震荡不开</div></article>
-      <article><div class="k">峰值 / 回撤</div><div class="v mono" id="dd">40.00 / 0%</div><div class="s">单笔风险 ≤ 3%</div></article>
+    <section class="ticker" id="quotes">
+      <div class="q" data-sym="BTC"><span class="tagm">P</span><span class="s">BTC</span><span class="p mono">—</span><span class="c mono">—</span></div>
+      <div class="q" data-sym="ETH"><span class="tagm">P</span><span class="s">ETH</span><span class="p mono">—</span><span class="c mono">—</span></div>
+      <div class="q" data-sym="SOL"><span class="tagm">P</span><span class="s">SOL</span><span class="p mono">—</span><span class="c mono">—</span></div>
+      <div class="q" data-sym="BNB"><span class="tagm">P</span><span class="s">BNB</span><span class="p mono">—</span><span class="c mono">—</span></div>
+      <div class="q" data-sym="XRP"><span class="tagm">P</span><span class="s">XRP</span><span class="p mono">—</span><span class="c mono">—</span></div>
     </section>
 
     <section class="desk">
-      <div class="chart-panel">
-        <div class="chart-head">
-          <div>
-            <h2 id="chartTitle">ETH · 1m</h2>
-            <p class="sub" id="chartSub">计划入场 / 止损叠加 · TradingView Lightweight Charts</p>
-          </div>
-          <div class="sym-tabs" id="symTabs">
-            <button type="button" data-sym="BTC">BTC</button>
-            <button type="button" data-sym="ETH" class="on">ETH</button>
-            <button type="button" data-sym="SOL">SOL</button>
-            <button type="button" data-sym="BNB">BNB</button>
-            <button type="button" data-sym="XRP">XRP</button>
-          </div>
-        </div>
-        <div id="tv" class="tv"></div>
-      </div>
-      <aside class="side">
-        <div class="side-block">
-          <h3>超短线信号</h3>
+      <aside class="col left">
+        <div class="panel scan">
+          <div class="panel-h"><span>扫描 SCAN</span><span class="dim">15m/1h 定方向</span></div>
           <div id="signals" class="list">
-            <div class="row muted">信号到达后显示 · 15m/1h 定方向</div>
+            <div class="row muted">信号到达后显示</div>
           </div>
         </div>
-        <div class="side-block">
-          <h3>当前持仓</h3>
+        <div class="panel logs">
+          <div class="panel-h"><span>运行日志</span></div>
+          <div id="logs" class="loglist muted">等待日志</div>
+        </div>
+      </aside>
+
+      <div class="col center">
+        <div class="panel chart-panel">
+          <div class="chart-head">
+            <div>
+              <h2 id="chartTitle">ETH · 1m</h2>
+              <p class="sub" id="chartSub">入场 / 止损叠加 · 1 分钟</p>
+            </div>
+            <div class="sym-tabs" id="symTabs">
+              <button type="button" data-sym="BTC">BTC</button>
+              <button type="button" data-sym="ETH" class="on">ETH</button>
+              <button type="button" data-sym="SOL">SOL</button>
+              <button type="button" data-sym="BNB">BNB</button>
+              <button type="button" data-sym="XRP">XRP</button>
+            </div>
+          </div>
+          <div id="tv" class="tv"></div>
+          <div class="radar-foot">
+            <span><i class="lg entry"></i>入场</span>
+            <span><i class="lg sl"></i>止损</span>
+            <span>追踪止损 · 无小幅固定止盈</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="col right">
+        <div class="panel">
+          <div class="panel-h"><span>权益曲线</span><span class="dim mono" id="eqSide">40.00</span></div>
+          <canvas id="eqCurve" height="150"></canvas>
+        </div>
+        <div class="panel">
+          <div class="panel-h"><span>当前持仓</span><span class="dim mono" id="s2Pos">0 / 0</span></div>
           <div id="positions" class="list">
             <div class="row muted">暂无持仓</div>
           </div>
         </div>
-        <div class="side-block">
-          <h3>最近平仓</h3>
+        <div class="panel">
+          <div class="panel-h"><span>最近平仓</span></div>
           <div id="closed" class="list">
-            <div class="row muted">平仓明细到达后显示</div>
+            <div class="row muted">暂无平仓</div>
           </div>
-        </div>
-        <div class="side-block slim">
-          <h3>策略要点</h3>
-          <p class="rule" id="rule">15m/1h EMA+ADX 顺势，1m 回踩续势入场；追踪止损，无小幅固定止盈；taker 0.05%；纸面。</p>
         </div>
       </aside>
     </section>
 
-    <footer class="foot">
-      <span id="gen">快照 —</span>
-      <span>与 <a href="../">一号看板</a> 并排 PK · 独立账本</span>
+    <footer class="bottombar">
+      <div class="bb">
+        <span class="bb-k">参数</span>
+        <span>100 倍全仓</span>
+        <span>每单保证金 25%</span>
+        <span>同时 1 仓</span>
+      </div>
+      <div class="bb">
+        <span class="bb-k">一号开赛</span>
+        <b class="mono" id="s1Base">41.18</b>
+      </div>
+      <div class="bb">
+        <span class="bb-k">一号持仓 / 平仓</span>
+        <b class="mono" id="s1Pos">—</b>
+      </div>
+      <div class="bb grow">
+        <span class="bb-k">策略</span>
+        <span id="rule">主流币超短线：15m/1h 顺势，1m 回踩续势入场；100 倍全仓，每单保证金为权益的 25%；追踪止损，止损在强平前；taker 0.05%；纸面。</span>
+      </div>
+      <div class="bb">
+        <span id="gen">快照 —</span>
+        <a href="../">一号看板</a>
+      </div>
     </footer>
   </div>
   <script src="config.js"></script>
-  <script src="js/app.js"></script>
+  <script type="module">
+    import * as LightweightCharts from "./vendor/lightweight-charts-5.0.9.standalone.production.js";
+    window.LightweightCharts = LightweightCharts;
+    await import("./js/app.js");
+  </script>
 </body>
 </html>

@@ -86,25 +86,25 @@
     const el = $("tv");
     chart = LightweightCharts.createChart(el, {
       layout: {
-        background: { type: "solid", color: "#0a0e14" },
-        textColor: "#8b95a8",
+        background: { type: "solid", color: "#0b0618" },
+        textColor: "#c4b5fd",
         fontSize: 12,
       },
       grid: {
-        vertLines: { color: "rgba(255,255,255,0.04)" },
-        horzLines: { color: "rgba(255,255,255,0.04)" },
+        vertLines: { color: "rgba(168,85,247,0.12)" },
+        horzLines: { color: "rgba(62,224,255,0.08)" },
       },
       rightPriceScale: { borderColor: "rgba(255,255,255,0.06)" },
       timeScale: { borderColor: "rgba(255,255,255,0.06)", timeVisible: true, secondsVisible: false },
       crosshair: { mode: 0 },
     });
     series = chart.addSeries(LightweightCharts.CandlestickSeries, {
-      upColor: "#3ddc97",
-      downColor: "#ff6b7a",
-      borderUpColor: "#3ddc97",
-      borderDownColor: "#ff6b7a",
-      wickUpColor: "#3ddc97",
-      wickDownColor: "#ff6b7a",
+      upColor: "#34f5c5",
+      downColor: "#ff4d8d",
+      borderUpColor: "#34f5c5",
+      borderDownColor: "#ff4d8d",
+      wickUpColor: "#34f5c5",
+      wickDownColor: "#ff4d8d",
     });
     const ro = new ResizeObserver(() => {
       chart.applyOptions({ width: el.clientWidth, height: el.clientHeight });
@@ -159,13 +159,13 @@
       priceSeries.push(line);
     };
     related.forEach((p) => {
-      add(p.entry, "#6aa7ff", "入场");
-      add(p.sl, "#ff6b7a", "止损");
+      add(p.entry, "#67e8f9", "入场");
+      add(p.sl, "#ff4d8d", "止损");
       if (p.tp1) add(p.tp1, "#3ddc97", "止盈");
     });
     if (!related.length && plan) {
-      add(plan.entry, "#c8a45a", "计划入场");
-      add(plan.sl, "#ff6b7a", "计划止损");
+      add(plan.entry, "#c084fc", "计划入场");
+      add(plan.sl, "#ff4d8d", "计划止损");
     }
   }
 
@@ -196,12 +196,12 @@
       return;
     }
     box.innerHTML = signals
-      .map((s) => {
+      .map((s, i) => {
         const tag =
           s.trend > 0 ? "long" : s.trend < 0 ? "short" : "flat";
         const lab = s.trend > 0 ? "多" : s.trend < 0 ? "空" : "震荡";
-        return `<div class="row"><div class="top"><b>${s.symbol}</b><span class="tag ${tag}">${lab}</span></div>
-          <div class="muted">${s.note || ""} · ADX ${fmt(s.adx15, 1)} · ${fmtPx(s.price)}</div></div>`;
+        return `<div class="row"><div class="idx n${(i % 5) + 1}">${i + 1}</div><div><div class="top"><b>${s.symbol}</b><span class="tag ${tag}">${lab}</span></div>
+          <div class="muted">${s.note || ""} · ADX ${fmt(s.adx15, 1)} · ${fmtPx(s.price)}</div></div></div>`;
       })
       .join("");
   }
@@ -246,7 +246,7 @@
     const s2 = pk.site2 || {};
     const b = pk.baseline || {};
     $("pkNote").textContent = pk.label || "纸面 PK · 比较开赛后新增净利（扣费后）";
-    $("pkLeader").textContent = `领先：${pk.leader || "—"}`;
+    $("pkLeader").textContent = pk.leader || "—";
     const s1eq = s1.equity != null ? s1.equity : null;
     $("s1Eq").innerHTML = `${fmt(s1eq ?? Number(b.site1EquityAtStart), 2)} <small>U</small>`;
     $("s1Base").textContent = fmt(Number(b.site1EquityAtStart), 2);
@@ -263,6 +263,65 @@
     $("s2Pos").textContent = `${s2.openCount ?? g.openCount ?? 0} / ${s2.closed ?? g.closed ?? 0}`;
   }
 
+
+  function renderLogs(logs) {
+    const box = $("logs");
+    if (!box) return;
+    if (!logs || !logs.length) {
+      box.textContent = "暂无日志";
+      return;
+    }
+    box.innerHTML = logs.slice(0, 18).map((l) => `<div>${l.t || ""}  ${l.msg || ""}</div>`).join("");
+  }
+
+  function renderEquityCurve(g, closed) {
+    const cv = $("eqCurve");
+    if (!cv) return;
+    const dpr = window.devicePixelRatio || 1;
+    const w = cv.clientWidth || 280;
+    const h = cv.clientHeight || 150;
+    cv.width = Math.floor(w * dpr);
+    cv.height = Math.floor(h * dpr);
+    const ctx = cv.getContext("2d");
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    const base = Number(g.base || 40);
+    const pts = [base];
+    const rows = (closed || []).slice().reverse();
+    let eq = base;
+    rows.forEach((c) => {
+      eq += Number(c.net || 0);
+      pts.push(eq);
+    });
+    if (Number.isFinite(Number(g.equity))) pts.push(Number(g.equity));
+    const min = Math.min(...pts);
+    const max = Math.max(...pts);
+    const pad = (max - min) * 0.15 || 1;
+    const lo = min - pad;
+    const hi = max + pad;
+    const x = (i) => 8 + (pts.length === 1 ? 0 : (i / (pts.length - 1)) * (w - 16));
+    const y = (v) => 10 + (1 - (v - lo) / (hi - lo)) * (h - 20);
+    ctx.strokeStyle = "rgba(168,85,247,.18)";
+    ctx.lineWidth = 1;
+    for (let i = 1; i < 4; i++) {
+      const yy = (h / 4) * i;
+      ctx.beginPath(); ctx.moveTo(0, yy); ctx.lineTo(w, yy); ctx.stroke();
+    }
+    ctx.beginPath();
+    pts.forEach((v, i) => { if (i === 0) ctx.moveTo(x(i), y(v)); else ctx.lineTo(x(i), y(v)); });
+    ctx.strokeStyle = "#c084fc";
+    ctx.lineWidth = 2;
+    ctx.shadowColor = "rgba(192,132,252,.8)";
+    ctx.shadowBlur = 8;
+    ctx.stroke();
+    ctx.shadowBlur = 0;
+    const last = pts[pts.length - 1];
+    ctx.fillStyle = "#34f5c5";
+    ctx.beginPath();
+    ctx.arc(x(pts.length - 1), y(last), 3.5, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
   function renderAll(data) {
     snap = data;
     const g = data.global || {};
@@ -277,6 +336,13 @@
     renderSignals(data.signals);
     renderPositions(data.positions);
     renderClosed(data.closed);
+    renderLogs(data.logs);
+    renderEquityCurve(g, data.closed);
+    const fl = Number(g.floating);
+    if ($("floatTile")) {
+      $("floatTile").textContent = signed(fl);
+    }
+    if ($("eqSide")) $("eqSide").textContent = fmt(g.equity, 2);
     $("liveDot").classList.add("on");
     $("liveLabel").textContent = data.booting ? "启动中" : "纸面同步";
 
@@ -285,7 +351,7 @@
       setCandles(pack.candles);
       overlayPlans(data.positions, data.plans);
       $("chartTitle").textContent = `${activeSym} · 1m`;
-      $("chartSub").textContent = "计划入场 / 止损叠加 · TradingView Lightweight Charts";
+      $("chartSub").textContent = "入场 / 止损叠加 · 1 分钟";
     }
   }
 
