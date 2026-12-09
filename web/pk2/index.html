@@ -105,12 +105,22 @@
               <h2 id="chartTitle">ETH · 1m</h2>
               <p class="sub" id="chartSub">入场 / 止损叠加 · 1 分钟</p>
             </div>
-            <div class="sym-tabs" id="symTabs">
+            <div class="chart-tools">
+              <div class="tf-tabs" id="tfTabs" aria-label="K线周期">
+                <button type="button" data-tf="1m" class="on">1分</button>
+                <button type="button" data-tf="5m">5分</button>
+                <button type="button" data-tf="15m">15分</button>
+                <button type="button" data-tf="30m">30分</button>
+                <button type="button" data-tf="1H">1小时</button>
+                <button type="button" data-tf="4H">4小时</button>
+              </div>
+              <div class="sym-tabs" id="symTabs">
               <button type="button" data-sym="BTC">BTC</button>
               <button type="button" data-sym="ETH" class="on">ETH</button>
               <button type="button" data-sym="SOL">SOL</button>
               <button type="button" data-sym="BNB">BNB</button>
               <button type="button" data-sym="XRP">XRP</button>
+              </div>
             </div>
           </div>
           <div id="tv" class="tv"></div>

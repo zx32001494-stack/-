@@ -4,6 +4,9 @@
   let chart, series, priceSeries = [];
   let snap = null;
   let activeSym = "ETH";
+  let activeTf = "1m";
+  let chartSeq = 0;
+  const TF_LABEL = { "1m": "1 分钟", "5m": "5 分钟", "15m": "15 分钟", "30m": "30 分钟", "1H": "1 小时", "4H": "4 小时" };
   let apiGate = 0;
 
   const $ = (id) => document.getElementById(id);
@@ -156,8 +159,48 @@
       seen.add(d.time);
       uniq.push(d);
     }
-    series.setData(uniq);
+    series.setData(uniq.filter((d) => Number.isFinite(d.time) && d.time > 1577836800));
     if (uniq.length) chart.timeScale().fitContent();
+  }
+
+  function setChartTitle() {
+    $("chartTitle").textContent = `${activeSym} · ${activeTf}`;
+    $("chartSub").textContent = `入场 / 止损叠加 · ${TF_LABEL[activeTf] || activeTf}`;
+  }
+
+  async function loadOkxCandles(sym, tf) {
+    const inst = `${sym}-USDT-SWAP`;
+    const url = `https://www.okx.com/api/v5/market/candles?instId=${encodeURIComponent(inst)}&bar=${encodeURIComponent(tf)}&limit=300`;
+    const res = await fetch(url, { cache: "no-store" });
+    if (!res.ok) throw new Error(String(res.status));
+    const body = await res.json();
+    const rows = (body.data || []).map((c) => ({
+      t: Number(c[0]),
+      o: Number(c[1]),
+      h: Number(c[2]),
+      l: Number(c[3]),
+      c: Number(c[4]),
+    }));
+    rows.reverse();
+    return rows;
+  }
+
+  async function refreshChart() {
+    const seq = ++chartSeq;
+    setChartTitle();
+    let rows = null;
+    try {
+      rows = await loadOkxCandles(activeSym, activeTf);
+    } catch (_) {
+      rows = null;
+    }
+    if (seq !== chartSeq) return;
+    if ((!rows || !rows.length) && activeTf === "1m" && snap) {
+      const pack = (snap.charts && snap.charts[activeSym]) || snap.chart;
+      rows = pack && pack.candles;
+    }
+    if (rows && rows.length) setCandles(rows);
+    if (snap) overlayPlans(snap.positions, snap.plans);
   }
 
   function overlayPlans(positions, plans) {
@@ -365,13 +408,7 @@
     $("liveDot").classList.add("on");
     $("liveLabel").textContent = data.booting ? "启动中" : "纸面同步";
 
-    const pack = (data.charts && data.charts[activeSym]) || data.chart;
-    if (pack && pack.candles) {
-      setCandles(pack.candles);
-      overlayPlans(data.positions, data.plans);
-      $("chartTitle").textContent = `${activeSym} · 1m`;
-      $("chartSub").textContent = "入场 / 止损叠加 · 1 分钟";
-    }
+    refreshChart();
   }
 
   async function tick() {
@@ -390,12 +427,7 @@
       document.body.dataset.forceChart = "1";
       document.querySelectorAll(".sym-tabs button").forEach((b) => b.classList.toggle("on", b.dataset.sym === activeSym));
       document.querySelectorAll(".q").forEach((q) => q.classList.toggle("on", q.dataset.sym === activeSym));
-      if (snap) {
-        const pack = (snap.charts && snap.charts[activeSym]) || snap.chart;
-        if (pack && pack.candles) setCandles(pack.candles);
-        overlayPlans(snap.positions, snap.plans);
-        $("chartTitle").textContent = `${activeSym} · 1m`;
-      }
+      refreshChart();
     });
   });
   $("symTabs").addEventListener("click", (ev) => {
@@ -405,17 +437,24 @@
     document.body.dataset.forceChart = "1";
     document.querySelectorAll(".sym-tabs button").forEach((b) => b.classList.toggle("on", b.dataset.sym === activeSym));
     document.querySelectorAll(".q").forEach((q) => q.classList.toggle("on", q.dataset.sym === activeSym));
-    if (snap) {
-      const pack = (snap.charts && snap.charts[activeSym]) || snap.chart;
-      if (pack && pack.candles) setCandles(pack.candles);
-      overlayPlans(snap.positions, snap.plans);
-    }
-    $("chartTitle").textContent = `${activeSym} · 1m`;
+    refreshChart();
   });
+
+  const tfTabs = $("tfTabs");
+  if (tfTabs) {
+    tfTabs.addEventListener("click", (ev) => {
+      const btn = ev.target.closest("button[data-tf]");
+      if (!btn) return;
+      activeTf = btn.dataset.tf;
+      tfTabs.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.tf === activeTf));
+      refreshChart();
+    });
+  }
 
   ensureChart();
   bjClock();
   setInterval(bjClock, 1000);
   tick();
   setInterval(tick, cfg.pollMs || 5000);
+  setInterval(refreshChart, 15000);
 })();

@@ -190,3 +190,11 @@ h1 { margin: 0; font-size: 1.45rem; font-weight: 700; letter-spacing: .01em; }
   .stat { grid-template-columns: 1fr; }
   .stat-side { grid-column: 1; text-align: left; }
 }
+
+.chart-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: flex-end; }
+.tf-tabs { display: flex; flex-wrap: wrap; gap: 4px; }
+.tf-tabs button {
+  background: rgba(255,255,255,.03); border: 1px solid rgba(62,224,255,.28);
+  color: #a5f3fc; border-radius: 999px; padding: 3px 8px; cursor: pointer; font: inherit; font-size: .75rem;
+}
+.tf-tabs button.on { background: #22d3ee; border-color: #22d3ee; color: #06202a; font-weight: 700; }
