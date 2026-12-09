@@ -1,7 +1,8 @@
 import { loadSnapshot, post } from "./api.js";
 import { fetchCandles, fetchSwapTickers, marketMode, modeLabel } from "./okxpublic.js";
 import { esc, num, u, pct, pf, px, cls, pill, clock, odo, compactUsd } from "./fmt.js";
-import { equityChart, spark, radar, klineChart, findBox, progressBar } from "./charts.js";
+import { equityChart, spark, radar, findBox, progressBar } from "./charts.js";
+import { tvKline } from "./tvkline.js";
 import { closeKey } from "./live.js";
 import { watchQuotes, announce, isFresh } from "./quote.js";
 import { rollLastBar } from "./live.js";
@@ -469,7 +470,7 @@ function renderKline() {
       <section class="card section">
         <div class="tools" id="tfs"></div>
         <div class="kstatus" id="kstatus"></div>
-        <div class="kwrap"><canvas id="kc"></canvas><div class="tip" id="tip" hidden></div></div>
+        <div class="kwrap"><div id="kc" class="tvchart"></div><div class="tip" id="tip" hidden></div></div>
         <div class="tabs" id="btabs">
           <button type="button" data-b="pos" class="on">当前持仓</button>
           <button type="button" data-b="plan">当前委托</button>
@@ -504,6 +505,7 @@ function renderKline() {
       ui.theme = ui.theme === "dark" ? "light" : "dark";
       document.documentElement.dataset.theme = ui.theme;
       localStorage.setItem("okx-theme", ui.theme);
+      drawK();
     };
     drag($("flog"));
     loadK();
@@ -529,7 +531,7 @@ async function loadK() {
   const sym = ui.sym;
   const tf = ui.tf;
   const box = $("kstatus");
-  if (box) box.textContent = "正在读取 K 线…";
+  if (box && !kbars.length) box.textContent = "正在读取 K 线…";
   try {
     const { bars, source } = await fetchCandles(sym, tf);
     if (req !== kReq) return;
@@ -560,13 +562,34 @@ async function refreshStaticTickers() {
 
 function drawK() {
   const canvas = $("kc");
-  if (!canvas) return;
+  if (!canvas || canvas.tagName === "CANVAS") return;
   const channels = (snap && snap.channels) || [];
   const opens = channels.flatMap((c) => (c.open || []).filter((p) => p.instId === ui.sym));
   const lines = [];
-  opens.forEach((p) => {
-    lines.push({ price: p.entry, color: "#f0c36a" }, { price: p.sl, color: "#ff5d73" }, { price: p.tp1, color: "#3ef2a0" }, { price: p.tp2, color: "#8eb7ff" });
+  opens.forEach((p, q) => {
+    const sfx = opens.length > 1 ? ` ${q + 1}` : "";
+    lines.push(
+      { price: p.entry, color: "#f0c36a", label: `开仓${sfx}` },
+      { price: p.sl, color: "#ff5d73", label: `止损${sfx}` },
+      { price: p.tp1, color: "#3ef2a0", label: `止盈1${sfx}` },
+      { price: p.tp2, color: "#8eb7ff", label: `止盈2${sfx}` },
+    );
   });
+  const bands = [];
+  const row = ((snap && snap.rows) || []).find((r) => r.instId === ui.sym);
+  const plan = row && row.plan;
+  // 真实持仓优先：这个合约已经有仓位时，不画计划线。
+  if (plan && !opens.length) {
+    const soft = plan.blocked ? 0.45 : 0.8;
+    const tag = plan.blocked ? "计划·暂不满足" : "计划";
+    const zh = plan.side === "long" ? "多" : "空";
+    bands.push({ lo: plan.entryLo, hi: plan.entryHi, fit: true, label: `${tag}入场区 ${zh}`, fill: "rgba(240,195,106,0.10)", stroke: "rgba(240,195,106,0.6)" });
+    lines.push(
+      { price: plan.sl, color: "#ff5d73", dash: [6, 4], alpha: soft, fit: true, label: `${tag}止损 ${px(plan.sl)}` },
+      { price: plan.tp1, color: "#3ef2a0", dash: [6, 4], alpha: soft, fit: true, label: `${tag}止盈1 ${px(plan.tp1)}` },
+      { price: plan.tp2, color: "#8eb7ff", dash: [6, 4], alpha: soft, fit: true, label: `${tag}止盈2 ${px(plan.tp2)}` },
+    );
+  }
   const markers = [];
   ((snap && snap.allClosed) || []).filter((t) => t.instId === ui.sym).forEach((t) => {
     const i = nearest(kbars, t.closedAt);
@@ -574,7 +597,7 @@ function drawK() {
     const j = nearest(kbars, t.openedAt);
     markers.push({ i: j, side: t.side === "long" ? "buy" : "sell", label: t.setup || t.reason });
   });
-  klineChart(canvas, kbars, { box: findBox(kbars), lines, markers, tip: $("tip") });
+  tvKline(canvas, kbars, { key: `${ui.sym}|${ui.tf}`, box: findBox(kbars), lines, bands, markers });
 }
 
 function nearest(bars, ts) {
@@ -642,6 +665,25 @@ function signalHeadline(row, id) {
   return `${sig.side === "long" ? "多" : "空"} · ${num(sig.score, 1)}分 · ${sig.setup || ""}`;
 }
 
+function planBlock(row) {
+  if (!row || row.plan === undefined) return "";
+  const hold = ((snap && snap.channels) || []).some((c) => (c.open || []).some((p) => p.instId === row.instId));
+  if (!row.plan) {
+    return `<div style="margin-bottom:8px;border-left:3px solid #8ea3bb;padding-left:8px"><strong>计划点位</strong><div class="sub">暂无：${esc(row.planReason || "不满足规则")}</div></div>`;
+  }
+  const p = row.plan;
+  const zh = p.side === "long" ? "做多" : "做空";
+  const miss = (p.missing || []).map((m) => `<li>○ ${esc(m)}</li>`).join("");
+  const paths = (p.paths || []).map((x) => `<li>${esc(x.name)}：触发 ${px(x.trigger)}${x.entry && !x.error ? ` · 止损 ${px(x.sl)}（${num(x.slPct, 2)}%）· 止盈 ${px(x.tp1)} / ${px(x.tp2)}` : ""}</li>`).join("");
+  const color = p.blocked ? "#8ea3bb" : "#f0c36a";
+  return `<div style="margin-bottom:8px;border-left:3px solid ${color};padding-left:8px"><strong>计划点位 · ${zh}</strong> <span class="sub">${p.blocked ? "暂不满足" : "等触发"}</span>
+    <div>入场区 ${px(p.entryLo)} – ${px(p.entryHi)}</div>
+    <div>止损 ${px(p.sl)}（${num(p.slPct, 2)}%）· 止盈1 ${px(p.tp1)} · 止盈2 ${px(p.tp2)}</div>
+    <div class="sub">还差：</div><ul class="bul">${miss}</ul>
+    <ul class="bul">${paths}</ul>
+    <div class="sub">${hold ? "这个合约已有持仓，图上只画真实仓位线。" : "按当前 1H K 线估算，实际以收盘价为准；虚线是计划，不是已开仓位。"}${p.asOf ? " · 截至 " + fmtTime(p.asOf) + "（北京时间）" : ""}</div></div>`;
+}
+
 function paintSignal() {
   const el = $("sigp");
   if (!el) return;
@@ -657,7 +699,7 @@ function paintSignal() {
   const missing = !snap
     ? "<div class='cap'>快照还没读到。止损、止盈和方向判断先空着，不会编造。K 线只来自 OKX 公共接口。</div>"
     : (rowEvaluated(row) ? "" : "<div class='cap'>这个合约本轮未评估，不能当成没有信号</div>");
-  el.innerHTML = `<h3 style="margin-top:0">信号分解 · ${esc(ui.sym)}</h3>${missing}<canvas id="radar" style="width:100%;height:220px"></canvas>${blocks}`;
+  el.innerHTML = `<h3 style="margin-top:0">信号分解 · ${esc(ui.sym)}</h3>${missing}<canvas id="radar" style="width:100%;height:220px"></canvas>${planBlock(row)}${blocks}`;
   radar($("radar"), (row && row.axes) || {});
 }
 
@@ -775,8 +817,13 @@ let seenSnap = false;
 const quotes = watchQuotes({
   extraInstIds: () => (ui.sym ? [ui.sym] : []),
   onUpdate(pack) {
-    seenSnap = true;
-    snap = pack.view || pack.raw;
+    const incoming = pack.view || pack.raw;
+    if (incoming) {
+      seenSnap = true;
+      snap = incoming;
+    } else if (!snap) {
+      return;
+    }
     if (pack.reason === "tick") {
       touchList(pack.book);
       rollCandle(pack.book);
