@@ -36,11 +36,30 @@
         <span id="decision">交易决策每 10 分钟一轮，上次 --:--（UTC+8）</span>
       </div>
     </header>
-    <section class="kpi4" id="gkpi"></section>
+    <section class="kpi4" id="gkpi">
+      <article class="card kpi"><div class="k">总账户权益</div><div class="v mono">—</div><div class="s">基准 40.00 U</div></article>
+      <article class="card kpi g"><div class="k">累计已实现净盈亏 / 浮盈</div><div class="v">—</div><div class="s">数据到达后填入</div></article>
+      <article class="card kpi b"><div class="k">综合胜率 / Profit Factor</div><div class="v">—</div><div class="s">数据到达后填入</div></article>
+      <article class="card kpi a"><div class="k">历史总峰值 / 最大回撤</div><div class="v">—</div><div class="s">数据到达后填入</div></article>
+    </section>
     <section class="deck" id="deck"></section>
     <div id="view-single" class="split">
-      <div id="single"></div>
-      <aside class="card side" id="closed-col"></aside>
+      <div id="single">
+        <section class="card section">
+          <h2 style="margin:0">综合策略 · 实时交易战报</h2>
+          <div class="sub">看板骨架已打开，账户数字到达后自动填入</div>
+        </section>
+        <section class="kpi4">
+          <article class="card kpi"><div class="k">当前账户净值</div><div class="v mono">—</div></article>
+          <article class="card kpi g"><div class="k">已实现净盈亏</div><div class="v">—</div></article>
+          <article class="card kpi b"><div class="k">累计胜率 / PF</div><div class="v">—</div></article>
+          <article class="card kpi a"><div class="k">历史峰值 / 成本与回撤</div><div class="v">—</div></article>
+        </section>
+      </div>
+      <aside class="card side" id="closed-col">
+        <h3 style="margin:0 0 8px">已平仓</h3>
+        <div class="sub">明细到达后显示</div>
+      </aside>
     </div>
     <div id="view-wall" class="wall" hidden></div>
     <div id="view-kline" hidden></div>

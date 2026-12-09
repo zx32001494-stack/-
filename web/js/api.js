@@ -102,7 +102,14 @@ async function fetchGithubContents() {
 
 export async function loadSnapshot() {
   try {
-    const r = await fetch("api/snapshot", { cache: "no-store" });
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 8000);
+    let r;
+    try {
+      r = await fetch("api/snapshot", { cache: "no-store", signal: ctrl.signal });
+    } finally {
+      clearTimeout(timer);
+    }
     if (r.ok) {
       const body = await r.json();
       if (body && (body.generatedAt || body.channels)) return body;
