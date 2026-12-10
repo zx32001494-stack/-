@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>OKX 总账户</title>
+  <title>100U 挑战 10000U</title>
   <link rel="stylesheet" href="css/app.css" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%2307111e' width='32' height='32'/%3E%3Crect fill='%233ef2a0' x='4' y='4' width='10' height='10'/%3E%3Crect fill='%233ef2a0' x='18' y='4' width='10' height='10' opacity='.6'/%3E%3Crect fill='%233ef2a0' x='4' y='18' width='10' height='10' opacity='.75'/%3E%3Crect fill='%233ef2a0' x='18' y='18' width='10' height='10' opacity='.4'/%3E%3C/svg%3E" />
 </head>
-<body>
+<body class="challenge-stage">
   <div class="app">
     <header class="card top">
       <div class="brand">
@@ -43,31 +43,50 @@
       <article class="card kpi a"><div class="k">历史总峰值 / 最大回撤</div><div class="v">—</div><div class="s">数据到达后填入</div></article>
     </section>
 
-    <section class="card challenge" id="challenge100" hidden>
-      <div class="ch100-head">
-        <div>
-          <h2 style="margin:0">100U → 10000U 纸面挑战</h2>
-          <div class="sub" id="ch100-sub">独立纸面账户 · Solana 新币只做多 · 不碰主策略账本</div>
+    <section class="arena" id="challenge100" hidden>
+      <div class="arena-frame">
+        <span class="orn tl"></span><span class="orn tr"></span><span class="orn bl"></span><span class="orn br"></span>
+        <div class="crest">
+          <div class="eyebrow"><span class="rule"></span><span>纸面挑战 · 北京时间 <span class="mono" id="ch100-updated">—</span></span><span class="rule"></span></div>
+          <h1 class="grand"><span class="gold">100U</span><i>挑战</i><span class="magenta">10000U</span></h1>
+          <div class="subline" id="ch100-sub">独立纸面账户 · Solana 新币只做多</div>
         </div>
-        <div class="ch100-meta">
-          <span class="chip paper">纸面</span>
-          <span class="mono" id="ch100-updated">—</span>
+        <div class="hero">
+          <div class="hero-side">
+            <div class="label">起点</div>
+            <div class="side-num mono">100<span>U</span></div>
+          </div>
+          <div class="hero-core">
+            <div class="label">当前挑战权益</div>
+            <div class="big mono" id="ch100-equity">—</div>
+            <div class="mult mono" id="ch100-mult">—</div>
+          </div>
+          <div class="hero-side right">
+            <div class="label">目标</div>
+            <div class="side-num mono">10000<span>U</span></div>
+          </div>
+        </div>
+        <div class="rail">
+          <div class="track"><i id="ch100-bar"></i><b id="ch100-mark"></b></div>
+          <div class="ticks" id="ch100-ticks" aria-hidden="true"></div>
+        </div>
+        <div class="statrow" id="ch100-kpi"></div>
+        <div class="lower">
+          <div class="panel">
+            <h3>持仓</h3>
+            <div id="ch100-pos"></div>
+          </div>
+          <div class="panel">
+            <h3>已平仓</h3>
+            <div id="ch100-closed"></div>
+          </div>
+        </div>
+        <div class="scan-hidden" hidden>
+          <div id="ch100-gates-note"></div>
+          <div id="ch100-cands"></div>
+          <div id="ch100-log"></div>
         </div>
       </div>
-      <div class="kpi4" id="ch100-kpi"></div>
-      <div class="ch100-grid">
-        <div>
-          <h3 style="margin:0 0 8px">四关过滤（公开数据）</h3>
-          <div class="sub" id="ch100-gates-note"></div>
-          <div id="ch100-cands" class="ch100-cands"></div>
-        </div>
-        <div>
-          <h3 style="margin:0 0 8px">持仓 / 已平仓</h3>
-          <div id="ch100-pos"></div>
-          <div id="ch100-closed" style="margin-top:8px"></div>
-        </div>
-      </div>
-      <div class="sub" id="ch100-log" style="margin-top:8px"></div>
     </section>
 
     <section class="deck" id="deck"></section>

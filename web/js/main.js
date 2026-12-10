@@ -110,17 +110,42 @@ function renderChallenge() {
   const c = snap && snap.challenge100;
   if (!c || ui.view === "kline") { box.hidden = true; return; }
   box.hidden = false;
-  const mult = Number(c.multiple) || 0;
+  const eq = Number(c.equity);
+  const eq0 = Number(c.equity0) || 100;
+  const mult = Number(c.multiple) || (eq0 ? eq / eq0 : 0);
+  const target = Number(c.target) || 10000;
+  const eqEl = $("ch100-equity");
+  if (eqEl) eqEl.innerHTML = `${num(eq, 2)}<span>U</span>`;
+  const multEl = $("ch100-mult");
+  if (multEl) multEl.textContent = `${mult.toFixed(2)}x  /  目标 100x`;
+  const bar = $("ch100-bar");
+  const mark = $("ch100-mark");
+  const ratio = Math.max(eq, 1) / Math.max(eq0, 1);
+  const logPct = Math.max(0, Math.min(100, (Math.log(Math.max(ratio, 1)) / Math.log(target / eq0)) * 100));
+  if (bar) bar.style.width = logPct.toFixed(2) + "%";
+  if (mark) mark.style.left = logPct.toFixed(2) + "%";
+  const ticks = $("ch100-ticks");
+  if (ticks && !ticks.dataset.ready) {
+    const marks = [1, 2, 5, 10, 25, 50, 100];
+    ticks.innerHTML = marks.map((m) => {
+      const left = (Math.log(m) / Math.log(100)) * 100;
+      const u = Math.round(eq0 * m);
+      return `<span style="left:${left.toFixed(2)}%"><b>${m}x</b><i>${u}U</i></span>`;
+    }).join("");
+    ticks.dataset.ready = "1";
+  }
   const wr = c.winRatePct == null ? "—" : (c.winRatePct + "%");
   const sub = $("ch100-sub");
-  if (sub) sub.textContent = `${c.marketLabel || "Solana 新币现货"} · 只做多 · ${c.engineNote || ""}`;
+  if (sub) {
+    const label = String(c.marketLabel || "Solana 新币现货").replace(/[（(][^）)]*只做多[^）)]*[）)]/g, "").replace(/只做多/g, "").trim();
+    sub.textContent = `${label || "Solana 新币现货"} · 只做多 · 纸面`;
+  }
   const upd = $("ch100-updated");
   if (upd) upd.textContent = c.updatedAt ? `更新 ${c.updatedAt}` : "—";
   $("ch100-kpi").innerHTML = `
-    <article class="card kpi"><div class="k">挑战权益 / 目标</div><div class="v mono">${num(c.equity, 2)}</div><div class="s">起始 ${num(c.equity0, 2)} U → 目标 ${num(c.target, 0)} U · 进度 ${num(c.progressPct, 2)}%</div></article>
-    <article class="card kpi g"><div class="k">倍数 / 扣费后净利</div><div class="v mono">${mult.toFixed(2)}x</div><div class="s">已实现 ${u(c.realizedNet, 2)} · 浮盈 ${u(c.floatPnl, 2)} · 费 ${num(c.feesPaid, 2)} · 滑点 ${num(c.slipPaid, 2)}</div></article>
-    <article class="card kpi b"><div class="k">胜率 / 平仓笔数</div><div class="v">${wr} · ${c.trades || 0} 笔</div><div class="s">${c.wins || 0} 胜 / ${c.losses || 0} 负 · 持仓 ${c.openCount || 0}</div></article>
-    <article class="card kpi a"><div class="k">峰值 / 最大回撤</div><div class="v mono">${num(c.peakEquity, 2)}</div><div class="s">回撤 ${num(c.maxDrawdownPct, 2)}% · ${c.status || "running"}</div></article>`;
+    <article class="kpi"><div class="k">扣费后净利</div><div class="v mono">${u(Number(c.realizedNet || 0) + Number(c.floatPnl || 0), 2)}</div><div class="s">已实现 ${u(c.realizedNet, 2)} · 浮盈 ${u(c.floatPnl, 2)}</div></article>
+    <article class="kpi"><div class="k">胜率 / 平仓</div><div class="v">${(c.trades || 0) ? (wr + " · " + c.trades + " 笔") : "尚未平仓"}</div><div class="s">${c.wins || 0} 胜 / ${c.losses || 0} 负 · 持仓 ${(c.openPositions || []).length}</div></article>
+    <article class="kpi"><div class="k">峰值 / 回撤</div><div class="v mono">${num(c.peakEquity, 2)}</div><div class="s">回撤 ${num(c.maxDrawdownPct, 2)}%</div></article>`;
   const gn = c.gatesNote || {};
   $("ch100-gates-note").textContent = `跑路：${gn.rug || "—"}；捆绑：${gn.bundle || "—"}；大户：${gn.whale || "—"}；热度：${gn.heat || "—"}`;
   const cands = c.candidates || [];
