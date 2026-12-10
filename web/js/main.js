@@ -1,8 +1,9 @@
 import { loadSnapshot, post } from "./api.js";
 import { fetchCandles, fetchSwapTickers, marketMode, modeLabel } from "./okxpublic.js";
 import { esc, num, u, pct, pf, px, cls, pill, clock, odo, compactUsd } from "./fmt.js";
-import { equityChart, spark, radar, findBox, progressBar } from "./charts.js";
+import { equityChart, spark, radar, progressBar } from "./charts.js";
 import { tvKline } from "./tvkline.js";
+import { findBox } from "./charts.js";
 import { closeKey } from "./live.js";
 import { watchQuotes, announce, isFresh } from "./quote.js";
 import { rollLastBar } from "./live.js";
@@ -45,6 +46,8 @@ function applyView() {
   $("m3").classList.toggle("on", ui.view === "kline");
   $("deck").style.display = ui.view === "kline" ? "none" : "";
   $("gkpi").style.display = ui.view === "kline" ? "none" : "";
+  const ch100 = $("challenge100");
+  if (ch100) ch100.style.display = ui.view === "kline" ? "none" : "";
 }
 
 function render() {
@@ -60,6 +63,7 @@ function render() {
   applyView();
   renderTickers();
   renderGlobal();
+  renderChallenge();
   renderDeck();
   const age = Date.now() - (snap.generatedAtMs || 0);
   const live = $("live");
@@ -91,6 +95,55 @@ function renderTickers() {
     if (t?.price) odo($("tk-" + k), "$" + px(t.price));
   });
 }
+
+
+function gateClass(g) {
+  if (!g) return "unk";
+  if (g.verified === false) return "unk";
+  if (g.ok) return "ok";
+  return "bad";
+}
+
+function renderChallenge() {
+  const box = $("challenge100");
+  if (!box) return;
+  const c = snap && snap.challenge100;
+  if (!c || ui.view === "kline") { box.hidden = true; return; }
+  box.hidden = false;
+  const mult = Number(c.multiple) || 0;
+  const wr = c.winRatePct == null ? "—" : (c.winRatePct + "%");
+  const sub = $("ch100-sub");
+  if (sub) sub.textContent = `${c.marketLabel || "Solana 新币现货"} · 只做多 · ${c.engineNote || ""}`;
+  const upd = $("ch100-updated");
+  if (upd) upd.textContent = c.updatedAt ? `更新 ${c.updatedAt}` : "—";
+  $("ch100-kpi").innerHTML = `
+    <article class="card kpi"><div class="k">挑战权益 / 目标</div><div class="v mono">${num(c.equity, 2)}</div><div class="s">起始 ${num(c.equity0, 2)} U → 目标 ${num(c.target, 0)} U · 进度 ${num(c.progressPct, 2)}%</div></article>
+    <article class="card kpi g"><div class="k">倍数 / 扣费后净利</div><div class="v mono">${mult.toFixed(2)}x</div><div class="s">已实现 ${u(c.realizedNet, 2)} · 浮盈 ${u(c.floatPnl, 2)} · 费 ${num(c.feesPaid, 2)} · 滑点 ${num(c.slipPaid, 2)}</div></article>
+    <article class="card kpi b"><div class="k">胜率 / 平仓笔数</div><div class="v">${wr} · ${c.trades || 0} 笔</div><div class="s">${c.wins || 0} 胜 / ${c.losses || 0} 负 · 持仓 ${c.openCount || 0}</div></article>
+    <article class="card kpi a"><div class="k">峰值 / 最大回撤</div><div class="v mono">${num(c.peakEquity, 2)}</div><div class="s">回撤 ${num(c.maxDrawdownPct, 2)}% · ${c.status || "running"}</div></article>`;
+  const gn = c.gatesNote || {};
+  $("ch100-gates-note").textContent = `跑路：${gn.rug || "—"}；捆绑：${gn.bundle || "—"}；大户：${gn.whale || "—"}；热度：${gn.heat || "—"}`;
+  const cands = c.candidates || [];
+  $("ch100-cands").innerHTML = cands.length ? cands.map((row) => {
+    const g = row.gates || {};
+    const gates = ["rug","bundle","whale","heat"].map((k) => {
+      const label = ({rug:"跑路",bundle:"捆绑",whale:"大户",heat:"热度"})[k];
+      const gg = g[k] || {};
+      const st = gg.status || "—";
+      return `<span class="gate ${gateClass(gg)}">${label}·${esc(st)}</span>`;
+    }).join("");
+    return `<div class="ch100-row"><div class="nm">${esc(row.symbol || row.name || "—")} <span class="sub">${esc(row.source || "")}</span></div>
+      <div class="sub mono">价 ${row.price_usd != null ? Number(row.price_usd).toPrecision(4) : "—"} · 池 ${num(row.reserve_usd, 0)} · 1h量 ${num(row.vol_h1, 0)} · 买比 ${row.buy_ratio != null ? Number(row.buy_ratio).toFixed(2) : "—"}</div>
+      <div class="gates">${gates}</div></div>`;
+  }).join("") : `<div class="sub">暂无扫描结果（引擎启动后出现）</div>`;
+  const opens = c.openPositions || [];
+  $("ch100-pos").innerHTML = opens.length ? `<div class="ch100-pos"><table><thead><tr><th>币</th><th>名义</th><th>浮盈</th><th>止损</th></tr></thead><tbody>${opens.map((p) => `<tr><td>${esc(p.symbol || p.name || "")}</td><td class="mono">${num(p.notional, 2)}</td><td class="mono ${cls(p.unrealizedNet)}">${u(p.unrealizedNet, 2)}</td><td class="mono">${p.sl != null ? Number(p.sl).toPrecision(4) : "—"}</td></tr>`).join("")}</tbody></table></div>` : `<div class="sub">无持仓</div>`;
+  const closed = c.closedTrades || [];
+  $("ch100-closed").innerHTML = closed.length ? `<div class="ch100-closed-wrap"><table><thead><tr><th>币</th><th>净利</th><th>原因</th><th>时间</th></tr></thead><tbody>${closed.slice(0,12).map((p) => `<tr><td>${esc(p.symbol || "")}</td><td class="mono ${cls(p.pnlNet)}">${u(p.pnlNet, 2)}</td><td>${esc(p.why || "")}</td><td class="mono">${esc(p.closedAt || "")}</td></tr>`).join("")}</tbody></table></div>` : `<div class="sub">已平仓 0 笔</div>`;
+  const logs = (c.scanLog || []).slice(0, 6).map((x) => `${esc(x.t || "")} ${esc(x.msg || "")}`).join(" · ");
+  $("ch100-log").textContent = logs || "";
+}
+
 
 function renderGlobal() {
   const g = snap.global || {};
@@ -505,7 +558,6 @@ function renderKline() {
       ui.theme = ui.theme === "dark" ? "light" : "dark";
       document.documentElement.dataset.theme = ui.theme;
       localStorage.setItem("okx-theme", ui.theme);
-      drawK();
     };
     drag($("flog"));
     loadK();
@@ -844,6 +896,5 @@ loadSnapshot().then((s) => {
   render();
 }).catch(() => {
   if (seenSnap) return;
-  $("gkpi").innerHTML = `<article class="card kpi"><div class="k">快照还没读到</div><div class="s">K 线仍会直连 OKX 公共行情。持仓线和方向判断要等 snapshot.json。连不上行情时状态栏会写「实时行情断开」，数字退回快照，不会编造。</div></article>`;
   render();
 });

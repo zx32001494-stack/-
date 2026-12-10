@@ -208,3 +208,22 @@ tr.flash td, .closed-card.flash { animation: rowflash 1.6s ease 3; }
 }
 .tvlegend .tvl-time { color: var(--muted); }
 html[data-theme="light"] .tvlegend { background: rgba(255,255,255,0.7); }
+
+
+/* 100U→10000U 纸面挑战 */
+.challenge { padding: 14px; margin-bottom: 12px; border-color: rgba(62,242,160,.28); }
+.ch100-head { display:flex; justify-content:space-between; gap:12px; align-items:flex-start; margin-bottom:10px; }
+.ch100-meta { display:flex; gap:8px; align-items:center; }
+.chip.paper { background: rgba(62,242,160,.12); color: #3ef2a0; border: 1px solid rgba(62,242,160,.35); }
+.ch100-grid { display:grid; grid-template-columns: 1.2fr .8fr; gap: 12px; }
+.ch100-cands { display:flex; flex-direction:column; gap:8px; max-height: 360px; overflow:auto; }
+.ch100-row { border:1px solid var(--line); border-radius:12px; padding:8px 10px; background: rgba(0,0,0,.18); }
+.ch100-row .nm { font-weight:600; }
+.gates { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+.gate { font-size:12px; padding:2px 8px; border-radius:999px; border:1px solid var(--line); color: var(--muted); }
+.gate.ok { color:#3ef2a0; border-color: rgba(62,242,160,.45); }
+.gate.bad { color:#ff6b8a; border-color: rgba(255,107,138,.4); }
+.gate.unk { color:#f0c674; border-color: rgba(240,198,116,.4); }
+.ch100-pos table, .ch100-closed-wrap table { width:100%; border-collapse:collapse; font-size:13px; }
+.ch100-pos td, .ch100-pos th, .ch100-closed-wrap td, .ch100-closed-wrap th { padding:4px 6px; border-bottom:1px solid rgba(255,255,255,.06); text-align:left; }
+@media (max-width: 900px) { .ch100-grid { grid-template-columns: 1fr; } }
