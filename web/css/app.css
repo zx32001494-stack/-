@@ -578,3 +578,12 @@ body.challenge-stage .arena-frame {
 
 .lower { flex: 1; margin-top: 28px; }
 .panel { min-height: 160px; }
+
+/* 合约挑战：持仓 / 已平仓明细表 */
+#challenge100 .lower { grid-template-columns: 1fr; }
+#challenge100 .tbl-scroll { overflow-x: auto; }
+#challenge100 .ch100-closed-wrap { max-height: 520px; overflow-y: auto; }
+#challenge100 .panel table { font-size: 13px; white-space: nowrap; }
+#challenge100 .panel thead th { position: sticky; top: 0; background: rgba(20, 6, 22, .96); }
+#challenge100 .side-l { color: #3ee6a0; font-weight: 700; }
+#challenge100 .side-s { color: #ff5c8a; font-weight: 700; }

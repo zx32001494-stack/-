@@ -104,6 +104,21 @@ function gateClass(g) {
   return "bad";
 }
 
+function holdText(sec) {
+  const s = Math.max(0, Math.floor(Number(sec) || 0));
+  const d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60);
+  if (d) return `${d}d${h}h${m}m`;
+  if (h) return `${h}h${m}m`;
+  return `${m}m${s % 60}s`;
+}
+
+setInterval(() => {
+  document.querySelectorAll("[data-hold-from]").forEach((el) => {
+    const t0 = Number(el.dataset.holdFrom);
+    if (t0) el.textContent = holdText((Date.now() - t0) / 1000);
+  });
+}, 1000);
+
 function renderChallenge() {
   const box = $("challenge100");
   if (!box) return;
@@ -137,8 +152,7 @@ function renderChallenge() {
   const wr = c.winRatePct == null ? "—" : (c.winRatePct + "%");
   const sub = $("ch100-sub");
   if (sub) {
-    const label = String(c.marketLabel || "Solana 新币现货").replace(/[（(][^）)]*只做多[^）)]*[）)]/g, "").replace(/只做多/g, "").trim();
-    sub.textContent = `${label || "Solana 新币现货"} · 只做多 · 纸面`;
+    sub.textContent = `${c.marketLabel || "OKX 永续合约"} · 多空双向 · 纸面`;
   }
   const upd = $("ch100-updated");
   if (upd) upd.textContent = c.updatedAt ? `更新 ${c.updatedAt}` : "—";
@@ -162,9 +176,12 @@ function renderChallenge() {
       <div class="gates">${gates}</div></div>`;
   }).join("") : `<div class="sub">暂无扫描结果（引擎启动后出现）</div>`;
   const opens = c.openPositions || [];
-  $("ch100-pos").innerHTML = opens.length ? `<div class="ch100-pos"><table><thead><tr><th>币</th><th>名义</th><th>浮盈</th><th>止损</th></tr></thead><tbody>${opens.map((p) => `<tr><td>${esc(p.symbol || p.name || "")}</td><td class="mono">${num(p.notional, 2)}</td><td class="mono ${cls(p.unrealizedNet)}">${u(p.unrealizedNet, 2)}</td><td class="mono">${p.sl != null ? Number(p.sl).toPrecision(4) : "—"}</td></tr>`).join("")}</tbody></table></div>` : `<div class="sub">无持仓</div>`;
+  const sideTxt = (p) => (String(p.side) === "short" || Number(p.side) < 0) ? `<span class="side-s">空</span>` : `<span class="side-l">多</span>`;
+  const P = (v) => v == null || v === "" ? "—" : px(Number(v));
+  const levTxt = (p) => p.leverage ? `${Number(p.leverage)}x` : "—";
+  $("ch100-pos").innerHTML = opens.length ? `<div class="ch100-pos tbl-scroll"><table><thead><tr><th>合约</th><th>方向</th><th>杠杆</th><th>开仓点位</th><th>现价</th><th>止损(移动)</th><th>名义</th><th>扣费浮盈</th><th>开仓时间</th><th>持仓时间</th></tr></thead><tbody>${opens.map((p) => `<tr><td>${esc(p.symbol || "")}</td><td>${sideTxt(p)}</td><td class="mono">${levTxt(p)}</td><td class="mono">${P(p.entry)}</td><td class="mono">${P(p.mark)}</td><td class="mono">${P(p.sl)}</td><td class="mono">${num(p.notional, 2)}</td><td class="mono ${cls(p.unrealizedNet)}">${u(p.unrealizedNet, 2)}</td><td class="mono">${esc(p.openedAt || "")}</td><td class="mono" data-hold-from="${Number(p.openedAtMs) || ""}">${holdText(p.holdSec)}</td></tr>`).join("")}</tbody></table></div>` : `<div class="sub">无持仓（等待顺势信号，横盘不开）</div>`;
   const closed = c.closedTrades || [];
-  $("ch100-closed").innerHTML = closed.length ? `<div class="ch100-closed-wrap"><table><thead><tr><th>币</th><th>净利</th><th>原因</th><th>时间</th></tr></thead><tbody>${closed.slice(0,12).map((p) => `<tr><td>${esc(p.symbol || "")}</td><td class="mono ${cls(p.pnlNet)}">${u(p.pnlNet, 2)}</td><td>${esc(p.why || "")}</td><td class="mono">${esc(p.closedAt || "")}</td></tr>`).join("")}</tbody></table></div>` : `<div class="sub">已平仓 0 笔</div>`;
+  $("ch100-closed").innerHTML = closed.length ? `<div class="ch100-closed-wrap tbl-scroll"><table><thead><tr><th>合约</th><th>方向</th><th>开仓点位</th><th>平仓点位</th><th>扣费净利</th><th>平仓原因</th><th>开仓时间</th><th>平仓时间</th><th>持仓时间</th></tr></thead><tbody>${closed.slice(0, 20).map((p) => `<tr><td>${esc(p.symbol || "")}</td><td>${sideTxt(p)}</td><td class="mono">${P(p.entry)}</td><td class="mono">${P(p.exit)}</td><td class="mono ${cls(p.pnlNet)}">${u(p.pnlNet, 2)}</td><td>${esc(p.why || "")}</td><td class="mono">${esc(p.openedAt || "")}</td><td class="mono">${esc(p.closedAt || "")}</td><td class="mono">${holdText(p.holdSec)}</td></tr>`).join("")}</tbody></table></div>` : `<div class="sub">已平仓 0 笔</div>`;
   const logs = (c.scanLog || []).slice(0, 6).map((x) => `${esc(x.t || "")} ${esc(x.msg || "")}`).join(" · ");
   $("ch100-log").textContent = logs || "";
 }
