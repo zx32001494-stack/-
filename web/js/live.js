@@ -209,6 +209,7 @@ export function instIds(snap, extra) {
   for (const c of (snap && snap.channels) || []) {
     for (const p of c.open || []) add(p.instId);
   }
+  for (const p of ((snap && snap.challenge100 && snap.challenge100.openPositions) || [])) add(p.instId);
   for (const id of extra || []) add(id);
   return out.slice(0, 40);
 }

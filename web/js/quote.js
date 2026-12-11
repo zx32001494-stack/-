@@ -1,7 +1,7 @@
 /** 静态页：快照轮询 + OKX 公共 WebSocket。本地引擎仍走 SSE，不另开行情套接字。 */
 
 import { subscribe } from "./api.js";
-import { marketMode } from "./okxpublic.js";
+import { marketMode, fetchSwapTickers } from "./okxpublic.js";
 import { openPublicWs } from "./okxws.js";
 import { applyQuotes, diffSnap, emptyBook, instIds, decisionHhmm } from "./live.js";
 import { num, u, pct, px, odo } from "./fmt.js";
@@ -40,6 +40,7 @@ export function watchQuotes(opts) {
     paintChrome(next);
     if (reason === "tick") paintLive(next.view, next.book);
     if (opts.onUpdate) opts.onUpdate(next);
+    paintChallengeLive(next.raw, next.book);
   }
 
   function sync() {
@@ -64,6 +65,7 @@ export function watchQuotes(opts) {
     }
     status = "connecting";
     emit("status", null);
+    startRestQuotes();
     ws = openPublicWs({
       onStatus(st) {
         if (st === "live") {
@@ -101,6 +103,29 @@ export function watchQuotes(opts) {
     });
     sync();
   });
+
+
+  function startRestQuotes() {
+    const pull = async () => {
+      if (mode !== "static") return;
+      try {
+        const rows = await fetchSwapTickers();
+        let n = 0;
+        for (const row of rows) {
+          const last = Number(row.last);
+          if (!(last > 0) || !row.instId) continue;
+          book.last[row.instId] = last;
+          n += 1;
+        }
+        if (!n) return;
+        status = "live";
+        book.connected = true;
+        emit("tick", null);
+      } catch (e) { /* 公共行情暂时读不到时保留快照价格 */ }
+    };
+    pull();
+    setInterval(pull, 2000);
+  }
 
   function scheduleTick() {
     if (scheduled) return;
@@ -275,3 +300,60 @@ export function announce(diff, hhmm) {
   if (lines.length > 4) shown.push(`另有 ${lines.length - 4} 条`);
   shown.forEach(toast);
 }
+
+function challengeSide(p) {
+  return (String(p.side) === "short" || Number(p.side) < 0) ? -1 : 1;
+}
+
+function challengeUnreal(p, mark) {
+  const side = challengeSide(p);
+  const exitPx = mark * (1 - side * 0.03 / 100);
+  const gross = side * (exitPx - Number(p.entry)) / Number(p.entry) * Number(p.notional);
+  return gross - Number(p.notional) * 0.05 / 100 - Number(p.fundingPaid || 0);
+}
+
+function paintChallengeLive(raw, book) {
+  const c = raw && raw.challenge100;
+  if (!c || !book || !book.connected) return;
+  const opens = c.openPositions || [];
+  if (!opens.length) return;
+  let floatPnl = 0;
+  let used = 0;
+  for (const p of opens) {
+    const live = Number((book.mark && book.mark[p.instId]) || (book.last && book.last[p.instId]));
+    const mark = live > 0 ? live : Number(p.mark);
+    if (!(mark > 0)) continue;
+    const unreal = live > 0 ? challengeUnreal(p, mark) : Number(p.unrealizedNet || 0);
+    floatPnl += unreal + Number(p.feeIn || 0) + Number(p.fundingPaid || 0);
+    used += 1;
+    const markEl = document.querySelector(`[data-ch100-mark="${p.instId}"]`);
+    if (markEl && live > 0) markEl.textContent = px(mark);
+    const uplEl = document.querySelector(`[data-ch100-upl="${p.instId}"]`);
+    if (uplEl && live > 0) {
+      uplEl.textContent = u(unreal, 2);
+      uplEl.classList.toggle("up", unreal > 0);
+      uplEl.classList.toggle("dn", unreal < 0);
+    }
+  }
+  if (!used) return;
+  const cash = Number(c.cash);
+  const equity = Number.isFinite(cash) ? cash + floatPnl : Number(c.equity) - Number(c.floatPnl || 0) + floatPnl;
+  const eqEl = document.getElementById("ch100-equity");
+  if (eqEl && Number.isFinite(equity)) eqEl.innerHTML = `${num(equity, 2)}<span>U</span>`;
+  const multEl = document.getElementById("ch100-mult");
+  const eq0 = Number(c.equity0) || 100;
+  if (multEl && Number.isFinite(equity) && eq0) multEl.textContent = `${(equity / eq0).toFixed(2)}x  /  目标 100x`;
+  const netEl = document.querySelector("[data-ch100-net]");
+  if (netEl) netEl.textContent = u(Number(c.realizedNet || 0) + floatPnl, 2);
+  const flEl = document.querySelector("[data-ch100-float]");
+  if (flEl) flEl.textContent = u(floatPnl, 2);
+  const upd = document.getElementById("ch100-updated");
+  if (upd) {
+    const now = new Date(Date.now() + 8 * 3600 * 1000);
+    const hh = String(now.getUTCHours()).padStart(2, "0");
+    const mm = String(now.getUTCMinutes()).padStart(2, "0");
+    const ss = String(now.getUTCSeconds()).padStart(2, "0");
+    upd.textContent = `实时 ${hh}:${mm}:${ss}`;
+  }
+}
+

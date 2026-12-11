@@ -131,6 +131,7 @@ function renderChallenge() {
   const target = Number(c.target) || 10000;
   const eqEl = $("ch100-equity");
   if (eqEl) eqEl.innerHTML = `${num(eq, 2)}<span>U</span>`;
+  if (eqEl) eqEl.dataset.ch100Eq = "1";
   const multEl = $("ch100-mult");
   if (multEl) multEl.textContent = `${mult.toFixed(2)}x  /  目标 100x`;
   const bar = $("ch100-bar");
@@ -157,7 +158,7 @@ function renderChallenge() {
   const upd = $("ch100-updated");
   if (upd) upd.textContent = c.updatedAt ? `更新 ${c.updatedAt}` : "—";
   $("ch100-kpi").innerHTML = `
-    <article class="kpi"><div class="k">扣费后净利</div><div class="v mono">${u(Number(c.realizedNet || 0) + Number(c.floatPnl || 0), 2)}</div><div class="s">已实现 ${u(c.realizedNet, 2)} · 浮盈 ${u(c.floatPnl, 2)}</div></article>
+    <article class="kpi"><div class="k">扣费后净利</div><div class="v mono" data-ch100-net="1">${u(Number(c.realizedNet || 0) + Number(c.floatPnl || 0), 2)}</div><div class="s">已实现 ${u(c.realizedNet, 2)} · 浮盈 <span data-ch100-float="1">${u(c.floatPnl, 2)}</span></div></article>
     <article class="kpi"><div class="k">胜率 / 平仓</div><div class="v">${(c.trades || 0) ? (wr + " · " + c.trades + " 笔") : "尚未平仓"}</div><div class="s">${c.wins || 0} 胜 / ${c.losses || 0} 负 · 持仓 ${(c.openPositions || []).length}</div></article>
     <article class="kpi"><div class="k">峰值 / 回撤</div><div class="v mono">${num(c.peakEquity, 2)}</div><div class="s">回撤 ${num(c.maxDrawdownPct, 2)}%</div></article>`;
   const gn = c.gatesNote || {};
@@ -179,7 +180,7 @@ function renderChallenge() {
   const sideTxt = (p) => (String(p.side) === "short" || Number(p.side) < 0) ? `<span class="side-s">空</span>` : `<span class="side-l">多</span>`;
   const P = (v) => v == null || v === "" ? "—" : px(Number(v));
   const levTxt = (p) => p.leverage ? `${Number(p.leverage)}x` : "—";
-  $("ch100-pos").innerHTML = opens.length ? `<div class="ch100-pos tbl-scroll"><table><thead><tr><th>合约</th><th>方向</th><th>杠杆</th><th>开仓点位</th><th>现价</th><th>止损(移动)</th><th>名义</th><th>扣费浮盈</th><th>开仓时间</th><th>持仓时间</th></tr></thead><tbody>${opens.map((p) => `<tr><td>${esc(p.symbol || "")}</td><td>${sideTxt(p)}</td><td class="mono">${levTxt(p)}</td><td class="mono">${P(p.entry)}</td><td class="mono">${P(p.mark)}</td><td class="mono">${P(p.sl)}</td><td class="mono">${num(p.notional, 2)}</td><td class="mono ${cls(p.unrealizedNet)}">${u(p.unrealizedNet, 2)}</td><td class="mono">${esc(p.openedAt || "")}</td><td class="mono" data-hold-from="${Number(p.openedAtMs) || ""}">${holdText(p.holdSec)}</td></tr>`).join("")}</tbody></table></div>` : `<div class="sub">无持仓（等待顺势信号，横盘不开）</div>`;
+  $("ch100-pos").innerHTML = opens.length ? `<div class="ch100-pos tbl-scroll"><table><thead><tr><th>合约</th><th>方向</th><th>杠杆</th><th>开仓点位</th><th>现价</th><th>止损(移动)</th><th>名义</th><th>扣费浮盈</th><th>开仓时间</th><th>持仓时间</th></tr></thead><tbody>${opens.map((p) => `<tr><td>${esc(p.symbol || "")}</td><td>${sideTxt(p)}</td><td class="mono">${levTxt(p)}</td><td class="mono">${P(p.entry)}</td><td class="mono" data-ch100-mark="${esc(p.instId || "")}">${P(p.mark)}</td><td class="mono">${P(p.sl)}</td><td class="mono">${num(p.notional, 2)}</td><td class="mono ${cls(p.unrealizedNet)}" data-ch100-upl="${esc(p.instId || "")}">${u(p.unrealizedNet, 2)}</td><td class="mono">${esc(p.openedAt || "")}</td><td class="mono" data-hold-from="${Number(p.openedAtMs) || ""}">${holdText(p.holdSec)}</td></tr>`).join("")}</tbody></table></div>` : `<div class="sub">无持仓（等待顺势信号，横盘不开）</div>`;
   const closed = c.closedTrades || [];
   $("ch100-closed").innerHTML = closed.length ? `<div class="ch100-closed-wrap tbl-scroll"><table><thead><tr><th>合约</th><th>方向</th><th>开仓点位</th><th>平仓点位</th><th>扣费净利</th><th>平仓原因</th><th>开仓时间</th><th>平仓时间</th><th>持仓时间</th></tr></thead><tbody>${closed.slice(0, 20).map((p) => `<tr><td>${esc(p.symbol || "")}</td><td>${sideTxt(p)}</td><td class="mono">${P(p.entry)}</td><td class="mono">${P(p.exit)}</td><td class="mono ${cls(p.pnlNet)}">${u(p.pnlNet, 2)}</td><td>${esc(p.why || "")}</td><td class="mono">${esc(p.openedAt || "")}</td><td class="mono">${esc(p.closedAt || "")}</td><td class="mono">${holdText(p.holdSec)}</td></tr>`).join("")}</tbody></table></div>` : `<div class="sub">已平仓 0 笔</div>`;
   const logs = (c.scanLog || []).slice(0, 6).map((x) => `${esc(x.t || "")} ${esc(x.msg || "")}`).join(" · ");
