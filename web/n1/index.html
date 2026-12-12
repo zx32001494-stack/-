@@ -1,182 +1,494 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="referrer" content="no-referrer" />
-  <title>100U 挑战 10000U · 一号</title>
-  <link rel="stylesheet" href="../css/app.css" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%2307040a' width='32' height='32'/%3E%3Crect fill='%23ffd27a' x='4' y='4' width='10' height='10'/%3E%3Crect fill='%23ff4ec8' x='18' y='4' width='10' height='10' opacity='.8'/%3E%3Crect fill='%23ff4ec8' x='4' y='18' width='10' height='10' opacity='.8'/%3E%3Crect fill='%23ffd27a' x='18' y='18' width='10' height='10' opacity='.6'/%3E%3C/svg%3E" />
-  <style>
-    .n1-foot { margin-top: 18px; text-align: center; color: #c9a27a; font-size: 12px; letter-spacing: .12em; }
-    .n1-foot .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #3ee6a0; box-shadow: 0 0 8px #3ee6a0; margin-right: 6px; vertical-align: middle; }
-    .n1-foot .dot.off { background: #ffb347; box-shadow: 0 0 8px #ffb347; }
-    .n1-err { margin-top: 14px; text-align: center; color: #ff8aa0; }
-  </style>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="referrer" content="no-referrer" />
+<title>一号 · 100U 挑战 10000U · 实时画面</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%2303060c' width='32' height='32'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%2322d3ee' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%2334d399'/%3E%3C/svg%3E" />
+<style>
+:root{--bg:#03060c;--panel:#060b14;--line:#14243a;--line2:#1d3450;--txt:#c9d6e8;--mut:#6b7f99;--cyan:#22d3ee;--green:#34d399;--mag:#e879f9;--yel:#facc15;--red:#f87171;--mono:"JetBrains Mono","Sarasa Mono SC","Noto Sans Mono",ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--txt);font-family:var(--mono);font-size:12px}
+body{background-image:linear-gradient(rgba(34,211,238,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(34,211,238,.025) 1px,transparent 1px);background-size:24px 24px}
+.mono{font-family:var(--mono)}
+.up{color:var(--green)} .dn{color:var(--red)} .cy{color:var(--cyan)} .mg{color:var(--mag)} .yl{color:var(--yel)} .mut{color:var(--mut)}
+/* top bar */
+.top{display:flex;align-items:center;gap:14px;padding:6px 12px;border-bottom:1px solid var(--line);background:#04080f;flex-wrap:wrap}
+.top .id{color:var(--mut);font-size:11px}
+.top h1{margin:0;font-size:15px;letter-spacing:.18em;color:#e6f1ff;font-weight:700}
+.top h1 b{color:var(--cyan)}
+.chip{border:1px solid var(--line2);padding:1px 7px;border-radius:2px;font-size:11px;color:var(--mut)}
+.chip.on{color:var(--green);border-color:rgba(52,211,153,.5)}
+.chip.warn{color:var(--yel);border-color:rgba(250,204,21,.5)}
+.top .sp{flex:1}
+.clock{font-size:14px;color:#e6f1ff;letter-spacing:.08em}
+/* ticker strip */
+.tick{display:flex;align-items:stretch;background:#7f1d1d;color:#fff;overflow:hidden;height:22px;border-bottom:1px solid #450a0a}
+.tick .lbl{background:#b91c1c;padding:0 10px;display:flex;align-items:center;font-weight:700;letter-spacing:.12em;white-space:nowrap;font-size:11px}
+.tick .vp{flex:1;overflow:hidden;position:relative}
+.tick .run{position:absolute;white-space:nowrap;display:flex;gap:26px;align-items:center;height:22px;animation:scroll 60s linear infinite;font-size:11px}
+.tick .run span b{color:#fecaca;font-weight:600;margin-right:5px}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.wrap{padding:8px;display:flex;flex-direction:column;gap:8px}
+.pnl{background:var(--panel);border:1px solid var(--line);position:relative}
+.pnl>h3{margin:0;padding:4px 8px;font-size:11px;letter-spacing:.16em;color:var(--cyan);border-bottom:1px solid var(--line);font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.pnl>h3 small{color:var(--mut);font-weight:400;letter-spacing:.04em}
+.pnl .bd{padding:8px}
+/* challenge summary */
+.sum{display:grid;grid-template-columns:300px 1fr;gap:8px}
+.eqbig{font-size:52px;font-weight:800;color:var(--green);text-shadow:0 0 18px rgba(52,211,153,.45);line-height:1;margin:6px 0}
+.eqbig span{font-size:20px;margin-left:4px}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;margin-top:6px}
+.kv div{border-top:1px solid var(--line);padding-top:3px}
+.kv .k{color:var(--mut);font-size:10px;letter-spacing:.1em}
+.kv .v{font-size:14px;color:#e6f1ff}
+.prog{margin-top:10px}
+.prog .bar{height:8px;border:1px solid var(--line2);background:#020409;position:relative}
+.prog .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--cyan),var(--green));width:0}
+.prog .sc{display:flex;justify-content:space-between;color:var(--mut);font-size:10px;margin-top:3px}
+.tbl{width:100%;border-collapse:collapse;font-size:12px;white-space:nowrap}
+.tbl th{color:var(--mut);font-weight:500;text-align:left;padding:3px 6px;border-bottom:1px solid var(--line2);font-size:11px}
+.tbl td{padding:4px 6px;border-bottom:1px solid rgba(20,36,58,.7)}
+.scroll{overflow-x:auto}
+.side-s{color:var(--red);font-weight:700}.side-l{color:var(--green);font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+/* live feed */
+.feed{max-height:260px;overflow-y:auto}
+.feed .row{display:grid;grid-template-columns:150px 70px 1fr;gap:8px;padding:3px 4px;border-bottom:1px dashed rgba(20,36,58,.9)}
+.feed .tag{font-size:10px;border:1px solid var(--line2);text-align:center;padding:0 4px}
+.tag.open{color:var(--cyan);border-color:rgba(34,211,238,.5)} .tag.close{color:var(--mag);border-color:rgba(232,121,249,.5)} .tag.fund{color:var(--yel);border-color:rgba(250,204,21,.4)} .tag.sys{color:var(--mut)}
+/* dashboard */
+.dash{display:grid;grid-template-columns:1.05fr 1.2fr 1.5fr 1.05fr;grid-template-rows:auto auto;gap:8px}
+.dash .eq{grid-column:1;grid-row:1}
+.dash .btc{grid-column:2;grid-row:1}
+.dash .risk{grid-column:3;grid-row:1}
+.dash .lat{grid-column:4;grid-row:1}
+.dash .left{grid-column:1;grid-row:2;display:flex;flex-direction:column;gap:8px}
+.dash .globe{grid-column:2 / span 2;grid-row:2}
+.dash .sig{grid-column:4;grid-row:2}
+.bottom{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:8px}
+canvas{display:block;width:100%}
+.mini{display:grid;grid-template-columns:58px 1fr 64px;align-items:center;gap:6px;padding:3px 0;border-bottom:1px solid rgba(20,36,58,.7)}
+.mini canvas{height:30px}
+.mini .nm{font-size:11px;color:#e6f1ff}
+.mini .nm small{display:block;color:var(--mut);font-size:10px}
+.mini .px{font-size:11px;text-align:right}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:11px}
+.book .r{display:flex;justify-content:space-between;position:relative;padding:1px 4px}
+.book .r i{position:absolute;top:0;bottom:0;right:0;opacity:.18}
+.book .asks .r i{background:var(--red)} .book .bids .r i{background:var(--green)}
+.globe .bd{position:relative;padding:0}
+.globe canvas{height:520px}
+.globe .cap{position:absolute;left:8px;bottom:6px;color:var(--mut);font-size:10px;line-height:1.5}
+.globe .ttl{position:absolute;right:8px;top:6px;color:var(--mut);font-size:10px;text-align:right}
+.sig .it{border:1px solid var(--line);padding:5px 6px;margin-bottom:6px;background:#040912}
+.sig .it .h{display:flex;justify-content:space-between;font-size:12px}
+.sig .it .m{color:var(--mut);font-size:10px;margin-top:2px;line-height:1.5}
+.bars .r{display:grid;grid-template-columns:52px 1fr 64px;gap:6px;align-items:center;margin:4px 0}
+.bars .t{height:10px;background:#020409;border:1px solid var(--line);position:relative}
+.bars .t i{position:absolute;top:0;bottom:0}
+.stat4{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.stat4 div{border:1px solid var(--line);padding:5px 6px}
+.stat4 .k{color:var(--mut);font-size:10px}
+.stat4 .v{font-size:16px;color:#e6f1ff}
+.rules{font-size:11px;line-height:1.6}
+.rules b{color:var(--yel);font-weight:600}
+.nodata{color:var(--mut);font-size:11px;padding:6px 0}
+.tape{display:flex;background:#04080f;border-top:1px solid var(--line);height:22px;overflow:hidden;position:sticky;bottom:0}
+.tape .lbl{background:#0b1a2c;color:var(--cyan);padding:0 10px;display:flex;align-items:center;font-size:11px;letter-spacing:.12em;white-space:nowrap}
+.tape .vp{flex:1;overflow:hidden;position:relative}
+.tape .run{position:absolute;white-space:nowrap;display:flex;gap:30px;align-items:center;height:22px;animation:scroll 70s linear infinite;font-size:11px;color:var(--mut)}
+.tape .run b{color:var(--txt);font-weight:500}
+.foot{padding:4px 10px;color:var(--mut);font-size:10px;text-align:center}
+@media (max-width:1200px){.dash{grid-template-columns:1fr 1fr}.dash .eq,.dash .btc,.dash .risk,.dash .lat,.dash .left,.dash .globe,.dash .sig{grid-column:auto;grid-row:auto}.dash .globe{grid-column:1 / span 2}.bottom{grid-template-columns:1fr 1fr}.sum{grid-template-columns:1fr}}
+@media (max-width:760px){.dash,.bottom,.two{grid-template-columns:1fr}.dash .globe{grid-column:auto}.feed .row{grid-template-columns:1fr}}
+</style>
 </head>
-<body class="challenge-stage">
-  <div class="app">
-    <section class="arena" id="challenge100">
-      <div class="arena-frame">
-        <span class="orn tl"></span><span class="orn tr"></span><span class="orn bl"></span><span class="orn br"></span>
-        <div class="crest">
-          <div class="eyebrow"><span class="rule"></span><span>纸面挑战 · 北京时间 <span class="mono" id="ch100-updated">—</span></span><span class="rule"></span></div>
-          <h1 class="grand"><span class="gold">100U</span><i>挑战</i><span class="magenta">10000U</span></h1>
-          <div class="subline" id="ch100-sub">OKX 永续合约 · 多空双向 · 纸面</div>
-        </div>
-        <div class="hero">
-          <div class="hero-side">
-            <div class="label">起点</div>
-            <div class="side-num mono">100<span>U</span></div>
-          </div>
-          <div class="hero-core">
-            <div class="label">当前挑战权益</div>
-            <div class="big mono" id="ch100-equity">—</div>
-            <div class="mult mono" id="ch100-mult">—</div>
-          </div>
-          <div class="hero-side right">
-            <div class="label">目标</div>
-            <div class="side-num mono">10000<span>U</span></div>
-          </div>
-        </div>
-        <div class="rail">
-          <div class="track"><i id="ch100-bar"></i><b id="ch100-mark"></b></div>
-          <div class="ticks" id="ch100-ticks" aria-hidden="true"></div>
-        </div>
-        <div class="statrow" id="ch100-kpi"></div>
-        <div class="lower">
-          <div class="panel">
-            <h3>持仓</h3>
-            <div id="ch100-pos"><div class="sub">读取挑战账本中…</div></div>
-          </div>
-          <div class="panel">
-            <h3>已平仓</h3>
-            <div id="ch100-closed"><div class="sub">读取挑战账本中…</div></div>
-          </div>
-        </div>
-        <div class="n1-err" id="ch100-err" hidden></div>
-        <div class="n1-foot"><span class="dot off" id="n1-dot"></span><span id="n1-status">连接 OKX 公共行情…</span> · 只读展示 · 纸面交易 · 不下单</div>
+<body>
+<div class="top">
+  <span class="id">一号 · 纸面挑战账本</span>
+  <h1><b>100U</b> 挑战 <b style="color:var(--mag)">10000U</b> · OKX 永续</h1>
+  <span class="chip on">纸面 PAPER</span>
+  <span class="chip" id="st-mkt">OKX 公共行情 连接中</span>
+  <span class="chip" id="st-snap">账本 读取中</span>
+  <span class="chip" id="st-eng">引擎 —</span>
+  <span class="sp"></span>
+  <span class="mut" id="rt-lbl">—</span>
+  <span class="clock" id="clock">--:--:--</span>
+  <span class="mut">北京时间</span>
+</div>
+<div class="tick"><div class="lbl">● LIVE TICK</div><div class="vp"><div class="run" id="tickrun"><span>等待 OKX 公共永续行情…</span></div></div></div>
+
+<div class="wrap">
+  <!-- 1. 挑战概况 -->
+  <section class="sum">
+    <div class="pnl"><h3>挑战权益 <small>起点 100U → 目标 10000U</small></h3><div class="bd">
+      <div class="mut" style="font-size:10px;letter-spacing:.12em">当前挑战权益（含扣费浮盈）</div>
+      <div class="eqbig" id="ch100-equity">—</div>
+      <div class="cy" id="ch100-mult">—</div>
+      <div class="prog"><div class="bar"><i id="ch100-bar"></i></div><div class="sc"><span>100U · 1x</span><span>1000U · 10x</span><span>10000U · 100x</span></div></div>
+      <div class="kv">
+        <div><div class="k">扣费后净利</div><div class="v" data-ch100-net="1">—</div></div>
+        <div><div class="k">浮盈（扣费）</div><div class="v" data-ch100-float="1">—</div></div>
+        <div><div class="k">已实现净利</div><div class="v" id="s-real">—</div></div>
+        <div><div class="k">胜率 / 平仓</div><div class="v" id="s-wr">—</div></div>
+        <div><div class="k">峰值权益</div><div class="v" id="s-peak">—</div></div>
+        <div><div class="k">最大回撤</div><div class="v" id="s-dd">—</div></div>
       </div>
-    </section>
-  </div>
-  <script>
-  (function () {
-    "use strict";
-    var SNAP = "https://raw.githubusercontent.com/zx32001494-stack/-/cloud/data/snapshot.json";
-    var TICK = "https://www.okx.com/api/v5/market/tickers?instType=SWAP";
-    var $ = function (id) { return document.getElementById(id); };
-    var snap = null, last = {}, lastTickAt = 0, snapErr = "";
+    </div></div>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <div class="pnl"><h3>持仓 <small id="pos-n"></small></h3><div class="bd scroll" id="ch100-pos"><div class="nodata">读取挑战账本中…</div></div></div>
+      <div class="pnl"><h3>已平仓 <small id="cl-n"></small></h3><div class="bd scroll" id="ch100-closed"><div class="nodata">读取挑战账本中…</div></div></div>
+    </div>
+  </section>
+  <div class="dn" id="ch100-err" hidden></div>
 
-    function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-    function digits(v, d) { var a = Math.abs(Number(v) || 0); var n = d; if (d === 0 && a > 0 && a < 100000) n = a < 1 ? 4 : 2; if (a > 0 && a < 1) n = Math.max(n, 4); while (a > 0 && Number(a.toFixed(n)) === 0 && n < 8) n += 1; return n; }
-    function num(n, d) { if (d == null) d = 2; if (n == null || isNaN(Number(n))) return "—"; var v = Number(n), g = digits(v, d); return v.toLocaleString("en-US", { minimumFractionDigits: g, maximumFractionDigits: g }); }
-    function u(n, d) { if (n == null || isNaN(Number(n))) return "—"; var v = Number(n); return (v > 0 ? "+" : "") + num(v, d); }
-    function px(p) { if (p == null || p === "" || isNaN(Number(p))) return "—"; p = Number(p); var a = Math.abs(p); if (a >= 1000) return p.toLocaleString("en-US", { maximumFractionDigits: 1, minimumFractionDigits: 1 }); if (a >= 100) return p.toLocaleString("en-US", { maximumFractionDigits: 2, minimumFractionDigits: 2 }); if (a >= 1) return p.toLocaleString("en-US", { maximumFractionDigits: 4, minimumFractionDigits: 4 }); return p.toLocaleString("en-US", { maximumFractionDigits: 6, minimumFractionDigits: 6 }); }
-    function cls(n) { return Number(n) > 0 ? "up" : Number(n) < 0 ? "dn" : ""; }
-    function bj(ms) { var d = new Date(ms + 8 * 3600 * 1000); return [d.getUTCHours(), d.getUTCMinutes(), d.getUTCSeconds()].map(function (x) { return String(x).padStart(2, "0"); }).join(":"); }
-    function holdText(sec) { var s = Math.max(0, Math.floor(Number(sec) || 0)); var dd = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60); if (dd) return dd + "d" + h + "h" + m + "m"; if (h) return h + "h" + m + "m"; return m + "m" + (s % 60) + "s"; }
-    function isShort(p) { return String(p.side) === "short" || Number(p.side) < 0; }
-    function sideTxt(p) { return isShort(p) ? '<span class="side-s">空</span>' : '<span class="side-l">多</span>'; }
-    function isSwap(p) { return !p.instId || /-USDT-SWAP$/.test(String(p.instId)); }
+  <!-- 2. 实时动态 -->
+  <section class="pnl" id="live-feed"><h3>实时动态 <small id="feed-n">挑战账本 scanLog · 北京时间</small></h3><div class="bd feed" id="feed"><div class="nodata">读取挑战账本中…</div></div></section>
 
-    function render() {
-      var c = snap && snap.challenge100;
-      if (!c) { $("ch100-err").hidden = false; $("ch100-err").textContent = snapErr ? "挑战账本读取失败：" + snapErr : "挑战账本暂无数据"; return; }
-      $("ch100-err").hidden = true;
-      var eq = Number(c.equity), eq0 = Number(c.equity0) || 100, target = Number(c.target) || 10000;
-      var mult = Number(c.multiple) || (eq0 ? eq / eq0 : 0);
-      $("ch100-equity").innerHTML = num(eq, 2) + "<span>U</span>";
-      $("ch100-mult").textContent = mult.toFixed(2) + "x  /  目标 100x";
-      var ratio = Math.max(eq, 1) / Math.max(eq0, 1);
-      var lp = Math.max(0, Math.min(100, Math.log(Math.max(ratio, 1)) / Math.log(target / eq0) * 100));
-      $("ch100-bar").style.width = lp.toFixed(2) + "%";
-      $("ch100-mark").style.left = lp.toFixed(2) + "%";
-      var ticks = $("ch100-ticks");
-      if (!ticks.dataset.ready) {
-        ticks.innerHTML = [1, 2, 5, 10, 25, 50, 100].map(function (m) { return '<span style="left:' + (Math.log(m) / Math.log(100) * 100).toFixed(2) + '%"><b>' + m + 'x</b><i>' + Math.round(eq0 * m) + 'U</i></span>'; }).join("");
-        ticks.dataset.ready = "1";
+  <!-- 3. 新画面（实时动态之后） -->
+  <section id="screen">
+    <div class="dash">
+      <div class="pnl eq"><h3>权益 <small>纸面挑战</small></h3><div class="bd">
+        <div class="eqbig" id="d-eq" style="font-size:40px">—</div>
+        <div class="mut" id="d-eq-sub" style="font-size:11px">—</div>
+        <canvas id="eq-steps" height="90" style="margin-top:6px"></canvas>
+        <div class="mut" style="font-size:10px">已实现权益阶梯：100U 起步，按平仓时间累加每笔扣费净利</div>
+      </div></div>
+      <div class="pnl btc"><h3>BTC-USDT-SWAP · 15 分钟 <small id="btc-last">OKX 公共 K 线</small></h3><div class="bd"><canvas id="btc-chart" height="190"></canvas></div></div>
+      <div class="pnl risk"><h3>持仓风险 <small>按账本止损与实时现价</small></h3><div class="bd" id="risk"><div class="nodata">读取中…</div></div></div>
+      <div class="pnl lat"><h3>行情刷新 <small>浏览器实测</small></h3><div class="bd">
+        <div class="stat4">
+          <div><div class="k">行情往返耗时</div><div class="v" id="lat-ms">—</div></div>
+          <div><div class="k">行情刷新次数</div><div class="v" id="lat-n">0</div></div>
+          <div><div class="k">账本更新</div><div class="v" id="lat-snap" style="font-size:12px">—</div></div>
+          <div><div class="k">引擎轮次</div><div class="v" id="lat-cycle">—</div></div>
+        </div>
+        <div class="nodata">模型延迟：挑战账本没有这项数据</div>
+      </div></div>
+
+      <div class="left">
+        <div class="pnl"><h3>行情输入 <small>OKX 公共 15 分钟收盘</small></h3><div class="bd" id="inputs"><div class="nodata">读取 OKX 公共 K 线…</div></div></div>
+        <div class="pnl"><h3>各合约扣费净利 <small>已平仓 + 持仓浮盈</small></h3><div class="bd bars" id="pnl-mkt"><div class="nodata">读取中…</div></div></div>
+        <div class="pnl"><h3>BTC-USDT-SWAP 盘口 <small>OKX 公共 5 档</small></h3><div class="bd book" id="book"><div class="nodata">读取 OKX 公共盘口…</div></div></div>
+      </div>
+      <div class="pnl globe"><h3>挑战全景 <small>节点 = OKX 永续合约 · 连线 = 持仓 / 已平仓记录</small></h3><div class="bd">
+        <canvas id="globe-cv"></canvas>
+        <div class="ttl" id="globe-ttl"></div>
+        <div class="cap">球面节点位置仅为排版，不代表模型结构<br>颜色：<span class="dn">■</span> 空 <span class="up">■</span> 多 <span class="mut">■</span> 无仓无记录</div>
+      </div></div>
+      <div class="pnl sig"><h3>信号记录 <small>挑战账本真实开平仓</small></h3><div class="bd" id="siglist"><div class="nodata">读取中…</div></div></div>
+    </div>
+    <div class="bottom" style="margin-top:8px">
+      <div class="pnl"><h3>已平仓逐笔扣费净利 <small>U</small></h3><div class="bd"><canvas id="cl-bars" height="170"></canvas></div></div>
+      <div class="pnl"><h3>成本 <small>挑战账本累计</small></h3><div class="bd stat4" id="costs"></div></div>
+      <div class="pnl"><h3>策略规则 <small>账本记录</small></h3><div class="bd rules" id="rules"><div class="nodata">读取中…</div></div></div>
+      <div class="pnl"><h3>回测记录 <small>账本记录 · 非实时</small></h3><div class="bd rules" id="bt"><div class="nodata">读取中…</div></div></div>
+    </div>
+  </section>
+</div>
+<div class="tape"><div class="lbl">动态</div><div class="vp"><div class="run" id="taperun"><span>等待挑战账本…</span></div></div></div>
+<div class="foot">只读展示 · 纸面交易 · 不下单 · 行情来自 OKX 公共接口 · 账本来自云端挑战快照 · 时间均为北京时间 (UTC+8)</div>
+
+<script>
+(function () {
+  "use strict";
+  var SNAP = "https://raw.githubusercontent.com/zx32001494-stack/-/cloud/data/snapshot.json";
+  var OKX = "https://www.okx.com";
+  var $ = function (id) { return document.getElementById(id); };
+  var snap = null, last = {}, chg = {}, lastTickAt = 0, tickN = 0, tickMs = null, snapErr = "";
+  var candles = {}, book = null;
+
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function digits(v, d) { var a = Math.abs(Number(v) || 0); var n = d; if (d === 0 && a > 0 && a < 100000) n = a < 1 ? 4 : 2; if (a > 0 && a < 1) n = Math.max(n, 4); while (a > 0 && Number(a.toFixed(n)) === 0 && n < 8) n += 1; return n; }
+  function num(n, d) { if (d == null) d = 2; if (n == null || n === "" || isNaN(Number(n))) return "—"; var v = Number(n), g = digits(v, d); return v.toLocaleString("en-US", { minimumFractionDigits: g, maximumFractionDigits: g }); }
+  function u(n, d) { if (n == null || isNaN(Number(n))) return "—"; var v = Number(n); return (v > 0 ? "+" : "") + num(v, d); }
+  function px(p) { if (p == null || p === "" || isNaN(Number(p))) return "—"; p = Number(p); var a = Math.abs(p); if (a >= 1000) return p.toLocaleString("en-US", { maximumFractionDigits: 1, minimumFractionDigits: 1 }); if (a >= 100) return p.toLocaleString("en-US", { maximumFractionDigits: 2, minimumFractionDigits: 2 }); if (a >= 1) return p.toLocaleString("en-US", { maximumFractionDigits: 4, minimumFractionDigits: 4 }); return p.toLocaleString("en-US", { maximumFractionDigits: 6, minimumFractionDigits: 6 }); }
+  function pctS(x, d) { if (x == null || isNaN(x)) return "—"; return (x > 0 ? "+" : "") + (x * 100).toFixed(d == null ? 2 : d) + "%"; }
+  function cls(n) { return Number(n) > 0 ? "up" : Number(n) < 0 ? "dn" : ""; }
+  function bj(ms, date) { var d = new Date(ms + 8 * 3600 * 1000); var t = [d.getUTCHours(), d.getUTCMinutes(), d.getUTCSeconds()].map(function (x) { return String(x).padStart(2, "0"); }).join(":"); return date ? (String(d.getUTCMonth() + 1).padStart(2, "0") + "-" + String(d.getUTCDate()).padStart(2, "0") + " " + t) : t; }
+  function holdText(sec) { var s = Math.max(0, Math.floor(Number(sec) || 0)); var dd = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60); if (dd) return dd + "d" + h + "h" + m + "m"; if (h) return h + "h" + m + "m"; return m + "m" + (s % 60) + "s"; }
+  function isShort(p) { return String(p.side) === "short" || Number(p.side) < 0; }
+  function sideTxt(p) { return isShort(p) ? '<span class="side-s">空</span>' : '<span class="side-l">多</span>'; }
+  function isSwap(p) { return !p.instId || /-USDT-SWAP$/.test(String(p.instId)); }
+  function C() { return snap && snap.challenge100; }
+  function liveMark(p) { var l = Number(last[p.instId]); return l > 0 && Date.now() - lastTickAt < 15000 ? l : Number(p.mark); }
+  function unreal(p, mark) { var side = isShort(p) ? -1 : 1; var exitPx = mark * (1 - side * 0.03 / 100); var gross = side * (exitPx - Number(p.entry)) / Number(p.entry) * Number(p.notional); return gross - Number(p.notional) * 0.05 / 100 - Number(p.fundingPaid || 0); }
+  function liveFloat(c) {
+    var opens = (c.openPositions || []).filter(isSwap); if (!opens.length) return { f: 0, live: true };
+    var f = 0, anyLive = false;
+    opens.forEach(function (p) { var l = Number(last[p.instId]); var ok = l > 0 && Date.now() - lastTickAt < 15000; if (ok) anyLive = true; var m = ok ? l : Number(p.mark); var un = ok ? unreal(p, m) : Number(p.unrealizedNet || 0); f += un + Number(p.feeIn || 0) + Number(p.fundingPaid || 0); });
+    return { f: f, live: anyLive };
+  }
+  function liveEq(c) { var lf = liveFloat(c); var cash = Number(c.cash); var eq = isFinite(cash) ? cash + lf.f : Number(c.equity) - Number(c.floatPnl || 0) + lf.f; return { eq: eq, f: lf.f, live: lf.live }; }
+
+  function fit(cv) { var r = cv.getBoundingClientRect(); var dpr = window.devicePixelRatio || 1; var w = Math.max(10, Math.round(r.width)), h = Math.max(10, Math.round(r.height)); if (cv.width !== w * dpr || cv.height !== h * dpr) { cv.width = w * dpr; cv.height = h * dpr; } var g = cv.getContext("2d"); g.setTransform(dpr, 0, 0, dpr, 0, 0); return { g: g, w: w, h: h }; }
+
+  // ---------- summary ----------
+  function renderSummary() {
+    var c = C();
+    if (!c) { $("ch100-err").hidden = false; $("ch100-err").textContent = snapErr ? "挑战账本读取失败：" + snapErr : "挑战账本暂无数据"; return; }
+    $("ch100-err").hidden = true;
+    var opens = (c.openPositions || []).filter(isSwap), closed = (c.closedTrades || []).filter(isSwap);
+    $("s-real").textContent = u(c.realizedNet, 2);
+    $("s-wr").textContent = (c.trades || 0) ? (c.winRatePct + "% · " + c.trades + " 笔") : "尚未平仓";
+    $("s-peak").textContent = num(c.peakEquity, 2);
+    $("s-dd").textContent = num(c.maxDrawdownPct, 2) + "%";
+    $("pos-n").textContent = opens.length + " 仓";
+    $("cl-n").textContent = closed.length + " 笔";
+    $("ch100-pos").innerHTML = opens.length ? '<table class="tbl"><thead><tr><th>合约</th><th>方向</th><th>杠杆</th><th>开仓点位</th><th>现价</th><th>止损(移动)</th><th>名义</th><th>保证金</th><th>扣费浮盈</th><th>开仓时间</th><th>持仓时间</th></tr></thead><tbody>' + opens.map(function (p) {
+      return '<tr><td>' + esc(p.symbol || "") + '</td><td>' + sideTxt(p) + '</td><td>' + (p.leverage ? Number(p.leverage) + "x" : "—") + '</td><td>' + px(p.entry) + '</td><td data-ch100-mark="' + esc(p.instId || "") + '">' + px(p.mark) + '</td><td>' + px(p.sl) + '</td><td>' + num(p.notional, 2) + '</td><td>' + num(p.margin, 2) + '</td><td class="' + cls(p.unrealizedNet) + '" data-ch100-upl="' + esc(p.instId || "") + '">' + u(p.unrealizedNet, 2) + '</td><td>' + esc(p.openedAt || "") + '</td><td data-hold-from="' + (Number(p.openedAtMs) || "") + '">' + holdText(p.holdSec) + '</td></tr>';
+    }).join("") + '</tbody></table>' : '<div class="nodata">无持仓（等待顺势信号，横盘不开）</div>';
+    $("ch100-closed").innerHTML = closed.length ? '<table class="tbl"><thead><tr><th>合约</th><th>方向</th><th>开仓点位</th><th>平仓点位</th><th>扣费净利</th><th>平仓原因</th><th>开仓时间</th><th>平仓时间</th><th>持仓时间</th></tr></thead><tbody>' + closed.slice(0, 20).map(function (p) {
+      return '<tr><td>' + esc(p.symbol || "") + '</td><td>' + sideTxt(p) + '</td><td>' + px(p.entry) + '</td><td>' + px(p.exit) + '</td><td class="' + cls(p.pnlNet) + '">' + u(p.pnlNet, 2) + '</td><td>' + esc(p.why || "") + '</td><td>' + esc(p.openedAt || "") + '</td><td>' + esc(p.closedAt || "") + '</td><td>' + holdText(p.holdSec) + '</td></tr>';
+    }).join("") + '</tbody></table>' : '<div class="nodata">已平仓 0 笔</div>';
+    // feed
+    var logs = c.scanLog || [];
+    $("feed-n").textContent = "挑战账本 scanLog · " + logs.length + " 条 · 北京时间";
+    $("feed").innerHTML = logs.length ? logs.map(function (x) {
+      var m = String(x.msg || ""); var t = m.indexOf("开仓") === 0 ? ["open", "开仓"] : m.indexOf("平仓") === 0 ? ["close", "平仓"] : m.indexOf("资金费") === 0 ? ["fund", "资金费"] : ["sys", "记录"];
+      return '<div class="row"><span class="mut">' + esc(x.t || "") + '</span><span class="tag ' + t[0] + '">' + t[1] + '</span><span>' + esc(m) + '</span></div>';
+    }).join("") : '<div class="nodata">暂无动态记录</div>';
+    var tape = logs.map(function (x) { return '<span><b>' + esc(x.t || "") + '</b> ' + esc(x.msg || "") + '</span>'; }).join("");
+    $("taperun").innerHTML = tape ? tape + tape : '<span>暂无动态记录</span>';
+    $("st-eng").textContent = "引擎 " + (c.status === "running" ? "运行中" : esc(c.status || "—")) + (c.cycle != null ? " · 第 " + c.cycle + " 轮" : "");
+    $("lat-snap").textContent = c.updatedAt ? String(c.updatedAt).slice(5) : "—";
+    $("lat-cycle").textContent = c.cycle != null ? c.cycle : "—";
+    renderSignals(c); renderCosts(c); renderRules(c);
+  }
+
+  function renderSignals(c) {
+    var items = [];
+    (c.openPositions || []).filter(isSwap).forEach(function (p) { items.push({ t: p.openedAtMs, open: true, p: p }); });
+    (c.closedTrades || []).filter(isSwap).forEach(function (p) { items.push({ t: p.closedAtMs, open: false, p: p }); });
+    items.sort(function (a, b) { return (b.t || 0) - (a.t || 0); });
+    $("siglist").innerHTML = items.length ? items.map(function (it) {
+      var p = it.p;
+      if (it.open) return '<div class="it"><div class="h"><span>' + esc(p.symbol) + ' ' + sideTxt(p) + ' · <span class="cy">持仓中</span></span><span class="' + cls(p.unrealizedNet) + '" data-sig-upl="' + esc(p.instId) + '">' + u(p.unrealizedNet, 2) + 'U</span></div><div class="m">开仓点位 ' + px(p.entry) + ' · 现价 <span data-sig-mark="' + esc(p.instId) + '">' + px(p.mark) + '</span> · 止损 ' + px(p.sl) + '<br>开仓 ' + esc(p.openedAt) + ' · 持仓 <span data-hold-from="' + (Number(p.openedAtMs) || "") + '">' + holdText(p.holdSec) + '</span></div></div>';
+      return '<div class="it"><div class="h"><span>' + esc(p.symbol) + ' ' + sideTxt(p) + ' · 已平仓</span><span class="' + cls(p.pnlNet) + '">' + u(p.pnlNet, 2) + 'U</span></div><div class="m">开仓点位 ' + px(p.entry) + ' → 平仓点位 ' + px(p.exit) + ' · ' + esc(p.why || "") + '<br>' + esc(p.openedAt) + ' → ' + esc(p.closedAt) + ' · 持仓 ' + holdText(p.holdSec) + '</div></div>';
+    }).join("") : '<div class="nodata">暂无开平仓记录</div>';
+  }
+  function renderCosts(c) {
+    $("costs").innerHTML = [["手续费", c.feesPaid], ["滑点", c.slipPaid], ["资金费", c.fundingPaid], ["已实现净利", c.realizedNet]].map(function (r) { return '<div><div class="k">' + r[0] + ' (U)</div><div class="v">' + num(r[1], 4) + '</div></div>'; }).join("") +
+      (c.costs ? '<div style="grid-column:1 / span 2"><div class="k">费率设定</div><div style="font-size:11px">吃单 ' + esc(c.costs.takerFeePctPerSide) + '%/边 · 滑点 ' + esc(c.costs.slippagePctPerSide) + '%/边 · 往返 ' + esc(c.costs.roundTripPct) + '%</div></div>' : "");
+  }
+  function renderRules(c) {
+    var r = c.rules || {}; var ks = Object.keys(r);
+    $("rules").innerHTML = ks.length ? ks.map(function (k) { return '<div><b>' + esc(k) + '</b>：' + esc(r[k]) + '</div>'; }).join("") : '<div class="nodata">账本没有规则记录</div>';
+    var b = c.backtest;
+    if (!b) { $("bt").innerHTML = '<div class="nodata">账本没有回测记录</div>'; return; }
+    var f = function (x, n) { return x ? n + ' ' + esc(x.from) + ' → ' + esc(x.to) + ' · ' + x.trades + ' 笔 · 胜率 ' + x.winRatePct + '% · 扣费净利 ' + u(x.netAfterFeesU, 2) + 'U · 回撤 ' + x.maxDrawdownPct + '% · PF ' + x.profitFactor : ""; };
+    $("bt").innerHTML = '<div>' + f(b.IS, "样本内") + '</div><div>' + f(b.OOS, "样本外") + '</div><div class="mut">' + esc(b.symbols || "") + ' 个 USDT 永续 · ' + esc(b.costs || "") + '</div>';
+  }
+
+  // ---------- live paint ----------
+  function paintLive() {
+    var c = C(); var fresh = Date.now() - lastTickAt < 15000;
+    $("st-mkt").textContent = fresh ? "OKX 公共行情 · 约每 2 秒" : (lastTickAt ? "OKX 公共行情暂时读不到" : "OKX 公共行情 连接中");
+    $("st-mkt").className = "chip " + (fresh ? "on" : "warn");
+    if (!c) return;
+    var le = liveEq(c), eq0 = Number(c.equity0) || 100, target = Number(c.target) || 10000;
+    var eqTxt = num(le.eq, 2) + "<span>U</span>";
+    $("ch100-equity").innerHTML = eqTxt; $("d-eq").innerHTML = eqTxt;
+    $("ch100-mult").textContent = (le.eq / eq0).toFixed(2) + "x  /  目标 " + (target / eq0).toFixed(0) + "x";
+    var lp = Math.max(0, Math.min(100, Math.log(Math.max(le.eq, 1) / eq0) / Math.log(target / eq0) * 100));
+    $("ch100-bar").style.width = lp.toFixed(2) + "%";
+    var net = Number(c.realizedNet || 0) + le.f;
+    document.querySelectorAll("[data-ch100-net]").forEach(function (e) { e.textContent = u(net, 2); e.className = "v " + cls(net); });
+    document.querySelectorAll("[data-ch100-float]").forEach(function (e) { e.textContent = u(le.f, 2); e.className = "v " + cls(le.f); });
+    $("d-eq-sub").textContent = "起点 " + num(eq0, 0) + "U · 目标 " + num(target, 0) + "U · 进度 " + lp.toFixed(2) + "%（对数刻度）";
+    $("rt-lbl").textContent = le.live ? "实时 " + bj(lastTickAt) : "账本 " + (c.updatedAt || "—");
+    (c.openPositions || []).filter(isSwap).forEach(function (p) {
+      var l = Number(last[p.instId]); if (!(l > 0 && fresh)) return;
+      var un = unreal(p, l);
+      document.querySelectorAll('[data-ch100-mark="' + p.instId + '"],[data-sig-mark="' + p.instId + '"]').forEach(function (e) { e.textContent = px(l); });
+      document.querySelectorAll('[data-ch100-upl="' + p.instId + '"]').forEach(function (e) { e.textContent = u(un, 2); e.className = cls(un); });
+      document.querySelectorAll('[data-sig-upl="' + p.instId + '"]').forEach(function (e) { e.textContent = u(un, 2) + "U"; e.className = cls(un); });
+    });
+    renderRisk(c); renderPnlMkt(c); drawSteps(c); drawClosed(c);
+  }
+
+  function renderRisk(c) {
+    var opens = (c.openPositions || []).filter(isSwap);
+    var head = '<div class="stat4"><div><div class="k">最大回撤</div><div class="v">' + num(c.maxDrawdownPct, 2) + '%</div></div><div><div class="k">持仓数</div><div class="v">' + opens.length + '</div></div></div>';
+    if (!opens.length) { $("risk").innerHTML = head + '<div class="nodata">当前无持仓</div>'; return; }
+    $("risk").innerHTML = head + '<table class="tbl" style="margin-top:6px"><thead><tr><th>合约</th><th>方向</th><th>现价</th><th>止损</th><th>距止损</th><th>浮盈 R</th><th>1h ATR</th></tr></thead><tbody>' + opens.map(function (p) {
+      var m = liveMark(p), s = isShort(p) ? -1 : 1; var dist = -s * (Number(p.sl) - m) / m; // 正数 = 止损仍在亏损一侧
+      var rMul = Number(p.r) ? s * (m - Number(p.entry)) / Number(p.r) : null;
+      return '<tr><td>' + esc(p.symbol) + '</td><td>' + sideTxt(p) + '</td><td>' + px(m) + '</td><td>' + px(p.sl) + '</td><td>' + (dist * 100).toFixed(2) + '%</td><td class="' + cls(rMul) + '">' + (rMul == null ? "—" : (rMul > 0 ? "+" : "") + rMul.toFixed(2) + "R") + '</td><td>' + px(p.atrE) + '</td></tr>';
+    }).join("") + '</tbody></table><div class="nodata">距止损 = 现价到移动止损的距离占现价比例</div>';
+  }
+
+  function renderPnlMkt(c) {
+    var m = {};
+    (c.closedTrades || []).filter(isSwap).forEach(function (p) { m[p.symbol] = (m[p.symbol] || 0) + Number(p.pnlNet || 0); });
+    (c.openPositions || []).filter(isSwap).forEach(function (p) { var l = Number(last[p.instId]); var ok = l > 0 && Date.now() - lastTickAt < 15000; m[p.symbol] = (m[p.symbol] || 0) + (ok ? unreal(p, l) : Number(p.unrealizedNet || 0)); });
+    var ks = Object.keys(m).sort(function (a, b) { return m[a] - m[b]; });
+    if (!ks.length) { $("pnl-mkt").innerHTML = '<div class="nodata">暂无成交记录</div>'; return; }
+    var mx = Math.max.apply(null, ks.map(function (k) { return Math.abs(m[k]); })) || 1;
+    $("pnl-mkt").innerHTML = ks.map(function (k) { var v = m[k], w = Math.abs(v) / mx * 50; var bar = v < 0 ? '<i style="right:50%;width:' + w + '%;background:var(--red)"></i>' : '<i style="left:50%;width:' + w + '%;background:var(--green)"></i>'; return '<div class="r"><span>' + esc(k) + '</span><div class="t"><i style="left:50%;width:1px;background:var(--line2)"></i>' + bar + '</div><span class="' + cls(v) + '" style="text-align:right">' + u(v, 2) + '</span></div>'; }).join("");
+  }
+
+  function drawSteps(c) {
+    var f = fit($("eq-steps")), g = f.g, w = f.w, h = f.h; g.clearRect(0, 0, w, h);
+    var eq0 = Number(c.equity0) || 100; var cl = (c.closedTrades || []).slice().sort(function (a, b) { return (a.closedAtMs || 0) - (b.closedAtMs || 0); });
+    var pts = [{ t: null, v: eq0, lbl: "起点" }]; var v = eq0;
+    cl.forEach(function (p) { v += Number(p.pnlNet || 0); pts.push({ t: p.closedAtMs, v: v, lbl: p.symbol }); });
+    var le = liveEq(c); pts.push({ t: null, v: le.eq, lbl: "当前" });
+    var vs = pts.map(function (p) { return p.v; }); var mn = Math.min.apply(null, vs), mx = Math.max.apply(null, vs); var pad = Math.max((mx - mn) * 0.2, 0.5); mn -= pad; mx += pad;
+    var X = function (i) { return 34 + (w - 44) * (pts.length > 1 ? i / (pts.length - 1) : 0); }, Y = function (y) { return 6 + (h - 22) * (1 - (y - mn) / (mx - mn)); };
+    g.strokeStyle = "#14243a"; g.lineWidth = 1; [mn + pad, eq0, mx - pad].forEach(function (y) { g.beginPath(); g.moveTo(34, Y(y)); g.lineTo(w - 6, Y(y)); g.stroke(); });
+    g.fillStyle = "#6b7f99"; g.font = "10px monospace"; g.fillText(mx.toFixed(1), 2, 12); g.fillText(mn.toFixed(1), 2, h - 18);
+    g.strokeStyle = "#22d3ee"; g.lineWidth = 1.5; g.beginPath();
+    pts.forEach(function (p, i) { var x = X(i), y = Y(p.v); if (!i) g.moveTo(x, y); else { g.lineTo(x, Y(pts[i - 1].v)); g.lineTo(x, y); } });
+    g.stroke();
+    pts.forEach(function (p, i) { var x = X(i); g.fillStyle = i === pts.length - 1 ? "#34d399" : "#e879f9"; g.fillRect(x - 2, Y(p.v) - 2, 4, 4); g.fillStyle = "#6b7f99"; g.fillText(p.lbl, Math.min(x - 8, w - 26), h - 4); });
+  }
+
+  function drawClosed(c) {
+    var f = fit($("cl-bars")), g = f.g, w = f.w, h = f.h; g.clearRect(0, 0, w, h);
+    var cl = (c.closedTrades || []).slice().sort(function (a, b) { return (a.closedAtMs || 0) - (b.closedAtMs || 0); });
+    if (!cl.length) { g.fillStyle = "#6b7f99"; g.font = "11px monospace"; g.fillText("已平仓 0 笔", 8, 18); return; }
+    var vs = cl.map(function (p) { return Number(p.pnlNet || 0); }); var mx = Math.max.apply(null, vs.map(Math.abs)) || 1;
+    var top = 14, bot = h - 30, mid = (top + bot) / 2, sc = (bot - top) / 2 / mx;
+    g.strokeStyle = "#1d3450"; g.beginPath(); g.moveTo(6, mid); g.lineTo(w - 6, mid); g.stroke();
+    var bw = Math.min(48, (w - 20) / cl.length * 0.6);
+    cl.forEach(function (p, i) { var v = Number(p.pnlNet || 0); var x = 10 + (w - 20) * (i + 0.5) / cl.length; g.fillStyle = v >= 0 ? "#34d399" : "#f87171"; var hh = Math.abs(v) * sc; g.fillRect(x - bw / 2, v >= 0 ? mid - hh : mid, bw, hh); g.font = "10px monospace"; g.fillStyle = "#c9d6e8"; g.textAlign = "center"; g.fillText(u(v, 2), x, v >= 0 ? mid - hh - 3 : mid + hh + 10); g.fillStyle = "#6b7f99"; g.fillText(p.symbol + (isShort(p) ? " 空" : " 多"), x, h - 14); g.fillText(String(p.closedAt || "").slice(5, 16), x, h - 3); });
+    g.textAlign = "left";
+  }
+
+  function drawCandles() {
+    var rows = candles["BTC-USDT-SWAP"]; var f = fit($("btc-chart")), g = f.g, w = f.w, h = f.h; g.clearRect(0, 0, w, h);
+    if (!rows || !rows.length) { g.fillStyle = "#6b7f99"; g.font = "11px monospace"; g.fillText("OKX 公共 K 线暂时读不到", 8, 18); return; }
+    var hi = Math.max.apply(null, rows.map(function (r) { return r[2]; })), lo = Math.min.apply(null, rows.map(function (r) { return r[3]; }));
+    var L = 8, R = 58, T = 6, B = 16; var Y = function (p) { return T + (h - T - B) * (1 - (p - lo) / (hi - lo || 1)); };
+    var n = rows.length, cw = (w - L - R) / n;
+    g.strokeStyle = "#14243a"; g.fillStyle = "#6b7f99"; g.font = "10px monospace";
+    for (var k = 0; k <= 3; k++) { var p = lo + (hi - lo) * k / 3; g.beginPath(); g.moveTo(L, Y(p)); g.lineTo(w - R, Y(p)); g.stroke(); g.fillText(px(p), w - R + 4, Y(p) + 3); }
+    rows.forEach(function (r, i) { var x = L + cw * (i + 0.5); var up = r[4] >= r[1]; g.strokeStyle = up ? "#34d399" : "#f87171"; g.fillStyle = g.strokeStyle; g.beginPath(); g.moveTo(x, Y(r[2])); g.lineTo(x, Y(r[3])); g.stroke(); var y1 = Y(Math.max(r[1], r[4])), y2 = Y(Math.min(r[1], r[4])); g.fillRect(x - cw * 0.32, y1, Math.max(1, cw * 0.64), Math.max(1, y2 - y1)); if (i % 16 === 0) { g.fillStyle = "#6b7f99"; g.fillText(bj(r[0]).slice(0, 5), x - 12, h - 4); } });
+    var lp = Number(last["BTC-USDT-SWAP"]) || rows[n - 1][4];
+    if (lp >= lo && lp <= hi) { g.strokeStyle = "#facc15"; g.setLineDash([3, 3]); g.beginPath(); g.moveTo(L, Y(lp)); g.lineTo(w - R, Y(lp)); g.stroke(); g.setLineDash([]); }
+    $("btc-last").textContent = "最新 " + px(lp) + (chg["BTC-USDT-SWAP"] != null ? " · 24h " + pctS(chg["BTC-USDT-SWAP"]) : "");
+  }
+
+  function drawSpark(cv, rows) {
+    var f = fit(cv), g = f.g, w = f.w, h = f.h; g.clearRect(0, 0, w, h);
+    if (!rows || rows.length < 2) return;
+    var cs = rows.map(function (r) { return r[4]; }); var mn = Math.min.apply(null, cs), mx = Math.max.apply(null, cs);
+    g.strokeStyle = cs[cs.length - 1] >= cs[0] ? "#34d399" : "#e879f9"; g.lineWidth = 1.2; g.beginPath();
+    cs.forEach(function (v, i) { var x = i / (cs.length - 1) * (w - 2) + 1, y = 2 + (h - 4) * (1 - (v - mn) / (mx - mn || 1)); if (i) g.lineTo(x, y); else g.moveTo(x, y); });
+    g.stroke();
+  }
+
+  var INPUTS = ["BTC", "ETH", "SOL", "BNB", "HYPE", "SUI"];
+  function renderInputs() {
+    var box = $("inputs");
+    if (!box.dataset.ready) { box.innerHTML = INPUTS.map(function (s) { return '<div class="mini"><div class="nm">' + s + '<small>USDT 永续</small></div><canvas id="sp-' + s + '"></canvas><div class="px" id="ip-' + s + '">—</div></div>'; }).join(""); box.dataset.ready = "1"; }
+    INPUTS.forEach(function (s) { var id = s + "-USDT-SWAP"; drawSpark($("sp-" + s), candles[id]); var l = last[id]; $("ip-" + s).innerHTML = l ? px(l) + '<br><span class="' + cls(chg[id]) + '" style="font-size:10px">' + pctS(chg[id]) + '</span>' : "—"; });
+  }
+
+  function renderBook() {
+    if (!book) { return; }
+    var asks = (book.asks || []).slice(0, 5).reverse(), bids = (book.bids || []).slice(0, 5);
+    var mx = Math.max.apply(null, asks.concat(bids).map(function (r) { return Number(r[1]); })) || 1;
+    var row = function (r, side) { return '<div class="r"><i style="width:' + (Number(r[1]) / mx * 100).toFixed(1) + '%"></i><span class="' + (side === "a" ? "dn" : "up") + '">' + px(r[0]) + '</span><span class="mut">' + num(r[1], 2) + '</span></div>'; };
+    $("book").innerHTML = '<div class="asks"><div class="mut" style="font-size:10px">卖盘 价 / 张</div>' + asks.map(function (r) { return row(r, "a"); }).join("") + '</div><div class="bids"><div class="mut" style="font-size:10px">买盘 价 / 张</div>' + bids.map(function (r) { return row(r, "b"); }).join("") + '</div>';
+  }
+
+  // ---------- globe ----------
+  var nodes = [], rot = 0;
+  function buildNodes() {
+    var c = C(); var syms = [];
+    INPUTS.forEach(function (s) { syms.push(s); });
+    if (c) { (c.openPositions || []).concat(c.closedTrades || []).forEach(function (p) { if (p.symbol && syms.indexOf(p.symbol) < 0) syms.push(p.symbol); }); }
+    var N = 420; nodes = [];
+    var ga = Math.PI * (3 - Math.sqrt(5));
+    for (var i = 0; i < N; i++) { var y = 1 - (i / (N - 1)) * 2; var rr = Math.sqrt(1 - y * y); var th = ga * i; nodes.push({ x: Math.cos(th) * rr, y: y, z: Math.sin(th) * rr, s: null }); }
+    syms.forEach(function (s, j) { var idx = Math.floor((j + 0.5) / syms.length * N); nodes[idx].s = s; });
+  }
+  function drawGlobe(t) {
+    var cv = $("globe-cv"); var f = fit(cv), g = f.g, w = f.w, h = f.h; g.clearRect(0, 0, w, h);
+    if (!nodes.length) buildNodes();
+    rot += 0.0022;
+    var cx = w / 2, cy = h / 2 + 4, R = Math.min(w, h) * 0.40;
+    var c = C(); var state = {};
+    if (c) { (c.closedTrades || []).forEach(function (p) { state[p.symbol] = { side: isShort(p) ? -1 : 1, open: false, pnl: Number(p.pnlNet || 0) }; }); (c.openPositions || []).forEach(function (p) { state[p.symbol] = { side: isShort(p) ? -1 : 1, open: true, pnl: Number(p.unrealizedNet || 0) }; }); }
+    var pts = nodes.map(function (n) {
+      var x = n.x * Math.cos(rot) + n.z * Math.sin(rot), z = -n.x * Math.sin(rot) + n.z * Math.cos(rot);
+      var y = n.y * Math.cos(0.35) - z * Math.sin(0.35), z2 = n.y * Math.sin(0.35) + z * Math.cos(0.35);
+      return { x: cx + x * R, y: cy + y * R, z: z2, s: n.s };
+    });
+    // faint links between neighbour particles
+    g.lineWidth = 0.5;
+    for (var i = 0; i < pts.length; i += 3) { var a = pts[i], b = pts[(i + 7) % pts.length]; if (a.z > -0.2 && b.z > -0.2) { g.strokeStyle = "rgba(34,211,238," + (0.10 + 0.16 * a.z).toFixed(3) + ")"; g.beginPath(); g.moveTo(a.x, a.y); g.lineTo(b.x, b.y); g.stroke(); } }
+    g.strokeStyle = "rgba(34,211,238,.22)"; g.lineWidth = 1; g.beginPath(); g.arc(cx, cy, R, 0, 7); g.stroke();
+    pts.forEach(function (p) { var al = 0.35 + 0.6 * (p.z + 1) / 2; var warm = (p.y - cy) / R; g.fillStyle = warm > 0.35 ? "rgba(250,204,120," + al.toFixed(3) + ")" : "rgba(120,220,240," + al.toFixed(3) + ")"; var s = p.z > 0 ? 2.4 : 1.6; g.fillRect(p.x - s / 2, p.y - s / 2, s, s); });
+    // symbol nodes + arcs to core
+    var labeled = pts.filter(function (p) { return p.s; });
+    labeled.forEach(function (p, j) {
+      var st = state[p.s]; var col = st ? (st.side < 0 ? "#f87171" : "#34d399") : "#6b7f99";
+      if (st) {
+        var mx = (cx + p.x) / 2 + (p.x - cx) * 0.15, my = (cy + p.y) / 2 + (p.y - cy) * 0.15 - 30;
+        var prog = ((t / 2400) + j * 0.17) % 1;
+        g.strokeStyle = st.open ? "rgba(250,204,21,.75)" : "rgba(232,121,249,.35)"; g.lineWidth = st.open ? 1.6 : 1;
+        g.beginPath(); g.moveTo(cx, cy); g.quadraticCurveTo(mx, my, p.x, p.y); g.stroke();
+        if (st.open) { var q = prog, bx = (1 - q) * (1 - q) * cx + 2 * (1 - q) * q * mx + q * q * p.x, by = (1 - q) * (1 - q) * cy + 2 * (1 - q) * q * my + q * q * p.y; g.fillStyle = "#fff"; g.beginPath(); g.arc(bx, by, 2.4, 0, 7); g.fill(); }
       }
-      $("ch100-sub").textContent = (c.marketLabel || "OKX 永续合约") + " · 多空双向 · 纸面";
-      $("ch100-updated").textContent = c.updatedAt ? "更新 " + c.updatedAt : "—";
-      var wr = c.winRatePct == null ? "—" : c.winRatePct + "%";
-      $("ch100-kpi").innerHTML =
-        '<article class="kpi"><div class="k">扣费后净利</div><div class="v mono" data-ch100-net="1">' + u(Number(c.realizedNet || 0) + Number(c.floatPnl || 0), 2) + '</div><div class="s">已实现 ' + u(c.realizedNet, 2) + ' · 浮盈 <span data-ch100-float="1">' + u(c.floatPnl, 2) + '</span></div></article>' +
-        '<article class="kpi"><div class="k">胜率 / 平仓</div><div class="v">' + ((c.trades || 0) ? wr + " · " + c.trades + " 笔" : "尚未平仓") + '</div><div class="s">' + (c.wins || 0) + ' 胜 / ' + (c.losses || 0) + ' 负 · 持仓 ' + (c.openPositions || []).length + '</div></article>' +
-        '<article class="kpi"><div class="k">峰值 / 回撤</div><div class="v mono">' + num(c.peakEquity, 2) + '</div><div class="s">回撤 ' + num(c.maxDrawdownPct, 2) + '%</div></article>';
-      var opens = (c.openPositions || []).filter(isSwap);
-      $("ch100-pos").innerHTML = opens.length ? '<div class="ch100-pos tbl-scroll"><table><thead><tr><th>合约</th><th>方向</th><th>杠杆</th><th>开仓点位</th><th>现价</th><th>止损(移动)</th><th>名义</th><th>扣费浮盈</th><th>开仓时间</th><th>持仓时间</th></tr></thead><tbody>' + opens.map(function (p) {
-        return '<tr><td>' + esc(p.symbol || "") + '</td><td>' + sideTxt(p) + '</td><td class="mono">' + (p.leverage ? Number(p.leverage) + "x" : "—") + '</td><td class="mono">' + px(p.entry) + '</td><td class="mono" data-ch100-mark="' + esc(p.instId || "") + '">' + px(p.mark) + '</td><td class="mono">' + px(p.sl) + '</td><td class="mono">' + num(p.notional, 2) + '</td><td class="mono ' + cls(p.unrealizedNet) + '" data-ch100-upl="' + esc(p.instId || "") + '">' + u(p.unrealizedNet, 2) + '</td><td class="mono">' + esc(p.openedAt || "") + '</td><td class="mono" data-hold-from="' + (Number(p.openedAtMs) || "") + '">' + holdText(p.holdSec) + '</td></tr>';
-      }).join("") + '</tbody></table></div>' : '<div class="sub">无持仓（等待顺势信号，横盘不开）</div>';
-      var closed = (c.closedTrades || []).filter(isSwap);
-      $("ch100-closed").innerHTML = closed.length ? '<div class="ch100-closed-wrap tbl-scroll"><table><thead><tr><th>合约</th><th>方向</th><th>开仓点位</th><th>平仓点位</th><th>扣费净利</th><th>平仓原因</th><th>开仓时间</th><th>平仓时间</th><th>持仓时间</th></tr></thead><tbody>' + closed.slice(0, 20).map(function (p) {
-        return '<tr><td>' + esc(p.symbol || "") + '</td><td>' + sideTxt(p) + '</td><td class="mono">' + px(p.entry) + '</td><td class="mono">' + px(p.exit) + '</td><td class="mono ' + cls(p.pnlNet) + '">' + u(p.pnlNet, 2) + '</td><td>' + esc(p.why || "") + '</td><td class="mono">' + esc(p.openedAt || "") + '</td><td class="mono">' + esc(p.closedAt || "") + '</td><td class="mono">' + holdText(p.holdSec) + '</td></tr>';
-      }).join("") + '</tbody></table></div>' : '<div class="sub">已平仓 0 笔</div>';
-      paintLive();
-    }
+      g.fillStyle = col; g.beginPath(); g.arc(p.x, p.y, st && st.open ? 5 : 3.5, 0, 7); g.fill();
+      if (st && st.open) { g.strokeStyle = "rgba(250,204,21,.8)"; g.lineWidth = 1; g.beginPath(); g.arc(p.x, p.y, 9 + 2 * Math.sin(t / 300), 0, 7); g.stroke(); }
+      if (p.z > -0.3) { g.fillStyle = "#e6f1ff"; g.font = "11px monospace"; var lp = last[p.s + "-USDT-SWAP"]; g.fillText(p.s + (lp ? " " + px(lp) : "") + (st ? (st.open ? " 持仓" : " 已平 " + u(st.pnl, 2)) : ""), p.x + 8, p.y + 4); }
+    });
+    // core
+    g.fillStyle = "rgba(3,6,12,.85)"; g.beginPath(); g.arc(cx, cy, 46, 0, 7); g.fill();
+    g.strokeStyle = "rgba(34,211,238,.6)"; g.lineWidth = 1; g.beginPath(); g.arc(cx, cy, 46, 0, 7); g.stroke();
+    g.textAlign = "center"; g.fillStyle = "#6b7f99"; g.font = "10px monospace"; g.fillText("一号挑战权益", cx, cy - 8);
+    if (c) { var le = liveEq(c); g.fillStyle = "#34d399"; g.font = "bold 18px monospace"; g.fillText(num(le.eq, 2) + "U", cx, cy + 12); }
+    g.textAlign = "left";
+    $("globe-ttl").textContent = c ? ("持仓 " + (c.openPositions || []).length + " · 已平仓 " + (c.closedTrades || []).length + " · " + (c.engineNote || "")) : "";
+    requestAnimationFrame(drawGlobe);
+  }
 
-    function unreal(p, mark) {
-      var side = isShort(p) ? -1 : 1;
-      var exitPx = mark * (1 - side * 0.03 / 100);
-      var gross = side * (exitPx - Number(p.entry)) / Number(p.entry) * Number(p.notional);
-      return gross - Number(p.notional) * 0.05 / 100 - Number(p.fundingPaid || 0);
-    }
-
-    function paintLive() {
-      var c = snap && snap.challenge100;
-      var fresh = Date.now() - lastTickAt < 15000;
-      $("n1-dot").classList.toggle("off", !fresh);
-      $("n1-status").textContent = fresh ? "OKX 公共永续行情 · 约每 2 秒刷新" : (lastTickAt ? "OKX 公共行情暂时读不到，显示账本价格" : "连接 OKX 公共行情…");
-      if (!c || !fresh) return;
-      var opens = (c.openPositions || []).filter(isSwap);
-      if (!opens.length) { $("ch100-updated").textContent = "实时 " + bj(lastTickAt); return; }
-      var floatPnl = 0, used = 0;
-      opens.forEach(function (p) {
-        var live = Number(last[p.instId]);
-        var mark = live > 0 ? live : Number(p.mark);
-        if (!(mark > 0)) return;
-        var un = live > 0 ? unreal(p, mark) : Number(p.unrealizedNet || 0);
-        floatPnl += un + Number(p.feeIn || 0) + Number(p.fundingPaid || 0);
-        used += 1;
-        var m = document.querySelector('[data-ch100-mark="' + p.instId + '"]');
-        if (m && live > 0) m.textContent = px(mark);
-        var e = document.querySelector('[data-ch100-upl="' + p.instId + '"]');
-        if (e && live > 0) { e.textContent = u(un, 2); e.classList.toggle("up", un > 0); e.classList.toggle("dn", un < 0); }
-      });
-      if (!used) return;
-      var cash = Number(c.cash);
-      var eq = isFinite(cash) ? cash + floatPnl : Number(c.equity) - Number(c.floatPnl || 0) + floatPnl;
-      var eq0 = Number(c.equity0) || 100;
-      if (isFinite(eq)) { $("ch100-equity").innerHTML = num(eq, 2) + "<span>U</span>"; $("ch100-mult").textContent = (eq / eq0).toFixed(2) + "x  /  目标 100x"; }
-      document.querySelector("[data-ch100-net]").textContent = u(Number(c.realizedNet || 0) + floatPnl, 2);
-      document.querySelector("[data-ch100-float]").textContent = u(floatPnl, 2);
-      $("ch100-updated").textContent = "实时 " + bj(lastTickAt);
-    }
-
-    function pullSnap() {
-      return fetch(SNAP + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
-        if (!r.ok) throw new Error("HTTP " + r.status);
-        return r.json();
-      }).then(function (s) {
-        if (s && s.challenge100) { if (!snap || (Number(s.generatedAtMs) || 0) >= (Number(snap.generatedAtMs) || 0)) snap = s; snapErr = ""; }
-        render();
-      }).catch(function (e) { snapErr = e && e.message || "网络错误"; if (!snap) render(); });
-    }
-    function pullTick() {
-      return fetch(TICK, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(function (b) {
-        var rows = (b && b.data) || [], n = 0;
-        rows.forEach(function (t) { if (/-USDT-SWAP$/.test(t.instId || "") && Number(t.last) > 0) { last[t.instId] = Number(t.last); n += 1; } });
-        if (n) lastTickAt = Date.now();
-        paintLive();
-      }).catch(function () { paintLive(); });
-    }
-    setInterval(function () {
-      document.querySelectorAll("[data-hold-from]").forEach(function (el) { var t0 = Number(el.dataset.holdFrom); if (t0) el.textContent = holdText((Date.now() - t0) / 1000); });
-    }, 1000);
-    pullSnap(); pullTick();
-    setInterval(pullSnap, 8000);
-    setInterval(pullTick, 2000);
-  })();
-  </script>
+  // ---------- data ----------
+  function pullSnap() {
+    return fetch(SNAP + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(function (s) {
+      if (s && s.challenge100) { if (!snap || (Number(s.generatedAtMs) || 0) >= (Number(snap.generatedAtMs) || 0)) snap = s; snapErr = ""; $("st-snap").textContent = "账本 " + (s.challenge100.updatedAt || ""); $("st-snap").className = "chip on"; }
+      renderSummary(); buildNodes(); paintLive();
+    }).catch(function (e) { snapErr = e && e.message || "网络错误"; $("st-snap").textContent = "账本读取失败"; $("st-snap").className = "chip warn"; if (!snap) renderSummary(); });
+  }
+  function pullTick() {
+    var t0 = performance.now();
+    return fetch(OKX + "/api/v5/market/tickers?instType=SWAP", { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(function (b) {
+      var rows = (b && b.data) || [], n = 0, tape = [];
+      rows.forEach(function (t) { if (!/-USDT-SWAP$/.test(t.instId || "") || !(Number(t.last) > 0)) return; last[t.instId] = Number(t.last); var o = Number(t.open24h); chg[t.instId] = o > 0 ? Number(t.last) / o - 1 : null; n += 1; });
+      if (n) { lastTickAt = Date.now(); tickN += 1; tickMs = Math.round(performance.now() - t0); }
+      var order = ["BTC", "ETH", "SOL", "BNB", "XRP", "DOGE", "HYPE", "SUI", "ADA", "AVAX", "LINK", "TON", "LTC", "TRX", "DOT"];
+      var c = C(); if (c) (c.openPositions || []).forEach(function (p) { if (order.indexOf(p.symbol) < 0) order.push(p.symbol); });
+      order.forEach(function (s) { var id = s + "-USDT-SWAP"; if (last[id]) tape.push('<span><b>' + s + '</b>' + px(last[id]) + ' <span style="color:' + (chg[id] >= 0 ? "#bbf7d0" : "#fecaca") + '">' + pctS(chg[id]) + '</span></span>'); });
+      if (tape.length) $("tickrun").innerHTML = tape.join("") + tape.join("");
+      $("lat-ms").textContent = tickMs == null ? "—" : tickMs + " ms"; $("lat-n").textContent = tickN;
+      paintLive(); renderInputs(); drawCandles();
+    }).catch(function () { paintLive(); });
+  }
+  function pullCandles() {
+    return Promise.all(INPUTS.map(function (s) { var id = s + "-USDT-SWAP"; return fetch(OKX + "/api/v5/market/candles?instId=" + id + "&bar=15m&limit=96", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (b) { var d = (b && b.data) || []; candles[id] = d.map(function (r) { return [Number(r[0]), Number(r[1]), Number(r[2]), Number(r[3]), Number(r[4])]; }).reverse(); }).catch(function () {}); })).then(function () { renderInputs(); drawCandles(); });
+  }
+  function pullBook() {
+    return fetch(OKX + "/api/v5/market/books?instId=BTC-USDT-SWAP&sz=5", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (b) { book = b && b.data && b.data[0]; renderBook(); }).catch(function () { if (!book) $("book").innerHTML = '<div class="nodata">OKX 公共盘口暂时读不到</div>'; });
+  }
+  setInterval(function () {
+    $("clock").textContent = bj(Date.now());
+    document.querySelectorAll("[data-hold-from]").forEach(function (el) { var t0 = Number(el.dataset.holdFrom); if (t0) el.textContent = holdText((Date.now() - t0) / 1000); });
+  }, 1000);
+  $("clock").textContent = bj(Date.now());
+  window.addEventListener("resize", function () { paintLive(); drawCandles(); renderInputs(); });
+  pullSnap(); pullTick(); pullCandles(); pullBook();
+  setInterval(pullSnap, 8000);
+  setInterval(pullTick, 2000);
+  setInterval(pullBook, 2000);
+  setInterval(pullCandles, 60000);
+  requestAnimationFrame(drawGlobe);
+})();
+</script>
 </body>
 </html>
-
