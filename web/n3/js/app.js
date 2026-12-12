@@ -144,7 +144,16 @@
     $("armedPill").textContent = snap.runtime && snap.runtime.strategyArmed ? "策略运行中 · 纸面" : "策略未启用";
   }
   function renderTicks() {
-    $("tickers").innerHTML = SYM.map((s) => '<div class="tick ' + (s === activeSym ? "on" : "") + '" data-s="' + s + '"><div class="s">' + s + '</div><div class="p mono">' + px(prices[s]) + '</div><div class="c mono ' + cls(chg[s]) + '">' + sg((chg[s] || 0) * 100) + "%</div></div>").join("");
+    const box = $("tickers");
+    const top = box.scrollTop;
+    const q = (($("tickFind") && $("tickFind").value) || "").trim().toUpperCase();
+    const list = SYM.filter((s) => !q || s.indexOf(q) >= 0);
+    if ($("tickN")) $("tickN").textContent = q ? (list.length + " / " + SYM.length) : (SYM.length + " 个合约");
+    box.innerHTML = list.map((s) => {
+      const ch = chg[s] || 0;
+      return '<div class="tick ' + (s === activeSym ? "on" : "") + '" data-s="' + s + '"><div class="tick-top"><span class="s">' + s + '</span><span class="c mono ' + cls(ch) + '">' + sg(ch * 100) + '%</span></div><div class="p mono">' + px(prices[s]) + "</div></div>";
+    }).join("") || '<div class="tick-empty muted">没有匹配的合约</div>';
+    box.scrollTop = top;
   }
   function renderOpen() {
     const list = snap.open || [];
@@ -211,6 +220,7 @@
     if (s) { const changed = !snap || s.generatedAtMs !== snap.generatedAtMs; snap = s; snapAt = Date.now(); if (s.symbols) SYM = s.symbols; if (changed) { renderBT(); renderLogs(); overlay(); renderAll(); } }
     $("liveLabel").textContent = snap ? "行情实时 · 账本 " + (snap.generatedAt || "").slice(11) : "账本连接中";
   }
+  if ($("tickFind")) $("tickFind").addEventListener("input", () => renderTicks());
   buildTabs(); ensureChart();
   loadCandles(true).catch(() => {});
   slow(); fast();
