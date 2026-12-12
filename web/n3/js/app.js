@@ -143,7 +143,7 @@
         '<div class="row"><span class="k">现价</span><span class="mono">' + px(m) + "</span></div>" +
         '<div class="row"><span class="k">' + (p.partialDone ? "追踪止损" : "止损") + '</span><span class="mono dn">' + px(p.sl) + "</span></div>" +
         '<div class="row"><span class="k">分批止盈 70%</span><span class="mono up">' + (p.partialDone ? "已成交" : px(p.tp1 || p.tp)) + "</span></div>" +
-        '<div class="row"><span class="k">名义 / 保证金</span><span class="mono">' + fmt(p.notional) + " / " + fmt(p.margin) + " U · " + fmt(p.leverage, 0) + "x</span></div></div>";
+        '<div class="row"><span class="k">名义 / 保证金</span><span class="mono">' + fmt(p.notional) + " / " + fmt(p.margin) + " U · " + fmt(p.leverage, 0) + "x · 全仓</span></div></div>";
     }).join("") : '<div class="muted" style="padding:8px">暂无持仓 · 等待 4H 顺势下的 1H 突破信号</div>';
   }
   function renderTrends() {
