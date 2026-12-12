@@ -7,7 +7,7 @@
   let SYM = ["BTC","ETH","SOL","BNB","XRP","DOGE","LINK","AVAX","ADA","LTC","DOT","BCH"];
   let snap = null, snapAt = 0, prices = {}, chg = {};
   let activeSym = "BTC", activeTf = "1H";
-  let chart, series, markersApi = null, lines = [], lastCandleKey = "", lastEq = null;
+  let chart, series, markersApi = null, lines = [], lastCandleKey = "", lastEq = null, candleGen = 0;
   const $ = (id) => document.getElementById(id);
   const num = (x) => Number(x);
   const fmt = (n, d = 2) => (Number.isFinite(num(n)) ? num(n).toFixed(d) : "—");
@@ -70,16 +70,30 @@
     new ResizeObserver(() => chart.applyOptions({ width: el.clientWidth, height: el.clientHeight })).observe(el);
   }
   const toBar = (c) => ({ time: Math.floor(num(c[0]) / 1000), open: num(c[1]), high: num(c[2]), low: num(c[3]), close: num(c[4]) });
+  function resetChartView() {
+    // 手动拖过价格轴后 autoScale 会关掉，换币时必须重新打开，否则新币价格落在旧刻度外，图是空的
+    try { series.priceScale().applyOptions({ autoScale: true }); } catch (_) {}
+    try { chart.priceScale("right").applyOptions({ autoScale: true }); } catch (_) {}
+    try { chart.timeScale().fitContent(); } catch (_) {}
+  }
   async function loadCandles(full) {
     ensureChart();
-    const key = activeSym + activeTf;
-    const inst = activeSym + "-USDT-SWAP";
-    const j = await getJSON(OKX + "/api/v5/market/candles?instId=" + inst + "&bar=" + activeTf + "&limit=" + (full || key !== lastCandleKey ? 300 : 3));
+    const gen = ++candleGen;
+    const sym = activeSym, tf = activeTf;
+    const key = sym + tf;
+    const inst = sym + "-USDT-SWAP";
+    const j = await getJSON(OKX + "/api/v5/market/candles?instId=" + inst + "&bar=" + tf + "&limit=" + (full || key !== lastCandleKey ? 300 : 3));
+    if (gen !== candleGen || sym !== activeSym || tf !== activeTf) return;
     const rows = (j.data || []).map(toBar).reverse();
-    if (full || key !== lastCandleKey) { series.setData(rows); chart.timeScale().fitContent(); lastCandleKey = key; }
-    else rows.forEach((b) => { try { series.update(b); } catch (_) {} });
+    const switched = full || key !== lastCandleKey;
+    if (switched) {
+      lines.forEach((x) => { try { series.removePriceLine(x); } catch (_) {} }); lines = [];
+      series.setData(rows);
+      lastCandleKey = key;
+      resetChartView();
+    } else rows.forEach((b) => { try { series.update(b); } catch (_) {} });
     const l = rows[rows.length - 1];
-    if (l) $("legend").textContent = activeSym + "-USDT-SWAP · " + TFL[activeTf] + " · 开 " + px(l.open) + " 高 " + px(l.high) + " 低 " + px(l.low) + " 收 " + px(l.close) + " · OKX 公共行情实时";
+    if (l) $("legend").textContent = sym + "-USDT-SWAP · " + TFL[tf] + " · 开 " + px(l.open) + " 高 " + px(l.high) + " 低 " + px(l.low) + " 收 " + px(l.close) + " · OKX 公共行情实时";
   }
   function overlay() {
     if (!series || !snap) return;
