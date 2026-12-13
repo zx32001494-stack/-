@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 19:42",
- "generatedAtMs": 1797162168503,
- "lastAttempt": "2026-12-13 19:42",
- "lastAttemptMs": 1797162168503,
+ "generatedAt": "2026-12-13 19:52",
+ "generatedAtMs": 1797162774325,
+ "lastAttempt": "2026-12-13 19:52",
+ "lastAttemptMs": 1797162774325,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 606
+   "count": 605
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Adam Back：比特币应提前推进密码学升级，更换密码算法是正常技术演进",
+   "url": "https://www.chaincatcher.com/article/2312598",
+   "time": "2026-12-13 19:45",
+   "ts": 1797162307000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Hyperliquid 地址 0x1f250d...f925 开出 BTC 空单 500 枚，名义价值 2,386.88 万美元",
    "url": "https://www.chaincatcher.com/article/2312597",
    "time": "2026-12-13 19:38",
@@ -245,15 +254,6 @@
    "time": "2026-12-13 17:16",
    "ts": 1797153386000,
    "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "🚨𝗝𝗨𝗦𝗧 𝗜𝗡：史上首次，比特币恐惧与贪婪指数在“极度恐惧”区间（低于10）连续停留10天。",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSnRScTJTNzBvTjJrWHBLaHo0U3ZMZ0w0RUl1dUtXOEYta3ZldGp3bHRRbG4xSkhEQ0YyM2VVc19IWjZUSk0zck4tVWFMVUZ1dDU4RFRmanN5RWxNX1lJVkgyREtaX19rVmo1SnMta0FIYV9nbElqYkhsM0Q1U05Fd011UFpLbDJ4YmdISExsU2lvekplVTQyZDVzbHhLUVNjck5fam9rQkprNVFkemFFeg?oc=5",
-   "time": "2026-12-13 16:46",
-   "ts": 1797151581000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
