@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-14 00:25",
- "generatedAtMs": 1797179113393,
- "lastAttempt": "2026-12-14 00:25",
- "lastAttemptMs": 1797179113393,
+ "generatedAt": "2026-12-14 00:35",
+ "generatedAtMs": 1797179717862,
+ "lastAttempt": "2026-12-14 00:35",
+ "lastAttemptMs": 1797179717862,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 531
+   "count": 532
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Eric Balchunas：比特币抛售几乎全部来自非 ETF 持有者",
+   "url": "https://www.chaincatcher.com/article/2312624",
+   "time": "2026-12-14 00:25",
+   "ts": 1797179144000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "FDIC 通过稳定币最终规则：单一交易对手敞口不得超 40%",
@@ -255,15 +264,6 @@
    "ts": 1797171480000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析师警告称，量子威胁是真实存在的，并非针对比特币的心理战",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWUt0RFExeTI1bXYtcWtDeWV6MFZIVnRCbUpycWgxaE1FN3dYRU4xU1lncXZOZzdXdF9ueno4cEZVX1BPVkJ4OFBQRXRmVWNzNXFEV2dPT0lERGlaTEhxSXhzZUZ5Yll6X3otRTdzVjl2eHhPbkxCaE1xcnVtNzJ4UWZ5TXF3QU9UUGR3ZXZpZW5PRi1oZ0Y1MHpSZExLRXBuS2Jkd2ZIaThET0FUeThEWEc5NHlfU1dadnJIUUlNT19IYzU0R2pVdXJ0ZVhiZ2JzTGF6RlcyeGd6dEFKdHZF?oc=5",
-   "time": "2026-12-13 22:01",
-   "ts": 1797170495000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
    "kind": "news"
   },
   {
