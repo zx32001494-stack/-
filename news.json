@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 21:23",
- "generatedAtMs": 1797168222043,
- "lastAttempt": "2026-12-13 21:23",
- "lastAttemptMs": 1797168222043,
+ "generatedAt": "2026-12-13 21:33",
+ "generatedAtMs": 1797168827209,
+ "lastAttempt": "2026-12-13 21:33",
+ "lastAttemptMs": 1797168827209,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 591
+   "count": 589
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 6,
-  "neutral": 9,
+  "bear": 7,
+  "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -186,6 +186,15 @@
    "kind": "news"
   },
   {
+   "title": "Bitwise首席执行官预测，现实世界资产（RWA）代币化将在2027年底迎来转机",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMkc1U0Ewck5JQVgzdDl2UmowNVM5S1lhWjAzUXd1U2VrQnZseTFhZUY2VVpRakhJNzdjRGhmQmFCSkdkVFk0eTF5NGQtLWNkMnJzdEQ2NF95Ny1NTDJmQkF0Um5icHY4MHJOLUw2RW91Z2JLbHhQSWRGUmUtTFpLdkdiWWlHUXU3RDUzU3M4QnBHQWRyNEd5OWl5UFg4QmJpQkJSTzhvQWMyd0xfNmtfZzRGUC1rNXJVY1YxLXoya3duaGdDdFVEWHBwOGdIR015MGV5ckVwcXp0WHJsNUJiamJidFVXb0QzdmwyY01R?oc=5",
+   "time": "2026-12-13 20:51",
+   "ts": 1797166260000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Vitalik：若以太坊因 AI 安全危机崩溃，个人净资产将缩水约 90%，但本人不会抛售",
    "url": "https://www.chaincatcher.com/article/2312602",
    "time": "2026-12-13 20:37",
@@ -201,6 +210,15 @@
    "ts": 1797164579000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币的量子防御、Polymarket起诉犹他州等——本周回顾",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeXNKOWFVVnAtR2FRWDhBNElQd2ZsaEpVLU1vZlByS0ZtR3dMU2h2aG0tUEgwODVJeDFfdlNSUmU5UWFsQ1QzVDJpc0xTbTVyWVZHblVhTWJpNmpkTVlVVHJOczRPRS03ZjNQM3p0NkkxNEZWVXpTa21BdGs5ZDFtMlYzSkRuMFpLbzl6eDY4eHJkZ0d4Y2tGVlNkbmlVVXlRSkkxS3NvYXpxcFBrSjlWZVEwOVFXTDQ?oc=5",
+   "time": "2026-12-13 19:50",
+   "ts": 1797162643000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -231,29 +249,11 @@
    "kind": "news"
   },
   {
-   "title": "天桥资本创始人：比特币或轻易跌至3万美元区间，但仍不愿做空",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VTklMWGtGWG1GbmZNVWZpTFQzcHcxTjBXNk00TXBCRjYwZk9pY3lSaFpyWS1jeHJDa1kzOFpsSF9XMnE4RjdsTnFab2pQVVRIdm15aUNR?oc=5",
-   "time": "2026-12-13 18:32",
-   "ts": 1797157937000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "一周热门项目动态：Ondo 创始人去世引发控制权争夺、Optimism 裁员约50%、以太坊开发者移除非关键EIP 等（1206–1212）",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeGFHcmltdFRyZVpjUHpiWENkQXpzUGdxZ2QtQ0lmRXhEbV92Y1Vqc0FRQURGMVNVdWRHWlo0eWFrRXdVVUJXZ3R6bElBX0RyWTNUNnE4VkdxUFdCTFIzU2N6ekFsUXQ4bVJzRDZIOGdibHhmSWtUWUh5c0xKNjhtLU91RHN5M0FXbVkwMkJSSDlIWFYyeThEUGFCU25CRUk3aHB0OTNGdHdOX1dPb1lwSEhld3NyTUR0dVJlYi1xaUxSWnlqcWc?oc=5",
-   "time": "2026-12-13 18:26",
-   "ts": 1797157560000,
-   "source": "Google News · 吴说",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "刚还清旧债，又被要求补钱：特朗普媒体的比特币抵押贷款出了什么问题？",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS2piQ0liRElodUIwTmJZdXNvdlhxMkFCWnNVSmNvSTJjTEQyb044R0tBRDBVcW1Gbnp4cDJuSThSTThVMnUxMTZhTElNMUVVRE5sUzNlQ0Rkbm1fUC11NHlBa1VER1NBa25vXy1hNEF5blFOOFdxaDNIb1RYd3I3UXVCZVAzVzI1RzV4bw?oc=5",
-   "time": "2026-12-13 18:25",
-   "ts": 1797157500000,
-   "source": "Google News · 吴说",
+   "title": "比特币支持者敦促白宫举办关于人工智能与加密货币的简报会",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDhBRnpDQkJUNnEyMDlqeC1qRmdMWWEyaU9KQWNWNWc2NktTUFBhTTMyUE9YbFpjQ2JBVWdSc2Rna1JHUDVaUVB0TVRSQk1qSWVOTXVkM1pOQmlvekdoLW9HT3o0dVU2YnZTcUFWV2VEWEtIQnlfMy1Na2ZUSEdpdmFPWU1XYl9XTmpHcWd6ck1DNXctZnRUNmtBeDlvdVczZkh6bFJtUEtVRHBvVVNiN2lBY3BRTEVEdE1CZ3llSUFFbUQwd29RUnlpd3ljT3JWN21FVlBpRQ?oc=5",
+   "time": "2026-12-13 18:51",
+   "ts": 1797159065000,
+   "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
   },
