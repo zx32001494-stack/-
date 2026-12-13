@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 14:39",
- "generatedAtMs": 1797143960881,
- "lastAttempt": "2026-12-13 14:39",
- "lastAttemptMs": 1797143960881,
+ "generatedAt": "2026-12-13 15:12",
+ "generatedAtMs": 1797145942872,
+ "lastAttempt": "2026-12-13 15:12",
+ "lastAttemptMs": 1797145942872,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 637
+   "count": 631
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 2,
+  "overall": "中性",
+  "bull": 3,
   "bear": 4,
-  "neutral": 12,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "CoinKarma：BTC ETF 30日净流量指标出现回升迹象，资金流出压力或有所缓解",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ha1ZYOTAtRVdHcDFNTHhiS3plc1Myb296VUs5Ym1BRUFNX0xLekFwR1R1aFZ0SUppYVJfQ3VfemIwdXJ6dGtjcWtQQVZYUU9yU0RRTzZn?oc=5",
+   "time": "2026-12-13 14:39",
+   "ts": 1797143969000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊价格预测：买方持续发力，价格或将继续上涨",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2NlUkw5ZENhRzkwY2szY0JZUERSaVNRN085TUVwSDBLQnpwa2phNnEyQTdnRXpkQjhOV2FHc05odUkzRkhhSklnU0tKUGM1R2lYNnl1MVhScHpBTHM1MVhrSmZVeGh3MWhfbDJIbnVEZElrZHFoa2hHd1RpZFVTdHpWQ0dQMmxDY3BLQkxEM0dsd3NlcHZNNFE0SEp6T1VOcWk4Vw?oc=5",
+   "time": "2026-12-13 14:19",
+   "ts": 1797142782000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "俄罗斯达吉斯坦查处非法加密矿场，扣押 14 台矿机",
    "url": "https://www.chaincatcher.com/article/2312574",
    "time": "2026-12-13 14:14",
@@ -147,6 +165,15 @@
    "ts": 1797142224000,
    "source": "Google News · BlockBeats",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "买盘推动市场价格上涨，比特币涨势延续",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWxvSVJNR0lUdGt3VTE2cWhZNEZhbUVFOWZzMGhiRXI4U1BHdE85V19veVBhdXFMWkg2aGF6TEg2aVB1dlhQaFU2YmlCS2k3YUFqaFVsYnNVZG5Wemg0SFpXUVhuV2hNSEhtYklmZlFheElaWGFZaW56ZWFBdmg1OGJPRXNCNEJITVdHNHo3RjBoVm1FOWhJdVNhRF8xd1lPX1BSYTdpZw?oc=5",
+   "time": "2026-12-13 14:02",
+   "ts": 1797141758000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -228,33 +255,6 @@
    "ts": 1797130815000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData：KAITO 将于一周后解锁价值约 137 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2312556",
-   "time": "2026-12-13 11:00",
-   "ts": 1797130811000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$ 买的人比较多会涨五万多",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPemRTbGZzTGZkY1NmaXQyTDFnaG5ESXFYYm1yOGZiZzlPUDI2RFJVOTdub2pNVkUtLWFQZlV4QmJOVW5FV2JMQ3F3U0xfeHYyXzZrQ3NodGtUeFJuZkhNUVNmWjhRV3BpWjQ1anB4WU9JcjBLSHJRUVBMbHVJc2FXVXp4bTBuN2k2V1NIQm45STdjd1A1dmVlN19vSTdIcnNySEt2aVowNFU?oc=5",
-   "time": "2026-12-13 10:35",
-   "ts": 1797129327000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：AguilaTrades 增持 BTC 多单至 1567 枚成 Hyperliquid 最大 BTC 多头，持仓价值 7506 万美元",
-   "url": "https://www.chaincatcher.com/article/2312549",
-   "time": "2026-12-13 10:29",
-   "ts": 1797128994000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
