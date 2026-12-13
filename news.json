@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 23:44",
- "generatedAtMs": 1797176693474,
- "lastAttempt": "2026-12-13 23:44",
- "lastAttemptMs": 1797176693474,
+ "generatedAt": "2026-12-13 23:54",
+ "generatedAtMs": 1797177297982,
+ "lastAttempt": "2026-12-13 23:54",
+ "lastAttemptMs": 1797177297982,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 536
+   "count": 535
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "如果量子计算破解了加密技术，那比特币就是我们要担心的最小的问题了。",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMmpJQ1NmQUFGSzFzMUhJZlplcEN4dVEzdW1SUHozRzNUTkpfVUNzakYtbmlzYm5WLXBMY1hhVnoydktGM0ZPRk9UU1NwcnlQV283WmZOcHNpWEJZVzhsY0lMSnN6eGUtQUM5TFhBT1ZWei05TVo0YnRPaUw2WDZxTnByOGdkMW04YWlmRjJwbEtXbW9qWkRtSWM1YlZ4WFRxdF94UHpGUUhSem5MMkc5a2QxMGZEQQ?oc=5",
+   "time": "2026-12-13 23:41",
+   "ts": 1797176502000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币年底前再度跌至4.5万美元概率为67%",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WeWl6NlU0S2ZGSU1JcTQ1WUY1NmI5akhfVF81VnBDcjBrckIxTTdXSHFieUhYajFBcWk2NUE3THZnQ09WXzNqNTNaQWFnVWtvejdTS2FR?oc=5",
    "time": "2026-12-13 23:36",
@@ -165,15 +174,6 @@
    "ts": 1797175704000,
    "source": "Google News · Bitcoin News",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitwise首席执行官预测，现实世界资产（RWA）代币化将在2027年底迎来转机",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMkc1U0Ewck5JQVgzdDl2UmowNVM5S1lhWjAzUXd1U2VrQnZseTFhZUY2VVpRakhJNzdjRGhmQmFCSkdkVFk0eTF5NGQtLWNkMnJzdEQ2NF95Ny1NTDJmQkF0Um5icHY4MHJOLUw2RW91Z2JLbHhQSWRGUmUtTFpLdkdiWWlHUXU3RDUzU3M4QnBHQWRyNEd5OWl5UFg4QmJpQkJSTzhvQWMyd0xfNmtfZzRGUC1rNXJVY1YxLXoya3duaGdDdFVEWHBwOGdIR015MGV5ckVwcXp0WHJsNUJiamJidFVXb0QzdmwyY01R?oc=5",
-   "time": "2026-12-13 23:28",
-   "ts": 1797175704000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
    "kind": "news"
   },
   {
