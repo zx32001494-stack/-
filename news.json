@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 19:12",
- "generatedAtMs": 1797160351948,
- "lastAttempt": "2026-12-13 19:12",
- "lastAttemptMs": 1797160351948,
+ "generatedAt": "2026-12-13 19:22",
+ "generatedAtMs": 1797160957499,
+ "lastAttempt": "2026-12-13 19:22",
+ "lastAttemptMs": 1797160957499,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 6,
-  "neutral": 9,
+  "bear": 7,
+  "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,12 @@
    "kind": "okx"
   },
   {
-   "title": "比特币支持者敦促白宫举办关于人工智能与加密货币的简报会",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDhBRnpDQkJUNnEyMDlqeC1qRmdMWWEyaU9KQWNWNWc2NktTUFBhTTMyUE9YbFpjQ2JBVWdSc2Rna1JHUDVaUVB0TVRSQk1qSWVOTXVkM1pOQmlvekdoLW9HT3o0dVU2YnZTcUFWV2VEWEtIQnlfMy1Na2ZUSEdpdmFPWU1XYl9XTmpHcWd6ck1DNXctZnRUNmtBeDlvdVczZkh6bFJtUEtVRHBvVVNiN2lBY3BRTEVEdE1CZ3llSUFFbUQwd29RUnlpd3ljT3JWN21FVlBpRQ?oc=5",
-   "time": "2026-12-13 18:51",
-   "ts": 1797159065000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
+   "title": "芬尼基金会敦促白宫设立“开源联络官”并将比特币开发者纳入 AI 公司加密漏洞闭门简报",
+   "url": "https://www.chaincatcher.com/article/2312595",
+   "time": "2026-12-13 19:10",
+   "ts": 1797160240000,
+   "source": "链捕手",
+   "judge": "偏空",
    "kind": "news"
   },
   {
