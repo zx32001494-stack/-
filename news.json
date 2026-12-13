@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 18:52",
- "generatedAtMs": 1797159141323,
- "lastAttempt": "2026-12-13 18:52",
- "lastAttemptMs": 1797159141323,
+ "generatedAt": "2026-12-13 19:02",
+ "generatedAtMs": 1797159746410,
+ "lastAttempt": "2026-12-13 19:02",
+ "lastAttemptMs": 1797159746410,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -177,6 +177,15 @@
    "kind": "news"
   },
   {
+   "title": "分析师：CEX平台的月均BTC充值地址数回升至14.12万个，更多投资者开始使用中心化交易所",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kS3RaVm5PdnVoRXFaS0VrOURNbFhibmF5c0FnQm5aSlBqUGdhNjI5bkpCbUEydm5iSkNyN25rRFVCb0piSFF3c0M1SHJfV0ZaZG9JSGZUUEJyRW0tNkFjTHNwR0FvWGFvRXZLT0xOVlpwZ29xdm90a1RCT0pKamc?oc=5",
+   "time": "2026-12-13 18:02",
+   "ts": 1797156151000,
+   "source": "Google News · PANews",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "分析：AI及量子计算恐慌促使投资者将BTC转入交易平台，CEX比特币日均充值地址数较7月增长109%",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOcUJCY2dFODJwY25HcWZ6bF9UcURMQm95clIyUUlDaFFYQ204bUlTSjczdmxUY0ZyNUlyWEpuYnhIMExsTXZjNkJ2aUJFdk5yWDdUcFJR?oc=5",
    "time": "2026-12-13 18:01",
@@ -245,15 +254,6 @@
    "time": "2026-12-13 16:43",
    "ts": 1797151406000,
    "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode：本轮比特币持有者浮亏规模创历史新高，一度达4600亿美元",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tWG5NXzhRVndwNmNUY2lueDZnNDV0QUo1dlpqRU9QSlpEaWNrcDdjajBlcldvNzlMM0tlUEF2VmJVdWJ2aTlNVENfWWowM1gxYnVjZU1B?oc=5",
-   "time": "2026-12-13 16:41",
-   "ts": 1797151310000,
-   "source": "Google News · BlockBeats",
    "judge": "偏多",
    "kind": "news"
   },
