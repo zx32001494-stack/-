@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 20:53",
- "generatedAtMs": 1797166403970,
- "lastAttempt": "2026-12-13 20:53",
- "lastAttemptMs": 1797166403970,
+ "generatedAt": "2026-12-13 21:03",
+ "generatedAtMs": 1797167010829,
+ "lastAttempt": "2026-12-13 21:03",
+ "lastAttemptMs": 1797167010829,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "数据：某巨鲸疑似清仓价值 1769 万美元 WBTC 和 ETH",
+   "url": "https://www.chaincatcher.com/article/2312604",
+   "time": "2026-12-13 20:55",
+   "ts": 1797166554000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bitwise首席执行官预测，现实世界资产（RWA）代币化将在2027年底迎来转机",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMkc1U0Ewck5JQVgzdDl2UmowNVM5S1lhWjAzUXd1U2VrQnZseTFhZUY2VVpRakhJNzdjRGhmQmFCSkdkVFk0eTF5NGQtLWNkMnJzdEQ2NF95Ny1NTDJmQkF0Um5icHY4MHJOLUw2RW91Z2JLbHhQSWRGUmUtTFpLdkdiWWlHUXU3RDUzU3M4QnBHQWRyNEd5OWl5UFg4QmJpQkJSTzhvQWMyd0xfNmtfZzRGUC1rNXJVY1YxLXoya3duaGdDdFVEWHBwOGdIR015MGV5ckVwcXp0WHJsNUJiamJidFVXb0QzdmwyY01R?oc=5",
+   "time": "2026-12-13 20:51",
+   "ts": 1797166260000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Vitalik：若以太坊因 AI 安全危机崩溃，个人净资产将缩水约 90%，但本人不会抛售",
    "url": "https://www.chaincatcher.com/article/2312602",
    "time": "2026-12-13 20:37",
@@ -147,6 +165,15 @@
    "ts": 1797164579000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币的量子防御、Polymarket起诉犹他州等——本周回顾",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeXNKOWFVVnAtR2FRWDhBNElQd2ZsaEpVLU1vZlByS0ZtR3dMU2h2aG0tUEgwODVJeDFfdlNSUmU5UWFsQ1QzVDJpc0xTbTVyWVZHblVhTWJpNmpkTVlVVHJOczRPRS03ZjNQM3p0NkkxNEZWVXpTa21BdGs5ZDFtMlYzSkRuMFpLbzl6eDY4eHJkZ0d4Y2tGVlNkbmlVVXlRSkkxS3NvYXpxcFBrSjlWZVEwOVFXTDQ?oc=5",
+   "time": "2026-12-13 19:50",
+   "ts": 1797162643000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -174,6 +201,15 @@
    "ts": 1797160240000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币支持者敦促白宫举办关于人工智能与加密货币的简报会",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDhBRnpDQkJUNnEyMDlqeC1qRmdMWWEyaU9KQWNWNWc2NktTUFBhTTMyUE9YbFpjQ2JBVWdSc2Rna1JHUDVaUVB0TVRSQk1qSWVOTXVkM1pOQmlvekdoLW9HT3o0dVU2YnZTcUFWV2VEWEtIQnlfMy1Na2ZUSEdpdmFPWU1XYl9XTmpHcWd6ck1DNXctZnRUNmtBeDlvdVczZkh6bFJtUEtVRHBvVVNiN2lBY3BRTEVEdE1CZ3llSUFFbUQwd29RUnlpd3ljT3JWN21FVlBpRQ?oc=5",
+   "time": "2026-12-13 18:51",
+   "ts": 1797159065000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -219,42 +255,6 @@
    "ts": 1797156320000,
    "source": "Google News · Sohu",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "分析：AI及量子计算恐慌促使投资者将BTC转入交易平台，CEX比特币日均充值地址数较7月增长109%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOcUJCY2dFODJwY25HcWZ6bF9UcURMQm95clIyUUlDaFFYQ204bUlTSjczdmxUY0ZyNUlyWEpuYnhIMExsTXZjNkJ2aUJFdk5yWDdUcFJR?oc=5",
-   "time": "2026-12-13 18:01",
-   "ts": 1797156086000,
-   "source": "Google News · BlockBeats",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：AguilaTrades 再加仓 432 枚 BTC 多单，距清算价仅差 2.62%",
-   "url": "https://www.chaincatcher.com/article/2312590",
-   "time": "2026-12-13 17:58",
-   "ts": 1797155937000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Ledger 漏洞导致铭文失窃，比特币生态玩家速迁资产！ – Odaily",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yd1d5VG1PdnE5QzFib1hJbzJqVVEwNkxzc2xtRDRid3psTG16R2NpdDN3STdzRnU2TnJud2tsNndPdXh6ai1INGF3U21yZw?oc=5",
-   "time": "2026-12-13 17:33",
-   "ts": 1797154389000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "OKX 永续 BTC 在 48,230 美元挂出约 964.6 万美元卖单",
-   "url": "https://www.chaincatcher.com/article/2312588",
-   "time": "2026-12-13 17:27",
-   "ts": 1797154062000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
