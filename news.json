@@ -1,0 +1,298 @@
+{
+ "generatedAt": "2026-12-13 13:41",
+ "generatedAtMs": 1797140506136,
+ "lastAttempt": "2026-12-13 13:41",
+ "lastAttemptMs": 1797140506136,
+ "fetchOk": true,
+ "partial": false,
+ "sources": [
+  {
+   "name": "OKX 官方公告",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "链捕手 ChainCatcher",
+   "ok": true,
+   "count": 641
+  },
+  {
+   "name": "Google News 中文（OKX/比特币/以太坊）",
+   "ok": true,
+   "count": 100
+  },
+  {
+   "name": "Cointelegraph",
+   "ok": true,
+   "count": 30
+  },
+  {
+   "name": "The Block",
+   "ok": true,
+   "count": 20
+  }
+ ],
+ "summary": {
+  "overall": "偏空",
+  "bull": 1,
+  "bear": 4,
+  "neutral": 13,
+  "window": "近 48 小时",
+  "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
+ },
+ "items": [
+  {
+   "title": "关于 CYPH 相关产品进入 Post-only 阶段的公告",
+   "url": "https://www.okx.com/zh-hans/help/cyph-corporate-action-update-post-only-phase",
+   "time": "2026-12-11 09:59",
+   "ts": 1796954362113,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 PNUTUSDT 永续合约下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-perpetual-futures-for-pnutusdt",
+   "time": "2026-12-10 15:46",
+   "ts": 1796888788979,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于上线 TradFi 永续合约 MDB、SNPS、INTU 以及 EQT 的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-mdb-snps-intu-and-eqt",
+   "time": "2026-12-10 15:05",
+   "ts": 1796886309227,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "OKX 将因并股调整 CYPH 现货及永续合约",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-adjust-cyph-spot-and-perpetual-futures-due-to-a-reverse-stock-split",
+   "time": "2026-12-10 14:05",
+   "ts": 1796882708238,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "OKX × ZETA 交易赢奖励：瓜分 3,000,000 ZETA",
+   "url": "https://www.okx.com/zh-hans/help/okx-zeta-trade-to-earn-trade-to-share-3-000-000-zeta",
+   "time": "2026-12-09 23:52",
+   "ts": 1796831573578,
+   "source": "OKX 公告 · 活动",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "PAXG（PAXGy 提供支持）链上赚币产品上线",
+   "url": "https://www.okx.com/zh-hans/help/launch-of-paxg-on-onchain-earn-powered-by-paxgy",
+   "time": "2026-12-09 20:50",
+   "ts": 1796820639069,
+   "source": "OKX 公告 · 赚币借贷",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 STRNUSD X-合约（X-Perp）正式上线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-strnusd-x-perp",
+   "time": "2026-12-09 20:00",
+   "ts": 1796817623763,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 STRN 永续合约正式上线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-perpetual-future-for-strn-crypto",
+   "time": "2026-12-09 20:00",
+   "ts": 1796817610115,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 ACE 异常增发事件的处理公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-announces-ace-user-protection-and-repurchase-plan",
+   "time": "2026-12-09 18:20",
+   "ts": 1796811611084,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 ACE 现货下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-ace-spot-trading-pairs",
+   "time": "2026-12-09 17:50",
+   "ts": 1796809811163,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "高盛在收购NEOS后取消比特币ETF计划",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUGNkd3FMSWQ1WHhqS2NJV3hhSDgyRGN4QkkzbmItSXdyZllBWU02LXAycTBaLXpBdVpQT2xZYTFSbjY3TENBM0xSb1JkN3c1RFpySDQ3THV2UGxZdzd0eHZoQmVTMDJpRFFnSU42djJzR2Q1dXhFZFkzckdDTHoyMGQ0cFg5U1VhMDRwTDhuZUMwVno2T2laczdkMGNsMTQta2JUU2hVcmRCanRFRmt0dWgwSjVvaUlTQzN5NzBTclUxb1JSMGJPcVRGSWhFanA1LUx2NkFGT3UwZVFkY3I1eWpYUGhoeGZWLWIzeGVHVWNmQmJ0MGVsdWJ0NGk?oc=5",
+   "time": "2026-12-13 13:00",
+   "ts": 1797138000000,
+   "source": "Google News · IDNFinancials",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：当前加密恐慌贪婪指数为 6，处于极度恐慌状态",
+   "url": "https://www.chaincatcher.com/article/2312568",
+   "time": "2026-12-13 12:30",
+   "ts": 1797136245000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Binance 永续 ETH 在 1,468.00 美元挂出约 1,493.57 万美元买单",
+   "url": "https://www.chaincatcher.com/article/2312567",
+   "time": "2026-12-13 12:25",
+   "ts": 1797135946000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "AI撼动密码防线，比特币信任重估",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FRHpzVk9vSWtqMUVRcUZRVkNNRjh5b0Rra3ViRDAzMjNHaUpycjlvYnY4SlBad3lSeUg4UFMtbWhETEdFMU9JRmNoRkV6YlFQ?oc=5",
+   "time": "2026-12-13 12:19",
+   "ts": 1797135594000,
+   "source": "Google News · 凤凰网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "每股 BTC 敞口下滑 0.9%：MSTR 巨额负债压身，融资买币的红利已终结",
+   "url": "https://www.chaincatcher.com/article/2312563",
+   "time": "2026-12-13 11:56",
+   "ts": 1797134187000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：2026年Q4比特币多头清算额突破100亿美元，创历史第二高",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLXhZWmx5ZVhnWllyZE10MVRMNXBYVVBZb1BBYXRnRzBhVlAwN3lSVzRrZWFtZTA0VDVaSEIzOXRHSXQ4MDFBUENaWE55UjF1Mk9fUkRPd3dlQkI1RkE3ZWpyUDlrQW9qb0k4b2txaEdabXFDWDlFSUNTOFpZUUZ0S0FTZw?oc=5",
+   "time": "2026-12-13 11:30",
+   "ts": 1797132644000,
+   "source": "Google News · CryptoRank",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：多个代币出现冲高回落，PORTO 24 小时跌超 30%",
+   "url": "https://www.chaincatcher.com/article/2312560",
+   "time": "2026-12-13 11:30",
+   "ts": 1797132615000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "RootData：BR 将于一周后解锁价值约 1092 万美元的代币",
+   "url": "https://www.chaincatcher.com/article/2312557",
+   "time": "2026-12-13 11:00",
+   "ts": 1797130815000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "RootData：KAITO 将于一周后解锁价值约 137 万美元的代币",
+   "url": "https://www.chaincatcher.com/article/2312556",
+   "time": "2026-12-13 11:00",
+   "ts": 1797130811000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ 买的人比较多会涨五万多",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPemRTbGZzTGZkY1NmaXQyTDFnaG5ESXFYYm1yOGZiZzlPUDI2RFJVOTdub2pNVkUtLWFQZlV4QmJOVW5FV2JMQ3F3U0xfeHYyXzZrQ3NodGtUeFJuZkhNUVNmWjhRV3BpWjQ1anB4WU9JcjBLSHJRUVBMbHVJc2FXVXp4bTBuN2k2V1NIQm45STdjd1A1dmVlN19vSTdIcnNySEt2aVowNFU?oc=5",
+   "time": "2026-12-13 10:35",
+   "ts": 1797129327000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：AguilaTrades 增持 BTC 多单至 1567 枚成 Hyperliquid 最大 BTC 多头，持仓价值 7506 万美元",
+   "url": "https://www.chaincatcher.com/article/2312549",
+   "time": "2026-12-13 10:29",
+   "ts": 1797128994000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：两枚 V1 CryptoPunks 仅以约 20 万美元成交，较 2022 年买入价暴跌逾九成",
+   "url": "https://www.chaincatcher.com/article/2312548",
+   "time": "2026-12-13 10:28",
+   "ts": 1797128926000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BTC 近端卖盘更厚，Binance 永续卖盘 2,953.35 万美元，比买盘多 793.73 万美元",
+   "url": "https://www.chaincatcher.com/article/2312546",
+   "time": "2026-12-13 10:25",
+   "ts": 1797128717000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "WBTC完成BTC储备托管地址迁移，迁移期间保持1:1比特币支持",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00QVZRLW5xUVdCUGpBMnhKRnRlTFNZT3ZvRkZ6ZDdaZWMza2xYOHhkR1o0VlZJYkN4MkgxbE5SbU9YaW8yS1RfTHJ6ZUlYTDh2b01hMldn?oc=5",
+   "time": "2026-12-13 10:12",
+   "ts": 1797127966000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+   "time": "2026-12-13 05:12",
+   "ts": 1797109927000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+   "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+   "time": "2026-12-13 03:01",
+   "ts": 1797102062000,
+   "source": "The Block",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+   "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+   "time": "2026-12-13 00:12",
+   "ts": 1797091953000,
+   "source": "The Block",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-12 21:19",
+   "ts": 1797081540000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  }
+ ],
+ "tz": "Asia/Shanghai"
+}
