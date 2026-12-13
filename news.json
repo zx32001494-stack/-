@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 19:32",
- "generatedAtMs": 1797161562643,
- "lastAttempt": "2026-12-13 19:32",
- "lastAttemptMs": 1797161562643,
+ "generatedAt": "2026-12-13 19:42",
+ "generatedAtMs": 1797162168503,
+ "lastAttempt": "2026-12-13 19:42",
+ "lastAttemptMs": 1797162168503,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 609
+   "count": 606
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,21 +132,21 @@
    "kind": "okx"
   },
   {
+   "title": "Hyperliquid 地址 0x1f250d...f925 开出 BTC 空单 500 枚，名义价值 2,386.88 万美元",
+   "url": "https://www.chaincatcher.com/article/2312597",
+   "time": "2026-12-13 19:38",
+   "ts": 1797161919000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "芬尼基金会敦促白宫设立“开源联络官”并将比特币开发者纳入 AI 公司加密漏洞闭门简报",
    "url": "https://www.chaincatcher.com/article/2312595",
    "time": "2026-12-13 19:10",
    "ts": 1797160240000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币支持者敦促白宫举办关于人工智能与加密货币的简报会",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDhBRnpDQkJUNnEyMDlqeC1qRmdMWWEyaU9KQWNWNWc2NktTUFBhTTMyUE9YbFpjQ2JBVWdSc2Rna1JHUDVaUVB0TVRSQk1qSWVOTXVkM1pOQmlvekdoLW9HT3o0dVU2YnZTcUFWV2VEWEtIQnlfMy1Na2ZUSEdpdmFPWU1XYl9XTmpHcWd6ck1DNXctZnRUNmtBeDlvdVczZkh6bFJtUEtVRHBvVVNiN2lBY3BRTEVEdE1CZ3llSUFFbUQwd29RUnlpd3ljT3JWN21FVlBpRQ?oc=5",
-   "time": "2026-12-13 18:51",
-   "ts": 1797159065000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
    "kind": "news"
   },
   {
