@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 22:54",
- "generatedAtMs": 1797173667207,
- "lastAttempt": "2026-12-13 22:54",
- "lastAttemptMs": 1797173667207,
+ "generatedAt": "2026-12-13 23:04",
+ "generatedAtMs": 1797174273341,
+ "lastAttempt": "2026-12-13 23:04",
+ "lastAttemptMs": 1797174273341,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 556
+   "count": 551
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 3,
-  "bear": 4,
-  "neutral": 11,
+  "bear": 5,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -249,19 +249,19 @@
    "kind": "news"
   },
   {
+   "title": "比特币的量子防御、Polymarket起诉犹他州等——本周回顾",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeXNKOWFVVnAtR2FRWDhBNElQd2ZsaEpVLU1vZlByS0ZtR3dMU2h2aG0tUEgwODVJeDFfdlNSUmU5UWFsQ1QzVDJpc0xTbTVyWVZHblVhTWJpNmpkTVlVVHJOczRPRS03ZjNQM3p0NkkxNEZWVXpTa21BdGs5ZDFtMlYzSkRuMFpLbzl6eDY4eHJkZ0d4Y2tGVlNkbmlVVXlRSkkxS3NvYXpxcFBrSjlWZVEwOVFXTDQ?oc=5",
+   "time": "2026-12-13 19:50",
+   "ts": 1797162643000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Adam Back：比特币应提前推进密码学升级，更换密码算法是正常技术演进",
    "url": "https://www.chaincatcher.com/article/2312598",
    "time": "2026-12-13 19:45",
    "ts": 1797162307000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 地址 0x1f250d...f925 开出 BTC 空单 500 枚，名义价值 2,386.88 万美元",
-   "url": "https://www.chaincatcher.com/article/2312597",
-   "time": "2026-12-13 19:38",
-   "ts": 1797161919000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
