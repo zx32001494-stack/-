@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 21:03",
- "generatedAtMs": 1797167010829,
- "lastAttempt": "2026-12-13 21:03",
- "lastAttemptMs": 1797167010829,
+ "generatedAt": "2026-12-13 21:13",
+ "generatedAtMs": 1797167616657,
+ "lastAttempt": "2026-12-13 21:13",
+ "lastAttemptMs": 1797167616657,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 591
+   "count": 590
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 8,
-  "neutral": 9,
+  "bear": 7,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Glassnode：比特币价格正测试长期持有者成本基础，约 4.7 万美元成关键支撑",
+   "url": "https://www.chaincatcher.com/article/2312605",
+   "time": "2026-12-13 21:08",
+   "ts": 1797167298000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：某巨鲸疑似清仓价值 1769 万美元 WBTC 和 ETH",
@@ -246,15 +255,6 @@
    "ts": 1797156691000,
    "source": "Google News · Moomoo",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币跌破4.7万美元 超10万人爆仓",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcVBFWTZtYW1JbGZaSU1SYkVQN05HbTlyTm5XdWEwU0w2VGRqUU1QQUpoanZtQjBEZG5saFZVR2luc193TEl3eXBJLUtSTlJKd1dPa1o0eUhDcGVaODY4V0NKRUxJRUFBLWZoRFdvbElhNWFMWi1CNnlwdjk2eXVJV3BETlBqT2dC?oc=5",
-   "time": "2026-12-13 18:05",
-   "ts": 1797156320000,
-   "source": "Google News · Sohu",
-   "judge": "偏空",
    "kind": "news"
   },
   {
