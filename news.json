@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 19:52",
- "generatedAtMs": 1797162774325,
- "lastAttempt": "2026-12-13 19:52",
- "lastAttemptMs": 1797162774325,
+ "generatedAt": "2026-12-13 20:02",
+ "generatedAtMs": 1797163379080,
+ "lastAttempt": "2026-12-13 20:02",
+ "lastAttemptMs": 1797163379080,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 605
+   "count": 603
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -168,6 +168,15 @@
    "kind": "news"
   },
   {
+   "title": "一周热门项目动态：Ondo 创始人去世引发控制权争夺、Optimism 裁员约50%、以太坊开发者移除非关键EIP 等（1206–1212）",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeGFHcmltdFRyZVpjUHpiWENkQXpzUGdxZ2QtQ0lmRXhEbV92Y1Vqc0FRQURGMVNVdWRHWlo0eWFrRXdVVUJXZ3R6bElBX0RyWTNUNnE4VkdxUFdCTFIzU2N6ekFsUXQ4bVJzRDZIOGdibHhmSWtUWUh5c0xKNjhtLU91RHN5M0FXbVkwMkJSSDlIWFYyeThEUGFCU25CRUk3aHB0OTNGdHdOX1dPb1lwSEhld3NyTUR0dVJlYi1xaUxSWnlqcWc?oc=5",
+   "time": "2026-12-13 18:26",
+   "ts": 1797157560000,
+   "source": "Google News · 吴说",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "刚还清旧债，又被要求补钱：特朗普媒体的比特币抵押贷款出了什么问题？",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS2piQ0liRElodUIwTmJZdXNvdlhxMkFCWnNVSmNvSTJjTEQyb044R0tBRDBVcW1Gbnp4cDJuSThSTThVMnUxMTZhTElNMUVVRE5sUzNlQ0Rkbm1fUC11NHlBa1VER1NBa25vXy1hNEF5blFOOFdxaDNIb1RYd3I3UXVCZVAzVzI1RzV4bw?oc=5",
    "time": "2026-12-13 18:25",
@@ -245,15 +254,6 @@
    "time": "2026-12-13 17:19",
    "ts": 1797153586000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase比特币负溢价收窄至0.03%，已连续81天处于负溢价状态",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JV1l1clJlb1cxNG02X3djY3ZkalJITVZ3LXBQNHZkZUpJNFNXdTZTdjV0eVlneU1jMGxTYzNsQUNkSUgwcHRySzdUajVSRW5iSld0U0JB?oc=5",
-   "time": "2026-12-13 17:16",
-   "ts": 1797153386000,
-   "source": "Google News · BlockBeats",
    "judge": "中性",
    "kind": "news"
   },
