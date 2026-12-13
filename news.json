@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 17:43",
- "generatedAtMs": 1797155022571,
- "lastAttempt": "2026-12-13 17:43",
- "lastAttemptMs": 1797155022571,
+ "generatedAt": "2026-12-13 17:55",
+ "generatedAtMs": 1797155743467,
+ "lastAttempt": "2026-12-13 17:55",
+ "lastAttemptMs": 1797155743467,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 613
+   "count": 612
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 7,
+  "bull": 4,
+  "bear": 6,
   "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "🚨重磅消息：比特币现货ETF上周录得$5.713亿的净流入。 这是七周以来首次出现单周净流入。",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONTZydlV6QmZHMjhwMjktOGF5WXpSMEN5V0swdXA5WFU0N3BxT3NWSnZ0dzlzV3NMQmVuQXZTaFZRUnJNRlFpZlRoWFBRSm1VWEwzR3NZZmVxRk16UnhHRkVCX0tBeXNEdFBTV0JDY2Q2UkM5QXNVejFVeHVDSkh1RVRyLXJRWE84UWEyZmMyQk93b2dSZ2RGdVQzb25kLW1XV3hkWmFpWU92SVFW?oc=5",
+   "time": "2026-12-13 17:46",
+   "ts": 1797155192000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "Ledger 漏洞导致铭文失窃，比特币生态玩家速迁资产！ – Odaily",
@@ -246,15 +255,6 @@
    "ts": 1797148543000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析：多项核心链上指标或存失真风险，交易平台正为应对量子攻击大举转移 BTC",
-   "url": "https://www.chaincatcher.com/article/2312581",
-   "time": "2026-12-13 15:53",
-   "ts": 1797148380000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
