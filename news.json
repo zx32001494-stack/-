@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 20:33",
- "generatedAtMs": 1797165193256,
- "lastAttempt": "2026-12-13 20:33",
- "lastAttemptMs": 1797165193256,
+ "generatedAt": "2026-12-13 20:43",
+ "generatedAtMs": 1797165798003,
+ "lastAttempt": "2026-12-13 20:43",
+ "lastAttemptMs": 1797165798003,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 597
+   "count": 594
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 7,
-  "neutral": 9,
+  "bear": 8,
+  "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,21 +132,21 @@
    "kind": "okx"
   },
   {
+   "title": "Vitalik：若以太坊因 AI 安全危机崩溃，个人净资产将缩水约 90%，但本人不会抛售",
+   "url": "https://www.chaincatcher.com/article/2312602",
+   "time": "2026-12-13 20:37",
+   "ts": 1797165450000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Vitalik：加密金融并非完全不可逆，安全模式或优于传统银行系统",
    "url": "https://www.chaincatcher.com/article/2312601",
    "time": "2026-12-13 20:22",
    "ts": 1797164579000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币的量子防御、Polymarket起诉犹他州等——本周回顾",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeXNKOWFVVnAtR2FRWDhBNElQd2ZsaEpVLU1vZlByS0ZtR3dMU2h2aG0tUEgwODVJeDFfdlNSUmU5UWFsQ1QzVDJpc0xTbTVyWVZHblVhTWJpNmpkTVlVVHJOczRPRS03ZjNQM3p0NkkxNEZWVXpTa21BdGs5ZDFtMlYzSkRuMFpLbzl6eDY4eHJkZ0d4Y2tGVlNkbmlVVXlRSkkxS3NvYXpxcFBrSjlWZVEwOVFXTDQ?oc=5",
-   "time": "2026-12-13 19:50",
-   "ts": 1797162643000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -174,15 +174,6 @@
    "ts": 1797160240000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币支持者敦促白宫举办关于人工智能与加密货币的简报会",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDhBRnpDQkJUNnEyMDlqeC1qRmdMWWEyaU9KQWNWNWc2NktTUFBhTTMyUE9YbFpjQ2JBVWdSc2Rna1JHUDVaUVB0TVRSQk1qSWVOTXVkM1pOQmlvekdoLW9HT3o0dVU2YnZTcUFWV2VEWEtIQnlfMy1Na2ZUSEdpdmFPWU1XYl9XTmpHcWd6ck1DNXctZnRUNmtBeDlvdVczZkh6bFJtUEtVRHBvVVNiN2lBY3BRTEVEdE1CZ3llSUFFbUQwd29RUnlpd3ljT3JWN21FVlBpRQ?oc=5",
-   "time": "2026-12-13 18:51",
-   "ts": 1797159065000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -255,6 +246,15 @@
    "ts": 1797155937000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Ledger 漏洞导致铭文失窃，比特币生态玩家速迁资产！ – Odaily",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yd1d5VG1PdnE5QzFib1hJbzJqVVEwNkxzc2xtRDRid3psTG16R2NpdDN3STdzRnU2TnJud2tsNndPdXh6ai1INGF3U21yZw?oc=5",
+   "time": "2026-12-13 17:33",
+   "ts": 1797154389000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏空",
    "kind": "news"
   },
   {
