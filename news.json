@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 18:30",
- "generatedAtMs": 1797157803872,
- "lastAttempt": "2026-12-13 18:30",
- "lastAttemptMs": 1797157803872,
+ "generatedAt": "2026-12-13 18:40",
+ "generatedAtMs": 1797158407817,
+ "lastAttempt": "2026-12-13 18:40",
+ "lastAttemptMs": 1797158407817,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 7,
-  "neutral": 8,
+  "bear": 6,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "刚还清旧债，又被要求补钱：特朗普媒体的比特币抵押贷款出了什么问题？",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS2piQ0liRElodUIwTmJZdXNvdlhxMkFCWnNVSmNvSTJjTEQyb044R0tBRDBVcW1Gbnp4cDJuSThSTThVMnUxMTZhTElNMUVVRE5sUzNlQ0Rkbm1fUC11NHlBa1VER1NBa25vXy1hNEF5blFOOFdxaDNIb1RYd3I3UXVCZVAzVzI1RzV4bw?oc=5",
+   "time": "2026-12-13 18:25",
+   "ts": 1797157500000,
+   "source": "Google News · 吴说",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "比特币即将突破！！！",
@@ -246,15 +255,6 @@
    "ts": 1797149990000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Ledger警告：旧版Bitcoin应用存资产被盗风险",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04M1RyeXhyNXhNblhaa0RfOTBSTW9NOHRweEtNSXZPU2k2c24zN2NPd3pwNjJBLXpmY2VOYUFKMXl6cFk4S1JfMG5lY0s3RUowY2JzWnkxNGFCN3NQekE?oc=5",
-   "time": "2026-12-13 16:18",
-   "ts": 1797149884000,
-   "source": "Google News · DoNews",
-   "judge": "偏空",
    "kind": "news"
   },
   {
