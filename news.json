@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 23:54",
- "generatedAtMs": 1797177297982,
- "lastAttempt": "2026-12-13 23:54",
- "lastAttemptMs": 1797177297982,
+ "generatedAt": "2026-12-14 00:05",
+ "generatedAtMs": 1797177903094,
+ "lastAttempt": "2026-12-14 00:05",
+ "lastAttemptMs": 1797177903094,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 535
+   "count": 534
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 2,
-  "bear": 3,
-  "neutral": 13,
+  "overall": "偏空",
+  "bull": 0,
+  "bear": 4,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "FDIC 通过稳定币最终规则：单一交易对手敞口不得超 40%",
+   "url": "https://www.chaincatcher.com/article/2312623",
+   "time": "2026-12-14 00:04",
+   "ts": 1797177887000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Abstract 上仍有逾 4000 枚 ETH 和约 177 万美元的稳定币未被取出",
+   "url": "https://www.chaincatcher.com/article/2312622",
+   "time": "2026-12-13 23:53",
+   "ts": 1797177233000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：价值 120 亿美元比特币期权将于圣诞节到期交割，Deribit 上最大痛点为 6.4 万美元",
+   "url": "https://www.chaincatcher.com/article/2312621",
+   "time": "2026-12-13 23:52",
+   "ts": 1797177179000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Ansem：量子安全担忧或是比特币抛售的重要催化因素",
+   "url": "https://www.chaincatcher.com/article/2312620",
+   "time": "2026-12-13 23:52",
+   "ts": 1797177169000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "如果量子计算破解了加密技术，那比特币就是我们要担心的最小的问题了。",
@@ -227,42 +263,6 @@
    "time": "2026-12-13 21:54",
    "ts": 1797170066000,
    "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strive CEO 暗示将公告再次增持 BTC",
-   "url": "https://www.chaincatcher.com/article/2312607",
-   "time": "2026-12-13 21:19",
-   "ts": 1797167998000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Michael Saylor 再次发布比特币 Tracker 信息，或暗示增持 BTC",
-   "url": "https://www.chaincatcher.com/article/2312606",
-   "time": "2026-12-13 21:14",
-   "ts": 1797167676000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode：比特币正测试长期持有者成本线4.7万美元，短期持有者仍处于浮亏状态",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11dzBOTTUyajFGdDVtSUFVTG9sYTRuVzR4NzlXcjl2WGdwT1cxTXZHSmRXNDJJTWdCdlgwaHZWY1VLaXdIdkZ2eXE5ZUtlLTBJdkZycG1B?oc=5",
-   "time": "2026-12-13 21:11",
-   "ts": 1797167490000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode：比特币价格正测试长期持有者成本基础，约 4.7 万美元成关键支撑",
-   "url": "https://www.chaincatcher.com/article/2312605",
-   "time": "2026-12-13 21:08",
-   "ts": 1797167298000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
