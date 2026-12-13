@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 22:14",
- "generatedAtMs": 1797171246872,
- "lastAttempt": "2026-12-13 22:14",
- "lastAttemptMs": 1797171246872,
+ "generatedAt": "2026-12-13 22:24",
+ "generatedAtMs": 1797171852605,
+ "lastAttempt": "2026-12-13 22:24",
+ "lastAttemptMs": 1797171852605,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 566
+   "count": 564
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "分析：美国 10.8 万亿美元退休金市场有望向加密资产开放，2027 年比特币或迎“超级周期”",
+   "url": "https://www.chaincatcher.com/article/2312611",
+   "time": "2026-12-13 22:18",
+   "ts": 1797171480000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "若比特币突破5万美元，主流CEX累计空单清算强度将达7.36亿",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81UWwwaE96UHdTZkJkLUtsZzM2OVJ5XzNhampkbEVqQWRZRDd5MFlBY0FoNEJmYXEzNXFWS2N2QUNBM0xhYzJRQm1DMmQ4TzluOFlUS0FB?oc=5",
    "time": "2026-12-13 21:54",
@@ -195,6 +204,15 @@
    "kind": "news"
   },
   {
+   "title": "Bitwise首席执行官预测，现实世界资产（RWA）代币化将在2027年底迎来转机",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMkc1U0Ewck5JQVgzdDl2UmowNVM5S1lhWjAzUXd1U2VrQnZseTFhZUY2VVpRakhJNzdjRGhmQmFCSkdkVFk0eTF5NGQtLWNkMnJzdEQ2NF95Ny1NTDJmQkF0Um5icHY4MHJOLUw2RW91Z2JLbHhQSWRGUmUtTFpLdkdiWWlHUXU3RDUzU3M4QnBHQWRyNEd5OWl5UFg4QmJpQkJSTzhvQWMyd0xfNmtfZzRGUC1rNXJVY1YxLXoya3duaGdDdFVEWHBwOGdIR015MGV5ckVwcXp0WHJsNUJiamJidFVXb0QzdmwyY01R?oc=5",
+   "time": "2026-12-13 20:51",
+   "ts": 1797166260000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Vitalik：若以太坊因 AI 安全危机崩溃，个人净资产将缩水约 90%，但本人不会抛售",
    "url": "https://www.chaincatcher.com/article/2312602",
    "time": "2026-12-13 20:37",
@@ -213,6 +231,15 @@
    "kind": "news"
   },
   {
+   "title": "比特币的量子防御、Polymarket起诉犹他州等——本周回顾",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeXNKOWFVVnAtR2FRWDhBNElQd2ZsaEpVLU1vZlByS0ZtR3dMU2h2aG0tUEgwODVJeDFfdlNSUmU5UWFsQ1QzVDJpc0xTbTVyWVZHblVhTWJpNmpkTVlVVHJOczRPRS03ZjNQM3p0NkkxNEZWVXpTa21BdGs5ZDFtMlYzSkRuMFpLbzl6eDY4eHJkZ0d4Y2tGVlNkbmlVVXlRSkkxS3NvYXpxcFBrSjlWZVEwOVFXTDQ?oc=5",
+   "time": "2026-12-13 19:50",
+   "ts": 1797162643000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Adam Back：比特币应提前推进密码学升级，更换密码算法是正常技术演进",
    "url": "https://www.chaincatcher.com/article/2312598",
    "time": "2026-12-13 19:45",
@@ -227,33 +254,6 @@
    "time": "2026-12-13 19:38",
    "ts": 1797161919000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "芬尼基金会敦促白宫设立“开源联络官”并将比特币开发者纳入 AI 公司加密漏洞闭门简报",
-   "url": "https://www.chaincatcher.com/article/2312595",
-   "time": "2026-12-13 19:10",
-   "ts": 1797160240000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "天桥资本创始人：比特币或轻易跌至3万美元区间，但仍不愿做空",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VTklMWGtGWG1GbmZNVWZpTFQzcHcxTjBXNk00TXBCRjYwZk9pY3lSaFpyWS1jeHJDa1kzOFpsSF9XMnE4RjdsTnFab2pQVVRIdm15aUNR?oc=5",
-   "time": "2026-12-13 18:32",
-   "ts": 1797157937000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "刚还清旧债，又被要求补钱：特朗普媒体的比特币抵押贷款出了什么问题？",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS2piQ0liRElodUIwTmJZdXNvdlhxMkFCWnNVSmNvSTJjTEQyb044R0tBRDBVcW1Gbnp4cDJuSThSTThVMnUxMTZhTElNMUVVRE5sUzNlQ0Rkbm1fUC11NHlBa1VER1NBa25vXy1hNEF5blFOOFdxaDNIb1RYd3I3UXVCZVAzVzI1RzV4bw?oc=5",
-   "time": "2026-12-13 18:25",
-   "ts": 1797157500000,
-   "source": "Google News · 吴说",
    "judge": "中性",
    "kind": "news"
   },
