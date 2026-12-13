@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 19:22",
- "generatedAtMs": 1797160957499,
- "lastAttempt": "2026-12-13 19:22",
- "lastAttemptMs": 1797160957499,
+ "generatedAt": "2026-12-13 19:32",
+ "generatedAtMs": 1797161562643,
+ "lastAttempt": "2026-12-13 19:32",
+ "lastAttemptMs": 1797161562643,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 608
+   "count": 609
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
+  "bull": 2,
   "bear": 7,
-  "neutral": 8,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -138,6 +138,15 @@
    "ts": 1797160240000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币支持者敦促白宫举办关于人工智能与加密货币的简报会",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDhBRnpDQkJUNnEyMDlqeC1qRmdMWWEyaU9KQWNWNWc2NktTUFBhTTMyUE9YbFpjQ2JBVWdSc2Rna1JHUDVaUVB0TVRSQk1qSWVOTXVkM1pOQmlvekdoLW9HT3o0dVU2YnZTcUFWV2VEWEtIQnlfMy1Na2ZUSEdpdmFPWU1XYl9XTmpHcWd6ck1DNXctZnRUNmtBeDlvdVczZkh6bFJtUEtVRHBvVVNiN2lBY3BRTEVEdE1CZ3llSUFFbUQwd29RUnlpd3ljT3JWN21FVlBpRQ?oc=5",
+   "time": "2026-12-13 18:51",
+   "ts": 1797159065000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -246,15 +255,6 @@
    "ts": 1797151581000,
    "source": "Google News · Moomoo",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode：本轮比特币持有者浮亏规模达 4600 亿美元，创历史新高",
-   "url": "https://www.chaincatcher.com/article/2312585",
-   "time": "2026-12-13 16:43",
-   "ts": 1797151406000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
