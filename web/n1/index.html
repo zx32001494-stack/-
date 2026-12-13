@@ -103,6 +103,26 @@ canvas{display:block;width:100%}
 .foot{padding:4px 10px;color:var(--mut);font-size:10px;text-align:center}
 @media (max-width:1200px){.dash{grid-template-columns:1fr 1fr}.dash .eq,.dash .btc,.dash .risk,.dash .lat,.dash .left,.dash .globe,.dash .sig{grid-column:auto;grid-row:auto}.dash .globe{grid-column:1 / span 2}.bottom{grid-template-columns:1fr 1fr}.sum{grid-template-columns:1fr}}
 @media (max-width:760px){.dash,.bottom,.two{grid-template-columns:1fr}.dash .globe{grid-column:auto}.feed .row{grid-template-columns:1fr}}
+/* 消息面 */
+.news .nsum{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:6px 8px;border-bottom:1px solid var(--line);font-size:11px}
+.news .nsum .ov{font-size:14px;font-weight:700;letter-spacing:.1em}
+.news .cols{display:grid;grid-template-columns:1fr 1.4fr;gap:0}
+.news .col{min-width:0}
+.news .col+.col{border-left:1px solid var(--line)}
+.news .ch{padding:4px 8px;font-size:10px;letter-spacing:.14em;color:var(--mut);border-bottom:1px dashed var(--line)}
+.news .list{max-height:330px;overflow-y:auto}
+.news .nr{display:grid;grid-template-columns:92px 40px 1fr;gap:8px;padding:4px 8px;border-bottom:1px dashed rgba(20,36,58,.9);align-items:start}
+.news .nr .tm{color:var(--mut);font-size:11px;white-space:nowrap}
+.news .nr .jg{font-size:10px;border:1px solid var(--line2);text-align:center;padding:0 2px;border-radius:2px;white-space:nowrap}
+.news .nr .jg.b{color:var(--green);border-color:rgba(52,211,153,.5)}
+.news .nr .jg.s{color:var(--red);border-color:rgba(248,113,113,.5)}
+.news .nr .jg.n{color:var(--mut)}
+.news .nr a{color:var(--txt);text-decoration:none}
+.news .nr a:hover{color:var(--cyan);text-decoration:underline}
+.news .nr .sr{color:var(--mut);font-size:10px;margin-left:6px}
+.news .nfail{color:var(--red);padding:6px 8px}
+.news .nwarn{color:var(--yel)}
+@media (max-width:900px){.news .cols{grid-template-columns:1fr}.news .col+.col{border-left:0;border-top:1px solid var(--line)}}
 </style>
 </head>
 <body>
@@ -146,6 +166,16 @@ canvas{display:block;width:100%}
 
   <!-- 2. 实时动态 -->
   <section class="pnl" id="live-feed"><h3>实时动态 <small id="feed-n">挑战账本 scanLog · 北京时间</small></h3><div class="bd feed" id="feed"><div class="nodata">读取挑战账本中…</div></div></section>
+
+
+  <!-- 消息面 -->
+  <section class="pnl news" id="news-panel"><h3>消息面 <small id="news-meta">OKX 公告 · 加密市场新闻 · 北京时间</small></h3>
+    <div class="nsum" id="news-sum"><span class="mut">读取消息面…</span></div>
+    <div class="cols">
+      <div class="col"><div class="ch">OKX 官方公告</div><div class="list" id="news-okx"><div class="nodata" style="padding:6px 8px">读取中…</div></div></div>
+      <div class="col"><div class="ch">加密市场新闻（主流币 / 永续相关）</div><div class="list" id="news-mkt"><div class="nodata" style="padding:6px 8px">读取中…</div></div></div>
+    </div>
+  </section>
 
   <!-- 3. 新画面（实时动态之后） -->
   <section id="screen">
@@ -482,6 +512,47 @@ canvas{display:block;width:100%}
   }, 1000);
   $("clock").textContent = bj(Date.now());
   window.addEventListener("resize", function () { paintLive(); drawCandles(); renderInputs(); });
+
+  // ---------- 消息面 ----------
+  var NEWS = "https://raw.githubusercontent.com/zx32001494-stack/-/n1news/news.json";
+  function jcls(j) { return j === "偏多" ? "b" : (j === "偏空" ? "s" : "n"); }
+  function newsRows(list) {
+    if (!list.length) return '<div class="nodata" style="padding:6px 8px">暂无消息</div>';
+    return list.map(function (n) {
+      var url = /^https?:\/\//.test(n.url || "") ? n.url : "#";
+      return '<div class="nr"><span class="tm">' + esc(String(n.time || "").slice(5)) + '</span><span class="jg ' + jcls(n.judge) + '">' + esc(n.judge || "中性") + '</span><span><a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(n.title) + '</a><span class="sr">' + esc(n.source) + '</span></span></div>';
+    }).join("");
+  }
+  function pullNews() {
+    return fetch(NEWS + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(function (d) {
+      var items = (d && d.items) || [];
+      var sm = d.summary || {};
+      var srcs = (d.sources || []).map(function (x) { return esc(x.name) + (x.ok ? "" : '<span class="nwarn">(失败)</span>'); }).join(" · ");
+      var stale = d.generatedAtMs && (Date.now() - Number(d.generatedAtMs) > 3 * 3600 * 1000);
+      var head = "";
+      if (!items.length) {
+        head = '<span class="nfail">消息面获取失败' + (d.error ? "：" + esc(d.error) : "") + '</span>';
+      } else {
+        if (d.fetchOk === false) head += '<span class="nfail">本次消息获取失败，下面是上次成功获取的内容</span>';
+        else if (d.partial) head += '<span class="nwarn">部分来源获取失败</span>';
+        if (stale) head += '<span class="nwarn">消息已超过 3 小时未更新</span>';
+        head += '<span>综合 <span class="ov ' + (sm.overall === "偏多" ? "up" : (sm.overall === "偏空" ? "dn" : "mut")) + '">' + esc(sm.overall || "—") + '</span></span>';
+        head += '<span class="mut">' + esc(sm.window || "") + '：偏多 ' + esc(sm.bull) + ' · 偏空 ' + esc(sm.bear) + ' · 中性 ' + esc(sm.neutral) + '</span>';
+      }
+      head += '<span class="mut">更新 ' + esc(d.generatedAt || "—") + ' 北京时间</span>';
+      head += '<span class="mut">来源：' + srcs + '</span>';
+      head += '<span class="mut">判断按标题关键词规则，仅供参考</span>';
+      $("news-sum").innerHTML = head;
+      $("news-okx").innerHTML = newsRows(items.filter(function (n) { return n.kind === "okx"; }));
+      $("news-mkt").innerHTML = newsRows(items.filter(function (n) { return n.kind !== "okx"; }));
+    }).catch(function (e) {
+      $("news-sum").innerHTML = '<span class="nfail">消息面获取失败：' + esc(e && e.message || "网络错误") + '</span>';
+      $("news-okx").innerHTML = '<div class="nfail">获取失败</div>';
+      $("news-mkt").innerHTML = '<div class="nfail">获取失败</div>';
+    });
+  }
+  pullNews();
+  setInterval(pullNews, 300000);
   pullSnap(); pullTick(); pullCandles(); pullBook();
   setInterval(pullSnap, 8000);
   setInterval(pullTick, 2000);
