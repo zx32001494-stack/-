@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 16:43",
- "generatedAtMs": 1797151392248,
- "lastAttempt": "2026-12-13 16:43",
- "lastAttemptMs": 1797151392248,
+ "generatedAt": "2026-12-13 16:53",
+ "generatedAtMs": 1797151997148,
+ "lastAttempt": "2026-12-13 16:53",
+ "lastAttemptMs": 1797151997148,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 621
+   "count": 620
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 3,
   "bear": 7,
-  "neutral": 9,
+  "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "🚨𝗝𝗨𝗦𝗧 𝗜𝗡：史上首次，比特币恐惧与贪婪指数在“极度恐惧”区间（低于10）连续停留10天。",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSnRScTJTNzBvTjJrWHBLaHo0U3ZMZ0w0RUl1dUtXOEYta3ZldGp3bHRRbG4xSkhEQ0YyM2VVc19IWjZUSk0zck4tVWFMVUZ1dDU4RFRmanN5RWxNX1lJVkgyREtaX19rVmo1SnMta0FIYV9nbElqYkhsM0Q1U05Fd011UFpLbDJ4YmdISExsU2lvekplVTQyZDVzbHhLUVNjck5fam9rQkprNVFkemFFeg?oc=5",
+   "time": "2026-12-13 16:46",
+   "ts": 1797151581000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Glassnode：本轮比特币持有者浮亏规模达 4600 亿美元，创历史新高",
+   "url": "https://www.chaincatcher.com/article/2312585",
+   "time": "2026-12-13 16:43",
+   "ts": 1797151406000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Glassnode：本轮比特币持有者浮亏规模创历史新高，一度达4600亿美元",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tWG5NXzhRVndwNmNUY2lueDZnNDV0QUo1dlpqRU9QSlpEaWNrcDdjajBlcldvNzlMM0tlUEF2VmJVdWJ2aTlNVENfWWowM1gxYnVjZU1B?oc=5",
+   "time": "2026-12-13 16:41",
+   "ts": 1797151310000,
+   "source": "Google News · BlockBeats",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "金融科技公司 A7 利用 USDT 规避制裁，相关钱包累计接收 108 亿美元",
@@ -237,33 +264,6 @@
    "ts": 1797145620000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "CoinKarma：BTC ETF 30日净流量指标出现回升迹象，资金流出压力或有所缓解",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ha1ZYOTAtRVdHcDFNTHhiS3plc1Myb296VUs5Ym1BRUFNX0xLekFwR1R1aFZ0SUppYVJfQ3VfemIwdXJ6dGtjcWtQQVZYUU9yU0RRTzZn?oc=5",
-   "time": "2026-12-13 14:39",
-   "ts": 1797143969000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊价格预测：买方持续发力，价格或将继续上涨",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2NlUkw5ZENhRzkwY2szY0JZUERSaVNRN085TUVwSDBLQnpwa2phNnEyQTdnRXpkQjhOV2FHc05odUkzRkhhSklnU0tKUGM1R2lYNnl1MVhScHpBTHM1MVhrSmZVeGh3MWhfbDJIbnVEZElrZHFoa2hHd1RpZFVTdHpWQ0dQMmxDY3BLQkxEM0dsd3NlcHZNNFE0SEp6T1VOcWk4Vw?oc=5",
-   "time": "2026-12-13 14:19",
-   "ts": 1797142782000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "俄罗斯达吉斯坦查处非法加密矿场，扣押 14 台矿机",
-   "url": "https://www.chaincatcher.com/article/2312574",
-   "time": "2026-12-13 14:14",
-   "ts": 1797142498000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
