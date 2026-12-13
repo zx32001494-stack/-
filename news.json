@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 17:13",
- "generatedAtMs": 1797153208027,
- "lastAttempt": "2026-12-13 17:13",
- "lastAttemptMs": 1797153208027,
+ "generatedAt": "2026-12-13 17:23",
+ "generatedAtMs": 1797153812464,
+ "lastAttempt": "2026-12-13 17:23",
+ "lastAttemptMs": 1797153812464,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 7,
-  "neutral": 8,
+  "bear": 6,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "分析师：ETH 恐慌性抛售加剧，币安日均净流入量升至两年高点",
+   "url": "https://www.chaincatcher.com/article/2312587",
+   "time": "2026-12-13 17:19",
+   "ts": 1797153586000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "🚨𝗝𝗨𝗦𝗧 𝗜𝗡：史上首次，比特币恐惧与贪婪指数在“极度恐惧”区间（低于10）连续停留10天。",
@@ -246,15 +255,6 @@
    "ts": 1797147850000,
    "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hylo 提供 10% 白帽赏金，攻击者从 986 万美元 Solana 攻击中净获利 519 万美元",
-   "url": "https://www.chaincatcher.com/article/2312578",
-   "time": "2026-12-13 15:38",
-   "ts": 1797147520000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
