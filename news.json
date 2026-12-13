@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 16:12",
- "generatedAtMs": 1797149575254,
- "lastAttempt": "2026-12-13 16:12",
- "lastAttemptMs": 1797149575254,
+ "generatedAt": "2026-12-13 16:23",
+ "generatedAtMs": 1797150181116,
+ "lastAttempt": "2026-12-13 16:23",
+ "lastAttemptMs": 1797150181116,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 623
+   "count": 622
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 3,
   "bear": 6,
-  "neutral": 10,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "韩国金融委首次批准加密货币 OTC 中介业务",
+   "url": "https://www.chaincatcher.com/article/2312583",
+   "time": "2026-12-13 16:19",
+   "ts": 1797149990000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币跌入4万美元区间后，韩国投资者加码杠杆买入",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aZFhYS3d1YlZjVmpaZEdienBFYzhGTnl6WGk2S3dKcDI3WGhZX2w1M0M0WnJ6bEYwakhhVnY2WV9SR0RzSGpNZlVJUGN1YkVsWFE5cW5n?oc=5",
+   "time": "2026-12-13 15:56",
+   "ts": 1797148618000,
+   "source": "Google News · BlockBeats",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "分析：比特币暴跌引发韩国抄底热潮，泡菜溢价一度升至 4.81%",
    "url": "https://www.chaincatcher.com/article/2312582",
    "time": "2026-12-13 15:55",
@@ -213,6 +231,15 @@
    "kind": "news"
   },
   {
+   "title": "以太坊价格预测：买方持续发力，价格或将继续上涨",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2NlUkw5ZENhRzkwY2szY0JZUERSaVNRN085TUVwSDBLQnpwa2phNnEyQTdnRXpkQjhOV2FHc05odUkzRkhhSklnU0tKUGM1R2lYNnl1MVhScHpBTHM1MVhrSmZVeGh3MWhfbDJIbnVEZElrZHFoa2hHd1RpZFVTdHpWQ0dQMmxDY3BLQkxEM0dsd3NlcHZNNFE0SEp6T1VOcWk4Vw?oc=5",
+   "time": "2026-12-13 14:19",
+   "ts": 1797142782000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "俄罗斯达吉斯坦查处非法加密矿场，扣押 14 台矿机",
    "url": "https://www.chaincatcher.com/article/2312574",
    "time": "2026-12-13 14:14",
@@ -237,33 +264,6 @@
    "ts": 1797141758000,
    "source": "Google News · Traders Union",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币突破$48,000，价值300亿美元的钱包迁移重塑加密货币持仓格局 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12N3F0T0ZBWXY3eU9ob0RhQWhSMnRwYVp4S3laZk5TNGdCX01sRm5QdTBwSWt1VGd2UVAxcjh3SW1SVndOejJ4S0VpTWJTM3lDSnZ5X25lU0RQak9PazhnZVRITmJMX001eVFUaHM4WG1UaGc?oc=5",
-   "time": "2026-12-13 13:59",
-   "ts": 1797141540000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸沉寂超 3 年后向 Coinbase 存入 6000 枚 ETH，约合 882 万美元",
-   "url": "https://www.chaincatcher.com/article/2312570",
-   "time": "2026-12-13 13:41",
-   "ts": 1797140505000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "高盛在收购NEOS后取消比特币ETF计划",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUGNkd3FMSWQ1WHhqS2NJV3hhSDgyRGN4QkkzbmItSXdyZllBWU02LXAycTBaLXpBdVpQT2xZYTFSbjY3TENBM0xSb1JkN3c1RFpySDQ3THV2UGxZdzd0eHZoQmVTMDJpRFFnSU42djJzR2Q1dXhFZFkzckdDTHoyMGQ0cFg5U1VhMDRwTDhuZUMwVno2T2laczdkMGNsMTQta2JUU2hVcmRCanRFRmt0dWgwSjVvaUlTQzN5NzBTclUxb1JSMGJPcVRGSWhFanA1LUx2NkFGT3UwZVFkY3I1eWpYUGhoeGZWLWIzeGVHVWNmQmJ0MGVsdWJ0NGk?oc=5",
-   "time": "2026-12-13 13:00",
-   "ts": 1797138000000,
-   "source": "Google News · IDNFinancials",
-   "judge": "中性",
    "kind": "news"
   },
   {
