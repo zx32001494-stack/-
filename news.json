@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 15:32",
- "generatedAtMs": 1797147153926,
- "lastAttempt": "2026-12-13 15:32",
- "lastAttemptMs": 1797147153926,
+ "generatedAt": "2026-12-13 15:42",
+ "generatedAtMs": 1797147758471,
+ "lastAttempt": "2026-12-13 15:42",
+ "lastAttemptMs": 1797147758471,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 625
+   "count": 624
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 5,
-  "neutral": 10,
+  "bear": 6,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Hylo 提供 10% 白帽赏金，攻击者从 986 万美元 Solana 攻击中净获利 519 万美元",
+   "url": "https://www.chaincatcher.com/article/2312578",
+   "time": "2026-12-13 15:38",
+   "ts": 1797147520000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Ledger警告部分比特币用户资金可能面临风险- 数字货币/ 区块链",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PTGhaMUpRb3V6YTNLYTh3UWV4VU9yQmlQeGFydlJlX2hCUVVNYnNlQ0k3QkR2TEV4RnFGZVdRLWdnUHpZS1Z2cGZaSG5BSDN1TXBXblJMU0dHS05xcU9iMA?oc=5",
+   "time": "2026-12-13 15:25",
+   "ts": 1797146700000,
+   "source": "Google News · cnBeta.COM",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
@@ -244,24 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2312563",
    "time": "2026-12-13 11:56",
    "ts": 1797134187000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：多个代币出现冲高回落，PORTO 24 小时跌超 30%",
-   "url": "https://www.chaincatcher.com/article/2312560",
-   "time": "2026-12-13 11:30",
-   "ts": 1797132615000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "RootData：BR 将于一周后解锁价值约 1092 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2312557",
-   "time": "2026-12-13 11:00",
-   "ts": 1797130815000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
