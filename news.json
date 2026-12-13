@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 21:13",
- "generatedAtMs": 1797167616657,
- "lastAttempt": "2026-12-13 21:13",
- "lastAttemptMs": 1797167616657,
+ "generatedAt": "2026-12-13 21:23",
+ "generatedAtMs": 1797168222043,
+ "lastAttempt": "2026-12-13 21:23",
+ "lastAttemptMs": 1797168222043,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 590
+   "count": 591
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 7,
-  "neutral": 10,
+  "bull": 3,
+  "bear": 6,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "Strive CEO 暗示将公告再次增持 BTC",
+   "url": "https://www.chaincatcher.com/article/2312607",
+   "time": "2026-12-13 21:19",
+   "ts": 1797167998000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Michael Saylor 再次发布比特币 Tracker 信息，或暗示增持 BTC",
+   "url": "https://www.chaincatcher.com/article/2312606",
+   "time": "2026-12-13 21:14",
+   "ts": 1797167676000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Glassnode：比特币正测试长期持有者成本线4.7万美元，短期持有者仍处于浮亏状态",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11dzBOTTUyajFGdDVtSUFVTG9sYTRuVzR4NzlXcjl2WGdwT1cxTXZHSmRXNDJJTWdCdlgwaHZWY1VLaXdIdkZ2eXE5ZUtlLTBJdkZycG1B?oc=5",
+   "time": "2026-12-13 21:11",
+   "ts": 1797167490000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Glassnode：比特币价格正测试长期持有者成本基础，约 4.7 万美元成关键支撑",
    "url": "https://www.chaincatcher.com/article/2312605",
    "time": "2026-12-13 21:08",
@@ -141,21 +168,21 @@
    "kind": "news"
   },
   {
+   "title": "历史上，比特币只有三次跌穿彩虹图。 前两次之后，我们都见证了比特币史上最疯狂的暴涨行情。",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVHBiM09HclQ4YWJtUEU3TEM2Ti1XSTd3YjFicHdWVkZmelVYNC14WmRiT0lHNm9vN1BwYklidzNKVlp6ejBZTGRQU2ViQ2FjZVp6QTB2eW5xVDdEMDMzc21TRl9lc2VIWXEwU0JSR3pRMVRpV2l5bG90WTdDZG1aY3Z1RDhrWXBJeGtpeE42OU9mVnJOb0F6SV8zRC15QUlYb0Z5VTJoNm9Ha1d5LXZ1Y0dKREJ0TUk?oc=5",
+   "time": "2026-12-13 21:02",
+   "ts": 1797166922000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "数据：某巨鲸疑似清仓价值 1769 万美元 WBTC 和 ETH",
    "url": "https://www.chaincatcher.com/article/2312604",
    "time": "2026-12-13 20:55",
    "ts": 1797166554000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitwise首席执行官预测，现实世界资产（RWA）代币化将在2027年底迎来转机",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMkc1U0Ewck5JQVgzdDl2UmowNVM5S1lhWjAzUXd1U2VrQnZseTFhZUY2VVpRakhJNzdjRGhmQmFCSkdkVFk0eTF5NGQtLWNkMnJzdEQ2NF95Ny1NTDJmQkF0Um5icHY4MHJOLUw2RW91Z2JLbHhQSWRGUmUtTFpLdkdiWWlHUXU3RDUzU3M4QnBHQWRyNEd5OWl5UFg4QmJpQkJSTzhvQWMyd0xfNmtfZzRGUC1rNXJVY1YxLXoya3duaGdDdFVEWHBwOGdIR015MGV5ckVwcXp0WHJsNUJiamJidFVXb0QzdmwyY01R?oc=5",
-   "time": "2026-12-13 20:51",
-   "ts": 1797166260000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -174,15 +201,6 @@
    "ts": 1797164579000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币的量子防御、Polymarket起诉犹他州等——本周回顾",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeXNKOWFVVnAtR2FRWDhBNElQd2ZsaEpVLU1vZlByS0ZtR3dMU2h2aG0tUEgwODVJeDFfdlNSUmU5UWFsQ1QzVDJpc0xTbTVyWVZHblVhTWJpNmpkTVlVVHJOczRPRS03ZjNQM3p0NkkxNEZWVXpTa21BdGs5ZDFtMlYzSkRuMFpLbzl6eDY4eHJkZ0d4Y2tGVlNkbmlVVXlRSkkxS3NvYXpxcFBrSjlWZVEwOVFXTDQ?oc=5",
-   "time": "2026-12-13 19:50",
-   "ts": 1797162643000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -213,15 +231,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币支持者敦促白宫举办关于人工智能与加密货币的简报会",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDhBRnpDQkJUNnEyMDlqeC1qRmdMWWEyaU9KQWNWNWc2NktTUFBhTTMyUE9YbFpjQ2JBVWdSc2Rna1JHUDVaUVB0TVRSQk1qSWVOTXVkM1pOQmlvekdoLW9HT3o0dVU2YnZTcUFWV2VEWEtIQnlfMy1Na2ZUSEdpdmFPWU1XYl9XTmpHcWd6ck1DNXctZnRUNmtBeDlvdVczZkh6bFJtUEtVRHBvVVNiN2lBY3BRTEVEdE1CZ3llSUFFbUQwd29RUnlpd3ljT3JWN21FVlBpRQ?oc=5",
-   "time": "2026-12-13 18:51",
-   "ts": 1797159065000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "天桥资本创始人：比特币或轻易跌至3万美元区间，但仍不愿做空",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VTklMWGtGWG1GbmZNVWZpTFQzcHcxTjBXNk00TXBCRjYwZk9pY3lSaFpyWS1jeHJDa1kzOFpsSF9XMnE4RjdsTnFab2pQVVRIdm15aUNR?oc=5",
    "time": "2026-12-13 18:32",
@@ -246,15 +255,6 @@
    "ts": 1797157500000,
    "source": "Google News · 吴说",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币即将突破！！！",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNenkwMk56RUh3V292c1NEVlpwb29GS1V4SGtia01LZFVGeU5KVXRZNUV0VmZIQkQ5dlpycXFBVl81YTVOZ2JtRzdpaWdSdDFlMnRsUVdHNnNValNTN25RUGdqRGFsWC1YS0tmSWF0ak5MemM4M09RLXBHWGVmNFRILWZXWThOWW1LeFk1Sw?oc=5",
-   "time": "2026-12-13 18:11",
-   "ts": 1797156691000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
    "kind": "news"
   },
   {
