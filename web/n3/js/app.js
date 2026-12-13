@@ -138,6 +138,8 @@
     $("fees").textContent = fmt(g.fees);
     $("floating").textContent = sg(fl, 3); $("floating").className = "tile-v mono " + cls(fl);
     $("openN").textContent = (snap.open || []).length;
+    const cap = (snap.rules && snap.rules.max_pos) || 5;
+    if ($("openCap")) $("openCap").textContent = cap;
     $("wr").textContent = g.closed ? fmt(g.winRatePct, 1) + "%" : "—";
     $("wl").textContent = (g.wins || 0) + " 胜 / " + (g.losses || 0) + " 负 · 共 " + (g.closed || 0) + " 笔";
     $("dd").textContent = fmt((g.maxDd || 0) * 100, 2) + "%"; $("peak").textContent = fmt(g.peak);
@@ -157,7 +159,7 @@
   }
   function renderOpen() {
     const list = snap.open || [];
-    $("openCount").textContent = list.length + " / 3";
+    $("openCount").textContent = list.length + " / " + ((snap.rules && snap.rules.max_pos) || 5);
     $("openList").innerHTML = list.length ? list.map((p) => {
       const u = uplOf(p), m = prices[p.symbol] || p.mark;
       return '<div class="pos"><div class="row hd"><b>' + p.symbol + " · " + (p.side === "long" ? '<span class="up">做多</span>' : '<span class="dn">做空</span>') + '</b><span class="mono ' + cls(u) + '">' + sg(u, 3) + " U</span></div>" +
