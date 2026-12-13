@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 18:40",
- "generatedAtMs": 1797158407817,
- "lastAttempt": "2026-12-13 18:40",
- "lastAttemptMs": 1797158407817,
+ "generatedAt": "2026-12-13 18:52",
+ "generatedAtMs": 1797159141323,
+ "lastAttempt": "2026-12-13 18:52",
+ "lastAttemptMs": 1797159141323,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 611
+   "count": 609
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "比特币支持者敦促白宫举办关于人工智能与加密货币的简报会",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDhBRnpDQkJUNnEyMDlqeC1qRmdMWWEyaU9KQWNWNWc2NktTUFBhTTMyUE9YbFpjQ2JBVWdSc2Rna1JHUDVaUVB0TVRSQk1qSWVOTXVkM1pOQmlvekdoLW9HT3o0dVU2YnZTcUFWV2VEWEtIQnlfMy1Na2ZUSEdpdmFPWU1XYl9XTmpHcWd6ck1DNXctZnRUNmtBeDlvdVczZkh6bFJtUEtVRHBvVVNiN2lBY3BRTEVEdE1CZ3llSUFFbUQwd29RUnlpd3ljT3JWN21FVlBpRQ?oc=5",
+   "time": "2026-12-13 18:51",
+   "ts": 1797159065000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "天桥资本创始人：比特币或轻易跌至3万美元区间，但仍不愿做空",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VTklMWGtGWG1GbmZNVWZpTFQzcHcxTjBXNk00TXBCRjYwZk9pY3lSaFpyWS1jeHJDa1kzOFpsSF9XMnE4RjdsTnFab2pQVVRIdm15aUNR?oc=5",
+   "time": "2026-12-13 18:32",
+   "ts": 1797157937000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "刚还清旧债，又被要求补钱：特朗普媒体的比特币抵押贷款出了什么问题？",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS2piQ0liRElodUIwTmJZdXNvdlhxMkFCWnNVSmNvSTJjTEQyb044R0tBRDBVcW1Gbnp4cDJuSThSTThVMnUxMTZhTElNMUVVRE5sUzNlQ0Rkbm1fUC11NHlBa1VER1NBa25vXy1hNEF5blFOOFdxaDNIb1RYd3I3UXVCZVAzVzI1RzV4bw?oc=5",
    "time": "2026-12-13 18:25",
@@ -237,24 +255,6 @@
    "ts": 1797151310000,
    "source": "Google News · BlockBeats",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "金融科技公司 A7 利用 USDT 规避制裁，相关钱包累计接收 108 亿美元",
-   "url": "https://www.chaincatcher.com/article/2312584",
-   "time": "2026-12-13 16:37",
-   "ts": 1797151043000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "韩国金融委首次批准加密货币场外交易中介业务",
-   "url": "https://www.chaincatcher.com/article/2312583",
-   "time": "2026-12-13 16:19",
-   "ts": 1797149990000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
