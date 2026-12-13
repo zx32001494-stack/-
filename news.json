@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 23:14",
- "generatedAtMs": 1797174877349,
- "lastAttempt": "2026-12-13 23:14",
- "lastAttemptMs": 1797174877349,
+ "generatedAt": "2026-12-13 23:24",
+ "generatedAtMs": 1797175482867,
+ "lastAttempt": "2026-12-13 23:24",
+ "lastAttemptMs": 1797175482867,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 545
+   "count": 546
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 3,
-  "bear": 5,
-  "neutral": 10,
+  "bear": 4,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Bitwise 首席执行官：2027 年末 RWA 代币化将迎来转折点，传统金融机构将不得不实现链上整合",
+   "url": "https://www.chaincatcher.com/article/2312618",
+   "time": "2026-12-13 23:16",
+   "ts": 1797175012000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "ARK Invest：比特币跌至链上已实现价格，通常为市场筑底阶段信号",
@@ -255,15 +264,6 @@
    "ts": 1797164579000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币的量子防御、Polymarket起诉犹他州等——本周回顾",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeXNKOWFVVnAtR2FRWDhBNElQd2ZsaEpVLU1vZlByS0ZtR3dMU2h2aG0tUEgwODVJeDFfdlNSUmU5UWFsQ1QzVDJpc0xTbTVyWVZHblVhTWJpNmpkTVlVVHJOczRPRS03ZjNQM3p0NkkxNEZWVXpTa21BdGs5ZDFtMlYzSkRuMFpLbzl6eDY4eHJkZ0d4Y2tGVlNkbmlVVXlRSkkxS3NvYXpxcFBrSjlWZVEwOVFXTDQ?oc=5",
-   "time": "2026-12-13 19:50",
-   "ts": 1797162643000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
    "kind": "news"
   },
   {
