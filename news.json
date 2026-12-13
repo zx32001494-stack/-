@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 23:34",
- "generatedAtMs": 1797176086949,
- "lastAttempt": "2026-12-13 23:34",
- "lastAttemptMs": 1797176086949,
+ "generatedAt": "2026-12-13 23:44",
+ "generatedAtMs": 1797176693474,
+ "lastAttempt": "2026-12-13 23:44",
+ "lastAttemptMs": 1797176693474,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 539
+   "count": 536
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 3,
-  "bear": 4,
-  "neutral": 11,
+  "bull": 2,
+  "bear": 3,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "比特币年底前再度跌至4.5万美元概率为67%",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WeWl6NlU0S2ZGSU1JcTQ1WUY1NmI5akhfVF81VnBDcjBrckIxTTdXSHFieUhYajFBcWk2NUE3THZnQ09WXzNqNTNaQWFnVWtvejdTS2FR?oc=5",
+   "time": "2026-12-13 23:36",
+   "ts": 1797176175000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "随着交易员转为防御姿态，比特币面临120亿美元的圣诞期权到期",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQT1k2VjRjaHl3cFQ0MmpQVzVKOFdBeWlBOGZGVERoX2tiOWVubmhDNUNIUjRGUDZyeE9sRFcxb3hOUkFlZmxocW5qMlBvX2JydjZFWUp5SzhqVTR2dEVGVEVCU1FfbXJPQ0ZzcDdSc0xwZ2k1RnZkUnJIbUU2RXBfc3BVY014QmxWYWEwMHFWLUhfbkZ5Mk11T3UwVGhXeW9NSWtaMGhodHprRVFSMVRqdjRMRHFkUGhOVGRwMW1scDdESTd2bFpLSEthb1VjWFpLZVNWN3FqZk03YUcxSG9YX2pGTE1HUQ?oc=5",
    "time": "2026-12-13 23:31",
@@ -156,6 +165,15 @@
    "ts": 1797175704000,
    "source": "Google News · Bitcoin News",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bitwise首席执行官预测，现实世界资产（RWA）代币化将在2027年底迎来转机",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMkc1U0Ewck5JQVgzdDl2UmowNVM5S1lhWjAzUXd1U2VrQnZseTFhZUY2VVpRakhJNzdjRGhmQmFCSkdkVFk0eTF5NGQtLWNkMnJzdEQ2NF95Ny1NTDJmQkF0Um5icHY4MHJOLUw2RW91Z2JLbHhQSWRGUmUtTFpLdkdiWWlHUXU3RDUzU3M4QnBHQWRyNEd5OWl5UFg4QmJpQkJSTzhvQWMyd0xfNmtfZzRGUC1rNXJVY1YxLXoya3duaGdDdFVEWHBwOGdIR015MGV5ckVwcXp0WHJsNUJiamJidFVXb0QzdmwyY01R?oc=5",
+   "time": "2026-12-13 23:28",
+   "ts": 1797175704000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -246,24 +264,6 @@
    "ts": 1797167298000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "历史上，比特币只有三次跌穿彩虹图。 前两次之后，我们都见证了比特币史上最疯狂的暴涨行情。",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVHBiM09HclQ4YWJtUEU3TEM2Ti1XSTd3YjFicHdWVkZmelVYNC14WmRiT0lHNm9vN1BwYklidzNKVlp6ejBZTGRQU2ViQ2FjZVp6QTB2eW5xVDdEMDMzc21TRl9lc2VIWXEwU0JSR3pRMVRpV2l5bG90WTdDZG1aY3Z1RDhrWXBJeGtpeE42OU9mVnJOb0F6SV8zRC15QUlYb0Z5VTJoNm9Ha1d5LXZ1Y0dKREJ0TUk?oc=5",
-   "time": "2026-12-13 21:02",
-   "ts": 1797166922000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸疑似清仓价值 1769 万美元 WBTC 和 ETH",
-   "url": "https://www.chaincatcher.com/article/2312604",
-   "time": "2026-12-13 20:55",
-   "ts": 1797166554000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
