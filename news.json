@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 15:52",
- "generatedAtMs": 1797148364337,
- "lastAttempt": "2026-12-13 15:52",
- "lastAttemptMs": 1797148364337,
+ "generatedAt": "2026-12-13 16:02",
+ "generatedAtMs": 1797148969016,
+ "lastAttempt": "2026-12-13 16:02",
+ "lastAttemptMs": 1797148969016,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 624
+   "count": 625
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "分析：比特币暴跌引发韩国抄底热潮，泡菜溢价一度升至 4.81%",
+   "url": "https://www.chaincatcher.com/article/2312582",
+   "time": "2026-12-13 15:55",
+   "ts": 1797148543000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "分析：多项核心链上指标或存失真风险，交易平台正为应对量子攻击大举转移 BTC",
+   "url": "https://www.chaincatcher.com/article/2312581",
+   "time": "2026-12-13 15:53",
+   "ts": 1797148380000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Solana：EFG Bank 在 Solana 完成首笔代币化交易实盘",
    "url": "https://www.chaincatcher.com/article/2312580",
    "time": "2026-12-13 15:49",
@@ -146,6 +164,15 @@
    "time": "2026-12-13 15:47",
    "ts": 1797148072000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "远古比特币异动！14至17年老币一周转移6132枚BTC，规模达平时35-41倍",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nTWJVbnhjc3BZNHRBdjQzckJGODhiYW1rMF8wVWpxcXVmU2o0STZBZzQ3Y2lWdHZRWi1YOUtaN1U5ZVdMekFEa1FR?oc=5",
+   "time": "2026-12-13 15:44",
+   "ts": 1797147850000,
+   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
    "kind": "news"
   },
@@ -174,6 +201,15 @@
    "ts": 1797145620000,
    "source": "Cointelegraph",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "CoinKarma：BTC ETF 30日净流量指标出现回升迹象，资金流出压力或有所缓解",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ha1ZYOTAtRVdHcDFNTHhiS3plc1Myb296VUs5Ym1BRUFNX0xLekFwR1R1aFZ0SUppYVJfQ3VfemIwdXJ6dGtjcWtQQVZYUU9yU0RRTzZn?oc=5",
+   "time": "2026-12-13 14:39",
+   "ts": 1797143969000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -227,42 +263,6 @@
    "time": "2026-12-13 13:41",
    "ts": 1797140505000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "高盛在收购NEOS后取消比特币ETF计划",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUGNkd3FMSWQ1WHhqS2NJV3hhSDgyRGN4QkkzbmItSXdyZllBWU02LXAycTBaLXpBdVpQT2xZYTFSbjY3TENBM0xSb1JkN3c1RFpySDQ3THV2UGxZdzd0eHZoQmVTMDJpRFFnSU42djJzR2Q1dXhFZFkzckdDTHoyMGQ0cFg5U1VhMDRwTDhuZUMwVno2T2laczdkMGNsMTQta2JUU2hVcmRCanRFRmt0dWgwSjVvaUlTQzN5NzBTclUxb1JSMGJPcVRGSWhFanA1LUx2NkFGT3UwZVFkY3I1eWpYUGhoeGZWLWIzeGVHVWNmQmJ0MGVsdWJ0NGk?oc=5",
-   "time": "2026-12-13 13:00",
-   "ts": 1797138000000,
-   "source": "Google News · IDNFinancials",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：当前加密恐慌贪婪指数为 6，处于极度恐慌状态",
-   "url": "https://www.chaincatcher.com/article/2312568",
-   "time": "2026-12-13 12:30",
-   "ts": 1797136245000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Binance 永续 ETH 在 1,468.00 美元挂出约 1,493.57 万美元买单",
-   "url": "https://www.chaincatcher.com/article/2312567",
-   "time": "2026-12-13 12:25",
-   "ts": 1797135946000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "AI撼动密码防线，比特币信任重估",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FRHpzVk9vSWtqMUVRcUZRVkNNRjh5b0Rra3ViRDAzMjNHaUpycjlvYnY4SlBad3lSeUg4UFMtbWhETEdFMU9JRmNoRkV6YlFQ?oc=5",
-   "time": "2026-12-13 12:19",
-   "ts": 1797135594000,
-   "source": "Google News · 凤凰网",
    "judge": "中性",
    "kind": "news"
   },
