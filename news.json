@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 20:23",
- "generatedAtMs": 1797164587977,
- "lastAttempt": "2026-12-13 20:23",
- "lastAttemptMs": 1797164587977,
+ "generatedAt": "2026-12-13 20:33",
+ "generatedAtMs": 1797165193256,
+ "lastAttempt": "2026-12-13 20:33",
+ "lastAttemptMs": 1797165193256,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 600
+   "count": 597
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Vitalik：加密金融并非完全不可逆，安全模式或优于传统银行系统",
+   "url": "https://www.chaincatcher.com/article/2312601",
+   "time": "2026-12-13 20:22",
+   "ts": 1797164579000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币的量子防御、Polymarket起诉犹他州等——本周回顾",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeXNKOWFVVnAtR2FRWDhBNElQd2ZsaEpVLU1vZlByS0ZtR3dMU2h2aG0tUEgwODVJeDFfdlNSUmU5UWFsQ1QzVDJpc0xTbTVyWVZHblVhTWJpNmpkTVlVVHJOczRPRS03ZjNQM3p0NkkxNEZWVXpTa21BdGs5ZDFtMlYzSkRuMFpLbzl6eDY4eHJkZ0d4Y2tGVlNkbmlVVXlRSkkxS3NvYXpxcFBrSjlWZVEwOVFXTDQ?oc=5",
+   "time": "2026-12-13 19:50",
+   "ts": 1797162643000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Adam Back：比特币应提前推进密码学升级，更换密码算法是正常技术演进",
    "url": "https://www.chaincatcher.com/article/2312598",
    "time": "2026-12-13 19:45",
@@ -156,6 +174,15 @@
    "ts": 1797160240000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币支持者敦促白宫举办关于人工智能与加密货币的简报会",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDhBRnpDQkJUNnEyMDlqeC1qRmdMWWEyaU9KQWNWNWc2NktTUFBhTTMyUE9YbFpjQ2JBVWdSc2Rna1JHUDVaUVB0TVRSQk1qSWVOTXVkM1pOQmlvekdoLW9HT3o0dVU2YnZTcUFWV2VEWEtIQnlfMy1Na2ZUSEdpdmFPWU1XYl9XTmpHcWd6ck1DNXctZnRUNmtBeDlvdVczZkh6bFJtUEtVRHBvVVNiN2lBY3BRTEVEdE1CZ3llSUFFbUQwd29RUnlpd3ljT3JWN21FVlBpRQ?oc=5",
+   "time": "2026-12-13 18:51",
+   "ts": 1797159065000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -226,33 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2312590",
    "time": "2026-12-13 17:58",
    "ts": 1797155937000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Ledger 漏洞导致铭文失窃，比特币生态玩家速迁资产！ – Odaily",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yd1d5VG1PdnE5QzFib1hJbzJqVVEwNkxzc2xtRDRid3psTG16R2NpdDN3STdzRnU2TnJud2tsNndPdXh6ai1INGF3U21yZw?oc=5",
-   "time": "2026-12-13 17:33",
-   "ts": 1797154389000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "OKX 永续 BTC 在 48,230 美元挂出约 964.6 万美元卖单",
-   "url": "https://www.chaincatcher.com/article/2312588",
-   "time": "2026-12-13 17:27",
-   "ts": 1797154062000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析师：ETH 恐慌性抛售加剧，币安日均净流入量升至两年高点",
-   "url": "https://www.chaincatcher.com/article/2312587",
-   "time": "2026-12-13 17:19",
-   "ts": 1797153586000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
