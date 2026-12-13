@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 17:03",
- "generatedAtMs": 1797152602974,
- "lastAttempt": "2026-12-13 17:03",
- "lastAttemptMs": 1797152602974,
+ "generatedAt": "2026-12-13 17:13",
+ "generatedAtMs": 1797153208027,
+ "lastAttempt": "2026-12-13 17:13",
+ "lastAttemptMs": 1797153208027,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 618
+   "count": 617
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -186,6 +186,15 @@
    "kind": "news"
   },
   {
+   "title": "加密货币硬钱包厂商Ledger警告部分比特币用户：资产可能面临被盗风险",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2THNKUkREOGs2eWs3dFRyY0VURHNMaFFMMFJyMVJ6TE1qS2pvbmtkQ0VycTFQU1hOOVhnZGFYdWJTal80TDROT0tOVEM?oc=5",
+   "time": "2026-12-13 16:17",
+   "ts": 1797149844000,
+   "source": "Google News · 凤凰网科技",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "比特币跌入4万美元区间后，韩国投资者加码杠杆买入",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aZFhYS3d1YlZjVmpaZEdienBFYzhGTnl6WGk2S3dKcDI3WGhZX2w1M0M0WnJ6bEYwakhhVnY2WV9SR0RzSGpNZlVJUGN1YkVsWFE5cW5n?oc=5",
    "time": "2026-12-13 15:56",
@@ -245,15 +254,6 @@
    "time": "2026-12-13 15:38",
    "ts": 1797147520000,
    "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Ledger警告部分比特币用户资金可能面临风险- 数字货币/ 区块链",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PTGhaMUpRb3V6YTNLYTh3UWV4VU9yQmlQeGFydlJlX2hCUVVNYnNlQ0k3QkR2TEV4RnFGZVdRLWdnUHpZS1Z2cGZaSG5BSDN1TXBXblJMU0dHS05xcU9iMA?oc=5",
-   "time": "2026-12-13 15:25",
-   "ts": 1797146700000,
-   "source": "Google News · cnBeta.COM",
    "judge": "偏空",
    "kind": "news"
   },
