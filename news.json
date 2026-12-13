@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-14 01:10",
- "generatedAtMs": 1797181807536,
- "lastAttempt": "2026-12-14 01:10",
- "lastAttemptMs": 1797181807536,
+ "generatedAt": "2026-12-14 01:20",
+ "generatedAtMs": 1797182415710,
+ "lastAttempt": "2026-12-14 01:20",
+ "lastAttemptMs": 1797182415710,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 526
+   "count": 525
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 3,
+  "bull": 0,
+  "bear": 4,
   "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -141,6 +141,15 @@
    "kind": "news"
   },
   {
+   "title": "Dots 保持冷静：尽管亏损 230 亿美元，塞勒仍暗示将增持比特币",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWJyN2pZdVdid1NkeGtRUTBLNmY0cFQxNjJIVTd4Yk9rR25OSkl5Q1JWUFptZTU3UndOOHZLSzZzdUp1bGhDcm1zVXdDYWF0VE83YU5HamFSbWNVNEI5XzBIX0NiTjl2enM5QUVLVDcwUmNPaE1GbnBlemNmR3NLMk5Md1pfVXlSSThSUmxyb2FpQjZGejRDTlhBQkhKWldaT3Z0aGFaRHRXcWluZks3Zl8zNmlxN01mbTlPOHFKbU9feTRnLW9LY29KSjZ2MDJ0blloQk1B?oc=5",
+   "time": "2026-12-14 00:52",
+   "ts": 1797180753000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "货币政策收紧可能加大比特币在避险情绪下的压力",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPenNCVHEyN0swaEV3MDgyWGo4enRWUl9JSGpUSHlOS1hjS1Zmd0ZYem1jTDZrd01GekQ2NklMc2I3SWp6NmVWUWxTQjFNTGVDVW1oU181Vy01TmVnckhLd2tkRkV6dndGU3haaXdBdU1xRmtjNXZmaFczR2o0cVpzRTRZdXNMR2VVbmQ0UlpfLWhaUlp6TVd6Mk9Oa2o4UQ?oc=5",
    "time": "2026-12-14 00:32",
@@ -213,6 +222,33 @@
    "kind": "news"
   },
   {
+   "title": "随着交易员转为防御姿态，比特币面临120亿美元的圣诞期权到期",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQT1k2VjRjaHl3cFQ0MmpQVzVKOFdBeWlBOGZGVERoX2tiOWVubmhDNUNIUjRGUDZyeE9sRFcxb3hOUkFlZmxocW5qMlBvX2JydjZFWUp5SzhqVTR2dEVGVEVCU1FfbXJPQ0ZzcDdSc0xwZ2k1RnZkUnJIbUU2RXBfc3BVY014QmxWYWEwMHFWLUhfbkZ5Mk11T3UwVGhXeW9NSWtaMGhodHprRVFSMVRqdjRMRHFkUGhOVGRwMW1scDdESTd2bFpLSEthb1VjWFpLZVNWN3FqZk03YUcxSG9YX2pGTE1HUQ?oc=5",
+   "time": "2026-12-13 23:31",
+   "ts": 1797175887000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币支持者敦促白宫举办关于人工智能与加密货币的简报会",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDhBRnpDQkJUNnEyMDlqeC1qRmdMWWEyaU9KQWNWNWc2NktTUFBhTTMyUE9YbFpjQ2JBVWdSc2Rna1JHUDVaUVB0TVRSQk1qSWVOTXVkM1pOQmlvekdoLW9HT3o0dVU2YnZTcUFWV2VEWEtIQnlfMy1Na2ZUSEdpdmFPWU1XYl9XTmpHcWd6ck1DNXctZnRUNmtBeDlvdVczZkh6bFJtUEtVRHBvVVNiN2lBY3BRTEVEdE1CZ3llSUFFbUQwd29RUnlpd3ljT3JWN21FVlBpRQ?oc=5",
+   "time": "2026-12-13 23:31",
+   "ts": 1797175885000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币的量子防御、Polymarket起诉犹他州等——本周回顾",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeXNKOWFVVnAtR2FRWDhBNElQd2ZsaEpVLU1vZlByS0ZtR3dMU2h2aG0tUEgwODVJeDFfdlNSUmU5UWFsQ1QzVDJpc0xTbTVyWVZHblVhTWJpNmpkTVlVVHJOczRPRS03ZjNQM3p0NkkxNEZWVXpTa21BdGs5ZDFtMlYzSkRuMFpLbzl6eDY4eHJkZ0d4Y2tGVlNkbmlVVXlRSkkxS3NvYXpxcFBrSjlWZVEwOVFXTDQ?oc=5",
+   "time": "2026-12-13 23:28",
+   "ts": 1797175704000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Bitwise 首席执行官：2027 年末 RWA 代币化将迎来转折点，传统金融机构将不得不实现链上整合",
    "url": "https://www.chaincatcher.com/article/2312618",
    "time": "2026-12-13 23:16",
@@ -231,48 +267,12 @@
    "kind": "news"
   },
   {
-   "title": "Vitalik 用数学梗暗示以太坊明年值得期待：2027 是一个质数",
-   "url": "https://www.chaincatcher.com/article/2312613",
-   "time": "2026-12-13 22:43",
-   "ts": 1797173016000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-13 22:25",
    "ts": 1797171900000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析：美国 10.8 万亿美元退休金市场有望向加密资产开放，2027 年比特币或迎“超级周期”",
-   "url": "https://www.chaincatcher.com/article/2312611",
-   "time": "2026-12-13 22:18",
-   "ts": 1797171480000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "若比特币突破5万美元，主流CEX累计空单清算强度将达7.36亿",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81UWwwaE96UHdTZkJkLUtsZzM2OVJ5XzNhampkbEVqQWRZRDd5MFlBY0FoNEJmYXEzNXFWS2N2QUNBM0xhYzJRQm1DMmQ4TzluOFlUS0FB?oc=5",
-   "time": "2026-12-13 21:54",
-   "ts": 1797170066000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strive CEO 暗示将公告再次增持 BTC",
-   "url": "https://www.chaincatcher.com/article/2312607",
-   "time": "2026-12-13 21:19",
-   "ts": 1797167998000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
