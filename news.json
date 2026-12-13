@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 16:23",
- "generatedAtMs": 1797150181116,
- "lastAttempt": "2026-12-13 16:23",
- "lastAttemptMs": 1797150181116,
+ "generatedAt": "2026-12-13 16:33",
+ "generatedAtMs": 1797150786629,
+ "lastAttempt": "2026-12-13 16:33",
+ "lastAttemptMs": 1797150786629,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 6,
+  "bull": 2,
+  "bear": 7,
   "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -141,6 +141,15 @@
    "kind": "news"
   },
   {
+   "title": "Ledger警告：旧版Bitcoin应用存资产被盗风险",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04M1RyeXhyNXhNblhaa0RfOTBSTW9NOHRweEtNSXZPU2k2c24zN2NPd3pwNjJBLXpmY2VOYUFKMXl6cFk4S1JfMG5lY0s3RUowY2JzWnkxNGFCN3NQekE?oc=5",
+   "time": "2026-12-13 16:18",
+   "ts": 1797149884000,
+   "source": "Google News · DoNews",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "比特币跌入4万美元区间后，韩国投资者加码杠杆买入",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aZFhYS3d1YlZjVmpaZEdienBFYzhGTnl6WGk2S3dKcDI3WGhZX2w1M0M0WnJ6bEYwakhhVnY2WV9SR0RzSGpNZlVJUGN1YkVsWFE5cW5n?oc=5",
    "time": "2026-12-13 15:56",
@@ -228,15 +237,6 @@
    "ts": 1797143969000,
    "source": "Google News · BlockBeats",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊价格预测：买方持续发力，价格或将继续上涨",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2NlUkw5ZENhRzkwY2szY0JZUERSaVNRN085TUVwSDBLQnpwa2phNnEyQTdnRXpkQjhOV2FHc05odUkzRkhhSklnU0tKUGM1R2lYNnl1MVhScHpBTHM1MVhrSmZVeGh3MWhfbDJIbnVEZElrZHFoa2hHd1RpZFVTdHpWQ0dQMmxDY3BLQkxEM0dsd3NlcHZNNFE0SEp6T1VOcWk4Vw?oc=5",
-   "time": "2026-12-13 14:19",
-   "ts": 1797142782000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
    "kind": "news"
   },
   {
