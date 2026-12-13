@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 23:24",
- "generatedAtMs": 1797175482867,
- "lastAttempt": "2026-12-13 23:24",
- "lastAttemptMs": 1797175482867,
+ "generatedAt": "2026-12-13 23:34",
+ "generatedAtMs": 1797176086949,
+ "lastAttempt": "2026-12-13 23:34",
+ "lastAttemptMs": 1797176086949,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 546
+   "count": 539
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "随着交易员转为防御姿态，比特币面临120亿美元的圣诞期权到期",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQT1k2VjRjaHl3cFQ0MmpQVzVKOFdBeWlBOGZGVERoX2tiOWVubmhDNUNIUjRGUDZyeE9sRFcxb3hOUkFlZmxocW5qMlBvX2JydjZFWUp5SzhqVTR2dEVGVEVCU1FfbXJPQ0ZzcDdSc0xwZ2k1RnZkUnJIbUU2RXBfc3BVY014QmxWYWEwMHFWLUhfbkZ5Mk11T3UwVGhXeW9NSWtaMGhodHprRVFSMVRqdjRMRHFkUGhOVGRwMW1scDdESTd2bFpLSEthb1VjWFpLZVNWN3FqZk03YUcxSG9YX2pGTE1HUQ?oc=5",
+   "time": "2026-12-13 23:31",
+   "ts": 1797175887000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币支持者敦促白宫举办关于人工智能与加密货币的简报会",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDhBRnpDQkJUNnEyMDlqeC1qRmdMWWEyaU9KQWNWNWc2NktTUFBhTTMyUE9YbFpjQ2JBVWdSc2Rna1JHUDVaUVB0TVRSQk1qSWVOTXVkM1pOQmlvekdoLW9HT3o0dVU2YnZTcUFWV2VEWEtIQnlfMy1Na2ZUSEdpdmFPWU1XYl9XTmpHcWd6ck1DNXctZnRUNmtBeDlvdVczZkh6bFJtUEtVRHBvVVNiN2lBY3BRTEVEdE1CZ3llSUFFbUQwd29RUnlpd3ljT3JWN21FVlBpRQ?oc=5",
+   "time": "2026-12-13 23:31",
+   "ts": 1797175885000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币的量子防御、Polymarket起诉犹他州等——本周回顾",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeXNKOWFVVnAtR2FRWDhBNElQd2ZsaEpVLU1vZlByS0ZtR3dMU2h2aG0tUEgwODVJeDFfdlNSUmU5UWFsQ1QzVDJpc0xTbTVyWVZHblVhTWJpNmpkTVlVVHJOczRPRS03ZjNQM3p0NkkxNEZWVXpTa21BdGs5ZDFtMlYzSkRuMFpLbzl6eDY4eHJkZ0d4Y2tGVlNkbmlVVXlRSkkxS3NvYXpxcFBrSjlWZVEwOVFXTDQ?oc=5",
+   "time": "2026-12-13 23:28",
+   "ts": 1797175704000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Bitwise 首席执行官：2027 年末 RWA 代币化将迎来转折点，传统金融机构将不得不实现链上整合",
    "url": "https://www.chaincatcher.com/article/2312618",
    "time": "2026-12-13 23:16",
@@ -237,33 +264,6 @@
    "ts": 1797166554000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitwise首席执行官预测，现实世界资产（RWA）代币化将在2027年底迎来转机",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMkc1U0Ewck5JQVgzdDl2UmowNVM5S1lhWjAzUXd1U2VrQnZseTFhZUY2VVpRakhJNzdjRGhmQmFCSkdkVFk0eTF5NGQtLWNkMnJzdEQ2NF95Ny1NTDJmQkF0Um5icHY4MHJOLUw2RW91Z2JLbHhQSWRGUmUtTFpLdkdiWWlHUXU3RDUzU3M4QnBHQWRyNEd5OWl5UFg4QmJpQkJSTzhvQWMyd0xfNmtfZzRGUC1rNXJVY1YxLXoya3duaGdDdFVEWHBwOGdIR015MGV5ckVwcXp0WHJsNUJiamJidFVXb0QzdmwyY01R?oc=5",
-   "time": "2026-12-13 20:51",
-   "ts": 1797166260000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Vitalik：若以太坊因 AI 安全危机崩溃，个人净资产将缩水约 90%，但本人不会抛售",
-   "url": "https://www.chaincatcher.com/article/2312602",
-   "time": "2026-12-13 20:37",
-   "ts": 1797165450000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Vitalik：加密金融并非完全不可逆，安全模式或优于传统银行系统",
-   "url": "https://www.chaincatcher.com/article/2312601",
-   "time": "2026-12-13 20:22",
-   "ts": 1797164579000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
