@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-14 01:00",
- "generatedAtMs": 1797181202304,
- "lastAttempt": "2026-12-14 01:00",
- "lastAttemptMs": 1797181202304,
+ "generatedAt": "2026-12-14 01:10",
+ "generatedAtMs": 1797181807536,
+ "lastAttempt": "2026-12-14 01:10",
+ "lastAttemptMs": 1797181807536,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 527
+   "count": 526
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
-  "bear": 4,
+  "bull": 1,
+  "bear": 3,
   "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,11 +132,11 @@
    "kind": "okx"
   },
   {
-   "title": "美国政策收紧或会加剧以太坊在波动加剧的加密货币市场中的避险情绪",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRWlZWFVJTnNiaXBlMkFJbTd4SS1TMUNxWmt3OHp5VG1pUUxwNUFrS1lIYVJROHRzWUM0U1hPWmhDOWNpRzFORmNRYm1BLS1Ub1dTVHF1WVNLeWNqcENGSmZBMVpSNVB0WFFBSDdKdldUblNGRUlBOTVxVGFnTDh5aWtnQXV3N2tTdHB5TUMyR0x2SlBkNlRMSzcyNVlkdw?oc=5",
-   "time": "2026-12-14 00:43",
-   "ts": 1797180221000,
-   "source": "Google News · Traders Union",
+   "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+   "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+   "time": "2026-12-14 01:01",
+   "ts": 1797181302000,
+   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   },
@@ -267,6 +267,15 @@
    "kind": "news"
   },
   {
+   "title": "Strive CEO 暗示将公告再次增持 BTC",
+   "url": "https://www.chaincatcher.com/article/2312607",
+   "time": "2026-12-13 21:19",
+   "ts": 1797167998000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-13 15:07",
@@ -282,15 +291,6 @@
    "ts": 1797109927000,
    "source": "The Block",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
-   "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-   "time": "2026-12-13 03:01",
-   "ts": 1797102062000,
-   "source": "The Block",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
