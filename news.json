@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 14:05",
- "generatedAtMs": 1797141946826,
- "lastAttempt": "2026-12-13 14:05",
- "lastAttemptMs": 1797141946826,
+ "generatedAt": "2026-12-13 14:15",
+ "generatedAtMs": 1797142552486,
+ "lastAttempt": "2026-12-13 14:15",
+ "lastAttemptMs": 1797142552486,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 641
+   "count": 644
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 2,
   "bear": 4,
-  "neutral": 13,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,7 +132,25 @@
    "kind": "okx"
   },
   {
-   "title": "数据：某巨鲸沉寂超 3 年后向 Coinbase 存入 6000 枚 ETH，价值 882 万美元",
+   "title": "俄罗斯达吉斯坦查处非法加密矿场，扣押 14 台矿机",
+   "url": "https://www.chaincatcher.com/article/2312574",
+   "time": "2026-12-13 14:14",
+   "ts": 1797142498000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币突破$48,000，价值300亿美元的钱包迁移重塑加密货币持仓格局 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12N3F0T0ZBWXY3eU9ob0RhQWhSMnRwYVp4S3laZk5TNGdCX01sRm5QdTBwSWt1VGd2UVAxcjh3SW1SVndOejJ4S0VpTWJTM3lDSnZ5X25lU0RQak9PazhnZVRITmJMX001eVFUaHM4WG1UaGc?oc=5",
+   "time": "2026-12-13 13:59",
+   "ts": 1797141540000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某巨鲸沉寂超 3 年后向 Coinbase 存入 6000 枚 ETH，约合 882 万美元",
    "url": "https://www.chaincatcher.com/article/2312570",
    "time": "2026-12-13 13:41",
    "ts": 1797140505000,
@@ -236,24 +254,6 @@
    "time": "2026-12-13 10:28",
    "ts": 1797128926000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 近端卖盘更厚，Binance 永续卖盘 2,953.35 万美元，比买盘多 793.73 万美元",
-   "url": "https://www.chaincatcher.com/article/2312546",
-   "time": "2026-12-13 10:25",
-   "ts": 1797128717000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "WBTC完成BTC储备托管地址迁移，迁移期间保持1:1比特币支持",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00QVZRLW5xUVdCUGpBMnhKRnRlTFNZT3ZvRkZ6ZDdaZWMza2xYOHhkR1o0VlZJYkN4MkgxbE5SbU9YaW8yS1RfTHJ6ZUlYTDh2b01hMldn?oc=5",
-   "time": "2026-12-13 10:12",
-   "ts": 1797127966000,
-   "source": "Google News · BlockBeats",
    "judge": "中性",
    "kind": "news"
   },
