@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 17:23",
- "generatedAtMs": 1797153812464,
- "lastAttempt": "2026-12-13 17:23",
- "lastAttemptMs": 1797153812464,
+ "generatedAt": "2026-12-13 17:33",
+ "generatedAtMs": 1797154417537,
+ "lastAttempt": "2026-12-13 17:33",
+ "lastAttemptMs": 1797154417537,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 617
+   "count": 615
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,11 +132,29 @@
    "kind": "okx"
   },
   {
+   "title": "OKX 永续 BTC 在 48,230 美元挂出约 964.6 万美元卖单",
+   "url": "https://www.chaincatcher.com/article/2312588",
+   "time": "2026-12-13 17:27",
+   "ts": 1797154062000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "分析师：ETH 恐慌性抛售加剧，币安日均净流入量升至两年高点",
    "url": "https://www.chaincatcher.com/article/2312587",
    "time": "2026-12-13 17:19",
    "ts": 1797153586000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase比特币负溢价收窄至0.03%，已连续81天处于负溢价状态",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JV1l1clJlb1cxNG02X3djY3ZkalJITVZ3LXBQNHZkZUpJNFNXdTZTdjV0eVlneU1jMGxTYzNsQUNkSUgwcHRySzdUajVSRW5iSld0U0JB?oc=5",
+   "time": "2026-12-13 17:16",
+   "ts": 1797153386000,
+   "source": "Google News · BlockBeats",
    "judge": "中性",
    "kind": "news"
   },
@@ -236,24 +254,6 @@
    "time": "2026-12-13 15:49",
    "ts": 1797148186000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Tether 冻结逾 70 亿美元涉非法活动 USDT",
-   "url": "https://www.chaincatcher.com/article/2312579",
-   "time": "2026-12-13 15:47",
-   "ts": 1797148072000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "远古比特币异动！14至17年老币一周转移6132枚BTC，规模达平时35-41倍",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nTWJVbnhjc3BZNHRBdjQzckJGODhiYW1rMF8wVWpxcXVmU2o0STZBZzQ3Y2lWdHZRWi1YOUtaN1U5ZVdMekFEa1FR?oc=5",
-   "time": "2026-12-13 15:44",
-   "ts": 1797147850000,
-   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
    "kind": "news"
   },
