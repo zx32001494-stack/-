@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 16:02",
- "generatedAtMs": 1797148969016,
- "lastAttempt": "2026-12-13 16:02",
- "lastAttemptMs": 1797148969016,
+ "generatedAt": "2026-12-13 16:12",
+ "generatedAtMs": 1797149575254,
+ "lastAttempt": "2026-12-13 16:12",
+ "lastAttemptMs": 1797149575254,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 625
+   "count": 623
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
+  "bull": 2,
   "bear": 6,
-  "neutral": 9,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -213,15 +213,6 @@
    "kind": "news"
   },
   {
-   "title": "以太坊价格预测：买方持续发力，价格或将继续上涨",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2NlUkw5ZENhRzkwY2szY0JZUERSaVNRN085TUVwSDBLQnpwa2phNnEyQTdnRXpkQjhOV2FHc05odUkzRkhhSklnU0tKUGM1R2lYNnl1MVhScHpBTHM1MVhrSmZVeGh3MWhfbDJIbnVEZElrZHFoa2hHd1RpZFVTdHpWQ0dQMmxDY3BLQkxEM0dsd3NlcHZNNFE0SEp6T1VOcWk4Vw?oc=5",
-   "time": "2026-12-13 14:19",
-   "ts": 1797142782000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "俄罗斯达吉斯坦查处非法加密矿场，扣押 14 台矿机",
    "url": "https://www.chaincatcher.com/article/2312574",
    "time": "2026-12-13 14:14",
@@ -263,6 +254,15 @@
    "time": "2026-12-13 13:41",
    "ts": 1797140505000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "高盛在收购NEOS后取消比特币ETF计划",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUGNkd3FMSWQ1WHhqS2NJV3hhSDgyRGN4QkkzbmItSXdyZllBWU02LXAycTBaLXpBdVpQT2xZYTFSbjY3TENBM0xSb1JkN3c1RFpySDQ3THV2UGxZdzd0eHZoQmVTMDJpRFFnSU42djJzR2Q1dXhFZFkzckdDTHoyMGQ0cFg5U1VhMDRwTDhuZUMwVno2T2laczdkMGNsMTQta2JUU2hVcmRCanRFRmt0dWgwSjVvaUlTQzN5NzBTclUxb1JSMGJPcVRGSWhFanA1LUx2NkFGT3UwZVFkY3I1eWpYUGhoeGZWLWIzeGVHVWNmQmJ0MGVsdWJ0NGk?oc=5",
+   "time": "2026-12-13 13:00",
+   "ts": 1797138000000,
+   "source": "Google News · IDNFinancials",
    "judge": "中性",
    "kind": "news"
   },
