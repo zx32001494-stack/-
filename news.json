@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15 01:44",
- "generatedAtMs": 1797270278635,
- "lastAttempt": "2026-12-15 01:44",
- "lastAttemptMs": 1797270278635,
+ "generatedAt": "2026-12-15 01:54",
+ "generatedAtMs": 1797270883246,
+ "lastAttempt": "2026-12-15 01:54",
+ "lastAttemptMs": 1797270883246,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 489
+   "count": 490
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 3,
-  "bear": 3,
-  "neutral": 13,
+  "bear": 4,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -213,6 +213,15 @@
    "kind": "news"
   },
   {
+   "title": "鲸鱼抛售15,051枚ETH，亏损740万美元，其空头却获利2,400万美元",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNTRZb2JBXzBNSFVkVTZScEpZNE5RNm5GeWpNVlh3REJkQ0V1SHN2dnEtbk11TlZNbVItblF0MlpyLXJrQTd6SlhiOXlDV3BvTlpPaVVuUFZheG9xQzRjRV9aTXowb2ZzOVRMXzJIR2RhWXozSlRpZkhqNDdtek90ejVBazNHa3I1dDV1SUpBVDRrd1VTZjg1YjR0cjlhSVJTbGdLb0kxTFRpWXlQanNVMkQ1bEFvRUt1SkY0eVY0azlrVlc5SE9tNVRR?oc=5",
+   "time": "2026-12-15 00:40",
+   "ts": 1797266400000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "比特币开发者提出Golditree升级草案，用户可自愿换用更难破解的新签名",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ydjB0WlFyWDlKZ29RS3NqdFNPemViYkhlcnB5VDhlb2VLZGx3blA1VHJKWVI1cnozMFZjdm1XS3Jwa1FkZkZfdm9YWnNLNEl1dTc5V2VR?oc=5",
    "time": "2026-12-15 00:32",
@@ -282,15 +291,6 @@
    "ts": 1797263393000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Seen Supported by Leverage -- Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMTR4M2NYR1VBWkVXeUducV9HLWdaSEwzdWlzMjJCRW5SVTNWemFZX0lVWHRmSXVmSHZnblExbFozdHQ5R1pSd0hBSVcyazU1WXZXX1k2djVQclJWV0FvSW9VVC1kVG1la2VjN2tqTkZNdktGRFB5N0RaY0pyMkZNMUczN1JFalBFWnJqaVlpY3ZjUXlQZ2VWUFVFUQ?oc=5",
-   "time": "2026-12-14 23:46",
-   "ts": 1797263177000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
    "kind": "news"
   }
  ],
