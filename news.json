@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15 00:35",
- "generatedAtMs": 1797266117892,
- "lastAttempt": "2026-12-15 00:35",
- "lastAttemptMs": 1797266117892,
+ "generatedAt": "2026-12-15 00:45",
+ "generatedAtMs": 1797266724316,
+ "lastAttempt": "2026-12-15 00:45",
+ "lastAttemptMs": 1797266724316,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 489
+   "count": 487
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 5,
+  "bull": 4,
   "bear": 4,
-  "neutral": 15,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "5.71亿美元流入比特币ETF 此前78亿美元流出",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1BBOXd1a0RGN3pHQmplM0ZHdmNFTjBicjFYek9PMWdnN0JkYVU3ajdyRVp0X1RmZXc4eHVYYmlHbDIwLWw0LWRfRXdYSS15cVljWGpmVGVMdHh0X2lCdDFZamFKM0xSLXVhWFB6LTdGMEI5TWRvTmFZQW9QYWJaX3Vka29FUXJnSW1lX1RhMk9SRXpLVm1FQjF2T3hpRHlEX3BOcS1zOUg2bTg0?oc=5",
+   "time": "2026-12-15 00:40",
+   "ts": 1797266403000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "尽管账面亏损244.4亿美元 该对冲基金仍增持500枚比特币",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb09UeHVyRU1rMTVnX1hoWUdfcVBybGhYbXh2UkE4SFVIZnhSdEs3Tnl6ZTEtWHk5WE9SUGVYaTlaNlJQclhsZnk2NExJekxrSWFFZU5DandNalZKVjJSM0xEOE5yWFdxN3ItdF9WZ19ZS0FPVFRtRXVDQ1NNemNad3dwYnM5UHh6QmhrRzhiYXUyemZKODFnM0lNUWxJZUhUenZGcDQ5ZFc0dVdKN05HT3IyQ3VESWhHbzFBM0RsR2dkUHFocWdpbC1HV3FIYTA5dVdTcjdB?oc=5",
+   "time": "2026-12-15 00:40",
+   "ts": 1797266402000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy再次买入500枚比特币，价格比其平均成本低37%",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM2ZXbFR2T3dUR1dpa084T3hidEwwRVpsYTcwbmJYZy1HRlZ0Z0pQMUx3RWlEeDVGR3lSZTJXUnQxNUI2YjZWUExFYWxyLUw0emd5cGczOHBscnVVNkYySkhaeklndlEyOEROQTV0THhub1VNZ0NoVzJBY1phaVhWZFNuZ1VPU0VkT2tMX1IyelhlZjJaZ2c?oc=5",
+   "time": "2026-12-15 00:30",
+   "ts": 1797265800000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "比特币与黄金走势预测：油价上涨，BTC和XAU面临新阻力",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQ2xxa2QyNzFIRnBhdTNXMjhMbXpPeE9CWHFIWW1BeFV4VWpYTERyRExJQkxXbjQ3Uk9hWmVmRTZ5VkZEVENxc0RYN2R1S1JqSkRXT1NCNDN0Wi1pR0pCQU1zQ1ozdVBZV2ZaNGdVczBnbWV6NFFOMW1pQ0ltNGxhLXFuemp1cFZpWk4zYVByMGZCWmZCRnNwMTExZXQ0dTdNY0xCbS02b0lzSVBFMk5qUWJ4QS00a2c4blVUUUJvNjJPaVNMelNsU2ozLWtBbTg2RmI2Sm8tbmRvTkhqMkE2NVRJQ1FYZw?oc=5",
    "time": "2026-12-15 00:13",
@@ -186,15 +213,6 @@
    "kind": "news"
   },
   {
-   "title": "5.71亿美元流入比特币ETF 此前78亿美元流出",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1BBOXd1a0RGN3pHQmplM0ZHdmNFTjBicjFYek9PMWdnN0JkYVU3ajdyRVp0X1RmZXc4eHVYYmlHbDIwLWw0LWRfRXdYSS15cVljWGpmVGVMdHh0X2lCdDFZamFKM0xSLXVhWFB6LTdGMEI5TWRvTmFZQW9QYWJaX3Vka29FUXJnSW1lX1RhMk9SRXpLVm1FQjF2T3hpRHlEX3BOcS1zOUg2bTg0?oc=5",
-   "time": "2026-12-14 23:48",
-   "ts": 1797263331000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin Seen Supported by Leverage -- Market Talk",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMTR4M2NYR1VBWkVXeUducV9HLWdaSEwzdWlzMjJCRW5SVTNWemFZX0lVWHRmSXVmSHZnblExbFozdHQ5R1pSd0hBSVcyazU1WXZXX1k2djVQclJWV0FvSW9VVC1kVG1la2VjN2tqTkZNdktGRFB5N0RaY0pyMkZNMUczN1JFalBFWnJqaVlpY3ZjUXlQZ2VWUFVFUQ?oc=5",
    "time": "2026-12-14 23:46",
@@ -231,37 +249,19 @@
    "kind": "news"
   },
   {
-   "title": "交易时刻：BTC等来ETF抄底资金，日韩股市回暖，反弹行情仍面临宏观考验",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NWGRrWWxtZld0Y0gyRlRjbzUwQWVnb3c0WFcxTkRBcUxPUXR0Qnl5ZUxHSWJENTA5WWtBUmZMUUUwUGotam1JNmlESWFqRHp0SXNCZ0ZlcjUwRWhGTGxoU2VKcDczSnkyVjZ4ejdUNEsteTJqdHJ3dWdkX0ZyanM?oc=5",
-   "time": "2026-12-14 23:31",
-   "ts": 1797262268000,
-   "source": "Google News · PANews",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币持仓浮亏高达240亿美元！Strategy(MSTR.US)增持步伐放缓 融资重心转向回购优先股",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQl9BeDJRTWVsYWc1MjdtdFhoR3FxX3FHVm5kblcyeUhwYmpocUt4b3FxLVZ6R2lKakJtTnM1ZWdtVlp4eFNwM3lsWF9VMkZHMXpNbVVocXVzMzNIR2RWTjJBRG1nSkZ4UVVHbGVsWVUxYVZZaU02dzd2NS13V3NZU3VPSlppdXlfbFdiWE8tbFhybll0NllGMVJyVTVfNjRoLW5MTTlRSEJUVE9YaHRnMWd4T0Z1R3ZyMDY0?oc=5",
-   "time": "2026-12-14 23:26",
-   "ts": 1797262006000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Kraken Pro 通过 Tydro 上线比特币抵押 USDC 贷款",
-   "url": "https://www.chaincatcher.com/article/2312867",
-   "time": "2026-12-14 23:25",
-   "ts": 1797261944000,
-   "source": "链捕手",
+   "title": "TAO在CMC数据中逆比特币日度走势变动+5.69%",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU2czZDBnQVpJUFFEdHdhb3BRU0xDaGlaM2NCaWx3NnRrLWIyaGR5Mll3eXVGU1BfU2NpT0RPWllhQjVMeEpEb0lWNFAzUFk0V2RpaVpyaENUSHJQTkduN0g5aHpxMGVfU2RhYTlXNDUyNV9R?oc=5",
+   "time": "2026-12-14 23:33",
+   "ts": 1797262380000,
+   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "博通涨8.7%带动芯片股反弹，Strategy跌6.5%：比特币ETF一周净流入5.71亿美元，FBTC一只就超过总额",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYS29IanNXZ0ZjSFpueEl2WTBhVW9QTXFiZHRTOE9TVzcyMXZSSjE1SXBmV2lqN0hpZ1NiSjIxa2xWX2phUUtockZRV0NWZXpzT3BhQ21NT25ub3hJblJPQmd0ME50OXpEYXFRU21saEhYNHJDVnBvaWJVeEF3bW8?oc=5",
-   "time": "2026-12-14 23:20",
-   "ts": 1797261614000,
+   "title": "交易时刻：BTC等来ETF抄底资金，日韩股市回暖，反弹行情仍面临宏观考验",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NWGRrWWxtZld0Y0gyRlRjbzUwQWVnb3c0WFcxTkRBcUxPUXR0Qnl5ZUxHSWJENTA5WWtBUmZMUUUwUGotam1JNmlESWFqRHp0SXNCZ0ZlcjUwRWhGTGxoU2VKcDczSnkyVjZ4ejdUNEsteTJqdHJ3dWdkX0ZyanM?oc=5",
+   "time": "2026-12-14 23:31",
+   "ts": 1797262268000,
    "source": "Google News · PANews",
    "judge": "偏多",
    "kind": "news"
