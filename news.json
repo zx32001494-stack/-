@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-14 11:39",
- "generatedAtMs": 1797219583013,
- "lastAttempt": "2026-12-14 11:39",
- "lastAttemptMs": 1797219583013,
+ "generatedAt": "2026-12-14 19:00",
+ "generatedAtMs": 1797246034932,
+ "lastAttempt": "2026-12-14 19:00",
+ "lastAttemptMs": 1797246034932,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 482
+   "count": 474
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,14 +33,59 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 1,
-  "bear": 1,
-  "neutral": 16,
+  "bear": 9,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
+  {
+   "title": "欧易闪赚持币赚币：持有指定代币，瓜分 500,000 USDT 奖励",
+   "url": "https://www.okx.com/zh-hans/help/okx-hold-to-earn-hold-select-tokenised-stocks-to-share-500000-usdt",
+   "time": "2026-12-14 18:03",
+   "ts": 1797242629342,
+   "source": "OKX 公告 · 活动",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "关于按大额现金分红规则处理 EWT 年末分配并暂停相关产品交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-process-the-ewt-year-end-distribution-as-a-large-cash-dividend-and-suspend-trading-in-affected-products",
+   "time": "2026-12-14 17:51",
+   "ts": 1797241861603,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "关于按大额现金分红规则处理 EWY 年末分配并暂停相关产品交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-process-the-ewy-year-end-distribution-as-a-large-cash-dividend-and-suspend-trading-in-affected-products",
+   "time": "2026-12-14 17:50",
+   "ts": 1797241840804,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "CFX (Conflux) 链上赚币服务受影响通知",
+   "url": "https://www.okx.com/zh-hans/help/cfx-conflux-onchain-earn-service-impact-notice",
+   "time": "2026-12-14 12:50",
+   "ts": 1797223856704,
+   "source": "OKX 公告 · 赚币借贷",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于上线 TradFi 永续合约 BYD、LENOVO、KBLAMINATES 以及 NIO 的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-byd-lenovo-kblaminates-and-nio",
+   "time": "2026-12-14 11:50",
+   "ts": 1797220223382,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
   {
    "title": "关于 CYPH 相关产品进入 Post-only 阶段的公告",
    "url": "https://www.okx.com/zh-hans/help/cyph-corporate-action-update-post-only-phase",
@@ -87,209 +132,164 @@
    "kind": "okx"
   },
   {
-   "title": "PAXG（PAXGy 提供支持）链上赚币产品上线",
-   "url": "https://www.okx.com/zh-hans/help/launch-of-paxg-on-onchain-earn-powered-by-paxgy",
-   "time": "2026-12-09 20:50",
-   "ts": 1796820639069,
-   "source": "OKX 公告 · 赚币借贷",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 STRNUSD X-合约（X-Perp）正式上线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-list-strnusd-x-perp",
-   "time": "2026-12-09 20:00",
-   "ts": 1796817623763,
-   "source": "OKX 公告 · 上新",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 STRN 永续合约正式上线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-list-perpetual-future-for-strn-crypto",
-   "time": "2026-12-09 20:00",
-   "ts": 1796817610115,
-   "source": "OKX 公告 · 上新",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ACE 异常增发事件的处理公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-announces-ace-user-protection-and-repurchase-plan",
-   "time": "2026-12-09 18:20",
-   "ts": 1796811611084,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ACE 现货下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-ace-spot-trading-pairs",
-   "time": "2026-12-09 17:50",
-   "ts": 1796809811163,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "数据：近 10 亿美元沉睡比特币转至抗量子地址",
-   "url": "https://www.chaincatcher.com/article/2312710",
-   "time": "2026-12-14 11:33",
-   "ts": 1797219224000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币现货 ETF 上周净流入 5.71 亿美元，终结连续六周净流出",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IajBfZkhjXy1udnpIYWVvejhhUjJsNURuNWVZaGNIUkJXSzV3UnZRZlJuenZobUZRbDZ5RTV1TkxYWGlqQUxMVVJ0ZXp1MWpuUnMzajVvX2steHpxdGJMeV9xWlQ1bHR5UEtUVTBoNmp6OHNrMDlibGF4TGZMU3c?oc=5",
-   "time": "2026-12-14 11:29",
-   "ts": 1797218999000,
-   "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "对AI的担忧促使比特币圈叛逆者与华尔街意外结盟",
-   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPaExSRGFzV3FCNlFUX0loTnNHa05CUG9RZmN4ZmNFcmpuVHNaNVZwblNhMTFRQnA5aU9yZkI0dHpydWtNSzl2VXBCMG0ta2lnVHYxZHhjalVEUjRCbF9FYVRUNVBJeW8tQXFCRUVzN2pZQWRhd0Z0UXNkbTJZRTF6UWh3T2R0TjlHeDNIc1paMFhadHNJZ0tDRzI0QmZxcko5QnVDTHdNTENmbTdqbmlsRHZKUldKUm0xeFliU1FTN3c5d21mODRlQXBORGwyby1jUzQtaGxQempFeF9KNUY3SDExcWh1b29LMUxpdks1YmV1SHBtWlQzTFZIX3VNSGJJNmZ3X3FNSUhmTGVUYl95cVk2Z0dNb0dmZXgwR1FqQjgzWXJIRmZ0M3RibWcwMDliQ19WZXlWVno2bmt4b1A2SlNkeU4yYXhsSDZzag?oc=5",
-   "time": "2026-12-14 11:22",
-   "ts": 1797218520000,
-   "source": "Google News · 华尔街日报中文网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin, U.S. Treasury Bonds, and Quantum Computing: A Battle of Interests Over Crypto Assets",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUUdFdnRNN1BjZjNRcGtqOVY4aFhhZFlocDRqaDlaN3NyUlZrOHlaNTNvX0Zod3VEbnlIZEgxOWMtTGhiZXZZNDYyU1htMTlUTXE2cElTM3ZKeVNWTWxXQ0ZFMkVja0I3ZVgtRW9GNFZKSXR3UDJNVWJwcHFOdklDSVItbWFRUThqNWl6RFJURC1ES3VNSmc?oc=5",
-   "time": "2026-12-14 11:21",
-   "ts": 1797218466000,
-   "source": "Google News · 深潮TechFlow",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "韩国业界建议韩元稳定币审核重偿付能力、轻银行持股",
-   "url": "https://www.chaincatcher.com/article/2312705",
-   "time": "2026-12-14 11:18",
-   "ts": 1797218310000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币徘徊于$47,000关口，利率忧虑与安全隐患持续压制市场 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwVzAtd2QwZmF3V1FZYWF6eE8tNWxaYnhuMVJTSHU2d2pTblhoajhlTkZOVHNiYlNhTVo0QldNMjVJM3NtMzBDc2VOVW9lYi0yNlBYOWd6blBvTTRlcWxEbHNjajN0WWQtdm9OYkM0c3o1ZkE?oc=5",
-   "time": "2026-12-14 11:04",
-   "ts": 1797217440000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊瞄准 2027 年第一季度量子升级，Vitalik Buterin 打趣称其为“素数之年”",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1IzMEJaWXM1bGF0VzJHWDNFeHcyRDRxOHNuRGVjb2ZZd3hOZEFjemFQcTNCZ213ODgxTFlCbi0yblpCWHFReWlrM01ZX2tfUno3SGlUNUxVTUE5cXBTMWNVUXhOeGgwdlhOYzVRLWhiM0RoakVvWXhQbkF1Mlgzb3FvU0dzS0VsZlE4d3RJTVBMaG9jOWMxNTRacG82b3Y3QUEybjVpYw?oc=5",
-   "time": "2026-12-14 11:00",
-   "ts": 1797217200000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Cathie Wood：呼吁为比特币核心开发者提供前沿 AI 模型访问权限",
-   "url": "https://www.chaincatcher.com/article/2312697",
-   "time": "2026-12-14 10:59",
-   "ts": 1797217185000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：比特币持有者一周内从量子脆弱地址转出 300 亿美元",
-   "url": "https://www.chaincatcher.com/article/2312692",
-   "time": "2026-12-14 10:40",
-   "ts": 1797216037000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：沉睡超 6 年比特币巨鲸异动，转移 3901 枚 BTC，价值 1.86 亿美元",
-   "url": "https://www.chaincatcher.com/article/2312690",
-   "time": "2026-12-14 10:29",
-   "ts": 1797215399000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData 数据：过去 7 日 Binance 链上资产净流出 2.89 亿美元，OKX 净流入 7.5 亿美元",
-   "url": "https://www.chaincatcher.com/article/2312689",
-   "time": "2026-12-14 10:28",
-   "ts": 1797215309000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-14 10:25",
-   "ts": 1797215113000,
+   "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
+   "url": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-14 18:50",
+   "ts": 1797245407000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "开发者将开源 AI 模型 Brok 铭刻至比特币",
-   "url": "https://www.chaincatcher.com/article/2312685",
-   "time": "2026-12-14 10:12",
-   "ts": 1797214326000,
+   "title": "沉寂超 13 年，某比特币巨鲸转移全部 700 枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2312795",
+   "time": "2026-12-14 18:46",
+   "ts": 1797245189000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "Adam Back提出比特币升级设想：结合SPHINCS与P-521应对AI和量子计算风险",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHB5cjU1RWlJYXpGdEctak13V0w1RXFqYkRQX2F3d0FHOFlERTdOTmhGMmxnSUxFbUNuNF8wTE4wV1FSYkdnbGhROXNqYXlROFE2OThSU0hld3FNZ1pJN3JlMW1mb2x1Y1NGMDVzRng2MnVDZ014UnVqeDNhbGNtRkJSejRrMjRVUXNkLVlOcUpEQjQzMUdVVUxXQ01CZWZhLVE?oc=5",
-   "time": "2026-12-14 10:10",
-   "ts": 1797214212000,
-   "source": "Google News · 디지털투데이",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密板块涨跌互现，DeFi 板块涨近 2%，Layer2 及 NFT 板块小幅下跌",
-   "url": "https://www.chaincatcher.com/article/2312681",
-   "time": "2026-12-14 10:09",
-   "ts": 1797214199000,
-   "source": "链捕手",
+   "title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
+   "url": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
+   "time": "2026-12-14 18:24",
+   "ts": 1797243892000,
+   "source": "The Block",
    "judge": "偏空",
    "kind": "news"
   },
   {
-   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-   "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-14 08:02",
-   "ts": 1797206563000,
-   "source": "Cointelegraph",
+   "title": "American Bitcoin股价走软，Eric Trump身家缩水9.7亿美元",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUHR2TGhrT0VmdlI3TExMOG5XZ180WE52Q1Y4dzBBelJxMF9TR1Bzd2NYVUEzS0dOWjFyd3VxX1JUeml5NURRZnJlN3c0OFZ1QllQR3o5MzJQUVg2MU11VkNwWmxvV0Y4VlE3NXNmajhNWVY3UUlzNk9wWkE1U1RSYXVoMW8xTllZdmNoUDgzd0hBclZ1VnMyWUszUFRNSjcwZDJQcW1GUkM3RURXQjdvNVJTNk9LTVJIU2JZbFh1NkVoVmFtWHF0aGtWVjA4R1RnaWszQksydFZXRy1McXgxSFdVTnN3RHlSa2RoejRLb09Ed2xyXzJydnZYMDUzQk5SVlFHckR1c3ZrMEpTdlE?oc=5",
+   "time": "2026-12-14 18:20",
+   "ts": 1797243600000,
+   "source": "Google News · IDNFinancials",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币在结束连续九周跌势后跌破$47,000",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRTl2V2N1WmtCeVFnb2tuZEd4VmVCS1dYYURmTUsyUlp5d1pibXN5Umhhc3BJSTAyUjFGYlVJQlV1Ql9mbFhSYXN1aWJQNDdjdVVURzB1R1E1V0FOa0diMEc2SUM5WVFSanZka21NWEd2X0NIRzVfcUZKcWNtSW5rMjZyVEw1OUlzVlVWM0ppREVxTTV6ZFRpa2d5Z2p1TF9HS3JFUWFiUDVMSExG?oc=5",
+   "time": "2026-12-14 18:14",
+   "ts": 1797243291000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币在结束连续九周跌势后回落至$47,000下方",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNk5mcE5SZGJCTDQwRnYtMUU1WXI0SVh0dXF2VG1DT2ZZN2FKRmhrZ1FUbWp2dmo3Wm5GSGpHTUZ3T1VQNDVhd1FXZjJyOGg2NUJackZUWDZBOU0xZDk4UFRwZHpXam8wVWJBWjNLR0tIeWdjZEtwRHE1MW9DN3lsYVViR0RlZy1NVkIyWWlUbS1sZ0NxUW9sR25ydTFlWktl?oc=5",
+   "time": "2026-12-14 18:09",
+   "ts": 1797242944000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "CZ 回应 ASTER 持仓：占比不大，尚未出售任何代币",
+   "url": "https://www.chaincatcher.com/article/2312788",
+   "time": "2026-12-14 18:08",
+   "ts": 1797242897000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitwise 拟在意大利证券交易所向散户推出 10 只加密 ETP",
+   "url": "https://www.chaincatcher.com/article/2312786",
+   "time": "2026-12-14 18:05",
+   "ts": 1797242753000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "ASTER 代币经济模型升级至今累计销毁量突破 5045 万枚",
+   "url": "https://www.chaincatcher.com/article/2312784",
+   "time": "2026-12-14 17:57",
+   "ts": 1797242274000,
+   "source": "链捕手",
    "judge": "偏多",
    "kind": "news"
   },
   {
-   "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-   "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-14 07:16",
-   "ts": 1797203787000,
-   "source": "Cointelegraph",
+   "title": "Crypto Today: Bitcoin, Ethereum, XRP broadly consolidate amid mixed ETF floors",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNamEwVERXSkx2VWVsRkRiYzRUajl3eGlmR29PbFotdEd1V01XblhIQmZ5NmhvMWJ4WW5TQXY1TlZfLUlZY0d4cHJibU5mRDViMTlJb3Q1M3VUUFJYOTRGRVpUVnF1SXp1bzFFWFpha0c3X1lFaHpRYnIyT2tLQlhQUGdJVXZIWEo0aXcyTTBLYW1SZVBfWXJQdVBqTmJid25zc1QyTWxUOE5GaEd0Y1pZU3ByVlJISjNjc0ZSaE8xMmtLVDZmelUxa0tLazVyaEJ2VU93U1UzVmlEel9JVUVB?oc=5",
+   "time": "2026-12-14 17:56",
+   "ts": 1797242183000,
+   "source": "Google News · tmgm.com",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
-   "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
-   "time": "2026-12-14 03:49",
-   "ts": 1797191359000,
+   "title": "数据：比特币链上仍有近 5 万个异常 SegWit 交易输出，矿工可无需签名归集相关资金",
+   "url": "https://www.chaincatcher.com/article/2312782",
+   "time": "2026-12-14 17:48",
+   "ts": 1797241729000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "JCB 等 4 家公司在松屋银座启动 USDC 与 JPYC 支付试点",
+   "url": "https://www.chaincatcher.com/article/2312781",
+   "time": "2026-12-14 17:48",
+   "ts": 1797241711000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "金融时报：108 亿美元 USDT 流向受制裁 A7，HashKey、HTX 卷入资金溯源风波",
+   "url": "https://www.chaincatcher.com/article/2312780",
+   "time": "2026-12-14 17:43",
+   "ts": 1797241427000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美股盘前：美指期货齐升，黄金跌破3700美元，白银、比特币重挫逾2% 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjeWg2ZldsajJVaHA5WEd4TVVESXZ2Yi1qajNCOUNVMDNCUHhYMDZ3MDhPbGl2el9USEZZSWZ5RUtqQi1mUVd0eHBOemw4NEZ0TjJXUmlBYjFoczZhVVV5b0lRRERHU1FDTXRsc3Nhay0?oc=5",
+   "time": "2026-12-14 17:31",
+   "ts": 1797240660000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin Falls on Elevated U.S. Rate-Hike Bets",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNERDWEs2OEJ3X29fdWcwWlREN3dWaTZUemVBOVhleE5waVRQMEpGeGN1MjlhTVBjdmlkellGeWtyd0I0YUZ4eWtIcm9sdEhUZTV6dHZRT2swR3NaTi1ydzdMX2ZpazZ3Z1RvWnRRT3lzVmxxZ3RNb1dCakxPeE1fNmNXSG5Uck5yeHQ2VmpfT3pZQkxKXzZr?oc=5",
+   "time": "2026-12-14 17:24",
+   "ts": 1797240240000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币又撑不住了！短短12天暴跌超20%，一个危险信号浮出水面",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CUjI0dDhzZ3I4UnVOQmh6RTY2MWFlOG90LTM1b1RrVE5nMkd5M3dxN2hTWmwtZG9lR3NEbEpGM1paSnhYdDM2bUFkRVBzMmpxYVBxSUlBMWJOYzU1YVpoUnRRdUV4RUZqYUxxYnJNYVdoa0pPYkFOaw?oc=5",
+   "time": "2026-12-14 17:06",
+   "ts": 1797239210000,
+   "source": "Google News · FX168财经",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
+   "url": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+   "time": "2026-12-14 16:18",
+   "ts": 1797236282000,
    "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+   "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-14 16:13",
+   "ts": 1797236039000,
+   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   }
