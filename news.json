@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15 01:15",
- "generatedAtMs": 1797268557348,
- "lastAttempt": "2026-12-15 01:15",
- "lastAttemptMs": 1797268557348,
+ "generatedAt": "2026-12-15 01:44",
+ "generatedAtMs": 1797270278635,
+ "lastAttempt": "2026-12-15 01:44",
+ "lastAttemptMs": 1797270278635,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,17 +33,17 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 3,
-  "bear": 5,
-  "neutral": 16,
+  "bear": 3,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
    "title": "OKX 将于 2026年12月15日对 Nitro Spreads 进行计划维护 (1)",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-perform-scheduled-maintenance-on-nitro-spreads-on-dec-15-2026",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-perform-scheduled-maintenance-on-nitro-spreads-on-dec-15-2026",
    "time": "2026-12-14 21:22",
    "ts": 1797254577398,
    "source": "OKX 公告 · 交易更新",
@@ -51,85 +51,130 @@
    "kind": "okx"
   },
   {
-   "title": "欧易闪赚持币赚币：持有指定代币，瓜分 500,000 USDT 奖励",
-   "url": "https://www.okx.com/zh-hans/help/okx-hold-to-earn-hold-select-tokenised-stocks-to-share-500000-usdt",
-   "time": "2026-12-14 18:03",
-   "ts": 1797242629342,
-   "source": "OKX 公告 · 活动",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "关于按大额现金分红规则处理 EWT 年末分配并暂停相关产品交易的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-process-the-ewt-year-end-distribution-as-a-large-cash-dividend-and-suspend-trading-in-affected-products",
-   "time": "2026-12-14 17:51",
-   "ts": 1797241861603,
-   "source": "OKX 公告 · 交易更新",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "关于按大额现金分红规则处理 EWY 年末分配并暂停相关产品交易的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-process-the-ewy-year-end-distribution-as-a-large-cash-dividend-and-suspend-trading-in-affected-products",
-   "time": "2026-12-14 17:50",
-   "ts": 1797241840804,
-   "source": "OKX 公告 · 交易更新",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "CFX (Conflux) 链上赚币服务受影响通知",
-   "url": "https://www.okx.com/zh-hans/help/cfx-conflux-onchain-earn-service-impact-notice",
-   "time": "2026-12-14 12:50",
-   "ts": 1797223856704,
-   "source": "OKX 公告 · 赚币借贷",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于上线 TradFi 永续合约 BYD、LENOVO、KBLAMINATES 以及 NIO 的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-byd-lenovo-kblaminates-and-nio",
-   "time": "2026-12-14 11:50",
-   "ts": 1797220223382,
-   "source": "OKX 公告 · 上新",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "关于 CYPH 相关产品进入 Post-only 阶段的公告",
-   "url": "https://www.okx.com/zh-hans/help/cyph-corporate-action-update-post-only-phase",
-   "time": "2026-12-11 09:59",
-   "ts": 1796954362113,
-   "source": "OKX 公告 · 交易更新",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 PNUTUSDT 永续合约下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-perpetual-futures-for-pnutusdt",
-   "time": "2026-12-10 15:46",
-   "ts": 1796888788979,
+   "title": "欧易关于 ACE 异常增发事件的处理公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-announces-ace-user-protection-and-repurchase-plan",
+   "time": "2026-12-09 18:20",
+   "ts": 1796811611084,
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "欧易关于上线 TradFi 永续合约 MDB、SNPS、INTU 以及 EQT 的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-mdb-snps-intu-and-eqt",
-   "time": "2026-12-10 15:05",
-   "ts": 1796886309227,
+   "title": "欧易关于 ACE 现货下线的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-delist-ace-spot-trading-pairs",
+   "time": "2026-12-09 17:50",
+   "ts": 1796809811163,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于上线 STRN/USDT (Saturn) 现货交易的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-list-strn-usdt-strn-for-spot-trading",
+   "time": "2026-12-09 12:00",
+   "ts": 1796788811166,
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "OKX 将因并股调整 CYPH 现货及永续合约",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-adjust-cyph-spot-and-perpetual-futures-due-to-a-reverse-stock-split",
-   "time": "2026-12-10 14:05",
-   "ts": 1796882708238,
+   "title": "欧易关于上线 BTC、ETH 简易期权的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-lists-btc-and-eth-simple-options",
+   "time": "2026-12-04 19:46",
+   "ts": 1796384770667,
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "关于简易期权持仓参考价格展示口径调整的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/notice-on-changes-to-reference-prices-displayed-for-simple-options-positions",
+   "time": "2026-12-03 19:04",
+   "ts": 1796295867785,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
+   "time": "2026-12-02 16:00",
+   "ts": 1796198422056,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 ZETA 置换的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-support-zeta-crypto-migration",
+   "time": "2026-11-26 18:00",
+   "ts": 1795687218036,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "事件合约关于阶段性暂停生成 Hit 和 Between 事件的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-event-contract-delist-hit-and-between-events",
+   "time": "2026-11-24 17:12",
+   "ts": 1795511526863,
+   "source": "OKX 公告 · 其他",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "如何更新 Android System WebView?",
+   "url": "https://www.okx.com/zh-hans-sg/help/how-do-i-update-android-system-webview",
+   "time": "2026-11-18 02:06",
+   "ts": 1794938814998,
+   "source": "OKX 公告 · 其他",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "Jack Mallers pushes back against freezing Satoshi’s bitcoin: ‘We do not confiscate people’s property’",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324",
+   "time": "2026-12-15 01:40",
+   "ts": 1797270015000,
+   "source": "The Block",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币价格跌破4.7万美元，分析师指出4万美元可能是潜在支撑位",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSXlxbHpJV3VMM21GcEl2LURJNnNQb2kybGwwNzYxcEhuZ0VRMlFKODFTLXdYQmZCeDQ3UEJxT0M2dXp6U1BmbXA2Q3VyOUVoZ2h5TzY5d2Z4Tm9INGc2UklwRm9BMXZJUHhUcldsVk93R3JlaE45RzlxWGRzaDBRTVlGeGx4djVKc3oyX0o4MmhoWDJHOFdyN1piQkZnSUI2UHNvQnE2OVJEVkZoNldwUFRVX2RpVUVVeDdsdWNXSHUzSDZvX05kczY4RElveE5VWENsVTJNa3ZKZjBfbHVBRmhVSzZpaUE?oc=5",
+   "time": "2026-12-15 01:31",
+   "ts": 1797269504000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "url": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-15 01:27",
+   "ts": 1797269262000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Joe Lubin：AI 将成为加密行业界面，用户将直接与 MetaMask 对话",
+   "url": "https://www.chaincatcher.com/article/2312884",
+   "time": "2026-12-15 01:25",
+   "ts": 1797269130000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitmine Immersion Technologies (BMNR) 宣布其ETH 持有量为6,109百万枚代币，其加密资产、流动资金及可交易证券的总价值达95亿美元",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORFVrTkExdEh3bnBGWlFLLWdubTZocXlBdmhDdXluRVJ3bUpfaEI4RWwxa3hzcEwzX2Y4OGRvN0FMVUFORkotQXdjT1dFVDh4SlNRWHo2cHBjaHhLeDQ4WndRdFJrRWVsa09BVmR2amtZNFd3MmtBMFZDdmRDa2daNlRlRGxITmltcHI0WlhUMk83X1NBVEhkaDlPY3FsNHZxcm5pQUJ3N2UtSUZ3dTF3QkxNVTRIUlE?oc=5",
+   "time": "2026-12-15 01:25",
+   "ts": 1797269100000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI",
@@ -168,12 +213,12 @@
    "kind": "news"
   },
   {
-   "title": "鲸鱼抛售15,051枚ETH，亏损740万美元，其空头却获利2,400万美元",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNTRZb2JBXzBNSFVkVTZScEpZNE5RNm5GeWpNVlh3REJkQ0V1SHN2dnEtbk11TlZNbVItblF0MlpyLXJrQTd6SlhiOXlDV3BvTlpPaVVuUFZheG9xQzRjRV9aTXowb2ZzOVRMXzJIR2RhWXozSlRpZkhqNDdtek90ejVBazNHa3I1dDV1SUpBVDRrd1VTZjg1YjR0cjlhSVJTbGdLb0kxTFRpWXlQanNVMkQ1bEFvRUt1SkY0eVY0azlrVlc5SE9tNVRR?oc=5",
-   "time": "2026-12-15 00:40",
-   "ts": 1797266400000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
+   "title": "比特币开发者提出Golditree升级草案，用户可自愿换用更难破解的新签名",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ydjB0WlFyWDlKZ29RS3NqdFNPemViYkhlcnB5VDhlb2VLZGx3blA1VHJKWVI1cnozMFZjdm1XS3Jwa1FkZkZfdm9YWnNLNEl1dTc5V2VR?oc=5",
+   "time": "2026-12-15 00:32",
+   "ts": 1797265920000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -246,51 +291,6 @@
    "ts": 1797263177000,
    "source": "Google News · Moomoo",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊进入“量子危机纪元” – Odaily",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwdUQtbF9aeXRqUmlvWWwyVDlrVFBjZG85eWltQXVEYnpWRzFNXzQtU3F5NmFuNTF6cXhmY2hFajlhVXM2aFItb1ZFNXNLQQ?oc=5",
-   "time": "2026-12-14 23:46",
-   "ts": 1797263169000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币与美股相关性逼近历史新高 华尔街资产配置逻辑遭遇考验 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxZDh0MEk2ay1CTktnS3BreXh3Vlo4cVRkTm9qMEZ5NmFXMHIyRzBYZmQ2bkVMVDhzd1I4eVExZnl3THBSYWNzcGtQbEhwTnFwRUpnVzRfcEliZVBURUJDa2hxQlQxMExlZ1FPM1dlcnA?oc=5",
-   "time": "2026-12-14 23:42",
-   "ts": 1797262920000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某新建地址从贝莱德与 Coinbase Prime 接收价值 1.69 亿美元比特币",
-   "url": "https://www.chaincatcher.com/article/2312869",
-   "time": "2026-12-14 23:33",
-   "ts": 1797262429000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Crypto exchange Kraken launches onchain USDC loans backed by bitcoin",
-   "url": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
-   "time": "2026-12-14 23:16",
-   "ts": 1797261392000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Tom Lee says risk-asset selloff is ‘largely behind us’ as Bitmine buys another 7,578 ETH, repurchases $121M in shares",
-   "url": "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
-   "time": "2026-12-14 22:39",
-   "ts": 1797259151000,
-   "source": "The Block",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
