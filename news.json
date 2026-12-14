@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15 00:45",
- "generatedAtMs": 1797266724316,
- "lastAttempt": "2026-12-15 00:45",
- "lastAttemptMs": 1797266724316,
+ "generatedAt": "2026-12-15 00:55",
+ "generatedAtMs": 1797267330269,
+ "lastAttempt": "2026-12-15 00:55",
+ "lastAttemptMs": 1797267330269,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 487
+   "count": 488
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 4,
+  "bull": 3,
   "bear": 4,
-  "neutral": 16,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "因一场离奇的软件故障，一笔沉睡十年的比特币财富正等待着被瓜分",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNajM5aUdQTWoxVmp6Ti1DTGhyOGxENkI2WTluOXFRU1pWNTg1TlhoSHJFMTlTNnpkSnd6SEQxT1BZb3F2UXRkRGJRRkl0OE1vMWZQb2FHWV96V0N1V2YtcXV3aGlMQTY4clYwWm1nWE5xQTNZYVdWT3d2X05lN002R01sbnpOVER3anVQOVI0SThDVk91OHA4OHlOajZ3T3dCNnJBYkpkekJ6X19kUkdJb2hDRWluQUlzekstV3NEY1UwN1lfakY5cG5obVR1MzEzSkI1TnppNjFpcFFnSUVpam1PRkFxZ2NS?oc=5",
+   "time": "2026-12-15 00:52",
+   "ts": 1797267160000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "5.71亿美元流入比特币ETF 此前78亿美元流出",
@@ -231,11 +240,11 @@
    "kind": "news"
   },
   {
-   "title": "比特币与美股相关性逼近历史新高 华尔街资产配置逻辑遭遇考验",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT25zZFI1RzM2MlV2Rk55Q3ZKWFZZRTNndTExNGtWQjFtcHlyT3VPVDBWeXVYZWJHNkhhV2dpU1ZUaHR2eDFqZlhBQmpNOEJvUTF2TWwyM1h1bFBqWHhBNkJOQl9neFZEQ0dmTXNqVU9IMHRKeGNIRV9UYjJ0b0VDUUVEYjJzYUlrS0Ixa2djX1pJSmhFd1NWTnhxdHBJemRfaEtzcVdYelBLdURDWUR4X3ViSG0?oc=5",
+   "title": "比特币与美股相关性逼近历史新高 华尔街资产配置逻辑遭遇考验 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxZDh0MEk2ay1CTktnS3BreXh3Vlo4cVRkTm9qMEZ5NmFXMHIyRzBYZmQ2bkVMVDhzd1I4eVExZnl3THBSYWNzcGtQbEhwTnFwRUpnVzRfcEliZVBURUJDa2hxQlQxMExlZ1FPM1dlcnA?oc=5",
    "time": "2026-12-14 23:42",
-   "ts": 1797262949000,
-   "source": "Google News · Moomoo",
+   "ts": 1797262920000,
+   "source": "Google News · 英为财情 Investing.com",
    "judge": "偏多",
    "kind": "news"
   },
@@ -255,15 +264,6 @@
    "ts": 1797262380000,
    "source": "Google News · CoinMarketCap",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "交易时刻：BTC等来ETF抄底资金，日韩股市回暖，反弹行情仍面临宏观考验",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NWGRrWWxtZld0Y0gyRlRjbzUwQWVnb3c0WFcxTkRBcUxPUXR0Qnl5ZUxHSWJENTA5WWtBUmZMUUUwUGotam1JNmlESWFqRHp0SXNCZ0ZlcjUwRWhGTGxoU2VKcDczSnkyVjZ4ejdUNEsteTJqdHJ3dWdkX0ZyanM?oc=5",
-   "time": "2026-12-14 23:31",
-   "ts": 1797262268000,
-   "source": "Google News · PANews",
-   "judge": "偏多",
    "kind": "news"
   },
   {
