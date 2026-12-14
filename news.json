@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-14 09:30",
- "generatedAtMs": 1797211838821,
- "lastAttempt": "2026-12-14 09:30",
- "lastAttemptMs": 1797211838821,
+ "generatedAt": "2026-12-14 11:39",
+ "generatedAtMs": 1797219583013,
+ "lastAttempt": "2026-12-14 11:39",
+ "lastAttemptMs": 1797219583013,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 483
+   "count": 482
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 2,
-  "bear": 4,
-  "neutral": 12,
+  "overall": "中性",
+  "bull": 1,
+  "bear": 1,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,129 +132,138 @@
    "kind": "okx"
   },
   {
-   "title": "以太坊核心开发者讨论抗量子新方案，拟于 2027 年一季度实现共识层升级",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2VRamhScmlYVFVBUFFodlAxbFVoVGFxNWY0M2tXR193OV9JVmZrZDZwQlhzenBHbnBySFhxR0JWR0x3cFgwMnFGYVM1b3hJdGR1Ujh0UGJheTNvWnllVFVld2d6cDhQTU5DWWNseFFlT3BialVwTGctd3RaZG0yWktnQWRiakxtck43eU1udUdVb3VQbDl5VHZtMGFwTlM2NzVyTVpRTnk4cFNp?oc=5",
-   "time": "2026-12-14 09:30",
-   "ts": 1797211801000,
+   "title": "数据：近 10 亿美元沉睡比特币转至抗量子地址",
+   "url": "https://www.chaincatcher.com/article/2312710",
+   "time": "2026-12-14 11:33",
+   "ts": 1797219224000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币现货 ETF 上周净流入 5.71 亿美元，终结连续六周净流出",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IajBfZkhjXy1udnpIYWVvejhhUjJsNURuNWVZaGNIUkJXSzV3UnZRZlJuenZobUZRbDZ5RTV1TkxYWGlqQUxMVVJ0ZXp1MWpuUnMzajVvX2steHpxdGJMeV9xWlQ1bHR5UEtUVTBoNmp6OHNrMDlibGF4TGZMU3c?oc=5",
+   "time": "2026-12-14 11:29",
+   "ts": 1797218999000,
+   "source": "Google News · PANews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "对AI的担忧促使比特币圈叛逆者与华尔街意外结盟",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPaExSRGFzV3FCNlFUX0loTnNHa05CUG9RZmN4ZmNFcmpuVHNaNVZwblNhMTFRQnA5aU9yZkI0dHpydWtNSzl2VXBCMG0ta2lnVHYxZHhjalVEUjRCbF9FYVRUNVBJeW8tQXFCRUVzN2pZQWRhd0Z0UXNkbTJZRTF6UWh3T2R0TjlHeDNIc1paMFhadHNJZ0tDRzI0QmZxcko5QnVDTHdNTENmbTdqbmlsRHZKUldKUm0xeFliU1FTN3c5d21mODRlQXBORGwyby1jUzQtaGxQempFeF9KNUY3SDExcWh1b29LMUxpdks1YmV1SHBtWlQzTFZIX3VNSGJJNmZ3X3FNSUhmTGVUYl95cVk2Z0dNb0dmZXgwR1FqQjgzWXJIRmZ0M3RibWcwMDliQ19WZXlWVno2bmt4b1A2SlNkeU4yYXhsSDZzag?oc=5",
+   "time": "2026-12-14 11:22",
+   "ts": 1797218520000,
+   "source": "Google News · 华尔街日报中文网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin, U.S. Treasury Bonds, and Quantum Computing: A Battle of Interests Over Crypto Assets",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUUdFdnRNN1BjZjNRcGtqOVY4aFhhZFlocDRqaDlaN3NyUlZrOHlaNTNvX0Zod3VEbnlIZEgxOWMtTGhiZXZZNDYyU1htMTlUTXE2cElTM3ZKeVNWTWxXQ0ZFMkVja0I3ZVgtRW9GNFZKSXR3UDJNVWJwcHFOdklDSVItbWFRUThqNWl6RFJURC1ES3VNSmc?oc=5",
+   "time": "2026-12-14 11:21",
+   "ts": 1797218466000,
    "source": "Google News · 深潮TechFlow",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "Hylo 计划逐步恢复 xBTC 等四个市场，xSOL 仍暂停",
-   "url": "https://www.chaincatcher.com/article/2312666",
-   "time": "2026-12-14 09:29",
-   "ts": 1797211758000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Alpha Modus 拟诉诸法律争夺 3,170 枚 BTC 控制权，Circle 承诺两年内分批购入 750 万美元 XTEN",
-   "url": "https://www.chaincatcher.com/article/2312665",
-   "time": "2026-12-14 09:26",
-   "ts": 1797211584000,
+   "title": "韩国业界建议韩元稳定币审核重偿付能力、轻银行持股",
+   "url": "https://www.chaincatcher.com/article/2312705",
+   "time": "2026-12-14 11:18",
+   "ts": 1797218310000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "加密政策每日观察：中国牵头制定全球首个法定数字货币 ISO 国际标准正式发布，确立硬件钱包安全基准",
-   "url": "https://www.chaincatcher.com/article/2312664",
-   "time": "2026-12-14 09:26",
-   "ts": 1797211576000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "10x Research：比特币抛售或已结束，但持续复苏尚待确认",
-   "url": "https://www.chaincatcher.com/article/2312658",
-   "time": "2026-12-14 09:05",
-   "ts": 1797210342000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Michael Saylor暗示将再买入比特币：“点不会恐慌”",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXZPbzZBSnBjaFZEYWI2ODNQTVo3WkRmRWRwSmM4bE9CRTNPMXp6SU5mbkhVSnJBbDNabkI0b01ONFh2MlFRUDQ3YmtBUWNIRlVEb1ZyVWZwWVJYOUxtMXBJVDJZdmJLSG1LMV9aUDNuclFDTG5KNGUySF9OaXhPb2llLWZqZ3JaajQ4?oc=5",
-   "time": "2026-12-14 09:00",
-   "ts": 1797210000000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "最新消息：比特币终于收出10周以来的首根周线阳线 📈",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDRSbEJpVkhSS01rWjJfZU15S0I5Q245QWtMOUh4LVFsbzJ0bGJfUHQ3LWV0NWtlaTQ5YWpIaGNzSGZaejVNUnROYWtpakFSTGZGeGZWeUN1dHo0NnJNeDNuenF3WnZCX25hc0JDYWpZMDhYcFc5d3FISzdNQTNVV0ZqTmltY0doNllPYnNMVHJWNkpMbldsS1Z5T1VFTzd5eUUxOGw5aGlBTlU0LXN5ek8wYzhuNkNYWnZN?oc=5",
-   "time": "2026-12-14 08:56",
-   "ts": 1797209801000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某大户清仓约 1932 万美元 ETH，亏损约 728 万美元",
-   "url": "https://www.chaincatcher.com/article/2312654",
-   "time": "2026-12-14 08:43",
-   "ts": 1797209022000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "韩国 40 至 50 岁投资者持有五大交易所超 60% 的加密资产，总额达 43.8 万亿韩元",
-   "url": "https://www.chaincatcher.com/article/2312649",
-   "time": "2026-12-14 08:27",
-   "ts": 1797208067000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "明尼阿波利斯联储主席：未见 AI 完全泡沫迹象，称与加密货币不同",
-   "url": "https://www.chaincatcher.com/article/2312648",
-   "time": "2026-12-14 08:25",
-   "ts": 1797207952000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 4.8 万震荡：10 周连跌悬顶，量子危机与 ETF 流出交织",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTJoTnV4UlRVbTRydmkxaXZRQkxtN3pWMVFkUUt4aW0xWW96ZGtKS1FGMFVCdEpjaG5NSDBqMGY3d1NjMnlIdThZb0Y1N1RlNVIwUU01OGUxUjR0a18tcUdWdU52Q3A1Y3ZMTGV0dkNOZ3N0cnVDWnRpMjB1bFB6RVJLSGJMUlhsR3VhVFJldnVUcDNHSXkwa2dRT2lLWjlYYUh0TUZPN3FFSEE4djdHUw?oc=5",
-   "time": "2026-12-14 08:25",
-   "ts": 1797207918000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "量子威胁逼近比特币，华尔街代币化进程未停",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbWgwTXdkcVNQMVI5c0lGb0hsak1SUXlmcGxLVktqbWhRb042OV9jckR4NktWa2l5Xzl0R2tQX094VlZxNjcwandSZnViaTBaekNta3g2YmVJdkdnRHpFOHRFTE8tV0ZORG5BMHNqRXJ0djZIQ2ZPZzF0bXNlanJ3bjFjalNfYUkxRlMyUjN4Qm85Q0lvZWh2TGFUX0FRamhWUGtlWnh3MWpmUFVHX1hHcw?oc=5",
-   "time": "2026-12-14 08:25",
-   "ts": 1797207916000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "120 亿圣诞期权压顶，比特币防御战打响 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FMVJJVmdMN3RVVkluYmxkdWZmSThuRS0teTFEU09MdGVvVnpnS1dGejBsbmtfQWhCNktZdFJPOG1ZbTZiYWNINFlRMTFfWURxWVVUazZBTGNHYVJiZlBpV0tJNGVTMWhpeGNzSUhlU3I?oc=5",
-   "time": "2026-12-14 08:25",
-   "ts": 1797207900000,
+   "title": "比特币徘徊于$47,000关口，利率忧虑与安全隐患持续压制市场 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwVzAtd2QwZmF3V1FZYWF6eE8tNWxaYnhuMVJTSHU2d2pTblhoajhlTkZOVHNiYlNhTVo0QldNMjVJM3NtMzBDc2VOVW9lYi0yNlBYOWd6blBvTTRlcWxEbHNjajN0WWQtdm9OYkM0c3o1ZkE?oc=5",
+   "time": "2026-12-14 11:04",
+   "ts": 1797217440000,
    "source": "Google News · 英为财情 Investing.com",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "Strategy 本季 STRC 回购超 20 亿美元",
-   "url": "https://www.chaincatcher.com/article/2312644",
-   "time": "2026-12-14 08:20",
-   "ts": 1797207629000,
+   "title": "以太坊瞄准 2027 年第一季度量子升级，Vitalik Buterin 打趣称其为“素数之年”",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1IzMEJaWXM1bGF0VzJHWDNFeHcyRDRxOHNuRGVjb2ZZd3hOZEFjemFQcTNCZ213ODgxTFlCbi0yblpCWHFReWlrM01ZX2tfUno3SGlUNUxVTUE5cXBTMWNVUXhOeGgwdlhOYzVRLWhiM0RoakVvWXhQbkF1Mlgzb3FvU0dzS0VsZlE4d3RJTVBMaG9jOWMxNTRacG82b3Y3QUEybjVpYw?oc=5",
+   "time": "2026-12-14 11:00",
+   "ts": 1797217200000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Cathie Wood：呼吁为比特币核心开发者提供前沿 AI 模型访问权限",
+   "url": "https://www.chaincatcher.com/article/2312697",
+   "time": "2026-12-14 10:59",
+   "ts": 1797217185000,
    "source": "链捕手",
-   "judge": "偏多",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：比特币持有者一周内从量子脆弱地址转出 300 亿美元",
+   "url": "https://www.chaincatcher.com/article/2312692",
+   "time": "2026-12-14 10:40",
+   "ts": 1797216037000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：沉睡超 6 年比特币巨鲸异动，转移 3901 枚 BTC，价值 1.86 亿美元",
+   "url": "https://www.chaincatcher.com/article/2312690",
+   "time": "2026-12-14 10:29",
+   "ts": 1797215399000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "RootData 数据：过去 7 日 Binance 链上资产净流出 2.89 亿美元，OKX 净流入 7.5 亿美元",
+   "url": "https://www.chaincatcher.com/article/2312689",
+   "time": "2026-12-14 10:28",
+   "ts": 1797215309000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-14 10:25",
+   "ts": 1797215113000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "开发者将开源 AI 模型 Brok 铭刻至比特币",
+   "url": "https://www.chaincatcher.com/article/2312685",
+   "time": "2026-12-14 10:12",
+   "ts": 1797214326000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Adam Back提出比特币升级设想：结合SPHINCS与P-521应对AI和量子计算风险",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHB5cjU1RWlJYXpGdEctak13V0w1RXFqYkRQX2F3d0FHOFlERTdOTmhGMmxnSUxFbUNuNF8wTE4wV1FSYkdnbGhROXNqYXlROFE2OThSU0hld3FNZ1pJN3JlMW1mb2x1Y1NGMDVzRng2MnVDZ014UnVqeDNhbGNtRkJSejRrMjRVUXNkLVlOcUpEQjQzMUdVVUxXQ01CZWZhLVE?oc=5",
+   "time": "2026-12-14 10:10",
+   "ts": 1797214212000,
+   "source": "Google News · 디지털투데이",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "加密板块涨跌互现，DeFi 板块涨近 2%，Layer2 及 NFT 板块小幅下跌",
+   "url": "https://www.chaincatcher.com/article/2312681",
+   "time": "2026-12-14 10:09",
+   "ts": 1797214199000,
+   "source": "链捕手",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -280,15 +289,6 @@
    "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
    "time": "2026-12-14 03:49",
    "ts": 1797191359000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
-   "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
-   "time": "2026-12-14 01:01",
-   "ts": 1797181302000,
    "source": "The Block",
    "judge": "中性",
    "kind": "news"
