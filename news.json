@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15 02:04",
- "generatedAtMs": 1797271488446,
- "lastAttempt": "2026-12-15 02:04",
- "lastAttemptMs": 1797271488446,
+ "generatedAt": "2026-12-15 02:14",
+ "generatedAtMs": 1797272095141,
+ "lastAttempt": "2026-12-15 02:14",
+ "lastAttemptMs": 1797272095141,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
-  "bear": 3,
+  "overall": "偏多",
+  "bull": 4,
+  "bear": 2,
   "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -150,15 +150,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币价格跌破4.7万美元，分析师指出4万美元可能是潜在支撑位",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSXlxbHpJV3VMM21GcEl2LURJNnNQb2kybGwwNzYxcEhuZ0VRMlFKODFTLXdYQmZCeDQ3UEJxT0M2dXp6U1BmbXA2Q3VyOUVoZ2h5TzY5d2Z4Tm9INGc2UklwRm9BMXZJUHhUcldsVk93R3JlaE45RzlxWGRzaDBRTVlGeGx4djVKc3oyX0o4MmhoWDJHOFdyN1piQkZnSUI2UHNvQnE2OVJEVkZoNldwUFRVX2RpVUVVeDdsdWNXSHUzSDZvX05kczY4RElveE5VWENsVTJNa3ZKZjBfbHVBRmhVSzZpaUE?oc=5",
-   "time": "2026-12-15 01:31",
-   "ts": 1797269504000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "url": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-15 01:27",
@@ -191,33 +182,6 @@
    "time": "2026-12-15 01:01",
    "ts": 1797267699000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "因一场离奇的软件故障，一笔沉睡十年的比特币财富正等待着被瓜分",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNajM5aUdQTWoxVmp6Ti1DTGhyOGxENkI2WTluOXFRU1pWNTg1TlhoSHJFMTlTNnpkSnd6SEQxT1BZb3F2UXRkRGJRRkl0OE1vMWZQb2FHWV96V0N1V2YtcXV3aGlMQTY4clYwWm1nWE5xQTNZYVdWT3d2X05lN002R01sbnpOVER3anVQOVI0SThDVk91OHA4OHlOajZ3T3dCNnJBYkpkekJ6X19kUkdJb2hDRWluQUlzekstV3NEY1UwN1lfakY5cG5obVR1MzEzSkI1TnppNjFpcFFnSUVpam1PRkFxZ2NS?oc=5",
-   "time": "2026-12-15 00:52",
-   "ts": 1797267160000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "5.71亿美元流入比特币ETF 此前78亿美元流出",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1BBOXd1a0RGN3pHQmplM0ZHdmNFTjBicjFYek9PMWdnN0JkYVU3ajdyRVp0X1RmZXc4eHVYYmlHbDIwLWw0LWRfRXdYSS15cVljWGpmVGVMdHh0X2lCdDFZamFKM0xSLXVhWFB6LTdGMEI5TWRvTmFZQW9QYWJaX3Vka29FUXJnSW1lX1RhMk9SRXpLVm1FQjF2T3hpRHlEX3BOcS1zOUg2bTg0?oc=5",
-   "time": "2026-12-15 00:40",
-   "ts": 1797266403000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "尽管账面亏损244.4亿美元 该对冲基金仍增持500枚比特币",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb09UeHVyRU1rMTVnX1hoWUdfcVBybGhYbXh2UkE4SFVIZnhSdEs3Tnl6ZTEtWHk5WE9SUGVYaTlaNlJQclhsZnk2NExJekxrSWFFZU5DandNalZKVjJSM0xEOE5yWFdxN3ItdF9WZ19ZS0FPVFRtRXVDQ1NNemNad3dwYnM5UHh6QmhrRzhiYXUyemZKODFnM0lNUWxJZUhUenZGcDQ5ZFc0dVdKN05HT3IyQ3VESWhHbzFBM0RsR2dkUHFocWdpbC1HV3FIYTA5dVdTcjdB?oc=5",
-   "time": "2026-12-15 00:40",
-   "ts": 1797266402000,
-   "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
   },
@@ -291,6 +255,42 @@
    "ts": 1797263393000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin Seen Supported by Leverage -- Market Talk",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMTR4M2NYR1VBWkVXeUducV9HLWdaSEwzdWlzMjJCRW5SVTNWemFZX0lVWHRmSXVmSHZnblExbFozdHQ5R1pSd0hBSVcyazU1WXZXX1k2djVQclJWV0FvSW9VVC1kVG1la2VjN2tqTkZNdktGRFB5N0RaY0pyMkZNMUczN1JFalBFWnJqaVlpY3ZjUXlQZ2VWUFVFUQ?oc=5",
+   "time": "2026-12-14 23:46",
+   "ts": 1797263177000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币与美股相关性逼近历史新高 华尔街资产配置逻辑遭遇考验 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxZDh0MEk2ay1CTktnS3BreXh3Vlo4cVRkTm9qMEZ5NmFXMHIyRzBYZmQ2bkVMVDhzd1I4eVExZnl3THBSYWNzcGtQbEhwTnFwRUpnVzRfcEliZVBURUJDa2hxQlQxMExlZ1FPM1dlcnA?oc=5",
+   "time": "2026-12-14 23:42",
+   "ts": 1797262920000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某新建地址从贝莱德与 Coinbase Prime 接收价值 1.69 亿美元比特币",
+   "url": "https://www.chaincatcher.com/article/2312869",
+   "time": "2026-12-14 23:33",
+   "ts": 1797262429000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "TAO在CMC数据中逆比特币日度走势变动+5.69%",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU2czZDBnQVpJUFFEdHdhb3BRU0xDaGlaM2NCaWx3NnRrLWIyaGR5Mll3eXVGU1BfU2NpT0RPWllhQjVMeEpEb0lWNFAzUFk0V2RpaVpyaENUSHJQTkduN0g5aHpxMGVfU2RhYTlXNDUyNV9R?oc=5",
+   "time": "2026-12-14 23:33",
+   "ts": 1797262380000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
    "kind": "news"
   }
  ],
