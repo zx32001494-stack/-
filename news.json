@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15 00:55",
- "generatedAtMs": 1797267330269,
- "lastAttempt": "2026-12-15 00:55",
- "lastAttemptMs": 1797267330269,
+ "generatedAt": "2026-12-15 01:05",
+ "generatedAtMs": 1797267936438,
+ "lastAttempt": "2026-12-15 01:05",
+ "lastAttemptMs": 1797267936438,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 488
+   "count": 489
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 3,
-  "bear": 4,
-  "neutral": 17,
+  "bear": 5,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI",
+   "url": "https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323",
+   "time": "2026-12-15 01:01",
+   "ts": 1797267699000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "因一场离奇的软件故障，一笔沉睡十年的比特币财富正等待着被瓜分",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNajM5aUdQTWoxVmp6Ti1DTGhyOGxENkI2WTluOXFRU1pWNTg1TlhoSHJFMTlTNnpkSnd6SEQxT1BZb3F2UXRkRGJRRkl0OE1vMWZQb2FHWV96V0N1V2YtcXV3aGlMQTY4clYwWm1nWE5xQTNZYVdWT3d2X05lN002R01sbnpOVER3anVQOVI0SThDVk91OHA4OHlOajZ3T3dCNnJBYkpkekJ6X19kUkdJb2hDRWluQUlzekstV3NEY1UwN1lfakY5cG5obVR1MzEzSkI1TnppNjFpcFFnSUVpam1PRkFxZ2NS?oc=5",
    "time": "2026-12-15 00:52",
@@ -156,6 +165,15 @@
    "ts": 1797266402000,
    "source": "Google News · Bitcoin News",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "鲸鱼抛售15,051枚ETH，亏损740万美元，其空头却获利2,400万美元",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNTRZb2JBXzBNSFVkVTZScEpZNE5RNm5GeWpNVlh3REJkQ0V1SHN2dnEtbk11TlZNbVItblF0MlpyLXJrQTd6SlhiOXlDV3BvTlpPaVVuUFZheG9xQzRjRV9aTXowb2ZzOVRMXzJIR2RhWXozSlRpZkhqNDdtek90ejVBazNHa3I1dDV1SUpBVDRrd1VTZjg1YjR0cjlhSVJTbGdLb0kxTFRpWXlQanNVMkQ1bEFvRUt1SkY0eVY0azlrVlc5SE9tNVRR?oc=5",
+   "time": "2026-12-15 00:40",
+   "ts": 1797266400000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -258,15 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "TAO在CMC数据中逆比特币日度走势变动+5.69%",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU2czZDBnQVpJUFFEdHdhb3BRU0xDaGlaM2NCaWx3NnRrLWIyaGR5Mll3eXVGU1BfU2NpT0RPWllhQjVMeEpEb0lWNFAzUFk0V2RpaVpyaENUSHJQTkduN0g5aHpxMGVfU2RhYTlXNDUyNV9R?oc=5",
-   "time": "2026-12-14 23:33",
-   "ts": 1797262380000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Crypto exchange Kraken launches onchain USDC loans backed by bitcoin",
    "url": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
    "time": "2026-12-14 23:16",
@@ -282,15 +291,6 @@
    "ts": 1797259151000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-   "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-14 21:22",
-   "ts": 1797254574000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
