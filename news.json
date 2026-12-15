@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15 18:12",
- "generatedAtMs": 1797329533961,
- "lastAttempt": "2026-12-15 18:12",
- "lastAttemptMs": 1797329533961,
+ "generatedAt": "2026-12-15 21:37",
+ "generatedAtMs": 1797341840327,
+ "lastAttempt": "2026-12-15 21:37",
+ "lastAttemptMs": 1797341840327,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 593
+   "count": 635
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,262 +35,262 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 7,
-  "neutral": 9,
+  "bear": 6,
+  "neutral": 20,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
-   "title": "欧易关于 ACE 异常增发事件的处理公告",
-   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
-   "time": "2026-12-09 18:20",
-   "ts": 1796811611084,
+   "title": "欧易关于 ZIL 置换的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-support-zil-crypto-migration",
+   "time": "2026-12-15 18:35",
+   "ts": 1797330956253,
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ACE 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
-   "time": "2026-12-09 17:50",
-   "ts": 1796809811163,
-   "source": "OKX 公告 · 下线",
+   "title": "关于 EWY 相关产品进入 Post-only 阶段的公告",
+   "url": "https://www.okx.com/zh-hans/help/ewy-corporate-action-update-post-only-phase",
+   "time": "2026-12-15 11:54",
+   "ts": 1797306873924,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "关于 EWT 相关产品进入 Post-only 阶段的公告",
+   "url": "https://www.okx.com/zh-hans/help/ewt-corporate-action-update-post-only-phase",
+   "time": "2026-12-15 11:13",
+   "ts": 1797304400968,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "关于 EWT 和 EWY 年末大额现金分红合约调整金额的公告",
+   "url": "https://www.okx.com/zh-hans/help/ewt-and-ewy-year-end-distributions-cash-adjustment-amounts-for-affected-contracts",
+   "time": "2026-12-15 07:31",
+   "ts": 1797291069931,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "OKX 将于 2026年12月15日对 Nitro Spreads 进行计划维护 (1)",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-perform-scheduled-maintenance-on-nitro-spreads-on-dec-15-2026",
+   "time": "2026-12-14 21:22",
+   "ts": 1797254577398,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易闪赚持币赚币：持有指定代币，瓜分 500,000 USDT 奖励",
+   "url": "https://www.okx.com/zh-hans/help/okx-hold-to-earn-hold-select-tokenised-stocks-to-share-500000-usdt",
+   "time": "2026-12-14 18:03",
+   "ts": 1797242629342,
+   "source": "OKX 公告 · 活动",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "关于按大额现金分红规则处理 EWT 年末分配并暂停相关产品交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-process-the-ewt-year-end-distribution-as-a-large-cash-dividend-and-suspend-trading-in-affected-products",
+   "time": "2026-12-14 17:51",
+   "ts": 1797241861603,
+   "source": "OKX 公告 · 交易更新",
    "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
-   "time": "2026-12-02 16:00",
-   "ts": 1796198422056,
-   "source": "OKX 公告 · 下线",
+   "title": "关于按大额现金分红规则处理 EWY 年末分配并暂停相关产品交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-process-the-ewy-year-end-distribution-as-a-large-cash-dividend-and-suspend-trading-in-affected-products",
+   "time": "2026-12-14 17:50",
+   "ts": 1797241840804,
+   "source": "OKX 公告 · 交易更新",
    "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 VELODROME 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
-   "time": "2026-10-23 18:30",
-   "ts": 1792751410619,
+   "title": "CFX (Conflux) 链上赚币服务受影响通知",
+   "url": "https://www.okx.com/zh-hans/help/cfx-conflux-onchain-earn-service-impact-notice",
+   "time": "2026-12-14 12:50",
+   "ts": 1797223856704,
+   "source": "OKX 公告 · 赚币借贷",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于上线 TradFi 永续合约 BYD、LENOVO、KBLAMINATES 以及 NIO 的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-byd-lenovo-kblaminates-and-nio",
+   "time": "2026-12-14 11:50",
+   "ts": 1797220223382,
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "2026 年末礼品公告",
-   "url": "https://www.okx.com/en-us/help/2026",
-   "time": "2026-10-02 20:06",
-   "ts": 1790942784190,
-   "source": "OKX 公告 · 公告",
+   "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
+   "url": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
+   "time": "2026-12-15 21:35",
+   "ts": 1797341702000,
+   "source": "The Block",
    "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易 WebSocket 8443 端口下线公告",
-   "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
-   "time": "2026-09-30 16:53",
-   "ts": 1790758418444,
-   "source": "OKX 公告 · API",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 DORA、ICX、STORJ、ZEUS、ELF 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
-   "time": "2026-09-23 18:00",
-   "ts": 1790157613684,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 部分 USD 现货交易对下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-aeon-usd-spot-trading-pair",
-   "time": "2026-09-23 15:00",
-   "ts": 1790146816439,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于部分 USD 现货交易对下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-selected-usd-spot-trading-pairs",
-   "time": "2026-09-10 19:00",
-   "ts": 1789038013041,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易将进行 USD 现货交易对迁移 (1)",
-   "url": "https://www.okx.com/en-us/help/okx-is-consolidating-usd-and-usdc-spot-order-books-effective-september-30-2026",
-   "time": "2026-09-02 22:25",
-   "ts": 1788359156370,
-   "source": "OKX 公告 · 公告",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "比特币升至4.5万美元上方，较日内低点回升1.8%。",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1La1pSODlzWktsc0ZxQTNCN2UybGJyejJjX1ZUeExMcjlwbk1vV2lWS1NZUGdITDU5bWp4aWY4a25Qb0pvQ2lJc0QxN0h0UTZLcUZvd3NB?oc=5",
-   "time": "2026-12-15 18:05",
-   "ts": 1797329115000,
-   "source": "Google News · BlockBeats",
-   "judge": "偏多",
    "kind": "news"
   },
   {
-   "title": "数据：BTC 突破 45000 美元",
-   "url": "https://www.chaincatcher.com/article/2313102",
-   "time": "2026-12-15 18:03",
-   "ts": 1797329030000,
+   "title": "Evernorth 自纳斯达克上市以来增持约 2500 万枚 XRP，总持仓逾 5 亿枚",
+   "url": "https://www.chaincatcher.com/article/2313162",
+   "time": "2026-12-15 21:33",
+   "ts": 1797341632000,
    "source": "链捕手",
    "judge": "偏多",
    "kind": "news"
   },
   {
-   "title": "Ethlabs联创：以太坊验证者后量子迁移预计将分为三个阶段",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50OUNNNVVGQzdqeENDb1ZqanAwRlRJTlZFaVJURTFWNV9KQWlQOUNXX2tfQnh4MS04ODJ4WmdwQUctaUhBUDRJRUZLYUdmM1dhZzlISHhn?oc=5",
-   "time": "2026-12-15 17:58",
-   "ts": 1797328701000,
+   "title": "数据：疑似同一巨鲸的四个新地址从币安提取 9856 枚 ETH，现浮盈 19 万美元",
+   "url": "https://www.chaincatcher.com/article/2313160",
+   "time": "2026-12-15 21:32",
+   "ts": 1797341573000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BitGo CEO：比特币采用有状态 SHRINCS 签名将损害自身",
+   "url": "https://www.chaincatcher.com/article/2313159",
+   "time": "2026-12-15 21:31",
+   "ts": 1797341507000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
+   "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
+   "time": "2026-12-15 21:31",
+   "ts": 1797341462000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "英格兰银行发布英镑系统性稳定币最终政策，单一产品临时发行上限初定为 400 亿英镑",
+   "url": "https://www.chaincatcher.com/article/2313155",
+   "time": "2026-12-15 21:25",
+   "ts": 1797341158000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Michael Saylor：比特币正在打折，现价较 200 周均线低 33.3%",
+   "url": "https://www.chaincatcher.com/article/2313154",
+   "time": "2026-12-15 21:24",
+   "ts": 1797341094000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "英国央行维持系统性英镑稳定币 400 亿英镑上限",
+   "url": "https://www.chaincatcher.com/article/2313151",
+   "time": "2026-12-15 21:15",
+   "ts": 1797340535000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Glassnode：美元指数八次从高点下跌 5% 后比特币均在 90 天内上涨",
+   "url": "https://www.chaincatcher.com/article/2313150",
+   "time": "2026-12-15 21:13",
+   "ts": 1797340422000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "分析：比特币两日跌 7%，卖压从期货去杠杆转向现货主动抛售",
+   "url": "https://www.chaincatcher.com/article/2313149",
+   "time": "2026-12-15 21:12",
+   "ts": 1797340337000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Swissquote 使用后量子签名完成 USDC 转账",
+   "url": "https://www.chaincatcher.com/article/2313147",
+   "time": "2026-12-15 21:02",
+   "ts": 1797339762000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Garrett Jin 向币安存入 1.2 亿枚 USDT",
+   "url": "https://www.chaincatcher.com/article/2313146",
+   "time": "2026-12-15 21:01",
+   "ts": 1797339717000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm",
+   "url": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
+   "time": "2026-12-15 21:00",
+   "ts": 1797339600000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Glassnode：美元测试四年下降趋势上沿，比特币回落",
+   "url": "https://www.chaincatcher.com/article/2313143",
+   "time": "2026-12-15 20:57",
+   "ts": 1797339463000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "彭博分析师：铜、比特币、股票和债券或面临均值回归，年底前下行风险可能加快",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zY3RBSHl6UldSeURjZzQ5SlBwcXc5eG1Rd0RLUncwdVpQSElXaFNKbVJ5SzlRVTM0eDBZYXpEbGJqeUxmazV6aWluVGE0RmdIZ2hHbFVB?oc=5",
+   "time": "2026-12-15 20:44",
+   "ts": 1797338699000,
    "source": "Google News · BlockBeats",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
-   "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-15 17:48",
-   "ts": 1797328107000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
+   "title": "Bitcoin Under Pressure Again -- WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHRQT2lFNmJuVlRTRm94T3UweG1KVU5SWE9PbHZSWm0yRTMzTEVSNnVyYWw0U0ZyamM4ZmJoUGdfcmMzY1dTOGdoS0wtUUFuOGh5MHp3VE1QaEtEQXlrTkNhTmszYzhtcDVKcDdtOG5EdzJtZldvdlIwOUgxZWphcGNxbXZZY1gy?oc=5",
+   "time": "2026-12-15 20:43",
+   "ts": 1797338580000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
    "kind": "news"
   },
   {
-   "title": "Binance 永续 ETH 在 1,377.00 美元挂出约 1,094.05 万美元卖单",
-   "url": "https://www.chaincatcher.com/article/2313097",
-   "time": "2026-12-15 17:34",
-   "ts": 1797327256000,
+   "title": "贝莱德欧洲比特币 ETP IB1T 规模约 11 亿美元，持有约 2.34 万枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2313138",
+   "time": "2026-12-15 20:38",
+   "ts": 1797338331000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "11月PPI即将登场，美元升破106大关！黄金重返3700美元，比特币重挫4% 提供者Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPZ00xUmJWbEMtWDlTU185YV9xZUQzUUl1Sm52UWxUWmlhMk91eFRZeG5kRnZMcnh5RlBsbUk5aUwxbWFqSUhhcTFlOGdIdDl5d1NHdnZxNmJvS1UzOU9KZkRlbnBEcnZ2Yl92WUpiaEI?oc=5",
-   "time": "2026-12-15 17:30",
-   "ts": 1797327000000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "日本金融厅：拟将部分信托型稳定币纳入“旅行规则”监管",
-   "url": "https://www.chaincatcher.com/article/2313092",
-   "time": "2026-12-15 17:29",
-   "ts": 1797326994000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "法国央行与 Euroclear 本周将启动首批代币化商业票据发行",
-   "url": "https://www.chaincatcher.com/article/2313089",
-   "time": "2026-12-15 17:20",
-   "ts": 1797326458000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "日本自民党建议本财年内制定国债代币化路线图",
-   "url": "https://www.chaincatcher.com/article/2313087",
-   "time": "2026-12-15 17:16",
-   "ts": 1797326213000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "亚股收评 | AI抛售潮卷土重来！台股重挫近千点，比特币失守4.5万美元 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYeFNwYnFUM2R5LTVKX2ZFdVB2MkNTeTRjUmxnQlFCbFVRbUlodmttXzNVTFRWV01Ca21vRHBhTkdoSkhIamVNeDNlU0NpNHZUOE8yamgwZXdTbEpmb3BJbFV3eWNnODlyc2VyQzRkeWg?oc=5",
-   "time": "2026-12-15 17:12",
-   "ts": 1797325920000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "突然，大跳水！超14万人爆仓，比特币怎么了？",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWR0Wl9nOXV6RFpUMjJ4Qkt3bk91am93YW4xQVJKNkFOdWdGdnZGQTE0QVd4ZWdzMmN5TXk2TWtPVEotdDFsOUlaX20xZHRrODBrOTNrMGRfN2NEQXhrQlRfRUZYNXNtYVRQaU9vRGZDT3pVVG5ZelFRU2d2Z0dmZWR3WVJHRjI1WUhmRA?oc=5",
-   "time": "2026-12-15 17:07",
-   "ts": 1797325620000,
-   "source": "Google News · 21财经",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Oracle云服务销售大涨；PPI数据即将公布；比特币下跌——市场动向解析 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kOWFCbENfdkRkemlwTkNibF9kYml0dXg3Y25xRmFqdW9ITlJQQUxnb3VPMkhhY3U3VEtFc0VoMkFsdEV2LUxtQXFmZzh4bjdETlhzQm9QdEZmNkhyR2pwQmxWQkNZaTE3MGc?oc=5",
-   "time": "2026-12-15 17:02",
-   "ts": 1797325320000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy 比特币战略专家：比特币或将在 4 万至 6 万美元区间横盘 6 至 12 个月",
-   "url": "https://www.chaincatcher.com/article/2313080",
-   "time": "2026-12-15 16:53",
-   "ts": 1797324826000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析师：BTC 近两日下跌约 7%，现货卖压已超过永续合约",
-   "url": "https://www.chaincatcher.com/article/2313076",
-   "time": "2026-12-15 16:40",
-   "ts": 1797324005000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
-   "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
-   "time": "2026-12-15 16:38",
-   "ts": 1797323912000,
+   "title": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
+   "url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+   "time": "2026-12-15 20:03",
+   "ts": 1797336226000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "宏观不利因素加剧 比特币跌破4万5000美元",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IRDBBVHcyaHkyMXYyZ0ZvcWNoR2NTRkZvRDMwUXM0TXNYZi1GZTR4T2s1WkNPcklsNDhDbkhJOE9DUXRPdVc2aWs4UU9nemVWU0IyWnpyZkw2aWViZjl6MnY0Ymw0S25tUGRacW1mUQ?oc=5",
-   "time": "2026-12-15 16:37",
-   "ts": 1797323844000,
-   "source": "Google News · 联合早报",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-   "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-15 15:49",
-   "ts": 1797320953000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
-   "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
-   "time": "2026-12-15 15:20",
-   "ts": 1797319259000,
-   "source": "The Block",
-   "judge": "中性",
    "kind": "news"
   }
  ],
