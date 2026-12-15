@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 01:30",
- "generatedAtMs": 1797355847293,
- "lastAttempt": "2026-12-16 01:30",
- "lastAttemptMs": 1797355847293,
+ "generatedAt": "2026-12-16 01:40",
+ "generatedAtMs": 1797356452194,
+ "lastAttempt": "2026-12-16 01:40",
+ "lastAttemptMs": 1797356452194,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 665
+   "count": 666
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 2,
-  "bear": 3,
-  "neutral": 14,
+  "bear": 2,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
+   "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+   "time": "2026-12-16 01:37",
+   "ts": 1797356249000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美国参议员：仍支持五年内每年购入 20 万枚 BTC、总计 100 万枚的战略储备",
+   "url": "https://www.chaincatcher.com/article/2313216",
+   "time": "2026-12-16 01:31",
+   "ts": 1797355916000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "币安将下架 PNUT",
    "url": "https://www.chaincatcher.com/article/2313215",
    "time": "2026-12-16 01:13",
@@ -179,8 +197,8 @@
   {
    "title": "黄金年内跌近14%、比特币暴跌近46%！2026年两大“价值储藏”资产双双失灵，美债为何反成资金新宠？",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hMm1ZWmlpdGNYZ3RhSk9zbkxzNW5YQTNQTS1FNVY5Y0tMWVQtVEVpTDJpOXhONE95RFRVR2NDdERpdkVWRnljR3VrcmVZbHo1VmVkclVWYnBKNHlYa2VGd3hmT0hIZVlOMHBiNw?oc=5",
-   "time": "2026-12-16 00:54",
-   "ts": 1797353655000,
+   "time": "2026-12-16 00:55",
+   "ts": 1797353726000,
    "source": "Google News · FX168财经",
    "judge": "偏空",
    "kind": "news"
@@ -249,15 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "近6万枚比特币流出Taproot，Ledger事后分析报告详细说明了软件缺陷",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTFFuaUdSTjUwNzBuMlB1XzlvSms1eVNpRXhJdTVvMl9KNzY2enZ0eG1meU5NejhPVXpVM3F5cWZPNWNwUzdZMEM4aWtEVVhZOWxVZ0Y4SERMa2NQY3lqaGJRMkxNMGVsZmN0THpSN0wyUFFHYlZ0ZWExRldnN0ZWWmd6aXBuRlR4N0FuQWNOOXk5aXNGOEd4V19qTllPVkdnaWxwVk5aRXZZSnlGVDFTYUxaMzFCdkg1VXc2a2NrbE5XQnBzWUE0LTk1dGdxS2J2MUE?oc=5",
-   "time": "2026-12-16 00:16",
-   "ts": 1797351407000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "K33：约60.7%比特币流通供应处于亏损，比例创2015年以来新高",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWJxXzZZM0JDc1hHeldKVjZjZ3UtU0duSmxUbENUTjlGSDZwbS1ERllsUnFEYTlWcUNBWHJPbWNZdWptdjNnQ01VZmdPZkRTY2h6Q2M5UkNxNWE5SUhuaWZsMTkyRV9GR0Z0LTdocnpJSXJ2dXcwUTN1ZXhJRFIzTnNubE94MWpuS1NsMEZzYWltOGRZMUNUQzZReHNLY1E?oc=5",
    "time": "2026-12-16 00:13",
@@ -280,15 +289,6 @@
    "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
    "time": "2026-12-16 00:00",
    "ts": 1797350400000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
-   "url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
-   "time": "2026-12-15 21:59",
-   "ts": 1797343172000,
    "source": "The Block",
    "judge": "中性",
    "kind": "news"
