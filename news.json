@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15 09:07",
- "generatedAtMs": 1797296852349,
- "lastAttempt": "2026-12-15 09:07",
- "lastAttemptMs": 1797296852349,
+ "generatedAt": "2026-12-15 09:20",
+ "generatedAtMs": 1797297629330,
+ "lastAttempt": "2026-12-15 09:20",
+ "lastAttemptMs": 1797297629330,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 505
+   "count": 509
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "Hyperliquid 地址 0x1f250d...f925 反手做多 BTC 2,125 枚，名义价值 9,689.79 万美元",
+   "url": "https://www.chaincatcher.com/article/2312955",
+   "time": "2026-12-15 09:10",
+   "ts": 1797297022000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某巨鲸两地址 9 小时买入 2477.66 枚 ETH，12.12 以来累计建仓 4026.56 枚 ETH 价值 584.3 万美元",
+   "url": "https://www.chaincatcher.com/article/2312952",
+   "time": "2026-12-15 09:08",
+   "ts": 1797296928000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Kraken推出由Aave提供支持的比特币链上抵押借贷服务",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aTmJOMFRoN1NyOEd3NVpfYTlIYXNnOVdkUGszTS1ybHlJdDJTYnVmRmpxdEVPZ291dnRzMVV1SHM1MjdZR1huRm41emU4eTVkTFU2RjVR?oc=5",
+   "time": "2026-12-15 09:01",
+   "ts": 1797296516000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Strike创始人：反对冻结中本聪持有的比特币",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXQ0IwZGx5VTFWa0dqeHlxOE81Tlg1NG9mWkpMM0FvYW9nM1cybnFKUDJmTnhZN1NHUDVjVjZVQUJGejVvWi1pTzI2Mjl4UXd2WDVJbWRR?oc=5",
+   "time": "2026-12-15 09:00",
+   "ts": 1797296420000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：借款 1.31 亿枚 USDT 的借贷巨鲸再次被清算 7321.6 枚 ETH，约合 1006 万美元",
    "url": "https://www.chaincatcher.com/article/2312951",
    "time": "2026-12-15 08:59",
@@ -159,20 +195,47 @@
    "kind": "news"
   },
   {
-   "title": "沉睡 13 年比特币苏醒：3 枚金条现身，涨幅超 3.8 万倍",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YRmh0SE1LbmtISlpmRjFzYjRWaUJxRlJ4UnJvQTNIMGVYWGVRcFFmd19WeXV3VmgxTTlxYjJsWGg3T3dTUko0MmFJSWg2Q19NcHZHZGVvNHVzdmE1?oc=5",
+   "title": "量子威胁下比特币风险敞口骤降82.4 万枚_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fcUJfRllXcXl5MjlxaUE3Zlh1SWw1WWQ1OXExLUdsWURiNkZuRXZ4bFRkMXBMRkxtdXNPX05pMHZaaFNEcGdpZzJkX1BaU2xpLWlvQ3B3WVNFc0dISXk5bA?oc=5",
    "time": "2026-12-15 08:43",
-   "ts": 1797295405000,
-   "source": "Google News · Moomoo",
+   "ts": 1797295409000,
+   "source": "Google News · 证券之星",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "比特币看跌至 1 万美元，分析师警告股市将成下一个目标",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSGpWaVlzZ2h3UjFILTh4V1VqNUU1cVVjUE1tMjByYXZoenZQUFU5LUhEbklhc0FkZ3NTaFFOQnFqVEFLQndvWW1hWUFWYnFock1sUmg1VlcxWmpYejFUUEN6S1h6X2hTY0VVeWpUSW9vZTlSRnItZldrYVBZQTJFYVpLRWxTam9xa0JsanFGUHJ2N0p4MzQ1a3ZRLVZaWms5SFVSaDRLendXeDFQSW9N?oc=5",
+   "title": "沉睡 13 年比特币苏醒：3 枚金条现身，涨幅超3.8 万倍_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ma0E5Zklwc3dWblFKci1VNzhHVTZZV0NjZTJJdFBQVXF5cjhNRGJrZHppeXNiU2h3NVdwOXBGNkwzckt3MHV4OVJCREF1RHVXNDN6TnQyTENxQ2h4dFdYNA?oc=5",
+   "time": "2026-12-15 08:43",
+   "ts": 1797295405000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币看跌至1 万美元，分析师警告股市将成下一个目标_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ld24zY3ZGM3RNMWpBTm9XOG9jTnpqNVJXX0I2cFNCbVNKWHY1WGFtdHVWaEZpYTc5UlUzSnc1UjZLdUl3a3VFNmFtVFlSNkJuWkxsclZqTWRmYzI3eGgzeA?oc=5",
    "time": "2026-12-15 08:43",
    "ts": 1797295403000,
-   "source": "Google News · Moomoo",
+   "source": "Google News · 证券之星",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "科技股暴跌拖累BTC 失守 4.5 万美元，多头清算近2.8 亿美元_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4djFZN0N6Sl9ndVNwWjctcjZiZWdqNF92TzB3Q2pvVVh6QkNjVUxPMDBTbzFISzBRcll0bUl4ZEdiRnBfaC1VV1lHbTJxaXVNakdQZ1hlcWg2T0FRcmJhbw?oc=5",
+   "time": "2026-12-15 08:43",
+   "ts": 1797295398000,
+   "source": "Google News · 证券之星",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币跌向4.5 万，MSTR(MSTR.US) 等关联股集体创52 周新低_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByQ1N5U01nSnNMMGo1Qms2WUphaHZCcmkzM2pscTFJM1Vkc2lqZXVxTWdZY3puY2g1eExVcDA4dUJETWxfX3F1UmlXbWljYTZkMFBXN3dBZWJqMGx2Y1pYRQ?oc=5",
+   "time": "2026-12-15 08:43",
+   "ts": 1797295396000,
+   "source": "Google News · 证券之星",
    "judge": "偏空",
    "kind": "news"
   },
@@ -192,69 +255,6 @@
    "ts": 1797295306000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美国加密货币协会向 CFTC 提交监管建议：呼吁交易所隔离客户资产并公开储备证明",
-   "url": "https://www.chaincatcher.com/article/2312944",
-   "time": "2026-12-15 08:33",
-   "ts": 1797294826000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币开发者：提出 Golditree 软分叉方案，拟分两个阶段引入后量子签名机制",
-   "url": "https://www.chaincatcher.com/article/2312938",
-   "time": "2026-12-15 08:15",
-   "ts": 1797293759000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Solana 公布后量子升级进展，原型集群维持 1.8 万 TPS",
-   "url": "https://www.chaincatcher.com/article/2312932",
-   "time": "2026-12-15 08:05",
-   "ts": 1797293126000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "早报｜以太坊过去 24 小时下跌 5.8%；FDIC 通过稳定币最终规则：单一交易对手敞口不得超 40%",
-   "url": "https://www.chaincatcher.com/article/2312930",
-   "time": "2026-12-15 08:00",
-   "ts": 1797292818000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "接驳国企高压电疯狂挖比特币 山西男半年盗电141.7万度判囚6年",
-   "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPbmlPcUJTQ2ZZVHRjanRRc0ZUSVdNSTl6bzUzLXE1NHAyN0l5WnFEWWJmejZ2cTEzTFlzWXVLZ0s5YmRMd1NiNTFwZzhFMUFLVmtfd3ZYS3J5R3VQblYzVDREWk9ET1hWc0dvTlRyOFF0dEJHbDhmWkgxVkpXZWV5VHBzYms1NXhxX2lfLV9HZVpqWXFHZHRlT2t5alM3eHdRd1c3WjZ5cnpzTHBTYXRVWWJKZFhSaVU1bExHdVgzQzVZM3RfTjB1eXlnYUpfQnZ3VkFjMDJBYTRSckhpWlh4UERCSzlvLW1CQ1paVzV6cDN6TURTcHdXOUZIcHo5SU9sR1VPbHJkcVo3alBnYUtCQmh2akh6TFdPT1lMVDZxY1YyUlgwVm16YzRJNXc5U01oVmVRYnZmUXhpYjQyQ0Y3QlZNMExBT1NHSkZKVHJLYWc4aU15cG5UUkJtUDY5OFlESFdVZ1kxN3RFM3hNQkpwRkJSZjduRTdXVkxmMUxZX1RiV1l4TlJKQnExV2o4TGUzbFRoTGEwTVFVcEtTY3dYSk5MdFg5TmIyMlV0SUphdw?oc=5",
-   "time": "2026-12-15 08:00",
-   "ts": 1797292800000,
-   "source": "Google News · 香港01",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币一度跳水的密码学大地震，究竟是怎么回事？ #刘润",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcG1MQkxGQ2U4akNHb29NU1BpMFg3QnlHUTY4Q1lfdlRqZ0VVQ2thWHNETVNPOWswTlpFWmsxLUNQUG5neUQ2TFc0cE14NXBwdTdzeV91NlU3VXN4ZlBiUEdNejBMSkVMazlOVWZtTGtOSTZCYnp3T3JETkNTZ0tER3pvUmxSYVFWV19JYQ?oc=5",
-   "time": "2026-12-15 07:54",
-   "ts": 1797292487000,
-   "source": "Google News · Sohu",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Arthur Hayes：美元流动性改善或将推动比特币上涨，利好环境有望延续至明年 3 月",
-   "url": "https://www.chaincatcher.com/article/2312928",
-   "time": "2026-12-15 07:50",
-   "ts": 1797292256000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
