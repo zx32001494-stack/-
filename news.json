@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 03:54",
- "generatedAtMs": 1797364455790,
- "lastAttempt": "2026-12-16 03:54",
- "lastAttemptMs": 1797364455790,
+ "generatedAt": "2026-12-16 04:04",
+ "generatedAtMs": 1797365062291,
+ "lastAttempt": "2026-12-16 04:04",
+ "lastAttemptMs": 1797365062291,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 1,
   "bear": 7,
-  "neutral": 19,
+  "neutral": 20,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -146,6 +146,15 @@
    "time": "2026-12-16 03:10",
    "ts": 1797361843000,
    "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：5个新钱包从币安及OKX提取约1.4万枚ETH",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPczRVcjE2d3F0d3pvQ2lmRXdFX2h2aG52N1dpMlh5cHdpVkYwSnVFM0lTOFNaNGxfTU1GQTVXd2hnTlJrN1BVMHJSS3ZQTnVMWlgwdks1anZ5amFBTjRpcHRkX0kybzFGZFpiMjlaWVQ3bjlPRW9ZOEc4UWQ0aUJCZnVuSQ?oc=5",
+   "time": "2026-12-16 03:02",
+   "ts": 1797361339000,
+   "source": "Google News · CryptoRank",
    "judge": "中性",
    "kind": "news"
   },
@@ -273,15 +282,6 @@
    "ts": 1797354233000,
    "source": "Google News · Moomoo",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "SparkLend 以太坊债务 10 天内回升 62%",
-   "url": "https://www.chaincatcher.com/article/2313211",
-   "time": "2026-12-16 01:00",
-   "ts": 1797354026000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
