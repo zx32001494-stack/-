@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 01:10",
- "generatedAtMs": 1797354637315,
- "lastAttempt": "2026-12-16 01:10",
- "lastAttemptMs": 1797354637315,
+ "generatedAt": "2026-12-16 01:20",
+ "generatedAtMs": 1797355242098,
+ "lastAttempt": "2026-12-16 01:20",
+ "lastAttemptMs": 1797355242098,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 664
+   "count": 665
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 5,
-  "neutral": 12,
+  "bear": 4,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,29 @@
    "kind": "okx"
   },
   {
+   "title": "币安将下架 PNUT",
+   "url": "https://www.chaincatcher.com/article/2313215",
+   "time": "2026-12-16 01:13",
+   "ts": 1797354839000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "阿联酋 Mashreq 银行在手机银行 App 中上线比特币交易",
    "url": "https://www.chaincatcher.com/article/2313212",
    "time": "2026-12-16 01:05",
    "ts": 1797354332000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Gemini称，为满足拟议中$5,000万零售收益率产品的赎回需求，可能会出售比特币",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVjVpeFBHazU5c3VWU1JWZDhUOFFJZjFNdFkzdE9MdGsxQ2kzaTRnblY5YkZqQmpjd2U5blpZZzZaYmlHS25wSGhxTWQtUUVUdF9SNUxMRkJLTnhSUDdtVFZOSUZtV0QzSTRicTdVZXlVUnJFSWFRSkwyMTlXWUxjUUpvYXJwV2tJZ0tKSnd0dm1QSUdMMHFsTUc1dy1zT3FiMUpYNnlR?oc=5",
+   "time": "2026-12-16 01:03",
+   "ts": 1797354233000,
+   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -249,30 +267,12 @@
    "kind": "news"
   },
   {
-   "title": "Average Bitcoin Losses Hit Highest Since 2016 -- Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTTZXcTdvbkJ2UFlFVDNiMjNmR0MyWnhSYVVtLVJXWWx3a2VWTWRVOWlPUW41YnZFZWkyQTV3bkZSX1JaZk9mZTN1NjJXRlo0MWZJRWFhLUIyWFB3VnM2ZGNjTjN4azJqSkR5d1E0VC1ac3ZiUGpFMmJFUVBXWF9ocW9GR3VPRmZnX1JSSWYwNlBoZl9ad0NRcVR4SUgzWkdlN3YyM2ZHcDhOdw?oc=5",
-   "time": "2026-12-16 00:05",
-   "ts": 1797350726000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
    "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
    "time": "2026-12-16 00:05",
    "ts": 1797350702000,
    "source": "The Block",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 在美国推出股票永续合约，首批上线 57 个标的",
-   "url": "https://www.chaincatcher.com/article/2313203",
-   "time": "2026-12-16 00:03",
-   "ts": 1797350636000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
