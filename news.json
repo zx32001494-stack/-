@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 03:13",
- "generatedAtMs": 1797362035307,
- "lastAttempt": "2026-12-16 03:13",
- "lastAttemptMs": 1797362035307,
+ "generatedAt": "2026-12-16 03:23",
+ "generatedAtMs": 1797362639920,
+ "lastAttempt": "2026-12-16 03:23",
+ "lastAttemptMs": 1797362639920,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 669
+   "count": 670
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 6,
+  "bull": 2,
+  "bear": 7,
   "neutral": 19,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,11 +132,20 @@
    "kind": "okx"
   },
   {
-   "title": "数据：5个新钱包从币安及OKX提取约1.4万枚ETH",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPczRVcjE2d3F0d3pvQ2lmRXdFX2h2aG52N1dpMlh5cHdpVkYwSnVFM0lTOFNaNGxfTU1GQTVXd2hnTlJrN1BVMHJSS3ZQTnVMWlgwdks1anZ5amFBTjRpcHRkX0kybzFGZFpiMjlaWVQ3bjlPRW9ZOEc4UWQ0aUJCZnVuSQ?oc=5",
-   "time": "2026-12-16 03:02",
-   "ts": 1797361339000,
-   "source": "Google News · CryptoRank",
+   "title": "策略高管承认STRC超额发行，比特币亏损达260亿美元",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHZUeFMtVzBNM0hEaUJOZDY2ci0zR0JKeG1POEJ6UUZaWS1JZVI2Y3Vlek5HM2VBcXUxT0VBZXRVWi0zMW1DT2N3MXluUnVFQVpqdlYxVUpCdWhSQ0lpSmYzclAxYlpOTVQ2NmxGWmx0ZkdnZGpIWW9zZnNmNGFLRGdHQUtjY2EtZ0RTaTlQQzBLRWFVbjRYTnFUVm9sWmVhWTJEX3FNWnp4eXpkQTVpeW1RXzd6VkpMRnVv?oc=5",
+   "time": "2026-12-16 03:19",
+   "ts": 1797362383000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+   "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-16 03:10",
+   "ts": 1797361843000,
+   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   },
@@ -231,15 +240,6 @@
    "kind": "news"
   },
   {
-   "title": "今日加密新闻：加密黑客攻击损失达创纪录的96亿美元，比特币跌破4.5万美元",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZVHdPTWZ0ZFdXVTBBbVppaVMyekZINkRHbUJGMWV1OUZGVUh6TjVmYTNITndOWDBCaUNMd0xCaVRxM1RkbzlRRnNacWJmZy1JT0ZnZTI2cXRaenR2dHFuQk0xN1V6X3dXd2huRXBJTUduVEdUQWpEYTV6TFhJeUk?oc=5",
-   "time": "2026-12-16 01:29",
-   "ts": 1797355766000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "币安将下架 PNUT",
    "url": "https://www.chaincatcher.com/article/2313215",
    "time": "2026-12-16 01:13",
@@ -276,21 +276,21 @@
    "kind": "news"
   },
   {
+   "title": "黄金年内跌近14%、比特币暴跌近46%！2026年两大“价值储藏”资产双双失灵，美债为何反成资金新宠？",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hMm1ZWmlpdGNYZ3RhSk9zbkxzNW5YQTNQTS1FNVY5Y0tMWVQtVEVpTDJpOXhONE95RFRVR2NDdERpdkVWRnljR3VrcmVZbHo1VmVkclVWYnBKNHlYa2VGd3hmT0hIZVlOMHBiNw?oc=5",
+   "time": "2026-12-16 00:55",
+   "ts": 1797353726000,
+   "source": "Google News · FX168财经",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
    "time": "2026-12-16 00:39",
    "ts": 1797352795000,
    "source": "The Block",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
-   "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
-   "time": "2026-12-16 00:05",
-   "ts": 1797350702000,
-   "source": "The Block",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
