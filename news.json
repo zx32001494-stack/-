@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 04:04",
- "generatedAtMs": 1797365062291,
- "lastAttempt": "2026-12-16 04:04",
- "lastAttemptMs": 1797365062291,
+ "generatedAt": "2026-12-16 04:30",
+ "generatedAtMs": 1797366635626,
+ "lastAttempt": "2026-12-16 04:30",
+ "lastAttemptMs": 1797366635626,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 671
+   "count": 673
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 7,
-  "neutral": 20,
+  "bear": 9,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Gemini或将抛售比特币，因其股价跌破1美元",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaVR1VW5HWjVDbUlySmtySW1XQVRzLXlqLTV6cGpzQV9hM3JxYXg3dXNTT1ZjbklKVFFQcXBNMjJkU2hicnRwdFZQYWc2NDBUZE9SUGJwXzExd0lOSXVEY2EyV3pTM0dyWEltbnNqcnkyTXAwTEpYMzVhYXVUUXlKZkZuNFhrTTlISC1WVWpDN1pvTTZmMmktbU51NVVzUUZ3YWJfczdhWTE?oc=5",
+   "time": "2026-12-16 04:19",
+   "ts": 1797365960000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Gemini 股价跌破 1 美元，拟议 5000 万美元收益产品或需出售比特币偿付投资者",
+   "url": "https://www.chaincatcher.com/article/2313230",
+   "time": "2026-12-16 04:10",
+   "ts": 1797365451000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊 Glamsterdam 升级在最终测试网上线",
+   "url": "https://www.chaincatcher.com/article/2313229",
+   "time": "2026-12-16 04:05",
+   "ts": 1797365129000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "策略高管承认STRC超额发行，比特币亏损达260亿美元",
@@ -255,33 +282,6 @@
    "ts": 1797355766000,
    "source": "Google News · CoinMarketCap",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "币安将下架 PNUT",
-   "url": "https://www.chaincatcher.com/article/2313215",
-   "time": "2026-12-16 01:13",
-   "ts": 1797354839000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "阿联酋 Mashreq 银行在手机银行 App 中上线比特币交易",
-   "url": "https://www.chaincatcher.com/article/2313212",
-   "time": "2026-12-16 01:05",
-   "ts": 1797354332000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Gemini称，为满足拟议中$5,000万零售收益率产品的赎回需求，可能会出售比特币",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVjVpeFBHazU5c3VWU1JWZDhUOFFJZjFNdFkzdE9MdGsxQ2kzaTRnblY5YkZqQmpjd2U5blpZZzZaYmlHS25wSGhxTWQtUUVUdF9SNUxMRkJLTnhSUDdtVFZOSUZtV0QzSTRicTdVZXlVUnJFSWFRSkwyMTlXWUxjUUpvYXJwV2tJZ0tKSnd0dm1QSUdMMHFsTUc1dy1zT3FiMUpYNnlR?oc=5",
-   "time": "2026-12-16 01:03",
-   "ts": 1797354233000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
    "kind": "news"
   },
   {
