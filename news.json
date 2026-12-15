@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-16 05:21",
- "generatedAtMs": 1797369666544,
- "lastAttempt": "2026-12-16 05:21",
- "lastAttemptMs": 1797369666544,
- "fetchOk": true,
- "partial": false,
+ "generatedAt": "2026-12-16 05:31",
+ "generatedAtMs": 1797370271923,
+ "lastAttempt": "2026-12-16 05:31",
+ "lastAttemptMs": 1797370271923,
+ "fetchOk": false,
+ "partial": true,
  "sources": [
   {
    "name": "OKX 官方公告",
@@ -18,8 +18,8 @@
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "name": "Cointelegraph",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 9,
-  "neutral": 18,
+  "bull": 2,
+  "bear": 7,
+  "neutral": 19,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -141,15 +141,6 @@
    "kind": "news"
   },
   {
-   "title": "Gemini或将抛售比特币，因其股价跌破1美元",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaVR1VW5HWjVDbUlySmtySW1XQVRzLXlqLTV6cGpzQV9hM3JxYXg3dXNTT1ZjbklKVFFQcXBNMjJkU2hicnRwdFZQYWc2NDBUZE9SUGJwXzExd0lOSXVEY2EyV3pTM0dyWEltbnNqcnkyTXAwTEpYMzVhYXVUUXlKZkZuNFhrTTlISC1WVWpDN1pvTTZmMmktbU51NVVzUUZ3YWJfczdhWTE?oc=5",
-   "time": "2026-12-16 04:19",
-   "ts": 1797365960000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Gemini 股价跌破 1 美元，拟议 5000 万美元收益产品或需出售比特币偿付投资者",
    "url": "https://www.chaincatcher.com/article/2313230",
    "time": "2026-12-16 04:10",
@@ -168,29 +159,11 @@
    "kind": "news"
   },
   {
-   "title": "策略高管承认STRC超额发行，比特币亏损达260亿美元",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHZUeFMtVzBNM0hEaUJOZDY2ci0zR0JKeG1POEJ6UUZaWS1JZVI2Y3Vlek5HM2VBcXUxT0VBZXRVWi0zMW1DT2N3MXluUnVFQVpqdlYxVUpCdWhSQ0lpSmYzclAxYlpOTVQ2NmxGWmx0ZkdnZGpIWW9zZnNmNGFLRGdHQUtjY2EtZ0RTaTlQQzBLRWFVbjRYTnFUVm9sWmVhWTJEX3FNWnp4eXpkQTVpeW1RXzd6VkpMRnVv?oc=5",
-   "time": "2026-12-16 03:19",
-   "ts": 1797362383000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
    "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-16 03:10",
    "ts": 1797361843000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：5个新钱包从币安及OKX提取约1.4万枚ETH",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPczRVcjE2d3F0d3pvQ2lmRXdFX2h2aG52N1dpMlh5cHdpVkYwSnVFM0lTOFNaNGxfTU1GQTVXd2hnTlJrN1BVMHJSS3ZQTnVMWlgwdks1anZ5amFBTjRpcHRkX0kybzFGZFpiMjlaWVQ3bjlPRW9ZOEc4UWQ0aUJCZnVuSQ?oc=5",
-   "time": "2026-12-16 03:02",
-   "ts": 1797361339000,
-   "source": "Google News · CryptoRank",
    "judge": "中性",
    "kind": "news"
   },
@@ -222,48 +195,12 @@
    "kind": "news"
   },
   {
-   "title": "陶哲轩：比特币可能要完蛋了",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQY1daMUowcWxVcDBrMGNOVXZMek94QUJfVFdZajdSR25ld21YdkNBOWRSdEN3NHIyVHZiUjliazdZNWpISzREZHk1ckN6R0ZZLXpTcmxYSkJiOEtYc2NsRTBDSGZBMEdOejFFWi1pYzdEZXl3SjRIOTEtek01dVNNd1hlbVBsMTQ0bGxzaWlNb2dQRUFfcTFDUmlWMkJtT0pJRDJjVnlZMzctZ1hhNy1MVk9PdlVvemRqdXhrLTNiajg0a3pjM19uZEstN1JYa0R2Uk1LSEdOd25zLTZCUzJ2Tmhpc2FQUmp2MGp1YXdXeWFaTGoycTdTYUR6Yw?oc=5",
-   "time": "2026-12-16 02:03",
-   "ts": 1797357812000,
-   "source": "Google News · TradesMax.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
    "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-16 02:03",
    "ts": 1797357812000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Ledger将Bitcoin Taproot漏洞归因于随机数错误",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYUFmbVBuTGdRY2VaMGhFZHE5dWF0QjJobkd2SVoyVEpxZ3RZWUJTd3lYNzNfR1hvd3hwZFU2YXRwb2Zuc0dsOTRteFhUdDltSExCcnd2NUE2S1E0ZjhmMFBrRjNzazVna3pVWm5xTmxvNjEwOFdiQTdObFI0c0xpS3BzZ0JMUFhqZ1FnWXlRcw?oc=5",
-   "time": "2026-12-16 02:00",
-   "ts": 1797357600000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Michael Saylor称比特币正在“打折”，BTC价格较Strategy平均持仓成本低40%",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaF94RUlSNVhpcDQ1Sk5KdzFrclZYaWRoTU5JbmhEZWVqd0hWWF9mUWNfbjFzUVh2M0tZa0RWOXlDOEZoNzlwcXJZck9Iekd1OGJuSG16LXRTU3JKZy1od3IwZ3RCUFNwR29ZcmNuSkFkVGRBdEd2MGdWdHhuN2ZOS0RDS1l2MFZtOWhsTlFvczhFNTJQVXhCTEUzQQ?oc=5",
-   "time": "2026-12-16 01:46",
-   "ts": 1797356774000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币价格奋力守住4.5万美元关口，多头遭遇3.49亿美元强制平仓重创",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbzlhNUJaREMyaHFjWkRZb0xfN3hXUjUydmNPT2hQSGQxSmdmME1aLUZaZ1d5V0lkVWF0clFjdzVTQW92dDdPSTJYSnozZkVQNTJzMFk0dkozQUx5czYxaTJ0Vm1ESlNfMVhRcjlGWUU4WmtsOHBBbnBjdmQzZHFNQmpZdkppS09qYnFUeXhWQXM3c2tiekx4TDZLdDM4ZnZjNUh0NHA0SHpCVXZPbkJOcnRZYk5LVVowRXdLcXlIMjk5UkhTdDFCYjZlU0hscTZFMG9Gak1VRUtFckFuVHlRdmVvMXN0TEg1amR3VmRaUEd2VXRCam9tZjdB?oc=5",
-   "time": "2026-12-16 01:45",
-   "ts": 1797356754000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -285,11 +222,74 @@
    "kind": "news"
   },
   {
+   "title": "币安将下架 PNUT",
+   "url": "https://www.chaincatcher.com/article/2313215",
+   "time": "2026-12-16 01:13",
+   "ts": 1797354839000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "阿联酋 Mashreq 银行在手机银行 App 中上线比特币交易",
+   "url": "https://www.chaincatcher.com/article/2313212",
+   "time": "2026-12-16 01:05",
+   "ts": 1797354332000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "SparkLend 以太坊债务 10 天内回升 62%",
+   "url": "https://www.chaincatcher.com/article/2313211",
+   "time": "2026-12-16 01:00",
+   "ts": 1797354026000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Chainlink 上线纽交所实时市场数据，覆盖超 30 万亿美元美股与 ETF",
+   "url": "https://www.chaincatcher.com/article/2313210",
+   "time": "2026-12-16 00:42",
+   "ts": 1797352974000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
    "time": "2026-12-16 00:39",
    "ts": 1797352795000,
    "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：K33 60.7% 的比特币流通供应处于亏损状态",
+   "url": "https://www.chaincatcher.com/article/2313205",
+   "time": "2026-12-16 00:07",
+   "ts": 1797350868000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase 在美国推出股票永续合约，首批上线 57 个标的",
+   "url": "https://www.chaincatcher.com/article/2313203",
+   "time": "2026-12-16 00:03",
+   "ts": 1797350636000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "ZKSync 报告以太坊证明中位生成时间低于 1 秒",
+   "url": "https://www.chaincatcher.com/article/2313201",
+   "time": "2026-12-15 23:50",
+   "ts": 1797349843000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   }
