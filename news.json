@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15 09:30",
- "generatedAtMs": 1797298233821,
- "lastAttempt": "2026-12-15 09:30",
- "lastAttemptMs": 1797298233821,
+ "generatedAt": "2026-12-15 09:40",
+ "generatedAtMs": 1797298841049,
+ "lastAttempt": "2026-12-15 09:40",
+ "lastAttemptMs": 1797298841049,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 509
+   "count": 512
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 3,
-  "bear": 6,
-  "neutral": 9,
+  "bear": 4,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "Four Pillars：消除量子安全隐忧，或成 2027 年加密市场复苏的最大催化剂",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYS1uUTVRTlpGM0M0YWJWRUo1dVBvS2wyby1jVGZBN0E2WDNjT09fMFJsb3BVTHlMcU9hOTRFZTZmRDN1Z2FZOFNEUUlaVkxrYmtwSFhENUxDak0wSXpNVEF5bGtRSVViWEtRWHFBRlA4bFo2Uk40eUM0MkhsSkdzZg?oc=5",
+   "time": "2026-12-15 09:37",
+   "ts": 1797298672000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Aguila Trades 开设 1500 枚 BTC 的 40 倍多单",
+   "url": "https://www.chaincatcher.com/article/2312963",
+   "time": "2026-12-15 09:35",
+   "ts": 1797298546000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "OKX 创始人 Star：密码学安全是数字文明共同基础",
+   "url": "https://www.chaincatcher.com/article/2312962",
+   "time": "2026-12-15 09:32",
+   "ts": 1797298347000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "24H热门币种与要闻｜比特币跌破4.6万美元、以太坊跌破1400美元；纽约等24州起诉CFTC阻止预测市场新规（12月15日）",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FYUh1S28tQzF6cktPOEhPMUF4bE5MczB3Vm00WUhrTlJNN25UNW8yLV9QT2puZkN1LTlHWlFLUk5kbW5ObXlxUlotd1lUbTZ2TWhyeQ?oc=5",
+   "time": "2026-12-15 09:28",
+   "ts": 1797298094000,
+   "source": "Google News · Odaily星球日报",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "美国 NEAR、ZEC 现货 ETF 单日合计净流出 129.02 万美元",
    "url": "https://www.chaincatcher.com/article/2312959",
    "time": "2026-12-15 09:23",
@@ -204,57 +240,21 @@
    "kind": "news"
   },
   {
+   "title": "Metaplanet再次向Coinbase Prime转入1410枚BTC",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxaDI2Wms2c25DcUJwdkVzNTVaWkgwU1Z4N05JOVVKYjBxTmFQQmZndEJoYzFMZDhBcGFKOFhwWXNmNVRidTIxb3lrazZPR3JzWDJEREVB?oc=5",
+   "time": "2026-12-15 08:48",
+   "ts": 1797295692000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：Metaplanet 向 Coinbase Prime 转入 1410 枚 BTC",
    "url": "https://www.chaincatcher.com/article/2312949",
    "time": "2026-12-15 08:47",
    "ts": 1797295662000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "量子威胁下比特币风险敞口骤降82.4 万枚_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fcUJfRllXcXl5MjlxaUE3Zlh1SWw1WWQ1OXExLUdsWURiNkZuRXZ4bFRkMXBMRkxtdXNPX05pMHZaaFNEcGdpZzJkX1BaU2xpLWlvQ3B3WVNFc0dISXk5bA?oc=5",
-   "time": "2026-12-15 08:43",
-   "ts": 1797295409000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "沉睡 13 年比特币苏醒：3 枚金条现身，涨幅超 3.8 万倍",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcWI4TFZBMXlNTTI5elhvS3hWWmxfX3ppS1ZvamcwUFpGYVVvekdSQTlZYmxscDV1ajcwWGIyczVoX2FYU3oxdDM0Q1BfeGFvbjVBMDhLNkx3dUNUVkJGNkJSWGRXZU1WbEl6dGJ1ckpZcVpoelZ3SUNOWnpERlRDUVVzbEJtS2NmMHBtRFFKVlc3VXp2dzFJTVBhNWtvam0tMWltLS1YcUlNN0VWOVFxT1pwQQ?oc=5",
-   "time": "2026-12-15 08:43",
-   "ts": 1797295405000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币看跌至1 万美元，分析师警告股市将成下一个目标_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ld24zY3ZGM3RNMWpBTm9XOG9jTnpqNVJXX0I2cFNCbVNKWHY1WGFtdHVWaEZpYTc5UlUzSnc1UjZLdUl3a3VFNmFtVFlSNkJuWkxsclZqTWRmYzI3eGgzeA?oc=5",
-   "time": "2026-12-15 08:43",
-   "ts": 1797295403000,
-   "source": "Google News · 证券之星",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "科技股暴跌拖累BTC 失守 4.5 万美元，多头清算近2.8 亿美元_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4djFZN0N6Sl9ndVNwWjctcjZiZWdqNF92TzB3Q2pvVVh6QkNjVUxPMDBTbzFISzBRcll0bUl4ZEdiRnBfaC1VV1lHbTJxaXVNakdQZ1hlcWg2T0FRcmJhbw?oc=5",
-   "time": "2026-12-15 08:43",
-   "ts": 1797295398000,
-   "source": "Google News · 证券之星",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币跌向4.5 万，MSTR(MSTR.US) 等关联股集体创52 周新低_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByQ1N5U01nSnNMMGo1Qms2WUphaHZCcmkzM2pscTFJM1Vkc2lqZXVxTWdZY3puY2g1eExVcDA4dUJETWxfX3F1UmlXbWljYTZkMFBXN3dBZWJqMGx2Y1pYRQ?oc=5",
-   "time": "2026-12-15 08:43",
-   "ts": 1797295396000,
-   "source": "Google News · 证券之星",
-   "judge": "偏空",
    "kind": "news"
   },
   {
