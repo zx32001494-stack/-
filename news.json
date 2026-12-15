@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15 07:13",
- "generatedAtMs": 1797290004356,
- "lastAttempt": "2026-12-15 07:13",
- "lastAttemptMs": 1797290004356,
+ "generatedAt": "2026-12-15 08:54",
+ "generatedAtMs": 1797296090488,
+ "lastAttempt": "2026-12-15 08:54",
+ "lastAttemptMs": 1797296090488,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 496
+   "count": 508
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 6,
-  "neutral": 10,
+  "bull": 2,
+  "bear": 5,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,128 @@
    "kind": "okx"
   },
   {
-   "title": "周二「开门黑」，比特币跌破4.6万美元，美股三大股指集体收跌超1%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50a3dIVmxQOTloQ3RPb1VsOG5SY0I1UnlzNG1SYkJPUjlKRmRxUzdEeUZIazE2Vk4zalEtSC05NmI2MEwwUWNvRWU0NndoT3pJTE5jZVpn?oc=5",
-   "time": "2026-12-15 07:03",
-   "ts": 1797289380000,
-   "source": "Google News · BlockBeats",
+   "title": "数据：Metaplanet 向 Coinbase Prime 转入 1410 枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2312949",
+   "time": "2026-12-15 08:47",
+   "ts": 1797295662000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币再度下挫，KAIA、ZEC 等山寨币跌幅扩大",
+   "url": "https://www.chaincatcher.com/article/2312947",
+   "time": "2026-12-15 08:42",
+   "ts": 1797295343000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某巨鲸 400 枚 BTC 多仓持有 18 小时后被全部清算",
+   "url": "https://www.chaincatcher.com/article/2312946",
+   "time": "2026-12-15 08:41",
+   "ts": 1797295306000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "美国加密货币协会向 CFTC 提交监管建议：呼吁交易所隔离客户资产并公开储备证明",
+   "url": "https://www.chaincatcher.com/article/2312944",
+   "time": "2026-12-15 08:33",
+   "ts": 1797294826000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币开发者：提出 Golditree 软分叉方案，拟分两个阶段引入后量子签名机制",
+   "url": "https://www.chaincatcher.com/article/2312938",
+   "time": "2026-12-15 08:15",
+   "ts": 1797293759000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Solana 公布后量子升级进展，原型集群维持 1.8 万 TPS",
+   "url": "https://www.chaincatcher.com/article/2312932",
+   "time": "2026-12-15 08:05",
+   "ts": 1797293126000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "早报｜以太坊过去 24 小时下跌 5.8%；FDIC 通过稳定币最终规则：单一交易对手敞口不得超 40%",
+   "url": "https://www.chaincatcher.com/article/2312930",
+   "time": "2026-12-15 08:00",
+   "ts": 1797292818000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "接驳国企高压电疯狂挖比特币 山西男半年盗电141.7万度判囚6年",
+   "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPbmlPcUJTQ2ZZVHRjanRRc0ZUSVdNSTl6bzUzLXE1NHAyN0l5WnFEWWJmejZ2cTEzTFlzWXVLZ0s5YmRMd1NiNTFwZzhFMUFLVmtfd3ZYS3J5R3VQblYzVDREWk9ET1hWc0dvTlRyOFF0dEJHbDhmWkgxVkpXZWV5VHBzYms1NXhxX2lfLV9HZVpqWXFHZHRlT2t5alM3eHdRd1c3WjZ5cnpzTHBTYXRVWWJKZFhSaVU1bExHdVgzQzVZM3RfTjB1eXlnYUpfQnZ3VkFjMDJBYTRSckhpWlh4UERCSzlvLW1CQ1paVzV6cDN6TURTcHdXOUZIcHo5SU9sR1VPbHJkcVo3alBnYUtCQmh2akh6TFdPT1lMVDZxY1YyUlgwVm16YzRJNXc5U01oVmVRYnZmUXhpYjQyQ0Y3QlZNMExBT1NHSkZKVHJLYWc4aU15cG5UUkJtUDY5OFlESFdVZ1kxN3RFM3hNQkpwRkJSZjduRTdXVkxmMUxZX1RiV1l4TlJKQnExV2o4TGUzbFRoTGEwTVFVcEtTY3dYSk5MdFg5TmIyMlV0SUphdw?oc=5",
+   "time": "2026-12-15 08:00",
+   "ts": 1797292800000,
+   "source": "Google News · 香港01",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币一度跳水的密码学大地震，究竟是怎么回事？ #刘润",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcG1MQkxGQ2U4akNHb29NU1BpMFg3QnlHUTY4Q1lfdlRqZ0VVQ2thWHNETVNPOWswTlpFWmsxLUNQUG5neUQ2TFc0cE14NXBwdTdzeV91NlU3VXN4ZlBiUEdNejBMSkVMazlOVWZtTGtOSTZCYnp3T3JETkNTZ0tER3pvUmxSYVFWV19JYQ?oc=5",
+   "time": "2026-12-15 07:54",
+   "ts": 1797292487000,
+   "source": "Google News · Sohu",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Arthur Hayes：美元流动性改善或将推动比特币上涨，利好环境有望延续至明年 3 月",
+   "url": "https://www.chaincatcher.com/article/2312928",
+   "time": "2026-12-15 07:50",
+   "ts": 1797292256000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Tom Lee 旗下 Fundstrat：区块链迎成熟时刻，代币化将重塑金融结算体系",
+   "url": "https://www.chaincatcher.com/article/2312927",
+   "time": "2026-12-15 07:49",
+   "ts": 1797292196000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Vitalik：以太坊应将目标安全级别定为 160 位",
+   "url": "https://www.chaincatcher.com/article/2312926",
+   "time": "2026-12-15 07:49",
+   "ts": 1797292182000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：VanEck 过去 15 小时从 Coinbase 收到 28.323 枚 BTC 和 1961 枚 HYPE，并向 Gemini 存入 730.121 枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2312925",
+   "time": "2026-12-15 07:47",
+   "ts": 1797292067000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊下跌近6%，价格低于关键均线，空头动能占据主导",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaTRfdkZhSFVsR01RR29mUWxaNG5aMzhFQnQ5Y192dmRZS1EyVlRpbXRVdjBPanpYcmZGTVFzWHdlVXRnNEVXZzBvMkJaWmpBY2VBOUs1T0pnOXZnQTFBeFZRazdld3c0STRoWFVYNjY1T2NWRUszaXpBclNEa3BNZS12WW5yWGRLYmYzdGp6RG82OUZaMTl2Y2NaUG5uNTZJaGc?oc=5",
+   "time": "2026-12-15 07:42",
+   "ts": 1797291771000,
+   "source": "Google News · Traders Union",
    "judge": "偏空",
    "kind": "news"
   },
@@ -150,129 +267,12 @@
    "kind": "news"
   },
   {
-   "title": "比特币价格上涨2.5%，终结9周跌势",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN1pKbF95ZDVGOGYwRHZtM254Qm5NYkwybDY2Mm15bXBKQXlOazVGTWxMbmVVQlQ0eFBVUm5za0x2amZvQ3RnSU54aUtOXzRxX04zNU94SHFCUlFINk9sYTJwU2xsSU5FRFJteFVSaS1ZcW53cFBZRDRhaFlVTTQ3X0dpTi1FdkpESGpCWU96Z09LNV9naFI4YlhLTkFTN3lLMkE?oc=5",
-   "time": "2026-12-15 06:51",
-   "ts": 1797288664000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：SOL 跌破 55 美元",
-   "url": "https://www.chaincatcher.com/article/2312923",
-   "time": "2026-12-15 06:47",
-   "ts": 1797288435000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 全网合约持仓量 24h 减少 5.55%",
-   "url": "https://www.chaincatcher.com/article/2312922",
-   "time": "2026-12-15 06:42",
-   "ts": 1797288123000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 跌破 1400 美元",
-   "url": "https://www.chaincatcher.com/article/2312919",
-   "time": "2026-12-15 06:33",
-   "ts": 1797287619000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 跌破 46000 美元",
-   "url": "https://www.chaincatcher.com/article/2312918",
-   "time": "2026-12-15 06:33",
-   "ts": 1797287614000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：TRM Labs：今年加密资产被盗近 90 亿美元，约为去年三倍",
-   "url": "https://www.chaincatcher.com/article/2312915",
-   "time": "2026-12-15 06:03",
-   "ts": 1797285826000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美国 OCC 在 1 月 18 日新规生效前开放稳定币牌照申请",
-   "url": "https://www.chaincatcher.com/article/2312913",
-   "time": "2026-12-15 05:35",
-   "ts": 1797284157000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Franklin Templeton 成代币化美债最大发行人，链上 AUM 达 32 亿美元",
-   "url": "https://www.chaincatcher.com/article/2312912",
-   "time": "2026-12-15 05:30",
-   "ts": 1797283853000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "为降低成本，男子私接高压线为200余台比特币“挖矿机”供电，半年盗电141万度，获刑6年；微信新功能来了丨三工晨报",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtWjdBcFlqME1QRW9LSjFDYi1ZTkFwblZiWEJOTkdsbmg1dnowQl9ZSTFyM0F6ZC1lbGwwdmdrOUlVaERCWFV2b2RyT3VEbEhpTVFsb1Q2UlJHYXNvWXIwVg?oc=5",
-   "time": "2026-12-15 05:30",
-   "ts": 1797283800000,
-   "source": "Google News · ThePaper.cn",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "US disrupts Akira ransomware network following $3M USDT seizure",
    "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-15 05:27",
    "ts": 1797283626000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Peter Schiff 与量子计算专家辩论比特币抗量子能力",
-   "url": "https://www.chaincatcher.com/article/2312909",
-   "time": "2026-12-15 05:15",
-   "ts": 1797282933000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Babylon 活跃比特币质押量下降约 90%",
-   "url": "https://www.chaincatcher.com/article/2312906",
-   "time": "2026-12-15 05:10",
-   "ts": 1797282649000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy 将优先股回购上限提高至 50 亿美元",
-   "url": "https://www.chaincatcher.com/article/2312905",
-   "time": "2026-12-15 05:10",
-   "ts": 1797282638000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Bitmine与Strive继续买入加密货币 账面亏损数十亿",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM0ZkSmhmRzdZVVV1MzJyRDBBejgxWS1DSDJiUEJOX2ZjYzlMczFvajBSSXRlZjRwSzk5aUlMTHUxQ1F0cmR2NldMNlU4ZkZZT0RDa0pZQkpFOS1nQ1dhVGVNbzB4WUJtM0RxbHVqb080WlNlYWtsd3U5MU5nSElQUXNVUjF1c2FZdUwxcUlPaE5fREs0MlpJSHNtN1MzTGs0Q1paZDVfRldCVGU1YW9lMFc3TXQ1QQ?oc=5",
-   "time": "2026-12-15 04:50",
-   "ts": 1797281401000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
    "kind": "news"
   },
   {
