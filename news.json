@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15 08:54",
- "generatedAtMs": 1797296090488,
- "lastAttempt": "2026-12-15 08:54",
- "lastAttemptMs": 1797296090488,
+ "generatedAt": "2026-12-15 09:07",
+ "generatedAtMs": 1797296852349,
+ "lastAttempt": "2026-12-15 09:07",
+ "lastAttemptMs": 1797296852349,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 508
+   "count": 505
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,24 +35,15 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 5,
-  "neutral": 12,
+  "bear": 6,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
-   "title": "OKX 将于 2026年12月15日对 Nitro Spreads 进行计划维护 (1)",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-perform-scheduled-maintenance-on-nitro-spreads-on-dec-15-2026",
-   "time": "2026-12-14 21:22",
-   "ts": 1797254577398,
-   "source": "OKX 公告 · 交易更新",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
    "title": "欧易关于 ACE 异常增发事件的处理公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-announces-ace-user-protection-and-repurchase-plan",
+   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
    "time": "2026-12-09 18:20",
    "ts": 1796811611084,
    "source": "OKX 公告 · 下线",
@@ -61,7 +52,7 @@
   },
   {
    "title": "欧易关于 ACE 现货下线的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-delist-ace-spot-trading-pairs",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
    "time": "2026-12-09 17:50",
    "ts": 1796809811163,
    "source": "OKX 公告 · 下线",
@@ -69,35 +60,8 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于上线 STRN/USDT (Saturn) 现货交易的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-list-strn-usdt-strn-for-spot-trading",
-   "time": "2026-12-09 12:00",
-   "ts": 1796788811166,
-   "source": "OKX 公告 · 上新",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于上线 BTC、ETH 简易期权的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-lists-btc-and-eth-simple-options",
-   "time": "2026-12-04 19:46",
-   "ts": 1796384770667,
-   "source": "OKX 公告 · 交易更新",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "关于简易期权持仓参考价格展示口径调整的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/notice-on-changes-to-reference-prices-displayed-for-simple-options-positions",
-   "time": "2026-12-03 19:04",
-   "ts": 1796295867785,
-   "source": "OKX 公告 · 交易更新",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
    "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
    "time": "2026-12-02 16:00",
    "ts": 1796198422056,
    "source": "OKX 公告 · 下线",
@@ -105,31 +69,85 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ZETA 置换的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-support-zeta-crypto-migration",
-   "time": "2026-11-26 18:00",
-   "ts": 1795687218036,
+   "title": "欧易关于 VELODROME 置换的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
+   "time": "2026-10-23 18:30",
+   "ts": 1792751410619,
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "事件合约关于阶段性暂停生成 Hit 和 Between 事件的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-event-contract-delist-hit-and-between-events",
-   "time": "2026-11-24 17:12",
-   "ts": 1795511526863,
-   "source": "OKX 公告 · 其他",
+   "title": "2026 年末礼品公告",
+   "url": "https://www.okx.com/en-us/help/2026",
+   "time": "2026-10-02 20:06",
+   "ts": 1790942784190,
+   "source": "OKX 公告 · 公告",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易 WebSocket 8443 端口下线公告",
+   "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
+   "time": "2026-09-30 16:53",
+   "ts": 1790758418444,
+   "source": "OKX 公告 · API",
    "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "如何更新 Android System WebView?",
-   "url": "https://www.okx.com/zh-hans-sg/help/how-do-i-update-android-system-webview",
-   "time": "2026-11-18 02:06",
-   "ts": 1794938814998,
-   "source": "OKX 公告 · 其他",
+   "title": "欧易关于 DORA、ICX、STORJ、ZEUS、ELF 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
+   "time": "2026-09-23 18:00",
+   "ts": 1790157613684,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 部分 USD 现货交易对下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-aeon-usd-spot-trading-pair",
+   "time": "2026-09-23 15:00",
+   "ts": 1790146816439,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于部分 USD 现货交易对下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-selected-usd-spot-trading-pairs",
+   "time": "2026-09-10 19:00",
+   "ts": 1789038013041,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易将进行 USD 现货交易对迁移 (1)",
+   "url": "https://www.okx.com/en-us/help/okx-is-consolidating-usd-and-usdc-spot-order-books-effective-september-30-2026",
+   "time": "2026-09-02 22:25",
+   "ts": 1788359156370,
+   "source": "OKX 公告 · 公告",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：借款 1.31 亿枚 USDT 的借贷巨鲸再次被清算 7321.6 枚 ETH，约合 1006 万美元",
+   "url": "https://www.chaincatcher.com/article/2312951",
+   "time": "2026-12-15 08:59",
+   "ts": 1797296393000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Strike CEO 反对冻结中本聪比特币，支持自愿升级",
+   "url": "https://www.chaincatcher.com/article/2312950",
+   "time": "2026-12-15 08:52",
+   "ts": 1797295967000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：Metaplanet 向 Coinbase Prime 转入 1410 枚 BTC",
@@ -138,6 +156,24 @@
    "ts": 1797295662000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "沉睡 13 年比特币苏醒：3 枚金条现身，涨幅超 3.8 万倍",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YRmh0SE1LbmtISlpmRjFzYjRWaUJxRlJ4UnJvQTNIMGVYWGVRcFFmd19WeXV3VmgxTTlxYjJsWGg3T3dTUko0MmFJSWg2Q19NcHZHZGVvNHVzdmE1?oc=5",
+   "time": "2026-12-15 08:43",
+   "ts": 1797295405000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币看跌至 1 万美元，分析师警告股市将成下一个目标",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSGpWaVlzZ2h3UjFILTh4V1VqNUU1cVVjUE1tMjByYXZoenZQUFU5LUhEbklhc0FkZ3NTaFFOQnFqVEFLQndvWW1hWUFWYnFock1sUmg1VlcxWmpYejFUUEN6S1h6X2hTY0VVeWpUSW9vZTlSRnItZldrYVBZQTJFYVpLRWxTam9xa0JsanFGUHJ2N0p4MzQ1a3ZRLVZaWms5SFVSaDRLendXeDFQSW9N?oc=5",
+   "time": "2026-12-15 08:43",
+   "ts": 1797295403000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -219,42 +255,6 @@
    "ts": 1797292256000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Tom Lee 旗下 Fundstrat：区块链迎成熟时刻，代币化将重塑金融结算体系",
-   "url": "https://www.chaincatcher.com/article/2312927",
-   "time": "2026-12-15 07:49",
-   "ts": 1797292196000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Vitalik：以太坊应将目标安全级别定为 160 位",
-   "url": "https://www.chaincatcher.com/article/2312926",
-   "time": "2026-12-15 07:49",
-   "ts": 1797292182000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：VanEck 过去 15 小时从 Coinbase 收到 28.323 枚 BTC 和 1961 枚 HYPE，并向 Gemini 存入 730.121 枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2312925",
-   "time": "2026-12-15 07:47",
-   "ts": 1797292067000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊下跌近6%，价格低于关键均线，空头动能占据主导",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaTRfdkZhSFVsR01RR29mUWxaNG5aMzhFQnQ5Y192dmRZS1EyVlRpbXRVdjBPanpYcmZGTVFzWHdlVXRnNEVXZzBvMkJaWmpBY2VBOUs1T0pnOXZnQTFBeFZRazdld3c0STRoWFVYNjY1T2NWRUszaXpBclNEa3BNZS12WW5yWGRLYmYzdGp6RG82OUZaMTl2Y2NaUG5uNTZJaGc?oc=5",
-   "time": "2026-12-15 07:42",
-   "ts": 1797291771000,
-   "source": "Google News · Traders Union",
-   "judge": "偏空",
    "kind": "news"
   },
   {
