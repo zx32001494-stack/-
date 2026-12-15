@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15 17:02",
- "generatedAtMs": 1797325374052,
- "lastAttempt": "2026-12-15 17:02",
- "lastAttemptMs": 1797325374052,
+ "generatedAt": "2026-12-15 18:12",
+ "generatedAtMs": 1797329533961,
+ "lastAttempt": "2026-12-15 18:12",
+ "lastAttemptMs": 1797329533961,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 584
+   "count": 593
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 2,
   "bear": 7,
-  "neutral": 10,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,110 @@
    "kind": "okx"
   },
   {
-   "title": "加密总统转身，走向了核聚变",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ORHhYUUUzbjBNU2JuaDRYcUNuMVdJQ1VOLVFpdnZJLXlDWTVFNmJkZDE0ejZaY3VGWE1QN1FQcWFLM3g0Q0RQaEtQVmhsbnp4Sk1FUWhUYlVqbkpja21UWFhscnBfMDFuM3R2aVlDQzJ0NjVmQWJydnExU0xIeVk?oc=5",
+   "title": "比特币升至4.5万美元上方，较日内低点回升1.8%。",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1La1pSODlzWktsc0ZxQTNCN2UybGJyejJjX1ZUeExMcjlwbk1vV2lWS1NZUGdITDU5bWp4aWY4a25Qb0pvQ2lJc0QxN0h0UTZLcUZvd3NB?oc=5",
+   "time": "2026-12-15 18:05",
+   "ts": 1797329115000,
+   "source": "Google News · BlockBeats",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 突破 45000 美元",
+   "url": "https://www.chaincatcher.com/article/2313102",
+   "time": "2026-12-15 18:03",
+   "ts": 1797329030000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Ethlabs联创：以太坊验证者后量子迁移预计将分为三个阶段",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50OUNNNVVGQzdqeENDb1ZqanAwRlRJTlZFaVJURTFWNV9KQWlQOUNXX2tfQnh4MS04ODJ4WmdwQUctaUhBUDRJRUZLYUdmM1dhZzlISHhn?oc=5",
+   "time": "2026-12-15 17:58",
+   "ts": 1797328701000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+   "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-15 17:48",
+   "ts": 1797328107000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Binance 永续 ETH 在 1,377.00 美元挂出约 1,094.05 万美元卖单",
+   "url": "https://www.chaincatcher.com/article/2313097",
+   "time": "2026-12-15 17:34",
+   "ts": 1797327256000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "11月PPI即将登场，美元升破106大关！黄金重返3700美元，比特币重挫4% 提供者Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPZ00xUmJWbEMtWDlTU185YV9xZUQzUUl1Sm52UWxUWmlhMk91eFRZeG5kRnZMcnh5RlBsbUk5aUwxbWFqSUhhcTFlOGdIdDl5d1NHdnZxNmJvS1UzOU9KZkRlbnBEcnZ2Yl92WUpiaEI?oc=5",
+   "time": "2026-12-15 17:30",
+   "ts": 1797327000000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "日本金融厅：拟将部分信托型稳定币纳入“旅行规则”监管",
+   "url": "https://www.chaincatcher.com/article/2313092",
+   "time": "2026-12-15 17:29",
+   "ts": 1797326994000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "法国央行与 Euroclear 本周将启动首批代币化商业票据发行",
+   "url": "https://www.chaincatcher.com/article/2313089",
+   "time": "2026-12-15 17:20",
+   "ts": 1797326458000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "日本自民党建议本财年内制定国债代币化路线图",
+   "url": "https://www.chaincatcher.com/article/2313087",
+   "time": "2026-12-15 17:16",
+   "ts": 1797326213000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "亚股收评 | AI抛售潮卷土重来！台股重挫近千点，比特币失守4.5万美元 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYeFNwYnFUM2R5LTVKX2ZFdVB2MkNTeTRjUmxnQlFCbFVRbUlodmttXzNVTFRWV01Ca21vRHBhTkdoSkhIamVNeDNlU0NpNHZUOE8yamgwZXdTbEpmb3BJbFV3eWNnODlyc2VyQzRkeWg?oc=5",
+   "time": "2026-12-15 17:12",
+   "ts": 1797325920000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "突然，大跳水！超14万人爆仓，比特币怎么了？",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWR0Wl9nOXV6RFpUMjJ4Qkt3bk91am93YW4xQVJKNkFOdWdGdnZGQTE0QVd4ZWdzMmN5TXk2TWtPVEotdDFsOUlaX20xZHRrODBrOTNrMGRfN2NEQXhrQlRfRUZYNXNtYVRQaU9vRGZDT3pVVG5ZelFRU2d2Z0dmZWR3WVJHRjI1WUhmRA?oc=5",
+   "time": "2026-12-15 17:07",
+   "ts": 1797325620000,
+   "source": "Google News · 21财经",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Oracle云服务销售大涨；PPI数据即将公布；比特币下跌——市场动向解析 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kOWFCbENfdkRkemlwTkNibF9kYml0dXg3Y25xRmFqdW9ITlJQQUxnb3VPMkhhY3U3VEtFc0VoMkFsdEV2LUxtQXFmZzh4bjdETlhzQm9QdEZmNkhyR2pwQmxWQkNZaTE3MGc?oc=5",
    "time": "2026-12-15 17:02",
-   "ts": 1797325335000,
-   "source": "Google News · PANews",
+   "ts": 1797325320000,
+   "source": "Google News · 英为财情 Investing.com",
    "judge": "中性",
    "kind": "news"
   },
@@ -177,96 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "伊朗议会：非法使用公共电力挖矿所得加密资产将被没收",
-   "url": "https://www.chaincatcher.com/article/2313075",
-   "time": "2026-12-15 16:34",
-   "ts": 1797323687000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币跌破46000美元抛售仍在继续- 数字货币/ 区块链",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qN1YwMGthbmFYRlM1Skg1LWlaLWwxTy0xMXhlb0ZjYkFtZmZzS0Y2MGFHa0xvQlZiOHdDQXFMd2t5MjV6Nm9jRzIxRlgyMVpHZnZQS1Y3Wm9MWG81aVU2Qg?oc=5",
-   "time": "2026-12-15 16:32",
-   "ts": 1797323520000,
-   "source": "Google News · cnBeta.COM",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：2026 年前三季度加密风投融资总额达 145 亿美元，交易平台获近六成资金",
-   "url": "https://www.chaincatcher.com/article/2313074",
-   "time": "2026-12-15 16:29",
-   "ts": 1797323394000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Flap 推出 30 天 Co-Build 计划，面向社区、Meme 项目与开发者",
-   "url": "https://www.chaincatcher.com/article/2313073",
-   "time": "2026-12-15 16:28",
-   "ts": 1797323302000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币安将上线欧元、英镑、日元 USDC 永续合约",
-   "url": "https://www.chaincatcher.com/article/2313071",
-   "time": "2026-12-15 16:16",
-   "ts": 1797322608000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币股风向标丨比特币ETF终结六周净流出；Strategy增持500枚BTC，斥资超3亿美元回购STRC（12月15日）",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51OERoc21CLTY2R2ZIck1PQk9GMlJxYUV6RmR6RjVIQUI3VGhQcU9WTDNZNVdyQ1FHck5NY0d0V192QUlUaWxfUTkzTW1WM19FR0xqTQ?oc=5",
-   "time": "2026-12-15 16:11",
-   "ts": 1797322292000,
-   "source": "Google News · Odaily星球日报",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "直线跳水！13.89万人爆仓 资金大出逃！比特币怎么了？",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16aFV4TWVUNWFmLVVFT196UXo1ZmpIYmVWd0ZSMGRnTVRPRXo5SVpLYlhwVXFZR0VGUU82UnFWT3ZJUlBlSUVCMl8xOEJGUENSRzFiTGxQa3N5a0xwcWpSOHF3?oc=5",
-   "time": "2026-12-15 16:08",
-   "ts": 1797322110000,
-   "source": "Google News · 证券之星",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币周线刚收了一根阳线，转头又开始暴跌了？ 真受够了！",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZUlMSVpzVGhnSFcwNmNMNVRLM3hBRzlweGhFeFFPRlNKVm1aWHA0S2QxVVlWY0VmMVd4dU4xZ05aSVlyMEJUZ1JubWp4MnFKQXQtZDgyUEZxU1hSTnVmSFRNdHA3Z2JodzVuQVNVc1VGNWJFbGFxODV4OW5XSkcxengtT1pLalhkbW5JWWJlTjJvekNLalZXcVBKMjg1SVF0dUgxdUJPWWpHckFCbEFjWlMtTFJISEE?oc=5",
-   "time": "2026-12-15 16:06",
-   "ts": 1797322001000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：以太坊待退出质押队列中的 ETH 数量升至 151 万枚，创 2025 年 11 月以来新高",
-   "url": "https://www.chaincatcher.com/article/2313068",
-   "time": "2026-12-15 16:00",
-   "ts": 1797321655000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Arthur Hayes：比特币触底前将回测41,000美元",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQkZPUGhKdFE3TW5ic2FxblczOUZ1U2ZoSHVnZ3hNVXduY1h2YXMybXdWWlh1Sjc0Zzc2TEYwWVVQczlYTWp2VDU2S2dFQ0JOaVFJbnp5QURNb2o2Zm0xUTg0b3lZTFAyZ3BZTlV3NjlNcjBETG40dDYtUmk4dTE4ekQ2bF91dWdDQTJF?oc=5",
-   "time": "2026-12-15 16:00",
-   "ts": 1797321600000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-15 15:49",
@@ -281,15 +290,6 @@
    "time": "2026-12-15 15:20",
    "ts": 1797319259000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-15 13:43",
-   "ts": 1797313408000,
-   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   }
