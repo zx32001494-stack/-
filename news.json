@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 05:10",
- "generatedAtMs": 1797369059846,
- "lastAttempt": "2026-12-16 05:10",
- "lastAttemptMs": 1797369059846,
+ "generatedAt": "2026-12-16 05:21",
+ "generatedAtMs": 1797369666544,
+ "lastAttempt": "2026-12-16 05:21",
+ "lastAttemptMs": 1797369666544,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 674
+   "count": 676
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Aave 风险服务商 LlamaRisk 提议多个市场暂停 LINK 等四种代币新增借贷",
+   "url": "https://www.chaincatcher.com/article/2313235",
+   "time": "2026-12-16 05:11",
+   "ts": 1797369112000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Gemini或将抛售比特币，因其股价跌破1美元",
@@ -273,15 +282,6 @@
    "ts": 1797355916000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "今日加密新闻：加密黑客攻击损失达创纪录的96亿美元，比特币跌破4.5万美元",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZVHdPTWZ0ZFdXVTBBbVppaVMyekZINkRHbUJGMWV1OUZGVUh6TjVmYTNITndOWDBCaUNMd0xCaVRxM1RkbzlRRnNacWJmZy1JT0ZnZTI2cXRaenR2dHFuQk0xN1V6X3dXd2huRXBJTUduVEdUQWpEYTV6TFhJeUk?oc=5",
-   "time": "2026-12-16 01:29",
-   "ts": 1797355766000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏空",
    "kind": "news"
   },
   {
