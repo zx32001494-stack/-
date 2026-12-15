@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 01:40",
- "generatedAtMs": 1797356452194,
- "lastAttempt": "2026-12-16 01:40",
- "lastAttemptMs": 1797356452194,
+ "generatedAt": "2026-12-16 01:50",
+ "generatedAtMs": 1797357058444,
+ "lastAttempt": "2026-12-16 01:50",
+ "lastAttemptMs": 1797357058444,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 666
+   "count": 667
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 2,
-  "bear": 2,
-  "neutral": 15,
+  "bear": 3,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "比特币价格奋力守住4.5万美元关口，多头遭遇3.49亿美元强制平仓重创",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbzlhNUJaREMyaHFjWkRZb0xfN3hXUjUydmNPT2hQSGQxSmdmME1aLUZaZ1d5V0lkVWF0clFjdzVTQW92dDdPSTJYSnozZkVQNTJzMFk0dkozQUx5czYxaTJ0Vm1ESlNfMVhRcjlGWUU4WmtsOHBBbnBjdmQzZHFNQmpZdkppS09qYnFUeXhWQXM3c2tiekx4TDZLdDM4ZnZjNUh0NHA0SHpCVXZPbkJOcnRZYk5LVVowRXdLcXlIMjk5UkhTdDFCYjZlU0hscTZFMG9Gak1VRUtFckFuVHlRdmVvMXN0TEg1amR3VmRaUEd2VXRCam9tZjdB?oc=5",
+   "time": "2026-12-16 01:45",
+   "ts": 1797356754000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
    "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
    "time": "2026-12-16 01:37",
@@ -147,6 +156,15 @@
    "ts": 1797355916000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "今日加密新闻：加密黑客攻击损失达创纪录的96亿美元，比特币跌破4.5万美元",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZVHdPTWZ0ZFdXVTBBbVppaVMyekZINkRHbUJGMWV1OUZGVUh6TjVmYTNITndOWDBCaUNMd0xCaVRxM1RkbzlRRnNacWJmZy1JT0ZnZTI2cXRaenR2dHFuQk0xN1V6X3dXd2huRXBJTUduVEdUQWpEYTV6TFhJeUk?oc=5",
+   "time": "2026-12-16 01:29",
+   "ts": 1797355766000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -213,6 +231,15 @@
    "kind": "news"
   },
   {
+   "title": "美元指数升至2025年3月以来最高水平，比特币价格下滑",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObzdNMjFtV3l0TUxzSk1td00wMm9LVHNWYnpBUzZmYXFvZDhZV3c0T1poX3ZpVFpsR0lJVkdHaURleWRqbUNaSDFWLWxodFV6YWJXQXFLVVRGWmkxQ2JPdlFrUFI3aW04ZTdVWDZRd29OaTFocHVOU0xqRU5kQTJkemt3VHMwWVZZYXctbTBTU2Q?oc=5",
+   "time": "2026-12-16 00:48",
+   "ts": 1797353289000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Chainlink 上线纽交所实时市场数据，覆盖超 30 万亿美元美股与 ETF",
    "url": "https://www.chaincatcher.com/article/2313210",
    "time": "2026-12-16 00:42",
@@ -245,33 +272,6 @@
    "time": "2026-12-16 00:32",
    "ts": 1797352379000,
    "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "现货买家转为卖出，比特币回吐60%反弹涨幅",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0NPTFZiZlRaM1h1WUFLbDZNU0hhbEFPai1PVGp4NUZWTDFGa3l0VWdrQU1waF9BcjBIVm1HWkxZMU5iRlc1My1GU1JXNDdmRTRmVkhDRWFLR1FBekNtQlgxbHl6bmZubEdwYXV1WU9fYWZXRm5OQ3JVRFlaMGNuZEdkQkJITEtoODZNbjFHalJVdWNQ?oc=5",
-   "time": "2026-12-16 00:21",
-   "ts": 1797351662000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析：比特币3.8万至4.1万美元买单密集，长短期持有者成本尚未收敛为底部常见特征",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LMkwzaVB6NVU4SnJtSzA2emR5SEI5V1dQempCY2VWVk9PczNSUDRpeV9qb19kUzNGTEk4RUFHWUdFUXRDLTd0T1owbk95TTlYZFprVDRR?oc=5",
-   "time": "2026-12-16 00:18",
-   "ts": 1797351480000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "K33：约60.7%比特币流通供应处于亏损，比例创2015年以来新高",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWJxXzZZM0JDc1hHeldKVjZjZ3UtU0duSmxUbENUTjlGSDZwbS1ERllsUnFEYTlWcUNBWHJPbWNZdWptdjNnQ01VZmdPZkRTY2h6Q2M5UkNxNWE5SUhuaWZsMTkyRV9GR0Z0LTdocnpJSXJ2dXcwUTN1ZXhJRFIzTnNubE94MWpuS1NsMEZzYWltOGRZMUNUQzZReHNLY1E?oc=5",
-   "time": "2026-12-16 00:13",
-   "ts": 1797351232000,
-   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   },
