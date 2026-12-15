@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15 09:40",
- "generatedAtMs": 1797298841049,
- "lastAttempt": "2026-12-15 09:40",
- "lastAttemptMs": 1797298841049,
+ "generatedAt": "2026-12-15 09:50",
+ "generatedAtMs": 1797299446606,
+ "lastAttempt": "2026-12-15 09:50",
+ "lastAttemptMs": 1797299446606,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 512
+   "count": 517
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
-  "bear": 4,
-  "neutral": 11,
+  "overall": "偏空",
+  "bull": 4,
+  "bear": 6,
+  "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,38 @@
    "kind": "okx"
   },
   {
-   "title": "Four Pillars：消除量子安全隐忧，或成 2027 年加密市场复苏的最大催化剂",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYS1uUTVRTlpGM0M0YWJWRUo1dVBvS2wyby1jVGZBN0E2WDNjT09fMFJsb3BVTHlMcU9hOTRFZTZmRDN1Z2FZOFNEUUlaVkxrYmtwSFhENUxDak0wSXpNVEF5bGtRSVViWEtRWHFBRlA4bFo2Uk40eUM0MkhsSkdzZg?oc=5",
-   "time": "2026-12-15 09:37",
-   "ts": 1797298672000,
-   "source": "Google News · 深潮TechFlow",
+   "title": "Galaxy 研究主管：102.8 枚 BTC 为 8 月持仓并非被盗总额，12 月 1 日以来约 10.5 枚 BTC 被扫走",
+   "url": "https://www.chaincatcher.com/article/2312969",
+   "time": "2026-12-15 09:48",
+   "ts": 1797299327000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "加密政策每日观察：英国下议院启动数字资产专项调查，全面审视稳定币、代币化与数字英镑",
+   "url": "https://www.chaincatcher.com/article/2312968",
+   "time": "2026-12-15 09:47",
+   "ts": 1797299278000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "全球上市财库公司齐步增持比特币：Strategy 总持仓升至 85.35 万枚，Strive 再斥资 500 万美元买入",
+   "url": "https://www.chaincatcher.com/article/2312967",
+   "time": "2026-12-15 09:46",
+   "ts": 1797299188000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊进入“量子危机纪元”-36氪",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wdnU2TDRyWWRFbTV1SDVxTlU0cFRuRHNPRmxOdVNoSm5XMi1UaVZ3N3NycVlLczVNcThzMjhQcW1wZUk5OTc3aGUwYldDS2M?oc=5",
+   "time": "2026-12-15 09:40",
+   "ts": 1797298818000,
+   "source": "Google News · www.36kr.com",
    "judge": "中性",
    "kind": "news"
   },
@@ -228,33 +255,6 @@
    "ts": 1797296393000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Strike CEO 反对冻结中本聪比特币，支持自愿升级",
-   "url": "https://www.chaincatcher.com/article/2312950",
-   "time": "2026-12-15 08:52",
-   "ts": 1797295967000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Metaplanet再次向Coinbase Prime转入1410枚BTC",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxaDI2Wms2c25DcUJwdkVzNTVaWkgwU1Z4N05JOVVKYjBxTmFQQmZndEJoYzFMZDhBcGFKOFhwWXNmNVRidTIxb3lrazZPR3JzWDJEREVB?oc=5",
-   "time": "2026-12-15 08:48",
-   "ts": 1797295692000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Metaplanet 向 Coinbase Prime 转入 1410 枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2312949",
-   "time": "2026-12-15 08:47",
-   "ts": 1797295662000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
