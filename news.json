@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 01:00",
- "generatedAtMs": 1797354032124,
- "lastAttempt": "2026-12-16 01:00",
- "lastAttemptMs": 1797354032124,
+ "generatedAt": "2026-12-16 01:10",
+ "generatedAtMs": 1797354637315,
+ "lastAttempt": "2026-12-16 01:10",
+ "lastAttemptMs": 1797354637315,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 661
+   "count": 664
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 2,
   "bear": 5,
-  "neutral": 13,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "阿联酋 Mashreq 银行在手机银行 App 中上线比特币交易",
+   "url": "https://www.chaincatcher.com/article/2313212",
+   "time": "2026-12-16 01:05",
+   "ts": 1797354332000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "SparkLend 以太坊债务 10 天内回升 62%",
+   "url": "https://www.chaincatcher.com/article/2313211",
+   "time": "2026-12-16 01:00",
+   "ts": 1797354026000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "💥突发：每次比特币跌破彩虹图，随后都会大幅反弹。",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVURGUkdrTUJKcHZYWnZSeHg5dkJBSHRhTEw0c1oxMWp0c1M2elNSMTlRWDA2aF80b1VpWnNjUkZJOHoxN1ZtdUlDLVg5bDFXTUVsbXlESGxYUVdpMS1PR1NIZklValJhazRzQVZQOXdJRG5ZUVRmY3JzTF9IcE94OGxyOFJsLUR0OWg5eER0VG9Wc2hsejZESjZwc1RsUGUzOEEzS0hKWE9EZ0NTTHhwYnFRcVRTMG1pSTBn?oc=5",
    "time": "2026-12-16 00:57",
@@ -173,6 +191,15 @@
    "time": "2026-12-16 00:39",
    "ts": 1797352795000,
    "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "彭博估算：比特币与黄金浮亏或抹去Tether 9月超额储备的76%",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY1NhbnJlUWRvVmVUd2pKUXJla2Jvc250dl9fdWtTUHMwWk1ZOFMzbVdTMHg2c2s4ZExuMXVmQm5yeXJYRVA1d0Fra2xULVBMU0RBOXlLcjRMWUVQUHA2RGhPVlhIR3Zndk1aQ2dlblJVXzRFYlFKMVgyTmljY3NpMzlXeExYVm5NajRfNHc5RDRydVJDYVA4eVdvd0d0NjRZaDMxT0FIRk5kdEE?oc=5",
+   "time": "2026-12-16 00:33",
+   "ts": 1797352383000,
+   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   },
@@ -254,33 +281,6 @@
    "time": "2026-12-16 00:00",
    "ts": 1797350400000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "ZKSync 报告以太坊证明中位生成时间低于 1 秒",
-   "url": "https://www.chaincatcher.com/article/2313201",
-   "time": "2026-12-15 23:50",
-   "ts": 1797349843000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美 SEC 工作人员发出不行动函，WisdomTree 拟议代币化 ETF 拟跟踪 500 家美国大型公司指数",
-   "url": "https://www.chaincatcher.com/article/2313199",
-   "time": "2026-12-15 23:46",
-   "ts": 1797349607000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：监测到 8,150.54 万 USDT 转入 Binance",
-   "url": "https://www.chaincatcher.com/article/2313197",
-   "time": "2026-12-15 23:45",
-   "ts": 1797349504000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
