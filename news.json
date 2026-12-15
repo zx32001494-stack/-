@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15 09:20",
- "generatedAtMs": 1797297629330,
- "lastAttempt": "2026-12-15 09:20",
- "lastAttemptMs": 1797297629330,
+ "generatedAt": "2026-12-15 09:30",
+ "generatedAtMs": 1797298233821,
+ "lastAttempt": "2026-12-15 09:30",
+ "lastAttemptMs": 1797298233821,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 3,
   "bear": 6,
-  "neutral": 10,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "美国 NEAR、ZEC 现货 ETF 单日合计净流出 129.02 万美元",
+   "url": "https://www.chaincatcher.com/article/2312959",
+   "time": "2026-12-15 09:23",
+   "ts": 1797297824000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "美国 HYPE 现货 ETF 单日总净流入 209.15 万美元",
+   "url": "https://www.chaincatcher.com/article/2312958",
+   "time": "2026-12-15 09:23",
+   "ts": 1797297805000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Hyperliquid 地址 0x1f250d...f925 反手做多 BTC 2,125 枚，名义价值 9,689.79 万美元",
    "url": "https://www.chaincatcher.com/article/2312955",
    "time": "2026-12-15 09:10",
@@ -204,11 +222,11 @@
    "kind": "news"
   },
   {
-   "title": "沉睡 13 年比特币苏醒：3 枚金条现身，涨幅超3.8 万倍_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ma0E5Zklwc3dWblFKci1VNzhHVTZZV0NjZTJJdFBQVXF5cjhNRGJrZHppeXNiU2h3NVdwOXBGNkwzckt3MHV4OVJCREF1RHVXNDN6TnQyTENxQ2h4dFdYNA?oc=5",
+   "title": "沉睡 13 年比特币苏醒：3 枚金条现身，涨幅超 3.8 万倍",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcWI4TFZBMXlNTTI5elhvS3hWWmxfX3ppS1ZvamcwUFpGYVVvekdSQTlZYmxscDV1ajcwWGIyczVoX2FYU3oxdDM0Q1BfeGFvbjVBMDhLNkx3dUNUVkJGNkJSWGRXZU1WbEl6dGJ1ckpZcVpoelZ3SUNOWnpERlRDUVVzbEJtS2NmMHBtRFFKVlc3VXp2dzFJTVBhNWtvam0tMWltLS1YcUlNN0VWOVFxT1pwQQ?oc=5",
    "time": "2026-12-15 08:43",
    "ts": 1797295405000,
-   "source": "Google News · 证券之星",
+   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -236,24 +254,6 @@
    "time": "2026-12-15 08:43",
    "ts": 1797295396000,
    "source": "Google News · 证券之星",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币再度下挫，KAIA、ZEC 等山寨币跌幅扩大",
-   "url": "https://www.chaincatcher.com/article/2312947",
-   "time": "2026-12-15 08:42",
-   "ts": 1797295343000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸 400 枚 BTC 多仓持有 18 小时后被全部清算",
-   "url": "https://www.chaincatcher.com/article/2312946",
-   "time": "2026-12-15 08:41",
-   "ts": 1797295306000,
-   "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
   },
