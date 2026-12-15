@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 01:20",
- "generatedAtMs": 1797355242098,
- "lastAttempt": "2026-12-16 01:20",
- "lastAttemptMs": 1797355242098,
+ "generatedAt": "2026-12-16 01:30",
+ "generatedAtMs": 1797355847293,
+ "lastAttempt": "2026-12-16 01:30",
+ "lastAttemptMs": 1797355847293,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 2,
-  "bear": 4,
-  "neutral": 13,
+  "bear": 3,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -222,6 +222,15 @@
    "kind": "news"
   },
   {
+   "title": "美国政策转向或科技风险缓解能否助力比特币重拾动能？",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQi1FeHkyLUljX0x5bUJWdDg0RU16eWNtbEJXT2Rub25kUkJuRzVreW1Zd1VNSEg3ellGQ0R1LVUwTjVkR2hielhfZXNjMTN2UFRGZm9rbW10TUVGRzNRYUFUMWpNbTJGa3BJcHFvM3VjdjM0TjlEVjlWNDVrTGhxUUhQNzFFcktoTmJDazhXTktJUGYwRXRibGV3OXEtQQ?oc=5",
+   "time": "2026-12-16 00:32",
+   "ts": 1797352379000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "现货买家转为卖出，比特币回吐60%反弹涨幅",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0NPTFZiZlRaM1h1WUFLbDZNU0hhbEFPai1PVGp4NUZWTDFGa3l0VWdrQU1waF9BcjBIVm1HWkxZMU5iRlc1My1GU1JXNDdmRTRmVkhDRWFLR1FBekNtQlgxbHl6bmZubEdwYXV1WU9fYWZXRm5OQ3JVRFlaMGNuZEdkQkJITEtoODZNbjFHalJVdWNQ?oc=5",
    "time": "2026-12-16 00:21",
@@ -255,15 +264,6 @@
    "ts": 1797351232000,
    "source": "Google News · 富途牛牛",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：K33 60.7% 的比特币流通供应处于亏损状态",
-   "url": "https://www.chaincatcher.com/article/2313205",
-   "time": "2026-12-16 00:07",
-   "ts": 1797350868000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
