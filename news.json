@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 01:50",
- "generatedAtMs": 1797357058444,
- "lastAttempt": "2026-12-16 01:50",
- "lastAttemptMs": 1797357058444,
+ "generatedAt": "2026-12-16 02:01",
+ "generatedAtMs": 1797357663517,
+ "lastAttempt": "2026-12-16 02:01",
+ "lastAttemptMs": 1797357663517,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 667
+   "count": 666
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 2,
-  "bear": 3,
-  "neutral": 14,
+  "bear": 2,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -159,15 +159,6 @@
    "kind": "news"
   },
   {
-   "title": "今日加密新闻：加密黑客攻击损失达创纪录的96亿美元，比特币跌破4.5万美元",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZVHdPTWZ0ZFdXVTBBbVppaVMyekZINkRHbUJGMWV1OUZGVUh6TjVmYTNITndOWDBCaUNMd0xCaVRxM1RkbzlRRnNacWJmZy1JT0ZnZTI2cXRaenR2dHFuQk0xN1V6X3dXd2huRXBJTUduVEdUQWpEYTV6TFhJeUk?oc=5",
-   "time": "2026-12-16 01:29",
-   "ts": 1797355766000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "币安将下架 PNUT",
    "url": "https://www.chaincatcher.com/article/2313215",
    "time": "2026-12-16 01:13",
@@ -267,11 +258,20 @@
    "kind": "news"
   },
   {
-   "title": "美国政策转向或科技风险缓解能否助力比特币重拾动能？",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQi1FeHkyLUljX0x5bUJWdDg0RU16eWNtbEJXT2Rub25kUkJuRzVreW1Zd1VNSEg3ellGQ0R1LVUwTjVkR2hielhfZXNjMTN2UFRGZm9rbW10TUVGRzNRYUFUMWpNbTJGa3BJcHFvM3VjdjM0TjlEVjlWNDVrTGhxUUhQNzFFcktoTmJDazhXTktJUGYwRXRibGV3OXEtQQ?oc=5",
-   "time": "2026-12-16 00:32",
-   "ts": 1797352379000,
-   "source": "Google News · Traders Union",
+   "title": "现货买家转为卖出，比特币回吐60%反弹涨幅",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0NPTFZiZlRaM1h1WUFLbDZNU0hhbEFPai1PVGp4NUZWTDFGa3l0VWdrQU1waF9BcjBIVm1HWkxZMU5iRlc1My1GU1JXNDdmRTRmVkhDRWFLR1FBekNtQlgxbHl6bmZubEdwYXV1WU9fYWZXRm5OQ3JVRFlaMGNuZEdkQkJITEtoODZNbjFHalJVdWNQ?oc=5",
+   "time": "2026-12-16 00:21",
+   "ts": 1797351662000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "分析：比特币3.8万至4.1万美元买单密集，长短期持有者成本尚未收敛为底部常见特征",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LMkwzaVB6NVU4SnJtSzA2emR5SEI5V1dQempCY2VWVk9PczNSUDRpeV9qb19kUzNGTEk4RUFHWUdFUXRDLTd0T1owbk95TTlYZFprVDRR?oc=5",
+   "time": "2026-12-16 00:18",
+   "ts": 1797351480000,
+   "source": "Google News · BlockBeats",
    "judge": "中性",
    "kind": "news"
   },
