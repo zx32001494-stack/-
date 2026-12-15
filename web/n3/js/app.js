@@ -219,7 +219,7 @@
   }
   async function slow() {
     const s = await loadSnap();
-    if (s) { const changed = !snap || s.generatedAtMs !== snap.generatedAtMs; snap = s; snapAt = Date.now(); if (s.symbols) SYM = s.symbols; if (changed) { renderBT(); renderLogs(); overlay(); renderAll(); } }
+    if (s) { const changed = !snap || s.generatedAtMs !== snap.generatedAtMs; snap = s; snapAt = Date.now(); if (s.symbols) SYM = s.symbols; if (s.symbols && document.getElementById("symCount")) document.getElementById("symCount").textContent = s.symbols.length; if (changed) { renderBT(); renderLogs(); overlay(); renderAll(); } }
     $("liveLabel").textContent = snap ? "行情实时 · 账本 " + (snap.generatedAt || "").slice(11) : "账本连接中";
   }
   if ($("tickFind")) $("tickFind").addEventListener("input", () => renderTicks());
