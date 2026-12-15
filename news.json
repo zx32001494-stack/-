@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 05:00",
- "generatedAtMs": 1797368451123,
- "lastAttempt": "2026-12-16 05:00",
- "lastAttemptMs": 1797368451123,
+ "generatedAt": "2026-12-16 05:10",
+ "generatedAtMs": 1797369059846,
+ "lastAttempt": "2026-12-16 05:10",
+ "lastAttemptMs": 1797369059846,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 8,
-  "neutral": 19,
+  "bear": 9,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -177,6 +177,15 @@
    "kind": "news"
   },
   {
+   "title": "数据：5个新钱包从币安及OKX提取约1.4万枚ETH",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPczRVcjE2d3F0d3pvQ2lmRXdFX2h2aG52N1dpMlh5cHdpVkYwSnVFM0lTOFNaNGxfTU1GQTVXd2hnTlJrN1BVMHJSS3ZQTnVMWlgwdks1anZ5amFBTjRpcHRkX0kybzFGZFpiMjlaWVQ3bjlPRW9ZOEc4UWQ0aUJCZnVuSQ?oc=5",
+   "time": "2026-12-16 03:02",
+   "ts": 1797361339000,
+   "source": "Google News · CryptoRank",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Token Terminal：Coinbase 在 Base 发行的代币化股票市值达 6250 万美元",
    "url": "https://www.chaincatcher.com/article/2313224",
    "time": "2026-12-16 02:27",
@@ -267,21 +276,12 @@
    "kind": "news"
   },
   {
-   "title": "币安将下架 PNUT",
-   "url": "https://www.chaincatcher.com/article/2313215",
-   "time": "2026-12-16 01:13",
-   "ts": 1797354839000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "阿联酋 Mashreq 银行在手机银行 App 中上线比特币交易",
-   "url": "https://www.chaincatcher.com/article/2313212",
-   "time": "2026-12-16 01:05",
-   "ts": 1797354332000,
-   "source": "链捕手",
-   "judge": "中性",
+   "title": "今日加密新闻：加密黑客攻击损失达创纪录的96亿美元，比特币跌破4.5万美元",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZVHdPTWZ0ZFdXVTBBbVppaVMyekZINkRHbUJGMWV1OUZGVUh6TjVmYTNITndOWDBCaUNMd0xCaVRxM1RkbzlRRnNacWJmZy1JT0ZnZTI2cXRaenR2dHFuQk0xN1V6X3dXd2huRXBJTUduVEdUQWpEYTV6TFhJeUk?oc=5",
+   "time": "2026-12-16 01:29",
+   "ts": 1797355766000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏空",
    "kind": "news"
   },
   {
