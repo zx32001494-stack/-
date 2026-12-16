@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 11:19",
- "generatedAtMs": 1797391147461,
- "lastAttempt": "2026-12-16 11:19",
- "lastAttemptMs": 1797391147461,
+ "generatedAt": "2026-12-16 11:29",
+ "generatedAtMs": 1797391752677,
+ "lastAttempt": "2026-12-16 11:29",
+ "lastAttemptMs": 1797391752677,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 738
+   "count": 741
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 6,
-  "neutral": 11,
+  "bear": 4,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "RootData 股票现货交易所榜单：Binance、Bitget 和 Gate 位列前三",
+   "url": "https://www.chaincatcher.com/article/2313335",
+   "time": "2026-12-16 11:22",
+   "ts": 1797391354000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Delphi Digital：Hyperliquid 11 月收入接近以太坊与 Solana 总和的两倍",
+   "url": "https://www.chaincatcher.com/article/2313336",
+   "time": "2026-12-16 11:15",
+   "ts": 1797390957000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "RootData：SOON 将于一周后解锁价值约 303 万美元的代币",
    "url": "https://www.chaincatcher.com/article/2313334",
    "time": "2026-12-16 11:00",
@@ -186,6 +204,15 @@
    "kind": "news"
   },
   {
+   "title": "Glassnode：比特币杠杆炸弹未除，警惕最后一次深跌，看好未来六个月",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81OXRlVUtlOHBsUUZ4ekEzb3djbzdxWXFaNVoyUy1KOU50M2lsOEk3S2ZSWGc5OUEtY0lyeWxrUVlyaVlCVWRjMXI2YkFhQ0pZZTFrQWwwWDBvU3pEd01IekpYdDhkakhGNzEwWkFxeW5zRTdDa1B2TU9qUjhZaWc?oc=5",
+   "time": "2026-12-16 10:41",
+   "ts": 1797388866000,
+   "source": "Google News · PANews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "ARK Invest 调仓增持 Absci、Coinbase、Circle，减持英伟达、Palantir",
    "url": "https://www.chaincatcher.com/article/2313319",
    "time": "2026-12-16 10:38",
@@ -228,33 +255,6 @@
    "ts": 1797388301000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "美国 ZEC 现货 ETF 单日总净流出 133.35 万美元",
-   "url": "https://www.chaincatcher.com/article/2313313",
-   "time": "2026-12-16 10:27",
-   "ts": 1797388036000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "加密市场多数下跌，BTC 跌破 4.5 万美元，仅 GameFi、DeFi 等板块相对坚挺",
-   "url": "https://www.chaincatcher.com/article/2313312",
-   "time": "2026-12-16 10:25",
-   "ts": 1797387930000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某地址将 72.54 枚 BTC 跨链兑换为 2337.22 枚 ETH，价值 324.4 万美元",
-   "url": "https://www.chaincatcher.com/article/2313311",
-   "time": "2026-12-16 10:24",
-   "ts": 1797387889000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
