@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 10:38",
- "generatedAtMs": 1797388725366,
- "lastAttempt": "2026-12-16 10:38",
- "lastAttemptMs": 1797388725366,
+ "generatedAt": "2026-12-16 10:48",
+ "generatedAtMs": 1797389331611,
+ "lastAttempt": "2026-12-16 10:48",
+ "lastAttemptMs": 1797389331611,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 730
+   "count": 736
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 7,
+  "bull": 2,
+  "bear": 6,
   "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "ARK Invest 调仓增持 Absci、Coinbase、Circle，减持英伟达、Palantir",
+   "url": "https://www.chaincatcher.com/article/2313319",
+   "time": "2026-12-16 10:38",
+   "ts": 1797388706000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：过去 24h Binance 净流入 2.75 亿 USDT",
+   "url": "https://www.chaincatcher.com/article/2313318",
+   "time": "2026-12-16 10:38",
+   "ts": 1797388683000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：疑似同一巨鲸的 9 个钱包将 516.42 枚 BTC 兑换为 1.67 万枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2313317",
+   "time": "2026-12-16 10:36",
+   "ts": 1797388606000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Kyle Samani 关联钱包解除质押 24.68 万枚 SOL，价值 1362 万美元",
@@ -236,33 +263,6 @@
    "time": "2026-12-16 09:55",
    "ts": 1797386133000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget UEX 日报｜比特币一度跌破44,000 USDT，瑞讯银行用抗量子签名完成USDC转账，英伟达较高点回落逾五成（2026年12月16日）",
-   "url": "https://www.chaincatcher.com/article/2313304",
-   "time": "2026-12-16 09:54",
-   "ts": 1797386062000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币不容易再有作为｜C观点",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaDYwbnZoeVpndjYtUHktVEI2YWktczNDQVVNLXAyc2pDaHJkY0lqQ19kNkxkbVZUcnp3Zk04NzZ1YTJuR1ZZUUg3SHh5M3plQ3JCbERtWXZSZ3hhNjZxN3Ewd0lNZnppX2NIVmoyTXlIUXVZeUdfZHJtSjdoMkd0TldabXFWMFJVdnp5d0xrQ3lPUnNzZGlHS1hmTkF1aDdfR19WNzhDN3BxWldOVGJ4bWJCQVdHMGNZOHVEeS1vVmtnelRxeFBvMVpGYk94dmptdnJMOV9talc?oc=5",
-   "time": "2026-12-16 09:50",
-   "ts": 1797385800000,
-   "source": "Google News · TVB",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Uniswap 生态相关实体疑似再向 Coinbase 充值 407 万枚 UNI，价值 157.5 万美元",
-   "url": "https://www.chaincatcher.com/article/2313300",
-   "time": "2026-12-16 09:47",
-   "ts": 1797385666000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
