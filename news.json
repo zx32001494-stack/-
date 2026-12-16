@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 03:13",
- "generatedAtMs": 1797448390539,
- "lastAttempt": "2026-12-17 03:13",
- "lastAttemptMs": 1797448390539,
+ "generatedAt": "2026-12-17 03:25",
+ "generatedAtMs": 1797449131160,
+ "lastAttempt": "2026-12-17 03:25",
+ "lastAttemptMs": 1797449131160,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 861
+   "count": 864
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+   "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+   "time": "2026-12-17 03:21",
+   "ts": 1797448902000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币为何下跌？BTC跌破4.3万美元，创12月5日以来最低",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdkowQnk5dzJrXzdmUFA1ZGJESlp0OU5wUlVRRHdBTlZJeUdtZnB2Qk1wZExPcHhDZXVJcEE3M1FHZmVYWFNPWTBYMi1aT3hsSk1YV190VUZ1UXBsdzY1a0dqdWdwZ0RhTDhsblgwcFd4Z0FWSU5CR3ZTYVFhbGx5VzcyUXpsZFplNWx1ZG5BelZNRVNDeXp3eA?oc=5",
+   "time": "2026-12-17 03:15",
+   "ts": 1797448500000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase 在 Base 上线宝可梦卡牌包",
+   "url": "https://www.chaincatcher.com/article/2313555",
+   "time": "2026-12-17 03:10",
+   "ts": 1797448239000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
@@ -263,33 +290,6 @@
    "time": "2026-12-17 00:45",
    "ts": 1797439500000,
    "source": "Google News · CoinMarketCap",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "负面价格动能持续且缺乏支撑，以太坊跌超 5%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGNteEM4anhMdG1nV1JtUS0tbHpfeGlUMkZrSXlCUXZlLTBGUzFUaWRzdUpHMHE3R2ZlQTJHblZKeWhpaXhrM1llM0lPaXhUZ2hjZ1dhWnRNaUpRd3V4NGtBdjhCRTV4bE1EOG02cFBHZk9rWExBLVBRVjdTeXRlblZsRVhMX2QtaHR1dzJRX2VJT1lWTE1LQ1FoWXFCenNieFE?oc=5",
-   "time": "2026-12-17 00:38",
-   "ts": 1797439095000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "报告：弱化后破解单个比特币密钥仍需520万亿美元",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ1M1eEduRDJPdXRDQXlub19fdmNIZERZN0lidlkyN29UdGpqbXVlT2Q3NzdXU255YnZIS1F3c3hBVGg1N2xtUHQ3ekVZc2xjcDAzMVJvZzA3d2RWQVBpdXRIWWdUNk5hNU5vN2pjZ1hjYTY0d29fM3dWSnJZRmRsNlVXNEZ1RU9zQm5ZaTVvY19QR1g3TXNjLXM2SWppMHlZTjVVaDlIVnBZTVRZX0JnZ09VQkZTT3dj?oc=5",
-   "time": "2026-12-17 00:34",
-   "ts": 1797438878000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-17 00:24",
-   "ts": 1797438255000,
-   "source": "Cointelegraph",
    "judge": "偏空",
    "kind": "news"
   }
