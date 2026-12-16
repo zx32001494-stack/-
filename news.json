@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 09:23",
- "generatedAtMs": 1797384201172,
- "lastAttempt": "2026-12-16 09:23",
- "lastAttemptMs": 1797384201172,
+ "generatedAt": "2026-12-16 10:08",
+ "generatedAtMs": 1797386906823,
+ "lastAttempt": "2026-12-16 10:08",
+ "lastAttemptMs": 1797386906823,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 712
+   "count": 728
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 0,
-  "bear": 5,
+  "overall": "中性",
+  "bull": 2,
+  "bear": 3,
   "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,129 +132,147 @@
    "kind": "okx"
   },
   {
-   "title": "Glassnode：比特币杠杆尚未出清，短期或创新低，但看好未来六个月",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zLVZuNkNrZkEwU0xiUDJzLWo1QkllSU80VWZ5eEx6MVdpdnRxaTZHZUJRZjE2U05YWWZrY2gxUnFaam1qZm41bzBfTjlkOFlHRE5UVE11emUyVVctbnB4OU1DaWZBYjNra3FUVzRxOA?oc=5",
-   "time": "2026-12-16 09:22",
-   "ts": 1797384177000,
-   "source": "Google News · 深潮TechFlow",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：FalconX 7 小时内向 Binance 转入 1,375 枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2313284",
-   "time": "2026-12-16 09:13",
-   "ts": 1797383616000,
+   "title": "BTC 近端卖盘更厚，Binance 永续卖盘 2,450.26 万美元，比买盘多 178.53 万美元",
+   "url": "https://www.chaincatcher.com/article/2313306",
+   "time": "2026-12-16 10:02",
+   "ts": 1797386578000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "数据：Metaplanet 18 小时内向 Coinbase Prime 转入 8410 枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2313283",
-   "time": "2026-12-16 09:12",
-   "ts": 1797383542000,
+   "title": "以太坊开发者：仓促迁移抗量子钱包或导致账户无法访问",
+   "url": "https://www.chaincatcher.com/article/2313305",
+   "time": "2026-12-16 10:01",
+   "ts": 1797386503000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "Strategy CEO： MSTR 隔夜交易量跻身美股大盘前十",
-   "url": "https://www.chaincatcher.com/article/2313281",
-   "time": "2026-12-16 09:09",
-   "ts": 1797383370000,
-   "source": "链捕手",
+   "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+   "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-16 09:55",
+   "ts": 1797386133000,
+   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "数据：公钥可见比特币占比降至 31.6%",
-   "url": "https://www.chaincatcher.com/article/2313279",
-   "time": "2026-12-16 09:03",
-   "ts": 1797383022000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币安上线 BYDB、GIGADEVB 和 POPMARTB bStocks 交易对",
-   "url": "https://www.chaincatcher.com/article/2313278",
-   "time": "2026-12-16 09:03",
-   "ts": 1797382980000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CMC数据显示VVV日内变动+10.98%，与比特币方向相反| 头条资讯",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tNVdMMnhjanpyY3RlQzk2OW1YRjEydlBvdUg3dGt3TWV0NmI1Q093RDlRRm03YkxBOVNBbWlIWUVQYVJIMWJsRlo1bHdjbnRCMmEzYXZhanRBMzhGdlRqV0JtXzhGaWVvNy11RFdBNmNiNXFH?oc=5",
-   "time": "2026-12-16 09:03",
-   "ts": 1797382980000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CMC数据显示JST报0.16美元，日内观察窗口走势与比特币相反| 头条资讯",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jWnF4SVRscS1uUVZMaWlZS2lEQ2JNSS1mRmFLdmFfOS02LVpya3lsX0VGLUNVNGkzMFNLWHVWY0k3MUZ2em9ueG1sa3Iyc3c3eU5LMXFaZnJXV1lKUHlmcVVjLUhtdU54eGtoX1JRLXVvMDY5?oc=5",
-   "time": "2026-12-16 09:03",
-   "ts": 1797382980000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：曾在 Genesis 清算获赔 11.45 万枚 ETH 的巨鲸时隔一年半出售 9950 枚 ETH，价值 1400 万美元",
-   "url": "https://www.chaincatcher.com/article/2313275",
-   "time": "2026-12-16 08:54",
-   "ts": 1797382487000,
+   "title": "Bitget UEX 日报｜比特币一度跌破44,000 USDT，瑞讯银行用抗量子签名完成USDC转账，英伟达较高点回落逾五成（2026年12月16日）",
+   "url": "https://www.chaincatcher.com/article/2313304",
+   "time": "2026-12-16 09:54",
+   "ts": 1797386062000,
    "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
   },
   {
-   "title": "Peter Schiff 回应 Michael Saylor“比特币打折”言论，称这是清仓甩卖",
-   "url": "https://www.chaincatcher.com/article/2313272",
-   "time": "2026-12-16 08:41",
-   "ts": 1797381678000,
+   "title": "比特币不容易再有作为｜C观点",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaDYwbnZoeVpndjYtUHktVEI2YWktczNDQVVNLXAyc2pDaHJkY0lqQ19kNkxkbVZUcnp3Zk04NzZ1YTJuR1ZZUUg3SHh5M3plQ3JCbERtWXZSZ3hhNjZxN3Ewd0lNZnppX2NIVmoyTXlIUXVZeUdfZHJtSjdoMkd0TldabXFWMFJVdnp5d0xrQ3lPUnNzZGlHS1hmTkF1aDdfR19WNzhDN3BxWldOVGJ4bWJCQVdHMGNZOHVEeS1vVmtnelRxeFBvMVpGYk94dmptdnJMOV9talc?oc=5",
+   "time": "2026-12-16 09:50",
+   "ts": 1797385800000,
+   "source": "Google News · TVB",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Uniswap 生态相关实体疑似再向 Coinbase 充值 407 万枚 UNI，价值 157.5 万美元",
+   "url": "https://www.chaincatcher.com/article/2313300",
+   "time": "2026-12-16 09:47",
+   "ts": 1797385666000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "加密政策每日观察：英国央行敲定系统重要性英镑稳定币最终监管框架，设 400 亿英镑发行上限并允许接入公链",
+   "url": "https://www.chaincatcher.com/article/2313298",
+   "time": "2026-12-16 09:45",
+   "ts": 1797385529000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：巨鲸交易员 @General6316 向 Hyperliquid 转入 1037 万 USDC 并买入 6.36 万枚 SOL 现货",
+   "url": "https://www.chaincatcher.com/article/2313297",
+   "time": "2026-12-16 09:42",
+   "ts": 1797385367000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "CryptoQuant CEO Ki Young Ju：比特币底部最坏情况为 3 万美元",
+   "url": "https://www.chaincatcher.com/article/2313296",
+   "time": "2026-12-16 09:41",
+   "ts": 1797385302000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy 究竟要怎样才会暴雷？",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NWlFkNlJIZ3gtWEtOUnV4UVM1cmpjUi1YQ2pLblRYYUtxNnJ0bUpzZ0FmSEJOUmk2aUo4R0h6UENsYTlob3lzMHpZUHBUN2xEM0gyRzVpLVU4MVQyQ2llYVRpdGpMUHNpYnp1TC1nUDNIZjhOLUFjcXhUMnpxM2M?oc=5",
+   "time": "2026-12-16 09:40",
+   "ts": 1797385247000,
+   "source": "Google News · PANews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "纳斯达克上市公司 Evernorth 的 XRP 持仓突破 5 亿枚，Zcash 财库公司 Cypherpunk 持仓占流通量超 2%",
+   "url": "https://www.chaincatcher.com/article/2313295",
+   "time": "2026-12-16 09:40",
+   "ts": 1797385211000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Euro Pacific Capital 首席经济学家：比特币年底存在跌至 2.5 万美元的真实风险",
+   "url": "https://www.chaincatcher.com/article/2313294",
+   "time": "2026-12-16 09:39",
+   "ts": 1797385148000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Trump Media 过去 5 天向 Binance 累计存入约 750 枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2313291",
+   "time": "2026-12-16 09:32",
+   "ts": 1797384736000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "币安新增 3 种 bStocks 代币化证券作为抵押资产",
+   "url": "https://www.chaincatcher.com/article/2313289",
+   "time": "2026-12-16 09:32",
+   "ts": 1797384720000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "某巨鲸 14 小时内向币安存入 6245 枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2313288",
+   "time": "2026-12-16 09:31",
+   "ts": 1797384660000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "The quantum sell-off and what’s next for crypto liquid funds",
+   "url": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
+   "time": "2026-12-16 09:25",
+   "ts": 1797384300000,
+   "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊基金会：EPIC 团队发布新研究 OpenAC+，利用零知识证明实现隐私数字凭证验证",
-   "url": "https://www.chaincatcher.com/article/2313271",
-   "time": "2026-12-16 08:40",
-   "ts": 1797381600000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币抗量子框架 SHRINCS 正式获得 BIP-363 编号",
-   "url": "https://www.chaincatcher.com/article/2313269",
-   "time": "2026-12-16 08:39",
-   "ts": 1797381543000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "国际油价直线急跌，美油跌破76美元，比特币击穿45000美元",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQXlNN3I2SkdWOV9fY2pCSnNNa2FxYnVtcFVGTEtXeG5EWnZueXl1T3BoREZZMUd2dVBNN1VTY2FQVjFlbGhSWU5TaE5OX1ZuaGpaN3JUVWtxSERoRWRwMnFzbkhFQWJKNXFrRVhJU01QNlU2bjYzckhVN2ZFWHZhYThuN2p2RkpRNjB6dA?oc=5",
-   "time": "2026-12-16 08:31",
-   "ts": 1797381060000,
-   "source": "Google News · 21财经",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美国 CFTC 讨论衍生品全天候交易，建议稳定币作保证金",
-   "url": "https://www.chaincatcher.com/article/2313263",
-   "time": "2026-12-16 08:17",
-   "ts": 1797380266000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -271,24 +289,6 @@
    "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-16 06:02",
    "ts": 1797372140000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
-   "url": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
-   "time": "2026-12-16 05:56",
-   "ts": 1797371813000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-   "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-16 05:47",
-   "ts": 1797371260000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
