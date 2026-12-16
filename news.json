@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 02:36",
- "generatedAtMs": 1797446193745,
- "lastAttempt": "2026-12-17 02:36",
- "lastAttemptMs": 1797446193745,
+ "generatedAt": "2026-12-17 02:52",
+ "generatedAtMs": 1797447179396,
+ "lastAttempt": "2026-12-17 02:52",
+ "lastAttemptMs": 1797447179396,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 859
+   "count": 861
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 7,
-  "neutral": 11,
+  "bear": 8,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -142,10 +142,10 @@
   },
   {
    "title": "三年来首次，比特币的跌幅超过其他加密货币",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUS1PSXh5UU5xTkNtcXIyc0F2QUlaRDhFN2VmdXR6UUZfSEhMU3NheEFuYWVENFRyOVktQTNEOGlRYnNzb2w1Vl9JdExWS2hILWJ5OTBuVzUxS2dsR2UxcnFjNVgzNDJRV2M5Q0hnWWxlQjFtMUVZMHdxSHJnS1VLVGpNUVVXZE5aLTloNWNLcl90ajQ4eE1XY3JsR3NYUC1ldU9B?oc=5",
-   "time": "2026-12-17 02:29",
-   "ts": 1797445768000,
-   "source": "Google News · Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYWJ0d19pRF9VZXRGbjFLQmFWZm5DNVlwdHI2Wk5DejRrVHg4ZkozQXJGNGlmZk9TZEhrVFEyZmFqWERNNUcxendvVXF1QXRubDhpTl9sVXB3Wnc3cUdBeEo5UklPZlVyVm5Dam9WbFJYWE1mV2JMQzFJVmJoaFpscEwwZ3poaGlkLWZRb0RoOXZaeWlsUm9j?oc=5",
+   "time": "2026-12-17 02:28",
+   "ts": 1797445700000,
+   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   },
@@ -165,15 +165,6 @@
    "ts": 1797445045000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Galaxy Digital 2小时前向OKX和Bybit存入3.6万枚ETH，约合5029万美元",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWkxwaUVfc2tLTUY3dnlTWmg4SFBLY212cGpsMzJ2RzVDbzlHQnpQdjVyN1ZHSm9KQnVzaWxDaERwckQxNGZETWtpMTZvdkltalJWdDRmNjU5Q0lGSXhqQXVzeHZpWnJQS1pHR3doeVhURnl0UEZWcWxvY3R1a0NzbFc3cw?oc=5",
-   "time": "2026-12-17 02:13",
-   "ts": 1797444782000,
-   "source": "Google News · CryptoRank",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -258,12 +249,12 @@
    "kind": "news"
   },
   {
-   "title": "负面价格动能持续且缺乏支撑，以太坊跌超 5%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGNteEM4anhMdG1nV1JtUS0tbHpfeGlUMkZrSXlCUXZlLTBGUzFUaWRzdUpHMHE3R2ZlQTJHblZKeWhpaXhrM1llM0lPaXhUZ2hjZ1dhWnRNaUpRd3V4NGtBdjhCRTV4bE1EOG02cFBHZk9rWExBLVBRVjdTeXRlblZsRVhMX2QtaHR1dzJRX2VJT1lWTE1LQ1FoWXFCenNieFE?oc=5",
-   "time": "2026-12-17 00:38",
-   "ts": 1797439095000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
+   "title": "40 万枚沉睡比特币异动背后：早期巨鲸并未大举抛售，究竟是谁在卖？",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rZmQyNElsY3h4ZFVEcTEwVHRvbWp4SUp3TFZSbm5xNTkteDVxdG9fSkNsSXRoVlo4YUExNmlsRndHYXN3NDBiaHp0Y25KX0ZuWjI3dlU4bmNmT3BtclVSTE50TV9wTlB2eEdZdUFVbw?oc=5",
+   "time": "2026-12-17 00:39",
+   "ts": 1797439164000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -272,6 +263,15 @@
    "time": "2026-12-17 00:34",
    "ts": 1797438878000,
    "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "彭博社Mike McGlone：比特币价格将跌至1万美元",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZWlnMVRJazltTk5YSDdtWFR2LWpLaTE4Q0JQRExad1BVUlNkVE10LThkMmRhZlcwc2tHdlFVVl9kNnM4UXcyLUJaLXpMSENOUHJURkJ3UU96RGIzUndJaUVfRlhCVU05SWxtdFpscDYzek1sVDhpdkdBZWhFejdtcEJuLXZUZzRs?oc=5",
+   "time": "2026-12-17 00:30",
+   "ts": 1797438600000,
+   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
