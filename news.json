@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 11:29",
- "generatedAtMs": 1797391752677,
- "lastAttempt": "2026-12-16 11:29",
- "lastAttemptMs": 1797391752677,
+ "generatedAt": "2026-12-16 11:39",
+ "generatedAtMs": 1797392357625,
+ "lastAttempt": "2026-12-16 11:39",
+ "lastAttemptMs": 1797392357625,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 1,
   "bear": 4,
-  "neutral": 13,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "比特币徘徊于$45,000下方，加息忧虑持续压制市场情绪 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJRkJKai1teUFyYUJaZ3IwQnFjeTRUMHYzQUVpejU5WTJsRkd6ZDVkd3ZoUW1vTS1yVDZLYUpSWmRUb1NEU1Z5cDBjRkZNSEVweTFBUzlOa2t0dnFYOUF5MnRIQkV5aW1pQ3Z1WmRLdFdqd1E?oc=5",
+   "time": "2026-12-16 11:34",
+   "ts": 1797392040000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Hyperliquid11月收入接近以太坊与Solana之和的两倍",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLQ1Mtdm8xVTByaFR1TnVHZGdYNkkxZVRpYklWVVZVQlJ5eVo3UUxjeTFOOGl1eGtQc3BGcUJieUNleENLSUdQbW5Mc19DbDJIUzh0dHJR?oc=5",
+   "time": "2026-12-16 11:24",
+   "ts": 1797391497000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "RootData 股票现货交易所榜单：Binance、Bitget 和 Gate 位列前三",
@@ -237,24 +255,6 @@
    "ts": 1797388606000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Kyle Samani 关联钱包解除质押 24.68 万枚 SOL，价值 1362 万美元",
-   "url": "https://www.chaincatcher.com/article/2313315",
-   "time": "2026-12-16 10:34",
-   "ts": 1797388487000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国 HYPE 现货 ETF 单日总净流入 74.07 万美元",
-   "url": "https://www.chaincatcher.com/article/2313314",
-   "time": "2026-12-16 10:31",
-   "ts": 1797388301000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
