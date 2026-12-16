@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 10:18",
- "generatedAtMs": 1797387513878,
- "lastAttempt": "2026-12-16 10:18",
- "lastAttemptMs": 1797387513878,
+ "generatedAt": "2026-12-16 10:28",
+ "generatedAtMs": 1797388120200,
+ "lastAttempt": "2026-12-16 10:28",
+ "lastAttemptMs": 1797388120200,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 728
+   "count": 730
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 5,
+  "bull": 1,
+  "bear": 6,
   "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "数据：某地址将 72.54 枚 BTC 跨链兑换为 2337.22 枚 ETH，价值 324.4 万美元",
+   "url": "https://www.chaincatcher.com/article/2313311",
+   "time": "2026-12-16 10:24",
+   "ts": 1797387889000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某地址质押 ETH 后亏损约 400 万美元，曾浮盈超 1400 万美元",
+   "url": "https://www.chaincatcher.com/article/2313309",
+   "time": "2026-12-16 10:17",
+   "ts": 1797387464000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "AllianceDAO 联创：ZEC 将漫长筑底，中本聪比特币将困扰 BTC",
@@ -244,24 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2313296",
    "time": "2026-12-16 09:41",
    "ts": 1797385302000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "纳斯达克上市公司 Evernorth 的 XRP 持仓突破 5 亿枚，Zcash 财库公司 Cypherpunk 持仓占流通量超 2%",
-   "url": "https://www.chaincatcher.com/article/2313295",
-   "time": "2026-12-16 09:40",
-   "ts": 1797385211000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Euro Pacific Capital 首席经济学家：比特币年底存在跌至 2.5 万美元的真实风险",
-   "url": "https://www.chaincatcher.com/article/2313294",
-   "time": "2026-12-16 09:39",
-   "ts": 1797385148000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
