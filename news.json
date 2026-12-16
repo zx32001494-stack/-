@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 10:28",
- "generatedAtMs": 1797388120200,
- "lastAttempt": "2026-12-16 10:28",
- "lastAttemptMs": 1797388120200,
+ "generatedAt": "2026-12-16 10:38",
+ "generatedAtMs": 1797388725366,
+ "lastAttempt": "2026-12-16 10:38",
+ "lastAttemptMs": 1797388725366,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 6,
-  "neutral": 12,
+  "bear": 7,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "Kyle Samani 关联钱包解除质押 24.68 万枚 SOL，价值 1362 万美元",
+   "url": "https://www.chaincatcher.com/article/2313315",
+   "time": "2026-12-16 10:34",
+   "ts": 1797388487000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美国 HYPE 现货 ETF 单日总净流入 74.07 万美元",
+   "url": "https://www.chaincatcher.com/article/2313314",
+   "time": "2026-12-16 10:31",
+   "ts": 1797388301000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "美国 ZEC 现货 ETF 单日总净流出 133.35 万美元",
+   "url": "https://www.chaincatcher.com/article/2313313",
+   "time": "2026-12-16 10:27",
+   "ts": 1797388036000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "加密市场多数下跌，BTC 跌破 4.5 万美元，仅 GameFi、DeFi 等板块相对坚挺",
+   "url": "https://www.chaincatcher.com/article/2313312",
+   "time": "2026-12-16 10:25",
+   "ts": 1797387930000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "数据：某地址将 72.54 枚 BTC 跨链兑换为 2337.22 枚 ETH，价值 324.4 万美元",
    "url": "https://www.chaincatcher.com/article/2313311",
    "time": "2026-12-16 10:24",
@@ -222,46 +258,10 @@
    "kind": "news"
   },
   {
-   "title": "金价及比特币2026年随美债孳息率上升而下跌黄金跌近14%_公司新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NM3NjOEk3ZXpXQlJ3TGRHR3BMbEFjMGlrdmZkSlpFTnJhSExGYkpDSkpieWFpeDVCUTlGWEZMSXVDeEZ6Uk54d2FvdlJndDlzTmVPTVd2SmhtVVR6NVlMTw?oc=5",
-   "time": "2026-12-16 09:49",
-   "ts": 1797385740000,
-   "source": "Google News · 证券之星",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "数据：Uniswap 生态相关实体疑似再向 Coinbase 充值 407 万枚 UNI，价值 157.5 万美元",
    "url": "https://www.chaincatcher.com/article/2313300",
    "time": "2026-12-16 09:47",
    "ts": 1797385666000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密政策每日观察：英国央行敲定系统重要性英镑稳定币最终监管框架，设 400 亿英镑发行上限并允许接入公链",
-   "url": "https://www.chaincatcher.com/article/2313298",
-   "time": "2026-12-16 09:45",
-   "ts": 1797385529000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：巨鲸交易员 @General6316 向 Hyperliquid 转入 1037 万 USDC 并买入 6.36 万枚 SOL 现货",
-   "url": "https://www.chaincatcher.com/article/2313297",
-   "time": "2026-12-16 09:42",
-   "ts": 1797385367000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "CryptoQuant CEO Ki Young Ju：比特币底部最坏情况为 3 万美元",
-   "url": "https://www.chaincatcher.com/article/2313296",
-   "time": "2026-12-16 09:41",
-   "ts": 1797385302000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
