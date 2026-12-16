@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 04:31",
- "generatedAtMs": 1797453110389,
- "lastAttempt": "2026-12-17 04:31",
- "lastAttemptMs": 1797453110389,
+ "generatedAt": "2026-12-17 04:41",
+ "generatedAtMs": 1797453714823,
+ "lastAttempt": "2026-12-17 04:41",
+ "lastAttemptMs": 1797453714823,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 868
+   "count": 869
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 2,
   "bear": 6,
-  "neutral": 20,
+  "neutral": 19,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：BTC 突破 44000 美元",
+   "url": "https://www.chaincatcher.com/article/2313563",
+   "time": "2026-12-17 04:34",
+   "ts": 1797453279000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "2026年特朗普家族加密货币财富蒸发40亿美元：CNBC",
@@ -282,15 +291,6 @@
    "ts": 1797444000000,
    "source": "Google News · CoinMarketCap",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "乌克兰首次出售查获加密资产募资 770 万美元",
-   "url": "https://www.chaincatcher.com/article/2313546",
-   "time": "2026-12-17 01:58",
-   "ts": 1797443937000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   }
  ],
