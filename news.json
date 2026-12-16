@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 02:52",
- "generatedAtMs": 1797447179396,
- "lastAttempt": "2026-12-17 02:52",
- "lastAttemptMs": 1797447179396,
+ "generatedAt": "2026-12-17 03:03",
+ "generatedAtMs": 1797447785232,
+ "lastAttempt": "2026-12-17 03:03",
+ "lastAttemptMs": 1797447785232,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 8,
-  "neutral": 10,
+  "bear": 6,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+   "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-17 02:54",
+   "ts": 1797447251000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "参议院民主党人推选 Sherrod Brown 出任农业委员会主席：将监管 CFTC 并影响加密市场结构立法",
    "url": "https://www.chaincatcher.com/article/2313551",
    "time": "2026-12-17 02:31",
@@ -165,6 +174,15 @@
    "ts": 1797445045000,
    "source": "Cointelegraph",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Galaxy Digital 2小时前向OKX和Bybit存入3.6万枚ETH，约合5029万美元",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWkxwaUVfc2tLTUY3dnlTWmg4SFBLY212cGpsMzJ2RzVDbzlHQnpQdjVyN1ZHSm9KQnVzaWxDaERwckQxNGZETWtpMTZvdkltalJWdDRmNjU5Q0lGSXhqQXVzeHZpWnJQS1pHR3doeVhURnl0UEZWcWxvY3R1a0NzbFc3cw?oc=5",
+   "time": "2026-12-17 02:13",
+   "ts": 1797444782000,
+   "source": "Google News · CryptoRank",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -249,12 +267,12 @@
    "kind": "news"
   },
   {
-   "title": "40 万枚沉睡比特币异动背后：早期巨鲸并未大举抛售，究竟是谁在卖？",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rZmQyNElsY3h4ZFVEcTEwVHRvbWp4SUp3TFZSbm5xNTkteDVxdG9fSkNsSXRoVlo4YUExNmlsRndHYXN3NDBiaHp0Y25KX0ZuWjI3dlU4bmNmT3BtclVSTE50TV9wTlB2eEdZdUFVbw?oc=5",
-   "time": "2026-12-17 00:39",
-   "ts": 1797439164000,
-   "source": "Google News · 深潮TechFlow",
-   "judge": "偏空",
+   "title": "负面价格动能持续且缺乏支撑，以太坊跌超 5%",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGNteEM4anhMdG1nV1JtUS0tbHpfeGlUMkZrSXlCUXZlLTBGUzFUaWRzdUpHMHE3R2ZlQTJHblZKeWhpaXhrM1llM0lPaXhUZ2hjZ1dhWnRNaUpRd3V4NGtBdjhCRTV4bE1EOG02cFBHZk9rWExBLVBRVjdTeXRlblZsRVhMX2QtaHR1dzJRX2VJT1lWTE1LQ1FoWXFCenNieFE?oc=5",
+   "time": "2026-12-17 00:38",
+   "ts": 1797439095000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -267,29 +285,11 @@
    "kind": "news"
   },
   {
-   "title": "彭博社Mike McGlone：比特币价格将跌至1万美元",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZWlnMVRJazltTk5YSDdtWFR2LWpLaTE4Q0JQRExad1BVUlNkVE10LThkMmRhZlcwc2tHdlFVVl9kNnM4UXcyLUJaLXpMSENOUHJURkJ3UU96RGIzUndJaUVfRlhCVU05SWxtdFpscDYzek1sVDhpdkdBZWhFejdtcEJuLXZUZzRs?oc=5",
-   "time": "2026-12-17 00:30",
-   "ts": 1797438600000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
    "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-17 00:24",
    "ts": 1797438255000,
    "source": "Cointelegraph",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
-   "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
-   "time": "2026-12-16 23:15",
-   "ts": 1797434150000,
-   "source": "The Block",
    "judge": "偏空",
    "kind": "news"
   }
