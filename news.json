@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 19:47",
- "generatedAtMs": 1797421658158,
- "lastAttempt": "2026-12-16 19:47",
- "lastAttemptMs": 1797421658158,
+ "generatedAt": "2026-12-16 19:57",
+ "generatedAtMs": 1797422264266,
+ "lastAttempt": "2026-12-16 19:57",
+ "lastAttemptMs": 1797422264266,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 782
+   "count": 783
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 6,
-  "neutral": 13,
+  "bear": 7,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Glassnode：比特币 3.8-4.1 万美元区间买单达 2.78 亿美元",
+   "url": "https://www.chaincatcher.com/article/2313430",
+   "time": "2026-12-16 19:45",
+   "ts": 1797421544000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "交易时刻：比特币4万4关口拉锯，全员陷入浮亏，ETH迎来史上最差Q4",
@@ -240,21 +249,12 @@
    "kind": "news"
   },
   {
-   "title": "以太坊周度预测：在支撑位附近承压，下行势头持续",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWHh3MExkM1ZWWHJDanJveTY5SmJZWUFWTml3YTBQTFhsZTlOazNDUHMtaFF5Vk1HbGowYzlpLXNlRDg1M1hSTVdEOFZqQy0yZ0trT3dxa25zbzJWN1BYeVIweDhEMGg3eGVGRWxjQ3FyMGpSNExpUUVYODVlOEl3TnZqV2RJS19zd2J1bEozNmY3M3E2YURUUGxjY1hXckJBZXlrYw?oc=5",
-   "time": "2026-12-16 18:21",
-   "ts": 1797416491000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "超卖动能令比特币面临进一步承压风险：周度预测",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXZRdFNDWWE1a1BjOXhqVjdNejF6eWJWUV9GMUVjYngwYjh4Q1lKRkstR29rWlBJd005bG5FUGs3VF9sT3BXek12Z1U2OTNsUHFrYVptSmk0cUp1YXFJQ1FvSmVmUlZuX29RZDZqUDJ5MWYxdnd2ampwcFdHaHVWYzJGX3pJVWNBZG1RNzU3VDJHblB4TDZpcm43bjVkUnpzOTdTYQ?oc=5",
-   "time": "2026-12-16 18:13",
-   "ts": 1797416028000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
+   "title": "比特币财库公司分化：GameStop 清仓，Strategy 还在买",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xQWFIQmd3blh5R3dxWDBnTnZELWdHREwwMnloa21xOXhsaGdvLVJFcTBKM2NsREloOUlPTXFpQUpkdWhHSm4wbTBUTQ?oc=5",
+   "time": "2026-12-16 18:28",
+   "ts": 1797416899000,
+   "source": "Google News · www.me.news",
+   "judge": "偏空",
    "kind": "news"
   },
   {
