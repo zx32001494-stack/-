@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 05:35",
- "generatedAtMs": 1797456904299,
- "lastAttempt": "2026-12-17 05:35",
- "lastAttemptMs": 1797456904299,
+ "generatedAt": "2026-12-17 05:52",
+ "generatedAtMs": 1797457970970,
+ "lastAttempt": "2026-12-17 05:52",
+ "lastAttemptMs": 1797457970970,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -137,6 +137,15 @@
    "time": "2026-12-17 05:32",
    "ts": 1797456738000,
    "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Tether旗下USDT再次超越以太坊，成为市值第二大加密货币",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeWw4Q0V0Ny05ZVhGNEl4Ty1GUko3NGVCUXNwQXJ3bG5FUXh0SHFpLVpjcVZlektrVkd0a1k4dmRUU0ltVmJ5Qm96M19tRGhuMXFtUmc0N3I2UVVBX0o4MFNzR0V0dlA3dDVYc2tQYzluVERmdGVaaGE0OEUxcE5qQkFOSFp2c1h4cmowUFVTWk91amVDNmo0?oc=5",
+   "time": "2026-12-17 05:30",
+   "ts": 1797456600000,
+   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
@@ -281,15 +290,6 @@
    "time": "2026-12-17 02:13",
    "ts": 1797444782000,
    "source": "Google News · CryptoRank",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：2.4 TH/s 家用矿机独挖出完整比特币区块，获得 3.138 枚 BTC 奖励约 14 万美元",
-   "url": "https://www.chaincatcher.com/article/2313549",
-   "time": "2026-12-17 02:05",
-   "ts": 1797444351000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   }
