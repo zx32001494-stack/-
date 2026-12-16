@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 19:57",
- "generatedAtMs": 1797422264266,
- "lastAttempt": "2026-12-16 19:57",
- "lastAttemptMs": 1797422264266,
+ "generatedAt": "2026-12-16 20:07",
+ "generatedAtMs": 1797422870697,
+ "lastAttempt": "2026-12-16 20:07",
+ "lastAttemptMs": 1797422870697,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 783
+   "count": 786
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "IOTA 计划 2027 年推出链上贸易融资平台，布局商品代币化与稳定币结算",
+   "url": "https://www.chaincatcher.com/article/2313435",
+   "time": "2026-12-16 20:04",
+   "ts": 1797422682000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Glassnode：比特币 3.8-4.1 万美元区间买单达 2.78 亿美元",
    "url": "https://www.chaincatcher.com/article/2313430",
    "time": "2026-12-16 19:45",
@@ -173,15 +182,6 @@
    "time": "2026-12-16 19:19",
    "ts": 1797419989000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊基金会发布OpenAC+研究方案，利用零知识证明增强数字身份隐私",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZE5ZMkZDQ0p2RUVZM0Q5Vmx1dWIxUGZYQ1cwSVlIbkdFM0NEdzQ2R1lISmFnQk1ZeXRMb3VqYl9EeVJ0cDBRQThMcmlxNGpjVmFjZmprcEwtdHdTMEtIMVJKM0FpZ05MZG1waWhWN182MC1GX2tzcHI1aENEa3hXZm9ZUQ?oc=5",
-   "time": "2026-12-16 19:15",
-   "ts": 1797419716000,
-   "source": "Google News · CryptoRank",
    "judge": "中性",
    "kind": "news"
   },
