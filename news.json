@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 22:59",
- "generatedAtMs": 1797433176280,
- "lastAttempt": "2026-12-16 22:59",
- "lastAttemptMs": 1797433176280,
+ "generatedAt": "2026-12-16 23:32",
+ "generatedAtMs": 1797435152180,
+ "lastAttempt": "2026-12-16 23:32",
+ "lastAttemptMs": 1797435152180,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 824
+   "count": 832
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,13 +34,22 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 1,
   "bear": 9,
-  "neutral": 15,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
+  {
+   "title": "关于 BTC (Babylon 质押) 链上赚币下线公告",
+   "url": "https://www.okx.com/zh-hans/help/btc-babylon-staking-delisting-from-onchain-earn",
+   "time": "2026-12-16 22:36",
+   "ts": 1797431813367,
+   "source": "OKX 公告 · 赚币借贷",
+   "judge": "偏空",
+   "kind": "okx"
+  },
   {
    "title": "欧易关于 Exchange OS 上线 META, MAGS 永续合约的公告",
    "url": "https://www.okx.com/zh-hans/help/okx-to-list-exchange-os-perpetual-futures-for-meta-mags",
@@ -123,13 +132,67 @@
    "kind": "okx"
   },
   {
-   "title": "欧易闪赚持币赚币：持有指定代币，瓜分 500,000 USDT 奖励",
-   "url": "https://www.okx.com/zh-hans/help/okx-hold-to-earn-hold-select-tokenised-stocks-to-share-500000-usdt",
-   "time": "2026-12-14 18:03",
-   "ts": 1797242629342,
-   "source": "OKX 公告 · 活动",
+   "title": "数据：BTC 跌破 43000 美元",
+   "url": "https://www.chaincatcher.com/article/2313516",
+   "time": "2026-12-16 23:25",
+   "ts": 1797434705000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊拟转向哈希密码学：抵御量子计算与AI破解，主网暂不调整",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5TeUZUUGpkZlJVR1k3Sml4YWo0ckxXSFhLZkJ0Q09QaHB6N3ZpV0MteDdBMXd3VWZaYmVvM29tQ1RPMDZIalM5bjFn?oc=5",
+   "time": "2026-12-16 23:20",
+   "ts": 1797434413000,
+   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
-   "kind": "okx"
+   "kind": "news"
+  },
+  {
+   "title": "稳定币支付公司 Coinflow 完成 4200 万美元融资，HSG 领投",
+   "url": "https://www.chaincatcher.com/article/2313512",
+   "time": "2026-12-16 23:19",
+   "ts": 1797434369000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Solana：抗量子测试网新增两种签名方案",
+   "url": "https://www.chaincatcher.com/article/2313511",
+   "time": "2026-12-16 23:18",
+   "ts": 1797434323000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+   "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+   "time": "2026-12-16 23:15",
+   "ts": 1797434150000,
+   "source": "The Block",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase 将 11 只黑石 ETF 引入链上，代币化股票交易额突破 110 亿美元",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMmRjNG9yV01icmFpZUlHWWI3b1UxMXlMSF9mTlVwMGtOaVdrbEtjV2R5aU1Lc2RKNy1DdXVyOTFIUm5KWVFBNDBYaXctYTFqTGtRWElvLXNqUGlTVlowb21yX1EyTUlFRTRma0dHcmxaTHNRbGdQbktBWjB0bUtodUZEYWkwampxQWQycnYyaEppNFR0LXFZQ1B4RG13WnJVMDR5QnNaUzZBajluTnlZWEo0NUN0dFZkSzdkdWpZQWNyRWtqdkxNSw?oc=5",
+   "time": "2026-12-16 23:14",
+   "ts": 1797434091000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Mosta 与 Reap 达成合作，将稳定币商务卡扩展至 160 个国家",
+   "url": "https://www.chaincatcher.com/article/2313505",
+   "time": "2026-12-16 22:55",
+   "ts": 1797432926000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Rate Hike Bets Weigh on Bitcoin -- Market Talk",
@@ -204,66 +267,12 @@
    "kind": "news"
   },
   {
-   "title": "Upbit母公司：以当下技术破解一个比特币密钥需279万亿年",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93NkV3OXRvMk5RdFFNSWNtODRaUUNYcFRsNEFYZXloZ3Q5c1NjOUVKUHJ4VUdPUzdXQzRtVTZwYUdDVGsyT2ZyV1hoWEtUcDgyb0RzZldR?oc=5",
-   "time": "2026-12-16 22:03",
-   "ts": 1797429813000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "PoolTogether 旧版 Pod 合约遭攻击，478 个用户钱包损失约 15.7 万美元",
-   "url": "https://www.chaincatcher.com/article/2313469",
-   "time": "2026-12-16 21:57",
-   "ts": 1797429472000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
    "time": "2026-12-16 21:55",
    "ts": 1797429346000,
    "source": "The Block",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币年内暴跌50%，“数字黄金”叙事遭遇挑战",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE04elVKa3JsWlZQT1pvdGFNVjlwNnREcHBNeGhFeWJfOGRkTXJYRW12R1h3dFVtSVZpU3ZFT0N3b21Nd1A5OFE?oc=5",
-   "time": "2026-12-16 21:49",
-   "ts": 1797428949000,
-   "source": "Google News · 财联社电报",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Tumbles Below $44,000 as Rate-Hike Bets Fuel Selloff -- Update",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZnR3ZVVrdzFjOFRLcFdyZTc1WHlWaWJpdmdva1NpV0tYVUZybFFramQ5RW9jb1Jrb25ycmt1MEN1dWlrNWRBVEdzZVljMFdWVWhlenk4OXdkSTM5dmR1OUc2bWVJbkdrMmNGSEI4RE1JaVRxQUV0ckkzdHcxWkl4SjB5ZzE4SEJHMDBfWVpKendWdHo2UlFjQzhUdVl1elE?oc=5",
-   "time": "2026-12-16 21:47",
-   "ts": 1797428828000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "分析：比特币“圣诞行情”后或迎来反弹，其过去 10 年有 9 年在新年前两天上涨",
-   "url": "https://www.chaincatcher.com/article/2313467",
-   "time": "2026-12-16 21:46",
-   "ts": 1797428760000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币「圣诞行情」后或迎来反弹，分析称其过去10年有9年在新年前两天上涨",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pazBDbTN2Z09CWXBuY242cVhsWWVTc2VkYVMyR3VXV2RNdnVWTzliZzZMa05DeDR5X3F6V2xuUllQTWV5NTMwdTVOc2I2d1N1cmVOYTB3?oc=5",
-   "time": "2026-12-16 21:45",
-   "ts": 1797428722000,
-   "source": "Google News · BlockBeats",
-   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-16 21:15",
    "ts": 1797426900000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-16 21:05",
-   "ts": 1797426334000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
