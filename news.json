@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 05:20",
- "generatedAtMs": 1797456008508,
- "lastAttempt": "2026-12-17 05:20",
- "lastAttemptMs": 1797456008508,
+ "generatedAt": "2026-12-17 05:35",
+ "generatedAtMs": 1797456904299,
+ "lastAttempt": "2026-12-17 05:35",
+ "lastAttemptMs": 1797456904299,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 872
+   "count": 873
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 2,
-  "bear": 4,
+  "overall": "中性",
+  "bull": 3,
+  "bear": 3,
   "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "“抛硬币”：Kalshi交易员认为比特币先触及2.5万美元概率为48%",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNU2FIY1FVVC1odUxsWmdfNTB1UU5UX25lSXNzVDNDQkFuVk50Wl8xc2RYMWxNa1Nmc04yS0E4MUN6eGh4RzE3U29JSnd4T1JxdW9mRFFKYk5rVEhqZnl6Yk50N1lNMGlteXItbURfWG1IRU1ldnJLcURwc0JrZ2pqZGxKelZEdkpiempwNXhua0p4WUc2RDVuLTlnclEzQ1pmOHBNTUFQNDk0QklRdXJIZFlFLXc5eW1TaXNNSEtKeGVVSnIwZzVpLVdCTkU5WUFBbkowUHNlLXA2WjZKUHc?oc=5",
+   "time": "2026-12-17 05:32",
+   "ts": 1797456738000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "40 万枚沉睡比特币异动背后：早期巨鲸并未大举抛售，究竟是谁在卖？",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5HejhTbnNDdG45UWl2R1dfbmtuYkU2SHBNYW1XcU1lQVgtSFlTZzB2T0tyLVhaYlN2LVhnSFQwTE10MllaM0hSRVdR?oc=5",
+   "time": "2026-12-17 05:21",
+   "ts": 1797456095000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+   "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-17 05:19",
+   "ts": 1797455993000,
+   "source": "Cointelegraph",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "数据：BTC 突破 44000 美元",
@@ -258,37 +285,10 @@
    "kind": "news"
   },
   {
-   "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
-   "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
-   "time": "2026-12-17 02:12",
-   "ts": 1797444733000,
-   "source": "The Block",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "数据：2.4 TH/s 家用矿机独挖出完整比特币区块，获得 3.138 枚 BTC 奖励约 14 万美元",
    "url": "https://www.chaincatcher.com/article/2313549",
    "time": "2026-12-17 02:05",
    "ts": 1797444351000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CryptoQuant CEO：比特币可能在4万美元触底，最坏情况下跌至3万美元",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnN3dy1rOHU5OVFPVlBQMVRocUZSRy1zNElQRXhCa29MVXY5a1ZqUmlpaWJMY0dhTjRzZGVYWWJKeW5VckprU0V1WWtjOWZkdjg1Qm9HRmhWNXktTEl2QXdLZXYzRjhkTHNBa2NkNndmeEFIYjNmaGtXQnZSeGZ4STJFdEF4M3BQYVlRcmd2RUxDWGVtVTFoRVBn?oc=5",
-   "time": "2026-12-17 02:00",
-   "ts": 1797444000000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "乌克兰首次出售查获加密资产募资 770 万美元",
-   "url": "https://www.chaincatcher.com/article/2313546",
-   "time": "2026-12-17 01:58",
-   "ts": 1797443937000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
