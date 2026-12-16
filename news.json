@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 04:01",
- "generatedAtMs": 1797451293415,
- "lastAttempt": "2026-12-17 04:01",
- "lastAttemptMs": 1797451293415,
+ "generatedAt": "2026-12-17 04:11",
+ "generatedAtMs": 1797451898697,
+ "lastAttempt": "2026-12-17 04:11",
+ "lastAttemptMs": 1797451898697,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 865
+   "count": 868
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,11 +132,38 @@
    "kind": "okx"
   },
   {
+   "title": "比特币的量子计算风险并非离场的理由！ 瑞秋·佩瑟，特许金融分析师， 3iQ中东地区负责人：",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNzN2RVUxNGZ5LWxpZFVVZFRtUV9xLXVGZkQtNVgwbjZhOHN5eldrUi13NEtUTTZSbmFZbTljekUxSGNoM0U5TU5rMGhXVjk0UUNkMUZPNDRKaUFPOXRuYzVodEtiSXdySW1aYS1ialoyRXR5dnhpT2lFcFRMX3lTTDJlNHRGbTlRR2IyODBzUy1FZEt6U0Jralo0eDFwQXBTUnRpN2ZyQVEtY21RS0E?oc=5",
+   "time": "2026-12-17 04:00",
+   "ts": 1797451241000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Anthony Scaramucci预计比特币2027年价格为75,000美元",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUJPSVZCVnYtRVc5NjFISFVuVWVaTFo5V2U1MjNWdnRiZGROcEdOaUdnMEdKMjdxTGVqc2g2MEVJRlBMM0lmWlMzWWNBcmZmdVZxOGowLXd4RGpNTUJ6eE0yYjJCV1lNY0h2TWUyTTIydGFIZmhJekV0WjF6Nmh4dUI0UElQYU9FRTJXQQ?oc=5",
+   "time": "2026-12-17 04:00",
+   "ts": 1797451200000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Ink 基金会计划 2027 年第一季度推出代币并进行公开销售",
    "url": "https://www.chaincatcher.com/article/2313558",
    "time": "2026-12-17 03:35",
    "ts": 1797449735000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BTC 报价43,534.01美元，接近观测区间边界| 头条资讯",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XZFh2TUQyWFVKSmxvaXY0U2FPMXZfRzlaZHVNdnB3bWdDRGRzX3ZtR2lvNVBLV3plQWZiX3UtMlNocmt4LXh5SERNc0FfQnY3NVo0UE9feWF0S05Qb1RmX2tOd2x3NkV6M1JXVWNhYjhvRXBi?oc=5",
+   "time": "2026-12-17 03:33",
+   "ts": 1797449580000,
+   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
@@ -187,10 +214,10 @@
   },
   {
    "title": "三年来首次，比特币的跌幅超过其他加密货币",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYWJ0d19pRF9VZXRGbjFLQmFWZm5DNVlwdHI2Wk5DejRrVHg4ZkozQXJGNGlmZk9TZEhrVFEyZmFqWERNNUcxendvVXF1QXRubDhpTl9sVXB3Wnc3cUdBeEo5UklPZlVyVm5Dam9WbFJYWE1mV2JMQzFJVmJoaFpscEwwZ3poaGlkLWZRb0RoOXZaeWlsUm9j?oc=5",
-   "time": "2026-12-17 02:28",
-   "ts": 1797445700000,
-   "source": "Google News · 富途牛牛",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUS1PSXh5UU5xTkNtcXIyc0F2QUlaRDhFN2VmdXR6UUZfSEhMU3NheEFuYWVENFRyOVktQTNEOGlRYnNzb2w1Vl9JdExWS2hILWJ5OTBuVzUxS2dsR2UxcnFjNVgzNDJRV2M5Q0hnWWxlQjFtMUVZMHdxSHJnS1VLVGpNUVVXZE5aLTloNWNLcl90ajQ4eE1XY3JsR3NYUC1ldU9B?oc=5",
+   "time": "2026-12-17 02:29",
+   "ts": 1797445768000,
+   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -264,33 +291,6 @@
    "ts": 1797442444000,
    "source": "Google News · Bitcoin News",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "今日加密货币新闻：比特币或创最差第四季度表现，英国央行限制稳定币发行规模",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZeFJ6LWRYSTRYZWNuSjJtbFppMkJlX3lmUWc4NjFiTHIwSkRyb25idUJfMmROZW9vc0RpVy1WNG9icmNLbDlPMV81S0tBR2JkVFMwRy00MG0wb0VLZkh1M2J2NlFmOWJkbTZIcU1pX2ZseTFpWWpXTDB5RmdTcms?oc=5",
-   "time": "2026-12-17 01:28",
-   "ts": 1797442090000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Aave 在 Base 上线 7 种 Coinbase 股票代币作为抵押品",
-   "url": "https://www.chaincatcher.com/article/2313539",
-   "time": "2026-12-17 01:10",
-   "ts": 1797441033000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Strategy 称 45 亿美元资产可覆盖逾 41 个月股息与利息",
-   "url": "https://www.chaincatcher.com/article/2313536",
-   "time": "2026-12-17 00:59",
-   "ts": 1797440373000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   }
  ],
