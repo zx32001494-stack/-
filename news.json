@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 10:48",
- "generatedAtMs": 1797389331611,
- "lastAttempt": "2026-12-16 10:48",
- "lastAttemptMs": 1797389331611,
+ "generatedAt": "2026-12-16 10:58",
+ "generatedAtMs": 1797389937766,
+ "lastAttempt": "2026-12-16 10:58",
+ "lastAttemptMs": 1797389937766,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 736
+   "count": 738
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "松鼠 Meme 币 PNUT 近 24 小时跌逾 36%，市值 1354 万美元",
+   "url": "https://www.chaincatcher.com/article/2313324",
+   "time": "2026-12-16 10:49",
+   "ts": 1797389354000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币开发者：ECDLP 次指数攻击暂不构成直接威胁",
+   "url": "https://www.chaincatcher.com/article/2313322",
+   "time": "2026-12-16 10:45",
+   "ts": 1797389142000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币核心开发者Greg Maxwell开炮：两大抗量子升级方案都存在错误，或拖慢迁移进程",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PWjc3OWg4NlNUajRCU0hOS0pReUs4NlRMdlZoX0djV1pLTUpDSGhHamhnNWcxMl9ncHdxSVoteGJvTzBaSDhyaXVR?oc=5",
+   "time": "2026-12-16 10:43",
+   "ts": 1797389013000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "ARK Invest 调仓增持 Absci、Coinbase、Circle，减持英伟达、Palantir",
    "url": "https://www.chaincatcher.com/article/2313319",
    "time": "2026-12-16 10:38",
@@ -228,33 +255,6 @@
    "ts": 1797387121000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 近端卖盘更厚，Binance 永续卖盘 2,450.26 万美元，比买盘多 178.53 万美元",
-   "url": "https://www.chaincatcher.com/article/2313306",
-   "time": "2026-12-16 10:02",
-   "ts": 1797386578000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊开发者：仓促迁移抗量子钱包或导致账户无法访问",
-   "url": "https://www.chaincatcher.com/article/2313305",
-   "time": "2026-12-16 10:01",
-   "ts": 1797386503000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "危机中的比特币“巨鲸”……Strategy账面亏损超过市值",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ReFMydjY0R0ZQWkpnT3V5NDN3djNwNGlOOWNYc2xNM1M2bVJOWVl6aXdnMU84b010X0lMandWSFl0WTVmTDVad201SEpVTUU?oc=5",
-   "time": "2026-12-16 10:00",
-   "ts": 1797386448000,
-   "source": "Google News · 매일경제",
-   "judge": "偏空",
    "kind": "news"
   },
   {
