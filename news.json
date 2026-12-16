@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 10:08",
- "generatedAtMs": 1797386906823,
- "lastAttempt": "2026-12-16 10:08",
- "lastAttemptMs": 1797386906823,
+ "generatedAt": "2026-12-16 10:18",
+ "generatedAtMs": 1797387513878,
+ "lastAttempt": "2026-12-16 10:18",
+ "lastAttemptMs": 1797387513878,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 2,
-  "bear": 3,
-  "neutral": 14,
+  "bear": 5,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "AllianceDAO 联创：ZEC 将漫长筑底，中本聪比特币将困扰 BTC",
+   "url": "https://www.chaincatcher.com/article/2313308",
+   "time": "2026-12-16 10:14",
+   "ts": 1797387247000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "WEEX 推出 TRX 现货交易活动，总奖池 5 万 USDT",
+   "url": "https://www.chaincatcher.com/article/2313307",
+   "time": "2026-12-16 10:12",
+   "ts": 1797387121000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "BTC 近端卖盘更厚，Binance 永续卖盘 2,450.26 万美元，比买盘多 178.53 万美元",
    "url": "https://www.chaincatcher.com/article/2313306",
    "time": "2026-12-16 10:02",
@@ -147,6 +165,15 @@
    "ts": 1797386503000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "危机中的比特币“巨鲸”……Strategy账面亏损超过市值",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ReFMydjY0R0ZQWkpnT3V5NDN3djNwNGlOOWNYc2xNM1M2bVJOWVl6aXdnMU84b010X0lMandWSFl0WTVmTDVad201SEpVTUU?oc=5",
+   "time": "2026-12-16 10:00",
+   "ts": 1797386448000,
+   "source": "Google News · 매일경제",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -174,6 +201,15 @@
    "ts": 1797385800000,
    "source": "Google News · TVB",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "金价及比特币2026年随美债孳息率上升而下跌黄金跌近14%_公司新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NM3NjOEk3ZXpXQlJ3TGRHR3BMbEFjMGlrdmZkSlpFTnJhSExGYkpDSkpieWFpeDVCUTlGWEZMSXVDeEZ6Uk54d2FvdlJndDlzTmVPTVd2SmhtVVR6NVlMTw?oc=5",
+   "time": "2026-12-16 09:49",
+   "ts": 1797385740000,
+   "source": "Google News · 证券之星",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -213,15 +249,6 @@
    "kind": "news"
   },
   {
-   "title": "Strategy 究竟要怎样才会暴雷？",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NWlFkNlJIZ3gtWEtOUnV4UVM1cmpjUi1YQ2pLblRYYUtxNnJ0bUpzZ0FmSEJOUmk2aUo4R0h6UENsYTlob3lzMHpZUHBUN2xEM0gyRzVpLVU4MVQyQ2llYVRpdGpMUHNpYnp1TC1nUDNIZjhOLUFjcXhUMnpxM2M?oc=5",
-   "time": "2026-12-16 09:40",
-   "ts": 1797385247000,
-   "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "纳斯达克上市公司 Evernorth 的 XRP 持仓突破 5 亿枚，Zcash 财库公司 Cypherpunk 持仓占流通量超 2%",
    "url": "https://www.chaincatcher.com/article/2313295",
    "time": "2026-12-16 09:40",
@@ -235,33 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2313294",
    "time": "2026-12-16 09:39",
    "ts": 1797385148000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Trump Media 过去 5 天向 Binance 累计存入约 750 枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2313291",
-   "time": "2026-12-16 09:32",
-   "ts": 1797384736000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币安新增 3 种 bStocks 代币化证券作为抵押资产",
-   "url": "https://www.chaincatcher.com/article/2313289",
-   "time": "2026-12-16 09:32",
-   "ts": 1797384720000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "某巨鲸 14 小时内向币安存入 6245 枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2313288",
-   "time": "2026-12-16 09:31",
-   "ts": 1797384660000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
