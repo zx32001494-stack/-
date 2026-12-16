@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 11:49",
- "generatedAtMs": 1797392963723,
- "lastAttempt": "2026-12-16 11:49",
- "lastAttemptMs": 1797392963723,
+ "generatedAt": "2026-12-16 14:44",
+ "generatedAtMs": 1797403483499,
+ "lastAttempt": "2026-12-16 14:44",
+ "lastAttemptMs": 1797403483499,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 742
+   "count": 759
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,163 +132,163 @@
    "kind": "okx"
   },
   {
-   "title": "比特币徘徊于$45,000下方，加息忧虑持续压制市场情绪 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJRkJKai1teUFyYUJaZ3IwQnFjeTRUMHYzQUVpejU5WTJsRkd6ZDVkd3ZoUW1vTS1yVDZLYUpSWmRUb1NEU1Z5cDBjRkZNSEVweTFBUzlOa2t0dnFYOUF5MnRIQkV5aW1pQ3Z1WmRLdFdqd1E?oc=5",
-   "time": "2026-12-16 11:34",
-   "ts": 1797392040000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid11月收入接近以太坊与Solana之和的两倍",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLQ1Mtdm8xVTByaFR1TnVHZGdYNkkxZVRpYklWVVZVQlJ5eVo3UUxjeTFOOGl1eGtQc3BGcUJieUNleENLSUdQbW5Mc19DbDJIUzh0dHJR?oc=5",
-   "time": "2026-12-16 11:24",
-   "ts": 1797391497000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData 股票现货交易所榜单：Binance、Bitget 和 Gate 位列前三",
-   "url": "https://www.chaincatcher.com/article/2313335",
-   "time": "2026-12-16 11:22",
-   "ts": 1797391354000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Delphi Digital：Hyperliquid 11 月收入接近以太坊与 Solana 总和的两倍",
-   "url": "https://www.chaincatcher.com/article/2313336",
-   "time": "2026-12-16 11:15",
-   "ts": 1797390957000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美元逼近四年阻力，BTC 杠杆未清或再探新低 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3b0JhZ21qQlNzMDdmRjZJOEhvQnhZNHJiUzNSR1lZSjNsb3VaT2ZFN2k2aDNjYlhtbmQ4eDZ3Y0lySVIzLVVGZzAwcUFTZFpDUnNySUpMX01BcnI5NnU4WUhxbHBPSDJmZFlodmN4ZTM?oc=5",
-   "time": "2026-12-16 11:01",
-   "ts": 1797390060000,
-   "source": "Google News · 英为财情 Investing.com",
+   "title": "🚨𝗝𝗨𝗦𝗧 𝗜𝗡:🇺🇸 比特币现货 ETF 在 12 月 15 日录得 $2.508亿 的净流出。",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT2JSUWZvRjVESmJhSGNKN2NTdmlwNHR6Ny1KdXlkU0huNk11cXhHTUkzVVVNWm5CNzZYa01oOVhJb1g0OEZDanZCWFAwaE9IUWE0WFMyZjNFSzZuVnhQcXZadmFlN0pVbnpmS09WTV93QTZybmxLV1pZVUt2MlZhcW1HNkVfOW1SVFNIamt4QmVWbFRpRTBtdC0xcDAzSXZoYXZ6dzFjOTV3TVZZNlE?oc=5",
+   "time": "2026-12-16 14:41",
+   "ts": 1797403304000,
+   "source": "Google News · Moomoo",
    "judge": "偏空",
    "kind": "news"
   },
   {
-   "title": "RootData：SOON 将于一周后解锁价值约 303 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2313334",
-   "time": "2026-12-16 11:00",
-   "ts": 1797390004000,
+   "title": "RootData 热门代币化股票数据：NVDA、SOXL 和 ANT 位列成交额前三，Bitget、Binance 份额分别领跑",
+   "url": "https://www.chaincatcher.com/article/2313369",
+   "time": "2026-12-16 14:36",
+   "ts": 1797403008000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "BSC 链上 YYDS 代币遭攻击，损失约 6.91 万美元",
-   "url": "https://www.chaincatcher.com/article/2313328",
-   "time": "2026-12-16 10:58",
-   "ts": 1797389933000,
-   "source": "链捕手",
+   "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
+   "url": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+   "time": "2026-12-16 14:34",
+   "ts": 1797402894000,
+   "source": "The Block",
    "judge": "偏空",
    "kind": "news"
   },
   {
-   "title": "Cryptocurrencies Subdued as Bitcoin Stays Under $45,000 -- Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYWVvYVBjODQ3bzhfNkR6bmdLZGJsSHc1OTVza1ViZzQ5UzJIRnhreHoxdUJaYnVISEk4ejgwcFRHZ3JTLWN5ZmxFamtVWDFpM1EwMHJ0Ukd5aGd1b0Q5Q1FqRDNBR1U4NDk4QVY3X1dySWdlcDIxS3dUdjZKdk9iZzB3cEtSRUZBVDZkQkNJODU3OHFyS21PQVMyckYzTmFpQzd6TkdzbzE2YlBFb1VEczg2WnU?oc=5",
-   "time": "2026-12-16 10:57",
-   "ts": 1797389820000,
+   "title": "纳斯达克批准 GraniteShares 比特币和以太坊 3 倍杠杆 ETP 上市规则变更",
+   "url": "https://www.chaincatcher.com/article/2313371",
+   "time": "2026-12-16 14:30",
+   "ts": 1797402657000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币徘徊于4.5万美元下方，全球加息预期持续压制加密货币市场",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxcEM1TTFOSVNKYWxDaDc2X1d5emtuQnNYdUVES0tRSEFQd2U4U21pOTFDdE94NUlsUmdmYkdvRXlTWmgxZkFwV1E5MkVCd0RiM1RudW1tdzFsZWFl?oc=5",
+   "time": "2026-12-16 14:25",
+   "ts": 1797402326000,
    "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "松鼠 Meme 币 PNUT 近 24 小时跌逾 36%，市值 1354 万美元",
-   "url": "https://www.chaincatcher.com/article/2313324",
-   "time": "2026-12-16 10:49",
-   "ts": 1797389354000,
+   "title": "以太坊价格展望：预计在1,444美元阻力位下方盘整",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdDhwQVZ6TWFHYklXQkhSQURKQzNzYWRlcFc2WFlQV1pUWDNhX212V1V3cE9nbWpYZDNldjZ2cHQ1N2JraFVjaFdnYkF2elFwTFhzSVdmdUgtc2RJZUlVNEhrb0JOd0tfTlZDaExXbVM5Z00ybHRZT05QMmZndTFKbW1fMDItZmVKMXlXUUpqWFkxaENsMUxnOWV4OHVVVFVjQ0sxYmhqMA?oc=5",
+   "time": "2026-12-16 14:17",
+   "ts": 1797401872000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Dunamu报告称现有技术破解比特币私钥需279.35万亿年_公司新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tNDNwdjhOWldEQUxYakRtN3JnOTFRQk05c21IU0hHLXNRcG9WdGR4Y0xqM3pwN0ljT1VvTEd6SUdMSWcyamZxRG5fVktpWndScFQza1pRQ084Y3pqNDNTYQ?oc=5",
+   "time": "2026-12-16 14:08",
+   "ts": 1797401280000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "巴基斯坦联邦税务局：拟将加密资产纳入税务申报框架",
+   "url": "https://www.chaincatcher.com/article/2313364",
+   "time": "2026-12-16 14:00",
+   "ts": 1797400857000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "比特币开发者：ECDLP 次指数攻击暂不构成直接威胁",
-   "url": "https://www.chaincatcher.com/article/2313322",
-   "time": "2026-12-16 10:45",
-   "ts": 1797389142000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币核心开发者Greg Maxwell开炮：两大抗量子升级方案都存在错误，或拖慢迁移进程",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PWjc3OWg4NlNUajRCU0hOS0pReUs4NlRMdlZoX0djV1pLTUpDSGhHamhnNWcxMl9ncHdxSVoteGJvTzBaSDhyaXVR?oc=5",
-   "time": "2026-12-16 10:43",
-   "ts": 1797389013000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode：比特币杠杆炸弹未除，警惕最后一次深跌，看好未来六个月",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81OXRlVUtlOHBsUUZ4ekEzb3djbzdxWXFaNVoyUy1KOU50M2lsOEk3S2ZSWGc5OUEtY0lyeWxrUVlyaVlCVWRjMXI2YkFhQ0pZZTFrQWwwWDBvU3pEd01IekpYdDhkakhGNzEwWkFxeW5zRTdDa1B2TU9qUjhZaWc?oc=5",
-   "time": "2026-12-16 10:41",
-   "ts": 1797388866000,
-   "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "ARK Invest 调仓增持 Absci、Coinbase、Circle，减持英伟达、Palantir",
-   "url": "https://www.chaincatcher.com/article/2313319",
-   "time": "2026-12-16 10:38",
-   "ts": 1797388706000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：过去 24h Binance 净流入 2.75 亿 USDT",
-   "url": "https://www.chaincatcher.com/article/2313318",
-   "time": "2026-12-16 10:38",
-   "ts": 1797388683000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-   "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-16 09:55",
-   "ts": 1797386133000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "The quantum sell-off and what’s next for crypto liquid funds",
-   "url": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
-   "time": "2026-12-16 09:25",
-   "ts": 1797384300000,
-   "source": "The Block",
+   "title": "美元逼近四年阻力，BTC 杠杆未清或再探新低_期市动态",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54cWlkZUFsNkdIMXdlbUd5WEdPOFdoVGw5bHRiaUQxQVBlVEl2NW9OUHFPbkNUS2lrVHdMc3ZfNXZ6em8teDhmdUFVZmZNLXEzRUpvOEJVQllkZnR5S2ZLanlqU3JWakVqMFh6ZWZn?oc=5",
+   "time": "2026-12-16 14:00",
+   "ts": 1797400818000,
+   "source": "Google News · 中金在线",
    "judge": "偏空",
    "kind": "news"
   },
   {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-16 06:31",
-   "ts": 1797373909000,
+   "time": "2026-12-16 13:54",
+   "ts": 1797400499000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-16 06:02",
-   "ts": 1797372140000,
+   "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
+   "time": "2026-12-16 13:40",
+   "ts": 1797399600000,
+   "source": "The Block",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Galaxy Digital 向 OKX 和 Bybit 存入 3.6 万枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2313360",
+   "time": "2026-12-16 13:34",
+   "ts": 1797399277000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "昨日美国比特币现货ETF净流出2.508亿美元，以太坊ETF净流入1400万美元",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPVF9CaGpRMDdUdW9Mb0o2RXZZWkx4YmVYY3V2OW9pSThJRlZ1aTA4VjFGckF4WUctRWVnZTk0Z2FYRjBnT1BBNmJaSmlhaVpib19nVml3?oc=5",
+   "time": "2026-12-16 13:21",
+   "ts": 1797398511000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Galaxy Digital向OKX和Bybit存入3.6万枚ETH，价值约5029万美元",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LbzhwZjhxQmJQXzNGM09qa1pJQXdPdnQzNW9wT3habnpXN3cyOURLMUVtamZPUlFpZ3J2dFlrRzBwVXlJYXY2OF9FbjlLRmNtTjRlSkhB?oc=5",
+   "time": "2026-12-16 13:17",
+   "ts": 1797398234000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊现货 ETF 昨日总净流入 1400 万美元",
+   "url": "https://www.chaincatcher.com/article/2313332",
+   "time": "2026-12-16 13:15",
+   "ts": 1797398103000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Dunamu 报告：现有技术破解比特币私钥需 279 万亿年",
+   "url": "https://www.chaincatcher.com/article/2313359",
+   "time": "2026-12-16 13:04",
+   "ts": 1797397484000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "币安将下架 CELO/TRY 和 OPEN/BNB 相关交易对",
+   "url": "https://www.chaincatcher.com/article/2313358",
+   "time": "2026-12-16 13:02",
+   "ts": 1797397379000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+   "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-16 12:32",
+   "ts": 1797395520000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
