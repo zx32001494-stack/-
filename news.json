@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 04:11",
- "generatedAtMs": 1797451898697,
- "lastAttempt": "2026-12-17 04:11",
- "lastAttemptMs": 1797451898697,
+ "generatedAt": "2026-12-17 04:21",
+ "generatedAtMs": 1797452503977,
+ "lastAttempt": "2026-12-17 04:21",
+ "lastAttemptMs": 1797452503977,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "2026年特朗普家族加密货币财富蒸发40亿美元：CNBC",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNlplX2E4YXJHQk95R3pkZTlTcy05U2pzekY5RzJCRXNRaW8tNTBVd1RhckNkb29NTVg4NGtRbFQwQmIyQ1VQVlhNdnM0dUJJVXIyZmlXclVuem5JRFNvNmZfaHF4X0xyeEJmNEtPTHFMbVduNDVCWjVKSkZHZk1KZklDclRScmdrZF9raE5vbTdVOTkwMVMtY01hZVFGZXozbEhTa2ZsV3RHRmhHeHRQcA?oc=5",
+   "time": "2026-12-17 04:12",
+   "ts": 1797451952000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币的量子计算风险并非离场的理由！ 瑞秋·佩瑟，特许金融分析师， 3iQ中东地区负责人：",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNzN2RVUxNGZ5LWxpZFVVZFRtUV9xLXVGZkQtNVgwbjZhOHN5eldrUi13NEtUTTZSbmFZbTljekUxSGNoM0U5TU5rMGhXVjk0UUNkMUZPNDRKaUFPOXRuYzVodEtiSXdySW1aYS1ialoyRXR5dnhpT2lFcFRMX3lTTDJlNHRGbTlRR2IyODBzUy1FZEt6U0Jralo0eDFwQXBTUnRpN2ZyQVEtY21RS0E?oc=5",
    "time": "2026-12-17 04:00",
@@ -237,15 +246,6 @@
    "ts": 1797445045000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Galaxy Digital 2小时前向OKX和Bybit存入3.6万枚ETH，约合5029万美元",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWkxwaUVfc2tLTUY3dnlTWmg4SFBLY212cGpsMzJ2RzVDbzlHQnpQdjVyN1ZHSm9KQnVzaWxDaERwckQxNGZETWtpMTZvdkltalJWdDRmNjU5Q0lGSXhqQXVzeHZpWnJQS1pHR3doeVhURnl0UEZWcWxvY3R1a0NzbFc3cw?oc=5",
-   "time": "2026-12-17 02:13",
-   "ts": 1797444782000,
-   "source": "Google News · CryptoRank",
-   "judge": "中性",
    "kind": "news"
   },
   {
