@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 18:57",
- "generatedAtMs": 1797418656887,
- "lastAttempt": "2026-12-16 18:57",
- "lastAttemptMs": 1797418656887,
+ "generatedAt": "2026-12-16 19:37",
+ "generatedAtMs": 1797421053392,
+ "lastAttempt": "2026-12-16 19:37",
+ "lastAttemptMs": 1797421053392,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 779
+   "count": 783
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "WisdomTree 在 Tempo 推出代币化美国国债基金，支持 USDC 和 OUSD 申购",
+   "url": "https://www.chaincatcher.com/article/2313429",
+   "time": "2026-12-16 19:28",
+   "ts": 1797420504000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "全线跳水，近13万人爆仓！比特币再度失守45000美元关口",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16ay1QX2xaYURfNzFWT3AwWGFsWldNa1Yyc2ZNZkZtTVlZYXl6dmtleVpmYy1WaXd6SkNtb01KRGlLYXFiNXFTRHpVUS14ZDFXXzFLOThCQXNScDA4ZzZaYmZiSkpqZw?oc=5",
+   "time": "2026-12-16 19:20",
+   "ts": 1797420019000,
+   "source": "Google News · https://www.mrjjxw.com/",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "特朗普家族加密资产今年缩水近 40 亿美元，三大核心持仓跌幅达 88%",
+   "url": "https://www.chaincatcher.com/article/2313428",
+   "time": "2026-12-16 19:19",
+   "ts": 1797419989000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊基金会发布OpenAC+研究方案，利用零知识证明增强数字身份隐私",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZE5ZMkZDQ0p2RUVZM0Q5Vmx1dWIxUGZYQ1cwSVlIbkdFM0NEdzQ2R1lISmFnQk1ZeXRMb3VqYl9EeVJ0cDBRQThMcmlxNGpjVmFjZmprcEwtdHdTMEtIMVJKM0FpZ05MZG1waWhWN182MC1GX2tzcHI1aENEa3hXZm9ZUQ?oc=5",
+   "time": "2026-12-16 19:15",
+   "ts": 1797419716000,
+   "source": "Google News · CryptoRank",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "12 月 3 天跌去 27%，谁在卖比特币？",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IT1lwQzZrbkxEdmJLcGJVb3R3UWFFN0xRWE1rOWxseDIwZlBUR3VoRnp6TG9obnZXZjJZUVBqbUJkSnJiR0U2UGVGNTVHUEE3bGJLQnQ5MWpGRW8?oc=5",
+   "time": "2026-12-16 19:10",
+   "ts": 1797419432000,
+   "source": "Google News · ForesightNews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：监测到 6,000 万 USDT 转出 Binance",
    "url": "https://www.chaincatcher.com/article/2313421",
    "time": "2026-12-16 18:51",
@@ -218,51 +263,6 @@
    "time": "2026-12-16 17:58",
    "ts": 1797415095000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊借贷AMM lo0p遭预言机操纵攻击，攻击者获利约2.65万美元",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQajNOQkI5ZFluQktHVUh1dkNJcU5RUGlLWFpPRmhsY1BsYXNCTlhzX3d1ZzlEZVhZalB3YkhwWTQ4R2lPQ2JjSzV1UHNFS0d3UXZ0Nk9vMzBnSnlwbXRaeWN0amtwblFSaGxrVGJCbEpRb29fVWllYkFOMGpxV1AtMGdHemdwbXFMcTJjVFdvQlZ0ZDU4UGpmMGlYVEM1ZXR5QVQ1d0xBQTZZdzVyX1ow?oc=5",
-   "time": "2026-12-16 17:42",
-   "ts": 1797414132000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy 将比特币底价下调36%至16,152美元",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZDFlLVVXRnYydzlfVmw5aXB5LW9NYWpfekl0dEpvb3RPWGJoY19CVWNvZ1pwa1lCRHo5X2VBbjMyZWx2S0NLbS1CRXpXZFl4blFZcE45bk5hNTJXWXpHZlVJLXpOcU1yU0FVWmZaYVhBRENNaUd6SC1TN0xGRk9weHRyZkc3bFhNSFp2ZXc5ZlFBRzJqLU5IRDREcTRkc1llVkEzMUtaZDFoUEE4b2NHZWZqbWFJSGktM1A2QkVBNHZHbUVlNUNudmNPOHFCZEpnWlB2YlI4Z3U5cERKMlZDbjBBNGo2Wjk3c3JrSktVamtvTm9pTGc2WkRIdDZ3Zw?oc=5",
-   "time": "2026-12-16 17:40",
-   "ts": 1797414000000,
-   "source": "Google News · IDNFinancials",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "杨海坡：加密创始人普遍误把合规等同于牌照，牌照仅在签发地具有法律效力",
-   "url": "https://www.chaincatcher.com/article/2313408",
-   "time": "2026-12-16 17:31",
-   "ts": 1797413469000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊基金会首次抗量子大会：老账户如何“原地升级”，还有哪些暗礁？",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nQmJubjFveDYwb09MUzZjV1lEMmUzY1pTYTRja2xicnJ4SUJRVXo2SHhaVHliM09pYnF6R29IZlF5bm1nNUF2UkhpdUNQTEhoTWt1QQ?oc=5",
-   "time": "2026-12-16 17:26",
-   "ts": 1797413177000,
-   "source": "Google News · Odaily星球日报",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "黄金、比特币双双跌落神坛！2026年最大的避险赢家竟然是它",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XbDR5WU0zYWVsWFR1OWY1amVpSEJaOXRySFpfYmkyMHBhNE1Qay1DaUFLMkMtSUNUek9yUlRMZTduUkEyMFJIajhURzNEbXJPUlJTZzZmaTVQTVJWb1V2d0Z5ajdRYktUVVJDNQ?oc=5",
-   "time": "2026-12-16 17:11",
-   "ts": 1797412307000,
-   "source": "Google News · FX168财经",
    "judge": "中性",
    "kind": "news"
   },
