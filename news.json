@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 14:44",
- "generatedAtMs": 1797403483499,
- "lastAttempt": "2026-12-16 14:44",
- "lastAttemptMs": 1797403483499,
+ "generatedAt": "2026-12-16 18:57",
+ "generatedAtMs": 1797418656887,
+ "lastAttempt": "2026-12-16 18:57",
+ "lastAttemptMs": 1797418656887,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 759
+   "count": 779
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 5,
+  "bull": 0,
+  "bear": 6,
   "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,21 +132,147 @@
    "kind": "okx"
   },
   {
-   "title": "🚨𝗝𝗨𝗦𝗧 𝗜𝗡:🇺🇸 比特币现货 ETF 在 12 月 15 日录得 $2.508亿 的净流出。",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT2JSUWZvRjVESmJhSGNKN2NTdmlwNHR6Ny1KdXlkU0huNk11cXhHTUkzVVVNWm5CNzZYa01oOVhJb1g0OEZDanZCWFAwaE9IUWE0WFMyZjNFSzZuVnhQcXZadmFlN0pVbnpmS09WTV93QTZybmxLV1pZVUt2MlZhcW1HNkVfOW1SVFNIamt4QmVWbFRpRTBtdC0xcDAzSXZoYXZ6dzFjOTV3TVZZNlE?oc=5",
-   "time": "2026-12-16 14:41",
-   "ts": 1797403304000,
-   "source": "Google News · Moomoo",
+   "title": "数据：监测到 6,000 万 USDT 转出 Binance",
+   "url": "https://www.chaincatcher.com/article/2313421",
+   "time": "2026-12-16 18:51",
+   "ts": 1797418266000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某 ETH 借贷巨鲸 11 日累计遭清算 22.1 万枚 ETH，偿还约 2.89 亿美元借款",
+   "url": "https://www.chaincatcher.com/article/2313420",
+   "time": "2026-12-16 18:36",
+   "ts": 1797417419000,
+   "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
   },
   {
-   "title": "RootData 热门代币化股票数据：NVDA、SOXL 和 ANT 位列成交额前三，Bitget、Binance 份额分别领跑",
-   "url": "https://www.chaincatcher.com/article/2313369",
-   "time": "2026-12-16 14:36",
-   "ts": 1797403008000,
+   "title": "比特币陷入深熊区间，机构一致给出偏保守2027年目标价预测",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrcEtfYlp5YU0xTGs5Z0xvUHVoc1hmWURYQURqQWZJMmJ6NnFOV2tHN3lxTUZFQnpKcTltb1B5OHhpZ1B4R3lBMGplcVhlYVRLRHg2UDh3?oc=5",
+   "time": "2026-12-16 18:35",
+   "ts": 1797417330000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "ZKsync 通过 ZIP-21 提案，协议升级无需代币持有者事先批准",
+   "url": "https://www.chaincatcher.com/article/2313419",
+   "time": "2026-12-16 18:33",
+   "ts": 1797417222000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "某以太坊借贷巨鲸再遭清算约1.19万枚ETH，11天累计被清算22.1万枚",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRGRtMDhhLW9VLUIyVlcxSzhjQnNaWnBpaFJTOGVFX3d1RVVnWl91TVhHdUtibDh0c2Y4blVESWp4eEdXNHhQMHFCN1JVNmVJeTNTbXZzdzlfbzlzVmdSSGxEcHRhaU9Idkw2MGMxQjRVQ0VBWlZfX3NIdUNoM3p4QlU3MDQ5TmxNZnZvWWhOdTZEWGdZTU1haGR6XzhhQmhvUWNQWEhreFJhZEhJZUZfMndKNVo?oc=5",
+   "time": "2026-12-16 18:31",
+   "ts": 1797417084000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "USDD 推出 WBTC/ETH/wstETH Vault 开仓有礼活动，参与即有机会获得限定礼盒等奖励",
+   "url": "https://www.chaincatcher.com/article/2313418",
+   "time": "2026-12-16 18:29",
+   "ts": 1797416977000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊周度预测：在支撑位附近承压，下行势头持续",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWHh3MExkM1ZWWHJDanJveTY5SmJZWUFWTml3YTBQTFhsZTlOazNDUHMtaFF5Vk1HbGowYzlpLXNlRDg1M1hSTVdEOFZqQy0yZ0trT3dxa25zbzJWN1BYeVIweDhEMGg3eGVGRWxjQ3FyMGpSNExpUUVYODVlOEl3TnZqV2RJS19zd2J1bEozNmY3M3E2YURUUGxjY1hXckJBZXlrYw?oc=5",
+   "time": "2026-12-16 18:21",
+   "ts": 1797416491000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "超卖动能令比特币面临进一步承压风险：周度预测",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXZRdFNDWWE1a1BjOXhqVjdNejF6eWJWUV9GMUVjYngwYjh4Q1lKRkstR29rWlBJd005bG5FUGs3VF9sT3BXek12Z1U2OTNsUHFrYVptSmk0cUp1YXFJQ1FvSmVmUlZuX29RZDZqUDJ5MWYxdnd2ampwcFdHaHVWYzJGX3pJVWNBZG1RNzU3VDJHblB4TDZpcm43bjVkUnpzOTdTYQ?oc=5",
+   "time": "2026-12-16 18:13",
+   "ts": 1797416028000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-16 18:05",
+   "ts": 1797415534000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "永续合约聚合平台 Mozi 宣布 12 月 31 日停止运营",
+   "url": "https://www.chaincatcher.com/article/2313415",
+   "time": "2026-12-16 17:58",
+   "ts": 1797415095000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊借贷AMM lo0p遭预言机操纵攻击，攻击者获利约2.65万美元",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQajNOQkI5ZFluQktHVUh1dkNJcU5RUGlLWFpPRmhsY1BsYXNCTlhzX3d1ZzlEZVhZalB3YkhwWTQ4R2lPQ2JjSzV1UHNFS0d3UXZ0Nk9vMzBnSnlwbXRaeWN0amtwblFSaGxrVGJCbEpRb29fVWllYkFOMGpxV1AtMGdHemdwbXFMcTJjVFdvQlZ0ZDU4UGpmMGlYVEM1ZXR5QVQ1d0xBQTZZdzVyX1ow?oc=5",
+   "time": "2026-12-16 17:42",
+   "ts": 1797414132000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy 将比特币底价下调36%至16,152美元",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZDFlLVVXRnYydzlfVmw5aXB5LW9NYWpfekl0dEpvb3RPWGJoY19CVWNvZ1pwa1lCRHo5X2VBbjMyZWx2S0NLbS1CRXpXZFl4blFZcE45bk5hNTJXWXpHZlVJLXpOcU1yU0FVWmZaYVhBRENNaUd6SC1TN0xGRk9weHRyZkc3bFhNSFp2ZXc5ZlFBRzJqLU5IRDREcTRkc1llVkEzMUtaZDFoUEE4b2NHZWZqbWFJSGktM1A2QkVBNHZHbUVlNUNudmNPOHFCZEpnWlB2YlI4Z3U5cERKMlZDbjBBNGo2Wjk3c3JrSktVamtvTm9pTGc2WkRIdDZ3Zw?oc=5",
+   "time": "2026-12-16 17:40",
+   "ts": 1797414000000,
+   "source": "Google News · IDNFinancials",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "杨海坡：加密创始人普遍误把合规等同于牌照，牌照仅在签发地具有法律效力",
+   "url": "https://www.chaincatcher.com/article/2313408",
+   "time": "2026-12-16 17:31",
+   "ts": 1797413469000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊基金会首次抗量子大会：老账户如何“原地升级”，还有哪些暗礁？",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nQmJubjFveDYwb09MUzZjV1lEMmUzY1pTYTRja2xicnJ4SUJRVXo2SHhaVHliM09pYnF6R29IZlF5bm1nNUF2UkhpdUNQTEhoTWt1QQ?oc=5",
+   "time": "2026-12-16 17:26",
+   "ts": 1797413177000,
+   "source": "Google News · Odaily星球日报",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "黄金、比特币双双跌落神坛！2026年最大的避险赢家竟然是它",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XbDR5WU0zYWVsWFR1OWY1amVpSEJaOXRySFpfYmkyMHBhNE1Qay1DaUFLMkMtSUNUek9yUlRMZTduUkEyMFJIajhURzNEbXJPUlJTZzZmaTVQTVJWb1V2d0Z5ajdRYktUVVJDNQ?oc=5",
+   "time": "2026-12-16 17:11",
+   "ts": 1797412307000,
+   "source": "Google News · FX168财经",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-16 16:43",
+   "ts": 1797410589000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -159,136 +285,10 @@
    "kind": "news"
   },
   {
-   "title": "纳斯达克批准 GraniteShares 比特币和以太坊 3 倍杠杆 ETP 上市规则变更",
-   "url": "https://www.chaincatcher.com/article/2313371",
-   "time": "2026-12-16 14:30",
-   "ts": 1797402657000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币徘徊于4.5万美元下方，全球加息预期持续压制加密货币市场",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxcEM1TTFOSVNKYWxDaDc2X1d5emtuQnNYdUVES0tRSEFQd2U4U21pOTFDdE94NUlsUmdmYkdvRXlTWmgxZkFwV1E5MkVCd0RiM1RudW1tdzFsZWFl?oc=5",
-   "time": "2026-12-16 14:25",
-   "ts": 1797402326000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊价格展望：预计在1,444美元阻力位下方盘整",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdDhwQVZ6TWFHYklXQkhSQURKQzNzYWRlcFc2WFlQV1pUWDNhX212V1V3cE9nbWpYZDNldjZ2cHQ1N2JraFVjaFdnYkF2elFwTFhzSVdmdUgtc2RJZUlVNEhrb0JOd0tfTlZDaExXbVM5Z00ybHRZT05QMmZndTFKbW1fMDItZmVKMXlXUUpqWFkxaENsMUxnOWV4OHVVVFVjQ0sxYmhqMA?oc=5",
-   "time": "2026-12-16 14:17",
-   "ts": 1797401872000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Dunamu报告称现有技术破解比特币私钥需279.35万亿年_公司新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tNDNwdjhOWldEQUxYakRtN3JnOTFRQk05c21IU0hHLXNRcG9WdGR4Y0xqM3pwN0ljT1VvTEd6SUdMSWcyamZxRG5fVktpWndScFQza1pRQ084Y3pqNDNTYQ?oc=5",
-   "time": "2026-12-16 14:08",
-   "ts": 1797401280000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "巴基斯坦联邦税务局：拟将加密资产纳入税务申报框架",
-   "url": "https://www.chaincatcher.com/article/2313364",
-   "time": "2026-12-16 14:00",
-   "ts": 1797400857000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美元逼近四年阻力，BTC 杠杆未清或再探新低_期市动态",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54cWlkZUFsNkdIMXdlbUd5WEdPOFdoVGw5bHRiaUQxQVBlVEl2NW9OUHFPbkNUS2lrVHdMc3ZfNXZ6em8teDhmdUFVZmZNLXEzRUpvOEJVQllkZnR5S2ZLanlqU3JWakVqMFh6ZWZn?oc=5",
-   "time": "2026-12-16 14:00",
-   "ts": 1797400818000,
-   "source": "Google News · 中金在线",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-16 13:54",
    "ts": 1797400499000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
-   "time": "2026-12-16 13:40",
-   "ts": 1797399600000,
-   "source": "The Block",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Galaxy Digital 向 OKX 和 Bybit 存入 3.6 万枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2313360",
-   "time": "2026-12-16 13:34",
-   "ts": 1797399277000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "昨日美国比特币现货ETF净流出2.508亿美元，以太坊ETF净流入1400万美元",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPVF9CaGpRMDdUdW9Mb0o2RXZZWkx4YmVYY3V2OW9pSThJRlZ1aTA4VjFGckF4WUctRWVnZTk0Z2FYRjBnT1BBNmJaSmlhaVpib19nVml3?oc=5",
-   "time": "2026-12-16 13:21",
-   "ts": 1797398511000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Galaxy Digital向OKX和Bybit存入3.6万枚ETH，价值约5029万美元",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LbzhwZjhxQmJQXzNGM09qa1pJQXdPdnQzNW9wT3habnpXN3cyOURLMUVtamZPUlFpZ3J2dFlrRzBwVXlJYXY2OF9FbjlLRmNtTjRlSkhB?oc=5",
-   "time": "2026-12-16 13:17",
-   "ts": 1797398234000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊现货 ETF 昨日总净流入 1400 万美元",
-   "url": "https://www.chaincatcher.com/article/2313332",
-   "time": "2026-12-16 13:15",
-   "ts": 1797398103000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Dunamu 报告：现有技术破解比特币私钥需 279 万亿年",
-   "url": "https://www.chaincatcher.com/article/2313359",
-   "time": "2026-12-16 13:04",
-   "ts": 1797397484000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币安将下架 CELO/TRY 和 OPEN/BNB 相关交易对",
-   "url": "https://www.chaincatcher.com/article/2313358",
-   "time": "2026-12-16 13:02",
-   "ts": 1797397379000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-   "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-16 12:32",
-   "ts": 1797395520000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
