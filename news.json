@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 19:37",
- "generatedAtMs": 1797421053392,
- "lastAttempt": "2026-12-16 19:37",
- "lastAttemptMs": 1797421053392,
+ "generatedAt": "2026-12-16 19:47",
+ "generatedAtMs": 1797421658158,
+ "lastAttempt": "2026-12-16 19:47",
+ "lastAttemptMs": 1797421658158,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 783
+   "count": 782
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "交易时刻：比特币4万4关口拉锯，全员陷入浮亏，ETH迎来史上最差Q4",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wRjJVZWNqVVpQU24ydnhhaVpvZTVMWUFDSmVubTk4WXVtR3B4M1NLWmpId01scmFKY2trbkRhY1JIOGNHMWJUYTAtUERTa19UMmo1UXYwcmNOczZKSVZTZG9weS1UNW5kR1c4eGlCR1lXZVdFLW9ySmFPT2FOUHM?oc=5",
+   "time": "2026-12-16 19:39",
+   "ts": 1797421181000,
+   "source": "Google News · PANews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "WisdomTree 在 Tempo 推出代币化美国国债基金，支持 USDC 和 OUSD 申购",
    "url": "https://www.chaincatcher.com/article/2313429",
    "time": "2026-12-16 19:28",
@@ -142,10 +151,10 @@
   },
   {
    "title": "全线跳水，近13万人爆仓！比特币再度失守45000美元关口",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16ay1QX2xaYURfNzFWT3AwWGFsWldNa1Yyc2ZNZkZtTVlZYXl6dmtleVpmYy1WaXd6SkNtb01KRGlLYXFiNXFTRHpVUS14ZDFXXzFLOThCQXNScDA4ZzZaYmZiSkpqZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrNkRjLXNqR3JpQUFKNXg1Mk9QNnlDWDNwUDlheTJtMWg5LXpBa3dzOW44VnJOaWg3Ni1aNUgzeHltcGVGRXhHS0EzcXptdXM4eW9rcnRFSWg0TDN1VGxwdXFWa09VUQ?oc=5",
    "time": "2026-12-16 19:20",
-   "ts": 1797420019000,
-   "source": "Google News · https://www.mrjjxw.com/",
+   "ts": 1797420000000,
+   "source": "Google News · 每日经济新闻",
    "judge": "偏空",
    "kind": "news"
   },
@@ -254,15 +263,6 @@
    "time": "2026-12-16 18:05",
    "ts": 1797415534000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "永续合约聚合平台 Mozi 宣布 12 月 31 日停止运营",
-   "url": "https://www.chaincatcher.com/article/2313415",
-   "time": "2026-12-16 17:58",
-   "ts": 1797415095000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
