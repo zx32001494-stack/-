@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16 05:31",
- "generatedAtMs": 1797370271923,
- "lastAttempt": "2026-12-16 05:31",
- "lastAttemptMs": 1797370271923,
+ "generatedAt": "2026-12-16 08:04",
+ "generatedAtMs": 1797379452898,
+ "lastAttempt": "2026-12-16 08:04",
+ "lastAttemptMs": 1797379452898,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 676
+   "count": 690
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,17 +33,17 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 2,
-  "bear": 7,
-  "neutral": 19,
+  "bear": 3,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
    "title": "欧易关于 ZIL 置换的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-support-zil-crypto-migration",
+   "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
    "time": "2026-12-15 18:35",
    "ts": 1797330956253,
    "source": "OKX 公告 · 下线",
@@ -51,85 +51,148 @@
    "kind": "okx"
   },
   {
-   "title": "关于 EWY 相关产品进入 Post-only 阶段的公告",
-   "url": "https://www.okx.com/zh-hans/help/ewy-corporate-action-update-post-only-phase",
-   "time": "2026-12-15 11:54",
-   "ts": 1797306873924,
-   "source": "OKX 公告 · 交易更新",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "关于 EWT 相关产品进入 Post-only 阶段的公告",
-   "url": "https://www.okx.com/zh-hans/help/ewt-corporate-action-update-post-only-phase",
-   "time": "2026-12-15 11:13",
-   "ts": 1797304400968,
-   "source": "OKX 公告 · 交易更新",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "关于 EWT 和 EWY 年末大额现金分红合约调整金额的公告",
-   "url": "https://www.okx.com/zh-hans/help/ewt-and-ewy-year-end-distributions-cash-adjustment-amounts-for-affected-contracts",
-   "time": "2026-12-15 07:31",
-   "ts": 1797291069931,
-   "source": "OKX 公告 · 交易更新",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "OKX 将于 2026年12月15日对 Nitro Spreads 进行计划维护 (1)",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-perform-scheduled-maintenance-on-nitro-spreads-on-dec-15-2026",
-   "time": "2026-12-14 21:22",
-   "ts": 1797254577398,
-   "source": "OKX 公告 · 交易更新",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易闪赚持币赚币：持有指定代币，瓜分 500,000 USDT 奖励",
-   "url": "https://www.okx.com/zh-hans/help/okx-hold-to-earn-hold-select-tokenised-stocks-to-share-500000-usdt",
-   "time": "2026-12-14 18:03",
-   "ts": 1797242629342,
-   "source": "OKX 公告 · 活动",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "关于按大额现金分红规则处理 EWT 年末分配并暂停相关产品交易的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-process-the-ewt-year-end-distribution-as-a-large-cash-dividend-and-suspend-trading-in-affected-products",
-   "time": "2026-12-14 17:51",
-   "ts": 1797241861603,
-   "source": "OKX 公告 · 交易更新",
+   "title": "欧易关于 ACE 异常增发事件的处理公告",
+   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
+   "time": "2026-12-09 18:20",
+   "ts": 1796811611084,
+   "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "关于按大额现金分红规则处理 EWY 年末分配并暂停相关产品交易的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-process-the-ewy-year-end-distribution-as-a-large-cash-dividend-and-suspend-trading-in-affected-products",
-   "time": "2026-12-14 17:50",
-   "ts": 1797241840804,
-   "source": "OKX 公告 · 交易更新",
+   "title": "欧易关于 ACE 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
+   "time": "2026-12-09 17:50",
+   "ts": 1796809811163,
+   "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "CFX (Conflux) 链上赚币服务受影响通知",
-   "url": "https://www.okx.com/zh-hans/help/cfx-conflux-onchain-earn-service-impact-notice",
-   "time": "2026-12-14 12:50",
-   "ts": 1797223856704,
-   "source": "OKX 公告 · 赚币借贷",
-   "judge": "中性",
+   "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
+   "time": "2026-12-02 16:00",
+   "ts": 1796198422056,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "欧易关于上线 TradFi 永续合约 BYD、LENOVO、KBLAMINATES 以及 NIO 的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-byd-lenovo-kblaminates-and-nio",
-   "time": "2026-12-14 11:50",
-   "ts": 1797220223382,
+   "title": "欧易关于 VELODROME 置换的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
+   "time": "2026-10-23 18:30",
+   "ts": 1792751410619,
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "2026 年末礼品公告",
+   "url": "https://www.okx.com/en-us/help/2026",
+   "time": "2026-10-02 20:06",
+   "ts": 1790942784190,
+   "source": "OKX 公告 · 公告",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易 WebSocket 8443 端口下线公告",
+   "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
+   "time": "2026-09-30 16:53",
+   "ts": 1790758418444,
+   "source": "OKX 公告 · API",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 DORA、ICX、STORJ、ZEUS、ELF 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
+   "time": "2026-09-23 18:00",
+   "ts": 1790157613684,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 部分 USD 现货交易对下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-aeon-usd-spot-trading-pair",
+   "time": "2026-09-23 15:00",
+   "ts": 1790146816439,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于部分 USD 现货交易对下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-selected-usd-spot-trading-pairs",
+   "time": "2026-09-10 19:00",
+   "ts": 1789038013041,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "耶鲁密码学家提出比特币抗量子新方法",
+   "url": "https://www.chaincatcher.com/article/2313246",
+   "time": "2026-12-16 07:25",
+   "ts": 1797377130000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美股盘后加密概念股普跌，微策略跌 1.6%，Coinbase 跌 1.2%",
+   "url": "https://www.chaincatcher.com/article/2313245",
+   "time": "2026-12-16 07:21",
+   "ts": 1797376910000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Direxion 申请推出基于期货的 Pre-IPO OpenAI ETF",
+   "url": "https://www.chaincatcher.com/article/2313240",
+   "time": "2026-12-16 06:45",
+   "ts": 1797374757000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-16 06:31",
+   "ts": 1797373909000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-16 06:02",
+   "ts": 1797372140000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
+   "url": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
+   "time": "2026-12-16 05:56",
+   "ts": 1797371813000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+   "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-16 05:47",
+   "ts": 1797371260000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Aave 风险服务商 LlamaRisk 提议多个市场暂停 LINK 等四种代币新增借贷",
@@ -159,15 +222,6 @@
    "kind": "news"
   },
   {
-   "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-   "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-16 03:10",
-   "ts": 1797361843000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Token Terminal：Coinbase 在 Base 发行的代币化股票市值达 6250 万美元",
    "url": "https://www.chaincatcher.com/article/2313224",
    "time": "2026-12-16 02:27",
@@ -191,24 +245,6 @@
    "time": "2026-12-16 02:15",
    "ts": 1797358542000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
-   "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-16 02:03",
-   "ts": 1797357812000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
-   "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-   "time": "2026-12-16 01:37",
-   "ts": 1797356249000,
-   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   },
@@ -253,42 +289,6 @@
    "url": "https://www.chaincatcher.com/article/2313210",
    "time": "2026-12-16 00:42",
    "ts": 1797352974000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
-   "time": "2026-12-16 00:39",
-   "ts": 1797352795000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：K33 60.7% 的比特币流通供应处于亏损状态",
-   "url": "https://www.chaincatcher.com/article/2313205",
-   "time": "2026-12-16 00:07",
-   "ts": 1797350868000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 在美国推出股票永续合约，首批上线 57 个标的",
-   "url": "https://www.chaincatcher.com/article/2313203",
-   "time": "2026-12-16 00:03",
-   "ts": 1797350636000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "ZKSync 报告以太坊证明中位生成时间低于 1 秒",
-   "url": "https://www.chaincatcher.com/article/2313201",
-   "time": "2026-12-15 23:50",
-   "ts": 1797349843000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
