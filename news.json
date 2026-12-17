@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 09:17",
- "generatedAtMs": 1797470272325,
- "lastAttempt": "2026-12-17 09:17",
- "lastAttemptMs": 1797470272325,
+ "generatedAt": "2026-12-17 11:19",
+ "generatedAtMs": 1797477544171,
+ "lastAttempt": "2026-12-17 11:19",
+ "lastAttemptMs": 1797477544171,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 875
+   "count": 884
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,16 +34,61 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
+  "bull": 1,
   "bear": 5,
-  "neutral": 11,
+  "neutral": 19,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
+   "title": "关于 BTC (Babylon 质押) 链上赚币下线公告",
+   "url": "https://www.okx.com/zh-hans/help/btc-babylon-staking-delisting-from-onchain-earn",
+   "time": "2026-12-16 22:36",
+   "ts": 1797431813367,
+   "source": "OKX 公告 · 赚币借贷",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 Exchange OS 上线 META, MAGS 永续合约的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-exchange-os-perpetual-futures-for-meta-mags",
+   "time": "2026-12-16 19:58",
+   "ts": 1797422314384,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "OKX 关于上线 xKUAISHOU，xBILI 等统一代币化股票现货交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+   "time": "2026-12-16 17:00",
+   "ts": 1797411623858,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于部分币对杠杆下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-several-margin-trading-pairs-20261216",
+   "time": "2026-12-16 16:00",
+   "ts": 1797408020146,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于上线 TradFi 永续合约 ANDD、ANUU、DAMD 以及 NVD 的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-andd-anuu-damd-and-nvd",
+   "time": "2026-12-16 12:00",
+   "ts": 1797393610295,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
    "title": "欧易关于 ZIL 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-support-zil-crypto-migration",
    "time": "2026-12-15 18:35",
    "ts": 1797330956253,
    "source": "OKX 公告 · 下线",
@@ -51,174 +96,165 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ACE 异常增发事件的处理公告",
-   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
-   "time": "2026-12-09 18:20",
-   "ts": 1796811611084,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ACE 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
-   "time": "2026-12-09 17:50",
-   "ts": 1796809811163,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
-   "time": "2026-12-02 16:00",
-   "ts": 1796198422056,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 VELODROME 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
-   "time": "2026-10-23 18:30",
-   "ts": 1792751410619,
-   "source": "OKX 公告 · 上新",
+   "title": "关于 EWY 相关产品进入 Post-only 阶段的公告",
+   "url": "https://www.okx.com/zh-hans/help/ewy-corporate-action-update-post-only-phase",
+   "time": "2026-12-15 11:54",
+   "ts": 1797306873924,
+   "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "2026 年末礼品公告",
-   "url": "https://www.okx.com/en-us/help/2026",
-   "time": "2026-10-02 20:06",
-   "ts": 1790942784190,
-   "source": "OKX 公告 · 公告",
+   "title": "关于 EWT 相关产品进入 Post-only 阶段的公告",
+   "url": "https://www.okx.com/zh-hans/help/ewt-corporate-action-update-post-only-phase",
+   "time": "2026-12-15 11:13",
+   "ts": 1797304400968,
+   "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易 WebSocket 8443 端口下线公告",
-   "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
-   "time": "2026-09-30 16:53",
-   "ts": 1790758418444,
-   "source": "OKX 公告 · API",
-   "judge": "偏空",
+   "title": "关于 EWT 和 EWY 年末大额现金分红合约调整金额的公告",
+   "url": "https://www.okx.com/zh-hans/help/ewt-and-ewy-year-end-distributions-cash-adjustment-amounts-for-affected-contracts",
+   "time": "2026-12-15 07:31",
+   "ts": 1797291069931,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 DORA、ICX、STORJ、ZEUS、ELF 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
-   "time": "2026-09-23 18:00",
-   "ts": 1790157613684,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
+   "title": "OKX 将于 2026年12月15日对 Nitro Spreads 进行计划维护 (1)",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-perform-scheduled-maintenance-on-nitro-spreads-on-dec-15-2026",
+   "time": "2026-12-14 21:22",
+   "ts": 1797254577398,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 部分 USD 现货交易对下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-aeon-usd-spot-trading-pair",
-   "time": "2026-09-23 15:00",
-   "ts": 1790146816439,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于部分 USD 现货交易对下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-selected-usd-spot-trading-pairs",
-   "time": "2026-09-10 19:00",
-   "ts": 1789038013041,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "数据：大户在 12.06 暴跌时建仓 7827.79 枚 ETH，持仓 11 天后向 FalconX 充值 4038 枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2313604",
-   "time": "2026-12-17 09:12",
-   "ts": 1797469967000,
+   "title": "火币 HTX 首席分析师 Cloud：日本央行加息难再引发“8·5”式平仓潮，美日同步紧缩将持续压制加密市场",
+   "url": "https://www.chaincatcher.com/article/2313662",
+   "time": "2026-12-17 11:02",
+   "ts": 1797476525000,
    "source": "链捕手",
-   "judge": "偏空",
+   "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "观点：矿工将在28年减半后面临危机，获取同等收益需要BTC涨至18.6万美元",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jV210SUwwVHZ4WjVhYXdROThCYXN1cFhiOGNXRWd3NEZJZHZIZDRVNXFRSURZaDYwU2M0cFBOX3FLN0hBZzdyZDNBQWF0YWNMNUxXbWlR?oc=5",
-   "time": "2026-12-17 08:54",
-   "ts": 1797468853000,
+   "title": "RootData：MON 将于一周后解锁价值约 1018 万美元的代币",
+   "url": "https://www.chaincatcher.com/article/2313661",
+   "time": "2026-12-17 11:00",
+   "ts": 1797476410000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "RootData：SOSO 将于一周后解锁价值约 681 万美元的代币",
+   "url": "https://www.chaincatcher.com/article/2313658",
+   "time": "2026-12-17 11:00",
+   "ts": 1797476403000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美 SEC 对加密骗局 CryptoFX 多名推广者作出最终判决：涉案金额超 3 亿美元",
+   "url": "https://www.chaincatcher.com/article/2313655",
+   "time": "2026-12-17 10:56",
+   "ts": 1797476214000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：五家 Solana 财库公司 SOL 持仓价值降至 8 亿 8160 万美元",
+   "url": "https://www.chaincatcher.com/article/2313653",
+   "time": "2026-12-17 10:55",
+   "ts": 1797476147000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：82K-longBTC 交易员 600 枚 BTC 多单浮亏 2233 万美元仍未平仓",
+   "url": "https://www.chaincatcher.com/article/2313651",
+   "time": "2026-12-17 10:49",
+   "ts": 1797475790000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "某比特币独立矿工挖出区块980,373，独揽3.138枚BTC区块奖励",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ubXRETTJ1YkpZaVAtemlobTJISHB4WUlQbk94UnlrNFl3WC11d283aE5jeHBxbWF4RGQ3WGctRFZHck5MazFDa0J2QmJIRlZKdUhteU9n?oc=5",
+   "time": "2026-12-17 10:49",
+   "ts": 1797475750000,
    "source": "Google News · BlockBeats",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "CryptoQuant 创始人：若下次减半后矿工维持上轮盈利水平，BTC 有望升至 18.6 万美元",
-   "url": "https://www.chaincatcher.com/article/2313593",
-   "time": "2026-12-17 08:39",
-   "ts": 1797467995000,
+   "title": "Tether Treasury 在 TRON 网络上单笔销毁 25 亿枚 USDT",
+   "url": "https://www.chaincatcher.com/article/2313650",
+   "time": "2026-12-17 10:47",
+   "ts": 1797475673000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "Solana 提案为 Alpenglow 增设抗量子最终性验证",
-   "url": "https://www.chaincatcher.com/article/2313591",
-   "time": "2026-12-17 08:36",
-   "ts": 1797467782000,
+   "title": "4.85 亿爆仓！比特币跌穿4.3 万，柯克利预警年底或测4 万_期市动态",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03OG0tTjlJeENrRnFPZGVDb1VKVXBYSVVHUS1WbDhsU2dZQ2xJZTl2MWcxZG5qUG4zeWxnd0daQWNvZ0JMaXUwNXJyXzlEUHJiQngzby1ud1psdEZibTVJbG41cXdYWUpGdklsVEZ3?oc=5",
+   "time": "2026-12-17 10:35",
+   "ts": 1797474907000,
+   "source": "Google News · 中金在线",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "法国兴业银行使用 EURCV 稳定币进行资金管理",
+   "url": "https://www.chaincatcher.com/article/2313641",
+   "time": "2026-12-17 10:30",
+   "ts": 1797474627000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "加密市场震荡上行，DeFi 板块涨超 4%，Layer2 及 CeFi 板块小幅下跌",
+   "url": "https://www.chaincatcher.com/article/2313637",
+   "time": "2026-12-17 10:21",
+   "ts": 1797474064000,
    "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
   },
   {
-   "title": "CMC数据显示VVV日变动为+9.50%，与比特币当日走势相反| 头条资讯",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94blZrTkFGaHNkMC11OFYxOUhreExmdHlZT0xmMUJ6VWFPb2lEUi14QmtJaHlNc2c1NktjanV1VWFyQjZTb1lkQXYxUUM3WkxVYlJGSzBOWEVQNWFGWFZGbkFYRFhrWXMtNy1CT285bWhaYU9E?oc=5",
-   "time": "2026-12-17 08:33",
-   "ts": 1797467580000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：若 ETH 突破 1,432 美元，主流 CEX 累计空单清算强度将达 4.79 亿美元",
-   "url": "https://www.chaincatcher.com/article/2313590",
-   "time": "2026-12-17 08:30",
-   "ts": 1797467431000,
+   "title": "数据：21Shares 过去 16 小时从 Coinbase 收到约 1.16 万枚 HYPE，HYPE 持仓达 5080 万美元",
+   "url": "https://www.chaincatcher.com/article/2313635",
+   "time": "2026-12-17 10:17",
+   "ts": 1797473868000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "数据：若 BTC 突破 46,421 美元，主流 CEX 累计空单清算强度将达 11.33 亿美元",
-   "url": "https://www.chaincatcher.com/article/2313589",
-   "time": "2026-12-17 08:30",
-   "ts": 1797467428000,
+   "title": "G20 迈阿密峰会发布《多拉尔宣言》，未提及加密与数字资产",
+   "url": "https://www.chaincatcher.com/article/2313634",
+   "time": "2026-12-17 10:15",
+   "ts": 1797473740000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "比特币财库公司分化：GameStop 清仓，Strategy 还在买 ​",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3STd1TkhUV0NIZkI4S3dPMmdGbE5MZlJNclozSzZpdWNIcU05WGJzMGptSHg1WkJQRjNKdEY5S2tfWGtIQ09KV28yYUdfZ08tdF9CVmlmRl9wUGJxWHNSTDJXTjJjRjhEQURmcEJNVDhJcFFaZWMzQ1pxdW91djg?oc=5",
-   "time": "2026-12-17 08:18",
-   "ts": 1797466734000,
-   "source": "Google News · PANews",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 近端买盘更厚，Binance 永续买盘 3,540.25 万美元，比卖盘多 973.29 万美元",
-   "url": "https://www.chaincatcher.com/article/2313581",
-   "time": "2026-12-17 08:06",
-   "ts": 1797465985000,
+   "title": "币安将停止支持 Zilliqa EVM 网络，ZIL 迁移至以太坊",
+   "url": "https://www.chaincatcher.com/article/2313629",
+   "time": "2026-12-17 10:08",
+   "ts": 1797473285000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "早报｜以太坊过去 24 小时下跌 1.5%；Google Cloud 将于 2025 年 9 月 30 日关闭区块链节点引擎服务",
-   "url": "https://www.chaincatcher.com/article/2313579",
-   "time": "2026-12-17 08:00",
-   "ts": 1797465619000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -227,42 +263,6 @@
    "time": "2026-12-17 07:54",
    "ts": 1797465263000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strive CEO：比特币正“按计划推进网络升级”，预计明年年中价格将走高",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWkpSeEdPWjFjQVJWaUFZX2Y1NHhBRXBEdE5XTkNhVGctMnB6ajhZYy16bmVLb2lzend5SmlZaFZkTklmX1p1d2MxVTZ3MGJjOVpaMUtFZ2hOY2ZISHViTGJWcnVseGVnSlludEI3S3k0ZmsxSlZDaF9lSW16bXdtUG1pNmhvTEdZcUp1RDlKUlZqR2JaWVFJUWlPc2xNTXRsTzgwejJzcS0?oc=5",
-   "time": "2026-12-17 07:53",
-   "ts": 1797465188000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Strive CEO：比特币完成抗量子升级后，机构资金有望大举流入",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWU9BX2xoVW1PQXZKRTY0RUhyeFBqSTlpZ0FYejhFa0daQTFvS0tmOWRZaVBCa25HVjZkY3lRb2taSDFJbVo3MVByVEdOdGxNa29xQk1ZUjh1bHQwLWE5VnZ5ZV9rMGRHZ28zZEQ1eG1zNkpHWkFkOVJZek9KOHAtRmRIVVZySDlQMXExOUN4aTJhR3R2d3RNcnl4TDd5M0JTaW5hM0dfa0R4VFJvN1RlSVY0X1RmenlnQnBB?oc=5",
-   "time": "2026-12-17 07:41",
-   "ts": 1797464466000,
-   "source": "Google News · 디지털투데이",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币价格被操纵了吗？ 这有点不对劲 当场抓获：",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWk9yWV9wTk1FR0M5cFhRX1hTVHNJZ2tHVl9ubHI5UnFFVkpCSlpDQmU2OXpZZG54d2ZpTC15cjB6aHRxSm11RkdwbUdXMmt0c2xhQW9Ib2tETzFBYkk2YnlMMllhMDJJUnBWc2ZhLWE3ZFRncS1qRE13TkNEUVRqclJsYVpvZ0F3c1NTREJuVXJsOUtWd2hsT2I2YmtYWGxxZExPbHlWVXBKWDhqMVdIYVB0N3ZzUmdNQ3c?oc=5",
-   "time": "2026-12-17 06:58",
-   "ts": 1797461935000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strive的Matt Cole：比特币可能先于经济触底",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdUd0b3N0ZmpRNVN0Yk1VYWJvUXozQzI3UER0alhWZTl3dEdfVmZuVm54bWxaVXpLZHltSkFBcGU3TFNEX0tIWEtqNzFleWJ4a0dvWlNKRHhuc0loYm5uVkFlTi05bHZTdlZFeENpMUVIellwYk5yRXJ6LWJaZzhVOTdrcWtFcjhNWTctOUhn?oc=5",
-   "time": "2026-12-17 06:30",
-   "ts": 1797460200000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
