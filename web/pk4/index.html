@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>四号 · AI 把关交易台</title>
+<style>
+:root{--bg:#0b1020;--card:#131a2e;--card2:#18213a;--line:#24304f;--tx:#e6ebf7;--mut:#8f9bb8;--up:#22c58b;--dn:#f0526b;--ac:#5aa2ff;--warn:#f5b942}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+header{padding:16px 18px 6px;display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
+h1{font-size:20px;margin:0}
+.sub{color:var(--mut);font-size:12px}
+main{padding:8px 14px 40px;max-width:1280px;margin:0 auto}
+.grid{display:grid;gap:10px}
+.kpis{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kpi .l{color:var(--mut);font-size:12px}
+.kpi .v{font-size:20px;font-weight:600;margin-top:2px;word-break:break-all}
+.kpi .s{color:var(--mut);font-size:12px}
+section{margin-top:18px}
+h2{font-size:16px;margin:0 0 8px;display:flex;gap:8px;align-items:baseline}
+h2 small{color:var(--mut);font-weight:normal;font-size:12px}
+.mkts{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.m .top{display:flex;justify-content:space-between;align-items:baseline}
+.m .sym{font-weight:700;font-size:16px}
+.m .px{font-size:18px;font-weight:600}
+.row{display:flex;justify-content:space-between;gap:8px;padding:2px 0;font-size:13px}
+.row span:first-child{color:var(--mut)}
+.tag{display:inline-block;padding:0 7px;border-radius:999px;font-size:12px;border:1px solid var(--line)}
+.long{color:var(--up)} .short{color:var(--dn)} .range{color:var(--warn)}
+.tag.long{border-color:#1f6b52} .tag.short{border-color:#7a2c3b} .tag.range{border-color:#7a6128}
+.up{color:var(--up)} .dn{color:var(--dn)}
+.ok{color:var(--up)} .bad{color:var(--dn)}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;background:var(--card);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--mut);font-weight:500;background:var(--card2)}
+td.wrap,th.wrap{white-space:normal;min-width:220px;max-width:420px}
+tr:last-child td{border-bottom:none}
+.empty{color:var(--mut);padding:14px;text-align:center}
+.sig{border-left:3px solid var(--ac)}
+.err{background:#3a1d26;border:1px solid #7a2c3b;color:#ffb3c0;padding:8px 12px;border-radius:10px;margin:6px 14px;display:none}
+.bar{height:6px;background:#2a3454;border-radius:4px;overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%}
+footer{color:var(--mut);font-size:12px;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header>
+  <h1>四号 · AI 把关交易台</h1>
+  <span class="sub">BTC · ETH · SOL · BNB · XRP 永续 ｜ 规则盯盘 + AI 看盘把关 ｜ 时间均为北京时间</span>
+</header>
+<div id="err" class="err"></div>
+<main>
+  <section style="margin-top:4px"><div id="kpis" class="grid kpis"></div></section>
+  <section><h2>五大主流币趋势 <small id="scanT"></small></h2><div id="mkts" class="grid mkts"></div></section>
+  <section><h2>当前持仓 <small id="posN"></small></h2><div id="pos" class="tw"></div></section>
+  <section><h2>待 AI 把关信号 <small id="pendT"></small></h2><div id="pend" class="tw"></div></section>
+  <section><h2>AI 把关决策记录 <small>最近 20 条</small></h2><div id="dec" class="tw"></div></section>
+  <section><h2>信号流水 <small>最近 20 条</small></h2><div id="sigs" class="tw"></div></section>
+  <section><h2>已平仓历史 <small id="trN"></small></h2><div id="trades" class="tw"></div></section>
+  <section><h2>AI 自动复盘教训 <small id="lesN"></small></h2><div id="lesStat" class="grid kpis" style="margin-bottom:10px"></div><div id="lessons" class="tw"></div></section>
+  <footer>页面每 30 秒自动刷新快照 · 快照每 60 秒同步 · 仅展示，不含任何密钥</footer>
+</main>
+<script>
+const SRC = "https://raw.githubusercontent.com/zx32001494-stack/-/refs/heads/pk4/data/snapshot.json";
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num = (v, d=2) => (v === null || v === undefined || v === "" || isNaN(v)) ? "-" : Number(v).toLocaleString("zh-CN", {maximumFractionDigits: d});
+const px = v => (v === null || v === undefined || isNaN(v)) ? "-" : Number(v).toLocaleString("zh-CN", {maximumFractionDigits: Number(v) >= 1000 ? 1 : (Number(v) >= 10 ? 2 : 4)});
+const sgn = (v, d=2, suf="") => (v === null || v === undefined || isNaN(v)) ? "-" : (Number(v) > 0 ? "+" : "") + num(v, d) + suf;
+const cls = v => Number(v) > 0 ? "up" : (Number(v) < 0 ? "dn" : "");
+const coin = s => String(s || "").split("-")[0];
+const DIR = {long: "多头", short: "空头", range: "震荡"};
+const SIDE = {long: "多", short: "空"};
+const MODE = {paper: "纸面", demo: "欧易模拟盘", live: "欧易实盘"};
+const dirTag = d => '<span class="tag ' + esc(d || "range") + '">' + esc(DIR[d] || d || "-") + '</span>';
+function kpi(l, v, s, c){ return '<div class="card kpi"><div class="l">' + l + '</div><div class="v ' + (c||"") + '">' + v + '</div>' + (s ? '<div class="s">' + s + '</div>' : '') + '</div>'; }
+function table(head, rows, empty){
+  if (!rows.length) return '<div class="empty">' + esc(empty) + '</div>';
+  return '<table><thead><tr>' + head.map(h => '<th' + (h.w ? ' class="wrap"' : '') + '>' + esc(h.t) + '</th>').join("") + '</tr></thead><tbody>' +
+    rows.map(r => '<tr>' + r.map(c => '<td' + (c && c.w ? ' class="wrap"' : '') + '>' + (c && c.h !== undefined ? c.h : esc(c)) + '</td>').join("") + '</tr>').join("") + '</tbody></table>';
+}
+const W = h => ({h, w: true});
+
+function render(d){
+  const st = d.stats || {}, md = d.mode || {}, hb = d.heartbeat || {};
+  const age = hb.ageSec;
+  $("kpis").innerHTML = [
+    kpi("当前权益", num(st.equity, 4) + " U", "起始 " + num(st.startEquity, 2) + " U · 余额 " + num(st.balance, 4) + " U"),
+    kpi("扣费后已实现净利", sgn(st.realizedNet, 4) + " U", "历史最高 " + sgn(st.athNet, 4) + " U · 手续费 " + num(st.feesPaid, 4) + " U", cls(st.realizedNet)),
+    kpi("浮动盈亏", sgn(st.unrealized, 4) + " U", "持仓 " + (st.openPositions ?? 0) + " 个", cls(st.unrealized)),
+    kpi("胜率", num(st.winRate, 1) + "%", "已平仓 " + (st.trades ?? 0) + " 笔 · 盈利 " + (st.wins ?? 0) + " 笔"),
+    kpi("最大回撤", num(st.maxDrawdown, 4) + " U", num(st.maxDrawdownPct, 2) + "%"),
+    kpi("运行模式", esc(MODE[md.tradeMode] || md.tradeMode || "-"), "请求模式 " + esc(MODE[md.requestedMode] || md.requestedMode || "-") + (md.modeNote ? " · " + esc(md.modeNote) : "")),
+    kpi("欧易 API", esc(md.apiStatus || "-"), "密钥不上传、不展示", md.apiStatus === "已配置" ? "ok" : ""),
+    kpi("心跳状态", hb.ok ? "正常" : "异常/停滞", "心跳 " + esc(hb.time || "无") + (age !== null && age !== undefined ? " · " + age + " 秒前" : ""), hb.ok ? "ok" : "bad"),
+    kpi("最后更新", esc((d.generatedAt || "-").slice(5)), "北京时间 " + esc(d.generatedAt || "-")),
+  ].join("");
+
+  $("scanT").textContent = "扫描时间 " + (d.scan && d.scan.time || "-");
+  $("mkts").innerHTML = (d.markets || []).map(m => {
+    if (m.error) return '<div class="card m"><div class="top"><span class="sym">' + esc(coin(m.symbol)) + '</span></div><div class="empty">' + esc(m.error) + '</div></div>';
+    const t4 = m.trend4h || {}, t1 = m.trend1h || {}, f = m.m15 || {}, lv = m.levels || {}, bk = m.book || {};
+    const imb = bk.imbalance;
+    const pct = imb === null || imb === undefined ? 50 : (Number(imb) + 1) * 50;
+    return '<div class="card m"><div class="top"><span class="sym">' + esc(coin(m.symbol)) + '<span class="sub">/USDT</span></span>' +
+      '<span class="' + cls(m.chg24hPct) + '">24h ' + sgn(m.chg24hPct, 2, "%") + '</span></div>' +
+      '<div class="px">' + px(m.price) + '</div>' +
+      '<div class="row"><span>4H 趋势</span><span>' + dirTag(t4.dir) + ' <span class="sub">' + sgn(t4.sepPct, 2, "%") + '</span></span></div>' +
+      '<div class="row"><span>1H 趋势</span><span>' + dirTag(t1.dir) + ' <span class="sub">' + sgn(t1.sepPct, 2, "%") + '</span></span></div>' +
+      '<div class="row"><span>15m RSI</span><span>' + num(f.rsi, 1) + '</span></div>' +
+      '<div class="row"><span>15m ATR</span><span>' + px(f.atr) + ' <span class="sub">' + num(f.atrPct, 2) + '%</span></span></div>' +
+      '<div class="row"><span>15m 区间(16根)</span><span>' + px(f.lo16) + ' – ' + px(f.hi16) + '</span></div>' +
+      '<div class="row"><span>阻力</span><span class="short">' + (lv.resistance || []).slice(0, 3).map(px).join(" / ") + '</span></div>' +
+      '<div class="row"><span>支撑</span><span class="long">' + (lv.support || []).slice(0, 3).map(px).join(" / ") + '</span></div>' +
+      '<div class="row"><span>盘口失衡</span><span class="' + cls(imb) + '">' + sgn(imb, 3) + ' <span class="sub">' + (Number(imb) > 0.1 ? "买盘偏强" : Number(imb) < -0.1 ? "卖盘偏强" : "均衡") + '</span></span></div>' +
+      '<div class="bar"><i style="width:' + pct.toFixed(0) + '%;background:var(--up)"></i></div>' +
+      (m.fundingRate !== null && m.fundingRate !== undefined ? '<div class="row"><span>资金费率</span><span>' + (Number(m.fundingRate) * 100).toFixed(4) + '%</span></div>' : '') +
+      (m.setupDetail ? '<div class="row"><span>形态</span><span>' + esc(m.setupDetail) + '</span></div>' : '') +
+      '</div>';
+  }).join("");
+
+  const pos = d.positions || [];
+  $("posN").textContent = pos.length + " 个";
+  $("pos").innerHTML = table([{t:"标的"},{t:"方向"},{t:"均价"},{t:"现价"},{t:"名义(U)"},{t:"止损"},{t:"止盈"},{t:"滚仓"},{t:"浮盈(U)"},{t:"开仓时间"},{t:"入场理由",w:1}],
+    pos.map(p => [esc(coin(p.symbol)), {h:'<span class="' + (p.side === "long" ? "long" : "short") + '">' + esc(SIDE[p.side] || p.side) + '</span>'}, px(p.avgPrice), px(p.price), num(p.notional, 2),
+      px(p.sl), p.tp ? px(p.tp) : "-", (p.addCount ?? 0) + " 次", {h:'<span class="' + cls(p.unrealized) + '">' + sgn(p.unrealized, 4) + '</span>'}, esc(p.openedAt || "-"), W(esc(p.openReason || "-"))]),
+    "当前空仓");
+
+  const pend = (d.pending && d.pending.signals) || [];
+  $("pendT").textContent = "更新 " + ((d.pending && d.pending.updatedAt) || "-");
+  $("pend").innerHTML = table([{t:"信号ID"},{t:"标的"},{t:"方向"},{t:"类型"},{t:"形态"},{t:"说明",w:1},{t:"产生时间"}],
+    pend.map(s => [esc(s.id), esc(coin(s.symbol)), esc(SIDE[s.side] || s.side || "-"), esc(s.type || "-"), esc(s.setup || "-"), W(esc(s.detail || s.reason || "-")), esc(s.createdAt || s.time || "-")]),
+    "暂无待把关信号");
+
+  const dec = d.decisions || [];
+  $("dec").innerHTML = table([{t:"时间"},{t:"动作"},{t:"标的"},{t:"理由",w:1}],
+    dec.map(x => [esc(x.time), esc(x.action), esc(coin(x.symbol)), W(esc(x.reason || "-"))]), "暂无 AI 决策记录");
+
+  const sg = d.signals || [];
+  $("sigs").innerHTML = table([{t:"时间"},{t:"事件"},{t:"信号ID"},{t:"标的"},{t:"方向"},{t:"说明",w:1}],
+    sg.map(x => [esc(x.time || x.createdAt || "-"), esc(x.event || "-"), esc(x.id || "-"), esc(coin(x.symbol)), esc(SIDE[x.side] || x.side || "-"), W(esc(x.detail || x.setup || "-"))]), "暂无信号记录");
+
+  const tr = d.trades || [];
+  $("trN").textContent = "共 " + (st.trades ?? tr.length) + " 笔";
+  $("trades").innerHTML = table([{t:"编号"},{t:"标的"},{t:"方向"},{t:"均价"},{t:"平仓价"},{t:"滚仓"},{t:"手续费"},{t:"净盈亏(U)"},{t:"离场方式"},{t:"开仓"},{t:"平仓"},{t:"入场理由",w:1}],
+    tr.map(t => [esc(t.id), esc(coin(t.symbol)), {h:'<span class="' + (t.side === "long" ? "long" : "short") + '">' + esc(SIDE[t.side] || t.side) + '</span>'}, px(t.avgPrice), px(t.exitPrice),
+      (t.addCount ?? 0) + " 次", num(t.fees, 4), {h:'<span class="' + cls(t.netPnl) + '">' + sgn(t.netPnl, 4) + '</span>'}, esc(t.closeKind || t.closeReason || "-"), esc(t.openedAt), esc(t.closedAt), W(esc(t.openReason || "-"))]),
+    "暂无已平仓记录");
+
+  const ls = d.lessons || [], lst = d.lessonStats || {};
+  $("lesN").textContent = "累计 " + (lst.total ?? 0) + " 条";
+  const bys = Object.entries(lst.byStructure || {});
+  $("lesStat").innerHTML = kpi("复盘胜率", num(lst.winRate, 1) + "%", "累计 " + (lst.total ?? 0) + " 条 · 盈利 " + (lst.wins ?? 0) + " 条") +
+    kpi("复盘累计净盈亏", sgn(lst.net, 4) + " U", "", cls(lst.net)) +
+    bys.map(([k, v]) => kpi(esc(k), num(v.winRate, 1) + "%", v.n + " 笔 · 净 " + sgn(v.net, 3) + " U", cls(v.net))).join("") +
+    (d.pending && d.pending.reviewSummary && d.pending.reviewSummary.text ? '<div class="card kpi" style="grid-column:1/-1"><div class="l">复盘摘要</div><div style="white-space:pre-wrap">' + esc(d.pending.reviewSummary.text) + '</div></div>' : '');
+  $("lessons").innerHTML = table([{t:"时间"},{t:"标的"},{t:"方向"},{t:"结构"},{t:"净盈亏(U)"},{t:"持有(分)"},{t:"滚仓"},{t:"教训",w:1}],
+    ls.map(l => [esc(l.time || l.closedAt), esc(coin(l.symbol)), esc(SIDE[l.side] || l.side || "-"), esc(l.structure || l.setup || "-"),
+      {h:'<span class="' + cls(l.netPnl) + '">' + sgn(l.netPnl, 4) + '</span>'}, num(l.holdMinutes, 0), l.rolled ? (l.addCount + " 次") : "否", W(esc(l.lesson || "-"))]),
+    "暂无复盘记录（平仓后自动生成）");
+}
+
+async function load(){
+  try{
+    const r = await fetch(SRC + "?t=" + Date.now(), {cache: "no-store"});
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    render(await r.json());
+    $("err").style.display = "none";
+  }catch(e){
+    $("err").textContent = "快照读取失败：" + e.message + "（将在 30 秒后重试）";
+    $("err").style.display = "block";
+  }
+}
+load();
+setInterval(load, 30000);
+</script>
+</body>
+</html>
