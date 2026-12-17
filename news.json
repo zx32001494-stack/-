@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 11:49",
- "generatedAtMs": 1797479358958,
- "lastAttempt": "2026-12-17 11:49",
- "lastAttemptMs": 1797479358958,
+ "generatedAt": "2026-12-17 12:32",
+ "generatedAtMs": 1797481936106,
+ "lastAttempt": "2026-12-17 12:32",
+ "lastAttemptMs": 1797481936106,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 882
+   "count": 876
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 5,
-  "neutral": 17,
+  "bear": 6,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "如果没有量子危机，这轮比特币就不会跌了吗？",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DTUZ1ZnpfenhnUU1SYzdzNkp3QWwyTUUtQWZmYjRmY3BPOUdpQk91SmNFWEdKZ0pFMlQtZWt0cEk4RnlJNW1NcWI1bE1KWUgyb3cweWxHbi1COWUwZG9hbENOYlE5bjNpSk52ekRIUG9LajlzOG1PMDBWQXhibXc?oc=5",
+   "time": "2026-12-17 12:04",
+   "ts": 1797480248000,
+   "source": "Google News · PANews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：若 BTC 跌破 42,864 美元，主流 CEX 累计多单清算强度将达 10.97 亿美元",
+   "url": "https://www.chaincatcher.com/article/2313676",
+   "time": "2026-12-17 12:00",
+   "ts": 1797480028000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某巨鲸沉睡一年后转移 4235.19 枚 ETH 至新钱包并质押 4235.05 枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2313675",
+   "time": "2026-12-17 11:57",
+   "ts": 1797479867000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "最高法披露：北京市某局副局长郝某变卖受贿所得比特币等套现 700 余万元，被判十一年",
+   "url": "https://www.chaincatcher.com/article/2313673",
+   "time": "2026-12-17 11:49",
+   "ts": 1797479344000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币徘徊于$45,000下方，市场聚焦多国央行会议 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBISXB3TWZlYUgtTktwU0w0TDFOajU2VGJPNjRsWXRwWGZ3c1pXWE5sTy1nYU9RU2QzeE5CaG5RWmNUT3cxeWJuTzdVU09scmQyclRmcUtZcm9XdjFBaC1CcGxtQkMtcXAwZWRMeEl0ZUo2Qm8?oc=5",
+   "time": "2026-12-17 11:46",
+   "ts": 1797479160000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：ETH 突破 1400 美元",
    "url": "https://www.chaincatcher.com/article/2313671",
    "time": "2026-12-17 11:41",
@@ -151,10 +196,10 @@
   },
   {
    "title": "Remixpoint再斥资6000万日元购入比特币，股价上涨4%",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT18zX1JvNkwxVVRieXNCTnJEMHB1emhORm1ha0ZRVVhQMGZhRTVVVDJkYm0xYkUxb3ROTkRrU3lKTEVkQmJWT05lRFgwMFBKS2l4R3A5NDJ1aFMySDhwTjdYeFdwZ3NYbzY5WFNhaWFjVW95REdiN1A4Ri1JejBJQ3JpZ1NEdTJZS0lKcm5GamJBb05YUTZKXzVFelo5NXI2NDFBU1podnM5aUw4Sjcxb2ZIWDhYdUIzb19F?oc=5",
-   "time": "2026-12-17 11:27",
-   "ts": 1797478066000,
-   "source": "Google News · Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOG81MW1jelJ1U2M1Rl9PMHRzNVZ2S2VYbW91TkRySnowY2ZBSkdrVmlFbzQ0dHl2UmNEeURvM0V5QUt2dmZ5NHJZMW42UlpNVU9NeVJDS21seUdQbldqX3hLWWdKUVoxY3lIVDFvaVM4aW5FSUU1MFBDaUVqZ2gxZHFxQmo2bkZLZ01kSnlwTHZUd0JEZmo4ZFZJSjJReHprTlozNkJxLXlRSUZ2QnE0?oc=5",
+   "time": "2026-12-17 11:40",
+   "ts": 1797478816000,
+   "source": "Google News · 富途牛牛",
    "judge": "偏多",
    "kind": "news"
   },
@@ -177,84 +222,39 @@
    "kind": "news"
   },
   {
+   "title": "虚拟货币洗钱更隐蔽？北京一副局长受贿比特币变现700万元购房，被判11年_财经报道_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoR2RKRGkwRi1nQ29GU3UzVERDd0dLZk9JNTVfbEtrMG1jV2tOZTJCeWJISURHOHEzWWtIM2RRcllTYnc3OWpteG1iOVFJQkJKVTNibUY2Z2UycjBxVmczZA?oc=5",
+   "time": "2026-12-17 11:18",
+   "ts": 1797477533000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "希夫预警比特币数周腰斩至 2.5 万，机构分歧加剧 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwOEpHa09FZXFvV1JhSEMzQXVwQTlwWmNPUC1CSW00RXZxNHNKd0d3T3BJWG9rY1hmMEdnU3NEVERXeTFBUWFmbWRiOHBaTS1IdXZGTkpoWVJkZlFCc0pjU0EtS0dMblJJcHpjdlpfdGk?oc=5",
+   "time": "2026-12-17 11:03",
+   "ts": 1797476580000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "2028 减半成本翻倍：比特币矿业迎至暗时刻？ 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wWWNhb1NpUWVlcFgzTlhxbXVSM21XaGZydTI4ZnFlQVZfT01YQy1ySVRjbzAwLWs5a3NMV0NrUkNfaTdUSzFQdGZkVkdhU19uS0tsaWhqVXJVOGRNMmE0V3RRY0ZnVWhHNElReGlkLUI?oc=5",
+   "time": "2026-12-17 11:03",
+   "ts": 1797476580000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "火币 HTX 首席分析师 Cloud：日本央行加息难再引发“8·5”式平仓潮，美日同步紧缩将持续压制加密市场",
    "url": "https://www.chaincatcher.com/article/2313662",
    "time": "2026-12-17 11:02",
    "ts": 1797476525000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData：MON 将于一周后解锁价值约 1018 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2313661",
-   "time": "2026-12-17 11:00",
-   "ts": 1797476410000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData：SOSO 将于一周后解锁价值约 681 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2313658",
-   "time": "2026-12-17 11:00",
-   "ts": 1797476403000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美 SEC 对加密骗局 CryptoFX 多名推广者作出最终判决：涉案金额超 3 亿美元",
-   "url": "https://www.chaincatcher.com/article/2313655",
-   "time": "2026-12-17 10:56",
-   "ts": 1797476214000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：五家 Solana 财库公司 SOL 持仓价值降至 8 亿 8160 万美元",
-   "url": "https://www.chaincatcher.com/article/2313653",
-   "time": "2026-12-17 10:55",
-   "ts": 1797476147000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：82K-longBTC 交易员 600 枚 BTC 多单浮亏 2233 万美元仍未平仓",
-   "url": "https://www.chaincatcher.com/article/2313651",
-   "time": "2026-12-17 10:49",
-   "ts": 1797475790000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "某比特币独立矿工挖出区块980,373，独揽3.138枚BTC区块奖励",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ubXRETTJ1YkpZaVAtemlobTJISHB4WUlQbk94UnlrNFl3WC11d283aE5jeHBxbWF4RGQ3WGctRFZHck5MazFDa0J2QmJIRlZKdUhteU9n?oc=5",
-   "time": "2026-12-17 10:49",
-   "ts": 1797475750000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Tether Treasury 在 TRON 网络上单笔销毁 25 亿枚 USDT",
-   "url": "https://www.chaincatcher.com/article/2313650",
-   "time": "2026-12-17 10:47",
-   "ts": 1797475673000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "4.85 亿爆仓！比特币跌穿4.3 万，柯克利预警年底或测4 万_期市动态",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03OG0tTjlJeENrRnFPZGVDb1VKVXBYSVVHUS1WbDhsU2dZQ2xJZTl2MWcxZG5qUG4zeWxnd0daQWNvZ0JMaXUwNXJyXzlEUHJiQngzby1ud1psdEZibTVJbG41cXdYWUpGdklsVEZ3?oc=5",
-   "time": "2026-12-17 10:35",
-   "ts": 1797474907000,
-   "source": "Google News · 中金在线",
-   "judge": "偏空",
    "kind": "news"
   },
   {
