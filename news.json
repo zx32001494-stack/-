@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 11:29",
- "generatedAtMs": 1797478149395,
- "lastAttempt": "2026-12-17 11:29",
- "lastAttemptMs": 1797478149395,
+ "generatedAt": "2026-12-17 11:39",
+ "generatedAtMs": 1797478754504,
+ "lastAttempt": "2026-12-17 11:39",
+ "lastAttemptMs": 1797478754504,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 2,
   "bear": 6,
-  "neutral": 18,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Remixpoint再斥资6000万日元购入比特币，股价上涨4%",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT18zX1JvNkwxVVRieXNCTnJEMHB1emhORm1ha0ZRVVhQMGZhRTVVVDJkYm0xYkUxb3ROTkRrU3lKTEVkQmJWT05lRFgwMFBKS2l4R3A5NDJ1aFMySDhwTjdYeFdwZ3NYbzY5WFNhaWFjVW95REdiN1A4Ri1JejBJQ3JpZ1NEdTJZS0lKcm5GamJBb05YUTZKXzVFelo5NXI2NDFBU1podnM5aUw4Sjcxb2ZIWDhYdUIzb19F?oc=5",
+   "time": "2026-12-17 11:27",
+   "ts": 1797478066000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "数据：交易员转向做多后持有约 617.76 枚 BTC 多单",
@@ -246,15 +255,6 @@
    "ts": 1797474064000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：21Shares 过去 16 小时从 Coinbase 收到约 1.16 万枚 HYPE，HYPE 持仓达 5080 万美元",
-   "url": "https://www.chaincatcher.com/article/2313635",
-   "time": "2026-12-17 10:17",
-   "ts": 1797473868000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
