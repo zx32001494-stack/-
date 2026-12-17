@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 05:52",
- "generatedAtMs": 1797457970970,
- "lastAttempt": "2026-12-17 05:52",
- "lastAttemptMs": 1797457970970,
+ "generatedAt": "2026-12-17 08:36",
+ "generatedAtMs": 1797467790700,
+ "lastAttempt": "2026-12-17 08:36",
+ "lastAttemptMs": 1797467790700,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 873
+   "count": 871
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,150 @@
    "kind": "okx"
   },
   {
+   "title": "数据：若 ETH 突破 1,432 美元，主流 CEX 累计空单清算强度将达 4.79 亿美元",
+   "url": "https://www.chaincatcher.com/article/2313590",
+   "time": "2026-12-17 08:30",
+   "ts": 1797467431000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：若 BTC 突破 46,421 美元，主流 CEX 累计空单清算强度将达 11.33 亿美元",
+   "url": "https://www.chaincatcher.com/article/2313589",
+   "time": "2026-12-17 08:30",
+   "ts": 1797467428000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币财库公司分化：GameStop 清仓，Strategy 还在买 ​",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3STd1TkhUV0NIZkI4S3dPMmdGbE5MZlJNclozSzZpdWNIcU05WGJzMGptSHg1WkJQRjNKdEY5S2tfWGtIQ09KV28yYUdfZ08tdF9CVmlmRl9wUGJxWHNSTDJXTjJjRjhEQURmcEJNVDhJcFFaZWMzQ1pxdW91djg?oc=5",
+   "time": "2026-12-17 08:18",
+   "ts": 1797466734000,
+   "source": "Google News · PANews",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "BTC 近端买盘更厚，Binance 永续买盘 3,540.25 万美元，比卖盘多 973.29 万美元",
+   "url": "https://www.chaincatcher.com/article/2313581",
+   "time": "2026-12-17 08:06",
+   "ts": 1797465985000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "早报｜以太坊过去 24 小时下跌 1.5%；Google Cloud 将于 2025 年 9 月 30 日关闭区块链节点引擎服务",
+   "url": "https://www.chaincatcher.com/article/2313579",
+   "time": "2026-12-17 08:00",
+   "ts": 1797465619000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Robinhood joins crypto firms seeking US national bank charters",
+   "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-17 07:54",
+   "ts": 1797465263000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Strive CEO：比特币正“按计划推进网络升级”，预计明年年中价格将走高",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWkpSeEdPWjFjQVJWaUFZX2Y1NHhBRXBEdE5XTkNhVGctMnB6ajhZYy16bmVLb2lzend5SmlZaFZkTklmX1p1d2MxVTZ3MGJjOVpaMUtFZ2hOY2ZISHViTGJWcnVseGVnSlludEI3S3k0ZmsxSlZDaF9lSW16bXdtUG1pNmhvTEdZcUp1RDlKUlZqR2JaWVFJUWlPc2xNTXRsTzgwejJzcS0?oc=5",
+   "time": "2026-12-17 07:53",
+   "ts": 1797465188000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币价格被操纵了吗？ 这有点不对劲 当场抓获：",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWk9yWV9wTk1FR0M5cFhRX1hTVHNJZ2tHVl9ubHI5UnFFVkpCSlpDQmU2OXpZZG54d2ZpTC15cjB6aHRxSm11RkdwbUdXMmt0c2xhQW9Ib2tETzFBYkk2YnlMMllhMDJJUnBWc2ZhLWE3ZFRncS1qRE13TkNEUVRqclJsYVpvZ0F3c1NTREJuVXJsOUtWd2hsT2I2YmtYWGxxZExPbHlWVXBKWDhqMVdIYVB0N3ZzUmdNQ3c?oc=5",
+   "time": "2026-12-17 06:58",
+   "ts": 1797461935000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Strive的Matt Cole：比特币可能先于经济触底",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdUd0b3N0ZmpRNVN0Yk1VYWJvUXozQzI3UER0alhWZTl3dEdfVmZuVm54bWxaVXpLZHltSkFBcGU3TFNEX0tIWEtqNzFleWJ4a0dvWlNKRHhuc0loYm5uVkFlTi05bHZTdlZFeENpMUVIellwYk5yRXJ6LWJaZzhVOTdrcWtFcjhNWTctOUhn?oc=5",
+   "time": "2026-12-17 06:30",
+   "ts": 1797460200000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "SEC 公司融资部：无许可加密借贷池回报由智能合约预设时无需证券注册",
+   "url": "https://www.chaincatcher.com/article/2313573",
+   "time": "2026-12-17 06:19",
+   "ts": 1797459588000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-17 06:18",
+   "ts": 1797459517000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "分析师 Willem Middelkoop 预计比特币将下探 3.5 万美元后上行",
+   "url": "https://www.chaincatcher.com/article/2313572",
+   "time": "2026-12-17 06:15",
+   "ts": 1797459337000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Kairos称Metaplanet已将其52%的比特币转入Coinbase Prime",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0RYTU5zOEdRUGJoTl9oZWhlYTkyS3lWVWd4eXgxTVVCSXlSdnBJbkRibDhMd1h0OHJQOXRDdmhZazZObzdTdTdGNXE5MVFMYk5lNzdGV01JVU5UWFpfTzRyTHFqXzNnVHFPV1RicVRQQy10RWs3aDQ5UXBSOE9hSTJIUk9CSEpwS0F3WXZLZ3V3R3RTc0lvNkFXY0c?oc=5",
+   "time": "2026-12-17 06:15",
+   "ts": 1797459300000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币能否反弹？散户在4.2万美元逢低买入，大户却在抛售",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRlgxY0ktT011UFgzM2Y5dG5PVF9veVV6VzhpeHQ1Y1ZqOXZsd1RwMHpGbHZveDk4X2Q1OFJSUERkY1BJaWtMNGJMOHVIZWdrTWN3VWcyNjhEUmhaLXdhR1dhN0VmclNhWlBKSG1FUERINFNfbVRkblV5N3JnZE96NmJBTTF4eHpDQm9Kd2doZlFKMlVRRVl3MG9MVGk0WXBy?oc=5",
+   "time": "2026-12-17 06:00",
+   "ts": 1797458400000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Schwab 策略师：AI 经济格局变化将推动比特币挖矿回归",
+   "url": "https://www.chaincatcher.com/article/2313571",
+   "time": "2026-12-17 05:55",
+   "ts": 1797458134000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+   "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-17 05:44",
+   "ts": 1797457486000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "“抛硬币”：Kalshi交易员认为比特币先触及2.5万美元概率为48%",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNU2FIY1FVVC1odUxsWmdfNTB1UU5UX25lSXNzVDNDQkFuVk50Wl8xc2RYMWxNa1Nmc04yS0E4MUN6eGh4RzE3U29JSnd4T1JxdW9mRFFKYk5rVEhqZnl6Yk50N1lNMGlteXItbURfWG1IRU1ldnJLcURwc0JrZ2pqZGxKelZEdkpiempwNXhua0p4WUc2RDVuLTlnclEzQ1pmOHBNTUFQNDk0QklRdXJIZFlFLXc5eW1TaXNNSEtKeGVVSnIwZzVpLVdCTkU5WUFBbkowUHNlLXA2WjZKUHc?oc=5",
    "time": "2026-12-17 05:32",
@@ -141,156 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "Tether旗下USDT再次超越以太坊，成为市值第二大加密货币",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeWw4Q0V0Ny05ZVhGNEl4Ty1GUko3NGVCUXNwQXJ3bG5FUXh0SHFpLVpjcVZlektrVkd0a1k4dmRUU0ltVmJ5Qm96M19tRGhuMXFtUmc0N3I2UVVBX0o4MFNzR0V0dlA3dDVYc2tQYzluVERmdGVaaGE0OEUxcE5qQkFOSFp2c1h4cmowUFVTWk91amVDNmo0?oc=5",
-   "time": "2026-12-17 05:30",
-   "ts": 1797456600000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "40 万枚沉睡比特币异动背后：早期巨鲸并未大举抛售，究竟是谁在卖？",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5HejhTbnNDdG45UWl2R1dfbmtuYkU2SHBNYW1XcU1lQVgtSFlTZzB2T0tyLVhaYlN2LVhnSFQwTE10MllaM0hSRVdR?oc=5",
-   "time": "2026-12-17 05:21",
-   "ts": 1797456095000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
    "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-17 05:19",
    "ts": 1797455993000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 突破 44000 美元",
-   "url": "https://www.chaincatcher.com/article/2313563",
-   "time": "2026-12-17 04:34",
-   "ts": 1797453279000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币的量子计算风险并非离场的理由！ 瑞秋·佩瑟，特许金融分析师， 3iQ中东地区负责人：",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNzN2RVUxNGZ5LWxpZFVVZFRtUV9xLXVGZkQtNVgwbjZhOHN5eldrUi13NEtUTTZSbmFZbTljekUxSGNoM0U5TU5rMGhXVjk0UUNkMUZPNDRKaUFPOXRuYzVodEtiSXdySW1aYS1ialoyRXR5dnhpT2lFcFRMX3lTTDJlNHRGbTlRR2IyODBzUy1FZEt6U0Jralo0eDFwQXBTUnRpN2ZyQVEtY21RS0E?oc=5",
-   "time": "2026-12-17 04:00",
-   "ts": 1797451241000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Anthony Scaramucci预计比特币2027年价格为75,000美元",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUJPSVZCVnYtRVc5NjFISFVuVWVaTFo5V2U1MjNWdnRiZGROcEdOaUdnMEdKMjdxTGVqc2g2MEVJRlBMM0lmWlMzWWNBcmZmdVZxOGowLXd4RGpNTUJ6eE0yYjJCV1lNY0h2TWUyTTIydGFIZmhJekV0WjF6Nmh4dUI0UElQYU9FRTJXQQ?oc=5",
-   "time": "2026-12-17 04:00",
-   "ts": 1797451200000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Ink 基金会计划 2027 年第一季度推出代币并进行公开销售",
-   "url": "https://www.chaincatcher.com/article/2313558",
-   "time": "2026-12-17 03:35",
-   "ts": 1797449735000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 报价43,534.01美元，接近观测区间边界| 头条资讯",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XZFh2TUQyWFVKSmxvaXY0U2FPMXZfRzlaZHVNdnB3bWdDRGRzX3ZtR2lvNVBLV3plQWZiX3UtMlNocmt4LXh5SERNc0FfQnY3NVo0UE9feWF0S05Qb1RmX2tOd2x3NkV6M1JXVWNhYjhvRXBi?oc=5",
-   "time": "2026-12-17 03:33",
-   "ts": 1797449580000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
-   "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
-   "time": "2026-12-17 03:21",
-   "ts": 1797448902000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币为何下跌？BTC跌破4.3万美元，创12月5日以来最低",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdkowQnk5dzJrXzdmUFA1ZGJESlp0OU5wUlVRRHdBTlZJeUdtZnB2Qk1wZExPcHhDZXVJcEE3M1FHZmVYWFNPWTBYMi1aT3hsSk1YV190VUZ1UXBsdzY1a0dqdWdwZ0RhTDhsblgwcFd4Z0FWSU5CR3ZTYVFhbGx5VzcyUXpsZFplNWx1ZG5BelZNRVNDeXp3eA?oc=5",
-   "time": "2026-12-17 03:15",
-   "ts": 1797448500000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 在 Base 上线宝可梦卡牌包",
-   "url": "https://www.chaincatcher.com/article/2313555",
-   "time": "2026-12-17 03:10",
-   "ts": 1797448239000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-   "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-17 02:54",
-   "ts": 1797447251000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "参议院民主党人推选 Sherrod Brown 出任农业委员会主席：将监管 CFTC 并影响加密市场结构立法",
-   "url": "https://www.chaincatcher.com/article/2313551",
-   "time": "2026-12-17 02:31",
-   "ts": 1797445909000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "三年来首次，比特币的跌幅超过其他加密货币",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUS1PSXh5UU5xTkNtcXIyc0F2QUlaRDhFN2VmdXR6UUZfSEhMU3NheEFuYWVENFRyOVktQTNEOGlRYnNzb2w1Vl9JdExWS2hILWJ5OTBuVzUxS2dsR2UxcnFjNVgzNDJRV2M5Q0hnWWxlQjFtMUVZMHdxSHJnS1VLVGpNUVVXZE5aLTloNWNLcl90ajQ4eE1XY3JsR3NYUC1ldU9B?oc=5",
-   "time": "2026-12-17 02:29",
-   "ts": 1797445768000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Cognition 收购加密安全研究公司 Zellic",
-   "url": "https://www.chaincatcher.com/article/2313550",
-   "time": "2026-12-17 02:23",
-   "ts": 1797445436000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-   "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-17 02:17",
-   "ts": 1797445045000,
-   "source": "Cointelegraph",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Galaxy Digital 2小时前向OKX和Bybit存入3.6万枚ETH，约合5029万美元",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWkxwaUVfc2tLTUY3dnlTWmg4SFBLY212cGpsMzJ2RzVDbzlHQnpQdjVyN1ZHSm9KQnVzaWxDaERwckQxNGZETWtpMTZvdkltalJWdDRmNjU5Q0lGSXhqQXVzeHZpWnJQS1pHR3doeVhURnl0UEZWcWxvY3R1a0NzbFc3cw?oc=5",
-   "time": "2026-12-17 02:13",
-   "ts": 1797444782000,
-   "source": "Google News · CryptoRank",
-   "judge": "中性",
    "kind": "news"
   }
  ],
