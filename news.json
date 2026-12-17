@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 03:17",
- "generatedAtMs": 1797535025126,
- "lastAttempt": "2026-12-18 03:17",
- "lastAttemptMs": 1797535025126,
+ "generatedAt": "2026-12-18 07:11",
+ "generatedAtMs": 1797549105261,
+ "lastAttempt": "2026-12-18 07:11",
+ "lastAttemptMs": 1797549105261,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 886
+   "count": 881
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
-  "bear": 3,
-  "neutral": 19,
+  "overall": "偏空",
+  "bull": 1,
+  "bear": 6,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,155 @@
    "kind": "okx"
   },
   {
-   "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
-   "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
-   "time": "2026-12-18 03:08",
-   "ts": 1797534528000,
+   "title": "比特币 Waystone 提案移除 P2SH 触发条件，引发社区争议",
+   "url": "https://www.chaincatcher.com/article/2313879",
+   "time": "2026-12-18 06:40",
+   "ts": 1797547235000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+   "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-18 06:02",
+   "ts": 1797544948000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-18 05:59",
+   "ts": 1797544761000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Paxos 向未知钱包转出 15,599 枚 BTC，价值约 7.15 亿美元",
+   "url": "https://www.chaincatcher.com/article/2313877",
+   "time": "2026-12-18 05:45",
+   "ts": 1797543955000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+   "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-18 05:44",
+   "ts": 1797543848000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Theya 高管：美联储或酿政策失误，比特币 2027 年将领跑",
+   "url": "https://www.chaincatcher.com/article/2313871",
+   "time": "2026-12-18 05:15",
+   "ts": 1797542137000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Figure 完成首笔代币化汽车贷款债券发行，规模约 1.92 亿美元",
+   "url": "https://www.chaincatcher.com/article/2313870",
+   "time": "2026-12-18 05:10",
+   "ts": 1797541842000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Galaxy Research：比特币地址迁移影响长期持有者链上指标",
+   "url": "https://www.chaincatcher.com/article/2313866",
+   "time": "2026-12-18 05:01",
+   "ts": 1797541304000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "瑞银资管拟推出稳定币储备基金及 2027 年代币化份额",
+   "url": "https://www.chaincatcher.com/article/2313864",
+   "time": "2026-12-18 04:47",
+   "ts": 1797540478000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：MOVR 涨超 35%，多个代币触及今日新高",
+   "url": "https://www.chaincatcher.com/article/2313863",
+   "time": "2026-12-18 04:30",
+   "ts": 1797539415000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "摩根大通：多项比特币仓位和资金流指标进入极度看跌区间",
+   "url": "https://www.chaincatcher.com/article/2313862",
+   "time": "2026-12-18 04:24",
+   "ts": 1797539083000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
+   "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+   "time": "2026-12-18 04:22",
+   "ts": 1797538920000,
    "source": "The Block",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：监测到 9,900 万 USDT 转入 Coinbase",
+   "url": "https://www.chaincatcher.com/article/2313861",
+   "time": "2026-12-18 04:18",
+   "ts": 1797538685000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin News：CZ 将 20 亿美元 USD1 兑换为比特币等资产，本人尚未确认",
+   "url": "https://www.chaincatcher.com/article/2313860",
+   "time": "2026-12-18 04:13",
+   "ts": 1797538429000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Cleanspark出售7442枚比特币套现3.72亿美元",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQczlKMUtsS2VoWmpONkh1dTVXVDFOSDdRMU5SMElWRzBaQUFXekxpVlZXTDIzYWVXUjVncEhuZS1ZVXhVNWVlWVFsZzJiMkVMMWVzWlZhSDYyU0liUnhEbzZvb0VNQWc1N18weUhSYTlZUWNzZDN2czV4UnJzSUxNMm5UN3V0WnhzOWNWdDQ2VldpNEc2bzMzVkl3?oc=5",
+   "time": "2026-12-18 04:10",
+   "ts": 1797538236000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Mercado Bitcoin 遭黑客攻击 45 天后恢复 188 种加密货币提现，损失估值最高 4900 万美元",
+   "url": "https://www.chaincatcher.com/article/2313859",
+   "time": "2026-12-18 04:07",
+   "ts": 1797538073000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "EigenLayer 草案提出原生 ETH 提现方案",
+   "url": "https://www.chaincatcher.com/article/2313855",
+   "time": "2026-12-18 03:20",
+   "ts": 1797535248000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -145,150 +289,6 @@
    "url": "https://www.chaincatcher.com/article/2313853",
    "time": "2026-12-18 02:51",
    "ts": 1797533463000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Russia, Brazil move to close gaps in crypto regulation",
-   "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-18 02:45",
-   "ts": 1797533133000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "彭博社：10年期美债收益率接近5%，比特币吸引力下降",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM05vZENJRXRMOER0cFYxSWF5S0NHV0JJVXd4ZjAySWhyYWUtYUxZSU1wWmljUjZXN09zTXFYelNNTGFLbjRDeGZCajdJN1plU053QndhTllrUmRMVkw2eG1NY0tOU1JCY01TZGFYUXpIMGc3UzE0QVkybm90Q0hGS1FzZEdBMWppZXFF?oc=5",
-   "time": "2026-12-18 02:45",
-   "ts": 1797533100000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Fate of Satoshi-Era Bitcoin Part of Security Focus -- Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0RyYlBPSzd6dmdpZHpuOTBCTktvMGJmQ2dBcnpFb2ZuLXB6QnFfTDEyTkI4RjI0aXdEMGs3amVabms4d0tFYWlJT0JHZjJlc1cteXNmcWFibnRIVWlDNzQxWC1RcTFMREUyTVlJSWRRNUZMTXFuTUJVUUtuS1AyS0RLWHpCdnBOdUpUZWgyanBITWZUazd3SHJKYWZiOHhQSUhmWkNpb2pJdw?oc=5",
-   "time": "2026-12-18 02:35",
-   "ts": 1797532526000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Solana：观点市场 Morfi 在 Solana 上线",
-   "url": "https://www.chaincatcher.com/article/2313848",
-   "time": "2026-12-18 02:33",
-   "ts": 1797532423000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊基金会报告检视用户对稳定币的控制权",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFFUbTcyN0ZXQ2pYNUJmbElGOXh5QmJLVmdWdWFqaTZmWklZYVVMbkdUb2V2Tk9rLXp5V1hnWVM4ZkExWFVYR2hCWlZaR0l4YnZaN2d5eWhTeG0tR3dSNGNvb3pTMlcySEh6S1E2a1dPbkxaSDNVVTREcEk3YUg4NXVqb0NKSHZyRTRqMm93Q3Ffank1eFJ0UXhEcw?oc=5",
-   "time": "2026-12-18 02:15",
-   "ts": 1797531300000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Ondo Perps 采用 Chainlink Data Streams 支持 16 种美股永续合约",
-   "url": "https://www.chaincatcher.com/article/2313847",
-   "time": "2026-12-18 02:07",
-   "ts": 1797530875000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
-   "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-   "time": "2026-12-18 02:05",
-   "ts": 1797530702000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase旗下Base组建33人工作组，助力钱包应对量子计算威胁",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHQxVG5ublpxLUxjVDJ5azFIV2VPRF9wZFJnWkFnWThZb3k5cHBFWlFOQW9iam9wTWtpZ2FEbEt6UHhZckJ0dmpBeHQ1WWJ4bmpBa3I3c0RyeXRwN3plenFSWWZNRzh0MlkyMXNRYmliU3R5YnQybV9zSm5SRFNvMEVZcUpwR2tkT0NDSUl2RlRFM2RmUkthTVBjTmFlc0VXZFNYTXpoRzZfWjVBcUlvQ1A0YTBPaFdxX0xlVUk3RW5DQm8?oc=5",
-   "time": "2026-12-18 02:00",
-   "ts": 1797530400000,
-   "source": "Google News · CoinDesk",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "今日加密货币新闻：比特币上涨7%，以太坊重夺第二",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBycDRKUWVvZF9LQnNpZklCaWhwc0xDbHFqZlFPWm9YdEFmUElLUC1PWFJtUC1CRkxNYlRRbzVwXzRtdzRPeGQ5YkhlR1c2ZEtrMWhTd1BsenVZQVFNNm5zNjJUNzJSb21mOXFILWJVZzFXbkxrLWdfT0I5UF9VZlU?oc=5",
-   "time": "2026-12-18 01:52",
-   "ts": 1797529977000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode 数据：约 30% 的比特币供应量位于“量子风险”地址中",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SUVc3LS1tRHJrXzVFQTFfOTFXR1VCS0pyT1pacHU3TDFwaXBOQ0VVS3RuR1BseEF4LS1BZVQ4enRDUDFEWV9tVnRn?oc=5",
-   "time": "2026-12-18 01:37",
-   "ts": 1797529036000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币抛售暂停，Strategy领涨加密货币概念股",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MbzB4R1VPbllrbm1Zc0xxZmQ3Z2hlX2NsV3V4c3lCZGh1S0tfaEJzZEVlZ0JWeFYxY2JKb2psbDlWdFpFdVNUcWtFVGl1LThoV1c2NmpIVVQ0UjlH?oc=5",
-   "time": "2026-12-18 01:37",
-   "ts": 1797529035000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-18 01:35",
-   "ts": 1797528938000,
-   "source": "Cointelegraph",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：监测到 8,000 万 USDT 转出 Binance",
-   "url": "https://www.chaincatcher.com/article/2313844",
-   "time": "2026-12-18 01:06",
-   "ts": 1797527165000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 突破 1500 美元",
-   "url": "https://www.chaincatcher.com/article/2313842",
-   "time": "2026-12-18 01:05",
-   "ts": 1797527119000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "House of Doge 撤回纳斯达克听证请求，面临 582 万美元还款要求",
-   "url": "https://www.chaincatcher.com/article/2313841",
-   "time": "2026-12-18 01:01",
-   "ts": 1797526878000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Eigen Labs 提议终止 EIGEN 代币增发，收缩加密业务转向 AI",
-   "url": "https://www.chaincatcher.com/article/2313840",
-   "time": "2026-12-18 01:00",
-   "ts": 1797526845000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
