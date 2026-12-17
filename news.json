@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 22:46",
- "generatedAtMs": 1797518769704,
- "lastAttempt": "2026-12-17 22:46",
- "lastAttemptMs": 1797518769704,
+ "generatedAt": "2026-12-17 23:06",
+ "generatedAtMs": 1797520004922,
+ "lastAttempt": "2026-12-17 23:06",
+ "lastAttemptMs": 1797520004922,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 888
+   "count": 885
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
-  "bear": 6,
+  "bull": 2,
+  "bear": 4,
   "neutral": 19,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "以太坊研究员称Tornado Cash用户应迅速退出",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV2J0Njl0VFBtWjlENkM3REdIYWlUZmwwdkFIODdBUjZmQnVXUTh3MVZRVWszeTdYZmxVaFJFSGREMXJibGJBUTNkNVFmVmFvU2xpSkRYMXJnNWVra0t6SjhEeXlRc3BzZHpiWnJmQ3dGczVTZEJUT2RQWm1heXVBVWdOMHhSWWtsNXZwVGs1SQ?oc=5",
+   "time": "2026-12-17 23:00",
+   "ts": 1797519600000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 突破 46000 美元",
+   "url": "https://www.chaincatcher.com/article/2313824",
+   "time": "2026-12-17 22:54",
+   "ts": 1797519274000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "FASB 拟更新加密资产财务报告分类标准，涉及数字资产转移及借贷",
+   "url": "https://www.chaincatcher.com/article/2313823",
+   "time": "2026-12-17 22:51",
+   "ts": 1797519110000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：ETH 突破 1450 美元",
+   "url": "https://www.chaincatcher.com/article/2313822",
+   "time": "2026-12-17 22:50",
+   "ts": 1797519040000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "迪拜金融服务管理局发布稳定币储备测试规则",
@@ -231,47 +267,11 @@
    "kind": "news"
   },
   {
-   "title": "以太坊基金会研究员：已发现破坏性更强的椭圆曲线密码学攻击方法，建议大型机构尽快转移公钥已暴露的资产",
-   "url": "https://www.chaincatcher.com/article/2313797",
-   "time": "2026-12-17 21:45",
-   "ts": 1797515127000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊基金会研究员称发现破坏性更强的椭圆曲线密码学攻击方法，建议大型机构尽快转移公钥已暴露的资产",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OVlpIbW5TbGdwUVdRY0ZkWUc1YW03SkFvWi0taGxSZV9GR0JaaElWLTRmckpiSjEtaGlQeHAteXBPMHk4X2FOZUpXUENZTk9JdFJwSElB?oc=5",
-   "time": "2026-12-17 21:40",
-   "ts": 1797514835000,
-   "source": "Google News · BlockBeats",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "富达宏观主管：全球流动性增速放缓，美元、黄金和 Bitcoin 均受影响",
-   "url": "https://www.chaincatcher.com/article/2313794",
-   "time": "2026-12-17 21:37",
-   "ts": 1797514663000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
    "time": "2026-12-17 21:31",
    "ts": 1797514300000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Aave 拟投入最多 39639 ETH 弥补 Ethereum Core 的 WETH 缺口",
-   "url": "https://www.chaincatcher.com/article/2313788",
-   "time": "2026-12-17 21:26",
-   "ts": 1797514002000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
