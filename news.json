@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 02:46",
- "generatedAtMs": 1797533210833,
- "lastAttempt": "2026-12-18 02:46",
- "lastAttemptMs": 1797533210833,
+ "generatedAt": "2026-12-18 02:56",
+ "generatedAtMs": 1797533815175,
+ "lastAttempt": "2026-12-18 02:56",
+ "lastAttemptMs": 1797533815175,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 886
+   "count": 887
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 5,
-  "bear": 4,
-  "neutral": 16,
+  "bull": 4,
+  "bear": 3,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "科罗拉多法官撤销对 Tether 的 USDT 冻结要求",
+   "url": "https://www.chaincatcher.com/article/2313853",
+   "time": "2026-12-18 02:51",
+   "ts": 1797533463000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Russia, Brazil move to close gaps in crypto regulation",
+   "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-18 02:45",
+   "ts": 1797533133000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "彭博社：10年期美债收益率接近5%，比特币吸引力下降",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM05vZENJRXRMOER0cFYxSWF5S0NHV0JJVXd4ZjAySWhyYWUtYUxZSU1wWmljUjZXN09zTXFYelNNTGFLbjRDeGZCajdJN1plU053QndhTllrUmRMVkw2eG1NY0tOU1JCY01TZGFYUXpIMGc3UzE0QVkybm90Q0hGS1FzZEdBMWppZXFF?oc=5",
+   "time": "2026-12-18 02:45",
+   "ts": 1797533100000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Fate of Satoshi-Era Bitcoin Part of Security Focus -- Market Talk",
@@ -258,37 +285,10 @@
    "kind": "news"
   },
   {
-   "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-   "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-   "time": "2026-12-18 01:00",
-   "ts": 1797526800000,
-   "source": "The Block",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "以太坊价格上涨11%，从USDT手中夺回第二大加密货币位置",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2luM3ZPSXNwSUd3RHN2alc2bVE0MHpubmN0QUhtNVpxOXQ4YUduY0FaRG5HNGZxbXJBTEE2X3VTVlM3T1hIYUk2RDJvczBLVHpPcktmcjdCZzROOXBDRy0yZXo3b1BhR2U1YUdPeFhqSXZyekZrNlZncmoxcnlLXzNySG03WWtVZXJwN2RWbTFuZw?oc=5",
    "time": "2026-12-18 00:34",
    "ts": 1797525279000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "CMC数据显示BTC单日+6.88%、单周-4.15%，走势方向不一| 头条资讯",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jdHNucWxHY3BSRTFaRTh4WUs1MnRoM2dRZVM4a0M2aloxV0Y4ZkhXVHhLSDN1THh2WHBmSkRVUlRlaTNyaTV3aTg1d0xDbW5JTXdTU0Y3ZGlrWXVDa2RnS2pIZ1lHVU5UNHhoc3BjYnk5c0ZM?oc=5",
-   "time": "2026-12-18 00:33",
-   "ts": 1797525180000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币为何上涨？空头挤压推动BTC较低点上涨8%",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWkFtSTQyZjQ5MUM1aTNEZW1BN2hRWldoNnBGSlFDTTZkY1JuRC16WlZGcjR3M2IwVE0zWl9DNDhEYjJBQ3M3TlI1RG1uZEViZElsOTBSempEbHZpYTlKam1TSVBRMmZjUVFOT1lZdjBWbWxmeUdpSnZRSHFyLXIzdTdmVXd1M0ZCWHc?oc=5",
-   "time": "2026-12-18 00:02",
-   "ts": 1797523341000,
    "source": "Google News · CoinMarketCap",
    "judge": "偏多",
    "kind": "news"
