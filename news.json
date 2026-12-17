@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 08:36",
- "generatedAtMs": 1797467790700,
- "lastAttempt": "2026-12-17 08:36",
- "lastAttemptMs": 1797467790700,
+ "generatedAt": "2026-12-17 09:00",
+ "generatedAtMs": 1797469253698,
+ "lastAttempt": "2026-12-17 09:00",
+ "lastAttemptMs": 1797469253698,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 871
+   "count": 874
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
-  "bear": 3,
+  "overall": "偏空",
+  "bull": 2,
+  "bear": 4,
   "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "观点：矿工将在28年减半后面临危机，获取同等收益需要BTC涨至18.6万美元",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jV210SUwwVHZ4WjVhYXdROThCYXN1cFhiOGNXRWd3NEZJZHZIZDRVNXFRSURZaDYwU2M0cFBOX3FLN0hBZzdyZDNBQWF0YWNMNUxXbWlR?oc=5",
+   "time": "2026-12-17 08:54",
+   "ts": 1797468853000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "CryptoQuant 创始人：若下次减半后矿工维持上轮盈利水平，BTC 有望升至 18.6 万美元",
+   "url": "https://www.chaincatcher.com/article/2313593",
+   "time": "2026-12-17 08:39",
+   "ts": 1797467995000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Solana 提案为 Alpenglow 增设抗量子最终性验证",
+   "url": "https://www.chaincatcher.com/article/2313591",
+   "time": "2026-12-17 08:36",
+   "ts": 1797467782000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "数据：若 ETH 突破 1,432 美元，主流 CEX 累计空单清算强度将达 4.79 亿美元",
@@ -249,38 +276,11 @@
    "kind": "news"
   },
   {
-   "title": "比特币能否反弹？散户在4.2万美元逢低买入，大户却在抛售",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRlgxY0ktT011UFgzM2Y5dG5PVF9veVV6VzhpeHQ1Y1ZqOXZsd1RwMHpGbHZveDk4X2Q1OFJSUERkY1BJaWtMNGJMOHVIZWdrTWN3VWcyNjhEUmhaLXdhR1dhN0VmclNhWlBKSG1FUERINFNfbVRkblV5N3JnZE96NmJBTTF4eHpDQm9Kd2doZlFKMlVRRVl3MG9MVGk0WXBy?oc=5",
-   "time": "2026-12-17 06:00",
-   "ts": 1797458400000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Schwab 策略师：AI 经济格局变化将推动比特币挖矿回归",
-   "url": "https://www.chaincatcher.com/article/2313571",
-   "time": "2026-12-17 05:55",
-   "ts": 1797458134000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-17 05:44",
    "ts": 1797457486000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "“抛硬币”：Kalshi交易员认为比特币先触及2.5万美元概率为48%",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNU2FIY1FVVC1odUxsWmdfNTB1UU5UX25lSXNzVDNDQkFuVk50Wl8xc2RYMWxNa1Nmc04yS0E4MUN6eGh4RzE3U29JSnd4T1JxdW9mRFFKYk5rVEhqZnl6Yk50N1lNMGlteXItbURfWG1IRU1ldnJLcURwc0JrZ2pqZGxKelZEdkpiempwNXhua0p4WUc2RDVuLTlnclEzQ1pmOHBNTUFQNDk0QklRdXJIZFlFLXc5eW1TaXNNSEtKeGVVSnIwZzVpLVdCTkU5WUFBbkowUHNlLXA2WjZKUHc?oc=5",
-   "time": "2026-12-17 05:32",
-   "ts": 1797456738000,
-   "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
   },
