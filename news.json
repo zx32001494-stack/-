@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 11:39",
- "generatedAtMs": 1797478754504,
- "lastAttempt": "2026-12-17 11:39",
- "lastAttemptMs": 1797478754504,
+ "generatedAt": "2026-12-17 11:49",
+ "generatedAtMs": 1797479358958,
+ "lastAttempt": "2026-12-17 11:49",
+ "lastAttemptMs": 1797479358958,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 6,
+  "bull": 3,
+  "bear": 5,
   "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：ETH 突破 1400 美元",
+   "url": "https://www.chaincatcher.com/article/2313671",
+   "time": "2026-12-17 11:41",
+   "ts": 1797478898000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币跌倒，黄金吃饱？",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU3ZtQk4xOE5fQm1fbGRrYmhSYnJfbmQ5OVlJcDhSQ3h4VzB1SVloakVrdnBPeGhfNS1jemdwWHRQWEFWWGEtSlYyTUo1dlpIRmNkNEwyTTVMbXJhZ3BZVWNzRWV6ZkdxU0w4ekY4Vlp5aGZIZUZrWFQ1REcxcnJEcURZbw?oc=5",
+   "time": "2026-12-17 11:40",
+   "ts": 1797478816000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Remixpoint再斥资6000万日元购入比特币，股价上涨4%",
@@ -236,24 +254,6 @@
    "time": "2026-12-17 10:35",
    "ts": 1797474907000,
    "source": "Google News · 中金在线",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "法国兴业银行使用 EURCV 稳定币进行资金管理",
-   "url": "https://www.chaincatcher.com/article/2313641",
-   "time": "2026-12-17 10:30",
-   "ts": 1797474627000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密市场震荡上行，DeFi 板块涨超 4%，Layer2 及 CeFi 板块小幅下跌",
-   "url": "https://www.chaincatcher.com/article/2313637",
-   "time": "2026-12-17 10:21",
-   "ts": 1797474064000,
-   "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
   },
