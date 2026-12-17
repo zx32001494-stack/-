@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 16:00",
- "generatedAtMs": 1797494408675,
- "lastAttempt": "2026-12-17 16:00",
- "lastAttemptMs": 1797494408675,
+ "generatedAt": "2026-12-17 16:32",
+ "generatedAtMs": 1797496332170,
+ "lastAttempt": "2026-12-17 16:32",
+ "lastAttemptMs": 1797496332170,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 881
+   "count": 883
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 2,
-  "bear": 5,
-  "neutral": 19,
+  "overall": "中性",
+  "bull": 5,
+  "bear": 6,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,60 @@
    "kind": "okx"
   },
   {
+   "title": "最新消息：🇺🇸 比特币现货ETF在12月16日录得2.816亿美元的净流出。 贝莱德的客户出售了价值1.208...",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHpuZEJtY3I1NVo0SjIwT0ZjTmVJYkkxOVh6MVc0eHBYX2t4UnhROTRtUjlzS2JTZE0teTVZanVNbXVBdDFpczVaUWVTMVZFNHI5OVAxS1BqSHE1cjBlamJpeEx5UWVEZ0haaVpGLXpoMEJXQWs3eldmQy1udW9ndEEyNXZ2c1huZ19xa3c3R3haeTR0MXlrdktvMGY5c054d1BadlRxc2lDOGl6MEE?oc=5",
+   "time": "2026-12-17 16:21",
+   "ts": 1797495714000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "日本上市公司 Remixpoint 增持 8.56 枚 BTC，耗资 6000 万日元",
+   "url": "https://www.chaincatcher.com/article/2313716",
+   "time": "2026-12-17 16:21",
+   "ts": 1797495705000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "分析师：比特币空头清算量创近7日新高，后续走势仍依赖现货需求",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNEVtcnhVWHF5UUVjLXBPSm5aREpLRmpMbkFpVFRUeU1hWVZSdGhMcjNvRm1JSUxnRzhINkJLUVhuc0twZEl0RWJkbnlJUUUzcVh6Mk03WV9zRTdfRnZsNDJXX0otXzJqaGRubkVqdXF3UmNBbDdsX2dBZHRub2hnYVdNTzliQ2JMQW16OQ?oc=5",
+   "time": "2026-12-17 16:18",
+   "ts": 1797495480000,
+   "source": "Google News · Sohu",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-17 16:17",
+   "ts": 1797495455000,
+   "source": "Cointelegraph",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "CryptoQuant 分析师称空头回补推动比特币反弹 5.7%",
+   "url": "https://www.chaincatcher.com/article/2313715",
+   "time": "2026-12-17 16:13",
+   "ts": 1797495204000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "彭博：量子计算担忧加剧以来以太坊表现优于比特币，治理机制或成优势",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91SjhxcFkyeG9SWUw5MTY0T2VLdkFhMnpHTEEyZHlfaHJxaktuc1RLN1A3Vlp0el9tdXk4MnRMTXlha1MydmRYT1ZhMkRaYXVWaHBkRnlteUpzdUVqbjQtUHBxVUZyQQ?oc=5",
+   "time": "2026-12-17 16:04",
+   "ts": 1797494679000,
+   "source": "Google News · TradingView",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "曾扬言拿下全球1%比特币的Metaplanet，做好了卖币的准备",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeElTTVF3blJ1dTdSSEtSaTJYY0tKcldXZUdZVG9RX2RlZHJVdzZPdGw4LTB2STVTcFZuYTJQRHNEd2NuTzdPcXVTcHY1V3JLUHZzSURhSkt5TkJQSGFmYUtQNTJwLV8tcDRHRHpUdzRsRndFQ09VUXdYcWIxY3VrZGV5bVNkZw?oc=5",
    "time": "2026-12-17 15:39",
@@ -222,56 +276,11 @@
    "kind": "news"
   },
   {
-   "title": "2027 年加密行业有哪些值得关注的新趋势？",
-   "url": "https://www.chaincatcher.com/article/2313695",
-   "time": "2026-12-17 14:42",
-   "ts": 1797489722000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "受贿比特币套现购房，原副局长获刑11年",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcl9HdXhGU25zWmItaTJqVXoxVEhZRTBsSXNxYk9GaXJQZno2NGw2T01aSklBVTBTUWVyR1kyNmpsRE8wRl92Z29JQnhBWk5sc29BaGsxb1A4YTZrU1FGWlg4cVFMVWJxdnVyYWF2cjFQeW1GUUVOamUwTnI1N1MyNXBnTEYxMkpM?oc=5",
-   "time": "2026-12-17 14:36",
-   "ts": 1797489360000,
-   "source": "Google News · Sohu",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Binance 永续 ETH 在 1,399.98 美元挂出约 540 万美元买单",
-   "url": "https://www.chaincatcher.com/article/2313692",
-   "time": "2026-12-17 14:26",
-   "ts": 1797488798000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CMC数据显示LEO变动-3.43%，与比特币日走势相反| 头条资讯",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfTzZPZEdmcXZPRzRTVHN4b3ZtWkl5cE4zZ29udjZoUGtuTFMzUzE0Ml9ObGdabkhXRV85TWhEWVFLbVh0aDhBZk9iSVBWRUdVWmpybkZmY2dOWE10VGkwaHB1NThELW5NVkFkQzZTbnRjNkZU?oc=5",
-   "time": "2026-12-17 14:03",
-   "ts": 1797487380000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-17 14:00",
    "ts": 1797487200000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData 股票衍生品榜单：未平仓量规模前三的平台为 Binance、trade.xyz 和 Gate，合计达 64.58 亿美元",
-   "url": "https://www.chaincatcher.com/article/2313687",
-   "time": "2026-12-17 13:55",
-   "ts": 1797486906000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -282,15 +291,6 @@
    "ts": 1797484161000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
-   "time": "2026-12-17 12:35",
-   "ts": 1797482100000,
-   "source": "The Block",
-   "judge": "中性",
    "kind": "news"
   }
  ],
