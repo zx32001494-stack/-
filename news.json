@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 07:21",
- "generatedAtMs": 1797549709755,
- "lastAttempt": "2026-12-18 07:21",
- "lastAttemptMs": 1797549709755,
+ "generatedAt": "2026-12-18 07:46",
+ "generatedAtMs": 1797551175112,
+ "lastAttempt": "2026-12-18 07:46",
+ "lastAttemptMs": 1797551175112,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 882
+   "count": 888
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 6,
-  "neutral": 18,
+  "bull": 2,
+  "bear": 7,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "数据：监测到 7,404.36 万 USDT 转入 Binance",
+   "url": "https://www.chaincatcher.com/article/2313887",
+   "time": "2026-12-18 07:36",
+   "ts": 1797550566000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 跌破 45000 美元",
+   "url": "https://www.chaincatcher.com/article/2313886",
+   "time": "2026-12-18 07:32",
+   "ts": 1797550333000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：ETH 跌破 1450 美元",
+   "url": "https://www.chaincatcher.com/article/2313884",
+   "time": "2026-12-18 07:30",
+   "ts": 1797550224000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币跌倒，黄金吃饱？",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUnZlRDczc2VrYVpJeGttVmVmRWNHQjdFQ01wX1hkczFuMWVlck11dUItS2h4Z0w1cHRpaktoNERPMjdPbFdPTzFBU0ZkZGU1Nkc5S0s3YVcwV2VEUlcwM3hSUUpsMkN5M3VULU40VkVKdlNmUWZmbVNRbHBhYkdWMFlHRQ?oc=5",
+   "time": "2026-12-18 07:28",
+   "ts": 1797550082000,
+   "source": "Google News · 新浪网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币 Waystone 提案移除 P2SH 触发条件，引发社区争议",
    "url": "https://www.chaincatcher.com/article/2313879",
    "time": "2026-12-18 06:40",
@@ -174,6 +210,15 @@
    "ts": 1797543848000,
    "source": "Cointelegraph",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "摩根大通提示新买入机会：比特币上涨潜力已高过黄金！",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCSHFURFFLOGwtd3ZSUUtkT284VVM2a3h2SXE0ZmRtQW9JNHpSeDUxRWxqYUh5T1ZSRjRnelYwVUhRWlNNUTF1LQ?oc=5",
+   "time": "2026-12-18 05:36",
+   "ts": 1797543410000,
+   "source": "Google News · 财联社",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -244,51 +289,6 @@
    "url": "https://www.chaincatcher.com/article/2313861",
    "time": "2026-12-18 04:18",
    "ts": 1797538685000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin News：CZ 将 20 亿美元 USD1 兑换为比特币等资产，本人尚未确认",
-   "url": "https://www.chaincatcher.com/article/2313860",
-   "time": "2026-12-18 04:13",
-   "ts": 1797538429000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Cleanspark出售7442枚比特币套现3.72亿美元",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQczlKMUtsS2VoWmpONkh1dTVXVDFOSDdRMU5SMElWRzBaQUFXekxpVlZXTDIzYWVXUjVncEhuZS1ZVXhVNWVlWVFsZzJiMkVMMWVzWlZhSDYyU0liUnhEbzZvb0VNQWc1N18weUhSYTlZUWNzZDN2czV4UnJzSUxNMm5UN3V0WnhzOWNWdDQ2VldpNEc2bzMzVkl3?oc=5",
-   "time": "2026-12-18 04:10",
-   "ts": 1797538236000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Mercado Bitcoin 遭黑客攻击 45 天后恢复 188 种加密货币提现，损失估值最高 4900 万美元",
-   "url": "https://www.chaincatcher.com/article/2313859",
-   "time": "2026-12-18 04:07",
-   "ts": 1797538073000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "EigenLayer 草案提出原生 ETH 提现方案",
-   "url": "https://www.chaincatcher.com/article/2313855",
-   "time": "2026-12-18 03:20",
-   "ts": 1797535248000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "科罗拉多法官撤销对 Tether 的 USDT 冻结要求",
-   "url": "https://www.chaincatcher.com/article/2313853",
-   "time": "2026-12-18 02:51",
-   "ts": 1797533463000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
