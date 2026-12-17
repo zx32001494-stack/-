@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 11:19",
- "generatedAtMs": 1797477544171,
- "lastAttempt": "2026-12-17 11:19",
- "lastAttemptMs": 1797477544171,
+ "generatedAt": "2026-12-17 11:29",
+ "generatedAtMs": 1797478149395,
+ "lastAttempt": "2026-12-17 11:29",
+ "lastAttemptMs": 1797478149395,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 884
+   "count": 882
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 5,
-  "neutral": 19,
+  "bear": 6,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：交易员转向做多后持有约 617.76 枚 BTC 多单",
+   "url": "https://www.chaincatcher.com/article/2313665",
+   "time": "2026-12-17 11:24",
+   "ts": 1797477883000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "40 万枚沉睡比特币异动背后：早期巨鲸并未砸盘，卖压来自三方",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93V2Z1ZGVKempMdVdRcG44dHdlRnlpaFlLMFp4LWk0RjFEbk91cG1pZTdiOGpYN2FFSExuemhaVHZEdmEtaWVNNDJsYzVrZ0V0djVGWnlvNkdPYm9KaUtTR21SRVhBZE5lQkd2clZUYUJNc185MjZMZ0s2MVZCanc?oc=5",
+   "time": "2026-12-17 11:21",
+   "ts": 1797477695000,
+   "source": "Google News · PANews",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "火币 HTX 首席分析师 Cloud：日本央行加息难再引发“8·5”式平仓潮，美日同步紧缩将持续压制加密市场",
@@ -235,24 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2313635",
    "time": "2026-12-17 10:17",
    "ts": 1797473868000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "G20 迈阿密峰会发布《多拉尔宣言》，未提及加密与数字资产",
-   "url": "https://www.chaincatcher.com/article/2313634",
-   "time": "2026-12-17 10:15",
-   "ts": 1797473740000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币安将停止支持 Zilliqa EVM 网络，ZIL 迁移至以太坊",
-   "url": "https://www.chaincatcher.com/article/2313629",
-   "time": "2026-12-17 10:08",
-   "ts": 1797473285000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
