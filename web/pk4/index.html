@@ -52,13 +52,23 @@ tr:last-child td{border-bottom:none}
 .fl-up{animation:flup .8s ease-out} .fl-dn{animation:fldn .8s ease-out}
 @keyframes flup{0%{background:rgba(34,197,139,.45)}100%{background:transparent}}
 @keyframes fldn{0%{background:rgba(240,82,107,.45)}100%{background:transparent}}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.tab{background:var(--card2);color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:13px;cursor:pointer;line-height:1.3}
+.tab.on{color:var(--tx);border-color:var(--ac);background:#1b2a4d}
+.msearch{width:100%;background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px;margin:0 0 10px;outline:none}
+.msearch:focus{border-color:var(--ac)}
+.lev{display:inline-block;margin-left:6px;padding:0 6px;border-radius:6px;font-size:11px;font-weight:500;color:#ffd98a;border:1px solid #7a6128;vertical-align:middle;white-space:nowrap}
+.cls-tag{display:inline-block;margin-left:5px;padding:0 5px;border-radius:6px;font-size:11px;color:var(--mut);border:1px solid var(--line);vertical-align:middle}
+.m .nm{display:block;color:var(--mut);font-size:12px;font-weight:normal;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.morebtn{display:block;width:100%;margin-top:10px;background:var(--card2);color:var(--ac);border:1px solid var(--line);border-radius:10px;padding:9px;font-size:14px;cursor:pointer}
+.m .top>span:first-child{min-width:0}
 footer{color:var(--mut);font-size:12px;text-align:center;padding:20px}
 </style>
 </head>
 <body>
 <header>
   <h1>四号 · AI 把关交易台</h1>
-  <span class="sub">BTC · ETH · SOL · BNB · XRP 永续 ｜ 规则盯盘 + AI 看盘把关 ｜ 时间均为北京时间</span>
+  <span class="sub" id="uniSub">239 个永续标的（180 加密 · 55 美股 · 4 商品）｜ 规则盯盘 + AI 看盘把关 ｜ 时间均为北京时间</span>
   <span id="rtBadge" class="rtb snap">快照模式</span>
   <span class="sub">北京时间 <span id="bjClock">--:--:--</span></span>
   <span class="sub" id="rtInfo"></span>
@@ -66,7 +76,15 @@ footer{color:var(--mut);font-size:12px;text-align:center;padding:20px}
 <div id="err" class="err"></div>
 <main>
   <section style="margin-top:4px"><div id="kpis" class="grid kpis"></div></section>
-  <section><h2>五大主流币趋势 <small id="scanT"></small></h2><div id="mkts" class="grid mkts"></div></section>
+  <section><h2>全市场趋势看板 <small id="scanT"></small></h2>
+    <div class="tabs" id="mTabs">
+      <button class="tab on" data-f="all">全部 (<span id="cAll">239</span>)</button>
+      <button class="tab" data-f="crypto">加密货币 (<span id="cCrypto">180</span>)</button>
+      <button class="tab" data-f="stock">美股 (<span id="cStock">55</span>)</button>
+      <button class="tab" data-f="commodity">商品 (<span id="cCommodity">4</span>)</button>
+    </div>
+    <input class="msearch" id="mSearch" type="search" placeholder="搜索标的，如 NVDA / TSLA / ETH / 黄金" autocomplete="off">
+    <div id="mkts" class="grid mkts"></div><div id="moreWrap"></div></section>
   <section><h2>当前持仓 <small id="posN"></small></h2><div id="pos" class="tw"></div></section>
   <section><h2>待 AI 把关信号 <small id="pendT"></small></h2><div id="pend" class="tw"></div></section>
   <section><h2>AI 把关决策记录 <small>最近 20 条</small></h2><div id="dec" class="tw"></div></section>
@@ -96,7 +114,86 @@ function table(head, rows, empty){
 }
 const W = h => ({h, w: true});
 
+
+/* ===== 多标的看板：分类切换 / 搜索 / 分页 ===== */
+const MAJORS = ["BTC-USDT-SWAP", "ETH-USDT-SWAP", "SOL-USDT-SWAP", "BNB-USDT-SWAP", "XRP-USDT-SWAP"];
+const CLS_CN = {crypto: "加密", stock: "美股", commodity: "商品"};
+let MF = "all", MQ = "", MSHOW = 24;
+function levBadge(m){
+  const v = m.maxLev ?? m.okxMaxLev;
+  return (v === null || v === undefined || v === "") ? "" : '<span class="lev">最高 ' + esc(v) + 'x</span>';
+}
+function mktCard(m){
+  const sym = esc(m.symbol), c = coin(m.symbol);
+  const ac = m.assetClass || "crypto";
+  const nm = m.displayName && m.displayName !== c ? '<span class="nm">' + esc(m.displayName) + '</span>' : '';
+  const head = '<div class="top"><span class="sym">' + esc(c) + '<span class="sub">/USDT</span>' + levBadge(m) +
+    (ac !== "crypto" ? '<span class="cls-tag">' + esc(CLS_CN[ac] || ac) + '</span>' : '') + nm + '</span>';
+  if (m.error || m.price === null || m.price === undefined){
+    return '<div class="card m" data-inst="' + sym + '">' + head +
+      '<span class="rt-chg" data-inst="' + sym + '">24h -</span></div>' +
+      '<div class="px rt-px" data-inst="' + sym + '">-</div>' +
+      '<div class="row"><span class="sub">' + esc(m.error || "等待扫描") + '</span></div></div>';
+  }
+  const t4 = m.trend4h || {}, t1 = m.trend1h || {}, f = m.m15 || {}, lv = m.levels || {}, bk = m.book || {};
+  const imb = bk.imbalance;
+  const pct = imb === null || imb === undefined ? 50 : (Number(imb) + 1) * 50;
+  return '<div class="card m" data-inst="' + sym + '">' + head +
+    '<span class="rt-chg ' + cls(m.chg24hPct) + '" data-inst="' + sym + '">24h ' + sgn(m.chg24hPct, 2, "%") + '</span></div>' +
+    '<div class="px rt-px" data-inst="' + sym + '">' + px(m.price) + '</div>' +
+    '<div class="row"><span>4H 趋势</span><span>' + dirTag(t4.dir) + ' <span class="sub">' + sgn(t4.sepPct, 2, "%") + '</span></span></div>' +
+    '<div class="row"><span>1H 趋势</span><span>' + dirTag(t1.dir) + ' <span class="sub">' + sgn(t1.sepPct, 2, "%") + '</span></span></div>' +
+    '<div class="row"><span>15m RSI</span><span>' + num(f.rsi, 1) + '</span></div>' +
+    '<div class="row"><span>15m ATR</span><span>' + px(f.atr) + ' <span class="sub">' + num(f.atrPct, 2) + '%</span></span></div>' +
+    '<div class="row"><span>15m 区间(16根)</span><span>' + px(f.lo16) + ' – ' + px(f.hi16) + '</span></div>' +
+    '<div class="row"><span>阻力</span><span class="short">' + (lv.resistance || []).slice(0, 3).map(px).join(" / ") + '</span></div>' +
+    '<div class="row"><span>支撑</span><span class="long">' + (lv.support || []).slice(0, 3).map(px).join(" / ") + '</span></div>' +
+    (imb !== null && imb !== undefined ? '<div class="row"><span>盘口失衡</span><span class="' + cls(imb) + '">' + sgn(imb, 3) + ' <span class="sub">' + (Number(imb) > 0.1 ? "买盘偏强" : Number(imb) < -0.1 ? "卖盘偏强" : "均衡") + '</span></span></div>' +
+    '<div class="bar"><i style="width:' + pct.toFixed(0) + '%;background:var(--up)"></i></div>' : '') +
+    (m.fundingRate !== null && m.fundingRate !== undefined ? '<div class="row"><span>资金费率</span><span>' + (Number(m.fundingRate) * 100).toFixed(4) + '%</span></div>' : '') +
+    (m.setupDetail ? '<div class="row"><span>形态</span><span>' + esc(m.setupDetail) + '</span></div>' : '') +
+    '</div>';
+}
+function allMarkets(){
+  const ms = (SNAP && SNAP.markets) || [];
+  return ms.filter(m => m && m.symbol);
+}
+function filteredMarkets(){
+  const q = MQ.trim().toUpperCase();
+  let list = allMarkets().filter(m => MF === "all" || (m.assetClass || "crypto") === MF);
+  if (q) list = list.filter(m => coin(m.symbol).toUpperCase().includes(q) || String(m.displayName || "").toUpperCase().includes(q));
+  return list;
+}
+function visibleMarkets(){
+  const list = filteredMarkets();
+  if (MQ.trim() || MF !== "all") return [list, 0];
+  // 「全部」默认：持仓标的 + 主流 5 币置顶，其余按顺序补足到 MSHOW 个，避免手机一次渲染 239 张卡
+  const posS = new Set(((SNAP && SNAP.positions) || []).map(p => p.symbol));
+  const pri = list.filter(m => posS.has(m.symbol) || MAJORS.includes(m.symbol));
+  const rest = list.filter(m => !(posS.has(m.symbol) || MAJORS.includes(m.symbol)));
+  const show = pri.concat(rest).slice(0, Math.max(MSHOW, pri.length));
+  return [show, list.length - show.length];
+}
+function renderMarkets(){
+  const ms = allMarkets();
+  const cnt = k => ms.filter(m => (m.assetClass || "crypto") === k).length;
+  if (ms.length){
+    $("cAll").textContent = ms.length; $("cCrypto").textContent = cnt("crypto");
+    $("cStock").textContent = cnt("stock"); $("cCommodity").textContent = cnt("commodity");
+  }
+  document.querySelectorAll("#mTabs .tab").forEach(b => b.classList.toggle("on", b.dataset.f === MF));
+  const [show, hidden] = visibleMarkets();
+  $("mkts").innerHTML = show.length ? show.map(mktCard).join("") : '<div class="empty">没有匹配的标的</div>';
+  $("moreWrap").innerHTML = hidden > 0 ? '<button class="morebtn" id="moreBtn">展开更多（还有 ' + hidden + ' 个，可用上方分类或搜索快速查找）</button>'
+    : (MF === "all" && !MQ.trim() && MSHOW > 24 ? '<button class="morebtn" id="lessBtn">收起</button>' : '');
+  const mb = $("moreBtn"); if (mb) mb.onclick = () => { MSHOW += 48; renderMarkets(); RT.apply(); };
+  const lb = $("lessBtn"); if (lb) lb.onclick = () => { MSHOW = 24; renderMarkets(); RT.apply(); window.scrollTo({top: $("mTabs").offsetTop - 10}); };
+  if (RT_READY) { RT.syncSymbols(); RT.apply(); }
+}
+document.addEventListener("DOMContentLoaded", () => {});
+
 let SNAP = null;
+let RT_READY = false;
 function render(d){
   SNAP = d;
   const st = d.stats || {}, md = d.mode || {}, hb = d.heartbeat || {};
@@ -114,27 +211,7 @@ function render(d){
   ].join("");
 
   $("scanT").textContent = "扫描时间 " + (d.scan && d.scan.time || "-");
-  $("mkts").innerHTML = (d.markets || []).map(m => {
-    if (m.error) return '<div class="card m"><div class="top"><span class="sym">' + esc(coin(m.symbol)) + '</span></div><div class="empty">' + esc(m.error) + '</div></div>';
-    const t4 = m.trend4h || {}, t1 = m.trend1h || {}, f = m.m15 || {}, lv = m.levels || {}, bk = m.book || {};
-    const imb = bk.imbalance;
-    const pct = imb === null || imb === undefined ? 50 : (Number(imb) + 1) * 50;
-    return '<div class="card m" data-inst="' + esc(m.symbol) + '"><div class="top"><span class="sym">' + esc(coin(m.symbol)) + '<span class="sub">/USDT</span></span>' +
-      '<span class="rt-chg ' + cls(m.chg24hPct) + '" data-inst="' + esc(m.symbol) + '">24h ' + sgn(m.chg24hPct, 2, "%") + '</span></div>' +
-      '<div class="px rt-px" data-inst="' + esc(m.symbol) + '">' + px(m.price) + '</div>' +
-      '<div class="row"><span>4H 趋势</span><span>' + dirTag(t4.dir) + ' <span class="sub">' + sgn(t4.sepPct, 2, "%") + '</span></span></div>' +
-      '<div class="row"><span>1H 趋势</span><span>' + dirTag(t1.dir) + ' <span class="sub">' + sgn(t1.sepPct, 2, "%") + '</span></span></div>' +
-      '<div class="row"><span>15m RSI</span><span>' + num(f.rsi, 1) + '</span></div>' +
-      '<div class="row"><span>15m ATR</span><span>' + px(f.atr) + ' <span class="sub">' + num(f.atrPct, 2) + '%</span></span></div>' +
-      '<div class="row"><span>15m 区间(16根)</span><span>' + px(f.lo16) + ' – ' + px(f.hi16) + '</span></div>' +
-      '<div class="row"><span>阻力</span><span class="short">' + (lv.resistance || []).slice(0, 3).map(px).join(" / ") + '</span></div>' +
-      '<div class="row"><span>支撑</span><span class="long">' + (lv.support || []).slice(0, 3).map(px).join(" / ") + '</span></div>' +
-      '<div class="row"><span>盘口失衡</span><span class="' + cls(imb) + '">' + sgn(imb, 3) + ' <span class="sub">' + (Number(imb) > 0.1 ? "买盘偏强" : Number(imb) < -0.1 ? "卖盘偏强" : "均衡") + '</span></span></div>' +
-      '<div class="bar"><i style="width:' + pct.toFixed(0) + '%;background:var(--up)"></i></div>' +
-      (m.fundingRate !== null && m.fundingRate !== undefined ? '<div class="row"><span>资金费率</span><span>' + (Number(m.fundingRate) * 100).toFixed(4) + '%</span></div>' : '') +
-      (m.setupDetail ? '<div class="row"><span>形态</span><span>' + esc(m.setupDetail) + '</span></div>' : '') +
-      '</div>';
-  }).join("");
+  renderMarkets();
 
   const pos = d.positions || [];
   $("posN").textContent = pos.length + " 个";
@@ -198,7 +275,7 @@ setInterval(load, 30000);
 const RT = (() => {
   const WS_URL = "wss://ws.okx.com:8443/ws/v5/public";
   // 首选 8443 端口；若该端口被网络屏蔽（连接失败），轮换到同地址的 443 端口
-  const WS_URLS = [WS_URL, "wss://ws.okx.com/ws/v5/public"];
+  const WS_URLS = ["wss://ws.okx.com/ws/v5/public", WS_URL];
   let wsIdx = 0;
   const REST_SWAP = "https://www.okx.com/api/v5/market/tickers?instType=SWAP";
   const REST_ONE = "https://www.okx.com/api/v5/market/ticker?instId=";
@@ -208,10 +285,13 @@ const RT = (() => {
   let ws = null, wsOpen = false, lastWsMsg = 0, backoff = 2000, reconnT = null, pingT = null;
   let wanted = new Set(DEFAULTS), subscribed = new Set(), lastRestOk = 0, polling = false;
 
+  let visibleFn = null;
   function collect(){
+    // WS 只订阅：主流 5 币 + 持仓/待把关 + 当前页面可见卡片（分批订阅），其余标的由 3 秒批量 REST 一次更新
     const s = new Set(DEFAULTS);
     if (SNAP){
-      (SNAP.markets || []).forEach(m => m && m.symbol && s.add(m.symbol));
+      if (visibleFn) visibleFn().forEach(x => x && s.add(x));
+      else (SNAP.markets || []).forEach(m => m && m.symbol && s.add(m.symbol));
       (SNAP.positions || []).forEach(p => p && p.symbol && s.add(p.symbol));
       (((SNAP.pending || {}).signals) || []).forEach(p => p && p.symbol && s.add(p.symbol));
     }
@@ -221,7 +301,9 @@ const RT = (() => {
     wanted = collect();
     if (ws && wsOpen){
       const add = [...wanted].filter(x => !subscribed.has(x));
-      if (add.length){ send({op: "subscribe", args: add.map(instId => ({channel: "tickers", instId}))}); add.forEach(x => subscribed.add(x)); }
+      const drop = [...subscribed].filter(x => !wanted.has(x));
+      for (let i = 0; i < drop.length; i += 40){ const part = drop.slice(i, i + 40); send({op: "unsubscribe", args: part.map(instId => ({channel: "tickers", instId}))}); part.forEach(x => subscribed.delete(x)); }
+      for (let i = 0; i < add.length; i += 40){ const part = add.slice(i, i + 40); send({op: "subscribe", args: part.map(instId => ({channel: "tickers", instId}))}); part.forEach(x => subscribed.add(x)); }
     }
   }
   function send(o){ try { ws.send(JSON.stringify(o)); } catch(e){} }
@@ -274,20 +356,19 @@ const RT = (() => {
 
   async function poll(){
     if (polling) return;
-    if (wsFresh()) return;
     polling = true;
     try{
       const r = await fetch(REST_SWAP, {cache: "no-store"});
       if (!r.ok) throw new Error("HTTP " + r.status);
       const j = await r.json();
       const got = new Set();
-      (j.data || []).forEach(t => { if (wanted.has(t.instId)) { put(t); got.add(t.instId); } });
+      (j.data || []).forEach(t => { if (t && /-USDT-SWAP$/.test(t.instId || "")) { put(t); got.add(t.instId); } });
       const miss = [...wanted].filter(x => !got.has(x) && !/-SWAP$/.test(x));
       await Promise.all(miss.map(async id => {
         try { const rr = await fetch(REST_ONE + encodeURIComponent(id), {cache: "no-store"}); const jj = await rr.json(); (jj.data || []).forEach(put); } catch(e){}
       }));
       lastRestOk = Date.now();
-      if (!wsFresh()) apply();
+      apply();
     }catch(e){}
     polling = false;
     updateBadge();
@@ -363,7 +444,9 @@ const RT = (() => {
     else if (Date.now() - lastRestOk <= 8000) { txt = "● OKX 实时轮询 (3s)"; c = "poll"; }
     else { txt = "快照模式"; c = "snap"; }
     b.textContent = txt; b.className = "rtb " + c;
-    const n = Object.keys(live).length;
+    let n = 0;
+    if (SNAP && (SNAP.markets || []).length) (SNAP.markets || []).forEach(m => { if (m && live[m.symbol]) n++; });
+    else n = Object.keys(live).length;
     $("rtInfo").textContent = n ? "实时标的 " + n + " 个" : "";
   }
 
@@ -381,9 +464,15 @@ const RT = (() => {
     setInterval(updateBadge, 1000);
     document.addEventListener("visibilitychange", () => { if (!document.hidden) { if (!wsOpen && !reconnT) connect(); poll(); } });
   }
-  return {start, apply, syncSymbols};
+  function setVisibleFn(fn){ visibleFn = fn; }
+  return {start, apply, syncSymbols, setVisibleFn, liveCount: () => Object.keys(live).length, live: id => live[id]};
 })();
+document.querySelectorAll("#mTabs .tab").forEach(b => b.addEventListener("click", () => { MF = b.dataset.f; MSHOW = 24; renderMarkets(); }));
+RT.setVisibleFn(() => visibleMarkets()[0].map(m => m.symbol));
+$("mSearch").addEventListener("input", e => { MQ = e.target.value || ""; renderMarkets(); });
+RT_READY = true;
 RT.start();
+if (SNAP) renderMarkets();
 
 </script>
 </body>
