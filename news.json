@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 01:36",
- "generatedAtMs": 1797529013883,
- "lastAttempt": "2026-12-18 01:36",
- "lastAttemptMs": 1797529013883,
+ "generatedAt": "2026-12-18 01:46",
+ "generatedAtMs": 1797529619505,
+ "lastAttempt": "2026-12-18 01:46",
+ "lastAttemptMs": 1797529619505,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 7,
-  "bear": 3,
+  "bull": 6,
+  "bear": 4,
   "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "Glassnode 数据：约 30% 的比特币供应量位于“量子风险”地址中",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SUVc3LS1tRHJrXzVFQTFfOTFXR1VCS0pyT1pacHU3TDFwaXBOQ0VVS3RuR1BseEF4LS1BZVQ4enRDUDFEWV9tVnRn?oc=5",
+   "time": "2026-12-18 01:37",
+   "ts": 1797529036000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币抛售暂停，Strategy领涨加密货币概念股",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MbzB4R1VPbllrbm1Zc0xxZmQ3Z2hlX2NsV3V4c3lCZGh1S0tfaEJzZEVlZ0JWeFYxY2JKb2psbDlWdFpFdVNUcWtFVGl1LThoV1c2NmpIVVQ0UjlH?oc=5",
+   "time": "2026-12-18 01:37",
+   "ts": 1797529035000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-18 01:35",
+   "ts": 1797528938000,
+   "source": "Cointelegraph",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
    "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-18 01:12",
@@ -213,11 +240,11 @@
    "kind": "news"
   },
   {
-   "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-   "time": "2026-12-18 00:28",
-   "ts": 1797524897000,
-   "source": "The Block",
+   "title": "CMC数据显示BTC单日+6.88%、单周-4.15%，走势方向不一| 头条资讯",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jdHNucWxHY3BSRTFaRTh4WUs1MnRoM2dRZVM4a0M2aloxV0Y4ZkhXVHhLSDN1THh2WHBmSkRVUlRlaTNyaTV3aTg1d0xDbW5JTXdTU0Y3ZGlrWXVDa2RnS2pIZ1lHVU5UNHhoc3BjYnk5c0ZM?oc=5",
+   "time": "2026-12-18 00:33",
+   "ts": 1797525180000,
+   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
@@ -263,33 +290,6 @@
    "time": "2026-12-17 23:40",
    "ts": 1797522003000,
    "source": "Google News · BlockBeats",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "加密 KOL：ETH 相较 BTC 底部表现更强，后续可关注 ETH 及 ETH/BTC 交易机会",
-   "url": "https://www.chaincatcher.com/article/2313831",
-   "time": "2026-12-17 23:36",
-   "ts": 1797521763000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币突破4.6万美元，山寨币普涨，INIT 24小时涨超41%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqWkoxcm12eE9fM0VSbXRxQkRjUDNCUnc5aXBzRVdIMFBON09oX2VQY1FOSDJFS2tDWDFPTVFqMHpZaDZ4N1NuTnJVNHlzY0VRZ0s0ZWNn?oc=5",
-   "time": "2026-12-17 23:17",
-   "ts": 1797520661000,
-   "source": "Google News · BlockBeats",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Rebounds as Dollar Pressure Relents -- Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNblNFVDVnVnVmWDhhTjQ4dVhONFBaS3hhWld4T3RUUGozZ2NBN01nNnZ3UExLMVNMdTJZT3NDay1CVWRQSWJWeTRHdHlxblh2cVFXSjZIWU1XVTRFR3BfczVidGgxSUU5REIyOXNvb0RERzBScFQ3RURQOFMyakM0OUpZUThWbDRsVEdLR1dqNVVweEVBa2puWF9naw?oc=5",
-   "time": "2026-12-17 23:15",
-   "ts": 1797520554000,
-   "source": "Google News · 富途牛牛",
    "judge": "偏多",
    "kind": "news"
   }
