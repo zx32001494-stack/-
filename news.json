@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 23:06",
- "generatedAtMs": 1797520004922,
- "lastAttempt": "2026-12-17 23:06",
- "lastAttemptMs": 1797520004922,
+ "generatedAt": "2026-12-17 23:16",
+ "generatedAtMs": 1797520611274,
+ "lastAttempt": "2026-12-17 23:16",
+ "lastAttemptMs": 1797520611274,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 885
+   "count": 886
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 4,
-  "neutral": 19,
+  "bear": 5,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "以太坊贾斯汀·德雷克警告“更毁灭性”加密攻击",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQVptYUhsZjF3cy1wUFQ1RHdwSHl3RFZ3ODRvQTM1dzYzX2ljbTRYVHhoaWk2cWwxamMxeDlBY2FzYjJwWXNwUHVUQS1WRjdzZXNrMjhSN3pHWkNVR2I1VG1SR3Z5d1l0ZWFDbG1BdTVjS1RlemJxZFBNQ1pQcHh2MEpJbzF1NVZmNDIzU2RjTjMyWExUMVFwS1QxNnJPTk1ZZmxGQ1BrVEZVUzJNM1JJM1Zn?oc=5",
+   "time": "2026-12-17 23:10",
+   "ts": 1797520252000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币升破46000美元，日内涨4.66%_股市直击",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SeVRuZFhiV3EzZEN3NlRhSEI4d3VpVUVLSE8yY2otWFlPbDhFc3E1LThZRXBlWUlHOFlBVXZTRjlSMlZlU2xrWkt0R1dmelNxWnhWZndlRFRZNHdfbDNPb193?oc=5",
+   "time": "2026-12-17 23:06",
+   "ts": 1797519985000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "标普全球风险测试放榜：以太坊满分12分，力压 Solana 与 Base",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9SOUE4ajdJbTFjeEN1VTRqelBzRHpMZU9pTEJQY3U5WXFoUXVIWDRaZnYwZU82dG55YW41UzBJQVFDaGpYTnhidl93?oc=5",
+   "time": "2026-12-17 23:02",
+   "ts": 1797519772000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "以太坊研究员称Tornado Cash用户应迅速退出",
@@ -231,38 +258,11 @@
    "kind": "news"
   },
   {
-   "title": "比特币短期持有者投降程度达到2022年年中水平",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcnRTTGZJM2I3dE83a0N4TmxWR0xXc05tR2t4cnZnNll2US1UMDVsZ3lzZW5OQnN6Uk9pT1lrWk1JMzlZVmg4bG5Ra1dQYXFoQ1V0LVhUeTdOY0N3N0RnU0lCcW5wSlpaX2pJYkNhbXdHdE5oMXY1QTYxUlpoQVA5eHNtVnJVRUpxVlN6alJrb0N3SUxmWWpn?oc=5",
-   "time": "2026-12-17 22:00",
-   "ts": 1797516000000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
    "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-17 22:00",
    "ts": 1797516000000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Santiment：比特币可能在美联储降息前见底",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTjh0QWdNMVpzU3MtZUZwdFNKR0JHelg5NWFaUHpyclluV25vRFdsUUY5RGFlNWxNMlJ6anlTaEl3NUNrRy14b2RDMjQycTZkbzcwdzEtYU5ZbVRfdFc2OWVrdWhiZV9obGluOGpRZVhyRG05ZnFlVXVnMDZTUm14QjVja0FqT0M2X21PX3RCVGdTMy13VUdidl9oUQ?oc=5",
-   "time": "2026-12-17 21:56",
-   "ts": 1797515798000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "彭博社：特朗普家族关联稳定币 USD1 市值较峰值缩水逾 60%，近一个月赎回超 10 亿美元",
-   "url": "https://www.chaincatcher.com/article/2313801",
-   "time": "2026-12-17 21:56",
-   "ts": 1797515794000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
