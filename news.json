@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 09:00",
- "generatedAtMs": 1797469253698,
- "lastAttempt": "2026-12-17 09:00",
- "lastAttemptMs": 1797469253698,
+ "generatedAt": "2026-12-17 09:17",
+ "generatedAtMs": 1797470272325,
+ "lastAttempt": "2026-12-17 09:17",
+ "lastAttemptMs": 1797470272325,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 874
+   "count": 875
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 4,
-  "neutral": 13,
+  "bull": 3,
+  "bear": 5,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "数据：大户在 12.06 暴跌时建仓 7827.79 枚 ETH，持仓 11 天后向 FalconX 充值 4038 枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2313604",
+   "time": "2026-12-17 09:12",
+   "ts": 1797469967000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "观点：矿工将在28年减半后面临危机，获取同等收益需要BTC涨至18.6万美元",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jV210SUwwVHZ4WjVhYXdROThCYXN1cFhiOGNXRWd3NEZJZHZIZDRVNXFRSURZaDYwU2M0cFBOX3FLN0hBZzdyZDNBQWF0YWNMNUxXbWlR?oc=5",
    "time": "2026-12-17 08:54",
@@ -156,6 +165,15 @@
    "ts": 1797467782000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "CMC数据显示VVV日变动为+9.50%，与比特币当日走势相反| 头条资讯",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94blZrTkFGaHNkMC11OFYxOUhreExmdHlZT0xmMUJ6VWFPb2lEUi14QmtJaHlNc2c1NktjanV1VWFyQjZTb1lkQXYxUUM3WkxVYlJGSzBOWEVQNWFGWFZGbkFYRFhrWXMtNy1CT285bWhaYU9E?oc=5",
+   "time": "2026-12-17 08:33",
+   "ts": 1797467580000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -222,6 +240,15 @@
    "kind": "news"
   },
   {
+   "title": "Strive CEO：比特币完成抗量子升级后，机构资金有望大举流入",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWU9BX2xoVW1PQXZKRTY0RUhyeFBqSTlpZ0FYejhFa0daQTFvS0tmOWRZaVBCa25HVjZkY3lRb2taSDFJbVo3MVByVEdOdGxNa29xQk1ZUjh1bHQwLWE5VnZ5ZV9rMGRHZ28zZEQ1eG1zNkpHWkFkOVJZek9KOHAtRmRIVVZySDlQMXExOUN4aTJhR3R2d3RNcnl4TDd5M0JTaW5hM0dfa0R4VFJvN1RlSVY0X1RmenlnQnBB?oc=5",
+   "time": "2026-12-17 07:41",
+   "ts": 1797464466000,
+   "source": "Google News · 디지털투데이",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "比特币价格被操纵了吗？ 这有点不对劲 当场抓获：",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWk9yWV9wTk1FR0M5cFhRX1hTVHNJZ2tHVl9ubHI5UnFFVkpCSlpDQmU2OXpZZG54d2ZpTC15cjB6aHRxSm11RkdwbUdXMmt0c2xhQW9Ib2tETzFBYkk2YnlMMllhMDJJUnBWc2ZhLWE3ZFRncS1qRE13TkNEUVRqclJsYVpvZ0F3c1NTREJuVXJsOUtWd2hsT2I2YmtYWGxxZExPbHlWVXBKWDhqMVdIYVB0N3ZzUmdNQ3c?oc=5",
    "time": "2026-12-17 06:58",
@@ -240,38 +267,11 @@
    "kind": "news"
   },
   {
-   "title": "SEC 公司融资部：无许可加密借贷池回报由智能合约预设时无需证券注册",
-   "url": "https://www.chaincatcher.com/article/2313573",
-   "time": "2026-12-17 06:19",
-   "ts": 1797459588000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-17 06:18",
    "ts": 1797459517000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析师 Willem Middelkoop 预计比特币将下探 3.5 万美元后上行",
-   "url": "https://www.chaincatcher.com/article/2313572",
-   "time": "2026-12-17 06:15",
-   "ts": 1797459337000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Kairos称Metaplanet已将其52%的比特币转入Coinbase Prime",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0RYTU5zOEdRUGJoTl9oZWhlYTkyS3lWVWd4eXgxTVVCSXlSdnBJbkRibDhMd1h0OHJQOXRDdmhZazZObzdTdTdGNXE5MVFMYk5lNzdGV01JVU5UWFpfTzRyTHFqXzNnVHFPV1RicVRQQy10RWs3aDQ5UXBSOE9hSTJIUk9CSEpwS0F3WXZLZ3V3R3RTc0lvNkFXY0c?oc=5",
-   "time": "2026-12-17 06:15",
-   "ts": 1797459300000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
