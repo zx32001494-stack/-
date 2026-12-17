@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 16:32",
- "generatedAtMs": 1797496332170,
- "lastAttempt": "2026-12-17 16:32",
- "lastAttemptMs": 1797496332170,
+ "generatedAt": "2026-12-17 17:06",
+ "generatedAtMs": 1797498381422,
+ "lastAttempt": "2026-12-17 17:06",
+ "lastAttemptMs": 1797498381422,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 883
+   "count": 881
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 5,
-  "bear": 6,
-  "neutral": 15,
+  "bull": 4,
+  "bear": 5,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,60 @@
    "kind": "okx"
   },
   {
+   "title": "数据：约 635 万枚 BTC 的公钥已暴露",
+   "url": "https://www.chaincatcher.com/article/2313726",
+   "time": "2026-12-17 17:03",
+   "ts": 1797498198000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "CZ 重提 2018 年比特币跌至 3700 美元，称保留推文供参考",
+   "url": "https://www.chaincatcher.com/article/2313724",
+   "time": "2026-12-17 16:59",
+   "ts": 1797497946000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase 现货 BTC 在 45,174 美元挂出约 500.25 万美元卖单，距现价约 0.04%",
+   "url": "https://www.chaincatcher.com/article/2313723",
+   "time": "2026-12-17 16:47",
+   "ts": 1797497271000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Ethereum Institutional与Ethereum Korea签署备忘录，支持韩国金融机构采用以太坊",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CXzl4TDZlT3NWazNHSFhiSWxzQ0QzeFQtRTRSa1NMc3BpUFcyTmZSWk9WTjBZRlV6VTU2UUJYUEV6LUxYWEhSN0ZXc3BGMVItdHRCTE93?oc=5",
+   "time": "2026-12-17 16:44",
+   "ts": 1797497060000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase 比特币溢价指数连续 85 日录得负值",
+   "url": "https://www.chaincatcher.com/article/2313721",
+   "time": "2026-12-17 16:34",
+   "ts": 1797496483000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币安全吗？Jim Cramer担忧其安全性不足",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcHZkNVFjVm80OVowdmgtT2szUERrNFRpVDBUUlloX1NFMlNMckhSZy1fYzJTQlU0VTNUT2t0SzV2RXF1cVpaMmNOYWVrMFZGVjFfSS1FaTFrZEtxRmVFZDdFYklhYm82TzVab040bmcySERrZWM0U0h4cUpJQlJ1MXZWVzRZT1NBVkhjZA?oc=5",
+   "time": "2026-12-17 16:30",
+   "ts": 1797496200000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "最新消息：🇺🇸 比特币现货ETF在12月16日录得2.816亿美元的净流出。 贝莱德的客户出售了价值1.208...",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHpuZEJtY3I1NVo0SjIwT0ZjTmVJYkkxOVh6MVc0eHBYX2t4UnhROTRtUjlzS2JTZE0teTVZanVNbXVBdDFpczVaUWVTMVZFNHI5OVAxS1BqSHE1cjBlamJpeEx5UWVEZ0haaVpGLXpoMEJXQWs3eldmQy1udW9ndEEyNXZ2c1huZ19xa3c3R3haeTR0MXlrdktvMGY5c054d1BadlRxc2lDOGl6MEE?oc=5",
    "time": "2026-12-17 16:21",
@@ -177,15 +231,6 @@
    "kind": "news"
   },
   {
-   "title": "彭博：量子计算担忧加剧以来以太坊表现优于比特币，治理机制或成优势",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91SjhxcFkyeG9SWUw5MTY0T2VLdkFhMnpHTEEyZHlfaHJxaktuc1RLN1A3Vlp0el9tdXk4MnRMTXlha1MydmRYT1ZhMkRaYXVWaHBkRnlteUpzdUVqbjQtUHBxVUZyQQ?oc=5",
-   "time": "2026-12-17 16:04",
-   "ts": 1797494679000,
-   "source": "Google News · TradingView",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "曾扬言拿下全球1%比特币的Metaplanet，做好了卖币的准备",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeElTTVF3blJ1dTdSSEtSaTJYY0tKcldXZUdZVG9RX2RlZHJVdzZPdGw4LTB2STVTcFZuYTJQRHNEd2NuTzdPcXVTcHY1V3JLUHZzSURhSkt5TkJQSGFmYUtQNTJwLV8tcDRHRHpUdzRsRndFQ09VUXdYcWIxY3VrZGV5bVNkZw?oc=5",
    "time": "2026-12-17 15:39",
@@ -222,56 +267,11 @@
    "kind": "news"
   },
   {
-   "title": "Solana 联创称 2027 年一季度实现后量子安全最终性相当容易",
-   "url": "https://www.chaincatcher.com/article/2313708",
-   "time": "2026-12-17 15:29",
-   "ts": 1797492592000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "重磅！Ducat 比特币主网上线：原生 BTC 直接抵押借出美元稳定币UNIT，0 利率但有135% 清算线",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5kbnJlM3VHTHFFUkNEZDJ6WWtsdkFNMXBDTXVoZkN6MlJPUkgzMGc1ZkxRdmxJZVFzV2hIdkt5STJONUlhZUtsaGN3?oc=5",
-   "time": "2026-12-17 15:27",
-   "ts": 1797492427000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "15:20:55【加密货币集体反弹 比特币涨超5%以太坊涨逾7%】",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nUkdhb2h1eU1MNDBjOWtOeFpsamRDdWx0R1NpeV9ldlczSVBiUjd5Q0ZYYll2eW1DYU0tazFGMzBvLUVvMml0MA?oc=5",
-   "time": "2026-12-17 15:20",
-   "ts": 1797492055000,
-   "source": "Google News · 财联社",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Tether 自 2022 年 9 月底以来通过 Bitfinex 累计购入 11.156 万枚 BTC，价值约 56.8 亿美元",
-   "url": "https://www.chaincatcher.com/article/2313705",
-   "time": "2026-12-17 15:18",
-   "ts": 1797491935000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
    "url": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
    "time": "2026-12-17 15:16",
    "ts": 1797491787000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 全网合约持仓量 24h 增长 5.54%",
-   "url": "https://www.chaincatcher.com/article/2313696",
-   "time": "2026-12-17 14:42",
-   "ts": 1797489723000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
