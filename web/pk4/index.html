@@ -44,6 +44,14 @@ tr:last-child td{border-bottom:none}
 .err{background:#3a1d26;border:1px solid #7a2c3b;color:#ffb3c0;padding:8px 12px;border-radius:10px;margin:6px 14px;display:none}
 .bar{height:6px;background:#2a3454;border-radius:4px;overflow:hidden;margin-top:4px}
 .bar i{display:block;height:100%}
+.rtb{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12px;border:1px solid var(--line);color:var(--mut);white-space:nowrap}
+.rtb.ws{color:var(--up);border-color:#1f6b52}
+.rtb.poll{color:var(--warn);border-color:#7a6128}
+#bjClock{font-variant-numeric:tabular-nums;color:var(--tx)}
+.px,.rt-chg,.rt-pospx,.rt-posu{transition:background-color .25s,color .25s;border-radius:4px}
+.fl-up{animation:flup .8s ease-out} .fl-dn{animation:fldn .8s ease-out}
+@keyframes flup{0%{background:rgba(34,197,139,.45)}100%{background:transparent}}
+@keyframes fldn{0%{background:rgba(240,82,107,.45)}100%{background:transparent}}
 footer{color:var(--mut);font-size:12px;text-align:center;padding:20px}
 </style>
 </head>
@@ -51,6 +59,9 @@ footer{color:var(--mut);font-size:12px;text-align:center;padding:20px}
 <header>
   <h1>四号 · AI 把关交易台</h1>
   <span class="sub">BTC · ETH · SOL · BNB · XRP 永续 ｜ 规则盯盘 + AI 看盘把关 ｜ 时间均为北京时间</span>
+  <span id="rtBadge" class="rtb snap">快照模式</span>
+  <span class="sub">北京时间 <span id="bjClock">--:--:--</span></span>
+  <span class="sub" id="rtInfo"></span>
 </header>
 <div id="err" class="err"></div>
 <main>
@@ -62,7 +73,7 @@ footer{color:var(--mut);font-size:12px;text-align:center;padding:20px}
   <section><h2>信号流水 <small>最近 20 条</small></h2><div id="sigs" class="tw"></div></section>
   <section><h2>已平仓历史 <small id="trN"></small></h2><div id="trades" class="tw"></div></section>
   <section><h2>AI 自动复盘教训 <small id="lesN"></small></h2><div id="lesStat" class="grid kpis" style="margin-bottom:10px"></div><div id="lessons" class="tw"></div></section>
-  <footer>页面每 30 秒自动刷新快照 · 快照每 60 秒同步 · 仅展示，不含任何密钥</footer>
+  <footer>价格 / 24h 涨跌幅 / 持仓浮盈 / 总权益由浏览器直连 OKX 实时刷新 · 页面每 30 秒自动刷新快照 · 快照每 60 秒同步 · 仅展示，不含任何密钥</footer>
 </main>
 <script>
 const SRC = "https://raw.githubusercontent.com/zx32001494-stack/-/refs/heads/pk4/data/snapshot.json";
@@ -85,13 +96,15 @@ function table(head, rows, empty){
 }
 const W = h => ({h, w: true});
 
+let SNAP = null;
 function render(d){
+  SNAP = d;
   const st = d.stats || {}, md = d.mode || {}, hb = d.heartbeat || {};
   const age = hb.ageSec;
   $("kpis").innerHTML = [
-    kpi("当前权益", num(st.equity, 4) + " U", "起始 " + num(st.startEquity, 2) + " U · 余额 " + num(st.balance, 4) + " U"),
+    kpi("当前权益", '<span id="rtEq">' + num(st.equity, 4) + '</span> U', "起始 " + num(st.startEquity, 2) + " U · 余额 " + num(st.balance, 4) + " U"),
     kpi("扣费后已实现净利", sgn(st.realizedNet, 4) + " U", "历史最高 " + sgn(st.athNet, 4) + " U · 手续费 " + num(st.feesPaid, 4) + " U", cls(st.realizedNet)),
-    kpi("浮动盈亏", sgn(st.unrealized, 4) + " U", "持仓 " + (st.openPositions ?? 0) + " 个", cls(st.unrealized)),
+    kpi("浮动盈亏", '<span id="rtUnreal" class="' + cls(st.unrealized) + '">' + sgn(st.unrealized, 4) + '</span> U', "持仓 " + (st.openPositions ?? 0) + " 个"),
     kpi("胜率", num(st.winRate, 1) + "%", "已平仓 " + (st.trades ?? 0) + " 笔 · 盈利 " + (st.wins ?? 0) + " 笔"),
     kpi("最大回撤", num(st.maxDrawdown, 4) + " U", num(st.maxDrawdownPct, 2) + "%"),
     kpi("运行模式", esc(MODE[md.tradeMode] || md.tradeMode || "-"), "请求模式 " + esc(MODE[md.requestedMode] || md.requestedMode || "-") + (md.modeNote ? " · " + esc(md.modeNote) : "")),
@@ -106,9 +119,9 @@ function render(d){
     const t4 = m.trend4h || {}, t1 = m.trend1h || {}, f = m.m15 || {}, lv = m.levels || {}, bk = m.book || {};
     const imb = bk.imbalance;
     const pct = imb === null || imb === undefined ? 50 : (Number(imb) + 1) * 50;
-    return '<div class="card m"><div class="top"><span class="sym">' + esc(coin(m.symbol)) + '<span class="sub">/USDT</span></span>' +
-      '<span class="' + cls(m.chg24hPct) + '">24h ' + sgn(m.chg24hPct, 2, "%") + '</span></div>' +
-      '<div class="px">' + px(m.price) + '</div>' +
+    return '<div class="card m" data-inst="' + esc(m.symbol) + '"><div class="top"><span class="sym">' + esc(coin(m.symbol)) + '<span class="sub">/USDT</span></span>' +
+      '<span class="rt-chg ' + cls(m.chg24hPct) + '" data-inst="' + esc(m.symbol) + '">24h ' + sgn(m.chg24hPct, 2, "%") + '</span></div>' +
+      '<div class="px rt-px" data-inst="' + esc(m.symbol) + '">' + px(m.price) + '</div>' +
       '<div class="row"><span>4H 趋势</span><span>' + dirTag(t4.dir) + ' <span class="sub">' + sgn(t4.sepPct, 2, "%") + '</span></span></div>' +
       '<div class="row"><span>1H 趋势</span><span>' + dirTag(t1.dir) + ' <span class="sub">' + sgn(t1.sepPct, 2, "%") + '</span></span></div>' +
       '<div class="row"><span>15m RSI</span><span>' + num(f.rsi, 1) + '</span></div>' +
@@ -126,8 +139,9 @@ function render(d){
   const pos = d.positions || [];
   $("posN").textContent = pos.length + " 个";
   $("pos").innerHTML = table([{t:"标的"},{t:"方向"},{t:"均价"},{t:"现价"},{t:"名义(U)"},{t:"止损"},{t:"止盈"},{t:"滚仓"},{t:"浮盈(U)"},{t:"开仓时间"},{t:"入场理由",w:1}],
-    pos.map(p => [esc(coin(p.symbol)), {h:'<span class="' + (p.side === "long" ? "long" : "short") + '">' + esc(SIDE[p.side] || p.side) + '</span>'}, px(p.avgPrice), px(p.price), num(p.notional, 2),
-      px(p.sl), p.tp ? px(p.tp) : "-", (p.addCount ?? 0) + " 次", {h:'<span class="' + cls(p.unrealized) + '">' + sgn(p.unrealized, 4) + '</span>'}, esc(p.openedAt || "-"), W(esc(p.openReason || "-"))]),
+    pos.map((p, i) => [esc(coin(p.symbol)), {h:'<span class="' + (p.side === "long" ? "long" : "short") + '">' + esc(SIDE[p.side] || p.side) + '</span>'}, px(p.avgPrice),
+      {h:'<span class="rt-pospx" data-i="' + i + '">' + px(p.price) + '</span>'}, {h:'<span class="rt-posn" data-i="' + i + '">' + num(p.notional, 2) + '</span>'},
+      px(p.sl), p.tp ? px(p.tp) : "-", (p.addCount ?? 0) + " 次", {h:'<span class="rt-posu ' + cls(p.unrealized) + '" data-i="' + i + '">' + sgn(p.unrealized, 4) + '</span>'}, esc(p.openedAt || "-"), W(esc(p.openReason || "-"))]),
     "当前空仓");
 
   const pend = (d.pending && d.pending.signals) || [];
@@ -170,6 +184,8 @@ async function load(){
     if (!r.ok) throw new Error("HTTP " + r.status);
     render(await r.json());
     $("err").style.display = "none";
+    RT.syncSymbols();
+    RT.apply();
   }catch(e){
     $("err").textContent = "快照读取失败：" + e.message + "（将在 30 秒后重试）";
     $("err").style.display = "block";
@@ -177,6 +193,198 @@ async function load(){
 }
 load();
 setInterval(load, 30000);
+
+/* ===== OKX 浏览器直连实时行情：WebSocket 优先，REST 3 秒轮询兜底 ===== */
+const RT = (() => {
+  const WS_URL = "wss://ws.okx.com:8443/ws/v5/public";
+  // 首选 8443 端口；若该端口被网络屏蔽（连接失败），轮换到同地址的 443 端口
+  const WS_URLS = [WS_URL, "wss://ws.okx.com/ws/v5/public"];
+  let wsIdx = 0;
+  const REST_SWAP = "https://www.okx.com/api/v5/market/tickers?instType=SWAP";
+  const REST_ONE = "https://www.okx.com/api/v5/market/ticker?instId=";
+  const DEFAULTS = ["BTC-USDT-SWAP", "ETH-USDT-SWAP", "SOL-USDT-SWAP", "BNB-USDT-SWAP", "XRP-USDT-SWAP"];
+  const live = {};            // instId -> {last, chg, ts}
+  const shown = {};           // 上一次显示的价格（用于闪烁方向）
+  let ws = null, wsOpen = false, lastWsMsg = 0, backoff = 2000, reconnT = null, pingT = null;
+  let wanted = new Set(DEFAULTS), subscribed = new Set(), lastRestOk = 0, polling = false;
+
+  function collect(){
+    const s = new Set(DEFAULTS);
+    if (SNAP){
+      (SNAP.markets || []).forEach(m => m && m.symbol && s.add(m.symbol));
+      (SNAP.positions || []).forEach(p => p && p.symbol && s.add(p.symbol));
+      (((SNAP.pending || {}).signals) || []).forEach(p => p && p.symbol && s.add(p.symbol));
+    }
+    return s;
+  }
+  function syncSymbols(){
+    wanted = collect();
+    if (ws && wsOpen){
+      const add = [...wanted].filter(x => !subscribed.has(x));
+      if (add.length){ send({op: "subscribe", args: add.map(instId => ({channel: "tickers", instId}))}); add.forEach(x => subscribed.add(x)); }
+    }
+  }
+  function send(o){ try { ws.send(JSON.stringify(o)); } catch(e){} }
+
+  function put(t){
+    const last = Number(t.last);
+    if (!t.instId || !isFinite(last) || last <= 0) return;
+    const open = Number(t.open24h);
+    const chg = isFinite(open) && open > 0 ? (last - open) / open * 100 : (live[t.instId] ? live[t.instId].chg : null);
+    live[t.instId] = {last, chg, ts: Number(t.ts) || Date.now()};
+  }
+
+  function connect(){
+    reconnT = null;
+    const url = WS_URLS[wsIdx % WS_URLS.length];
+    let opened = false;
+    try { ws = new WebSocket(url); } catch(e){ wsIdx++; scheduleReconnect(); return; }
+    const myWs = ws;
+    const openTimer = setTimeout(() => { if (!opened && myWs.readyState !== 1) { try { myWs.close(); } catch(e){} } }, 6000);
+    ws.onopen = () => {
+      opened = true; clearTimeout(openTimer);
+      wsOpen = true; backoff = 2000; subscribed = new Set();
+      syncSymbols();
+      clearInterval(pingT);
+      pingT = setInterval(() => {
+        if (!ws || ws.readyState !== 1) return;
+        if (Date.now() - lastWsMsg > 60000) { try { ws.close(); } catch(e){} return; }
+        try { ws.send("ping"); } catch(e){}
+      }, 25000);
+    };
+    ws.onmessage = ev => {
+      lastWsMsg = Date.now();
+      if (ev.data === "pong") return;
+      let m; try { m = JSON.parse(ev.data); } catch(e){ return; }
+      if (m && m.arg && m.arg.channel === "tickers" && Array.isArray(m.data)){
+        m.data.forEach(put);
+        apply();
+      }
+    };
+    ws.onerror = () => { try { ws.close(); } catch(e){} };
+    ws.onclose = () => { clearTimeout(openTimer); if (!opened) wsIdx++; wsOpen = false; clearInterval(pingT); updateBadge(); scheduleReconnect(); };
+  }
+  function scheduleReconnect(){
+    if (reconnT) return;
+    reconnT = setTimeout(connect, backoff);
+    backoff = Math.min(15000, Math.round(backoff * 1.5));
+  }
+
+  const wsFresh = () => wsOpen && Date.now() - lastWsMsg <= 5000;
+
+  async function poll(){
+    if (polling) return;
+    if (wsFresh()) return;
+    polling = true;
+    try{
+      const r = await fetch(REST_SWAP, {cache: "no-store"});
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      const j = await r.json();
+      const got = new Set();
+      (j.data || []).forEach(t => { if (wanted.has(t.instId)) { put(t); got.add(t.instId); } });
+      const miss = [...wanted].filter(x => !got.has(x) && !/-SWAP$/.test(x));
+      await Promise.all(miss.map(async id => {
+        try { const rr = await fetch(REST_ONE + encodeURIComponent(id), {cache: "no-store"}); const jj = await rr.json(); (jj.data || []).forEach(put); } catch(e){}
+      }));
+      lastRestOk = Date.now();
+      if (!wsFresh()) apply();
+    }catch(e){}
+    polling = false;
+    updateBadge();
+  }
+
+  function flash(el, dir){
+    if (!el || !dir) return;
+    el.classList.remove("fl-up", "fl-dn"); void el.offsetWidth;
+    el.classList.add(dir > 0 ? "fl-up" : "fl-dn");
+  }
+  function setText(el, txt, key, val){
+    if (!el) return;
+    if (el.textContent !== txt) el.textContent = txt;
+    const prev = shown[key];
+    if (prev !== undefined && val !== prev) flash(el, val > prev ? 1 : -1);
+    shown[key] = val;
+  }
+
+  function qtyOf(p){
+    if (p.qty !== null && p.qty !== undefined && isFinite(p.qty)) return Number(p.qty);
+    if (p.notional && p.price) return Number(p.notional) / Number(p.price);
+    return null;
+  }
+
+  function apply(){
+    document.querySelectorAll(".rt-px").forEach(el => {
+      const q = live[el.dataset.inst]; if (!q) return;
+      setText(el, px(q.last), "px:" + el.dataset.inst, q.last);
+    });
+    document.querySelectorAll(".rt-chg").forEach(el => {
+      const q = live[el.dataset.inst]; if (!q || q.chg === null || q.chg === undefined) return;
+      el.textContent = "24h " + sgn(q.chg, 2, "%");
+      el.classList.remove("up", "dn"); const c = cls(q.chg); if (c) el.classList.add(c);
+    });
+    if (!SNAP) { updateBadge(); return; }
+    const pos = SNAP.positions || [];
+    let total = 0;
+    pos.forEach((p, i) => {
+      const q = live[p.symbol];
+      const last = q ? q.last : Number(p.price);
+      const qty = qtyOf(p);
+      let u;
+      if (q && qty !== null && isFinite(Number(p.avgPrice))){
+        const avg = Number(p.avgPrice);
+        u = p.side === "short" ? (avg - last) * qty : (last - avg) * qty;
+      } else { u = Number(p.unrealized) || 0; }
+      total += u;
+      document.querySelectorAll('.rt-pospx[data-i="' + i + '"]').forEach(el => setText(el, px(last), "ppx:" + i + ":" + p.symbol, last));
+      document.querySelectorAll('.rt-posn[data-i="' + i + '"]').forEach(el => { if (q && qty !== null) el.textContent = num(qty * last, 2); });
+      document.querySelectorAll('.rt-posu[data-i="' + i + '"]').forEach(el => {
+        setText(el, sgn(u, 4), "pu:" + i + ":" + p.symbol, u);
+        el.classList.remove("up", "dn"); const c = cls(u); if (c) el.classList.add(c);
+      });
+    });
+    const st = SNAP.stats || {};
+    const haveAny = pos.length === 0 || pos.some(p => live[p.symbol]);
+    if (haveAny){
+      const ur = $("rtUnreal");
+      if (ur){ setText(ur, sgn(total, 4), "unreal", total); ur.classList.remove("up", "dn"); const c = cls(total); if (c) ur.classList.add(c); }
+      const bal = Number(st.balance);
+      if (isFinite(bal)){
+        const eq = bal + total;
+        const e = $("rtEq"); if (e) setText(e, num(eq, 4), "eq", eq);
+      }
+    }
+    updateBadge();
+  }
+
+  function updateBadge(){
+    const b = $("rtBadge"); if (!b) return;
+    let txt, c;
+    if (wsFresh()) { txt = "● OKX 实时直连 (WS)"; c = "ws"; }
+    else if (Date.now() - lastRestOk <= 8000) { txt = "● OKX 实时轮询 (3s)"; c = "poll"; }
+    else { txt = "快照模式"; c = "snap"; }
+    b.textContent = txt; b.className = "rtb " + c;
+    const n = Object.keys(live).length;
+    $("rtInfo").textContent = n ? "实时标的 " + n + " 个" : "";
+  }
+
+  function clock(){
+    const t = new Date(Date.now() + 8 * 3600 * 1000);
+    const p = x => String(x).padStart(2, "0");
+    $("bjClock").textContent = t.getUTCFullYear() + "-" + p(t.getUTCMonth() + 1) + "-" + p(t.getUTCDate()) + " " + p(t.getUTCHours()) + ":" + p(t.getUTCMinutes()) + ":" + p(t.getUTCSeconds());
+  }
+
+  function start(){
+    clock(); setInterval(clock, 1000);
+    connect();
+    setInterval(poll, 3000);
+    setTimeout(poll, 1500);
+    setInterval(updateBadge, 1000);
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) { if (!wsOpen && !reconnT) connect(); poll(); } });
+  }
+  return {start, apply, syncSymbols};
+})();
+RT.start();
+
 </script>
 </body>
 </html>
