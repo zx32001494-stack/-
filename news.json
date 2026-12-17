@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 03:07",
- "generatedAtMs": 1797534420472,
- "lastAttempt": "2026-12-18 03:07",
- "lastAttemptMs": 1797534420472,
+ "generatedAt": "2026-12-18 03:17",
+ "generatedAtMs": 1797535025126,
+ "lastAttempt": "2026-12-18 03:17",
+ "lastAttemptMs": 1797535025126,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 887
+   "count": 886
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 4,
+  "bull": 3,
   "bear": 3,
-  "neutral": 18,
+  "neutral": 19,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+   "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+   "time": "2026-12-18 03:08",
+   "ts": 1797534528000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "科罗拉多法官撤销对 Tether 的 USDT 冻结要求",
    "url": "https://www.chaincatcher.com/article/2313853",
    "time": "2026-12-18 02:51",
@@ -204,6 +213,15 @@
    "kind": "news"
   },
   {
+   "title": "Coinbase旗下Base组建33人工作组，助力钱包应对量子计算威胁",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHQxVG5ublpxLUxjVDJ5azFIV2VPRF9wZFJnWkFnWThZb3k5cHBFWlFOQW9iam9wTWtpZ2FEbEt6UHhZckJ0dmpBeHQ1WWJ4bmpBa3I3c0RyeXRwN3plenFSWWZNRzh0MlkyMXNRYmliU3R5YnQybV9zSm5SRFNvMEVZcUpwR2tkT0NDSUl2RlRFM2RmUkthTVBjTmFlc0VXZFNYTXpoRzZfWjVBcUlvQ1A0YTBPaFdxX0xlVUk3RW5DQm8?oc=5",
+   "time": "2026-12-18 02:00",
+   "ts": 1797530400000,
+   "source": "Google News · CoinDesk",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "今日加密货币新闻：比特币上涨7%，以太坊重夺第二",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBycDRKUWVvZF9LQnNpZklCaWhwc0xDbHFqZlFPWm9YdEFmUElLUC1PWFJtUC1CRkxNYlRRbzVwXzRtdzRPeGQ5YkhlR1c2ZEtrMWhTd1BsenVZQVFNNm5zNjJUNzJSb21mOXFILWJVZzFXbkxrLWdfT0I5UF9VZlU?oc=5",
    "time": "2026-12-18 01:52",
@@ -240,15 +258,6 @@
    "kind": "news"
   },
   {
-   "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-   "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-18 01:12",
-   "ts": 1797527526000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "数据：监测到 8,000 万 USDT 转出 Binance",
    "url": "https://www.chaincatcher.com/article/2313844",
    "time": "2026-12-18 01:06",
@@ -282,15 +291,6 @@
    "ts": 1797526845000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊价格上涨11%，从USDT手中夺回第二大加密货币位置",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2luM3ZPSXNwSUd3RHN2alc2bVE0MHpubmN0QUhtNVpxOXQ4YUduY0FaRG5HNGZxbXJBTEE2X3VTVlM3T1hIYUk2RDJvczBLVHpPcktmcjdCZzROOXBDRy0yZXo3b1BhR2U1YUdPeFhqSXZyekZrNlZncmoxcnlLXzNySG03WWtVZXJwN2RWbTFuZw?oc=5",
-   "time": "2026-12-18 00:34",
-   "ts": 1797525279000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
