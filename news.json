@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 01:57",
- "generatedAtMs": 1797530226028,
- "lastAttempt": "2026-12-18 01:57",
- "lastAttemptMs": 1797530226028,
+ "generatedAt": "2026-12-18 02:07",
+ "generatedAtMs": 1797530832098,
+ "lastAttempt": "2026-12-18 02:07",
+ "lastAttemptMs": 1797530832098,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+   "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+   "time": "2026-12-18 02:05",
+   "ts": 1797530702000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "今日加密货币新闻：比特币上涨7%，以太坊重夺第二",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBycDRKUWVvZF9LQnNpZklCaWhwc0xDbHFqZlFPWm9YdEFmUElLUC1PWFJtUC1CRkxNYlRRbzVwXzRtdzRPeGQ5YkhlR1c2ZEtrMWhTd1BsenVZQVFNNm5zNjJUNzJSb21mOXFILWJVZzFXbkxrLWdfT0I5UF9VZlU?oc=5",
+   "time": "2026-12-18 01:52",
+   "ts": 1797529977000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Glassnode 数据：约 30% 的比特币供应量位于“量子风险”地址中",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SUVc3LS1tRHJrXzVFQTFfOTFXR1VCS0pyT1pacHU3TDFwaXBOQ0VVS3RuR1BseEF4LS1BZVQ4enRDUDFEWV9tVnRn?oc=5",
    "time": "2026-12-18 01:37",
@@ -222,15 +240,6 @@
    "kind": "news"
   },
   {
-   "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
-   "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
-   "time": "2026-12-18 00:55",
-   "ts": 1797526502000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "以太坊价格上涨11%，从USDT手中夺回第二大加密货币位置",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2luM3ZPSXNwSUd3RHN2alc2bVE0MHpubmN0QUhtNVpxOXQ4YUduY0FaRG5HNGZxbXJBTEE2X3VTVlM3T1hIYUk2RDJvczBLVHpPcktmcjdCZzROOXBDRy0yZXo3b1BhR2U1YUdPeFhqSXZyekZrNlZncmoxcnlLXzNySG03WWtVZXJwN2RWbTFuZw?oc=5",
    "time": "2026-12-18 00:34",
@@ -282,15 +291,6 @@
    "ts": 1797522774000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密市场强势反弹，资金费率显示BTC处于中性区间，ETH多头情绪相对更强",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMdEVZYVNGdlpBMXlxVmxIMlpHQmFPUzljZ2dYSjJTdmdYMjNkeVBPV1hzSkpna2VtTUh5ZWdfdXBnQjFvaENGNGF5TndEeGN6TDdiM29R?oc=5",
-   "time": "2026-12-17 23:40",
-   "ts": 1797522003000,
-   "source": "Google News · BlockBeats",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
