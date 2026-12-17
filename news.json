@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17 17:06",
- "generatedAtMs": 1797498381422,
- "lastAttempt": "2026-12-17 17:06",
- "lastAttemptMs": 1797498381422,
+ "generatedAt": "2026-12-17 18:58",
+ "generatedAtMs": 1797505099091,
+ "lastAttempt": "2026-12-17 18:58",
+ "lastAttemptMs": 1797505099091,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 881
+   "count": 886
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 4,
-  "bear": 5,
+  "overall": "偏空",
+  "bull": 2,
+  "bear": 6,
   "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,84 +132,129 @@
    "kind": "okx"
   },
   {
-   "title": "数据：约 635 万枚 BTC 的公钥已暴露",
-   "url": "https://www.chaincatcher.com/article/2313726",
-   "time": "2026-12-17 17:03",
-   "ts": 1797498198000,
+   "title": "Glassnode 联合创始人：过去一个月超 100 万枚比特币从存在量子风险的地址转出",
+   "url": "https://www.chaincatcher.com/article/2313751",
+   "time": "2026-12-17 18:53",
+   "ts": 1797504834000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "CZ 重提 2018 年比特币跌至 3700 美元，称保留推文供参考",
-   "url": "https://www.chaincatcher.com/article/2313724",
-   "time": "2026-12-17 16:59",
-   "ts": 1797497946000,
+   "title": "BTC 近端卖盘更厚，Binance 现货卖盘 1,341.12 万美元，比买盘多 623.43 万美元",
+   "url": "https://www.chaincatcher.com/article/2313750",
+   "time": "2026-12-17 18:53",
+   "ts": 1797504828000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "Coinbase 现货 BTC 在 45,174 美元挂出约 500.25 万美元卖单，距现价约 0.04%",
-   "url": "https://www.chaincatcher.com/article/2313723",
-   "time": "2026-12-17 16:47",
-   "ts": 1797497271000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Ethereum Institutional与Ethereum Korea签署备忘录，支持韩国金融机构采用以太坊",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CXzl4TDZlT3NWazNHSFhiSWxzQ0QzeFQtRTRSa1NMc3BpUFcyTmZSWk9WTjBZRlV6VTU2UUJYUEV6LUxYWEhSN0ZXc3BGMVItdHRCTE93?oc=5",
-   "time": "2026-12-17 16:44",
-   "ts": 1797497060000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 比特币溢价指数连续 85 日录得负值",
-   "url": "https://www.chaincatcher.com/article/2313721",
-   "time": "2026-12-17 16:34",
-   "ts": 1797496483000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币安全吗？Jim Cramer担忧其安全性不足",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcHZkNVFjVm80OVowdmgtT2szUERrNFRpVDBUUlloX1NFMlNMckhSZy1fYzJTQlU0VTNUT2t0SzV2RXF1cVpaMmNOYWVrMFZGVjFfSS1FaTFrZEtxRmVFZDdFYklhYm82TzVab040bmcySERrZWM0U0h4cUpJQlJ1MXZWVzRZT1NBVkhjZA?oc=5",
-   "time": "2026-12-17 16:30",
-   "ts": 1797496200000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "最新消息：🇺🇸 比特币现货ETF在12月16日录得2.816亿美元的净流出。 贝莱德的客户出售了价值1.208...",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHpuZEJtY3I1NVo0SjIwT0ZjTmVJYkkxOVh6MVc0eHBYX2t4UnhROTRtUjlzS2JTZE0teTVZanVNbXVBdDFpczVaUWVTMVZFNHI5OVAxS1BqSHE1cjBlamJpeEx5UWVEZ0haaVpGLXpoMEJXQWs3eldmQy1udW9ndEEyNXZ2c1huZ19xa3c3R3haeTR0MXlrdktvMGY5c054d1BadlRxc2lDOGl6MEE?oc=5",
-   "time": "2026-12-17 16:21",
-   "ts": 1797495714000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "日本上市公司 Remixpoint 增持 8.56 枚 BTC，耗资 6000 万日元",
-   "url": "https://www.chaincatcher.com/article/2313716",
-   "time": "2026-12-17 16:21",
-   "ts": 1797495705000,
+   "title": "HYPE/SOL 走强创历史新高，近 30 日涨幅达 22%",
+   "url": "https://www.chaincatcher.com/article/2313748",
+   "time": "2026-12-17 18:47",
+   "ts": 1797504462000,
    "source": "链捕手",
    "judge": "偏多",
    "kind": "news"
   },
   {
-   "title": "分析师：比特币空头清算量创近7日新高，后续走势仍依赖现货需求",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNEVtcnhVWHF5UUVjLXBPSm5aREpLRmpMbkFpVFRUeU1hWVZSdGhMcjNvRm1JSUxnRzhINkJLUVhuc0twZEl0RWJkbnlJUUUzcVh6Mk03WV9zRTdfRnZsNDJXX0otXzJqaGRubkVqdXF3UmNBbDdsX2dBZHRub2hnYVdNTzliQ2JMQW16OQ?oc=5",
-   "time": "2026-12-17 16:18",
-   "ts": 1797495480000,
-   "source": "Google News · Sohu",
+   "title": "数据：比特币短期持有者 30 日累计亏损转入交易平台 140 万枚 BTC，涉及价值 743 亿美元",
+   "url": "https://www.chaincatcher.com/article/2313745",
+   "time": "2026-12-17 18:38",
+   "ts": 1797503881000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Gate 与 Elliptic 合作强化链上风控体系",
+   "url": "https://www.chaincatcher.com/article/2313744",
+   "time": "2026-12-17 18:35",
+   "ts": 1797503755000,
+   "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊基金会研究员：发现尚未公开的椭圆曲线密码学攻击",
+   "url": "https://www.chaincatcher.com/article/2313743",
+   "time": "2026-12-17 18:33",
+   "ts": 1797503588000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "受贿比特币套现700余万元购房，北京一原副局长获刑11年",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uUjR5dEZrSXJRem50VnJBMHlPMTAtUHRUMUdwWk9VMDFlaGNhbTRfY3A2NW1fY0NTNWJqTWpJTWpuZ1VwSzZ3NTlteVBLclhGRDhMQksyRi1RNlB3VTR2Qnlkck5fU1drOERaRVk4SG0?oc=5",
+   "time": "2026-12-17 18:24",
+   "ts": 1797503040000,
+   "source": "Google News · 新浪新闻_手机新浪网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Kraken 旗下 xStocks 将 88 只港股代币化，含腾讯、小米",
+   "url": "https://www.chaincatcher.com/article/2313740",
+   "time": "2026-12-17 18:00",
+   "ts": 1797501637000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "财库折价、旗手离场，SOL 多头该何去何从？",
+   "url": "https://www.chaincatcher.com/article/2313707",
+   "time": "2026-12-17 18:00",
+   "ts": 1797501600000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Vitalik：以太坊正加速迈向抗量子与 AI 安全，或可视为“以太坊 3”",
+   "url": "https://www.chaincatcher.com/article/2313736",
+   "time": "2026-12-17 17:55",
+   "ts": 1797501357000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Vitalik：以太坊正加速推进后量子安全升级，未来6个月隐私功能有望取得显著进展",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRGlKNlBhY1VyUE9yT0dubndhcUFWSVV5UU9pYU1PYS1pQlliUzY2bFdlT3hRU3VvQ2d5bEY4U1V1ejRQLVQ2OGdPSkw2WURPaUctaGJ1THJaTmRiREpwYmZrTjE5MGFIRVhNUlpEeC1vTkpnalVMNUUzcDV1N2tEaUI3c2VRbnJlMVFIVElrUDZGYndROVRRRjRtdUY2TVdxM3ZHWVJqN3FVS08xNGEyT1F3SQ?oc=5",
+   "time": "2026-12-17 17:54",
+   "ts": 1797501279000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "虚拟货币洗钱更隐蔽？北京一副局长受贿比特币变现700万元",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNalkzc1l6TXFvdXd3a0NZRlJITTNNb0VnbFNJNjA5ZHJ6QXdfckw0M2tOLVdsbzV6Z0c1WlYxdExwSG5qOGlKTzdNeUhnRzF0ZFRuQXpIOEkzV3diTzdoX00zcURRdDVwOGtoQlowbFJsU3JWZGxrMWhLczhEclNEUFRGNktDMDR5VUJkYw?oc=5",
+   "time": "2026-12-17 17:44",
+   "ts": 1797500640000,
+   "source": "Google News · 21财经",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：ETH 全网合约持仓量 24h 增长 5.68%",
+   "url": "https://www.chaincatcher.com/article/2313733",
+   "time": "2026-12-17 17:42",
+   "ts": 1797500524000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "即便身处熊市低谷，比特币期货市场仍无人离场：这为何重要",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOHhyMlI2WGRZTHBnRzJRRndoZlloWTZpWExTRE9jc1JUR3Zfd0RuOG1WdTEza2QwVTMzRUEzb1ZzWmxNdEZNeVBiaEFMck9nNG13NlpUT1NjVXdkVWtuRTlDMlBCWkNuR1BfTy1zcEltSXBFUmdIMVhrNzZsWlpIX1dRMVp1VXBiOEJuTHhpeV9BVGdhWUtDQ3RTT1MyVFNOX3Bid2R6WkVELVl3bnFIdjhWSHMwWm9OdHBHM3ltUkhuNjJOek1TNnVFTQ?oc=5",
+   "time": "2026-12-17 17:38",
+   "ts": 1797500334000,
+   "source": "Google News · CoinDesk",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -219,51 +264,6 @@
    "ts": 1797495455000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "CryptoQuant 分析师称空头回补推动比特币反弹 5.7%",
-   "url": "https://www.chaincatcher.com/article/2313715",
-   "time": "2026-12-17 16:13",
-   "ts": 1797495204000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "曾扬言拿下全球1%比特币的Metaplanet，做好了卖币的准备",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeElTTVF3blJ1dTdSSEtSaTJYY0tKcldXZUdZVG9RX2RlZHJVdzZPdGw4LTB2STVTcFZuYTJQRHNEd2NuTzdPcXVTcHY1V3JLUHZzSURhSkt5TkJQSGFmYUtQNTJwLV8tcDRHRHpUdzRsRndFQ09VUXdYcWIxY3VrZGV5bVNkZw?oc=5",
-   "time": "2026-12-17 15:39",
-   "ts": 1797493191000,
-   "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "北京市某局原副局长，变卖受贿所得比特币等虚拟货币套现700余万元，用来买房、还钱，获刑11年，涉虚拟货币领域并非法外之地（编辑：阿叶）",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVpNZkdsczdWQkVJLWVnczltUE5LZEFxb2ItTE1TVWFiZ0RqZUh2dHlCS3lxdG9QVlRsTmwwWmlycDZfcFNQNDlRT1ZEajFVS0pCR2ZtSnNtWjFRVmFxSkVTRVNpRGJ3b0xyZXR2dmtDY1VNSnEzNkV6VzZIYURXQkw0M3hBWFhT?oc=5",
-   "time": "2026-12-17 15:37",
-   "ts": 1797493071000,
-   "source": "Google News · Sohu",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Climbs Above $45,000 as Equities Rise",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYkZ1eXY4VVBrYWRtdXJSRFdFNzZQZkt0a2JqZHVsSFR1eW9GaVA2Wi04c1Ywclc2blBNSFg1d1BlWmV6OW81WTNOLWhsZUM5M1RTSExEc3FKSFVwcUFnQ1FIZl9IMTJoX3YtdFBMbzFTbkRXUWdpelVGQV9ESWZYVjNKR1JMMi1kTnU0?oc=5",
-   "time": "2026-12-17 15:31",
-   "ts": 1797492660000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "清华博士后发布 ECDLP 算法论文，比特币安全联盟称远未构成威胁",
-   "url": "https://www.chaincatcher.com/article/2313709",
-   "time": "2026-12-17 15:30",
-   "ts": 1797492604000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
