@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 02:07",
- "generatedAtMs": 1797530832098,
- "lastAttempt": "2026-12-18 02:07",
- "lastAttemptMs": 1797530832098,
+ "generatedAt": "2026-12-18 02:17",
+ "generatedAtMs": 1797531440627,
+ "lastAttempt": "2026-12-18 02:17",
+ "lastAttemptMs": 1797531440627,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 885
+   "count": 886
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Ondo Perps 采用 Chainlink Data Streams 支持 16 种美股永续合约",
+   "url": "https://www.chaincatcher.com/article/2313847",
+   "time": "2026-12-18 02:07",
+   "ts": 1797530875000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
@@ -282,15 +291,6 @@
    "ts": 1797523014000,
    "source": "Google News · Moomoo",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "币安发布抗量子路线图，拟于 2027 年 3 月底前完成主要币种冷钱包一次性地址迁移",
-   "url": "https://www.chaincatcher.com/article/2313833",
-   "time": "2026-12-17 23:52",
-   "ts": 1797522774000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   }
  ],
