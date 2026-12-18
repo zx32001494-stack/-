@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 12:20",
- "generatedAtMs": 1797567615910,
- "lastAttempt": "2026-12-18 12:20",
- "lastAttemptMs": 1797567615910,
+ "generatedAt": "2026-12-18 12:30",
+ "generatedAtMs": 1797568221796,
+ "lastAttempt": "2026-12-18 12:30",
+ "lastAttemptMs": 1797568221796,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 880
+   "count": 879
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 7,
-  "neutral": 16,
+  "bear": 6,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "以太坊基金会的 7 个人，破解了椭圆曲线密码学？ – Odaily",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5reUM0andSNlU1R3VnR0p6WHJ3MFlKanpWRWxmNmtSOE9VNTFIeDVCSlB4YzBhWFdoQzRJX21uVGNCQW5qQ1cwcHRwb3BhQQ?oc=5",
+   "time": "2026-12-18 12:20",
+   "ts": 1797567637000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "越南发布加密资产市场信息披露和报告新规：12 月 18 日起生效",
@@ -246,15 +255,6 @@
    "ts": 1797562282000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊地址疑似半仓卖出，持仓浮亏约 2799 万美元",
-   "url": "https://www.chaincatcher.com/article/2313954",
-   "time": "2026-12-18 10:49",
-   "ts": 1797562196000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
