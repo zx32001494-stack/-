@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 08:05",
- "generatedAtMs": 1797552322997,
- "lastAttempt": "2026-12-18 08:05",
- "lastAttemptMs": 1797552322997,
+ "generatedAt": "2026-12-18 08:26",
+ "generatedAtMs": 1797553609296,
+ "lastAttempt": "2026-12-18 08:26",
+ "lastAttemptMs": 1797553609296,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 886
+   "count": 885
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 7,
-  "neutral": 16,
+  "bear": 8,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Circular.fi 联合创始人：Drift Protocol 旧版 V1 程序遭攻击，约 54 万美元 USDC 退款资金被盗",
+   "url": "https://www.chaincatcher.com/article/2313899",
+   "time": "2026-12-18 08:16",
+   "ts": 1797553017000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "美股三大指数集体收涨，英伟达大涨近 12%，加密概念股同步走强",
    "url": "https://www.chaincatcher.com/article/2313892",
    "time": "2026-12-18 08:04",
@@ -171,7 +180,7 @@
    "title": "加密早报：Vitalik称以太坊正推进后量子安全升级，特朗普加密帝国再遭重创",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2hxRnRhWHBBSUhTN1ZoT09JX0FjRkVrbW10bURTdnRtakdRVU9zZzNpRUQybEtFWHBKZ05uYmJaaEVVOHAzU2lPc0gzMDFHc25ESkN4UHNWcEJkZjFBTXhKOHdaWTNJd2hRU052VkEtQXZuZ3JLUUNCUnYxbDB6RnVWOEplcFdsalJXT1V3eDhOZHFSdDFLNVd2QURkLTY4azAzTW1XdU1ObGozTTJwRW5OMA?oc=5",
    "time": "2026-12-18 07:59",
-   "ts": 1797551992000,
+   "ts": 1797551968000,
    "source": "Google News · 深潮TechFlow",
    "judge": "中性",
    "kind": "news"
@@ -192,6 +201,15 @@
    "ts": 1797551432000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Aave App现已支持在以太坊存入Tether旗下稳定币USAT",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuRHZsVjNldWU4a3htQTJERlMtUnpWdXdaYnRESGN2ZGJlcGdYU3pxSTloZGVFeFl2c3ktYUhyUkRrdmtDSVQ3X0pmWGhVVlBDSm9YS1FB?oc=5",
+   "time": "2026-12-18 07:50",
+   "ts": 1797551400000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -240,15 +258,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币 Waystone 提案移除 P2SH 触发条件，引发社区争议",
-   "url": "https://www.chaincatcher.com/article/2313879",
-   "time": "2026-12-18 06:40",
-   "ts": 1797547235000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
    "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-18 06:02",
@@ -263,15 +272,6 @@
    "time": "2026-12-18 05:59",
    "ts": 1797544761000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Paxos 向未知钱包转出 15,599 枚 BTC，价值约 7.15 亿美元",
-   "url": "https://www.chaincatcher.com/article/2313877",
-   "time": "2026-12-18 05:45",
-   "ts": 1797543955000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
