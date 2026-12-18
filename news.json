@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 08:26",
- "generatedAtMs": 1797553609296,
- "lastAttempt": "2026-12-18 08:26",
- "lastAttemptMs": 1797553609296,
+ "generatedAt": "2026-12-18 11:45",
+ "generatedAtMs": 1797565536591,
+ "lastAttempt": "2026-12-18 11:45",
+ "lastAttemptMs": 1797565536591,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 885
+   "count": 882
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 8,
+  "bull": 3,
+  "bear": 7,
   "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,128 +132,146 @@
    "kind": "okx"
   },
   {
-   "title": "Circular.fi 联合创始人：Drift Protocol 旧版 V1 程序遭攻击，约 54 万美元 USDC 退款资金被盗",
-   "url": "https://www.chaincatcher.com/article/2313899",
-   "time": "2026-12-18 08:16",
-   "ts": 1797553017000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美股三大指数集体收涨，英伟达大涨近 12%，加密概念股同步走强",
-   "url": "https://www.chaincatcher.com/article/2313892",
-   "time": "2026-12-18 08:04",
-   "ts": 1797552249000,
+   "title": "HTX DeepThink：比特币反弹更多源于风险偏好回升，年末行情仍待机构资金回流",
+   "url": "https://www.chaincatcher.com/article/2313968",
+   "time": "2026-12-18 11:36",
+   "ts": 1797564961000,
    "source": "链捕手",
    "judge": "偏多",
    "kind": "news"
   },
   {
-   "title": "ETH 近端买盘更厚，Coinbase 现货买盘 1,323.04 万美元，比卖盘多 347.31 万美元",
-   "url": "https://www.chaincatcher.com/article/2313890",
-   "time": "2026-12-18 08:01",
-   "ts": 1797552103000,
+   "title": "Auric Network 遭遇攻击，损失约 2620 万枚 AUSC 及 1.464 枚 WETH",
+   "url": "https://www.chaincatcher.com/article/2313966",
+   "time": "2026-12-18 11:22",
+   "ts": 1797564174000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "RootData：COAI 将于一周后解锁价值约 146 万美元的代币",
+   "url": "https://www.chaincatcher.com/article/2313960",
+   "time": "2026-12-18 11:00",
+   "ts": 1797562804000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "早报｜以太坊过去 24 小时上涨 5.7%；DeFi 巨鲸地址 0xc70a 单月累计被清算 143,308 枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2313889",
-   "time": "2026-12-18 08:00",
-   "ts": 1797552011000,
+   "title": "比特币现货 ETF 2026 年 12 月 16 日总净流出 2.82 亿美元，富达 FBTC 净流出 1.38 亿美元居首",
+   "url": "https://www.chaincatcher.com/article/2313657",
+   "time": "2026-12-18 11:00",
+   "ts": 1797562803000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "收益回报不敌安全资产 比特币困境愈渐加深",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MVzQxeWhoM29TZ0VXd0J4ZzVlZ19TV1ExdEJfS083VzJBZnNUQjdROUtpUDNiMERQRmtadmVldUNXNFFtQmVKNUQxeFJrSDZHR01saFZHVmhYYjAt?oc=5",
+   "time": "2026-12-18 10:57",
+   "ts": 1797562672000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币徘徊于$45,000下方，加密市场情绪低迷，本周料录得亏损 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KRWhnWWIxWmZDb1VzdXJsbU5HTXQzbV9iM1FwUm9OSFBQcGt5b2Y1SXNES090UGpkNVJ3N1FNMW9ERTVwQjZkVGEzMnNvb0R4Q09xOTRpMUoxRU5XcVBIcHlSQ2JQejlEZF9oM0RMOWRYdDg?oc=5",
+   "time": "2026-12-18 10:53",
+   "ts": 1797562380000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "家乐福完成首笔集团内跨境 USDC 划转",
+   "url": "https://www.chaincatcher.com/article/2313955",
+   "time": "2026-12-18 10:51",
+   "ts": 1797562282000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "早报｜以太坊过去 24 小时上涨 5.7%；DeFi 巨鲸地址 0xc70a 单月累计被清...",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPVDhNS1pxYW9IOVd2XzRRLVZOa0pxVVBlTVlfTURyS2xUYzA5NkJRUXVWLThPT2pJSWlBOEZIdmlkSm1rdlh1aDF5dFVodG1EcGUwMFloYw?oc=5",
-   "time": "2026-12-18 08:00",
-   "ts": 1797552011000,
-   "source": "Google News · ChainCatcher",
+   "title": "以太坊地址疑似半仓卖出，持仓浮亏约 2799 万美元",
+   "url": "https://www.chaincatcher.com/article/2313954",
+   "time": "2026-12-18 10:49",
+   "ts": 1797562196000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "摩洛哥央行行长：拟 12 月 24 日提交首部加密监管法案",
+   "url": "https://www.chaincatcher.com/article/2313953",
+   "time": "2026-12-18 10:48",
+   "ts": 1797562128000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "加密政策每日观察：韩国关税厅扩大追踪“借名隐藏”虚拟资产，配合新外汇法围堵跨境逃税与非法资金流",
+   "url": "https://www.chaincatcher.com/article/2313951",
+   "time": "2026-12-18 10:47",
+   "ts": 1797562036000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Remixpoint 再斥资 6,000 万日元增持比特币，CleanSpark 累计出售 7,442 枚 BTC 套现 3.72 亿美元",
+   "url": "https://www.chaincatcher.com/article/2313950",
+   "time": "2026-12-18 10:45",
+   "ts": 1797561947000,
+   "source": "链捕手",
    "judge": "偏多",
    "kind": "news"
   },
   {
-   "title": "加密早报：Vitalik称以太坊正推进后量子安全升级，特朗普加密帝国再遭重创",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2hxRnRhWHBBSUhTN1ZoT09JX0FjRkVrbW10bURTdnRtakdRVU9zZzNpRUQybEtFWHBKZ05uYmJaaEVVOHAzU2lPc0gzMDFHc25ESkN4UHNWcEJkZjFBTXhKOHdaWTNJd2hRU052VkEtQXZuZ3JLUUNCUnYxbDB6RnVWOEplcFdsalJXT1V3eDhOZHFSdDFLNVd2QURkLTY4azAzTW1XdU1ObGozTTJwRW5OMA?oc=5",
-   "time": "2026-12-18 07:59",
-   "ts": 1797551968000,
-   "source": "Google News · 深潮TechFlow",
+   "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+   "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+   "time": "2026-12-18 10:36",
+   "ts": 1797561409000,
+   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "比特币最大的「空头」，其实是强势美元",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13WGZLZ0xaUVlNdm1yUGhIN3RySDBtcTNKT19kdjFoNmhDMmY1YUdXdWdyUy1OUDhVZ1pMVERXamxCbmlLek04OW1n?oc=5",
-   "time": "2026-12-18 07:56",
-   "ts": 1797551802000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "FBI 警告朝鲜虚假招聘诈骗瞄准加密从业者",
-   "url": "https://www.chaincatcher.com/article/2313888",
-   "time": "2026-12-18 07:50",
-   "ts": 1797551432000,
+   "title": "交易员憨巴龙王：分批抄底 BTC 符合逻辑，但性价比一般",
+   "url": "https://www.chaincatcher.com/article/2313947",
+   "time": "2026-12-18 10:23",
+   "ts": 1797560632000,
    "source": "链捕手",
-   "judge": "偏空",
+   "judge": "偏多",
    "kind": "news"
   },
   {
-   "title": "Aave App现已支持在以太坊存入Tether旗下稳定币USAT",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuRHZsVjNldWU4a3htQTJERlMtUnpWdXdaYnRESGN2ZGJlcGdYU3pxSTloZGVFeFl2c3ktYUhyUkRrdmtDSVQ3X0pmWGhVVlBDSm9YS1FB?oc=5",
-   "time": "2026-12-18 07:50",
-   "ts": 1797551400000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "观点：比特币的密码学升级存在“不可能三角”困境",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSG1hS09qTFRKMm9LV1ZjYkxLMDNGNnpTWTNpQWg4NWtjcXBUTzZZNnUtbDgzYlpYZU5zdFhhUl9nVGtiVkVXaFNTazBvdnlncGlEd29RYVZQRTQzbFZhODdTQlRVV1ppZkxickpMZG93RGJMUWhmdFNqRzJJRmtJcUJPSGZpVWtGOVNGLU5vekx0VzlX?oc=5",
-   "time": "2026-12-18 07:44",
-   "ts": 1797551040000,
-   "source": "Google News · 吴说",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：监测到 7,404.36 万 USDT 转入 Binance",
-   "url": "https://www.chaincatcher.com/article/2313887",
-   "time": "2026-12-18 07:36",
-   "ts": 1797550566000,
+   "title": "报告：2026年超100个加密项目关停，DeFi TVL降至560亿美元",
+   "url": "https://www.chaincatcher.com/article/2313946",
+   "time": "2026-12-18 10:23",
+   "ts": 1797560585000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "数据：BTC 跌破 45000 美元",
-   "url": "https://www.chaincatcher.com/article/2313886",
-   "time": "2026-12-18 07:32",
-   "ts": 1797550333000,
+   "title": "Hyperliquid 交易者 0x15a4 开新钱包做空 1 万枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2313943",
+   "time": "2026-12-18 10:17",
+   "ts": 1797560243000,
    "source": "链捕手",
-   "judge": "偏空",
+   "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "数据：ETH 跌破 1450 美元",
-   "url": "https://www.chaincatcher.com/article/2313884",
-   "time": "2026-12-18 07:30",
-   "ts": 1797550224000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币跌倒，黄金吃饱？",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUnZlRDczc2VrYVpJeGttVmVmRWNHQjdFQ01wX1hkczFuMWVlck11dUItS2h4Z0w1cHRpaktoNERPMjdPbFdPTzFBU0ZkZGU1Nkc5S0s3YVcwV2VEUlcwM3hSUUpsMkN5M3VULU40VkVKdlNmUWZmbVNRbHBhYkdWMFlHRQ?oc=5",
-   "time": "2026-12-18 07:28",
-   "ts": 1797550082000,
-   "source": "Google News · 新浪网",
+   "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+   "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-18 09:45",
+   "ts": 1797558314000,
+   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   },
@@ -273,24 +291,6 @@
    "ts": 1797544761000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-   "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-18 05:44",
-   "ts": 1797543848000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
-   "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
-   "time": "2026-12-18 04:22",
-   "ts": 1797538920000,
-   "source": "The Block",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
