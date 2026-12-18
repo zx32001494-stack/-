@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 07:46",
- "generatedAtMs": 1797551175112,
- "lastAttempt": "2026-12-18 07:46",
- "lastAttemptMs": 1797551175112,
+ "generatedAt": "2026-12-18 08:05",
+ "generatedAtMs": 1797552322997,
+ "lastAttempt": "2026-12-18 08:05",
+ "lastAttemptMs": 1797552322997,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 888
+   "count": 886
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,78 @@
    "kind": "okx"
   },
   {
+   "title": "美股三大指数集体收涨，英伟达大涨近 12%，加密概念股同步走强",
+   "url": "https://www.chaincatcher.com/article/2313892",
+   "time": "2026-12-18 08:04",
+   "ts": 1797552249000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "ETH 近端买盘更厚，Coinbase 现货买盘 1,323.04 万美元，比卖盘多 347.31 万美元",
+   "url": "https://www.chaincatcher.com/article/2313890",
+   "time": "2026-12-18 08:01",
+   "ts": 1797552103000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "早报｜以太坊过去 24 小时上涨 5.7%；DeFi 巨鲸地址 0xc70a 单月累计被清算 143,308 枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2313889",
+   "time": "2026-12-18 08:00",
+   "ts": 1797552011000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "早报｜以太坊过去 24 小时上涨 5.7%；DeFi 巨鲸地址 0xc70a 单月累计被清...",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPVDhNS1pxYW9IOVd2XzRRLVZOa0pxVVBlTVlfTURyS2xUYzA5NkJRUXVWLThPT2pJSWlBOEZIdmlkSm1rdlh1aDF5dFVodG1EcGUwMFloYw?oc=5",
+   "time": "2026-12-18 08:00",
+   "ts": 1797552011000,
+   "source": "Google News · ChainCatcher",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "加密早报：Vitalik称以太坊正推进后量子安全升级，特朗普加密帝国再遭重创",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2hxRnRhWHBBSUhTN1ZoT09JX0FjRkVrbW10bURTdnRtakdRVU9zZzNpRUQybEtFWHBKZ05uYmJaaEVVOHAzU2lPc0gzMDFHc25ESkN4UHNWcEJkZjFBTXhKOHdaWTNJd2hRU052VkEtQXZuZ3JLUUNCUnYxbDB6RnVWOEplcFdsalJXT1V3eDhOZHFSdDFLNVd2QURkLTY4azAzTW1XdU1ObGozTTJwRW5OMA?oc=5",
+   "time": "2026-12-18 07:59",
+   "ts": 1797551992000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币最大的「空头」，其实是强势美元",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13WGZLZ0xaUVlNdm1yUGhIN3RySDBtcTNKT19kdjFoNmhDMmY1YUdXdWdyUy1OUDhVZ1pMVERXamxCbmlLek04OW1n?oc=5",
+   "time": "2026-12-18 07:56",
+   "ts": 1797551802000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "FBI 警告朝鲜虚假招聘诈骗瞄准加密从业者",
+   "url": "https://www.chaincatcher.com/article/2313888",
+   "time": "2026-12-18 07:50",
+   "ts": 1797551432000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "观点：比特币的密码学升级存在“不可能三角”困境",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSG1hS09qTFRKMm9LV1ZjYkxLMDNGNnpTWTNpQWg4NWtjcXBUTzZZNnUtbDgzYlpYZU5zdFhhUl9nVGtiVkVXaFNTazBvdnlncGlEd29RYVZQRTQzbFZhODdTQlRVV1ppZkxickpMZG93RGJMUWhmdFNqRzJJRmtJcUJPSGZpVWtGOVNGLU5vekx0VzlX?oc=5",
+   "time": "2026-12-18 07:44",
+   "ts": 1797551040000,
+   "source": "Google News · 吴说",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：监测到 7,404.36 万 USDT 转入 Binance",
    "url": "https://www.chaincatcher.com/article/2313887",
    "time": "2026-12-18 07:36",
@@ -213,84 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "摩根大通提示新买入机会：比特币上涨潜力已高过黄金！",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCSHFURFFLOGwtd3ZSUUtkT284VVM2a3h2SXE0ZmRtQW9JNHpSeDUxRWxqYUh5T1ZSRjRnelYwVUhRWlNNUTF1LQ?oc=5",
-   "time": "2026-12-18 05:36",
-   "ts": 1797543410000,
-   "source": "Google News · 财联社",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Theya 高管：美联储或酿政策失误，比特币 2027 年将领跑",
-   "url": "https://www.chaincatcher.com/article/2313871",
-   "time": "2026-12-18 05:15",
-   "ts": 1797542137000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Figure 完成首笔代币化汽车贷款债券发行，规模约 1.92 亿美元",
-   "url": "https://www.chaincatcher.com/article/2313870",
-   "time": "2026-12-18 05:10",
-   "ts": 1797541842000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Galaxy Research：比特币地址迁移影响长期持有者链上指标",
-   "url": "https://www.chaincatcher.com/article/2313866",
-   "time": "2026-12-18 05:01",
-   "ts": 1797541304000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "瑞银资管拟推出稳定币储备基金及 2027 年代币化份额",
-   "url": "https://www.chaincatcher.com/article/2313864",
-   "time": "2026-12-18 04:47",
-   "ts": 1797540478000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：MOVR 涨超 35%，多个代币触及今日新高",
-   "url": "https://www.chaincatcher.com/article/2313863",
-   "time": "2026-12-18 04:30",
-   "ts": 1797539415000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "摩根大通：多项比特币仓位和资金流指标进入极度看跌区间",
-   "url": "https://www.chaincatcher.com/article/2313862",
-   "time": "2026-12-18 04:24",
-   "ts": 1797539083000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
    "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
    "time": "2026-12-18 04:22",
    "ts": 1797538920000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：监测到 9,900 万 USDT 转入 Coinbase",
-   "url": "https://www.chaincatcher.com/article/2313861",
-   "time": "2026-12-18 04:18",
-   "ts": 1797538685000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   }
  ],
