@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 11:56",
- "generatedAtMs": 1797566205591,
- "lastAttempt": "2026-12-18 11:56",
- "lastAttemptMs": 1797566205591,
+ "generatedAt": "2026-12-18 12:10",
+ "generatedAtMs": 1797567011380,
+ "lastAttempt": "2026-12-18 12:10",
+ "lastAttemptMs": 1797567011380,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 882
+   "count": 881
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 6,
-  "neutral": 18,
+  "bear": 7,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -168,15 +168,6 @@
    "kind": "news"
   },
   {
-   "title": "34.4% ETH 公钥暴露，量子威胁逼近_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwX1FtalFXX0V1OWNrM2ZBWS1IckhVNUdkQVJhcEdDTklQeEg4RkFKcFhISVo2UHNjRzF1TVNfOHVab1MyekxiWlRSTEZPS2JuUmN3NXhmdnl4T1ZjRGVBOA?oc=5",
-   "time": "2026-12-18 11:28",
-   "ts": 1797564490000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Auric Network 遭遇攻击，损失约 2620 万枚 AUSC 及 1.464 枚 WETH",
    "url": "https://www.chaincatcher.com/article/2313966",
    "time": "2026-12-18 11:22",
@@ -186,26 +177,17 @@
    "kind": "news"
   },
   {
-   "title": "V 神定调以太坊3.0：2027 年部署Hegota 抗量子_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54SDJWTy1faWhfR1ljaUpmbDdzbXh2RjZsYlUyUVoyTnE4RFI3Y3U5ZTk1eVBRZ3huV2JDX0xPd3FNWHE0ZWotdUxkNWVMT3N3Ym5WOWl5aWp3MjlHLVhJUA?oc=5",
-   "time": "2026-12-18 11:15",
-   "ts": 1797563726000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "弃 Tripwire 换共识：比特币Waystone 修正案加速P-521 引入_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hLWFhVXRtZ3FOXzhOSEsza18xM2pMdE5pWHZoTWt6LXpaTUpnUnRjcWNORnQ3elNvLWRNSlotTEJJamdxclgzR0p1aFVLRkdSd2tscUpGWGoyU25US1hJbA?oc=5",
-   "time": "2026-12-18 11:15",
-   "ts": 1797563724000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "标普 (SPGI.US) 评级：以太坊风险最低，Base 因停机居首 提供者 智通财经",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBReUo5b2pmQ2lycnBjeWZHazFNSXVodGlNT0p4d2lVQnBjekdMMkluMHJEOVRtOWVTVk10Qno2dzJWRVJ5cUFwRXRzdUV3RGp2WGdVN2htX2hXdENZVDJmVmMtWlRWU3luRnlmWkZrNV8?oc=5",
+   "time": "2026-12-18 11:15",
+   "ts": 1797563700000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "V 神定调以太坊 3.0：2027 年部署 Hegota 抗量子 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VMGdYdnZBaUVhNlZiRjZwUTJUQzhIanlPUE9HUXVibDRDV2Nnalh0andjR2xPc0NqbXFFem9waEw2Ry1EYkkyWS1obGxvZnFBQk9jLV9vT3RtYi1jSGUyc20wVU82d3k2MnA2b19IOFU?oc=5",
    "time": "2026-12-18 11:15",
    "ts": 1797563700000,
    "source": "Google News · 英为财情 Investing.com",
@@ -254,6 +236,24 @@
    "time": "2026-12-18 10:53",
    "ts": 1797562380000,
    "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "家乐福完成首笔集团内跨境 USDC 划转",
+   "url": "https://www.chaincatcher.com/article/2313955",
+   "time": "2026-12-18 10:51",
+   "ts": 1797562282000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊地址疑似半仓卖出，持仓浮亏约 2799 万美元",
+   "url": "https://www.chaincatcher.com/article/2313954",
+   "time": "2026-12-18 10:49",
+   "ts": 1797562196000,
+   "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
   },
