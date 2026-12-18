@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 11:45",
- "generatedAtMs": 1797565536591,
- "lastAttempt": "2026-12-18 11:45",
- "lastAttemptMs": 1797565536591,
+ "generatedAt": "2026-12-18 11:56",
+ "generatedAtMs": 1797566205591,
+ "lastAttempt": "2026-12-18 11:56",
+ "lastAttemptMs": 1797566205591,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 7,
-  "neutral": 15,
+  "bull": 1,
+  "bear": 6,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "越南发布加密资产市场信息披露和报告新规：12 月 18 日起生效",
+   "url": "https://www.chaincatcher.com/article/2313973",
+   "time": "2026-12-18 11:52",
+   "ts": 1797565975000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "波场创始人 Justin Sun：比特币最终将涨至 100 万美元",
+   "url": "https://www.chaincatcher.com/article/2313972",
+   "time": "2026-12-18 11:47",
+   "ts": 1797565679000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：3 个新创建钱包过去 16 小时从币安提取 4986 枚 BTC，价值 2.23 亿美元",
+   "url": "https://www.chaincatcher.com/article/2313971",
+   "time": "2026-12-18 11:47",
+   "ts": 1797565670000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "HTX DeepThink：比特币反弹更多源于风险偏好回升，年末行情仍待机构资金回流",
    "url": "https://www.chaincatcher.com/article/2313968",
    "time": "2026-12-18 11:36",
@@ -141,12 +168,57 @@
    "kind": "news"
   },
   {
+   "title": "34.4% ETH 公钥暴露，量子威胁逼近_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwX1FtalFXX0V1OWNrM2ZBWS1IckhVNUdkQVJhcEdDTklQeEg4RkFKcFhISVo2UHNjRzF1TVNfOHVab1MyekxiWlRSTEZPS2JuUmN3NXhmdnl4T1ZjRGVBOA?oc=5",
+   "time": "2026-12-18 11:28",
+   "ts": 1797564490000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Auric Network 遭遇攻击，损失约 2620 万枚 AUSC 及 1.464 枚 WETH",
    "url": "https://www.chaincatcher.com/article/2313966",
    "time": "2026-12-18 11:22",
    "ts": 1797564174000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "V 神定调以太坊3.0：2027 年部署Hegota 抗量子_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54SDJWTy1faWhfR1ljaUpmbDdzbXh2RjZsYlUyUVoyTnE4RFI3Y3U5ZTk1eVBRZ3huV2JDX0xPd3FNWHE0ZWotdUxkNWVMT3N3Ym5WOWl5aWp3MjlHLVhJUA?oc=5",
+   "time": "2026-12-18 11:15",
+   "ts": 1797563726000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "弃 Tripwire 换共识：比特币Waystone 修正案加速P-521 引入_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hLWFhVXRtZ3FOXzhOSEsza18xM2pMdE5pWHZoTWt6LXpaTUpnUnRjcWNORnQ3elNvLWRNSlotTEJJamdxclgzR0p1aFVLRkdSd2tscUpGWGoyU25US1hJbA?oc=5",
+   "time": "2026-12-18 11:15",
+   "ts": 1797563724000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "标普 (SPGI.US) 评级：以太坊风险最低，Base 因停机居首 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBReUo5b2pmQ2lycnBjeWZHazFNSXVodGlNT0p4d2lVQnBjekdMMkluMHJEOVRtOWVTVk10Qno2dzJWRVJ5cUFwRXRzdUV3RGp2WGdVN2htX2hXdENZVDJmVmMtWlRWU3luRnlmWkZrNV8?oc=5",
+   "time": "2026-12-18 11:15",
+   "ts": 1797563700000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "V 神喊单 2027：抗量子升级加速，ETH 韧性跑赢 BTC 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BOTdMb3RVLTFQQlFnT1pld1NxVWd6ZmU5STdhcTRVX3o4REcyNkhYRW1GOFhNRlplWjZ2N0ZOSlBxMlNEQkFDaGxoRkRfV0drQVJYZ3AwcVROSlRLWnRNRG93ZDBRamdoUTVQd0I2Mlo?oc=5",
+   "time": "2026-12-18 11:15",
+   "ts": 1797563700000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -186,83 +258,11 @@
    "kind": "news"
   },
   {
-   "title": "家乐福完成首笔集团内跨境 USDC 划转",
-   "url": "https://www.chaincatcher.com/article/2313955",
-   "time": "2026-12-18 10:51",
-   "ts": 1797562282000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊地址疑似半仓卖出，持仓浮亏约 2799 万美元",
-   "url": "https://www.chaincatcher.com/article/2313954",
-   "time": "2026-12-18 10:49",
-   "ts": 1797562196000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "摩洛哥央行行长：拟 12 月 24 日提交首部加密监管法案",
-   "url": "https://www.chaincatcher.com/article/2313953",
-   "time": "2026-12-18 10:48",
-   "ts": 1797562128000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密政策每日观察：韩国关税厅扩大追踪“借名隐藏”虚拟资产，配合新外汇法围堵跨境逃税与非法资金流",
-   "url": "https://www.chaincatcher.com/article/2313951",
-   "time": "2026-12-18 10:47",
-   "ts": 1797562036000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Remixpoint 再斥资 6,000 万日元增持比特币，CleanSpark 累计出售 7,442 枚 BTC 套现 3.72 亿美元",
-   "url": "https://www.chaincatcher.com/article/2313950",
-   "time": "2026-12-18 10:45",
-   "ts": 1797561947000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
    "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
    "time": "2026-12-18 10:36",
    "ts": 1797561409000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "交易员憨巴龙王：分批抄底 BTC 符合逻辑，但性价比一般",
-   "url": "https://www.chaincatcher.com/article/2313947",
-   "time": "2026-12-18 10:23",
-   "ts": 1797560632000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "报告：2026年超100个加密项目关停，DeFi TVL降至560亿美元",
-   "url": "https://www.chaincatcher.com/article/2313946",
-   "time": "2026-12-18 10:23",
-   "ts": 1797560585000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 交易者 0x15a4 开新钱包做空 1 万枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2313943",
-   "time": "2026-12-18 10:17",
-   "ts": 1797560243000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
