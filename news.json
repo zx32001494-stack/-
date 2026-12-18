@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 12:50",
- "generatedAtMs": 1797569432599,
- "lastAttempt": "2026-12-18 12:50",
- "lastAttemptMs": 1797569432599,
+ "generatedAt": "2026-12-18 13:00",
+ "generatedAtMs": 1797570036490,
+ "lastAttempt": "2026-12-18 13:00",
+ "lastAttemptMs": 1797570036490,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 6,
-  "neutral": 17,
+  "bear": 5,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "加密公司呼吁以太坊量子升级保留灵活性",
+   "url": "https://www.chaincatcher.com/article/2313977",
+   "time": "2026-12-18 12:50",
+   "ts": 1797569446000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Binance 永续 BTC 在 44,500 美元挂出约 531.01 万美元买单",
+   "url": "https://www.chaincatcher.com/article/2313976",
+   "time": "2026-12-18 12:50",
+   "ts": 1797569445000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ 当人无能为力的时候只能求股神了",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb2pOTEdObjFPV3lPQVhuamNNcTZuUkMyZWlyNEhZUmY4eVdpV1BkWlYtWkF0YzdmSVdzU0o2VDNHbnJiQjdyOGdaanlXTzFQRTJWQUpiQjk1SHBYbkRTcUN0YkhBNjB1Y0QzTWJEQUItSkF0MXZuTWExRHBYTDJKYmhHMTNKWnRqcnJXdllrZlBZMEFnVUxJeUZqZXF1dw?oc=5",
+   "time": "2026-12-18 12:45",
+   "ts": 1797569116000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
@@ -246,33 +273,6 @@
    "ts": 1797562803000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "收益回报不敌安全资产 比特币困境愈渐加深",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MVzQxeWhoM29TZ0VXd0J4ZzVlZ19TV1ExdEJfS083VzJBZnNUQjdROUtpUDNiMERQRmtadmVldUNXNFFtQmVKNUQxeFJrSDZHR01saFZHVmhYYjAt?oc=5",
-   "time": "2026-12-18 10:57",
-   "ts": 1797562672000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币徘徊于$45,000下方，加密市场情绪低迷，本周料录得亏损 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KRWhnWWIxWmZDb1VzdXJsbU5HTXQzbV9iM1FwUm9OSFBQcGt5b2Y1SXNES090UGpkNVJ3N1FNMW9ERTVwQjZkVGEzMnNvb0R4Q09xOTRpMUoxRU5XcVBIcHlSQ2JQejlEZF9oM0RMOWRYdDg?oc=5",
-   "time": "2026-12-18 10:53",
-   "ts": 1797562380000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "家乐福完成首笔集团内跨境 USDC 划转",
-   "url": "https://www.chaincatcher.com/article/2313955",
-   "time": "2026-12-18 10:51",
-   "ts": 1797562282000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
