@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 12:40",
- "generatedAtMs": 1797568826221,
- "lastAttempt": "2026-12-18 12:40",
- "lastAttemptMs": 1797568826221,
+ "generatedAt": "2026-12-18 12:50",
+ "generatedAtMs": 1797569432599,
+ "lastAttempt": "2026-12-18 12:50",
+ "lastAttemptMs": 1797569432599,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 875
+   "count": 874
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+   "time": "2026-12-18 12:44",
+   "ts": 1797569053000,
+   "source": "The Block",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+   "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-18 12:43",
+   "ts": 1797569026000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "以太坊基金会的 7 个人，破解了椭圆曲线密码学？ – Odaily",
@@ -271,24 +289,6 @@
    "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-18 09:45",
    "ts": 1797558314000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-   "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-18 06:02",
-   "ts": 1797544948000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-18 05:59",
-   "ts": 1797544761000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
