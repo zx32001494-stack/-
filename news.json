@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 03:56",
- "generatedAtMs": 1797710171031,
- "lastAttempt": "2026-12-20 03:56",
- "lastAttemptMs": 1797710171031,
+ "generatedAt": "2026-12-20 04:06",
+ "generatedAtMs": 1797710775391,
+ "lastAttempt": "2026-12-20 04:06",
+ "lastAttemptMs": 1797710775391,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 2,
+  "overall": "中性",
+  "bull": 3,
   "bear": 4,
-  "neutral": 12,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Adam Back正在买入比特币，预计量子问题最早可在第一季度得到解决",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFRINk5iSmpheW9hWWdsbmtRaF9IMDlpRWY3Z0FfdFAyMk1kTWJDbnNEVXRIa0NoLU1tcm9LV3laR3Mza0sxWXJ1RjFWdzBwNG54NmoydDFpek9MUk9UOGtPd3hmd0M3V3pBaDJtSWFrVlRibmRhMlh3MXpZUkh2QTFva0RIZ01yLXFlNWhpNjV5QQ?oc=5",
+   "time": "2026-12-20 04:00",
+   "ts": 1797710400000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "麦克格隆再次重申其关于2027年比特币将暴跌至1万美元的预测",
@@ -245,15 +254,6 @@
    "time": "2026-12-19 22:51",
    "ts": 1797691915000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币周末价格上涨至4.7万美元以上，掩盖了日益加剧的圣诞节抛售压力",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUlVSNUdGNF9ZR0RiNFR0OXdadEtsTnU2WlR3UXBsZ2NoYUcxUnFzOUlLQlp5RFg2Mk83ZW1mc3h4NGZQY0lpYzVyc0xtSDIzb0lma1dybUFyRGN6ZloxbUR3SlRmRERDd1BMWHVxVmxuU0lSM2tNUk9pbTRKYnpmQlZCaWszYnVOcjl3dzFneW9teVNRUFdEbW9DMXplODRXZW5odnlrUHp6STJZV19hVkthR21FUTFyUS0teUtQX3BIRkdwcFh0VW40Rmg1TkNZMllFUnlyRlRMZkJDbEhLV0JUZkZvdUM1cVZybnRYT0loZHgxa0cyUA?oc=5",
-   "time": "2026-12-19 22:51",
-   "ts": 1797691909000,
-   "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
   },
