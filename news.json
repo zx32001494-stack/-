@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-19 20:35",
- "generatedAtMs": 1797683758887,
- "lastAttempt": "2026-12-19 20:35",
- "lastAttemptMs": 1797683758887,
+ "generatedAt": "2026-12-19 20:54",
+ "generatedAtMs": 1797684894617,
+ "lastAttempt": "2026-12-19 20:54",
+ "lastAttemptMs": 1797684894617,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 751
+   "count": 748
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 4,
-  "neutral": 12,
+  "bear": 5,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "比特币涨破4.7万美元 加密市场跟涨",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wZFVoa3ozQmFxTi1ObkFsZUtUUlBUcURQZWtSdGRXYjA1bWg0MFE3V2VMa1gtU1dFZnAzSkdlUDFTZzhZZUNRb1ZreEp3MGNWYjZhSkZZZXYyR2hacjJWYU9QZFBkOG9QU25NZnFxY2k?oc=5",
+   "time": "2026-12-19 20:44",
+   "ts": 1797684245000,
+   "source": "Google News · 中华网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Lavarage 发布安全事件复盘：攻击者利用伪造价格从 SOL 和 USDC 池借出约 26 万美元流动性",
+   "url": "https://www.chaincatcher.com/article/2314259",
+   "time": "2026-12-19 20:39",
+   "ts": 1797683991000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "数据：2026 年无 Meme 币市值达到 10 亿美元，下滑源于需求而非供给",
@@ -237,24 +255,6 @@
    "ts": 1797672616000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某地址从 Tornado Cash 接收 896.112 枚 ETH，价值 141 万美元",
-   "url": "https://www.chaincatcher.com/article/2314239",
-   "time": "2026-12-19 17:27",
-   "ts": 1797672467000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析师：比特币币安入金地址与新巨鲸的成本差距已扩大至 11,491 美元",
-   "url": "https://www.chaincatcher.com/article/2314238",
-   "time": "2026-12-19 17:26",
-   "ts": 1797672417000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
