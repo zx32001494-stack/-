@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 03:31",
- "generatedAtMs": 1797708714178,
- "lastAttempt": "2026-12-20 03:31",
- "lastAttemptMs": 1797708714178,
+ "generatedAt": "2026-12-20 03:41",
+ "generatedAtMs": 1797709318112,
+ "lastAttempt": "2026-12-20 03:41",
+ "lastAttemptMs": 1797709318112,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 676
+   "count": 675
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 2,
-  "bear": 3,
-  "neutral": 13,
+  "bear": 4,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "麦克格隆再次重申其关于2027年比特币将暴跌至1万美元的预测",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbUJQZmZlXzBMNDZQUE4zQU1XVS1lNjNJTzN2NW52Wkg4VGI1WDZYOUJCMDE5N2J0VThiUDJITGMyYXYwVVhSTy15SEJEZWxYT3ppUzdHbU82V2tWTmtjMkdFdUdRdzBFZEZSOTdnM1hIc1BUQ0VjMFVpRXpmTGtWVGVPcFNVZVdLOTE4LVpBUkFuUHNMQlpkdzQ2dW9fVExnWjBkajFXYWNjMkFyVDlIT1ZIZ3ZGU2tmbkpVSmRfZFpZaG9obTh0ZmpWTnpPUy1zM3d0a0ZUMmZCU1dJM2Z6VHdjWjNvZw?oc=5",
+   "time": "2026-12-20 03:35",
+   "ts": 1797708937000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "现在是买入比特币的好时机吗？Strive首席执行官Matt Cole表示是",
@@ -245,15 +254,6 @@
    "time": "2026-12-19 22:51",
    "ts": 1797691909000,
    "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国公布太空比特币挖矿专利申请：拟部署太阳能驱动的自主卫星矿机",
-   "url": "https://www.chaincatcher.com/article/2314269",
-   "time": "2026-12-19 22:46",
-   "ts": 1797691617000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
