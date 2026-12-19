@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-20 03:01",
- "generatedAtMs": 1797706886301,
- "lastAttempt": "2026-12-20 03:01",
- "lastAttemptMs": 1797706886301,
- "fetchOk": false,
- "partial": true,
+ "generatedAt": "2026-12-20 03:11",
+ "generatedAtMs": 1797707504083,
+ "lastAttempt": "2026-12-20 03:11",
+ "lastAttemptMs": 1797707504083,
+ "fetchOk": true,
+ "partial": false,
  "sources": [
   {
    "name": "OKX 官方公告",
@@ -18,8 +18,8 @@
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "count": 100
   },
   {
    "name": "Cointelegraph",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 0,
-  "bear": 4,
-  "neutral": 14,
+  "overall": "中性",
+  "bull": 2,
+  "bear": 3,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "现在是买入比特币的好时机吗？Strive首席执行官Matt Cole表示是",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmlRSGF0cXdkNFlvelhiZWtOWllFSlk0WlVSMDBYeTZVcWgwV3hSUUdUUzZyWDVYQlR4ZGVkcFlUZkNUalM4QTE4eFNXQ2JOVVllQ2V5RnpNbW5YTVIwTU9UZ3c2TlFuRDFsdHRJdVRoVkhTb09jWnp4ZXAtbEVWcXBNSzAxX2dYTGMzbkd3MA?oc=5",
+   "time": "2026-12-20 03:00",
+   "ts": 1797706800000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "SEC废除21年股票规则 代币化股票获准",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3Y3VE9Cb2txTHg5RWNEV0NnYkdTTE42N205V2RBd09sN0VEVFlsYl9vVHFOcjRjQUktRnhSN0pYM0V1SFVYWjlPcWg5SENLcFNyY3hSQ1R3UDh6UVg3Nm5Za1ROVXdnTUZEb09TZVR5NGYxYjRqdmZzQUIwMkdBMW9TNk1scThkRHA5NzJZb2NLSXJqSDl6WjRZd01BWFh4NlM1UWdVRzlEQVVhU01TVTdB?oc=5",
+   "time": "2026-12-20 01:50",
+   "ts": 1797702655000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币价格突破47,000美元，市场寄望圣诞行情冲击50,000美元",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaGdLSDRrSW5tTFFQOWVSZ0pqazkwc1p0a2psY0M3U0d1TnFyekJHZDl5ZjdiWGtzVVFOdjFaSUQyLWNTU3N1c05SYmp5QVpXbllYNGlONFBUNzloUnU2N0FiSDFReXE5MGRrSmxBZEF0VHRYWGtBM2xxdVRLeWJyalJvODVRbEk?oc=5",
+   "time": "2026-12-20 01:15",
+   "ts": 1797700500000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "即将出任众议院情报委员会主席的Jim Himes称AI威胁比特币的存在",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZjZid1hwWGRSX3RYQWRhRWsxdjFDVmxfbFNOd3Z2dGdsRnRNenIxQTZMSUV0U1UzNG9tOTZJcGhqZmtuVERUTGs3cS1XZHBOUllXZHdpOXlsRGwtbkttX2xkU2ZpNEFlYlk1VXVmUVRIdjJDeVJEUU8yOEJjR3VQMjJIajBLYlJPdDhoZWdubEFMdlU?oc=5",
+   "time": "2026-12-20 01:00",
+   "ts": 1797699600000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "什么是Hashcover？深入解析比特币的另一项量子防御提案",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckcwbjlTS3ZBblJ0VE5OdVBkREM2WXBpamY4UDZsS1NVem5icUdxeEFhbjdSOGJLdmV5MlpyM2JoTEV4YTRHZkdEZnRsMFpmQzcxTXRvSzNlZnZXc2tibUJnSGp1aTdBM0JsLXFDbndGZzg0VE5RbG1WRGpqYmc3bTFoRzJ4dmlCMVA5WlFZbXRYYjNsblF3OHhCLXhyN183MlFlNXVpcjg3NUdGSjFNRWZBT015TVg3NXYwaXFjLU1NeVk?oc=5",
+   "time": "2026-12-20 00:51",
+   "ts": 1797699105000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币核心开发者：量子升级方案被简化，Waystone 仅提供可选迁移",
    "url": "https://www.chaincatcher.com/article/2314277",
    "time": "2026-12-20 00:04",
@@ -141,11 +186,38 @@
    "kind": "news"
   },
   {
+   "title": "比特币安全吗？AI引发的加密技术恐慌对你的BTC意味着什么",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMlZfSS1INnZPb05QNHVKSk5UQjBCV2tzZjhrT1phZUl5SGlaUWZEOWI1TkNQOXRQbUlpd0UxTFlTOXExbTM3TjJqTk92TDE5bGQxNTBpYWlqdTYzdFFiSTJmekZ1WGU1VlNUdjRFeF8tVlBmdGtkTzd5ajJLQ1FlamNZSGotVjE5RjBKNg?oc=5",
+   "time": "2026-12-20 00:00",
+   "ts": 1797696000000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Cobra 就中本聪持有的110万枚比特币的归属问题引发热议",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaGxYYjZPRWpabVpMQ04zdnZqZEZDSW1oZEEyR0UtbW42N01XdS05a2x0Nk5uaERYUVlqT1owMVJWNzZOdE01dXY0di1HTVJ5eWMyN0VuWHRycEtEd3lXV0VnZ3poX2lrRlNUZ3hsN3Jkb3NmTWpPX0Z1Y3p2eXQ4ODA5TnV6aWFHOVFrV3Z0VVlGTlg1SFo0ZXlSLTFtd0pIMHM3Y1F6LXFJNl9YVG9RcDBaUnI5Y3BpSW1XQ0xLSDJwUTRhYUhr?oc=5",
+   "time": "2026-12-19 23:50",
+   "ts": 1797695426000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "CryptoQuant 创始人：比特币或需等待宏观市场触底，建议 2 月前逐步建立长期仓位",
    "url": "https://www.chaincatcher.com/article/2314274",
    "time": "2026-12-19 23:43",
    "ts": 1797695036000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "CryptoQuant创始人：将在2月前逐步建立长期仓位，比特币需要等待宏观底部出现",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rc0F6Y1dTSW1DSzdhejducXNQQmZ0Sm9BRXhwVndzSmhJam9IYVc1YVRUd1d5Q1pOdFJVcVRRZ0JTWlgxQzRXck1Pdk9SaXFjTjRPZ1NB?oc=5",
+   "time": "2026-12-19 23:42",
+   "ts": 1797694926000,
+   "source": "Google News · BlockBeats",
    "judge": "中性",
    "kind": "news"
   },
@@ -168,91 +240,19 @@
    "kind": "news"
   },
   {
+   "title": "比特币周末价格上涨至4.7万美元以上，掩盖了日益加剧的圣诞节抛售压力",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUlVSNUdGNF9ZR0RiNFR0OXdadEtsTnU2WlR3UXBsZ2NoYUcxUnFzOUlLQlp5RFg2Mk83ZW1mc3h4NGZQY0lpYzVyc0xtSDIzb0lma1dybUFyRGN6ZloxbUR3SlRmRERDd1BMWHVxVmxuU0lSM2tNUk9pbTRKYnpmQlZCaWszYnVOcjl3dzFneW9teVNRUFdEbW9DMXplODRXZW5odnlrUHp6STJZV19hVkthR21FUTFyUS0teUtQX3BIRkdwcFh0VW40Rmg1TkNZMllFUnlyRlRMZkJDbEhLV0JUZkZvdUM1cVZybnRYT0loZHgxa0cyUA?oc=5",
+   "time": "2026-12-19 22:51",
+   "ts": 1797691909000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "美国公布太空比特币挖矿专利申请：拟部署太阳能驱动的自主卫星矿机",
    "url": "https://www.chaincatcher.com/article/2314269",
    "time": "2026-12-19 22:46",
    "ts": 1797691617000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "隐私支付系统 Shielded CSV 上线比特币主网",
-   "url": "https://www.chaincatcher.com/article/2314264",
-   "time": "2026-12-19 21:35",
-   "ts": 1797687300000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Tether：必要时可动用近 200 亿美元投资组合为 USDT 补充资本",
-   "url": "https://www.chaincatcher.com/article/2314261",
-   "time": "2026-12-19 21:04",
-   "ts": 1797685499000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：UXLINK 黑客平掉 1.15 亿美元 ETH 多单，亏损 743 万美元",
-   "url": "https://www.chaincatcher.com/article/2314260",
-   "time": "2026-12-19 20:52",
-   "ts": 1797684769000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Lavarage 发布安全事件复盘：攻击者利用伪造价格从 SOL 和 USDC 池借出约 26 万美元流动性",
-   "url": "https://www.chaincatcher.com/article/2314259",
-   "time": "2026-12-19 20:39",
-   "ts": 1797683991000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：2026 年无 Meme 币市值达到 10 亿美元，下滑源于需求而非供给",
-   "url": "https://www.chaincatcher.com/article/2314258",
-   "time": "2026-12-19 20:29",
-   "ts": 1797683365000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币 DeFi 项目 BOB 宣布战略转型，计划将代币及 DAO 迁移至以太坊",
-   "url": "https://www.chaincatcher.com/article/2314254",
-   "time": "2026-12-19 19:47",
-   "ts": 1797680861000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：比特币 Ahr999 指标连续第 31 日低于关键阈值 0.3，现报 0.16",
-   "url": "https://www.chaincatcher.com/article/2314252",
-   "time": "2026-12-19 19:40",
-   "ts": 1797680401000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 现货 BTC 在 48,590 美元挂出约 806.59 万美元卖单，距现价约 3.45%",
-   "url": "https://www.chaincatcher.com/article/2314250",
-   "time": "2026-12-19 18:54",
-   "ts": 1797677646000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "EVAA Protocol：确认遭安全事件，涉及约 79.6 万枚 USDT 及 49.4 万枚 TON",
-   "url": "https://www.chaincatcher.com/article/2314249",
-   "time": "2026-12-19 18:53",
-   "ts": 1797677634000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
