@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 21:22",
- "generatedAtMs": 1797772954383,
- "lastAttempt": "2026-12-20 21:22",
- "lastAttemptMs": 1797772954383,
+ "generatedAt": "2026-12-20 21:38",
+ "generatedAtMs": 1797773931369,
+ "lastAttempt": "2026-12-20 21:38",
+ "lastAttemptMs": 1797773931369,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 549
+   "count": 545
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -150,6 +150,15 @@
    "kind": "news"
   },
   {
+   "title": "🚨[每周] 4.6 万美元是买入比特币的正确时机吗？ 比特币从8 万多美元一路暴跌，触及 42,500 美元附近的低…｜长桥证券",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ySVBpUXA5b3g1Q3lvR0xLWmI4VmZjb1BnalJuODVBcTlXLTk1SnJZb18yTXVDOXNQSWlXTnBxUWRDRnRzb0VsN0s0RUJlU1U4UFFabVdaY2VnWC0zdXdoMA?oc=5",
+   "time": "2026-12-20 21:01",
+   "ts": 1797771698000,
+   "source": "Google News · Longbridge",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Michael Saylor 再次发布比特币 Tracker 信息，或暗示增持 BTC",
    "url": "https://www.chaincatcher.com/article/2314367",
    "time": "2026-12-20 20:57",
@@ -255,15 +264,6 @@
    "ts": 1797761532000,
    "source": "Google News · BlockBeats",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 地址 0xf08193...e39e 平掉 BTC 多单 607.448 枚，名义价值 2,818.33 万美元",
-   "url": "https://www.chaincatcher.com/article/2314353",
-   "time": "2026-12-20 18:10",
-   "ts": 1797761416000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
