@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 14:34",
- "generatedAtMs": 1797748476084,
- "lastAttempt": "2026-12-20 14:34",
- "lastAttemptMs": 1797748476084,
+ "generatedAt": "2026-12-20 14:50",
+ "generatedAtMs": 1797749420974,
+ "lastAttempt": "2026-12-20 14:50",
+ "lastAttemptMs": 1797749420974,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 599
+   "count": 595
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 6,
-  "neutral": 12,
+  "bear": 5,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "数据：ETH 全网合约持仓量 24h 减少 5.05%",
+   "url": "https://www.chaincatcher.com/article/2314329",
+   "time": "2026-12-20 14:42",
+   "ts": 1797748926000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "$比特币 (BTC.CC)$ 4.65万股建仓 被套住了，请多指教",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR1VBRVdHMGxYZU9jUUsyX3UxUXoyeDR1MUo4REVrVVNCQkF6bUNVc2RZVXg3NktLaWRlSDl6OFVPSTU5N0JHSzlBSnBQbXNxSzZXbDYwSzNFZTlXamZkM28weVM2cEV1SThlNkQ4YzUzOGxmVzRpa2FMRjJkNldRbkdlYk9DM1J3T2ZMS19hczZ0MmctZVF4U0JTVUoxT05ZVE9PRg?oc=5",
    "time": "2026-12-20 14:19",
@@ -155,6 +164,15 @@
    "time": "2026-12-20 14:09",
    "ts": 1797746957000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币技术分析：卖方持续占据主导，超卖信号限制进一步下行空间",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQmdIM2d3bUc3Vllvekk3cVk3TDRFRnI3Uk5vVzllQVpaXzNUUHBuZHNCVW9lSVVhRWtraTJfWjRjRkQxNktkWkRTNkRHTTZIOWt0TTExUVFXanE3aE1CUkVJTmFDdXdjUmY4OWZlM0dQRWs3UE1OTm5qOE5oOTFaRHIxVFdWM3JLQmZjZnhObkNhYnpiZFplODlJTlh4ckFQTjVGT19BOA?oc=5",
+   "time": "2026-12-20 14:03",
+   "ts": 1797746619000,
+   "source": "Google News · Traders Union",
    "judge": "中性",
    "kind": "news"
   },
@@ -237,24 +255,6 @@
    "ts": 1797735484000,
    "source": "Google News · Moomoo",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Binance 永续 BTC 在 46,620 美元挂出约 525 万美元卖单",
-   "url": "https://www.chaincatcher.com/article/2314310",
-   "time": "2026-12-20 10:54",
-   "ts": 1797735288000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "某交易所已申请破产。您该如何维护自己的债权？",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTWRPZGkyM256NXRXSnhpVUptNUM3X1BKNnAycF8xRkRUYkdTSVN6d1hQNFJXTFNXb2NsOFRROEFrZG1JM0FldW9odWJUSHpjRVZaMXpINmZodTdXVEhtSE1pR292QnRPNk1jdXRCV25SaV9fbFlzbDZEX1psbC1ScmhOU3ppajNuRERYcXJtTzhseDVqWVhNSHgzaGV0eGcyTVZwTm02a3RsV1dLM3QzRW1CUW16RkFSTlQ5UzZPLTM0SnVm?oc=5",
-   "time": "2026-12-20 10:46",
-   "ts": 1797734760000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
    "kind": "news"
   },
   {
