@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 20:50",
- "generatedAtMs": 1797771039306,
- "lastAttempt": "2026-12-20 20:50",
- "lastAttemptMs": 1797771039306,
+ "generatedAt": "2026-12-20 21:06",
+ "generatedAtMs": 1797771973867,
+ "lastAttempt": "2026-12-20 21:06",
+ "lastAttemptMs": 1797771973867,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 556
+   "count": 552
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
-  "bear": 7,
+  "bull": 1,
+  "bear": 6,
   "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Michael Saylor 再次发布比特币 Tracker 信息，或暗示增持 BTC",
+   "url": "https://www.chaincatcher.com/article/2314367",
+   "time": "2026-12-20 20:57",
+   "ts": 1797771461000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Cryptoquant首席执行官警告称，比特币正等待标普500指数触及宏观底部",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaElBaDQzem5iWS1pWmpuM19GTHE3dmpxTjJzLWpqaENIZ2ljd3BOc0RTdXJpUHJaaERsRXFuWnA1cWpXRGplWXZhQzB5ZmhraU5BTFZDeFNMeC1GZHA1NFMwQ3RDYWI3RERQVmRWQmowSG1JaDBuQ25BOWZyRlVfYU16YXJXUmk2SGtRUGd2Q2VRSFpBT0JvWmV2RGgxRU1vZ2xBTXZtd0M4aWFIUVhvQjB3ZWdVZGwzRXo1UWdCamd2WkMtZTgxUW81SUNERUo4LWc3ZU1DSEJMYUdTSkVPZUh3Umc2WjctYU9oQ090a1lvUFNa?oc=5",
    "time": "2026-12-20 20:33",
@@ -204,6 +213,15 @@
    "kind": "news"
   },
   {
+   "title": "今日比特币：徘徊于4.6万美元，美国现货比特币ETF年内净流出75.5亿美元",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pY0hXbUx6WmMyeE5pQV9QWFVPS0xjSXcza3NJTk9lSEk1eGc3d0RiR3R0bHhGZkRCZHF5TXVBdjNaOFhEb1p3dzZtVmJDNGNncFhZ?oc=5",
+   "time": "2026-12-20 18:27",
+   "ts": 1797762422000,
+   "source": "Google News · FX168财经",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "比特币一年腰斩，从9.8万跌至4.1万美元",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUHpsNDl6NUliMUNfcmR6SG9ZdG9NUVFBdjhsXzlVQndjbVdxNXB6WUFLWHJEUkFVN1I3akxrSWxzdFE5YUNCdzh3NloyQ2NLQmdMZkNEdXVmSWtwMmUxdWRPaloteEI3eTQxWDRxZS1aY1dkRHZ5UDlpejEyTFA2TklGR05FeTYyUnhGQW42cndGQXpqaThCVUNEOWdoYlZnMVp0OFVob0piRmh6X29PdFRDUHFINkVaMjVMSURaRQ?oc=5",
    "time": "2026-12-20 18:13",
@@ -246,24 +264,6 @@
    "ts": 1797760260000,
    "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析师：约 561 万枚比特币面临潜在量子攻击风险，攻击获利门槛或为 9300 枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2314350",
-   "time": "2026-12-20 17:36",
-   "ts": 1797759413000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "彭博：比特币投资者账面亏损已超4000亿美元，规模为2022年熊市峰值两倍",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcFFwN09GVExEYW9YMVdDbzFZZ3VJX25wZFR6YUtVeExqM05VYzRHaEs0dFEydTRBVWVzSDBKZUU1UnpIdFpzR0FvTldERXE4ZS1iNnlhVGRmSlVDcllRWmFDQU80ZF80aHprWFNHRk84MGhhb05MeFdCQXk1eExSbEZCTkQxUlJmNnY2dWJzOXN2Z2NBZURfUXlVWnVlNmtJSHBRRjNKczRPSDBzMDVvak9SMFlNLVZLdFE?oc=5",
-   "time": "2026-12-20 17:30",
-   "ts": 1797759006000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
    "kind": "news"
   },
   {
