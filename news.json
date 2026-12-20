@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-20 08:42",
- "generatedAtMs": 1797727325098,
- "lastAttempt": "2026-12-20 08:42",
- "lastAttemptMs": 1797727325098,
- "fetchOk": true,
- "partial": false,
+ "generatedAt": "2026-12-20 08:52",
+ "generatedAtMs": 1797727940053,
+ "lastAttempt": "2026-12-20 08:52",
+ "lastAttemptMs": 1797727940053,
+ "fetchOk": false,
+ "partial": true,
  "sources": [
   {
    "name": "OKX 官方公告",
@@ -14,12 +14,12 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 653
+   "count": 651
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "name": "Cointelegraph",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 4,
-  "bear": 4,
-  "neutral": 10,
+  "overall": "偏空",
+  "bull": 1,
+  "bear": 3,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "比特币核心开发者 Matt Corallo：质疑 Hashstone 提案安全模型",
+   "url": "https://www.chaincatcher.com/article/2314294",
+   "time": "2026-12-20 08:47",
+   "ts": 1797727667000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "奥地利 Raiffeisen 银行测试 USDC 用于企业跨境支付",
    "url": "https://www.chaincatcher.com/article/2314292",
    "time": "2026-12-20 08:35",
@@ -177,30 +186,12 @@
    "kind": "news"
   },
   {
-   "title": "比特币迈向2027年的十大阻力与助力",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUG1Tc3lNeGd1bVZYTG9Nd2VoNm8xSHpzcTM0QVhfcTh3MWV1REZIb2twbkNwaWlvUVpSRy03ZUo1LURaSjdpaEFLRjU1SFE4anY1bmE5WnZWVkNGQ19nRmpaZW1mXzg0clBpejJ0Nkh0bmMyU1AteEZMc1BVbVpobkU1UHZ3a3QtUGxJR29FNFBqR0MwUkpV?oc=5",
-   "time": "2026-12-20 06:53",
-   "ts": 1797720790000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "以太坊核心开发者：Glamsterdam 升级时间表发布",
    "url": "https://www.chaincatcher.com/article/2314284",
    "time": "2026-12-20 06:25",
    "ts": 1797719150000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美联储利率指引及风险偏好受限，推动以太坊走高",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVpMVmZESVNhOWJXQm9JVnA4dEstRVM1dGR1QjRkaDRRNGMzeW51R3g5NUdnSGVUNWtBcmRTTXpxWnkzd2Z3WnJiM2w3NXkxanlBeDZULXI5NXZJYTJZNzhvSWhWMFBSbmRtTnRMa3NhMjA4VmJybkNwMlUtYzI4T0wyT1Z6MVd4Yi1ORVh4YUROdDF1bDdJU2xaZw?oc=5",
-   "time": "2026-12-20 05:51",
-   "ts": 1797717101000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -222,38 +213,47 @@
    "kind": "news"
   },
   {
-   "title": "Adam Back正在买入比特币，预计量子问题最早可在第一季度得到解决",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFRINk5iSmpheW9hWWdsbmtRaF9IMDlpRWY3Z0FfdFAyMk1kTWJDbnNEVXRIa0NoLU1tcm9LV3laR3Mza0sxWXJ1RjFWdzBwNG54NmoydDFpek9MUk9UOGtPd3hmd0M3V3pBaDJtSWFrVlRibmRhMlh3MXpZUkh2QTFva0RIZ01yLXFlNWhpNjV5QQ?oc=5",
-   "time": "2026-12-20 04:00",
-   "ts": 1797710400000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏多",
+   "title": "比特币核心开发者：量子升级方案被简化，Waystone 仅提供可选迁移",
+   "url": "https://www.chaincatcher.com/article/2314277",
+   "time": "2026-12-20 00:04",
+   "ts": 1797696252000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "麦克格隆再次重申其关于2027年比特币将暴跌至1万美元的预测",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbUJQZmZlXzBMNDZQUE4zQU1XVS1lNjNJTzN2NW52Wkg4VGI1WDZYOUJCMDE5N2J0VThiUDJITGMyYXYwVVhSTy15SEJEZWxYT3ppUzdHbU82V2tWTmtjMkdFdUdRdzBFZEZSOTdnM1hIc1BUQ0VjMFVpRXpmTGtWVGVPcFNVZVdLOTE4LVpBUkFuUHNMQlpkdzQ2dW9fVExnWjBkajFXYWNjMkFyVDlIT1ZIZ3ZGU2tmbkpVSmRfZFpZaG9obTh0ZmpWTnpPUy1zM3d0a0ZUMmZCU1dJM2Z6VHdjWjNvZw?oc=5",
-   "time": "2026-12-20 03:35",
-   "ts": 1797708937000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
+   "title": "CryptoQuant 创始人：比特币或需等待宏观市场触底，建议 2 月前逐步建立长期仓位",
+   "url": "https://www.chaincatcher.com/article/2314274",
+   "time": "2026-12-19 23:43",
+   "ts": 1797695036000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "现在是买入比特币的好时机吗？Strive首席执行官Matt Cole表示是",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmlRSGF0cXdkNFlvelhiZWtOWllFSlk0WlVSMDBYeTZVcWgwV3hSUUdUUzZyWDVYQlR4ZGVkcFlUZkNUalM4QTE4eFNXQ2JOVVllQ2V5RnpNbW5YTVIwTU9UZ3c2TlFuRDFsdHRJdVRoVkhTb09jWnp4ZXAtbEVWcXBNSzAxX2dYTGMzbkd3MA?oc=5",
-   "time": "2026-12-20 03:00",
-   "ts": 1797706800000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏多",
+   "title": "数据：BTC 全网合约持仓量 24h 增长 5.52%",
+   "url": "https://www.chaincatcher.com/article/2314273",
+   "time": "2026-12-19 23:42",
+   "ts": 1797694925000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "SEC废除21年股票规则 代币化股票获准",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3Y3VE9Cb2txTHg5RWNEV0NnYkdTTE42N205V2RBd09sN0VEVFlsYl9vVHFOcjRjQUktRnhSN0pYM0V1SFVYWjlPcWg5SENLcFNyY3hSQ1R3UDh6UVg3Nm5Za1ROVXdnTUZEb09TZVR5NGYxYjRqdmZzQUIwMkdBMW9TNk1scThkRHA5NzJZb2NLSXJqSDl6WjRZd01BWFh4NlM1UWdVRzlEQVVhU01TVTdB?oc=5",
-   "time": "2026-12-20 01:50",
-   "ts": 1797702655000,
-   "source": "Google News · Bitcoin News",
+   "title": "富兰克林邓普顿成为最大代币化美债发行方，链上资产规模达 32 亿美元",
+   "url": "https://www.chaincatcher.com/article/2314270",
+   "time": "2026-12-19 22:51",
+   "ts": 1797691915000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美国公布太空比特币挖矿专利申请：拟部署太阳能驱动的自主卫星矿机",
+   "url": "https://www.chaincatcher.com/article/2314269",
+   "time": "2026-12-19 22:46",
+   "ts": 1797691617000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
