@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 20:11",
- "generatedAtMs": 1797768677078,
- "lastAttempt": "2026-12-20 20:11",
- "lastAttemptMs": 1797768677078,
+ "generatedAt": "2026-12-20 20:28",
+ "generatedAtMs": 1797769691037,
+ "lastAttempt": "2026-12-20 20:28",
+ "lastAttemptMs": 1797769691037,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 564
+   "count": 563
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 9,
-  "neutral": 9,
+  "bear": 7,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "The Rollup 联创：预测 Robinhood Chain 将强势回归并继续推动代币化公关",
+   "url": "https://www.chaincatcher.com/article/2314365",
+   "time": "2026-12-20 20:23",
+   "ts": 1797769399000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-20 20:15",
+   "ts": 1797768900000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "分析：币安冻结的 992 万 USDT 来自金贝钱包热钱包，币安风控“合理”",
@@ -249,15 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币投资者账面浮亏超 4000 亿美元，约为 2022 年熊市峰值的两倍",
-   "url": "https://www.chaincatcher.com/article/2314348",
-   "time": "2026-12-20 17:22",
-   "ts": 1797758523000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-20 17:05",
@@ -281,15 +290,6 @@
    "time": "2026-12-19 13:30",
    "ts": 1797658200000,
    "source": "The Block",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Binance restricts KuCoin transactions following EU sanctions",
-   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-19 06:05",
-   "ts": 1797631548000,
-   "source": "Cointelegraph",
    "judge": "偏空",
    "kind": "news"
   }
