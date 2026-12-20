@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 22:10",
- "generatedAtMs": 1797775844794,
- "lastAttempt": "2026-12-20 22:10",
- "lastAttemptMs": 1797775844794,
+ "generatedAt": "2026-12-20 22:27",
+ "generatedAtMs": 1797776821150,
+ "lastAttempt": "2026-12-20 22:27",
+ "lastAttemptMs": 1797776821150,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 533
+   "count": 535
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 6,
-  "neutral": 10,
+  "bear": 7,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,10 +132,19 @@
    "kind": "okx"
   },
   {
-   "title": "$比特币 (BTC.CC)$ 赶紧止盈",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObTh3REhqRTVZaG10bHFTU2VTTFVmNXJfeUZ1RDJxUjYxeFZEekd3NDZsYWNZRXpOY3ZVZTEtM2hKLVR3WERQTDdyazRXS1FlcWIyUFlkaDRMcnFrZ1NadS1WNnpYZmc4czA4aklCYXY0cW5BaVhVOWNPWHk3SVVmSUEtcERrdnBDR1B0YXJmNmdiZVJodTBRbFdR?oc=5",
-   "time": "2026-12-20 22:01",
-   "ts": 1797775279000,
+   "title": "2026 年加密盗窃创历史新高：超 100 亿美元被盗，近 80 亿美元流向涉朝黑客",
+   "url": "https://www.chaincatcher.com/article/2314376",
+   "time": "2026-12-20 22:10",
+   "ts": 1797775843000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ 暂时触及支撑线，后续视明日走势再作判断",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0h6SFRGdFg4MDMyUTEweTZiLUZadmJvNDd5UURDZFBFTmhzRks3bzk5WTNlb1RhcVBwYi1pa21MS3FrVVB4VkQyMEpEVXdlbHpWOHY5LU55WGp0cThudnNEV1ptZXotX1hVTHNSamUydUlNakRnM2I4cUd3V1cyN05hQlI1YlI4U2kxNkhwQ3BWdks0V1czSDNqTXJOa1ZwdjNEdUhhcHVDZzg?oc=5",
+   "time": "2026-12-20 22:09",
+   "ts": 1797775760000,
    "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
@@ -255,15 +264,6 @@
    "ts": 1797763320000,
    "source": "Google News · 吴说",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase CEO 分享三大创业方法，从宏大愿景到解决真实需求",
-   "url": "https://www.chaincatcher.com/article/2314356",
-   "time": "2026-12-20 18:30",
-   "ts": 1797762629000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
