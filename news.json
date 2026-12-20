@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 17:25",
- "generatedAtMs": 1797758757801,
- "lastAttempt": "2026-12-20 17:25",
- "lastAttemptMs": 1797758757801,
+ "generatedAt": "2026-12-20 18:07",
+ "generatedAtMs": 1797761273746,
+ "lastAttempt": "2026-12-20 18:07",
+ "lastAttemptMs": 1797761273746,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 583
+   "count": 575
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 5,
-  "neutral": 12,
+  "bear": 6,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "分析师：约 561 万枚比特币面临潜在量子攻击风险，攻击获利门槛或为 9300 枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2314350",
+   "time": "2026-12-20 17:36",
+   "ts": 1797759413000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "彭博：比特币投资者账面亏损已超4000亿美元，规模为2022年熊市峰值两倍",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcFFwN09GVExEYW9YMVdDbzFZZ3VJX25wZFR6YUtVeExqM05VYzRHaEs0dFEydTRBVWVzSDBKZUU1UnpIdFpzR0FvTldERXE4ZS1iNnlhVGRmSlVDcllRWmFDQU80ZF80aHprWFNHRk84MGhhb05MeFdCQXk1eExSbEZCTkQxUlJmNnY2dWJzOXN2Z2NBZURfUXlVWnVlNmtJSHBRRjNKczRPSDBzMDVvak9SMFlNLVZLdFE?oc=5",
+   "time": "2026-12-20 17:30",
+   "ts": 1797759006000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "比特币投资者账面浮亏超 4000 亿美元，约为 2022 年熊市峰值的两倍",
    "url": "https://www.chaincatcher.com/article/2314348",
    "time": "2026-12-20 17:22",
@@ -164,6 +182,15 @@
    "time": "2026-12-20 17:05",
    "ts": 1797757500000,
    "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BTC在两次快照之间的CMC100权重变动-1.46个百分点| 头条资讯",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EanlCNkhGOWhISkV1Zl9JdTJBcnJMMzVSc3JTNVVUeGFUNkcwVkFuQU1PbU9ocjhSdno0VjRYRFR5Ri1aMW1ZempHZjVIMzJlbWkyUGZGNEVWN3NVbnkwcFQzZnhmS3hMTDcxaTZQU0pxendP?oc=5",
+   "time": "2026-12-20 17:03",
+   "ts": 1797757380000,
+   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
@@ -246,33 +273,6 @@
    "ts": 1797748963000,
    "source": "Google News · Traders Union",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 全网合约持仓量 24h 减少 5.05%",
-   "url": "https://www.chaincatcher.com/article/2314329",
-   "time": "2026-12-20 14:42",
-   "ts": 1797748926000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊基金会：BN254 警告后 Tornado Cash 净流出约 1.18 亿美元，保障资金降至 3.68 亿美元",
-   "url": "https://www.chaincatcher.com/article/2314328",
-   "time": "2026-12-20 14:15",
-   "ts": 1797747301000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "某巨鲸平仓5642万美元BTC和ETH多单，盈利33.69万美元",
-   "url": "https://www.chaincatcher.com/article/2314327",
-   "time": "2026-12-20 14:09",
-   "ts": 1797746957000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
