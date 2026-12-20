@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 22:43",
- "generatedAtMs": 1797777812018,
- "lastAttempt": "2026-12-20 22:43",
- "lastAttemptMs": 1797777812018,
+ "generatedAt": "2026-12-20 23:04",
+ "generatedAtMs": 1797779098419,
+ "lastAttempt": "2026-12-20 23:04",
+ "lastAttemptMs": 1797779098419,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 531
+   "count": 529
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 7,
+  "bull": 3,
+  "bear": 6,
   "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,21 +132,48 @@
    "kind": "okx"
   },
   {
+   "title": "$比特币 (BTC.CC)$ 4小时级别底部填坑， 止损猎杀完全触发",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hTTk4T2hWWU1UQmRucEJaaVU1NjhsZFZXRk1ITmV2cUN2Mmo0akM4Rm12Y3dxdUVZbThjQzVWVFBjeXVMcVJvc2hISU8zR0VKNnVOLWJkX2hWd2Znb0hackFFT1didlZrLXltZWhEY0NMSlFpZ1g1Z3pzRFVMQQ?oc=5",
+   "time": "2026-12-20 22:54",
+   "ts": 1797778475000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+   "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+   "time": "2026-12-20 22:53",
+   "ts": 1797778430000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "迈克尔·塞勒暗示Strategy将在圣诞节前第八次连续买入比特币",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWGRIUlNUUlJxWWV1VVNCeE8teVB0UTRLcGV4UWRxWGJQcS1sSUZrRTBCTXRPWHpQTWxtWG9JbnRHVTFvSXJRVFZocUVVWGk5ek1EMDZGQTNDRTIxdENEOURyXzAzZTh3d1htQ19GTUxETXVyZDZTZ0ZuYXFCVy16RnVqeXVKOXM0TTFkc1lMN0ZxYzJjVVEya1RSVENNanJhdXh0RlFkbUtEZXFwem5HdFY5amFjSWRLQklMZm1JN0VWcXF1Z1JieF9OV1I?oc=5",
+   "time": "2026-12-20 22:53",
+   "ts": 1797778382000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 全网合约持仓量 24h 减少 5.36%",
+   "url": "https://www.chaincatcher.com/article/2314381",
+   "time": "2026-12-20 22:42",
+   "ts": 1797777724000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Coldcard 黑客攻击中 73% 被盗比特币仍未移动，总计约 1836.79 枚比特币被盗",
    "url": "https://www.chaincatcher.com/article/2314380",
    "time": "2026-12-20 22:32",
    "ts": 1797777121000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$ 这也行啊 ？？[惊讶][惊讶]",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMG84bjY0T1hfdGg4MXJ5Zzk2ZUhPV3VETGl4SUJDMk9zejhGN2JhemR0RUprM0FqZHFZRXpCOUpHaEdWWm5PaDVQV2x2YkhqWmE2emNXRGVMYXlTQVVjaXhvZmtKRjdQcDhuS0xiQWVfX3JMaFNkSDdyaUd4bUhBSTVnd2VKUU9mYWRlUjZjZlAwQQ?oc=5",
-   "time": "2026-12-20 22:24",
-   "ts": 1797776689000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -240,29 +267,11 @@
    "kind": "news"
   },
   {
-   "title": "The Rollup 联创：预测 Robinhood Chain 将强势回归并继续推动代币化公关",
-   "url": "https://www.chaincatcher.com/article/2314365",
-   "time": "2026-12-20 20:23",
-   "ts": 1797769399000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-20 20:15",
    "ts": 1797768900000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析：币安冻结的 992 万 USDT 来自金贝钱包热钱包，币安风控“合理”",
-   "url": "https://www.chaincatcher.com/article/2314362",
-   "time": "2026-12-20 19:57",
-   "ts": 1797767875000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -282,15 +291,6 @@
    "ts": 1797752580000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
-   "time": "2026-12-19 13:30",
-   "ts": 1797658200000,
-   "source": "The Block",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
