@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 02:09",
- "generatedAtMs": 1797790196574,
- "lastAttempt": "2026-12-21 02:09",
- "lastAttemptMs": 1797790196574,
+ "generatedAt": "2026-12-21 02:25",
+ "generatedAtMs": 1797791135271,
+ "lastAttempt": "2026-12-21 02:25",
+ "lastAttemptMs": 1797791135271,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+   "time": "2026-12-21 02:12",
+   "ts": 1797790328000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Doge 代币桥攻击者套现约 208 万美元，出售约 1000 亿枚铸造 DOGE",
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-20 17:05",
    "ts": 1797757500000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-   "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-20 15:43",
-   "ts": 1797752580000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
