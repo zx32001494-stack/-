@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 23:04",
- "generatedAtMs": 1797779098419,
- "lastAttempt": "2026-12-20 23:04",
- "lastAttemptMs": 1797779098419,
+ "generatedAt": "2026-12-20 23:15",
+ "generatedAtMs": 1797779754947,
+ "lastAttempt": "2026-12-20 23:15",
+ "lastAttemptMs": 1797779754947,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 529
+   "count": 527
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 6,
-  "neutral": 9,
+  "bear": 5,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Michael Saylor：比特币无需仓促推进后量子升级",
+   "url": "https://www.chaincatcher.com/article/2314383",
+   "time": "2026-12-20 23:14",
+   "ts": 1797779698000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "$比特币 (BTC.CC)$ 4小时级别底部填坑， 止损猎杀完全触发",
@@ -255,15 +264,6 @@
    "ts": 1797771461000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Cryptoquant首席执行官警告称，比特币正等待标普500指数触及宏观底部",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaElBaDQzem5iWS1pWmpuM19GTHE3dmpxTjJzLWpqaENIZ2ljd3BOc0RTdXJpUHJaaERsRXFuWnA1cWpXRGplWXZhQzB5ZmhraU5BTFZDeFNMeC1GZHA1NFMwQ3RDYWI3RERQVmRWQmowSG1JaDBuQ25BOWZyRlVfYU16YXJXUmk2SGtRUGd2Q2VRSFpBT0JvWmV2RGgxRU1vZ2xBTXZtd0M4aWFIUVhvQjB3ZWdVZGwzRXo1UWdCamd2WkMtZTgxUW81SUNERUo4LWc3ZU1DSEJMYUdTSkVPZUh3Umc2WjctYU9oQ090a1lvUFNa?oc=5",
-   "time": "2026-12-20 20:33",
-   "ts": 1797770030000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
    "kind": "news"
   },
   {
