@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 10:54",
- "generatedAtMs": 1797735270821,
- "lastAttempt": "2026-12-20 10:54",
- "lastAttemptMs": 1797735270821,
+ "generatedAt": "2026-12-20 11:10",
+ "generatedAtMs": 1797736230104,
+ "lastAttempt": "2026-12-20 11:10",
+ "lastAttemptMs": 1797736230104,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 620
+   "count": 614
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 4,
-  "neutral": 13,
+  "bear": 6,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "比特币投资者帐面亏损增至逾3.1万亿元为熊市时期两倍｜即时新闻｜产经｜on.cc东网",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZE9ka0hRNjB1VTBDOGF5N0dPQmtoZDVndzItLU1rR2JEWnhwdkk5c2tiLXplMFYzNzNXdEliRFB6SjZ6V2JrM3dIcG9LcDNOWTZIWUJZMDl3Y01CSTA5cUtIT0ZxVXdOOTdEMmw3MnJ3eG8ta2NRSWotSTFBUHNsNW5XZ0JuWTZic05KMGQya3ppa0k?oc=5",
+   "time": "2026-12-20 11:09",
+   "ts": 1797736173000,
+   "source": "Google News · on.cc東網",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：现货比特币ETF年内净流出已达75.5亿美元，总净资产缩水过半",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUk4WFlUR3hLWjZDdUNjX1BrT2FrNEZTU1lGVVRORHhyZ3ZwT3lreS1BREdVU1o3Nkt1YVZmT0ZNMHhVX3BkNzFXbnAwdWpiUjYyWFlfOHpyREljUGRtQzlWYnIyRW4tNzE2VzI5M1d2eUFIS1ZGMElvemdUUWJ0UnNNVQ?oc=5",
+   "time": "2026-12-20 10:58",
+   "ts": 1797735509000,
+   "source": "Google News · CryptoRank",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "pension-usdt.eth昨日开立比特币和XYZ100空头头寸，持仓价值超过$3,400万。",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONFVKRGRENXltWFlSSHA3cHZvLXR4eWh5U05OUjZMWWhXZGZjeXZIeFFGXzhPQzVTUUplbWNSYTJiQUxOSXdZNWZoNm80ZTRwZEtnaFVPMlNMd21ZTnR4cW5Zdkc2bUF1aUI0emN0UkZxWW5sT2pkY3gyUENjTmtiSFZvOV9EV3lNZ1JIMTEyZWNSblVWdlBxZDdVWlJ6MEFMdGdFckNYNlR5dkRCaWVtQ1pqWGYxaVlxUmlHNA?oc=5",
+   "time": "2026-12-20 10:58",
+   "ts": 1797735484000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Binance 永续 BTC 在 46,620 美元挂出约 525 万美元卖单",
+   "url": "https://www.chaincatcher.com/article/2314310",
+   "time": "2026-12-20 10:54",
+   "ts": 1797735288000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "山寨币近期表现突出，Altcoin Season Index 报 57",
    "url": "https://www.chaincatcher.com/article/2314309",
    "time": "2026-12-20 10:38",
@@ -218,42 +254,6 @@
    "time": "2026-12-20 08:43",
    "ts": 1797727385000,
    "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "奥地利 Raiffeisen 银行测试 USDC 用于企业跨境支付",
-   "url": "https://www.chaincatcher.com/article/2314292",
-   "time": "2026-12-20 08:35",
-   "ts": 1797726930000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸从币安提取约 1923 枚 ETH，价值 297 万美元",
-   "url": "https://www.chaincatcher.com/article/2314290",
-   "time": "2026-12-20 08:31",
-   "ts": 1797726707000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "欧盟委员会：要求波兰和罗马尼亚在两个月内完善加密监管法规以符合 MiCA 相关要求",
-   "url": "https://www.chaincatcher.com/article/2314287",
-   "time": "2026-12-20 08:25",
-   "ts": 1797726359000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 近端买盘更厚，Binance 永续买盘 2,206.36 万美元，比卖盘多 373.62 万美元",
-   "url": "https://www.chaincatcher.com/article/2314286",
-   "time": "2026-12-20 08:00",
-   "ts": 1797724841000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
