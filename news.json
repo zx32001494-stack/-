@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 12:55",
- "generatedAtMs": 1797742543679,
- "lastAttempt": "2026-12-20 12:55",
- "lastAttemptMs": 1797742543679,
+ "generatedAt": "2026-12-20 13:05",
+ "generatedAtMs": 1797743148210,
+ "lastAttempt": "2026-12-20 13:05",
+ "lastAttemptMs": 1797743148210,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 608
+   "count": 607
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Hyperliquid 地址 0x3ff54f...f705 当前持有 BTC 空单 934.673 枚，名义价值 4,333.39 万美元",
+   "url": "https://www.chaincatcher.com/article/2314325",
+   "time": "2026-12-20 12:55",
+   "ts": 1797742538000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Strategy 投资者关系主管：公司曾过量发行 STRC",
    "url": "https://www.chaincatcher.com/article/2314324",
    "time": "2026-12-20 12:05",
@@ -244,15 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2314302",
    "time": "2026-12-20 09:26",
    "ts": 1797730006000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "瑞典警方：今年 8 月以来发生约 20 起涉加密货币抢劫事件，超 60 人被捕",
-   "url": "https://www.chaincatcher.com/article/2314298",
-   "time": "2026-12-20 09:21",
-   "ts": 1797729715000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
