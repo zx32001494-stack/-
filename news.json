@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 10:24",
- "generatedAtMs": 1797733469734,
- "lastAttempt": "2026-12-20 10:24",
- "lastAttemptMs": 1797733469734,
+ "generatedAt": "2026-12-20 10:40",
+ "generatedAtMs": 1797734427827,
+ "lastAttempt": "2026-12-20 10:40",
+ "lastAttemptMs": 1797734427827,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 627
+   "count": 622
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 2,
-  "bear": 3,
+  "overall": "偏空",
+  "bull": 1,
+  "bear": 4,
   "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "山寨币近期表现突出，Altcoin Season Index 报 57",
+   "url": "https://www.chaincatcher.com/article/2314309",
+   "time": "2026-12-20 10:38",
+   "ts": 1797734304000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊白帽救援阻止黑客窃取 2048 枚 ETH，受害者正寻求 Lido DAO 补偿",
+   "url": "https://www.chaincatcher.com/article/2314308",
+   "time": "2026-12-20 10:37",
+   "ts": 1797734279000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "数据：Hyperliquid 自 2024 年以来回购 15.4 亿美元代币",
@@ -236,24 +254,6 @@
    "time": "2026-12-20 08:00",
    "ts": 1797724841000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "早报｜以太坊过去 24 小时上涨 3.2%；VELO 约 8.292 亿枚代币从 Stellar 账户未经授权转出",
-   "url": "https://www.chaincatcher.com/article/2314285",
-   "time": "2026-12-20 08:00",
-   "ts": 1797724812000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币迈向2027年的十大阻力与助力",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUG1Tc3lNeGd1bVZYTG9Nd2VoNm8xSHpzcTM0QVhfcTh3MWV1REZIb2twbkNwaWlvUVpSRy03ZUo1LURaSjdpaEFLRjU1SFE4anY1bmE5WnZWVkNGQ19nRmpaZW1mXzg0clBpejJ0Nkh0bmMyU1AteEZMc1BVbVpobkU1UHZ3a3QtUGxJR29FNFBqR0MwUkpV?oc=5",
-   "time": "2026-12-20 06:53",
-   "ts": 1797720790000,
-   "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
   },
