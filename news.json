@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 16:49",
- "generatedAtMs": 1797756592743,
- "lastAttempt": "2026-12-20 16:49",
- "lastAttemptMs": 1797756592743,
+ "generatedAt": "2026-12-20 17:05",
+ "generatedAtMs": 1797757549565,
+ "lastAttempt": "2026-12-20 17:05",
+ "lastAttemptMs": 1797757549565,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 583
+   "count": 584
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Coinbase：美国客户须于 2027 年 1 月 1 日前提交 W-9",
+   "url": "https://www.chaincatcher.com/article/2314342",
+   "time": "2026-12-20 16:50",
+   "ts": 1797756651000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "比特币长期持有者近 30 天累计转移超 184 万枚 BTC，创 2020 年以来新高",
@@ -254,15 +263,6 @@
    "time": "2026-12-20 13:48",
    "ts": 1797745680000,
    "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "巴西法院要求“比特币法老”妻子 30 日内交出加密钱包私钥及助记词，以换取解除羁押",
-   "url": "https://www.chaincatcher.com/article/2314326",
-   "time": "2026-12-20 13:40",
-   "ts": 1797745256000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
