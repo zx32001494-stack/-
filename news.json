@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 14:24",
- "generatedAtMs": 1797747872011,
- "lastAttempt": "2026-12-20 14:24",
- "lastAttemptMs": 1797747872011,
+ "generatedAt": "2026-12-20 14:34",
+ "generatedAtMs": 1797748476084,
+ "lastAttempt": "2026-12-20 14:34",
+ "lastAttemptMs": 1797748476084,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 600
+   "count": 599
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "$比特币 (BTC.CC)$ 4.65万股建仓 被套住了，请多指教",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR1VBRVdHMGxYZU9jUUsyX3UxUXoyeDR1MUo4REVrVVNCQkF6bUNVc2RZVXg3NktLaWRlSDl6OFVPSTU5N0JHSzlBSnBQbXNxSzZXbDYwSzNFZTlXamZkM28weVM2cEV1SThlNkQ4YzUzOGxmVzRpa2FMRjJkNldRbkdlYk9DM1J3T2ZMS19hczZ0MmctZVF4U0JTVUoxT05ZVE9PRg?oc=5",
+   "time": "2026-12-20 14:19",
+   "ts": 1797747596000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "以太坊基金会：BN254 警告后 Tornado Cash 净流出约 1.18 亿美元，保障资金降至 3.68 亿美元",
    "url": "https://www.chaincatcher.com/article/2314328",
    "time": "2026-12-20 14:15",
@@ -246,15 +255,6 @@
    "ts": 1797734760000,
    "source": "Google News · Bitcoin News",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "山寨币近期表现突出，Altcoin Season Index 报 57",
-   "url": "https://www.chaincatcher.com/article/2314309",
-   "time": "2026-12-20 10:38",
-   "ts": 1797734304000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
