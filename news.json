@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 21:06",
- "generatedAtMs": 1797771973867,
- "lastAttempt": "2026-12-20 21:06",
- "lastAttemptMs": 1797771973867,
+ "generatedAt": "2026-12-20 21:22",
+ "generatedAtMs": 1797772954383,
+ "lastAttempt": "2026-12-20 21:22",
+ "lastAttemptMs": 1797772954383,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 552
+   "count": 549
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 6,
-  "neutral": 11,
+  "bear": 7,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Peter Schiff：比特币历次熊市低点均高于前一周期，跌破 1.55 万美元将打破规律",
+   "url": "https://www.chaincatcher.com/article/2314369",
+   "time": "2026-12-20 21:19",
+   "ts": 1797772789000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "天桥资本创始人：OpenAI 论文与 P-521 后门不构成比特币威胁",
+   "url": "https://www.chaincatcher.com/article/2314368",
+   "time": "2026-12-20 21:16",
+   "ts": 1797772610000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Michael Saylor 再次发布比特币 Tracker 信息，或暗示增持 BTC",
@@ -245,24 +263,6 @@
    "time": "2026-12-20 18:10",
    "ts": 1797761416000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析：比特币量子风险敞口降至28%，约1300亿美元BTC集中于1096个暴露地址",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vbFl1TkhiQ0thclE3STVVUGVPRndUdlhMaUF4dXp5bXRNb1V6MXhUQm5xMUtLa041UzZuYmtEa0NhVDhrd2t6V0VRSHpFRHVFNU9mcXRB?oc=5",
-   "time": "2026-12-20 18:00",
-   "ts": 1797760834000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "重磅！比特币长期持有者30天移动184万枚BTC，创2020年以来最高纪录",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoOVE4dGVVZkJkUWFvZTN4aWdjamY4T3RmVGlkT0tuWTA5c0VSdy1KWFJqRG1ObVEtQXVHMGFJY1RCRlNQOHlGN1UxOGdGQQ?oc=5",
-   "time": "2026-12-20 17:51",
-   "ts": 1797760260000,
-   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
    "kind": "news"
   },
