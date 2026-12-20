@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 16:39",
- "generatedAtMs": 1797755988322,
- "lastAttempt": "2026-12-20 16:39",
- "lastAttemptMs": 1797755988322,
+ "generatedAt": "2026-12-20 16:49",
+ "generatedAtMs": 1797756592743,
+ "lastAttempt": "2026-12-20 16:49",
+ "lastAttemptMs": 1797756592743,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 582
+   "count": 583
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 2,
   "bear": 4,
-  "neutral": 13,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "比特币长期持有者近 30 天累计转移超 184 万枚 BTC，创 2020 年以来新高",
+   "url": "https://www.chaincatcher.com/article/2314340",
+   "time": "2026-12-20 16:39",
+   "ts": 1797755942000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "Galaxy 研究主管解读美 SEC 废除股票交易规则：或为链上股票交易带来变革",
@@ -253,15 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2314326",
    "time": "2026-12-20 13:40",
    "ts": 1797745256000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 地址 0x3ff54f...f705 当前持有 BTC 空单 934.673 枚，名义价值 4,333.39 万美元",
-   "url": "https://www.chaincatcher.com/article/2314325",
-   "time": "2026-12-20 12:55",
-   "ts": 1797742538000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
