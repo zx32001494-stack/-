@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 11:26",
- "generatedAtMs": 1797737198072,
- "lastAttempt": "2026-12-20 11:26",
- "lastAttemptMs": 1797737198072,
+ "generatedAt": "2026-12-20 11:36",
+ "generatedAtMs": 1797737802270,
+ "lastAttempt": "2026-12-20 11:36",
+ "lastAttemptMs": 1797737802270,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 614
+   "count": 613
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 7,
-  "neutral": 10,
+  "bear": 6,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,10 +132,10 @@
    "kind": "okx"
   },
   {
-   "title": "@bidaoofficial：币安现货两笔净卖约582万美元",
-   "url": "https://www.chaincatcher.com/article/2314315",
-   "time": "2026-12-20 11:24",
-   "ts": 1797737077000,
+   "title": "加密量化师 Bidao ： 币安现货净卖约 582 万美元， 合约净卖约 1 亿美元",
+   "url": "https://www.chaincatcher.com/article/2314319",
+   "time": "2026-12-20 11:33",
+   "ts": 1797737606000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
@@ -155,15 +155,6 @@
    "time": "2026-12-20 11:09",
    "ts": 1797736173000,
    "source": "Google News · on.cc東網",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "分析师：比特币短期持有者SOPR创2018年以来新低，市场或经历广泛投降阶段",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcC1JUmx2RnFaT0JrRzd5QzdRNGZ3V2R6enBCSGMzTjlSN1NFOGxFVU83ZnRsSFVldkNySk5PUEw0ZWxtd0FYaERjMUVHR19TYXQ1QUtYYkNWTHMya0V2OVlzYndYQmtTa2tudU9wTHZGOExvamdKS1p3M3ZpS2UzajJZbw?oc=5",
-   "time": "2026-12-20 11:02",
-   "ts": 1797735750000,
-   "source": "Google News · CryptoRank",
    "judge": "偏空",
    "kind": "news"
   },
@@ -255,6 +246,15 @@
    "ts": 1797727968000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Solana 开放 Edgenet，测试后量子交易签名",
+   "url": "https://www.chaincatcher.com/article/2314295",
+   "time": "2026-12-20 08:51",
+   "ts": 1797727876000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
