@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 02:25",
- "generatedAtMs": 1797791135271,
- "lastAttempt": "2026-12-21 02:25",
- "lastAttemptMs": 1797791135271,
+ "generatedAt": "2026-12-21 02:47",
+ "generatedAtMs": 1797792422727,
+ "lastAttempt": "2026-12-21 02:47",
+ "lastAttemptMs": 1797792422727,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 514
+   "count": 512
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 8,
-  "neutral": 8,
+  "bull": 1,
+  "bear": 7,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,38 @@
    "kind": "okx"
   },
   {
+   "title": "数据：若 ETH 突破 1,621 美元，主流 CEX 累计空单清算强度将达 5.32 亿美元",
+   "url": "https://www.chaincatcher.com/article/2314390",
+   "time": "2026-12-21 02:30",
+   "ts": 1797791430000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：监测到 1 亿 USDT 转出 Binance",
+   "url": "https://www.chaincatcher.com/article/2314389",
+   "time": "2026-12-21 02:27",
+   "ts": 1797791224000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
    "time": "2026-12-21 02:12",
    "ts": 1797790328000,
    "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BTC在CMC100中的权重在两次快照之间变动-1.40个百分点| 头条资讯",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wWExweXh6X2EydzFqdFhjclBKVVYwQWFRbVcyc0R6Vnc2ZjVKN0hQYUdWQlRNb1JzR0UzR3ZxRzZNNUdMUHFDS2hmY21oTlUyQ2d0N3ZIMHpURXoyckNYR1d4YXU0OGxpMG9MYmxnSXJCZmp3?oc=5",
+   "time": "2026-12-21 02:03",
+   "ts": 1797789780000,
+   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
@@ -244,33 +271,6 @@
    "url": "https://www.chaincatcher.com/article/2314375",
    "time": "2026-12-20 22:00",
    "ts": 1797775234000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Samson Mow 提出比特币后量子升级折中方案 Stonecover，建议同时推出两种地址供用户自主选择",
-   "url": "https://www.chaincatcher.com/article/2314374",
-   "time": "2026-12-20 21:57",
-   "ts": 1797775070000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strive CEO 再次发布比特币 Tracker 信息，或于下周披露 BTC 增持数据",
-   "url": "https://www.chaincatcher.com/article/2314371",
-   "time": "2026-12-20 21:40",
-   "ts": 1797774054000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Peter Schiff：比特币历次熊市低点均高于前一周期，跌破 1.55 万美元将打破规律",
-   "url": "https://www.chaincatcher.com/article/2314369",
-   "time": "2026-12-20 21:19",
-   "ts": 1797772789000,
    "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
