@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 03:02",
- "generatedAtMs": 1797793344410,
- "lastAttempt": "2026-12-21 03:02",
- "lastAttemptMs": 1797793344410,
+ "generatedAt": "2026-12-21 03:48",
+ "generatedAtMs": 1797796123233,
+ "lastAttempt": "2026-12-21 03:48",
+ "lastAttemptMs": 1797796123233,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 510
+   "count": 511
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 7,
-  "neutral": 10,
+  "bear": 6,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "比特币量子安全担忧考验韩国投资者，而“泡菜溢价”现象依然存在",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN0hKVk96bUdWYUF6YXZVZldXMXZyYmZxTXh5bjhNMm4xdjlhWXNRRlhDTUJUM0c0NUtjelZKekViYXV0TmdRMGswSjVVdXdVeldsRWtzdjZoOWNlMVFNblNueHhCOXJ5N19PUHVMQklzWHJwcTNXNnhwamZlU3djQWpYOUU3aXl0b0ZaWUN5R2ZmZHNjZUpDLWxrYnBYNTNBSUg4TUNsV0ZqeTlIeVJHYUJfd0w5bl92dDQ4eU9QbUVUaGw5bFo3VTA5ZzRDQlNpVWFCeG1LVUhxZw?oc=5",
+   "time": "2026-12-21 03:37",
+   "ts": 1797795453000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2026年比特币熊市解剖及通往2027年的道路",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1lSdTZKaHRpRE1tY2dKNmROYWVCZjdfRkdXdjNSRVpKNHA0WEVoMkFxXzg2ZnNPMFBiT2xGUVZPci1mQnhsZ0p3YjZJa0RlUmJNcVk3MEY3YnE5VDZPZU1pZFJ5NDdfbzVzUE1ycEVDQzhMLVJZdWlhaTJIdW5tRzhBRXFmMDRnc2dUOE5WRUszZ1BVXzd5ejNoNlU1UzdVQWp1MUs4MmdsWXc?oc=5",
+   "time": "2026-12-21 03:29",
+   "ts": 1797794969000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币衍生品交易者面临120亿美元圣诞清算",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenJaZnBCVXFNbHBhRHktZ3Z1YjlKMFpaZnR3REVPSEZpOEpMMS1uNDNvOUhjbGJYVzVrQ1EzQkNtT19LenFiV3E2YTVpMmx3UkxEUzJRdXotWGh2UjFyZzNjR2NiSkp5MjROcGlubmhzSlFTaVk2bGJkM0xpN2kxbzgtX1RKV1IweVZyNUpGd0RIWG9hUlAzS0Q2dk5BSjd3LTl0VHlHWDAtZEdEZzBKd0wzTVhmcktrTWlBeXROdWs?oc=5",
+   "time": "2026-12-21 03:27",
+   "ts": 1797794863000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-21 03:00",
+   "ts": 1797793200000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：若 ETH 突破 1,621 美元，主流 CEX 累计空单清算强度将达 5.32 亿美元",
    "url": "https://www.chaincatcher.com/article/2314390",
    "time": "2026-12-21 02:30",
@@ -173,15 +209,6 @@
    "time": "2026-12-21 01:12",
    "ts": 1797786770000,
    "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币衍生品交易者面临120亿美元圣诞清算",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenJaZnBCVXFNbHBhRHktZ3Z1YjlKMFpaZnR3REVPSEZpOEpMMS1uNDNvOUhjbGJYVzVrQ1EzQkNtT19LenFiV3E2YTVpMmx3UkxEUzJRdXotWGh2UjFyZzNjR2NiSkp5MjROcGlubmhzSlFTaVk2bGJkM0xpN2kxbzgtX1RKV1IweVZyNUpGd0RIWG9hUlAzS0Q2dk5BSjd3LTl0VHlHWDAtZEdEZzBKd0wzTVhmcktrTWlBeXROdWs?oc=5",
-   "time": "2026-12-20 23:52",
-   "ts": 1797781929000,
-   "source": "Google News · Bitcoin News",
    "judge": "偏空",
    "kind": "news"
   },
@@ -258,37 +285,10 @@
    "kind": "news"
   },
   {
-   "title": "2026 年加密盗窃创历史新高：超 100 亿美元被盗，近 80 亿美元流向涉朝黑客",
-   "url": "https://www.chaincatcher.com/article/2314376",
-   "time": "2026-12-20 22:10",
-   "ts": 1797775843000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 跌破 46000 美元",
-   "url": "https://www.chaincatcher.com/article/2314375",
-   "time": "2026-12-20 22:00",
-   "ts": 1797775234000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-20 20:15",
    "ts": 1797768900000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-   "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-20 17:05",
-   "ts": 1797757500000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
