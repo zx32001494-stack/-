@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 19:06",
- "generatedAtMs": 1797764800456,
- "lastAttempt": "2026-12-20 19:06",
- "lastAttemptMs": 1797764800456,
+ "generatedAt": "2026-12-20 19:17",
+ "generatedAtMs": 1797765426922,
+ "lastAttempt": "2026-12-20 19:17",
+ "lastAttemptMs": 1797765426922,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "$比特币(BTC.CC)$ 周线级别死叉正在形成……50日均线下穿200日均线。是时候买入并建仓了……",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVlZVX2JWUWRLb3JrUFRacWlkLVZ5cEVTZFU1cjRzbFQ4dWhRZWxKNUczdzg0UEtqd01QS0NkZXlpaUJYUUcydmQ0MlRudmF4M2VqSFlPTWNzeDNiRWl2UnNveEl4UzFfR0pxa3VVVm4zSi0wQlhDNDFIemZJclRlOGZObXRwekRyMDkyZ2F3NVFtd0VQUk9nY25ZcF9tb1pBZk1uSzNIdFdzeXNKNGJGMFBBQ20?oc=5",
+   "time": "2026-12-20 19:05",
+   "ts": 1797764715000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "一周热门项目动态：以太坊提升Gas 上限至3 倍、Uniswap 部分资金池费率上调、Lido 暂停四条L2 直接质押服务等（1213–1219）",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVVRVY2I1SWpIMlZFT1UycnIzckE3QmxrS0c3UGRwU2hCN1Brck9rZjFtUzFpRFU0bVI5X2l6OG1GU2JLTU1oTklvbFFkZ3U0Y1kwRmN5akxDMURmNUZ2VDdWWDFjRnJFQVRUa0JueTVQa0NDeXlzclNlQXNpVDVHSGwycEl2Nmo3TFNxdWNfbVN4MEdfUzAyNzVVWkVKWWFqa3ZQTTJpcG5yRFJmeVVZb25Rd0pFeDRMYzdhNXNmaTNaelFKZWc?oc=5",
    "time": "2026-12-20 18:42",
@@ -255,15 +264,6 @@
    "ts": 1797756651000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币长期持有者近 30 天累计转移超 184 万枚 BTC，创 2020 年以来新高",
-   "url": "https://www.chaincatcher.com/article/2314340",
-   "time": "2026-12-20 16:39",
-   "ts": 1797755942000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
