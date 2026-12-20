@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 23:25",
- "generatedAtMs": 1797780359162,
- "lastAttempt": "2026-12-20 23:25",
- "lastAttemptMs": 1797780359162,
+ "generatedAt": "2026-12-20 23:36",
+ "generatedAtMs": 1797780964749,
+ "lastAttempt": "2026-12-20 23:36",
+ "lastAttemptMs": 1797780964749,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 527
+   "count": 526
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 3,
   "bear": 6,
-  "neutral": 10,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "迈克尔·塞勒暗示Strategy将在圣诞节前第八次连续买入比特币",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWGRIUlNUUlJxWWV1VVNCeE8teVB0UTRLcGV4UWRxWGJQcS1sSUZrRTBCTXRPWHpQTWxtWG9JbnRHVTFvSXJRVFZocUVVWGk5ek1EMDZGQTNDRTIxdENEOURyXzAzZTh3d1htQ19GTUxETXVyZDZTZ0ZuYXFCVy16RnVqeXVKOXM0TTFkc1lMN0ZxYzJjVVEya1RSVENNanJhdXh0RlFkbUtEZXFwem5HdFY5amFjSWRLQklMZm1JN0VWcXF1Z1JieF9OV1I?oc=5",
+   "time": "2026-12-20 23:35",
+   "ts": 1797780933000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ 嘟嘟 影线不是突破。",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTlM2TmN0a2RORVFUMjVRQjYxZV9PQm9jeEVZR1JqQV83eWRNYjF1ckJKYXRXaDJGOVFKSG4tdWoyVkVzRDFQR0JLdWt4MnRYTE1rdE5YV2czanQ2czVoTDIwaXpsX000cV8xUzZTcVo1dUtsb0tjSVRQbG1IVFNQbE4zYjdQSGdmWVZn?oc=5",
+   "time": "2026-12-20 23:21",
+   "ts": 1797780119000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Michael Saylor：比特币无需仓促推进后量子升级，真正的风险在于恐慌驱动的升级",
    "url": "https://www.chaincatcher.com/article/2314383",
    "time": "2026-12-20 23:14",
@@ -150,30 +168,12 @@
    "kind": "news"
   },
   {
-   "title": "$比特币 (BTC.CC)$ 4小时级别底部填坑， 止损猎杀完全触发",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hTTk4T2hWWU1UQmRucEJaaVU1NjhsZFZXRk1ITmV2cUN2Mmo0akM4Rm12Y3dxdUVZbThjQzVWVFBjeXVMcVJvc2hISU8zR0VKNnVOLWJkX2hWd2Znb0hackFFT1didlZrLXltZWhEY0NMSlFpZ1g1Z3pzRFVMQQ?oc=5",
-   "time": "2026-12-20 22:54",
-   "ts": 1797778475000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
    "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
    "time": "2026-12-20 22:53",
    "ts": 1797778430000,
    "source": "The Block",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "迈克尔·塞勒暗示Strategy将在圣诞节前第八次连续买入比特币",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWGRIUlNUUlJxWWV1VVNCeE8teVB0UTRLcGV4UWRxWGJQcS1sSUZrRTBCTXRPWHpQTWxtWG9JbnRHVTFvSXJRVFZocUVVWGk5ek1EMDZGQTNDRTIxdENEOURyXzAzZTh3d1htQ19GTUxETXVyZDZTZ0ZuYXFCVy16RnVqeXVKOXM0TTFkc1lMN0ZxYzJjVVEya1RSVENNanJhdXh0RlFkbUtEZXFwem5HdFY5amFjSWRLQklMZm1JN0VWcXF1Z1JieF9OV1I?oc=5",
-   "time": "2026-12-20 22:53",
-   "ts": 1797778382000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏多",
    "kind": "news"
   },
   {
