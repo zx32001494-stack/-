@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 11:10",
- "generatedAtMs": 1797736230104,
- "lastAttempt": "2026-12-20 11:10",
- "lastAttemptMs": 1797736230104,
+ "generatedAt": "2026-12-20 11:26",
+ "generatedAtMs": 1797737198072,
+ "lastAttempt": "2026-12-20 11:26",
+ "lastAttemptMs": 1797737198072,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 6,
-  "neutral": 11,
+  "bear": 7,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,38 @@
    "kind": "okx"
   },
   {
+   "title": "@bidaoofficial：币安现货两笔净卖约582万美元",
+   "url": "https://www.chaincatcher.com/article/2314315",
+   "time": "2026-12-20 11:24",
+   "ts": 1797737077000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "稳定币总市值近 7 日缩水 0.68%，近 30 日累降 1.02%",
+   "url": "https://www.chaincatcher.com/article/2314314",
+   "time": "2026-12-20 11:18",
+   "ts": 1797736729000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币投资者帐面亏损增至逾3.1万亿元为熊市时期两倍｜即时新闻｜产经｜on.cc东网",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZE9ka0hRNjB1VTBDOGF5N0dPQmtoZDVndzItLU1rR2JEWnhwdkk5c2tiLXplMFYzNzNXdEliRFB6SjZ6V2JrM3dIcG9LcDNOWTZIWUJZMDl3Y01CSTA5cUtIT0ZxVXdOOTdEMmw3MnJ3eG8ta2NRSWotSTFBUHNsNW5XZ0JuWTZic05KMGQya3ppa0k?oc=5",
    "time": "2026-12-20 11:09",
    "ts": 1797736173000,
    "source": "Google News · on.cc東網",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "分析师：比特币短期持有者SOPR创2018年以来新低，市场或经历广泛投降阶段",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcC1JUmx2RnFaT0JrRzd5QzdRNGZ3V2R6enBCSGMzTjlSN1NFOGxFVU83ZnRsSFVldkNySk5PUEw0ZWxtd0FYaERjMUVHR19TYXQ1QUtYYkNWTHMya0V2OVlzYndYQmtTa2tudU9wTHZGOExvamdKS1p3M3ZpS2UzajJZbw?oc=5",
+   "time": "2026-12-20 11:02",
+   "ts": 1797735750000,
+   "source": "Google News · CryptoRank",
    "judge": "偏空",
    "kind": "news"
   },
@@ -228,33 +255,6 @@
    "ts": 1797727968000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Solana 开放 Edgenet，测试后量子交易签名",
-   "url": "https://www.chaincatcher.com/article/2314295",
-   "time": "2026-12-20 08:51",
-   "ts": 1797727876000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币核心开发者 Matt Corallo：质疑 Hashstone 提案安全模型",
-   "url": "https://www.chaincatcher.com/article/2314294",
-   "time": "2026-12-20 08:47",
-   "ts": 1797727667000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$ 在46.6k挂限价单挺有意思",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeEExYWhHbnR5R1dwd3h5LU9IWThabGFYWkFWeE1LVGxaMUVPR0tuVkFLMHJZNVlNal9vbElONTBfV3FUVlBpdl9xU0N2Q09WTHlOaGs1NVRPX0dUaVVVb1FBY3JDOGNwT1hoNTRoNGNRSmtXd1B3T2twUW5oYnJMTklXWGc4ZHdXWWdhaEFqYlRYdVB0S19WX2xkcVo3cEJ0Tzg4QTZ6ZjBrczQ?oc=5",
-   "time": "2026-12-20 08:43",
-   "ts": 1797727385000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
    "kind": "news"
   },
   {
