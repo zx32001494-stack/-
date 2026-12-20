@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 22:27",
- "generatedAtMs": 1797776821150,
- "lastAttempt": "2026-12-20 22:27",
- "lastAttemptMs": 1797776821150,
+ "generatedAt": "2026-12-20 22:43",
+ "generatedAtMs": 1797777812018,
+ "lastAttempt": "2026-12-20 22:43",
+ "lastAttemptMs": 1797777812018,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 535
+   "count": 531
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,21 +132,30 @@
    "kind": "okx"
   },
   {
+   "title": "Coldcard 黑客攻击中 73% 被盗比特币仍未移动，总计约 1836.79 枚比特币被盗",
+   "url": "https://www.chaincatcher.com/article/2314380",
+   "time": "2026-12-20 22:32",
+   "ts": 1797777121000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ 这也行啊 ？？[惊讶][惊讶]",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMG84bjY0T1hfdGg4MXJ5Zzk2ZUhPV3VETGl4SUJDMk9zejhGN2JhemR0RUprM0FqZHFZRXpCOUpHaEdWWm5PaDVQV2x2YkhqWmE2emNXRGVMYXlTQVVjaXhvZmtKRjdQcDhuS0xiQWVfX3JMaFNkSDdyaUd4bUhBSTVnd2VKUU9mYWRlUjZjZlAwQQ?oc=5",
+   "time": "2026-12-20 22:24",
+   "ts": 1797776689000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "2026 年加密盗窃创历史新高：超 100 亿美元被盗，近 80 亿美元流向涉朝黑客",
    "url": "https://www.chaincatcher.com/article/2314376",
    "time": "2026-12-20 22:10",
    "ts": 1797775843000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$ 暂时触及支撑线，后续视明日走势再作判断",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0h6SFRGdFg4MDMyUTEweTZiLUZadmJvNDd5UURDZFBFTmhzRks3bzk5WTNlb1RhcVBwYi1pa21MS3FrVVB4VkQyMEpEVXdlbHpWOHY5LU55WGp0cThudnNEV1ptZXotX1hVTHNSamUydUlNakRnM2I4cUd3V1cyN05hQlI1YlI4U2kxNkhwQ3BWdks0V1czSDNqTXJOa1ZwdjNEdUhhcHVDZzg?oc=5",
-   "time": "2026-12-20 22:09",
-   "ts": 1797775760000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -255,15 +264,6 @@
    "ts": 1797767875000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "一周热门项目动态：以太坊提升Gas 上限至3 倍、Uniswap 部分资金池费率上调、Lido 暂停四条L2 直接质押服务等（1213–1219）",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVVRVY2I1SWpIMlZFT1UycnIzckE3QmxrS0c3UGRwU2hCN1Brck9rZjFtUzFpRFU0bVI5X2l6OG1GU2JLTU1oTklvbFFkZ3U0Y1kwRmN5akxDMURmNUZ2VDdWWDFjRnJFQVRUa0JueTVQa0NDeXlzclNlQXNpVDVHSGwycEl2Nmo3TFNxdWNfbVN4MEdfUzAyNzVVWkVKWWFqa3ZQTTJpcG5yRFJmeVVZb25Rd0pFeDRMYzdhNXNmaTNaelFKZWc?oc=5",
-   "time": "2026-12-20 18:42",
-   "ts": 1797763320000,
-   "source": "Google News · 吴说",
-   "judge": "偏空",
    "kind": "news"
   },
   {
