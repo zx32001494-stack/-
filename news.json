@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 01:11",
- "generatedAtMs": 1797786663788,
- "lastAttempt": "2026-12-21 01:11",
- "lastAttemptMs": 1797786663788,
+ "generatedAt": "2026-12-21 01:21",
+ "generatedAtMs": 1797787268138,
+ "lastAttempt": "2026-12-21 01:21",
+ "lastAttemptMs": 1797787268138,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 513
+   "count": 514
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 7,
-  "neutral": 9,
+  "bear": 8,
+  "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Doge 代币桥攻击者套现约 208 万美元，出售约 1000 亿枚铸造 DOGE",
+   "url": "https://www.chaincatcher.com/article/2314387",
+   "time": "2026-12-21 01:12",
+   "ts": 1797786770000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "比特币衍生品交易者面临120亿美元圣诞清算",
@@ -255,15 +264,6 @@
    "ts": 1797772789000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "天桥资本创始人：OpenAI 论文与 P-521 后门不构成比特币威胁",
-   "url": "https://www.chaincatcher.com/article/2314368",
-   "time": "2026-12-20 21:16",
-   "ts": 1797772610000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
