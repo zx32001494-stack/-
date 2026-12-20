@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 23:15",
- "generatedAtMs": 1797779754947,
- "lastAttempt": "2026-12-20 23:15",
- "lastAttemptMs": 1797779754947,
+ "generatedAt": "2026-12-20 23:25",
+ "generatedAtMs": 1797780359162,
+ "lastAttempt": "2026-12-20 23:25",
+ "lastAttemptMs": 1797780359162,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 5,
+  "bull": 2,
+  "bear": 6,
   "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,11 +132,20 @@
    "kind": "okx"
   },
   {
-   "title": "Michael Saylor：比特币无需仓促推进后量子升级",
+   "title": "Michael Saylor：比特币无需仓促推进后量子升级，真正的风险在于恐慌驱动的升级",
    "url": "https://www.chaincatcher.com/article/2314383",
    "time": "2026-12-20 23:14",
    "ts": 1797779698000,
    "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币(BTC.CC)$如果连续出现两根阴线，那就说明行情要出问题了。所以这一点至关重要。这是自6.5万点以来的首个...",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdUlqU19SekdvdnRMbDJqUEFDUUFqQjF6YUdUVjJlanZQRXU2am5KWWc5RGxXYlF4em9iT3lOTUw4bEktSEtLeHhsblhvSXMzZXF4UWhpRlcyYW1UZi05MmNRbzRDYVZzLTcxM2tuRUpydjk4SE4zNGNMbkROX3JxNjRReXNwTkZCR1d0blI4aWZVOURaX3J5T0JKQlJXY09iTDdXWkh3?oc=5",
+   "time": "2026-12-20 23:05",
+   "ts": 1797779130000,
+   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -255,15 +264,6 @@
    "ts": 1797771698000,
    "source": "Google News · Longbridge",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Michael Saylor 再次发布比特币 Tracker 信息，或暗示增持 BTC",
-   "url": "https://www.chaincatcher.com/article/2314367",
-   "time": "2026-12-20 20:57",
-   "ts": 1797771461000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
