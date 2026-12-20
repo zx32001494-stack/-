@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 21:53",
- "generatedAtMs": 1797774833566,
- "lastAttempt": "2026-12-20 21:53",
- "lastAttemptMs": 1797774833566,
+ "generatedAt": "2026-12-20 22:10",
+ "generatedAtMs": 1797775844794,
+ "lastAttempt": "2026-12-20 22:10",
+ "lastAttemptMs": 1797775844794,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 540
+   "count": 533
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "$比特币 (BTC.CC)$ 赶紧止盈",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObTh3REhqRTVZaG10bHFTU2VTTFVmNXJfeUZ1RDJxUjYxeFZEekd3NDZsYWNZRXpOY3ZVZTEtM2hKLVR3WERQTDdyazRXS1FlcWIyUFlkaDRMcnFrZ1NadS1WNnpYZmc4czA4aklCYXY0cW5BaVhVOWNPWHk3SVVmSUEtcERrdnBDR1B0YXJmNmdiZVJodTBRbFdR?oc=5",
+   "time": "2026-12-20 22:01",
+   "ts": 1797775279000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 跌破 46000 美元",
+   "url": "https://www.chaincatcher.com/article/2314375",
+   "time": "2026-12-20 22:00",
+   "ts": 1797775234000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Samson Mow 提出比特币后量子升级折中方案 Stonecover，建议同时推出两种地址供用户自主选择",
+   "url": "https://www.chaincatcher.com/article/2314374",
+   "time": "2026-12-20 21:57",
+   "ts": 1797775070000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2026年比特币下跌 前20大加密股暴跌45%",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQW55NU80bzVoMEVZMUN5bFlYUjI1RF9aSExCOVdYbW9MR1NyWl9kWFdmMGdDemtOeFBXdjZVejNRWEl5X1h0NDNaWmZwNTVDVEJJeEs3NVJJcFRoQXVFTC1MME1mWTBIY1RLMmk1d1ZFc0YwaHR4TUlPekZ3SDhzaTRZTUwxRGptS1FvdVFKR2hNMllQR0tlZFZrX2lxRUMwaV9LQjZB?oc=5",
+   "time": "2026-12-20 21:53",
+   "ts": 1797774836000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Strive CEO 再次发布比特币 Tracker 信息，或于下周披露 BTC 增持数据",
    "url": "https://www.chaincatcher.com/article/2314371",
    "time": "2026-12-20 21:40",
@@ -213,15 +249,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币$比特币(BTC.CC)$矿工日收入降至2000万美元，创2023年初以来新低矿工收入较一年前下降近48%...",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUTdWOEl6ZjNyanJIb2JSWUJGNy1SUGtOOE5OUGhsN3FEY1FSdVEyUGlkQzVXcXI0TlNPRGtMS1VlX3BQSlpHSExKNzBXU0N3S3JuVEE4T3hmZC1vaXl1bHA5MXBVY0oyMG45Y0RKRXlMM2FvZE1FUmQwSng4X09ITTRqQ2VVb1cySlpPei1CTGhmWlc5Z050MWk0eGhEM2RIVHBDVGRyMFVXY3dYT3FrWE9mVEE?oc=5",
-   "time": "2026-12-20 19:21",
-   "ts": 1797765691000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "一周热门项目动态：以太坊提升Gas 上限至3 倍、Uniswap 部分资金池费率上调、Lido 暂停四条L2 直接质押服务等（1213–1219）",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVVRVY2I1SWpIMlZFT1UycnIzckE3QmxrS0c3UGRwU2hCN1Brck9rZjFtUzFpRFU0bVI5X2l6OG1GU2JLTU1oTklvbFFkZ3U0Y1kwRmN5akxDMURmNUZ2VDdWWDFjRnJFQVRUa0JueTVQa0NDeXlzclNlQXNpVDVHSGwycEl2Nmo3TFNxdWNfbVN4MEdfUzAyNzVVWkVKWWFqa3ZQTTJpcG5yRFJmeVVZb25Rd0pFeDRMYzdhNXNmaTNaelFKZWc?oc=5",
    "time": "2026-12-20 18:42",
@@ -236,33 +263,6 @@
    "time": "2026-12-20 18:30",
    "ts": 1797762629000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "若比特币突破 4.8 万美元，主流 CEX 累计空单清算强度将达 6.43 亿",
-   "url": "https://www.chaincatcher.com/article/2314355",
-   "time": "2026-12-20 18:28",
-   "ts": 1797762524000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "今日比特币：徘徊于4.6万美元，美国现货比特币ETF年内净流出75.5亿美元",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pY0hXbUx6WmMyeE5pQV9QWFVPS0xjSXcza3NJTk9lSEk1eGc3d0RiR3R0bHhGZkRCZHF5TXVBdjNaOFhEb1p3dzZtVmJDNGNncFhZ?oc=5",
-   "time": "2026-12-20 18:27",
-   "ts": 1797762422000,
-   "source": "Google News · FX168财经",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币一年腰斩，从9.8万跌至4.1万美元",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUHpsNDl6NUliMUNfcmR6SG9ZdG9NUVFBdjhsXzlVQndjbVdxNXB6WUFLWHJEUkFVN1I3akxrSWxzdFE5YUNCdzh3NloyQ2NLQmdMZkNEdXVmSWtwMmUxdWRPaloteEI3eTQxWDRxZS1aY1dkRHZ5UDlpejEyTFA2TklGR05FeTYyUnhGQW42cndGQXpqaThCVUNEOWdoYlZnMVp0OFVob0piRmh6X29PdFRDUHFINkVaMjVMSURaRQ?oc=5",
-   "time": "2026-12-20 18:13",
-   "ts": 1797761616000,
-   "source": "Google News · 澳洲",
    "judge": "中性",
    "kind": "news"
   },
