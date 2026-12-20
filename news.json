@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 15:19",
- "generatedAtMs": 1797751177669,
- "lastAttempt": "2026-12-20 15:19",
- "lastAttemptMs": 1797751177669,
+ "generatedAt": "2026-12-20 15:35",
+ "generatedAtMs": 1797752136745,
+ "lastAttempt": "2026-12-20 15:35",
+ "lastAttemptMs": 1797752136745,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 592
+   "count": 588
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
-  "bear": 6,
+  "bull": 1,
+  "bear": 5,
   "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "ETH 近端买盘更厚，Binance 永续买盘 2,680.42 万美元，比卖盘多 181.14 万美元",
+   "url": "https://www.chaincatcher.com/article/2314333",
+   "time": "2026-12-20 15:29",
+   "ts": 1797751782000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRTFE2VVRfLW1sZGowRy04VzRSbm9NT2o4YXFwcUtUeUtfcEZYVXlSbmpHMHdDUExsV1RGOHF5djRtS3FmcWR3VENHd0RuY3RVN0JldHhiVjFxUWZPVzNZVWlTX2tVNkpoWnZyM09CVFh6eHdYTGdIaDJublBwdw?oc=5",
+   "time": "2026-12-20 15:13",
+   "ts": 1797750837000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "彭博：美国前 20 大加密上市公司股价中位数跌近 45%",
    "url": "https://www.chaincatcher.com/article/2314332",
    "time": "2026-12-20 15:09",
@@ -155,15 +173,6 @@
    "time": "2026-12-20 14:42",
    "ts": 1797748926000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$ 4.65万股建仓 被套住了，请多指教",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR1VBRVdHMGxYZU9jUUsyX3UxUXoyeDR1MUo4REVrVVNCQkF6bUNVc2RZVXg3NktLaWRlSDl6OFVPSTU5N0JHSzlBSnBQbXNxSzZXbDYwSzNFZTlXamZkM28weVM2cEV1SThlNkQ4YzUzOGxmVzRpa2FMRjJkNldRbkdlYk9DM1J3T2ZMS19hczZ0MmctZVF4U0JTVUoxT05ZVE9PRg?oc=5",
-   "time": "2026-12-20 14:19",
-   "ts": 1797747596000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -192,6 +201,15 @@
    "ts": 1797746619000,
    "source": "Google News · Traders Union",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "摩根大通提示新买入机会：比特币上涨潜力已高过黄金！",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCSHFURFFLOGwtd3ZSUUtkT284VVM2a3h2SXE0ZmRtQW9JNHpSeDUxRWxqYUh5T1ZSRjRnelYwVUhRWlNNUTF1LQ?oc=5",
+   "time": "2026-12-20 13:50",
+   "ts": 1797745835000,
+   "source": "Google News · 财联社",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -237,24 +255,6 @@
    "ts": 1797738625000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊加密警告、比特币升级争议及其他——本周回顾",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdW1BRlBHZmVCVHdiNWIxXy16VTJzMF9CM05RY3hTbGl1TFdKZ0VUbkxjOV9xXzVKV2FWQnlMN1RLNHh4cGFDTG5wOENzWTktMEFtZEg3Yy0wS2l5aVlGWmVmYS1kS2xFdDMtUDFXQlFxTExNMURhdGlKbUtoMW9OYWw4QkJVUllMVTJIQXhYOXYtT1FPd2lIeDM2ajdXdE14ZklkWXphVlkyQ1N1SVdmY1NSalc?oc=5",
-   "time": "2026-12-20 11:46",
-   "ts": 1797738360000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "加密量化师 Bidao ： 币安现货净卖约 582 万美元， 合约净卖约 1 亿美元",
-   "url": "https://www.chaincatcher.com/article/2314319",
-   "time": "2026-12-20 11:33",
-   "ts": 1797737606000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
