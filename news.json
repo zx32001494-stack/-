@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 18:24",
- "generatedAtMs": 1797762240662,
- "lastAttempt": "2026-12-20 18:24",
- "lastAttemptMs": 1797762240662,
+ "generatedAt": "2026-12-20 18:40",
+ "generatedAtMs": 1797763203513,
+ "lastAttempt": "2026-12-20 18:40",
+ "lastAttemptMs": 1797763203513,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 576
+   "count": 574
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Coinbase CEO 分享三大创业方法，从宏大愿景到解决真实需求",
+   "url": "https://www.chaincatcher.com/article/2314356",
+   "time": "2026-12-20 18:30",
+   "ts": 1797762629000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "若比特币突破 4.8 万美元，主流 CEX 累计空单清算强度将达 6.43 亿",
+   "url": "https://www.chaincatcher.com/article/2314355",
+   "time": "2026-12-20 18:28",
+   "ts": 1797762524000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "比特币一年腰斩，从9.8万跌至4.1万美元",
@@ -254,24 +272,6 @@
    "time": "2026-12-20 15:43",
    "ts": 1797752580000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "花旗评估比特币四年减半周期：历史规律还是预测工具？ 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FUVFSN2pLU3QxOTFnOExvWWsxMFJyUUpiSHhoVHN2bS1BdGhzMmlQVWkzNDRZb1dack53WVg2b2VBaHVLeVVHem5JNWxqb3J4a1o2a2JNeVU3T0doWmU3el9pYmNwZTlET2FFSWtLX3UzaUE?oc=5",
-   "time": "2026-12-20 15:37",
-   "ts": 1797752220000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "ETH 近端买盘更厚，Binance 永续买盘 2,680.42 万美元，比卖盘多 181.14 万美元",
-   "url": "https://www.chaincatcher.com/article/2314333",
-   "time": "2026-12-20 15:29",
-   "ts": 1797751782000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
