@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 14:50",
- "generatedAtMs": 1797749420974,
- "lastAttempt": "2026-12-20 14:50",
- "lastAttemptMs": 1797749420974,
+ "generatedAt": "2026-12-20 15:03",
+ "generatedAtMs": 1797750208672,
+ "lastAttempt": "2026-12-20 15:03",
+ "lastAttemptMs": 1797750208672,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 595
+   "count": 594
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 5,
-  "neutral": 13,
+  "bear": 6,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "尽管指标显示超卖，卖方仍占主导，以太坊承压下跌",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSG5OWk9oQTNtYVYwNm9veTNuRXNUMWZLT2JFOS10S1MtX0xhd1drVmlYRW00d05hajBtWDhnVEVRWTZjVG90cU13V2tNVjdkX04xb2lpU2ZVTHlONjVnYXljT2IzZUUwci1faGtiQ2p3SzVndTk3OTlVcTA1QlF4S2h1UXdjZ1FidUxoNncwU2FPOVZGZHNIb2hhN2pNV3RtZ0UxZEwtbw?oc=5",
+   "time": "2026-12-20 14:42",
+   "ts": 1797748963000,
+   "source": "Google News · Traders Union",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "数据：ETH 全网合约持仓量 24h 减少 5.05%",
    "url": "https://www.chaincatcher.com/article/2314329",
    "time": "2026-12-20 14:42",
@@ -222,6 +231,15 @@
    "kind": "news"
   },
   {
+   "title": "以太坊加密警告、比特币升级争议及其他——本周回顾",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdW1BRlBHZmVCVHdiNWIxXy16VTJzMF9CM05RY3hTbGl1TFdKZ0VUbkxjOV9xXzVKV2FWQnlMN1RLNHh4cGFDTG5wOENzWTktMEFtZEg3Yy0wS2l5aVlGWmVmYS1kS2xFdDMtUDFXQlFxTExNMURhdGlKbUtoMW9OYWw4QkJVUllMVTJIQXhYOXYtT1FPd2lIeDM2ajdXdE14ZklkWXphVlkyQ1N1SVdmY1NSalc?oc=5",
+   "time": "2026-12-20 11:46",
+   "ts": 1797738360000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "加密量化师 Bidao ： 币安现货净卖约 582 万美元， 合约净卖约 1 亿美元",
    "url": "https://www.chaincatcher.com/article/2314319",
    "time": "2026-12-20 11:33",
@@ -236,24 +254,6 @@
    "time": "2026-12-20 11:18",
    "ts": 1797736729000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币投资者帐面亏损增至逾3.1万亿元为熊市时期两倍｜即时新闻｜产经｜on.cc东网",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZE9ka0hRNjB1VTBDOGF5N0dPQmtoZDVndzItLU1rR2JEWnhwdkk5c2tiLXplMFYzNzNXdEliRFB6SjZ6V2JrM3dIcG9LcDNOWTZIWUJZMDl3Y01CSTA5cUtIT0ZxVXdOOTdEMmw3MnJ3eG8ta2NRSWotSTFBUHNsNW5XZ0JuWTZic05KMGQya3ppa0k?oc=5",
-   "time": "2026-12-20 11:09",
-   "ts": 1797736173000,
-   "source": "Google News · on.cc東網",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "pension-usdt.eth昨日开立比特币和XYZ100空头头寸，持仓价值超过$3,400万。",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONFVKRGRENXltWFlSSHA3cHZvLXR4eWh5U05OUjZMWWhXZGZjeXZIeFFGXzhPQzVTUUplbWNSYTJiQUxOSXdZNWZoNm80ZTRwZEtnaFVPMlNMd21ZTnR4cW5Zdkc2bUF1aUI0emN0UkZxWW5sT2pkY3gyUENjTmtiSFZvOV9EV3lNZ1JIMTEyZWNSblVWdlBxZDdVWlJ6MEFMdGdFckNYNlR5dkRCaWVtQ1pqWGYxaVlxUmlHNA?oc=5",
-   "time": "2026-12-20 10:58",
-   "ts": 1797735484000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
