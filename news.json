@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 18:07",
- "generatedAtMs": 1797761273746,
- "lastAttempt": "2026-12-20 18:07",
- "lastAttemptMs": 1797761273746,
+ "generatedAt": "2026-12-20 18:24",
+ "generatedAtMs": 1797762240662,
+ "lastAttempt": "2026-12-20 18:24",
+ "lastAttemptMs": 1797762240662,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 575
+   "count": 576
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 6,
-  "neutral": 11,
+  "bear": 5,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "比特币一年腰斩，从9.8万跌至4.1万美元",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUHpsNDl6NUliMUNfcmR6SG9ZdG9NUVFBdjhsXzlVQndjbVdxNXB6WUFLWHJEUkFVN1I3akxrSWxzdFE5YUNCdzh3NloyQ2NLQmdMZkNEdXVmSWtwMmUxdWRPaloteEI3eTQxWDRxZS1aY1dkRHZ5UDlpejEyTFA2TklGR05FeTYyUnhGQW42cndGQXpqaThCVUNEOWdoYlZnMVp0OFVob0piRmh6X29PdFRDUHFINkVaMjVMSURaRQ?oc=5",
+   "time": "2026-12-20 18:13",
+   "ts": 1797761616000,
+   "source": "Google News · 澳洲",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Hyperliquid 地址 0xf08193...e39e 平掉 BTC 多单 607.448 枚，名义价值 2,818.33 万美元",
+   "url": "https://www.chaincatcher.com/article/2314353",
+   "time": "2026-12-20 18:10",
+   "ts": 1797761416000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "重磅！比特币长期持有者30天移动184万枚BTC，创2020年以来最高纪录",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoOVE4dGVVZkJkUWFvZTN4aWdjamY4T3RmVGlkT0tuWTA5c0VSdy1KWFJqRG1ObVEtQXVHMGFJY1RCRlNQOHlGN1UxOGdGQQ?oc=5",
+   "time": "2026-12-20 17:51",
+   "ts": 1797760260000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "分析师：约 561 万枚比特币面临潜在量子攻击风险，攻击获利门槛或为 9300 枚 BTC",
@@ -246,33 +273,6 @@
    "ts": 1797751782000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRTFE2VVRfLW1sZGowRy04VzRSbm9NT2o4YXFwcUtUeUtfcEZYVXlSbmpHMHdDUExsV1RGOHF5djRtS3FmcWR3VENHd0RuY3RVN0JldHhiVjFxUWZPVzNZVWlTX2tVNkpoWnZyM09CVFh6eHdYTGdIaDJublBwdw?oc=5",
-   "time": "2026-12-20 15:13",
-   "ts": 1797750837000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "彭博：美国前 20 大加密上市公司股价中位数跌近 45%",
-   "url": "https://www.chaincatcher.com/article/2314332",
-   "time": "2026-12-20 15:09",
-   "ts": 1797750569000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "尽管指标显示超卖，卖方仍占主导，以太坊承压下跌",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSG5OWk9oQTNtYVYwNm9veTNuRXNUMWZLT2JFOS10S1MtX0xhd1drVmlYRW00d05hajBtWDhnVEVRWTZjVG90cU13V2tNVjdkX04xb2lpU2ZVTHlONjVnYXljT2IzZUUwci1faGtiQ2p3SzVndTk3OTlVcTA1QlF4S2h1UXdjZ1FidUxoNncwU2FPOVZGZHNIb2hhN2pNV3RtZ0UxZEwtbw?oc=5",
-   "time": "2026-12-20 14:42",
-   "ts": 1797748963000,
-   "source": "Google News · Traders Union",
-   "judge": "偏空",
    "kind": "news"
   },
   {
