@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 17:05",
- "generatedAtMs": 1797757549565,
- "lastAttempt": "2026-12-20 17:05",
- "lastAttemptMs": 1797757549565,
+ "generatedAt": "2026-12-20 17:15",
+ "generatedAtMs": 1797758153623,
+ "lastAttempt": "2026-12-20 17:15",
+ "lastAttemptMs": 1797758153623,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 584
+   "count": 582
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 1,
   "bear": 4,
-  "neutral": 12,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "以太坊拟推出抗量子钱包升级，2027年起支持用户原地址迁移密钥",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWdBYnhIQWJrbHhXQWpiNWJRNFE0a3NlVWxHdHdKZEh4V29YcWVnc3NSRHFHaW1MSk81eE9keTRxOUZBcV9IanNVQnNGcEMtY3dOQmJmM3JlWnhUOEVNNmhaeDlXdUp3TmxrMHRuRXFocTUzaV9USjd4LXg4VWtkQ1pXM3RQQy14VmQ5bFE3MlZVbUE0WEhwR3BSeDlidlJfR3V5TjVRYlhZaUlKRlduYg?oc=5",
+   "time": "2026-12-20 17:14",
+   "ts": 1797758044000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊计划 2027 年推进后量子升级，用户或无需转移资产",
+   "url": "https://www.chaincatcher.com/article/2314346",
+   "time": "2026-12-20 17:11",
+   "ts": 1797757902000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+   "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-20 17:05",
+   "ts": 1797757500000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Coinbase：美国客户须于 2027 年 1 月 1 日前提交 W-9",
@@ -249,24 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "摩根大通提示新买入机会：比特币上涨潜力已高过黄金！",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCSHFURFFLOGwtd3ZSUUtkT284VVM2a3h2SXE0ZmRtQW9JNHpSeDUxRWxqYUh5T1ZSRjRnelYwVUhRWlNNUTF1LQ?oc=5",
-   "time": "2026-12-20 13:50",
-   "ts": 1797745835000,
-   "source": "Google News · 财联社",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币守稳$46,000上方，ETF资金外流与2027年看空预测施压 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90V01LLXd5WEdfZVNHUGFTeW1hb3dnU19jM0RjY29valNHT3Z4UFBrRGNRWU5DQVEwOTZOWVlGQUtKd3o4MHNnQlh4Y3ZXUm5na2p5VEp5UkdFR2hxaUtnM2x2Q2g0NjlEbnloUmhNLUh3c2c?oc=5",
-   "time": "2026-12-20 13:48",
-   "ts": 1797745680000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
    "time": "2026-12-19 13:30",
@@ -282,15 +291,6 @@
    "ts": 1797631548000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-19 05:58",
-   "ts": 1797631136000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
