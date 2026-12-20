@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 17:15",
- "generatedAtMs": 1797758153623,
- "lastAttempt": "2026-12-20 17:15",
- "lastAttemptMs": 1797758153623,
+ "generatedAt": "2026-12-20 17:25",
+ "generatedAtMs": 1797758757801,
+ "lastAttempt": "2026-12-20 17:25",
+ "lastAttemptMs": 1797758757801,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 582
+   "count": 583
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 4,
-  "neutral": 13,
+  "bear": 5,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "比特币投资者账面浮亏超 4000 亿美元，约为 2022 年熊市峰值的两倍",
+   "url": "https://www.chaincatcher.com/article/2314348",
+   "time": "2026-12-20 17:22",
+   "ts": 1797758523000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "以太坊拟推出抗量子钱包升级，2027年起支持用户原地址迁移密钥",
@@ -263,15 +272,6 @@
    "time": "2026-12-20 14:09",
    "ts": 1797746957000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币技术分析：卖方持续占据主导，超卖信号限制进一步下行空间",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQmdIM2d3bUc3Vllvekk3cVk3TDRFRnI3Uk5vVzllQVpaXzNUUHBuZHNCVW9lSVVhRWtraTJfWjRjRkQxNktkWkRTNkRHTTZIOWt0TTExUVFXanE3aE1CUkVJTmFDdXdjUmY4OWZlM0dQRWs3UE1OTm5qOE5oOTFaRHIxVFdWM3JLQmZjZnhObkNhYnpiZFplODlJTlh4ckFQTjVGT19BOA?oc=5",
-   "time": "2026-12-20 14:03",
-   "ts": 1797746619000,
-   "source": "Google News · Traders Union",
    "judge": "中性",
    "kind": "news"
   },
