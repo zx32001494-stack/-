@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-20 19:17",
- "generatedAtMs": 1797765426922,
- "lastAttempt": "2026-12-20 19:17",
- "lastAttemptMs": 1797765426922,
- "fetchOk": true,
- "partial": false,
+ "generatedAt": "2026-12-20 19:27",
+ "generatedAtMs": 1797766032781,
+ "lastAttempt": "2026-12-20 19:27",
+ "lastAttemptMs": 1797766032781,
+ "fetchOk": false,
+ "partial": true,
  "sources": [
   {
    "name": "OKX 官方公告",
@@ -14,12 +14,12 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 567
+   "count": 565
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "name": "Cointelegraph",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 6,
-  "neutral": 11,
+  "bear": 5,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,24 +132,6 @@
    "kind": "okx"
   },
   {
-   "title": "$比特币(BTC.CC)$ 周线级别死叉正在形成……50日均线下穿200日均线。是时候买入并建仓了……",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVlZVX2JWUWRLb3JrUFRacWlkLVZ5cEVTZFU1cjRzbFQ4dWhRZWxKNUczdzg0UEtqd01QS0NkZXlpaUJYUUcydmQ0MlRudmF4M2VqSFlPTWNzeDNiRWl2UnNveEl4UzFfR0pxa3VVVm4zSi0wQlhDNDFIemZJclRlOGZObXRwekRyMDkyZ2F3NVFtd0VQUk9nY25ZcF9tb1pBZk1uSzNIdFdzeXNKNGJGMFBBQ20?oc=5",
-   "time": "2026-12-20 19:05",
-   "ts": 1797764715000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "一周热门项目动态：以太坊提升Gas 上限至3 倍、Uniswap 部分资金池费率上调、Lido 暂停四条L2 直接质押服务等（1213–1219）",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVVRVY2I1SWpIMlZFT1UycnIzckE3QmxrS0c3UGRwU2hCN1Brck9rZjFtUzFpRFU0bVI5X2l6OG1GU2JLTU1oTklvbFFkZ3U0Y1kwRmN5akxDMURmNUZ2VDdWWDFjRnJFQVRUa0JueTVQa0NDeXlzclNlQXNpVDVHSGwycEl2Nmo3TFNxdWNfbVN4MEdfUzAyNzVVWkVKWWFqa3ZQTTJpcG5yRFJmeVVZb25Rd0pFeDRMYzdhNXNmaTNaelFKZWc?oc=5",
-   "time": "2026-12-20 18:42",
-   "ts": 1797763320000,
-   "source": "Google News · 吴说",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Coinbase CEO 分享三大创业方法，从宏大愿景到解决真实需求",
    "url": "https://www.chaincatcher.com/article/2314356",
    "time": "2026-12-20 18:30",
@@ -168,29 +150,11 @@
    "kind": "news"
   },
   {
-   "title": "比特币一年腰斩，从9.8万跌至4.1万美元",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUHpsNDl6NUliMUNfcmR6SG9ZdG9NUVFBdjhsXzlVQndjbVdxNXB6WUFLWHJEUkFVN1I3akxrSWxzdFE5YUNCdzh3NloyQ2NLQmdMZkNEdXVmSWtwMmUxdWRPaloteEI3eTQxWDRxZS1aY1dkRHZ5UDlpejEyTFA2TklGR05FeTYyUnhGQW42cndGQXpqaThCVUNEOWdoYlZnMVp0OFVob0piRmh6X29PdFRDUHFINkVaMjVMSURaRQ?oc=5",
-   "time": "2026-12-20 18:13",
-   "ts": 1797761616000,
-   "source": "Google News · 澳洲",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Hyperliquid 地址 0xf08193...e39e 平掉 BTC 多单 607.448 枚，名义价值 2,818.33 万美元",
    "url": "https://www.chaincatcher.com/article/2314353",
    "time": "2026-12-20 18:10",
    "ts": 1797761416000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "重磅！比特币长期持有者30天移动184万枚BTC，创2020年以来最高纪录",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoOVE4dGVVZkJkUWFvZTN4aWdjamY4T3RmVGlkT0tuWTA5c0VSdy1KWFJqRG1ObVEtQXVHMGFJY1RCRlNQOHlGN1UxOGdGQQ?oc=5",
-   "time": "2026-12-20 17:51",
-   "ts": 1797760260000,
-   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
    "kind": "news"
   },
@@ -204,30 +168,12 @@
    "kind": "news"
   },
   {
-   "title": "彭博：比特币投资者账面亏损已超4000亿美元，规模为2022年熊市峰值两倍",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcFFwN09GVExEYW9YMVdDbzFZZ3VJX25wZFR6YUtVeExqM05VYzRHaEs0dFEydTRBVWVzSDBKZUU1UnpIdFpzR0FvTldERXE4ZS1iNnlhVGRmSlVDcllRWmFDQU80ZF80aHprWFNHRk84MGhhb05MeFdCQXk1eExSbEZCTkQxUlJmNnY2dWJzOXN2Z2NBZURfUXlVWnVlNmtJSHBRRjNKczRPSDBzMDVvak9SMFlNLVZLdFE?oc=5",
-   "time": "2026-12-20 17:30",
-   "ts": 1797759006000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "比特币投资者账面浮亏超 4000 亿美元，约为 2022 年熊市峰值的两倍",
    "url": "https://www.chaincatcher.com/article/2314348",
    "time": "2026-12-20 17:22",
    "ts": 1797758523000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊拟推出抗量子钱包升级，2027年起支持用户原地址迁移密钥",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWdBYnhIQWJrbHhXQWpiNWJRNFE0a3NlVWxHdHdKZEh4V29YcWVnc3NSRHFHaW1MSk81eE9keTRxOUZBcV9IanNVQnNGcEMtY3dOQmJmM3JlWnhUOEVNNmhaeDlXdUp3TmxrMHRuRXFocTUzaV9USjd4LXg4VWtkQ1pXM3RQQy14VmQ5bFE3MlZVbUE0WEhwR3BSeDlidlJfR3V5TjVRYlhZaUlKRlduYg?oc=5",
-   "time": "2026-12-20 17:14",
-   "ts": 1797758044000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -249,19 +195,28 @@
    "kind": "news"
   },
   {
-   "title": "BTC在两次快照之间的CMC100权重变动-1.46个百分点| 头条资讯",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EanlCNkhGOWhISkV1Zl9JdTJBcnJMMzVSc3JTNVVUeGFUNkcwVkFuQU1PbU9ocjhSdno0VjRYRFR5Ri1aMW1ZempHZjVIMzJlbWkyUGZGNEVWN3NVbnkwcFQzZnhmS3hMTDcxaTZQU0pxendP?oc=5",
-   "time": "2026-12-20 17:03",
-   "ts": 1797757380000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Coinbase：美国客户须于 2027 年 1 月 1 日前提交 W-9",
    "url": "https://www.chaincatcher.com/article/2314342",
    "time": "2026-12-20 16:50",
    "ts": 1797756651000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币长期持有者近 30 天累计转移超 184 万枚 BTC，创 2020 年以来新高",
+   "url": "https://www.chaincatcher.com/article/2314340",
+   "time": "2026-12-20 16:39",
+   "ts": 1797755942000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Galaxy 研究主管解读美 SEC 废除股票交易规则：或为链上股票交易带来变革",
+   "url": "https://www.chaincatcher.com/article/2314337",
+   "time": "2026-12-20 16:01",
+   "ts": 1797753710000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
@@ -272,6 +227,51 @@
    "time": "2026-12-20 15:43",
    "ts": 1797752580000,
    "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "ETH 近端买盘更厚，Binance 永续买盘 2,680.42 万美元，比卖盘多 181.14 万美元",
+   "url": "https://www.chaincatcher.com/article/2314333",
+   "time": "2026-12-20 15:29",
+   "ts": 1797751782000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "彭博：美国前 20 大加密上市公司股价中位数跌近 45%",
+   "url": "https://www.chaincatcher.com/article/2314332",
+   "time": "2026-12-20 15:09",
+   "ts": 1797750569000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：ETH 全网合约持仓量 24h 减少 5.05%",
+   "url": "https://www.chaincatcher.com/article/2314329",
+   "time": "2026-12-20 14:42",
+   "ts": 1797748926000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊基金会：BN254 警告后 Tornado Cash 净流出约 1.18 亿美元，保障资金降至 3.68 亿美元",
+   "url": "https://www.chaincatcher.com/article/2314328",
+   "time": "2026-12-20 14:15",
+   "ts": 1797747301000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "某巨鲸平仓5642万美元BTC和ETH多单，盈利33.69万美元",
+   "url": "https://www.chaincatcher.com/article/2314327",
+   "time": "2026-12-20 14:09",
+   "ts": 1797746957000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
