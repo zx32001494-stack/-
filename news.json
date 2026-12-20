@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 15:51",
- "generatedAtMs": 1797753110501,
- "lastAttempt": "2026-12-20 15:51",
- "lastAttemptMs": 1797753110501,
+ "generatedAt": "2026-12-20 16:08",
+ "generatedAtMs": 1797754091400,
+ "lastAttempt": "2026-12-20 16:08",
+ "lastAttemptMs": 1797754091400,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 586
+   "count": 587
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Galaxy 研究主管解读美 SEC 废除股票交易规则：或为链上股票交易带来变革",
+   "url": "https://www.chaincatcher.com/article/2314337",
+   "time": "2026-12-20 16:01",
+   "ts": 1797753710000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-20 15:43",
+   "ts": 1797752580000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "花旗评估比特币四年减半周期：历史规律还是预测工具？ 提供者 Investing.com",
@@ -249,15 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "Strategy 投资者关系主管：公司曾过量发行 STRC",
-   "url": "https://www.chaincatcher.com/article/2314324",
-   "time": "2026-12-20 12:05",
-   "ts": 1797739513000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
    "time": "2026-12-19 13:30",
@@ -281,15 +290,6 @@
    "time": "2026-12-19 05:58",
    "ts": 1797631136000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-   "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-   "time": "2026-12-19 05:16",
-   "ts": 1797628589000,
-   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   }
