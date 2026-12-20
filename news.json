@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 10:04",
- "generatedAtMs": 1797732261233,
- "lastAttempt": "2026-12-20 10:04",
- "lastAttemptMs": 1797732261233,
+ "generatedAt": "2026-12-20 10:14",
+ "generatedAtMs": 1797732865632,
+ "lastAttempt": "2026-12-20 10:14",
+ "lastAttemptMs": 1797732865632,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 634
+   "count": 633
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 1,
+  "overall": "中性",
+  "bull": 2,
   "bear": 3,
-  "neutral": 14,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "数据：Hyperliquid 自 2024 年以来回购 15.4 亿美元代币",
+   "url": "https://www.chaincatcher.com/article/2314306",
+   "time": "2026-12-20 10:04",
+   "ts": 1797732240000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "数据：某地址 Hyperliquid BTC 15 倍多单价值 4470 万美元，浮盈 145.3 万美元",
@@ -244,15 +253,6 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUG1Tc3lNeGd1bVZYTG9Nd2VoNm8xSHpzcTM0QVhfcTh3MWV1REZIb2twbkNwaWlvUVpSRy03ZUo1LURaSjdpaEFLRjU1SFE4anY1bmE5WnZWVkNGQ19nRmpaZW1mXzg0clBpejJ0Nkh0bmMyU1AteEZMc1BVbVpobkU1UHZ3a3QtUGxJR29FNFBqR0MwUkpV?oc=5",
    "time": "2026-12-20 06:53",
    "ts": 1797720790000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "AI代币脱颖而出 量子安全成焦点",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSjdneEtob0hUY2xUbEJmcDhyS20zaFUzZF9ZRVlLLXlaMmdQVnNxMXI4eGFpRGtZNjBLcHRhTzdraVNINWZValJZNi1UU1p1cG1vWU9RcUNlek9Rc3g4VUNNU1lpaElBb2pFTlFxbHlDQktWNExfQXItY3QtOTZCNVZxcmNiUUpqYTc5TE9IRTVoUms0bzU3a0RiMmtXZlhtWGJuSg?oc=5",
-   "time": "2026-12-20 06:46",
-   "ts": 1797720360000,
    "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
