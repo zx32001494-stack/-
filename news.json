@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 11:52",
- "generatedAtMs": 1797738740649,
- "lastAttempt": "2026-12-20 11:52",
- "lastAttemptMs": 1797738740649,
+ "generatedAt": "2026-12-20 12:07",
+ "generatedAtMs": 1797739663821,
+ "lastAttempt": "2026-12-20 12:07",
+ "lastAttemptMs": 1797739663821,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 611
+   "count": 610
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 6,
-  "neutral": 11,
+  "bear": 7,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Yuga Labs 副总裁：Black Check 合约疑遭漏洞利用，建议勿持有 BLKCHK",
+   "url": "https://www.chaincatcher.com/article/2314322",
+   "time": "2026-12-20 11:50",
+   "ts": 1797738625000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "加密量化师 Bidao ： 币安现货净卖约 582 万美元， 合约净卖约 1 亿美元",
@@ -246,15 +255,6 @@
    "ts": 1797727968000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Solana 开放 Edgenet，测试后量子交易签名",
-   "url": "https://www.chaincatcher.com/article/2314295",
-   "time": "2026-12-20 08:51",
-   "ts": 1797727876000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
