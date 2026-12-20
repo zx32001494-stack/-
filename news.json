@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 21:38",
- "generatedAtMs": 1797773931369,
- "lastAttempt": "2026-12-20 21:38",
- "lastAttemptMs": 1797773931369,
+ "generatedAt": "2026-12-20 21:53",
+ "generatedAtMs": 1797774833566,
+ "lastAttempt": "2026-12-20 21:53",
+ "lastAttemptMs": 1797774833566,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 545
+   "count": 540
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 7,
+  "bull": 2,
+  "bear": 6,
   "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Strive CEO 再次发布比特币 Tracker 信息，或于下周披露 BTC 增持数据",
+   "url": "https://www.chaincatcher.com/article/2314371",
+   "time": "2026-12-20 21:40",
+   "ts": 1797774054000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "Peter Schiff：比特币历次熊市低点均高于前一周期，跌破 1.55 万美元将打破规律",
@@ -255,15 +264,6 @@
    "ts": 1797761616000,
    "source": "Google News · 澳洲",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密市场小幅回落，资金费率显示BTC、ETH均处于中性区间",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HZDJhMWtaUk1lc0pnOTd2MWJINE5mQ2kwSDRQbUVrclE0U2c0M2ZHR0YyZkpFSk5VNURISkpTWFVJbTZ3VHdESkhXcFVBV2NZTzNxdk9n?oc=5",
-   "time": "2026-12-20 18:12",
-   "ts": 1797761532000,
-   "source": "Google News · BlockBeats",
-   "judge": "偏空",
    "kind": "news"
   },
   {
