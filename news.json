@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 12:07",
- "generatedAtMs": 1797739663821,
- "lastAttempt": "2026-12-20 12:07",
- "lastAttemptMs": 1797739663821,
+ "generatedAt": "2026-12-20 12:23",
+ "generatedAtMs": 1797740633662,
+ "lastAttempt": "2026-12-20 12:23",
+ "lastAttemptMs": 1797740633662,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 610
+   "count": 611
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 7,
-  "neutral": 10,
+  "bear": 6,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Strategy 投资者关系主管：公司曾过量发行 STRC",
+   "url": "https://www.chaincatcher.com/article/2314324",
+   "time": "2026-12-20 12:05",
+   "ts": 1797739513000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Yuga Labs 副总裁：Black Check 合约疑遭漏洞利用，建议勿持有 BLKCHK",
@@ -246,15 +255,6 @@
    "ts": 1797729715000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "国家安全部：178 家机构官网遭恶意代码注入，攻击者已收到多笔加密货币",
-   "url": "https://www.chaincatcher.com/article/2314296",
-   "time": "2026-12-20 08:52",
-   "ts": 1797727968000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
