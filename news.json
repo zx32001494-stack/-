@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 15:35",
- "generatedAtMs": 1797752136745,
- "lastAttempt": "2026-12-20 15:35",
- "lastAttemptMs": 1797752136745,
+ "generatedAt": "2026-12-20 15:51",
+ "generatedAtMs": 1797753110501,
+ "lastAttempt": "2026-12-20 15:51",
+ "lastAttemptMs": 1797753110501,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 588
+   "count": 586
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 5,
-  "neutral": 12,
+  "bear": 4,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "花旗评估比特币四年减半周期：历史规律还是预测工具？ 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FUVFSN2pLU3QxOTFnOExvWWsxMFJyUUpiSHhoVHN2bS1BdGhzMmlQVWkzNDRZb1dack53WVg2b2VBaHVLeVVHem5JNWxqb3J4a1o2a2JNeVU3T0doWmU3el9pYmNwZTlET2FFSWtLX3UzaUE?oc=5",
+   "time": "2026-12-20 15:37",
+   "ts": 1797752220000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "ETH 近端买盘更厚，Binance 永续买盘 2,680.42 万美元，比卖盘多 181.14 万美元",
@@ -246,15 +255,6 @@
    "ts": 1797739513000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Yuga Labs 副总裁：Black Check 合约疑遭漏洞利用，建议勿持有 BLKCHK",
-   "url": "https://www.chaincatcher.com/article/2314322",
-   "time": "2026-12-20 11:50",
-   "ts": 1797738625000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
