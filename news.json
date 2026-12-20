@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 19:54",
- "generatedAtMs": 1797767653505,
- "lastAttempt": "2026-12-20 19:54",
- "lastAttemptMs": 1797767653505,
+ "generatedAt": "2026-12-20 20:11",
+ "generatedAtMs": 1797768677078,
+ "lastAttempt": "2026-12-20 20:11",
+ "lastAttemptMs": 1797768677078,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 562
+   "count": 564
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 8,
-  "neutral": 10,
+  "bear": 9,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "分析：币安冻结的 992 万 USDT 来自金贝钱包热钱包，币安风控“合理”",
+   "url": "https://www.chaincatcher.com/article/2314362",
+   "time": "2026-12-20 19:57",
+   "ts": 1797767875000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Cryptoquant首席执行官警告称，比特币正等待标普500指数触及宏观底部",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaElBaDQzem5iWS1pWmpuM19GTHE3dmpxTjJzLWpqaENIZ2ljd3BOc0RTdXJpUHJaaERsRXFuWnA1cWpXRGplWXZhQzB5ZmhraU5BTFZDeFNMeC1GZHA1NFMwQ3RDYWI3RERQVmRWQmowSG1JaDBuQ25BOWZyRlVfYU16YXJXUmk2SGtRUGd2Q2VRSFpBT0JvWmV2RGgxRU1vZ2xBTXZtd0M4aWFIUVhvQjB3ZWdVZGwzRXo1UWdCamd2WkMtZTgxUW81SUNERUo4LWc3ZU1DSEJMYUdTSkVPZUh3Umc2WjctYU9oQ090a1lvUFNa?oc=5",
+   "time": "2026-12-20 19:55",
+   "ts": 1797767727000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "比特币$比特币(BTC.CC)$矿工日收入降至2000万美元，创2023年初以来新低矿工收入较一年前下降近48%...",
@@ -237,24 +255,6 @@
    "ts": 1797758523000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊拟推出抗量子钱包升级，2027年起支持用户原地址迁移密钥",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWdBYnhIQWJrbHhXQWpiNWJRNFE0a3NlVWxHdHdKZEh4V29YcWVnc3NSRHFHaW1MSk81eE9keTRxOUZBcV9IanNVQnNGcEMtY3dOQmJmM3JlWnhUOEVNNmhaeDlXdUp3TmxrMHRuRXFocTUzaV9USjd4LXg4VWtkQ1pXM3RQQy14VmQ5bFE3MlZVbUE0WEhwR3BSeDlidlJfR3V5TjVRYlhZaUlKRlduYg?oc=5",
-   "time": "2026-12-20 17:14",
-   "ts": 1797758044000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊Hegótá升级将支持永久停用旧密钥，用户有望于2027年无需转移资金即可实现钱包抗量子安全",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2ZmVreDVQcGwyRjY1VExBTktndy0wYlcyVkRHbWtLVmFNZzBrd3lza2pzUXBnN1piUEItS1ZKc3VGMld5M2tGSzJtTDh4M3oybGxidzV3?oc=5",
-   "time": "2026-12-20 17:12",
-   "ts": 1797757977000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
    "kind": "news"
   },
   {
