@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 05:20",
- "generatedAtMs": 1797801608123,
- "lastAttempt": "2026-12-21 05:20",
- "lastAttemptMs": 1797801608123,
+ "generatedAt": "2026-12-21 05:36",
+ "generatedAtMs": 1797802580203,
+ "lastAttempt": "2026-12-21 05:36",
+ "lastAttemptMs": 1797802580203,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 495
+   "count": 494
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 6,
+  "bull": 1,
+  "bear": 7,
   "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "迈克尔·塞勒警告称，恐慌式后量子升级或危及比特币",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnIzdkQ1UzlCMVhwd0otZXVaQ0NYNWJBZXp4c1dkV1ZIWHotS3l2OElGNXlzNWUwTmJCN0VaQ2xRTm5ZZmpaaE05Z3RIRWllUkYwRk5IRXdyN3lid2NIcmNBQXlrUzlodkhXajdScXJRanBqV1h3VGI2UWZjOXVITzFxaHlOT3pqNlhJTUxYZDRydVdObHE0QWFYWnNWR1NtNHppMkVra21UM3BvRTliYkhIeW9KZnloMFJOeXdqMDRFenR5?oc=5",
+   "time": "2026-12-21 05:29",
+   "ts": 1797802188000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
@@ -249,12 +258,12 @@
    "kind": "news"
   },
   {
-   "title": "$比特币 (BTC.CC)$ 嘟嘟 影线不是突破。",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTlM2TmN0a2RORVFUMjVRQjYxZV9PQm9jeEVZR1JqQV83eWRNYjF1ckJKYXRXaDJGOVFKSG4tdWoyVkVzRDFQR0JLdWt4MnRYTE1rdE5YV2czanQ2czVoTDIwaXpsX000cV8xUzZTcVo1dUtsb0tjSVRQbG1IVFNQbE4zYjdQSGdmWVZn?oc=5",
-   "time": "2026-12-20 23:21",
-   "ts": 1797780119000,
+   "title": "$比特币 (BTC.CC)$如果那4小时的邪恶结束了，而绿色却破碎了呢[得意][摸鱼]",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZGdzbUxsazNOcVNrenhXY3Q2YWtFeUJwUmp4WXBKRWN6VmlqODBHQ1hOQ1A3N19KcFNsTy1pazl0SEZzODFjRlZoekE4VVlLRFB3QmdtWWRfNjJodFNrLWlkSGxMNGp3TEMyWU5tVEpvOGJ5WEFKOVFBSnRrandMM2pNNlNHQmtOR2xNaHhyNExvem0xTlZUYXJlX3JkSHF3TjlOZmRn?oc=5",
+   "time": "2026-12-20 23:34",
+   "ts": 1797780870000,
    "source": "Google News · Moomoo",
-   "judge": "偏多",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -281,15 +290,6 @@
    "time": "2026-12-20 22:53",
    "ts": 1797778430000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 全网合约持仓量 24h 减少 5.36%",
-   "url": "https://www.chaincatcher.com/article/2314381",
-   "time": "2026-12-20 22:42",
-   "ts": 1797777724000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   }
