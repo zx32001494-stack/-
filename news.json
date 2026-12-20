@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 23:36",
- "generatedAtMs": 1797780964749,
- "lastAttempt": "2026-12-20 23:36",
- "lastAttemptMs": 1797780964749,
+ "generatedAt": "2026-12-20 23:54",
+ "generatedAtMs": 1797782050733,
+ "lastAttempt": "2026-12-20 23:54",
+ "lastAttemptMs": 1797782050733,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 526
+   "count": 524
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,16 +34,79 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 6,
+  "bull": 2,
+  "bear": 7,
   "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
+   "title": "欧易关于 XPTUSD，XPDUSD，XCUUSD X-合约（X-Perp）正式上线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-xptusd-xpdusd-and-xcuusd-commodity-x-perps",
+   "time": "2026-12-17 15:15",
+   "ts": 1797491719895,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易闪赚 Lite上线 Saturn，申购 BTC、OKB、RLUSD 或 STRN 即可瓜分 4,000,000 STRN 奖励",
+   "url": "https://www.okx.com/zh-hans/help/okx-flash-earn-lite-strn-is-now-live-subscribe-btc-okb-rlusd-or-strn-to-share-4000000-strn",
+   "time": "2026-12-17 15:00",
+   "ts": 1797490808825,
+   "source": "OKX 公告 · 活动",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "关于 BTC (Babylon 质押) 链上赚币下线公告",
+   "url": "https://www.okx.com/zh-hans/help/btc-babylon-staking-delisting-from-onchain-earn",
+   "time": "2026-12-16 22:36",
+   "ts": 1797431813367,
+   "source": "OKX 公告 · 赚币借贷",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 Exchange OS 上线 META, MAGS 永续合约的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-exchange-os-perpetual-futures-for-meta-mags",
+   "time": "2026-12-16 19:58",
+   "ts": 1797422314384,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "OKX 关于上线 xKUAISHOU，xBILI 等统一代币化股票现货交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+   "time": "2026-12-16 17:00",
+   "ts": 1797411623858,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于部分币对杠杆下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-several-margin-trading-pairs-20261216",
+   "time": "2026-12-16 16:00",
+   "ts": 1797408020146,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于上线 TradFi 永续合约 ANDD、ANUU、DAMD 以及 NVD 的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-andd-anuu-damd-and-nvd",
+   "time": "2026-12-16 12:00",
+   "ts": 1797393610295,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
    "title": "欧易关于 ZIL 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-support-zil-crypto-migration",
    "time": "2026-12-15 18:35",
    "ts": 1797330956253,
    "source": "OKX 公告 · 下线",
@@ -51,85 +114,40 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ACE 异常增发事件的处理公告",
-   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
-   "time": "2026-12-09 18:20",
-   "ts": 1796811611084,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ACE 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
-   "time": "2026-12-09 17:50",
-   "ts": 1796809811163,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
-   "time": "2026-12-02 16:00",
-   "ts": 1796198422056,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 VELODROME 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
-   "time": "2026-10-23 18:30",
-   "ts": 1792751410619,
-   "source": "OKX 公告 · 上新",
+   "title": "关于 EWY 相关产品进入 Post-only 阶段的公告",
+   "url": "https://www.okx.com/zh-hans/help/ewy-corporate-action-update-post-only-phase",
+   "time": "2026-12-15 11:54",
+   "ts": 1797306873924,
+   "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "2026 年末礼品公告",
-   "url": "https://www.okx.com/en-us/help/2026",
-   "time": "2026-10-02 20:06",
-   "ts": 1790942784190,
-   "source": "OKX 公告 · 公告",
+   "title": "关于 EWT 相关产品进入 Post-only 阶段的公告",
+   "url": "https://www.okx.com/zh-hans/help/ewt-corporate-action-update-post-only-phase",
+   "time": "2026-12-15 11:13",
+   "ts": 1797304400968,
+   "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易 WebSocket 8443 端口下线公告",
-   "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
-   "time": "2026-09-30 16:53",
-   "ts": 1790758418444,
-   "source": "OKX 公告 · API",
+   "title": "比特币衍生品交易者面临120亿美元圣诞清算",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenJaZnBCVXFNbHBhRHktZ3Z1YjlKMFpaZnR3REVPSEZpOEpMMS1uNDNvOUhjbGJYVzVrQ1EzQkNtT19LenFiV3E2YTVpMmx3UkxEUzJRdXotWGh2UjFyZzNjR2NiSkp5MjROcGlubmhzSlFTaVk2bGJkM0xpN2kxbzgtX1RKV1IweVZyNUpGd0RIWG9hUlAzS0Q2dk5BSjd3LTl0VHlHWDAtZEdEZzBKd0wzTVhmcktrTWlBeXROdWs?oc=5",
+   "time": "2026-12-20 23:52",
+   "ts": 1797781929000,
+   "source": "Google News · Bitcoin News",
    "judge": "偏空",
-   "kind": "okx"
+   "kind": "news"
   },
   {
-   "title": "欧易关于 DORA、ICX、STORJ、ZEUS、ELF 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
-   "time": "2026-09-23 18:00",
-   "ts": 1790157613684,
-   "source": "OKX 公告 · 下线",
+   "title": "2026年比特币下跌 前20大加密股暴跌45%",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQW55NU80bzVoMEVZMUN5bFlYUjI1RF9aSExCOVdYbW9MR1NyWl9kWFdmMGdDemtOeFBXdjZVejNRWEl5X1h0NDNaWmZwNTVDVEJJeEs3NVJJcFRoQXVFTC1MME1mWTBIY1RLMmk1d1ZFc0YwaHR4TUlPekZ3SDhzaTRZTUwxRGptS1FvdVFKR2hNMllQR0tlZFZrX2lxRUMwaV9LQjZB?oc=5",
+   "time": "2026-12-20 23:35",
+   "ts": 1797780934000,
+   "source": "Google News · Bitcoin News",
    "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 部分 USD 现货交易对下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-aeon-usd-spot-trading-pair",
-   "time": "2026-09-23 15:00",
-   "ts": 1790146816439,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于部分 USD 现货交易对下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-selected-usd-spot-trading-pairs",
-   "time": "2026-09-10 19:00",
-   "ts": 1789038013041,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
+   "kind": "news"
   },
   {
    "title": "迈克尔·塞勒暗示Strategy将在圣诞节前第八次连续买入比特币",
@@ -141,12 +159,12 @@
    "kind": "news"
   },
   {
-   "title": "$比特币 (BTC.CC)$ 嘟嘟 影线不是突破。",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTlM2TmN0a2RORVFUMjVRQjYxZV9PQm9jeEVZR1JqQV83eWRNYjF1ckJKYXRXaDJGOVFKSG4tdWoyVkVzRDFQR0JLdWt4MnRYTE1rdE5YV2czanQ2czVoTDIwaXpsX000cV8xUzZTcVo1dUtsb0tjSVRQbG1IVFNQbE4zYjdQSGdmWVZn?oc=5",
-   "time": "2026-12-20 23:21",
-   "ts": 1797780119000,
+   "title": "$比特币 (BTC.CC)$如果那4小时的邪恶结束了，而绿色却破碎了呢[得意][摸鱼]",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZGdzbUxsazNOcVNrenhXY3Q2YWtFeUJwUmp4WXBKRWN6VmlqODBHQ1hOQ1A3N19KcFNsTy1pazl0SEZzODFjRlZoekE4VVlLRFB3QmdtWWRfNjJodFNrLWlkSGxMNGp3TEMyWU5tVEpvOGJ5WEFKOVFBSnRrandMM2pNNlNHQmtOR2xNaHhyNExvem0xTlZUYXJlX3JkSHF3TjlOZmRn?oc=5",
+   "time": "2026-12-20 23:34",
+   "ts": 1797780870000,
    "source": "Google News · Moomoo",
-   "judge": "偏多",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -222,15 +240,6 @@
    "kind": "news"
   },
   {
-   "title": "2026年比特币下跌 前20大加密股暴跌45%",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQW55NU80bzVoMEVZMUN5bFlYUjI1RF9aSExCOVdYbW9MR1NyWl9kWFdmMGdDemtOeFBXdjZVejNRWEl5X1h0NDNaWmZwNTVDVEJJeEs3NVJJcFRoQXVFTC1MME1mWTBIY1RLMmk1d1ZFc0YwaHR4TUlPekZ3SDhzaTRZTUwxRGptS1FvdVFKR2hNMllQR0tlZFZrX2lxRUMwaV9LQjZB?oc=5",
-   "time": "2026-12-20 21:53",
-   "ts": 1797774836000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Strive CEO 再次发布比特币 Tracker 信息，或于下周披露 BTC 增持数据",
    "url": "https://www.chaincatcher.com/article/2314371",
    "time": "2026-12-20 21:40",
@@ -254,15 +263,6 @@
    "time": "2026-12-20 21:16",
    "ts": 1797772610000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "🚨[每周] 4.6 万美元是买入比特币的正确时机吗？ 比特币从8 万多美元一路暴跌，触及 42,500 美元附近的低…｜长桥证券",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ySVBpUXA5b3g1Q3lvR0xLWmI4VmZjb1BnalJuODVBcTlXLTk1SnJZb18yTXVDOXNQSWlXTnBxUWRDRnRzb0VsN0s0RUJlU1U4UFFabVdaY2VnWC0zdXdoMA?oc=5",
-   "time": "2026-12-20 21:01",
-   "ts": 1797771698000,
-   "source": "Google News · Longbridge",
    "judge": "中性",
    "kind": "news"
   },
