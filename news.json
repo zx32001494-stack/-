@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 09:45",
- "generatedAtMs": 1797731156662,
- "lastAttempt": "2026-12-20 09:45",
- "lastAttemptMs": 1797731156662,
+ "generatedAt": "2026-12-20 10:04",
+ "generatedAtMs": 1797732261233,
+ "lastAttempt": "2026-12-20 10:04",
+ "lastAttemptMs": 1797732261233,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 642
+   "count": 634
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 2,
+  "overall": "偏空",
+  "bull": 1,
   "bear": 3,
-  "neutral": 13,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "数据：某地址 Hyperliquid BTC 15 倍多单价值 4470 万美元，浮盈 145.3 万美元",
+   "url": "https://www.chaincatcher.com/article/2314304",
+   "time": "2026-12-20 09:48",
+   "ts": 1797731329000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Grayscale Hyperliquid ETF HYPG 质押 3.6256 万枚 HYPE，价值 237 万美元",
@@ -240,21 +249,12 @@
    "kind": "news"
   },
   {
-   "title": "以太坊核心开发者：Glamsterdam 升级时间表发布",
-   "url": "https://www.chaincatcher.com/article/2314284",
-   "time": "2026-12-20 06:25",
-   "ts": 1797719150000,
-   "source": "链捕手",
+   "title": "AI代币脱颖而出 量子安全成焦点",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSjdneEtob0hUY2xUbEJmcDhyS20zaFUzZF9ZRVlLLXlaMmdQVnNxMXI4eGFpRGtZNjBLcHRhTzdraVNINWZValJZNi1UU1p1cG1vWU9RcUNlek9Rc3g4VUNNU1lpaElBb2pFTlFxbHlDQktWNExfQXItY3QtOTZCNVZxcmNiUUpqYTc5TE9IRTVoUms0bzU3a0RiMmtXZlhtWGJuSg?oc=5",
+   "time": "2026-12-20 06:46",
+   "ts": 1797720360000,
+   "source": "Google News · Bitcoin News",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美联储利率指引及风险偏好受限，推动以太坊走高",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVpMVmZESVNhOWJXQm9JVnA4dEstRVM1dGR1QjRkaDRRNGMzeW51R3g5NUdnSGVUNWtBcmRTTXpxWnkzd2Z3WnJiM2w3NXkxanlBeDZULXI5NXZJYTJZNzhvSWhWMFBSbmRtTnRMa3NhMjA4VmJybkNwMlUtYzI4T0wyT1Z6MVd4Yi1ORVh4YUROdDF1bDdJU2xaZw?oc=5",
-   "time": "2026-12-20 05:51",
-   "ts": 1797717101000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
    "kind": "news"
   },
   {
