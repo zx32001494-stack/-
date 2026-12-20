@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 19:37",
- "generatedAtMs": 1797766674950,
- "lastAttempt": "2026-12-20 19:37",
- "lastAttemptMs": 1797766674950,
+ "generatedAt": "2026-12-20 19:54",
+ "generatedAtMs": 1797767653505,
+ "lastAttempt": "2026-12-20 19:54",
+ "lastAttemptMs": 1797767653505,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 561
+   "count": 562
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 7,
-  "neutral": 11,
+  "bear": 8,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -177,11 +177,29 @@
    "kind": "news"
   },
   {
+   "title": "加密市场小幅回落，资金费率显示BTC、ETH均处于中性区间",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HZDJhMWtaUk1lc0pnOTd2MWJINE5mQ2kwSDRQbUVrclE0U2c0M2ZHR0YyZkpFSk5VNURISkpTWFVJbTZ3VHdESkhXcFVBV2NZTzNxdk9n?oc=5",
+   "time": "2026-12-20 18:12",
+   "ts": 1797761532000,
+   "source": "Google News · BlockBeats",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Hyperliquid 地址 0xf08193...e39e 平掉 BTC 多单 607.448 枚，名义价值 2,818.33 万美元",
    "url": "https://www.chaincatcher.com/article/2314353",
    "time": "2026-12-20 18:10",
    "ts": 1797761416000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "分析：比特币量子风险敞口降至28%，约1300亿美元BTC集中于1096个暴露地址",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vbFl1TkhiQ0thclE3STVVUGVPRndUdlhMaUF4dXp5bXRNb1V6MXhUQm5xMUtLa041UzZuYmtEa0NhVDhrd2t6V0VRSHpFRHVFNU9mcXRB?oc=5",
+   "time": "2026-12-20 18:00",
+   "ts": 1797760834000,
+   "source": "Google News · BlockBeats",
    "judge": "中性",
    "kind": "news"
   },
@@ -231,11 +249,11 @@
    "kind": "news"
   },
   {
-   "title": "以太坊计划 2027 年推进后量子升级，用户或无需转移资产",
-   "url": "https://www.chaincatcher.com/article/2314346",
-   "time": "2026-12-20 17:11",
-   "ts": 1797757902000,
-   "source": "链捕手",
+   "title": "以太坊Hegótá升级将支持永久停用旧密钥，用户有望于2027年无需转移资金即可实现钱包抗量子安全",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2ZmVreDVQcGwyRjY1VExBTktndy0wYlcyVkRHbWtLVmFNZzBrd3lza2pzUXBnN1piUEItS1ZKc3VGMld5M2tGSzJtTDh4M3oybGxidzV3?oc=5",
+   "time": "2026-12-20 17:12",
+   "ts": 1797757977000,
+   "source": "Google News · BlockBeats",
    "judge": "中性",
    "kind": "news"
   },
@@ -245,24 +263,6 @@
    "time": "2026-12-20 17:05",
    "ts": 1797757500000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC在两次快照之间的CMC100权重变动-1.46个百分点| 头条资讯",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EanlCNkhGOWhISkV1Zl9JdTJBcnJMMzVSc3JTNVVUeGFUNkcwVkFuQU1PbU9ocjhSdno0VjRYRFR5Ri1aMW1ZempHZjVIMzJlbWkyUGZGNEVWN3NVbnkwcFQzZnhmS3hMTDcxaTZQU0pxendP?oc=5",
-   "time": "2026-12-20 17:03",
-   "ts": 1797757380000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase：美国客户须于 2027 年 1 月 1 日前提交 W-9",
-   "url": "https://www.chaincatcher.com/article/2314342",
-   "time": "2026-12-20 16:50",
-   "ts": 1797756651000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
