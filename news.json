@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 13:48",
- "generatedAtMs": 1797745723895,
- "lastAttempt": "2026-12-20 13:48",
- "lastAttemptMs": 1797745723895,
+ "generatedAt": "2026-12-20 13:58",
+ "generatedAtMs": 1797746328078,
+ "lastAttempt": "2026-12-20 13:58",
+ "lastAttemptMs": 1797746328078,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 5,
-  "neutral": 12,
+  "bear": 6,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -213,6 +213,15 @@
    "kind": "news"
   },
   {
+   "title": "某交易所已申请破产。您该如何维护自己的债权？",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTWRPZGkyM256NXRXSnhpVUptNUM3X1BKNnAycF8xRkRUYkdTSVN6d1hQNFJXTFNXb2NsOFRROEFrZG1JM0FldW9odWJUSHpjRVZaMXpINmZodTdXVEhtSE1pR292QnRPNk1jdXRCV25SaV9fbFlzbDZEX1psbC1ScmhOU3ppajNuRERYcXJtTzhseDVqWVhNSHgzaGV0eGcyTVZwTm02a3RsV1dLM3QzRW1CUW16RkFSTlQ5UzZPLTM0SnVm?oc=5",
+   "time": "2026-12-20 10:46",
+   "ts": 1797734760000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "山寨币近期表现突出，Altcoin Season Index 报 57",
    "url": "https://www.chaincatcher.com/article/2314309",
    "time": "2026-12-20 10:38",
@@ -245,15 +254,6 @@
    "time": "2026-12-20 09:48",
    "ts": 1797731329000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "迪拜向Bitget颁发加密货币交易所及零售保证金交易牌照",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ0dkS2xoNmZJME1EdjE0NFVXU1dMM0lvOWhuMWRCY1l4Q0xDZTBMd0JuNUs0SldpZlJ3ckJlLXBhR1ZtYXdIb3JrNlc1SHhnNHFMcmk5Tmk5allCdmRTMWZJYTFJRjd0REZ2bERSLV94cVVSaDBwSEdqeDZqbU5pQzdHYlNfTWt4bFJyaE5jNUhLZjg5TEdaaE9qeUMxM2R1RGdfTlQzQVdVTTJveE5lUjE5MklmaGkwZGtZOWFEaW4tMnNhTndCcFRfTnM4alFK?oc=5",
-   "time": "2026-12-20 09:46",
-   "ts": 1797731160000,
-   "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
   },
