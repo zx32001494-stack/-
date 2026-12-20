@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 13:32",
- "generatedAtMs": 1797744730744,
- "lastAttempt": "2026-12-20 13:32",
- "lastAttemptMs": 1797744730744,
+ "generatedAt": "2026-12-20 13:48",
+ "generatedAtMs": 1797745723895,
+ "lastAttempt": "2026-12-20 13:48",
+ "lastAttemptMs": 1797745723895,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "巴西法院要求“比特币法老”妻子 30 日内交出加密钱包私钥及助记词，以换取解除羁押",
+   "url": "https://www.chaincatcher.com/article/2314326",
+   "time": "2026-12-20 13:40",
+   "ts": 1797745256000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Hyperliquid 地址 0x3ff54f...f705 当前持有 BTC 空单 934.673 枚，名义价值 4,333.39 万美元",
    "url": "https://www.chaincatcher.com/article/2314325",
    "time": "2026-12-20 12:55",
@@ -245,15 +254,6 @@
    "time": "2026-12-20 09:46",
    "ts": 1797731160000,
    "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Grayscale Hyperliquid ETF HYPG 质押 3.6256 万枚 HYPE，价值 237 万美元",
-   "url": "https://www.chaincatcher.com/article/2314302",
-   "time": "2026-12-20 09:26",
-   "ts": 1797730006000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
