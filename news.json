@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-20 09:18",
- "generatedAtMs": 1797729525973,
- "lastAttempt": "2026-12-20 09:18",
- "lastAttemptMs": 1797729525973,
- "fetchOk": false,
- "partial": true,
+ "generatedAt": "2026-12-20 09:34",
+ "generatedAtMs": 1797730470531,
+ "lastAttempt": "2026-12-20 09:34",
+ "lastAttemptMs": 1797730470531,
+ "fetchOk": true,
+ "partial": false,
  "sources": [
   {
    "name": "OKX 官方公告",
@@ -18,8 +18,8 @@
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "count": 100
   },
   {
    "name": "Cointelegraph",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 1,
-  "bear": 4,
+  "overall": "中性",
+  "bull": 2,
+  "bear": 3,
   "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Grayscale Hyperliquid ETF HYPG 质押 3.6256 万枚 HYPE，价值 237 万美元",
+   "url": "https://www.chaincatcher.com/article/2314302",
+   "time": "2026-12-20 09:26",
+   "ts": 1797730006000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "瑞典警方：今年 8 月以来发生约 20 起涉加密货币抢劫事件，超 60 人被捕",
+   "url": "https://www.chaincatcher.com/article/2314298",
+   "time": "2026-12-20 09:21",
+   "ts": 1797729715000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "国家安全部：178 家机构官网遭恶意代码注入，攻击者已收到多笔加密货币",
    "url": "https://www.chaincatcher.com/article/2314296",
    "time": "2026-12-20 08:52",
@@ -155,6 +173,15 @@
    "time": "2026-12-20 08:47",
    "ts": 1797727667000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ 在46.6k挂限价单挺有意思",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeEExYWhHbnR5R1dwd3h5LU9IWThabGFYWkFWeE1LVGxaMUVPR0tuVkFLMHJZNVlNal9vbElONTBfV3FUVlBpdl9xU0N2Q09WTHlOaGs1NVRPX0dUaVVVb1FBY3JDOGNwT1hoNTRoNGNRSmtXd1B3T2twUW5oYnJMTklXWGc4ZHdXWWdhaEFqYlRYdVB0S19WX2xkcVo3cEJ0Tzg4QTZ6ZjBrczQ?oc=5",
+   "time": "2026-12-20 08:43",
+   "ts": 1797727385000,
+   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -204,6 +231,15 @@
    "kind": "news"
   },
   {
+   "title": "比特币迈向2027年的十大阻力与助力",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUG1Tc3lNeGd1bVZYTG9Nd2VoNm8xSHpzcTM0QVhfcTh3MWV1REZIb2twbkNwaWlvUVpSRy03ZUo1LURaSjdpaEFLRjU1SFE4anY1bmE5WnZWVkNGQ19nRmpaZW1mXzg0clBpejJ0Nkh0bmMyU1AteEZMc1BVbVpobkU1UHZ3a3QtUGxJR29FNFBqR0MwUkpV?oc=5",
+   "time": "2026-12-20 06:53",
+   "ts": 1797720790000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "以太坊核心开发者：Glamsterdam 升级时间表发布",
    "url": "https://www.chaincatcher.com/article/2314284",
    "time": "2026-12-20 06:25",
@@ -213,48 +249,12 @@
    "kind": "news"
   },
   {
-   "title": "圣路易斯联储：代币化真实资产较 2023 年大幅增长",
-   "url": "https://www.chaincatcher.com/article/2314283",
-   "time": "2026-12-20 05:44",
-   "ts": 1797716687000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：GNO 24 小时跌超 11%，多个代币出现冲高回落",
-   "url": "https://www.chaincatcher.com/article/2314282",
-   "time": "2026-12-20 04:30",
-   "ts": 1797712217000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币核心开发者：量子升级方案被简化，Waystone 仅提供可选迁移",
-   "url": "https://www.chaincatcher.com/article/2314277",
-   "time": "2026-12-20 00:04",
-   "ts": 1797696252000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CryptoQuant 创始人：比特币或需等待宏观市场触底，建议 2 月前逐步建立长期仓位",
-   "url": "https://www.chaincatcher.com/article/2314274",
-   "time": "2026-12-19 23:43",
-   "ts": 1797695036000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 全网合约持仓量 24h 增长 5.52%",
-   "url": "https://www.chaincatcher.com/article/2314273",
-   "time": "2026-12-19 23:42",
-   "ts": 1797694925000,
-   "source": "链捕手",
-   "judge": "中性",
+   "title": "美联储利率指引及风险偏好受限，推动以太坊走高",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVpMVmZESVNhOWJXQm9JVnA4dEstRVM1dGR1QjRkaDRRNGMzeW51R3g5NUdnSGVUNWtBcmRTTXpxWnkzd2Z3WnJiM2w3NXkxanlBeDZULXI5NXZJYTJZNzhvSWhWMFBSbmRtTnRMa3NhMjA4VmJybkNwMlUtYzI4T0wyT1Z6MVd4Yi1ORVh4YUROdDF1bDdJU2xaZw?oc=5",
+   "time": "2026-12-20 05:51",
+   "ts": 1797717101000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
    "kind": "news"
   },
   {
