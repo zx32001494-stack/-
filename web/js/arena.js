@@ -6,7 +6,7 @@ window.LightweightCharts = LightweightChartsLib;
   const FNAMES = { trend1h: "1H 趋势", trend15: "15m EMA15/60", ewo: "EWO(5,35) 动量", rsi: "RSI(12)", flow: "近10m 主动成交差", obi: "盘口前20档失衡", atrvol: "ATR 波动方向" };
   let FORDER = ["trend1h", "trend15", "ewo", "rsi", "flow", "obi", "atrvol"];
   const ftotal = (d) => { const a = (d && d.arena) || {}; return a.factorOrder ? a.factorOrder.filter((k) => k !== "obi").length : 7; };
-  const ui = { data: null, sel: null, tf: "1H", rot: true, hover: false, local: null, apiAt: 0, apiSnap: null, lastRot: Date.now(), chartKey: "", lines: [] };
+  const ui = { data: null, sel: null, tf: "1H", rot: true, hover: false, local: null, apiAt: 0, t50: "all", apiSnap: null, lastRot: Date.now(), chartKey: "", lines: [] };
   const ROT_MS = 18000;
 
   const fmt = (x, d) => (x === null || x === undefined || Number.isNaN(Number(x))) ? "—" : Number(x).toLocaleString("en-US", { minimumFractionDigits: d ?? 2, maximumFractionDigits: d ?? 2 });
@@ -147,7 +147,8 @@ window.LightweightCharts = LightweightChartsLib;
   function renderFocus(d) {
     const a = d.arena || {};
     const list = focusList(d);
-    if (!ui.sel || !list.includes(ui.sel)) ui.sel = list[0] || "BTC-USDT-SWAP";
+    const t50ids = ((((d.arena || {}).top50) || {}).list) || [];
+    if (!ui.sel || (!list.includes(ui.sel) && !t50ids.includes(ui.sel))) ui.sel = list[0] || "BTC-USDT-SWAP";
     const held = new Set((d.openPositions || []).map((p) => p.instId));
     const evals = a.evals || {};
     $("focus-chips").innerHTML = list.map((inst) => {
@@ -200,6 +201,36 @@ window.LightweightCharts = LightweightChartsLib;
     }).join("");
     $("r-decision").textContent = e.decision || "—";
   }
+
+  function renderTop50(d) {
+    const a = d.arena || {};
+    const t = a.top50 || {};
+    const rows = t.rows || [];
+    const wall = $("top50-wall"); if (!wall) return;
+    if (!rows.length) { wall.innerHTML = '<div class="sub">Top 50 数据准备中…</div>'; return; }
+    const cnt = { crypto: 0, stock: 0, commodity: 0 };
+    rows.forEach((r) => { cnt[r.cls] = (cnt[r.cls] || 0) + 1; });
+    $("top50-count").textContent = "共 " + rows.length + " 个（加密 " + cnt.crypto + " · 美股/ETF " + cnt.stock + " · 商品 " + cnt.commodity + "）";
+    const focus = new Set(focusList(d));
+    const held = new Set((d.openPositions || []).map((p) => p.instId));
+    const evals = a.evals || {};
+    const show = rows.filter((r) => ui.t50 === "all" || r.cls === ui.t50);
+    const vol = (v) => v >= 1e8 ? (v / 1e8).toFixed(1) + "亿" : (v / 1e6).toFixed(1) + "M";
+    wall.innerHTML = show.map((r) => {
+      const e = evals[r.instId] || {};
+      const sc = e.score !== undefined ? e.score : r.score;
+      const inF = focus.has(r.instId);
+      const tip = r.symbol + " · " + r.clsCn + " · 现价 " + px(r.last) + " · 24h " + sgn(r.chg24Pct) + "% · 成交额 " + vol(r.quoteVol || 0) + " U · 点差 " + (r.spreadPct ?? "—") + "%" + (sc !== undefined && sc !== null ? " · 击球线 " + sgn(sc, 1) + " · 共振 " + (e.resonance ?? r.resonance ?? "—") + "/6 · " + (e.bias || r.bias || "") : "") + (r.stage1Score !== undefined && r.stage1Score !== null ? " · 海选分 " + r.stage1Score : "");
+      return '<div class="t50 ' + (inF ? "focus" : "") + '" data-inst="' + r.instId + '" title="' + esc(tip) + '">' +
+        '<div class="r1">' + (inF ? '<i class="dot"></i>' : "") + '<span class="nm">' + esc(r.symbol) + '</span>' +
+        (r.cls !== "crypto" ? '<span class="tag ' + r.cls + '">' + esc(r.clsCn) + "</span>" : "") +
+        (held.has(r.instId) ? '<b class="held-mark">持</b>' : "") +
+        '<span class="sc mono ' + cls(sc) + '">' + (sc === undefined || sc === null ? "" : sgn(sc, 0)) + "</span></div>" +
+        '<div class="r2 mono"><span>' + px(r.last) + '</span><span class="' + cls(r.chg24Pct) + '">' + sgn(r.chg24Pct, 1) + "%</span></div>" +
+        '<div class="r2 mono"><span>' + vol(r.quoteVol || 0) + "</span><span>" + (r.stage1Score ?? "") + "</span></div></div>";
+    }).join("");
+    wall.querySelectorAll(".t50").forEach((el) => el.onclick = () => { ui.sel = el.dataset.inst; ui.lastRot = Date.now(); renderAll(true); });
+  }
   function renderThink(d) {
     const rows = ((d.arena || {}).thinking || []);
     const kmap = { "海选": "s1", "精审": "", "跳过": "skip", "开仓": "open", "平仓": "close", "守护": "", "系统": "s1" };
@@ -221,7 +252,7 @@ window.LightweightCharts = LightweightChartsLib;
   }
   function renderAll(forceChart) {
     const d = ui.data; if (!d) return;
-    renderTop(d); renderFocus(d); renderRadar(d); renderThink(d); renderTables(d);
+    renderTop(d); renderFocus(d); renderTop50(d); renderRadar(d); renderThink(d); renderTables(d);
     drawChart(forceChart);
   }
   async function tick() {
@@ -248,6 +279,7 @@ window.LightweightCharts = LightweightChartsLib;
       el.addEventListener("mouseenter", () => { ui.hover = true; });
       el.addEventListener("mouseleave", () => { ui.hover = false; ui.lastRot = Date.now(); });
     });
+    document.querySelectorAll("#top50-filter .btn").forEach((b) => b.onclick = () => { ui.t50 = b.dataset.cls; document.querySelectorAll("#top50-filter .btn").forEach((x) => x.classList.toggle("on", x === b)); if (ui.data) renderTop50(ui.data); });
     clock(); setInterval(clock, 1000);
     tick(); setInterval(tick, 3000);
     setInterval(rotate, 1000);
