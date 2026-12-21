@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 18:19",
- "generatedAtMs": 1797848399655,
- "lastAttempt": "2026-12-21 18:19",
- "lastAttemptMs": 1797848399655,
+ "generatedAt": "2026-12-21 19:05",
+ "generatedAtMs": 1797851104385,
+ "lastAttempt": "2026-12-21 19:05",
+ "lastAttemptMs": 1797851104385,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 463
+   "count": 467
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 0,
+  "overall": "中性",
+  "bull": 1,
   "bear": 2,
-  "neutral": 19,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "以太坊ICO大户在6年后将1.5亿美元的ETH分装到20个钱包中",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSFRpMTAwMUxBZDFzQmxRYUZ1X3U2cHJ0dk42emRXWER6el9iOEltcUpQX1JnWFNsWUxXdlZWUjduZm02bkJOd2ltZTFMOGZBdVJya0FSdUZYRGR2OVJUZXZqNERJVmdoU2RFRWNJZ1Uxc0dqS1owb3dVQkhqNGpVcVQzQ3B1bUxiTUhMQUZ3bmFBRTZ3RTFkZml3b0NiR05INl96UkN5RzE0YnNfUjVGWkswbDQtLVhYSkstWkdDYTZELWRKcDJfZk0wb0dheFAxYUNIQzJB?oc=5",
+   "time": "2026-12-21 18:49",
+   "ts": 1797850187000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "OKX Star：制裁名单更新后系统将自动执行管控，欧盟用户从 KuCoin 转入 OKX 将被冻结",
+   "url": "https://www.chaincatcher.com/article/2314530",
+   "time": "2026-12-21 18:48",
+   "ts": 1797850124000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitget AI Connect 上线 ChatGPT Plugin 市场，支持免登录查询加密及美股数据",
+   "url": "https://www.chaincatcher.com/article/2314526",
+   "time": "2026-12-21 18:40",
+   "ts": 1797849600000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "交易时刻：BTC深陷“中本聪迁徙”大辩论与圣诞百亿期权博弈，ETH相对强势信号浮现，亚太股市全线反攻",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQjJ5WE1hLUtCbUFKUGtPRHZMazJsWnY4R2RPS0xVUV8tdXV2MG42UGJscm1nUEcxM3NKbUs4SkV6aTZRZ1lpVUlEdVlKU254cDJpSmFrZjM3c2RHY0pzVkFKQzR1d2FtX2ozREpYU0RoN0N5R3RYZUpmR25jYUhZYy1ZaUxTQQ?oc=5",
+   "time": "2026-12-21 18:25",
+   "ts": 1797848759000,
+   "source": "Google News · PANews",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "USDD PSM 正式集成至 Uniswap，实现双链零滑点稳定币兑换",
+   "url": "https://www.chaincatcher.com/article/2314521",
+   "time": "2026-12-21 18:18",
+   "ts": 1797848327000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币的量子抗性仅剩两种解决方案：Waystone和Hashstone。",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcGZnQzJYaUVIYUtoTFZqSDRwWnFhM0ZvTW5TUnJyMVNkOXlOSFh2ME9vRFNZUjNqZ0NMT3ZuQ3I1Z3BwLUlsZEhQZERhNUNoZm4tSmxJejA3cWh1dnBGd19uRDlRcUh5ejlfYVczaDRLRkVIU3ZCZTQ5MWFNVmlib3JNcnZ5dkxKR3pFZjg1UGdNbTgtWWhEVHZ3Mk9xVG81Z0t1d3Fob1NJandYT3d3SHpzN1AyZEJUNmRj?oc=5",
    "time": "2026-12-21 18:09",
@@ -218,51 +263,6 @@
    "time": "2026-12-21 17:31",
    "ts": 1797845487000,
    "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Polymarket 调整加密涨跌市场最小价格变动单位",
-   "url": "https://www.chaincatcher.com/article/2314512",
-   "time": "2026-12-21 17:29",
-   "ts": 1797845399000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "中本聪要“动币”了？比特币社区又为抗量子升级路线吵翻了",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aQUE4R0hDUF9acm5yLXVtYkRSOWJwUzdDTnlYOVBxbndHUmtQY2Jwc3JMeUU5bHo3MVZ4N0xuNW1ZcHZPTHFyOUZmZm9oWFVNVjVQelJ1ejVWcnNLbXNkSVNRUTIyRmU1Y0dPcHYtUTNYdUxhX3VHaEN3SUZQZjA?oc=5",
-   "time": "2026-12-21 17:27",
-   "ts": 1797845267000,
-   "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData 数据：近 30 天稳定币供应规模减少 28.8 亿美元，其中 USDT 减少 48.8 亿美元",
-   "url": "https://www.chaincatcher.com/article/2314511",
-   "time": "2026-12-21 17:23",
-   "ts": 1797845013000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币的后量子和AI升级走到哪一步",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGlJVFRiYnVIcDFJbUNUc3hTYTdqREpSdi1IUEc5ZG5ob2t3LUxZYXpVNnI2UmNTWnBVOEF4TkNoTHBBUUhjeE5qQTNsaWFYVlE4dG9zaXdiUmJjLVdUZVhtNDFDZmhJT05fRHotdHFDTWlhUU1qQ1RrWnRXVWhfSFZ2R3hHSDhkTVl1c2dBZEk2bC0xT2c?oc=5",
-   "time": "2026-12-21 17:23",
-   "ts": 1797844980000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币再次难以跟随华尔街的复苏步伐。原因如下",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMUlHTmtmUjZ0UW9sbWxPNkM0M2N1LW5GSVBaclAwam85RXRybDVya2ZGNGlJbFpiQUlYczNRZ2NTNnNBVHNtQzYwQ0RPVlB6SzgzMkhzaVNZVnRoa2hXNEx5Z3pYbElZN3p0aG1Bdjlsa05jME1uZjQySHNOUlIyMEI2ZElJZ3p2amdqeGhMaGZxWG1YbDAwOVh2MXZTWHBOd0lvZUJlUGJlaW1YRlE?oc=5",
-   "time": "2026-12-21 17:18",
-   "ts": 1797844680000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
