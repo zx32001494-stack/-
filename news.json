@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 09:50",
- "generatedAtMs": 1797817808108,
- "lastAttempt": "2026-12-21 09:50",
- "lastAttemptMs": 1797817808108,
+ "generatedAt": "2026-12-21 10:34",
+ "generatedAtMs": 1797820446790,
+ "lastAttempt": "2026-12-21 10:34",
+ "lastAttemptMs": 1797820446790,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 466
+   "count": 463
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "RootData 数据：过去 7 日 Bitfinex 链上资产净流出 3.36 亿美元，Bitstamp 净流入 7665 万美元",
+   "url": "https://www.chaincatcher.com/article/2314431",
+   "time": "2026-12-21 10:15",
+   "ts": 1797819318000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Michael Saylor：中本聪价值 500 亿美元的比特币，为何近 18 年无人破解？",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa19sS21nM05pYVA0U2ZUMER6Y0EtbVE3TkJ5X1lTbl9KeklSQ3VjMXFCMU56MVlGMDZHdnRnaTI0cHlhTXNYRlFJZGpiRFRWMks4aHpMSEhra1ZqNFd5cDd0ckhuZVAyY2lIWmotc016dEU5Ymlmd0ZlUjFCYzlldWM2ZjlpVDdXWnVJemVVVEhCUmhxaklPYUZaaFFBOUpBeEVMZ0xubmV5d29yNUE?oc=5",
+   "time": "2026-12-21 10:14",
+   "ts": 1797819267000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "加密市场全线回调，RWA 板块领跌超 10.50%",
+   "url": "https://www.chaincatcher.com/article/2314429",
+   "time": "2026-12-21 10:11",
+   "ts": 1797819095000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitget UEX 日报｜以太坊现货ETF结束连续11周净流出，美国参议院通过芯片出口管制法案（2026年12月21日）",
+   "url": "https://www.chaincatcher.com/article/2314428",
+   "time": "2026-12-21 10:05",
+   "ts": 1797818758000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "OKX 永续 ETH 在 1,517.50 美元挂出约 506.01 万美元卖单",
+   "url": "https://www.chaincatcher.com/article/2314427",
+   "time": "2026-12-21 10:04",
+   "ts": 1797818671000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：某巨鲸自 12 月 12 日以来累计建仓 1.36 万枚 ETH，3 小时前追加 4551.53 枚 ETH，价值 703.7 万美元",
    "url": "https://www.chaincatcher.com/article/2314426",
    "time": "2026-12-21 09:44",
@@ -177,8 +222,8 @@
    "kind": "news"
   },
   {
-   "title": "比特币核心开发者分裂，量子防御方案陷僵局_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxcEVBRko4R2lFczNvU3pENDZfUFJNb1NhUlZsa29GckJWaWxRbFBqUTV4VVFIVzRXRnZ2MEtyYXFiMmNEV25oTGZHMmcwS1AzMXExSVd6T2VTcnRJTnU3ZA?oc=5",
+   "title": "比特币核心开发者分裂，量子防御方案陷僵局_滚动新闻",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15SmZkWGFpMWRFcUhXYmNXZ0wyMjgwQ012YzgwbUJTOEpPVmRzTG9aX0l2bW9WdEotY01fRmNjbGR3Tk4wbHpEODBIZm9yMFBRWlJ3ajdIUnRzOG95OEZUQnJ6TU4?oc=5",
    "time": "2026-12-21 08:40",
    "ts": 1797813646000,
    "source": "Google News · 证券之星",
@@ -186,8 +231,8 @@
    "kind": "news"
   },
   {
-   "title": "比特币2027 年或冲20 万美元：金融体系面临冲击_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PZkdLSEw2cTBxOWdod0FTMTJPRk1ZY1JkQ2tESGRUY0FYYUg1ODR3SzFzSGpNTjdCQXlmQ0toMExTVWE0RXhqc09HYXJpN2JBLTItZlN0U1VlMmt2ZDJKYw?oc=5",
+   "title": "比特币2027 年或冲20 万美元：金融体系面临冲击_滚动新闻",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05aGRYcVh4dGthUDJxXzV3SGdmXzlSVUN4d2p3ZTRqMDJGcnZ1aEVYcVBUX3NHbG9HX2YweDFNTjB3dVBYMFFmT09OU1V5WTBBSU8teW9oeXZuNGNPSHB5UGg3b2M?oc=5",
    "time": "2026-12-21 08:40",
    "ts": 1797813641000,
    "source": "Google News · 证券之星",
@@ -195,8 +240,8 @@
    "kind": "news"
   },
   {
-   "title": "比特币ETF 周净流出9 亿美元，5 大山寨币成资金新宠_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKY25sNDRoMjRyb0dNU0l0THRpaUxkZVlFSDdSa0JwZFZWRmlDaG9hbDJuN3RoUThpMVFtcnFGZlZyOE5MdUNKaHNseXNnQy1kckZNcTJwSm9Kb1pmZmRWUg?oc=5",
+   "title": "比特币ETF 周净流出9 亿美元，5 大山寨币成资金新宠_滚动新闻",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QNVI3bml5RTBUa1h2WkJPamhTZGVLNFMwTUJ3b0dwMFZ6akh5ODlVb3dOc1VvZENlQ3VvT0syV0M1RnBCVHl4X3k4b0Z5dllFendrZ0doZHlKcElEa3RJYmZpZmE?oc=5",
    "time": "2026-12-21 08:40",
    "ts": 1797813639000,
    "source": "Google News · 证券之星",
@@ -204,57 +249,12 @@
    "kind": "news"
   },
   {
-   "title": "BTC 失守 4.7 万关口，VIX 暴跌至5，美关键数据引爆市场恐慌_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qTVVqdmpaclZjUTlMQS1EMnpXalZHelNoSUc1NDF0cnlMSnNocF8xN3JwZ251b0xqTjI3c2JVOURldnZXNENtZHlOZkVQM0FkZTRwYzhTOExpS1Q5anVXQQ?oc=5",
+   "title": "BTC 失守 4.7 万关口，VIX 暴跌至5，美关键数据引爆市场恐慌_滚动新闻",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BdklkSE4xU09rdXItSXA0QXIyQmhTM0FjY1kxREtyVmFhR1hVbVI4M0FSX3VYME5vZEdNeGtxNm54R1BDaC1nUC1iYmFKd0Rmazl2cTJtSDdTc0xUSGs2Qk9kbVA?oc=5",
    "time": "2026-12-21 08:40",
    "ts": 1797813634000,
    "source": "Google News · 证券之星",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Circle CEO：加密计算网络将成为全球金融体系最强防御网络",
-   "url": "https://www.chaincatcher.com/article/2314415",
-   "time": "2026-12-21 08:29",
-   "ts": 1797812968000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "国际油价、黄金白银集体上涨，比特币跌破4.6万美元，加密货币全线下挫_铂银钯",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Sd1E3U1lpQUNiYTVzMG1GWUpJVjBWNnVMVXZKZjV3YXJuako1N3d2eV8zZ3YtVzMyYnR2YTdzTXlkVXB3ZUtXUTNfUk5DMTYyUm1mTDc3ODBYQm1OT1JheQ?oc=5",
-   "time": "2026-12-21 08:24",
-   "ts": 1797812677000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Adam Back就Satoshi转移比特币发推文，引发周日市场猜测",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObzVEN3lLbVlMYm5Rb05MZXJGdWYtLVdueVAxQXBJWE9IbDV5QWZCa0xrOGxEMGFrdW1ZeDBqSUVlSzE5Y1JVaEZJSE54NTRMd0FMM0I4ZkY2UjRISTU1NEZfc25yZ2hCTGZtSjAzUTY5T0xkb1R4VHYtcUt2dFNrbW5tc2dmajVXREREMDl6aE1sekpuMnAyMkYxcUp1TXRXeTlScjFsd2k3dk8zSExQXw?oc=5",
-   "time": "2026-12-21 08:22",
-   "ts": 1797812522000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "亚当·贝克对中本聪的推测引发比特币（BTC）投资者思考",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUHFXRFNVUXYzMm13SjlHUk5GLVBNTUpwRmsta0hnZU0wa1ZPZWZkbzVfNDlVaEFyT1VGeG5sU2ZMTmNHZnVRbHNnMlpSMzJIckQyZFp2THozaWU5TnpaVkxrcGZuOTJvUmlGTUZqQlVLbjN4VFVlVWxuNFc3VlFSZTlJRXdwN3MyMHlGUHh6UVJSWXZNeC05dkEyR1duTDZNaVVDUHdkX2VBRThyd0o3ODNkb3hDeXNFTjVYU3REVQ?oc=5",
-   "time": "2026-12-21 08:22",
-   "ts": 1797812520000,
-   "source": "Google News · CoinDesk",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase CEO：多数加密代币仅是噪音和投机，该阶段已结束",
-   "url": "https://www.chaincatcher.com/article/2314410",
-   "time": "2026-12-21 08:21",
-   "ts": 1797812516000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
