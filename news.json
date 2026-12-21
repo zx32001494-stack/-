@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 07:22",
- "generatedAtMs": 1797895336254,
- "lastAttempt": "2026-12-22 07:22",
- "lastAttemptMs": 1797895336254,
+ "generatedAt": "2026-12-22 07:38",
+ "generatedAtMs": 1797896305256,
+ "lastAttempt": "2026-12-22 07:38",
+ "lastAttemptMs": 1797896305256,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 456
+   "count": 458
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Wintermute：圣诞节前对比特币维持谨慎，预计 4.25 万至 4.8 万美元震荡",
+   "url": "https://www.chaincatcher.com/article/2314630",
+   "time": "2026-12-22 07:31",
+   "ts": 1797895870000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "欧洲央行：欧洲银行网络事件数量翻倍，AI 与加密风险受关注",
+   "url": "https://www.chaincatcher.com/article/2314629",
+   "time": "2026-12-22 07:20",
+   "ts": 1797895229000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
@@ -273,24 +291,6 @@
    "ts": 1797867425000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "交易员 Killa：比特币已回补前周长影线 50%，关注 4.3 万至 4.4 万美元支撑",
-   "url": "https://www.chaincatcher.com/article/2314590",
-   "time": "2026-12-21 23:36",
-   "ts": 1797867400000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "纳斯达克上市区块链基础设施 BTCS 提前偿还 750 万美元可转债，未偿债券本金降至 1040 万美元",
-   "url": "https://www.chaincatcher.com/article/2314576",
-   "time": "2026-12-21 22:34",
-   "ts": 1797863641000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   }
  ],
