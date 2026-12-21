@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 11:19",
- "generatedAtMs": 1797823148016,
- "lastAttempt": "2026-12-21 11:19",
- "lastAttemptMs": 1797823148016,
+ "generatedAt": "2026-12-21 11:50",
+ "generatedAtMs": 1797825031229,
+ "lastAttempt": "2026-12-21 11:50",
+ "lastAttemptMs": 1797825031229,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 461
+   "count": 459
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Base 近 30 天代币化股票 DEX 交易量达 53 亿美元，市场份额升至 37.7%",
+   "url": "https://www.chaincatcher.com/article/2314452",
+   "time": "2026-12-21 11:47",
+   "ts": 1797824872000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币矿企 TeraWulf 拟发债 52.5 亿美元建设 AI 数据中心，Anthropic 每年分担近 8900 万美元利息",
+   "url": "https://www.chaincatcher.com/article/2314449",
+   "time": "2026-12-21 11:37",
+   "ts": 1797824247000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "HYPE 现货 ETF 上周净流入 983.93 万美元，连续三周净流入",
    "url": "https://www.chaincatcher.com/article/2314445",
    "time": "2026-12-21 11:10",
@@ -153,7 +171,7 @@
    "title": "比特币密码学升级提案 Waystone：移除自动停用机制，抗量子后备签名改为可选",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaEd6anM5bWtjcHN1OXBVLXhZYVc5RVE2bFlHQy1WXzJuUElVNUo3STEwU1VySHlLRXlNV0h3THJfcU41S0J6WjVOSHlhZUJUYTRfQllKVEI0YnUzc0VKRXRDRjRvbU5WeDNXSmk0SWhqZ3RrOExFVmhsVTlCVEU1T1k5TUpZYVRHM3hVMmJGWEhOM3J4elJHS2FoUnNQZ0JLbzlGTU5PUnJBbGN4MG53elYwaWI1NUxiRWFpNDNSWQ?oc=5",
    "time": "2026-12-21 11:04",
-   "ts": 1797822295000,
+   "ts": 1797822292000,
    "source": "Google News · 深潮TechFlow",
    "judge": "中性",
    "kind": "news"
@@ -225,7 +243,7 @@
    "title": "Michael Saylor：中本聪价值 500 亿美元的比特币，为何近 18 年无人破解？",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa19sS21nM05pYVA0U2ZUMER6Y0EtbVE3TkJ5X1lTbl9KeklSQ3VjMXFCMU56MVlGMDZHdnRnaTI0cHlhTXNYRlFJZGpiRFRWMks4aHpMSEhra1ZqNFd5cDd0ckhuZVAyY2lIWmotc016dEU5Ymlmd0ZlUjFCYzlldWM2ZjlpVDdXWnVJemVVVEhCUmhxaklPYUZaaFFBOUpBeEVMZ0xubmV5d29yNUE?oc=5",
    "time": "2026-12-21 10:14",
-   "ts": 1797819281000,
+   "ts": 1797819267000,
    "source": "Google News · 深潮TechFlow",
    "judge": "中性",
    "kind": "news"
@@ -235,24 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2314429",
    "time": "2026-12-21 10:11",
    "ts": 1797819095000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget UEX 日报｜以太坊现货ETF结束连续11周净流出，美国参议院通过芯片出口管制法案（2026年12月21日）",
-   "url": "https://www.chaincatcher.com/article/2314428",
-   "time": "2026-12-21 10:05",
-   "ts": 1797818758000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "OKX 永续 ETH 在 1,517.50 美元挂出约 506.01 万美元卖单",
-   "url": "https://www.chaincatcher.com/article/2314427",
-   "time": "2026-12-21 10:04",
-   "ts": 1797818671000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
