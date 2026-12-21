@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 00:25",
- "generatedAtMs": 1797870321262,
- "lastAttempt": "2026-12-22 00:25",
- "lastAttemptMs": 1797870321262,
+ "generatedAt": "2026-12-22 00:40",
+ "generatedAtMs": 1797871215616,
+ "lastAttempt": "2026-12-22 00:40",
+ "lastAttemptMs": 1797871215616,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 458
+   "count": 456
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
-  "bear": 3,
-  "neutral": 15,
+  "overall": "偏空",
+  "bull": 1,
+  "bear": 4,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,20 +132,38 @@
    "kind": "okx"
   },
   {
+   "title": "展望加密货币未来：Bitget首席执行官陈格蕾谈传统金融、AI安全、量子威胁与2027重点",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdU1zRkNjS3NLWkdfX2lDZ0NaaVg5VFlBMmZfNi1CSkp5Qmx1TmRsRXlCZmlEZ2JsX1AxeHFYR1MySFNpSzJtckxyYkdsWEhiZGk4OVdGV3k1YVQ2YTIyRUhJTVNuMjlYX3dscGhmOVdHTjV0NjE0djdxcDhieEFBWDUzSGlzVnRRdDZUUnBYQXR0UXpYc2I1QnJYcHNraDFJNTdHNmprSnh1OXU0TC1DQ0J0QW9UZVZrMTRXQW9CMlNBdV9RMm1MZFBCY1Y5S2lCS0xEME4zQUwxRU56eE1qSnNfYnZaQjZFOHBvTmNCWEJIeElwcFFyNlJvUnZpSzdZeUE?oc=5",
+   "time": "2026-12-22 00:34",
+   "ts": 1797870876000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WeU9nU0lMbU5zVWpnR3N5SVVfa1Rvd3QybE9BM1YzVF8yYVpFWUhPX05EX3ZadGNQTHUyVUUtbFVlRFdjc1EzUURHa1ZwMy1kejBCYUlIdERjN1gyaHhSUzJXdDE1eEcwcjBFZ0RDZkJ5ZGRIaTlsd09FRDdwQQ?oc=5",
+   "time": "2026-12-22 00:33",
+   "ts": 1797870784000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
+   "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
+   "time": "2026-12-22 00:30",
+   "ts": 1797870654000,
+   "source": "The Block",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "数据：监测到 7,000 万 USDT 转出 Binance",
    "url": "https://www.chaincatcher.com/article/2314594",
    "time": "2026-12-22 00:15",
    "ts": 1797869706000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币(BTC.CC)$日线图上的第二个熊旗形态已接近完全成型。我们很可能在今天或明天再次测试旗形顶部，位置在46,...",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYlZIUVExcHZac3dVcG53TFZqY2F2V2dSdkxBLTBVQ1doOTc3SGZ2TGk3bjFPc3dLY2NIa2w1QlotWExoUUhXbk1LOGkyZUxfSldjdmx4V0k2Y2g5UVdmTnFSQko2a1ZDdkJHS1JXYWhYYzF1OXRjX2dabWxWQjJCZm80UnYxbUwybEdvNldiSjl4WjFkb3BYeGtVbloxeHpjbHdxQlczc0FyYU0?oc=5",
-   "time": "2026-12-22 00:11",
-   "ts": 1797869487000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -191,6 +209,15 @@
    "time": "2026-12-21 23:36",
    "ts": 1797867400000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "中本聪要“动币”了？比特币社区又为抗量子升级路线吵翻了",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9yTXozWEg3cXQ0SVlLUzdXTzdOUTA5X0VveldGMTh5WDRLak1FeXhNRVdHVXg1bGhEMlZ0Wmtnc3hsTDNzT2N4bVNR?oc=5",
+   "time": "2026-12-21 23:12",
+   "ts": 1797865962000,
+   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
    "kind": "news"
   },
@@ -258,37 +285,10 @@
    "kind": "news"
   },
   {
-   "title": "数据：美国比特币 ETF 净流入 140 枚 BTC，以太坊 ETF 净流入超 2.2 万枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2314572",
-   "time": "2026-12-21 22:30",
-   "ts": 1797863401000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "今日美国比特币ETF净流入140枚BTC，以太坊ETF净流入超2.2万枚ETH",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMTZtMGhCODFmMjZ4YjhwYnFhSWpLOFd5eGZiMmlYbmVvZU9HbEpIRHNYZDNnbEJxaS1UdnhwcGd4M0xBbnV0bFNJeU1lRno1MkhNYU80cFhqcG5iNTM3RVpQUmpZcFVJcDhVZElsR3RMcmxLOXZNWThFRXVRMmZIYnUxUFppaWRNMC1iT3Rwdw?oc=5",
-   "time": "2026-12-21 22:29",
-   "ts": 1797863355000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-21 22:08",
    "ts": 1797862120000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-   "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-21 21:28",
-   "ts": 1797859687000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
