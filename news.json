@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 15:35",
- "generatedAtMs": 1797838531401,
- "lastAttempt": "2026-12-21 15:35",
- "lastAttemptMs": 1797838531401,
+ "generatedAt": "2026-12-21 15:48",
+ "generatedAtMs": 1797839281055,
+ "lastAttempt": "2026-12-21 15:48",
+ "lastAttemptMs": 1797839281055,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 467
+   "count": 470
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏多",
   "bull": 5,
-  "bear": 2,
-  "neutral": 13,
+  "bear": 1,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "数据：某巨鲸从 Lido 赎回 20155 枚 ETH，价值约 3060 万美元",
+   "url": "https://www.chaincatcher.com/article/2314497",
+   "time": "2026-12-21 15:41",
+   "ts": 1797838861000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "法国上市公司Capital B增持了3.88枚比特币，使其持仓总量达到3,571枚比特币。",
@@ -255,15 +264,6 @@
    "ts": 1797833897000,
    "source": "Google News · CryptoRank",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币开发者James O'Beirne提出Hashstone后量子方案，Waystone联合作者警告或带来“系统性风险”",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYmhhaERpNjhaUG5hcUhaUElQUFllcGZBd3dVZ3VPY1NDdTZxbHI1NXNJVU5OdWVzdXdaeGJEaGJPRDBGalczdzFia0VHejA2NUtiT203ak1NMEtBQWIwMmRlSkZlV3lRQm15M25URHpHVWVxRWw2aDA4NVYwSmlhZHNRTQ?oc=5",
-   "time": "2026-12-21 14:18",
-   "ts": 1797833891000,
-   "source": "Google News · CryptoRank",
-   "judge": "偏空",
    "kind": "news"
   },
   {
