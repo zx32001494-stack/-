@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 11:50",
- "generatedAtMs": 1797825031229,
- "lastAttempt": "2026-12-21 11:50",
- "lastAttemptMs": 1797825031229,
+ "generatedAt": "2026-12-21 12:21",
+ "generatedAtMs": 1797826889204,
+ "lastAttempt": "2026-12-21 12:21",
+ "lastAttemptMs": 1797826889204,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 459
+   "count": 462
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 1,
-  "bear": 3,
-  "neutral": 14,
+  "bear": 2,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,87 @@
    "kind": "okx"
   },
   {
+   "title": "三大加密货币价格预测：比特币、以太坊、瑞波币 – BTC、ETH和XRP再度面临抛压",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOWl5aTU3TTk5Qmp3UzBoS1B5d3I0WGtwejVMTE9pYklzWFlQYXkzRTRIM016VGdkYWpVVGxxekJYUWxkckZFTGQyd2RYaHNycHNDVVZOZlZXX09KYm0xVVNSV1ptOUpmSGJzY2U1a3dzYXQ3LUZmYUI5bXNYUlBOV0l0Q3NlOURaOU1xeDhZY0dvdkNSMTlMeVQ1LTlqVUN2UDFVT0JCUERvbXE2Q2pzVjNZblFSWm5CeWdSYXZmamVSdXhGS01WaC1xNkg5UVZJTEJldDZoSGJCMjVXTkZvX0RXdERZRF9hd2c?oc=5",
+   "time": "2026-12-21 12:16",
+   "ts": 1797826581000,
+   "source": "Google News · www.tmgm.com",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin Cryptographic Reform: The Dispute Between the Weston and Hashston Approaches",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMFBfajEzdXdZSEJvV0duSnkzckFtZmlsX1hmTEZ4eUJHanpodnVRVHhTbnhfclZhY2NYZHdnTmNHVGpBWkdnejJSbXdZRDQtOU1pMzdyZy1HMWZ2VVNKMWg0Y0tjVHhsN19OQlJObUp2ZUZCbHM0eS1LbkYwU0pZVVhwZDZCbkFrMVJvNUtwUnJoRnZlN3E4RWVZSEM0aVBLU2pDX2lSN0V4ZXhXRkR2R1RZazFuSmM?oc=5",
+   "time": "2026-12-21 12:13",
+   "ts": 1797826400000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币跌破$46,000，ETF资金外流与安全忧虑持续施压 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JUFN4MlVGYV9kdkxSakxDWVozY0JweDY1TnZCM25BUTN0eWFOOXBBejVWckxmNTE3U3ZabUVoX3lNTENWVUxZSnRpUjN6SlZ5VUNCb0h3QzZyR3lHYVlSVUdySElqTVdMVjNYOFZHeTNUYmc?oc=5",
+   "time": "2026-12-21 12:10",
+   "ts": 1797826200000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "5.64 Million BTC Public Keys Exposed: The Hardware Wallet Myth Amid Quantum Threats",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajJxdjhUemJvcmxlZXJRdk5hSmNvRTlkQUx4VHB2UDByQUc0MHFYcm9uYWpxY3VBU3ZPTW12MjZ5WXdJZU95eGY3V1BMSThfUF9ZTThyY1JMZjR3cXo5NC16UjktSlBCdmwwRnZWTXBQampBaGJvRVJGTmV5MHYxNU5Mb2dDWmMwcFBpSXJhYjZGQ1lGb3cyb3VsUGxCZXNP?oc=5",
+   "time": "2026-12-21 12:09",
+   "ts": 1797826161000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase 现货 BTC 在 44,500 美元挂出约 506.8 万美元买单，距现价约 2.32%",
+   "url": "https://www.chaincatcher.com/article/2314456",
+   "time": "2026-12-21 12:05",
+   "ts": 1797825906000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币Waystone 大改：弃用自动停用，抗量子签名变可选_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sUi1OYmpmUTl1ekxIQ1JqdkYtQ25BZ1VKZGdmVzVNdmdJNXIzeEdYZ2tmQ3pDV2U1cHVYdjFOZ1VSVnNFRHB0LW9WNXBxVnVNTXdja2VPRFY2RGp6OFkxWA?oc=5",
+   "time": "2026-12-21 11:57",
+   "ts": 1797825439000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币腰斩反衬代币化资产329 亿狂飙_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4a215VUFtRTJXWjNoVGNjS0lZaGt5bGRTcVZicl82MENXRnZ6eGUxVUhRcFhHbmRLdHBWX05rNmZtb0JrQ1BLYkxLWU4tcmk2OXhIM2ZLTUhoVGtzMjFmaQ?oc=5",
+   "time": "2026-12-21 11:53",
+   "ts": 1797825235000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+   "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-21 11:52",
+   "ts": 1797825123000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "我在比特币那边赚钱养你🧐",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR0dpVFM1bHEtWDgyOW9oN1BWdlc4QkE2a0YxWUttb0F5bTlVbTZ5cVc5dHcyZC1DeUVnb0VHTndqeXJEUWtTblFEWk5sSWFoeV9BN1hMT3R1djVtd3k2b21pbXRzOWJRbWFyWXFvZk5VX0VIdnBLU2dJZ2hVMzZyeHlGOWhHUDdUcWduQzlmTHpCR2U0U0lnd2Y3bGgwZw?oc=5",
+   "time": "2026-12-21 11:49",
+   "ts": 1797824962000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Base 近 30 天代币化股票 DEX 交易量达 53 亿美元，市场份额升至 37.7%",
    "url": "https://www.chaincatcher.com/article/2314452",
    "time": "2026-12-21 11:47",
@@ -186,78 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "RootData：XPL 将于一周后解锁价值约 727 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2314441",
-   "time": "2026-12-21 11:00",
-   "ts": 1797822004000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData 数据：KuCoin 近 7 日链上资产净流出 2.72 亿美元",
-   "url": "https://www.chaincatcher.com/article/2314438",
-   "time": "2026-12-21 10:56",
-   "ts": 1797821782000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 跌破 1500 美元",
-   "url": "https://www.chaincatcher.com/article/2314437",
-   "time": "2026-12-21 10:55",
-   "ts": 1797821727000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Uniswap 创始人回应 Coinbase CEO：NFT、DAO、元宇宙等技术仍将发挥作用",
-   "url": "https://www.chaincatcher.com/article/2314436",
-   "time": "2026-12-21 10:50",
-   "ts": 1797821407000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "沉寂15年7个月的比特币钱包异动：500枚BTC转出；4个休眠地址两天转移2037.79枚",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVhpX2dzcm1RcF9jd195a3U5elNYTlpHZXpzV0hfWHg5M0ZENm83aHdkLS1FTXNMaXFYRVd3cnIwQW4yakM1VURwb2k0Q0RrWkhJdTBOc2xZVFlXa0xYc3I0SkRzejRmTW9uR0VBeXRUanZ1bTFhOWg4WDhhaFdmU1NiZnhBWFBFa3FBRGlfTHBmdHNveUVHY28tZw?oc=5",
-   "time": "2026-12-21 10:47",
-   "ts": 1797821221000,
-   "source": "Google News · 디지털투데이",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData 数据：过去 7 日 Bitfinex 链上资产净流出 3.36 亿美元，Bitstamp 净流入 7665 万美元",
-   "url": "https://www.chaincatcher.com/article/2314431",
-   "time": "2026-12-21 10:15",
-   "ts": 1797819318000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Michael Saylor：中本聪价值 500 亿美元的比特币，为何近 18 年无人破解？",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa19sS21nM05pYVA0U2ZUMER6Y0EtbVE3TkJ5X1lTbl9KeklSQ3VjMXFCMU56MVlGMDZHdnRnaTI0cHlhTXNYRlFJZGpiRFRWMks4aHpMSEhra1ZqNFd5cDd0ckhuZVAyY2lIWmotc016dEU5Ymlmd0ZlUjFCYzlldWM2ZjlpVDdXWnVJemVVVEhCUmhxaklPYUZaaFFBOUpBeEVMZ0xubmV5d29yNUE?oc=5",
-   "time": "2026-12-21 10:14",
-   "ts": 1797819267000,
-   "source": "Google News · 深潮TechFlow",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密市场全线回调，RWA 板块领跌超 10.50%",
-   "url": "https://www.chaincatcher.com/article/2314429",
-   "time": "2026-12-21 10:11",
-   "ts": 1797819095000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
    "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
    "time": "2026-12-21 05:13",
@@ -280,15 +289,6 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
    "time": "2026-12-21 02:12",
    "ts": 1797790328000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
-   "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
-   "time": "2026-12-20 22:53",
-   "ts": 1797778430000,
    "source": "The Block",
    "judge": "中性",
    "kind": "news"
