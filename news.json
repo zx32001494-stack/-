@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 19:54",
- "generatedAtMs": 1797854067336,
- "lastAttempt": "2026-12-21 19:54",
- "lastAttemptMs": 1797854067336,
+ "generatedAt": "2026-12-21 20:26",
+ "generatedAtMs": 1797855992373,
+ "lastAttempt": "2026-12-21 20:26",
+ "lastAttemptMs": 1797855992373,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 465
+   "count": 469
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 5,
-  "neutral": 14,
+  "bull": 1,
+  "bear": 11,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,87 @@
    "kind": "okx"
   },
   {
+   "title": "数据：Arbitrum 安全委员会在 Binance 被盗事件中冻结的 7456 万枚 ARB 已充值进 Binance",
+   "url": "https://www.chaincatcher.com/article/2314547",
+   "time": "2026-12-21 20:22",
+   "ts": 1797855721000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "PNUT 团队：超半数代币供应量已进入迁移流程",
+   "url": "https://www.chaincatcher.com/article/2314546",
+   "time": "2026-12-21 20:20",
+   "ts": 1797855603000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+   "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-21 20:14",
+   "ts": 1797855292000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "黄金白银油价齐涨 比特币跳水 市场波动加剧",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UVjNZRkJOSmxFaEJORUMtZDVRX3NTRmZVdkNZbUtvWnpTQjdnQk40eTNlMUJnb2xvSkk5YmZYWXNhanFpZllhMWhQZ3JRVlhOTnpkUktiOG1pQXAwV1JzN21DTmJHZFpHZHZfMWRrTVY?oc=5",
+   "time": "2026-12-21 20:14",
+   "ts": 1797855259000,
+   "source": "Google News · 中华网",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "🚨𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚：比特币跌破 $45,000",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGVxeVdSVExDNko5cGVhTjJSXzZjQzZNcGNnN01FUkVxWE5iWkxXOVZsMEs4OTdMZUE0T2FaSXpYVFlfZW91Ri1vTVQxOVZReGZpYm1mX2VrZGE5YmppRG5DcXMtakd1OVlJbWdRS2ZtdjhzWkV2UHdhTkJwTzdsNDdmckFZSXNab0lJOFpKdzZPZkVIZFBN?oc=5",
+   "time": "2026-12-21 20:11",
+   "ts": 1797855102000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "卡巴斯基披露 iPhone 攻击活动，窃取加密资产并劫持社交账号",
+   "url": "https://www.chaincatcher.com/article/2314544",
+   "time": "2026-12-21 20:08",
+   "ts": 1797854884000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Glassnode：比特币跑输美股逾一年，跌势类似2022年熊市但更为持久",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMmJOX2xmRVdFakxzV2NJeHBobWwySWFVNHRxR1lqNTRTQnJoM2wtSVZ2NllaamR2cHlMX2s0V0ZoWlpzWEppbXNqUU5NTjN3bkQzUzllT2tfeXU2am42c0lwZ3JVcXZ0S1dwTmVfbFc1ekZreVNLNzVkTW14anFsZUxEQzBTc0Z0VmhrWFNBellZRGVPOG1CTjJUbUNZLUI5SC1ETzk0QkxyVnFsa0UzdzB3?oc=5",
+   "time": "2026-12-21 19:59",
+   "ts": 1797854363000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Glassnode：比特币在纳指下跌日的跌幅大于上涨日的涨幅",
+   "url": "https://www.chaincatcher.com/article/2314541",
+   "time": "2026-12-21 19:52",
+   "ts": 1797853962000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Glassnode：比特币持续一年跑输美股，跌势与2022年熊市相似但持续更久",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNakRuTzI3cEZqUUxaLU1zenppR25zU2lLbW1LRkZ0NTl3ZW1jMVAzMnFjM3hlQ29Ra3FaSzUwU01ScTRST0I3Zjdmc3JQdldZRlpnYXFqM3dFM1gtRkJpR3JXLUtwZVRtcUpLM1JqX3lwb0o4eURiLTg4T1EySi1MRXhhSTY1akZwenZHU3lHM1V6NDhxZndQXy1Pd3JucWtGSjc5Sks5bTY?oc=5",
+   "time": "2026-12-21 19:51",
+   "ts": 1797853917000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "分析师：币安 BTC、ETH 等五大加密资产近 30 日爆仓额达 58.4 亿美元，创本轮熊市新高",
    "url": "https://www.chaincatcher.com/article/2314538",
    "time": "2026-12-21 19:39",
@@ -186,78 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "以太坊Hegotá升级将允许钱包停用旧密钥",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS01Qa2k0cGpnTHpySXh6TU9CMFd3M2IwV3Q3OW1zQ0tpMUtIcXBCUmZBQzJEdXI5c1hzX1paMV9KM1o5OWVhZkxSeTA0OG1sTi03UDlka1d2SS1idlV0VjNJM3k2SnVPeUJYVFVnSHU4azkxUjFubE1BUUh2SDZDQXltYkdUdGJSMTEzdA?oc=5",
-   "time": "2026-12-21 19:00",
-   "ts": 1797850800000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊ICO大户在6年后将1.5亿美元的ETH分装到20个钱包中",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSFRpMTAwMUxBZDFzQmxRYUZ1X3U2cHJ0dk42emRXWER6el9iOEltcUpQX1JnWFNsWUxXdlZWUjduZm02bkJOd2ltZTFMOGZBdVJya0FSdUZYRGR2OVJUZXZqNERJVmdoU2RFRWNJZ1Uxc0dqS1owb3dVQkhqNGpVcVQzQ3B1bUxiTUhMQUZ3bmFBRTZ3RTFkZml3b0NiR05INl96UkN5RzE0YnNfUjVGWkswbDQtLVhYSkstWkdDYTZELWRKcDJfZk0wb0dheFAxYUNIQzJB?oc=5",
-   "time": "2026-12-21 18:49",
-   "ts": 1797850187000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "OKX Star：制裁名单更新后系统将自动执行管控，欧盟用户从 KuCoin 转入 OKX 将被冻结",
-   "url": "https://www.chaincatcher.com/article/2314530",
-   "time": "2026-12-21 18:48",
-   "ts": 1797850124000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget AI Connect 上线 ChatGPT Plugin 市场，支持免登录查询加密及美股数据",
-   "url": "https://www.chaincatcher.com/article/2314526",
-   "time": "2026-12-21 18:40",
-   "ts": 1797849600000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "交易时刻：BTC深陷“中本聪迁徙”大辩论与圣诞百亿期权博弈，ETH相对强势信号浮现，亚太股市全线反攻",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQjJ5WE1hLUtCbUFKUGtPRHZMazJsWnY4R2RPS0xVUV8tdXV2MG42UGJscm1nUEcxM3NKbUs4SkV6aTZRZ1lpVUlEdVlKU254cDJpSmFrZjM3c2RHY0pzVkFKQzR1d2FtX2ozREpYU0RoN0N5R3RYZUpmR25jYUhZYy1ZaUxTQQ?oc=5",
-   "time": "2026-12-21 18:25",
-   "ts": 1797848759000,
-   "source": "Google News · PANews",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "USDD PSM 正式集成至 Uniswap，实现双链零滑点稳定币兑换",
-   "url": "https://www.chaincatcher.com/article/2314521",
-   "time": "2026-12-21 18:18",
-   "ts": 1797848327000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币的量子抗性仅剩两种解决方案：Waystone和Hashstone。",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcGZnQzJYaUVIYUtoTFZqSDRwWnFhM0ZvTW5TUnJyMVNkOXlOSFh2ME9vRFNZUjNqZ0NMT3ZuQ3I1Z3BwLUlsZEhQZERhNUNoZm4tSmxJejA3cWh1dnBGd19uRDlRcUh5ejlfYVczaDRLRkVIU3ZCZTQ5MWFNVmlib3JNcnZ5dkxKR3pFZjg1UGdNbTgtWWhEVHZ3Mk9xVG81Z0t1d3Fob1NJandYT3d3SHpzN1AyZEJUNmRj?oc=5",
-   "time": "2026-12-21 18:09",
-   "ts": 1797847790000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币抗量子只剩两套方案：Waystone 与 Hashstone",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWFByRXVlMEpiekVhcDZzX1FhclJPaXY2TW1mYXo2VndIOW44Vno3RWZpSlFpUm1wN0piTzQwTnBjSWp6YTZCQ3lPWHUtQWs4RHNhRk1fMmx3WVZ1eVR3anY1TEt0RmE2UkQ5eE1iZWYxbDBJR3duTlNMcS1KNUZ6Zjk1VzRURU5xVHEwbnNwUFpKMU9CTFVBS0NIZE0wNVc5X3l6MHlKQm5JMkE?oc=5",
-   "time": "2026-12-21 18:09",
-   "ts": 1797847790000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-21 18:08",
@@ -281,15 +290,6 @@
    "time": "2026-12-21 14:59",
    "ts": 1797836380000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-21 14:00",
-   "ts": 1797832800000,
-   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   }
