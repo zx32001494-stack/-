@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 22:11",
- "generatedAtMs": 1797862291841,
- "lastAttempt": "2026-12-21 22:11",
- "lastAttemptMs": 1797862291841,
+ "generatedAt": "2026-12-21 22:53",
+ "generatedAtMs": 1797864814768,
+ "lastAttempt": "2026-12-21 22:53",
+ "lastAttemptMs": 1797864814768,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 4,
-  "bear": 3,
-  "neutral": 14,
+  "bear": 4,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,114 @@
    "kind": "okx"
   },
   {
+   "title": "比特币ETF资金流出9.02亿美元，以太坊结束11周下跌",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZlNYWjJOVW9DNWVHeVFRaHFBcnNWX2M2aDlndjlGNkpuV2xSNG1FRC11RE4yWmxndTJqOGhpU0ZkaUxCT2ZfT050bFpyekIzOUQ2bU5pMmFWY3Vqam4xTzBVNHJlMjBxX1FVQlFLZzRtekJqTUZtblpadFpPNzVTTk45ZEZHMVBJNjBHdUtWdlhsN0xoU29xQzBUQ2ZGZVdPdDNtZnM1NXNjY2VlY3pzMFNnSXJ2RzhEZXQ1WW8xZThuZw?oc=5",
+   "time": "2026-12-21 22:49",
+   "ts": 1797864573000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
+   "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+   "time": "2026-12-21 22:40",
+   "ts": 1797864032000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy连续第八周增持比特币 Saylor淡化量子计算威胁",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWVl1MzhqaVY1d0lPYWp2dmg3TWdzaDlVcXp1eTFsQ0FDa0FJSnU5Z1pPODBpWDhrLW0zVXhVcm1sbl80ak5QRTZ2V3lKQWtVSjRJRzJOMXNOXzZwMmpobmh4VnNYNWZubkxQN254WUM4ZVpOLVR0YVQ1MDNlYTk4SXBNX1RMd3N0UW1fdkNVa2JHd2swUzlhZTlBOVA5RDdNRzB1WWU0YVhpQlgyYkxzak5WdmdLNUYyVThraA?oc=5",
+   "time": "2026-12-21 22:40",
+   "ts": 1797864008000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "纳斯达克上市区块链基础设施 BTCS 提前偿还 750 万美元可转债，未偿债券本金降至 1040 万美元",
+   "url": "https://www.chaincatcher.com/article/2314576",
+   "time": "2026-12-21 22:34",
+   "ts": 1797863641000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：RESOLV 24 小时跌超 24%，HEI 跌超 28%",
+   "url": "https://www.chaincatcher.com/article/2314573",
+   "time": "2026-12-21 22:30",
+   "ts": 1797863417000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：美国比特币 ETF 净流入 140 枚 BTC，以太坊 ETF 净流入超 2.2 万枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2314572",
+   "time": "2026-12-21 22:30",
+   "ts": 1797863401000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "今日美国比特币ETF净流入140枚BTC，以太坊ETF净流入超2.2万枚ETH",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMTZtMGhCODFmMjZ4YjhwYnFhSWpLOFd5eGZiMmlYbmVvZU9HbEpIRHNYZDNnbEJxaS1UdnhwcGd4M0xBbnV0bFNJeU1lRno1MkhNYU80cFhqcG5iNTM3RVpQUmpZcFVJcDhVZElsR3RMcmxLOXZNWThFRXVRMmZIYnUxUFppaWRNMC1iT3Rwdw?oc=5",
+   "time": "2026-12-21 22:29",
+   "ts": 1797863355000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Optimism 发起拟向币安返还 4,423 万枚 OP 的提案投票将于 12 月 24 日结束",
+   "url": "https://www.chaincatcher.com/article/2314571",
+   "time": "2026-12-21 22:26",
+   "ts": 1797863161000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy Inc连续八周买入比特币，本次购入1,500枚 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Xc2xNMlNPdnVETE9ZNi1TNGxpRGVOc0ppMVlFNmlabkYxcl96ODFLX2FIZ1RIejBfc1VKYXBfZ1FILVRWU0tlcUliSm9rNkxMWWxVcHFoWlB0VWZmUkRwQ21lcjdBQUhQVElYZnhJQmg?oc=5",
+   "time": "2026-12-21 22:22",
+   "ts": 1797862920000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase 首席产品官：Coinbase 存储比特币已有 92% 具备抗量子及其他已知密码攻击能力",
+   "url": "https://www.chaincatcher.com/article/2314566",
+   "time": "2026-12-21 22:13",
+   "ts": 1797862438000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "分析师：比特币市场逼近历史极端痛苦区间，91.6%的活跃资本处于亏损状态",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wck9VZ2NSSHdLQ1F3ZHVpV2VITjh5UmFHSUxtWVhXTTBuNmJPa1p2YzJhUWpyT0JaNFlISmpCWU9EVzBxeDczWXR4d3ZnU2N3MFlyNEswaFpYV1hodVNfYTdTVWd6dw?oc=5",
+   "time": "2026-12-21 22:10",
+   "ts": 1797862258000,
+   "source": "Google News · TradingView",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-21 22:08",
+   "ts": 1797862120000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：某巨鲸做空 1 万枚 ETH 后再开 6,500 万美元纳指 100 空单，成为链上最大空头仓位",
    "url": "https://www.chaincatcher.com/article/2314564",
    "time": "2026-12-21 22:03",
@@ -168,78 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "Strategy 比特币持仓浮亏扩大至 259.6 亿美元",
-   "url": "https://www.chaincatcher.com/article/2314559",
-   "time": "2026-12-21 21:47",
-   "ts": 1797860837000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币跌破4.5万美元",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxNEIxOUJEcTUxckpPYW9wY21yZ3FPUDBmVkVyRzA4NmVheWowODBVSDU1Zk1za0NpbGdIaDRzNWpyS2xNSnNLUGhPaV9RUWQ3VHRhQ183WDNObFhJVG5GV0o5aw?oc=5",
-   "time": "2026-12-21 21:41",
-   "ts": 1797860497000,
-   "source": "Google News · 东方财富",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy比特币持仓浮亏扩大至259.6亿美元，账面亏损达40.3%",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ0o2cnFKTl9fd1pKbkY0al9YQkppdF9IX21UQ19nWWQydmVEcUZEYWRPUFhzTHd0cWdheHU1Z2RlVDFCNkZjZUJ5dFRGNzBzQzVndGdrTzhQM3AtYjhaZGlNTW8ycjNPcjZhTk5jcDNoZ0x2SE5TSlZHUm9Ucnc2d21vY2Vlem43UkhqbUx1eFZVM2s3TGNHdkF0bVdBZHZZd1N3?oc=5",
-   "time": "2026-12-21 21:39",
-   "ts": 1797860390000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "策略周购比特币增至三倍 持仓达85.5万枚BTC",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOREJUdXRvUTA5NTZuWnFjVjY1czIteWM2QUI3MWQ2bWtCbC1fbzBTdWdrUjVSLXl1VUpUZDVBYWNtd2xiY2M3ejRLWGcyNkZpYjJiM2pkbTFLalRRM2JOdnd4NmF3MERNcEFzRDh5M2RYOW5mMG5FYVJJY1VGMGNCa3VZOHJMQjlUeHN2cjVzcXlOOE9VcUxkZk5CcFRzejh3RDd6Z1hKeXg2RmU1R29MdA?oc=5",
-   "time": "2026-12-21 21:39",
-   "ts": 1797860357000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitmine 披露 ETH 持仓量突破 611.5 万枚，加密资产及现金总规模达 98 亿美元",
-   "url": "https://www.chaincatcher.com/article/2314558",
-   "time": "2026-12-21 21:33",
-   "ts": 1797860038000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币价格预测：未能收复$45,500，下行风险犹存",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObmJvOHEzRGRhZVJ6ZzJNZ1QtYzZTRGNPRXdGUG45YWhUVlVldFFNNTlMVlJaX1JzZVNTcGpXamJDMTl2RVM2QmV3M3JRV2Zzejg1UnJNRktGSnNlN0RmTnRRdUdQNDJmQnU0OUR5anNrRC1OdzJab0NNN21BNHdNY0MzelpQTXRfdklWYlJnUHZMalFiMTlWdzFKa0ZtOEhXUkI0T0ktMHNaS2FBeUNr?oc=5",
-   "time": "2026-12-21 21:33",
-   "ts": 1797860005000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitmine 连续 76 周增持 ETH，持仓达以太坊总供应量约 5%",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBYV0JZMjJaeE9zdkdMV3VDRk9hOVFENW5iTVRaeWJUcUp2NDNvelNoS1VpVkFxcW9MQkdn?oc=5",
-   "time": "2026-12-21 21:33",
-   "ts": 1797859980000,
-   "source": "Google News · Howl.link",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy上周增持1500枚比特币，持仓量达85.5万枚",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oVUc2Ti1UWkp6X1RGSmNXWmFZeURlQzJubm5aM09ieXdYcF82Z19COUwxZWV6b1dpTW5iaDRNeDZLQkFERUZUbF9WTVNJQ29GMndkLTJKNWhYMmRv?oc=5",
-   "time": "2026-12-21 21:32",
-   "ts": 1797859921000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-21 21:28",
@@ -249,47 +285,11 @@
    "kind": "news"
   },
   {
-   "title": "Strategy 出售普通股回购 3.28 亿美元 STRC 优先股",
-   "url": "https://www.chaincatcher.com/article/2314555",
-   "time": "2026-12-21 21:15",
-   "ts": 1797858934000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币面临首次“两年连跌”？从 Strategy 250 亿浮亏与 AI 算力吸金看四年周期考验",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzbTlETE1uM0tKUXgtY1FOdXlfWU1RNDJIU3lRY3NYN1VoUXZOYmhuamozcU5wMDhpM3pyNy12dmFYTk0tazNqZzFDNA?oc=5",
-   "time": "2026-12-21 21:15",
-   "ts": 1797858910000,
-   "source": "Google News · www.me.news",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
    "time": "2026-12-21 21:01",
    "ts": 1797858070000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-   "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-21 20:53",
-   "ts": 1797857635000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-   "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-21 20:14",
-   "ts": 1797855292000,
-   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   }
