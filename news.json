@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 07:31",
- "generatedAtMs": 1797809514015,
- "lastAttempt": "2026-12-21 07:31",
- "lastAttemptMs": 1797809514015,
+ "generatedAt": "2026-12-21 08:02",
+ "generatedAtMs": 1797811370417,
+ "lastAttempt": "2026-12-21 08:02",
+ "lastAttemptMs": 1797811370417,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 492
+   "count": 488
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 6,
-  "neutral": 11,
+  "bull": 0,
+  "bear": 5,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "胡翌霖：如何看待 AI 与量子攻击对比特币的威胁？",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTVlUzVkoyTWdnVFV6dEQ5MmN1TmNDT2RkNkRMQkVVZnN3UTVyR0tTdENYeW9LRWlvREZBSTBFUWM5N3ZHXzJXQUl5VmFyVVg1UGE0dFBMWEJpYUlPQ1NJMjlkaElFNUVEREU3ZDV0MGktNFFucHJTcmtn?oc=5",
+   "time": "2026-12-21 07:45",
+   "ts": 1797810300000,
+   "source": "Google News · 吴说",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Polymarket预计XRP在2028年前涨至2美元概率仅14%",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY1JfSkgwN1ZkblpJRmtYcGpIRzJGT08xaWI5bkxwZTNWTmhFTHNUbFNwTEMySzRFSFlFWXhUMVZqMUhYcXhWOWZUSFlVWUlON0dOcmpkbGMwY0ZSRDVXV1otdXg5YzJwOGpDN3VrbVk1cjc5N3ljRzdhTnA4bFM2dTdTVGNrY2JmeUt6RERFZWxtNlVlQ2ZWX1ljRzlXSldsOG9PRFdYX0daVk1jRmdzTXJ2NnliVk00OGhjNER1aUk?oc=5",
+   "time": "2026-12-21 07:40",
+   "ts": 1797810007000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "国际油价、黄金白银集体上涨，布油涨破88美元，比特币跌破4.6万美元",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLVhULW9YR2oxeDBGLVZUV3YyM200eVpkM01DY1I1S0dpdkFFMENBbWNqSnBaRmxERmxMMGZDdThMRE1KTEtJbTU2ejRJazdWUlFxd1MyR0JqcDdYdWdTWlBDWjlOakg0WUxlZjRRTTZjNVo4VlVSR2pHQ3c5N2pueWFvTWtXWXlud2VqQg?oc=5",
+   "time": "2026-12-21 07:34",
+   "ts": 1797809683000,
+   "source": "Google News · 搜狐网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin News：币安比特币冷钱包 3 月底前迁至公钥从未在链上出现的地址",
+   "url": "https://www.chaincatcher.com/article/2314402",
+   "time": "2026-12-21 07:30",
+   "ts": 1797809449000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Galaxy 估算 Ledger 安全事件或致 211 枚 BTC 损失",
@@ -245,42 +281,6 @@
    "time": "2026-12-21 02:03",
    "ts": 1797789780000,
    "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Doge 代币桥攻击者套现约 208 万美元，出售约 1000 亿枚铸造 DOGE",
-   "url": "https://www.chaincatcher.com/article/2314387",
-   "time": "2026-12-21 01:12",
-   "ts": 1797786770000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "2026年比特币下跌 前20大加密股暴跌45%",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQW55NU80bzVoMEVZMUN5bFlYUjI1RF9aSExCOVdYbW9MR1NyWl9kWFdmMGdDemtOeFBXdjZVejNRWEl5X1h0NDNaWmZwNTVDVEJJeEs3NVJJcFRoQXVFTC1MME1mWTBIY1RLMmk1d1ZFc0YwaHR4TUlPekZ3SDhzaTRZTUwxRGptS1FvdVFKR2hNMllQR0tlZFZrX2lxRUMwaV9LQjZB?oc=5",
-   "time": "2026-12-20 23:35",
-   "ts": 1797780934000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "迈克尔·塞勒暗示Strategy将在圣诞节前第八次连续买入比特币",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWGRIUlNUUlJxWWV1VVNCeE8teVB0UTRLcGV4UWRxWGJQcS1sSUZrRTBCTXRPWHpQTWxtWG9JbnRHVTFvSXJRVFZocUVVWGk5ek1EMDZGQTNDRTIxdENEOURyXzAzZTh3d1htQ19GTUxETXVyZDZTZ0ZuYXFCVy16RnVqeXVKOXM0TTFkc1lMN0ZxYzJjVVEya1RSVENNanJhdXh0RlFkbUtEZXFwem5HdFY5amFjSWRLQklMZm1JN0VWcXF1Z1JieF9OV1I?oc=5",
-   "time": "2026-12-20 23:35",
-   "ts": 1797780933000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$如果那4小时的邪恶结束了，而绿色却破碎了呢[得意][摸鱼]",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZGdzbUxsazNOcVNrenhXY3Q2YWtFeUJwUmp4WXBKRWN6VmlqODBHQ1hOQ1A3N19KcFNsTy1pazl0SEZzODFjRlZoekE4VVlLRFB3QmdtWWRfNjJodFNrLWlkSGxMNGp3TEMyWU5tVEpvOGJ5WEFKOVFBSnRrandMM2pNNlNHQmtOR2xNaHhyNExvem0xTlZUYXJlX3JkSHF3TjlOZmRn?oc=5",
-   "time": "2026-12-20 23:34",
-   "ts": 1797780870000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
