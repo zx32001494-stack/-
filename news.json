@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 04:18",
- "generatedAtMs": 1797884335976,
- "lastAttempt": "2026-12-22 04:18",
- "lastAttemptMs": 1797884335976,
+ "generatedAt": "2026-12-22 04:34",
+ "generatedAtMs": 1797885286257,
+ "lastAttempt": "2026-12-22 04:34",
+ "lastAttemptMs": 1797885286257,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 460
+   "count": 459
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 0,
   "bear": 4,
-  "neutral": 13,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Aave 在以太坊 V3 和 V4 上支持借入 USAT",
+   "url": "https://www.chaincatcher.com/article/2314615",
+   "time": "2026-12-22 04:28",
+   "ts": 1797884925000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Arkham 推出比特币量子风险监测面板：追踪 610 万枚 BTC",
@@ -282,15 +291,6 @@
    "ts": 1797863417000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：美国比特币 ETF 净流入 140 枚 BTC，以太坊 ETF 净流入超 2.2 万枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2314572",
-   "time": "2026-12-21 22:30",
-   "ts": 1797863401000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
