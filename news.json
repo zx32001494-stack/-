@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 12:21",
- "generatedAtMs": 1797826889204,
- "lastAttempt": "2026-12-21 12:21",
- "lastAttemptMs": 1797826889204,
+ "generatedAt": "2026-12-21 13:33",
+ "generatedAtMs": 1797831198383,
+ "lastAttempt": "2026-12-21 13:33",
+ "lastAttemptMs": 1797831198383,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 462
+   "count": 460
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,14 +33,23 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 1,
-  "bear": 2,
-  "neutral": 15,
+  "overall": "偏空",
+  "bull": 0,
+  "bear": 3,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
+  {
+   "title": "欧易关于 Exchange OS 上线 xSKHY、xDRAM、xNVDA 及 xMETA 现货交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-exchange-os-spot-trading-pairs-for-xskhy-xdram-xnvda-and-xmeta",
+   "time": "2026-12-21 13:30",
+   "ts": 1797831004804,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
   {
    "title": "欧易关于 XPTUSD，XPDUSD，XCUUSD X-合约（X-Perp）正式上线的公告",
    "url": "https://www.okx.com/zh-hans/help/okx-to-list-xptusd-xpdusd-and-xcuusd-commodity-x-perps",
@@ -123,13 +132,67 @@
    "kind": "okx"
   },
   {
-   "title": "关于 EWT 相关产品进入 Post-only 阶段的公告",
-   "url": "https://www.okx.com/zh-hans/help/ewt-corporate-action-update-post-only-phase",
-   "time": "2026-12-15 11:13",
-   "ts": 1797304400968,
-   "source": "OKX 公告 · 交易更新",
+   "title": "OKX预言家：年度预测王常见问题| OKX 澳大利亚",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JX09RXzhqRjFYTnZiLUwwSEVRLXNJS0pYbzZxOXRSX0U4RmhIdnlzenAwMkh4dTB3dm8tODMxMkRjU05SVlYtWV9Ja0QydFYzRjQwV3Uwc01jaGgxZk1iZHdhLUx5VEpnRmxfTDdn?oc=5",
+   "time": "2026-12-21 13:20",
+   "ts": 1797830414000,
+   "source": "Google News · OKX",
    "judge": "中性",
-   "kind": "okx"
+   "kind": "news"
+  },
+  {
+   "title": "面临量子攻击风险的比特币供应量一个月内减少156万枚",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRkQ0MHhLbXFVc1Q0V2NTSnhYM0VlOTJmaWJxXzd3VGlvbHlMMHcwX0RGOFlpNlVFQnc5VHBHNU9HcklQZTRnd3lDM0gxRmI5RGpGa3ZwYnZQSkR0X1pXamxwNThaaml0VHJOQThPMHVLNXVsY19HeThnQzBJNVNSUWpfVDc0MUp2eTBkNlY4czN0OWxwLXhjNG9rWXZJWk1yR0RFT1M4ekZaQ2lRTVM3ZHh2WkMxSE0?oc=5",
+   "time": "2026-12-21 13:16",
+   "ts": 1797830201000,
+   "source": "Google News · CoinDesk",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Michael Saylor：比特币无需仓促进行抗量子升级",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcUNjREFsVDZtYURKbEtwSlc2VWtIMGtZcWdWUHZFWmpKT1V4b0ZvNk9HWkFIVHFQUllvREpOaDJYbWRxSTU3RU9GbmlfNmxjRDM5S0ZSenFzUy1NMGFfUjE2MEppN2YtY1VTOHo1LXMtUEdqWGdUUlFzT2REQ215OWhtdW9zdE85cnBZTkNpWkVCUQ?oc=5",
+   "time": "2026-12-21 13:00",
+   "ts": 1797829200000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "ARK Invest：比特币密码学威胁或不再限于量子计算",
+   "url": "https://www.chaincatcher.com/article/2314463",
+   "time": "2026-12-21 12:49",
+   "ts": 1797828541000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Galaxy Research：比特币长期持有者抛压或被高估，剔除钱包迁移后约减半",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZnFWMnlyX2d4WVRRMTRURmRNNHV4RnlPLUNodEpEWWhEUERSM0phbm5jMTFpcjNEQzFQQ1NpaFVEQkQxNlBZQzZ2aFFBdzFjaHAyX1JZNFhtRG8wTGJnS2pVRVE5X1Q1NHdkQlU4dGpQaVhLS21zT2x3NkJKd2doZnBhdWJkVHVfUU84TU5wUjBEaHBFWVYxTFhZdTdPdW1IZzkzdHdybmpEM2ozbkR0c2trcTNHZ1dJWjRQRmI4Q21LT00?oc=5",
+   "time": "2026-12-21 12:43",
+   "ts": 1797828197000,
+   "source": "Google News · 디지털투데이",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Initia 主网因 350 万美元 USDC 被盗停摆，两日后仍未恢复出块",
+   "url": "https://www.chaincatcher.com/article/2314462",
+   "time": "2026-12-21 12:41",
+   "ts": 1797828060000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "波场TRON行业周报：AI板块超跌修复但加密流动性难言乐观，详解数据保密与跨链互操作性的Bubble Protocol",
+   "url": "https://www.chaincatcher.com/article/2314460",
+   "time": "2026-12-21 12:28",
+   "ts": 1797827294000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "三大加密货币价格预测：比特币、以太坊、瑞波币 – BTC、ETH和XRP再度面临抛压",
@@ -156,15 +219,6 @@
    "ts": 1797826200000,
    "source": "Google News · 英为财情 Investing.com",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "5.64 Million BTC Public Keys Exposed: The Hardware Wallet Myth Amid Quantum Threats",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajJxdjhUemJvcmxlZXJRdk5hSmNvRTlkQUx4VHB2UDByQUc0MHFYcm9uYWpxY3VBU3ZPTW12MjZ5WXdJZU95eGY3V1BMSThfUF9ZTThyY1JMZjR3cXo5NC16UjktSlBCdmwwRnZWTXBQampBaGJvRVJGTmV5MHYxNU5Mb2dDWmMwcFBpSXJhYjZGQ1lGb3cyb3VsUGxCZXNP?oc=5",
-   "time": "2026-12-21 12:09",
-   "ts": 1797826161000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -209,60 +263,6 @@
    "time": "2026-12-21 11:49",
    "ts": 1797824962000,
    "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Base 近 30 天代币化股票 DEX 交易量达 53 亿美元，市场份额升至 37.7%",
-   "url": "https://www.chaincatcher.com/article/2314452",
-   "time": "2026-12-21 11:47",
-   "ts": 1797824872000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币矿企 TeraWulf 拟发债 52.5 亿美元建设 AI 数据中心，Anthropic 每年分担近 8900 万美元利息",
-   "url": "https://www.chaincatcher.com/article/2314449",
-   "time": "2026-12-21 11:37",
-   "ts": 1797824247000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "HYPE 现货 ETF 上周净流入 983.93 万美元，连续三周净流入",
-   "url": "https://www.chaincatcher.com/article/2314445",
-   "time": "2026-12-21 11:10",
-   "ts": 1797822640000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "XRP 现货 ETF 上周净流出 499.79 万美元",
-   "url": "https://www.chaincatcher.com/article/2314444",
-   "time": "2026-12-21 11:10",
-   "ts": 1797822626000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币密码学升级提案 Waystone：移除自动停用机制，抗量子后备签名改为可选",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaEd6anM5bWtjcHN1OXBVLXhZYVc5RVE2bFlHQy1WXzJuUElVNUo3STEwU1VySHlLRXlNV0h3THJfcU41S0J6WjVOSHlhZUJUYTRfQllKVEI0YnUzc0VKRXRDRjRvbU5WeDNXSmk0SWhqZ3RrOExFVmhsVTlCVEU1T1k5TUpZYVRHM3hVMmJGWEhOM3J4elJHS2FoUnNQZ0JLbzlGTU5PUnJBbGN4MG53elYwaWI1NUxiRWFpNDNSWQ?oc=5",
-   "time": "2026-12-21 11:04",
-   "ts": 1797822292000,
-   "source": "Google News · 深潮TechFlow",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData：BIRB 将于一周后解锁价值约 234 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2314442",
-   "time": "2026-12-21 11:00",
-   "ts": 1797822007000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
