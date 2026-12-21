@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 08:19",
- "generatedAtMs": 1797812356768,
- "lastAttempt": "2026-12-21 08:19",
- "lastAttemptMs": 1797812356768,
+ "generatedAt": "2026-12-21 09:04",
+ "generatedAtMs": 1797815079497,
+ "lastAttempt": "2026-12-21 09:04",
+ "lastAttemptMs": 1797815079497,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 486
+   "count": 482
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 6,
-  "neutral": 12,
+  "bear": 2,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,69 @@
    "kind": "okx"
   },
   {
+   "title": "Adam Back：中本聪很可能还活着并会移动其持有的比特币",
+   "url": "https://www.chaincatcher.com/article/2314419",
+   "time": "2026-12-21 08:55",
+   "ts": 1797814502000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Circle CEO：加密计算网络将成为全球金融体系最强防御网络",
+   "url": "https://www.chaincatcher.com/article/2314415",
+   "time": "2026-12-21 08:29",
+   "ts": 1797812968000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "国际油价、黄金白银集体上涨，比特币跌破4.6万美元，加密货币全线下挫_铂银钯",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Sd1E3U1lpQUNiYTVzMG1GWUpJVjBWNnVMVXZKZjV3YXJuako1N3d2eV8zZ3YtVzMyYnR2YTdzTXlkVXB3ZUtXUTNfUk5DMTYyUm1mTDc3ODBYQm1OT1JheQ?oc=5",
+   "time": "2026-12-21 08:24",
+   "ts": 1797812677000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Adam Back就Satoshi转移比特币发推文，引发周日市场猜测",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObzVEN3lLbVlMYm5Rb05MZXJGdWYtLVdueVAxQXBJWE9IbDV5QWZCa0xrOGxEMGFrdW1ZeDBqSUVlSzE5Y1JVaEZJSE54NTRMd0FMM0I4ZkY2UjRISTU1NEZfc25yZ2hCTGZtSjAzUTY5T0xkb1R4VHYtcUt2dFNrbW5tc2dmajVXREREMDl6aE1sekpuMnAyMkYxcUp1TXRXeTlScjFsd2k3dk8zSExQXw?oc=5",
+   "time": "2026-12-21 08:22",
+   "ts": 1797812522000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "亚当·贝克对中本聪的推测引发比特币（BTC）投资者思考",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUHFXRFNVUXYzMm13SjlHUk5GLVBNTUpwRmsta0hnZU0wa1ZPZWZkbzVfNDlVaEFyT1VGeG5sU2ZMTmNHZnVRbHNnMlpSMzJIckQyZFp2THozaWU5TnpaVkxrcGZuOTJvUmlGTUZqQlVLbjN4VFVlVWxuNFc3VlFSZTlJRXdwN3MyMHlGUHh6UVJSWXZNeC05dkEyR1duTDZNaVVDUHdkX2VBRThyd0o3ODNkb3hDeXNFTjVYU3REVQ?oc=5",
+   "time": "2026-12-21 08:22",
+   "ts": 1797812520000,
+   "source": "Google News · CoinDesk",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase CEO：多数加密代币仅是噪音和投机，该阶段已结束",
+   "url": "https://www.chaincatcher.com/article/2314410",
+   "time": "2026-12-21 08:21",
+   "ts": 1797812516000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase CEO：加密行业正从投机炒作转向比特币、数字美元、代币化资产与AI金融应用",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXQWVBaGRCLTBZNFRCakp5UmRlQVpxTUFtT3I0TGVKdkpmVHMyU2FIcmlORFM0NnZpd3U1d1hqTnp3RVNZUElWRzg0QVZQa1VlZF9NR19YUnBQbUVx?oc=5",
+   "time": "2026-12-21 08:11",
+   "ts": 1797811882000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Hyperliquid 地址 0xecb63c...2b00 当前持有 ETH 空单 15,579.79 枚，名义价值 2,400.61 万美元",
    "url": "https://www.chaincatcher.com/article/2314405",
    "time": "2026-12-21 08:00",
@@ -168,15 +231,6 @@
    "kind": "news"
   },
   {
-   "title": "国际油价、黄金白银集体上涨，布油涨破88美元，比特币跌破4.6万美元",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLVhULW9YR2oxeDBGLVZUV3YyM200eVpkM01DY1I1S0dpdkFFMENBbWNqSnBaRmxERmxMMGZDdThMRE1KTEtJbTU2ejRJazdWUlFxd1MyR0JqcDdYdWdTWlBDWjlOakg0WUxlZjRRTTZjNVo4VlVSR2pHQ3c5N2pueWFvTWtXWXlud2VqQg?oc=5",
-   "time": "2026-12-21 07:34",
-   "ts": 1797809683000,
-   "source": "Google News · 搜狐网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "币安比特币冷钱包 3 月底前迁至公钥从未在链上出现的地址",
    "url": "https://www.chaincatcher.com/article/2314402",
    "time": "2026-12-21 07:30",
@@ -204,15 +258,6 @@
    "kind": "news"
   },
   {
-   "title": "迈克尔·塞勒警告称，恐慌式后量子升级或危及比特币",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnIzdkQ1UzlCMVhwd0otZXVaQ0NYNWJBZXp4c1dkV1ZIWHotS3l2OElGNXlzNWUwTmJCN0VaQ2xRTm5ZZmpaaE05Z3RIRWllUkYwRk5IRXdyN3lid2NIcmNBQXlrUzlodkhXajdScXJRanBqV1h3VGI2UWZjOXVITzFxaHlOT3pqNlhJTUxYZDRydVdObHE0QWFYWnNWR1NtNHppMkVra21UM3BvRTliYkhIeW9KZnloMFJOeXdqMDRFenR5?oc=5",
-   "time": "2026-12-21 05:29",
-   "ts": 1797802188000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
    "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
    "time": "2026-12-21 05:13",
@@ -222,56 +267,11 @@
    "kind": "news"
   },
   {
-   "title": "数据：Blockaid 公布 DexFinance 攻击者三个 Base 地址及受害者合约地址",
-   "url": "https://www.chaincatcher.com/article/2314396",
-   "time": "2026-12-21 05:09",
-   "ts": 1797800989000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币量子安全担忧考验韩国投资者，而“泡菜溢价”现象依然存在",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN0hKVk96bUdWYUF6YXZVZldXMXZyYmZxTXh5bjhNMm4xdjlhWXNRRlhDTUJUM0c0NUtjelZKekViYXV0TmdRMGswSjVVdXdVeldsRWtzdjZoOWNlMVFNblNueHhCOXJ5N19PUHVMQklzWHJwcTNXNnhwamZlU3djQWpYOUU3aXl0b0ZaWUN5R2ZmZHNjZUpDLWxrYnBYNTNBSUg4TUNsV0ZqeTlIeVJHYUJfd0w5bl92dDQ4eU9QbUVUaGw5bFo3VTA5ZzRDQlNpVWFCeG1LVUhxZw?oc=5",
-   "time": "2026-12-21 03:37",
-   "ts": 1797795453000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026年比特币熊市解剖及通往2027年的道路",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1lSdTZKaHRpRE1tY2dKNmROYWVCZjdfRkdXdjNSRVpKNHA0WEVoMkFxXzg2ZnNPMFBiT2xGUVZPci1mQnhsZ0p3YjZJa0RlUmJNcVk3MEY3YnE5VDZPZU1pZFJ5NDdfbzVzUE1ycEVDQzhMLVJZdWlhaTJIdW5tRzhBRXFmMDRnc2dUOE5WRUszZ1BVXzd5ejNoNlU1UzdVQWp1MUs4MmdsWXc?oc=5",
-   "time": "2026-12-21 03:29",
-   "ts": 1797794969000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币衍生品交易者面临120亿美元圣诞清算",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenJaZnBCVXFNbHBhRHktZ3Z1YjlKMFpaZnR3REVPSEZpOEpMMS1uNDNvOUhjbGJYVzVrQ1EzQkNtT19LenFiV3E2YTVpMmx3UkxEUzJRdXotWGh2UjFyZzNjR2NiSkp5MjROcGlubmhzSlFTaVk2bGJkM0xpN2kxbzgtX1RKV1IweVZyNUpGd0RIWG9hUlAzS0Q2dk5BSjd3LTl0VHlHWDAtZEdEZzBKd0wzTVhmcktrTWlBeXROdWs?oc=5",
-   "time": "2026-12-21 03:27",
-   "ts": 1797794863000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-21 03:00",
    "ts": 1797793200000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：若 ETH 突破 1,621 美元，主流 CEX 累计空单清算强度将达 5.32 亿美元",
-   "url": "https://www.chaincatcher.com/article/2314390",
-   "time": "2026-12-21 02:30",
-   "ts": 1797791430000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
