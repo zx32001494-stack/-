@@ -4,8 +4,9 @@ window.LightweightCharts = LightweightChartsLib;
 (() => {
   const $ = (id) => document.getElementById(id);
   const FNAMES = { trend1h: "1H 趋势", trend15: "15m EMA15/60", ewo: "EWO(5,35) 动量", rsi: "RSI(12)", flow: "近10m 主动成交差", obi: "盘口前20档失衡", atrvol: "ATR 波动方向" };
-  const FORDER = ["trend1h", "trend15", "ewo", "rsi", "flow", "obi", "atrvol"];
-  const ui = { data: null, sel: null, tf: "15m", rot: true, hover: false, local: null, apiAt: 0, apiSnap: null, lastRot: Date.now(), chartKey: "", lines: [] };
+  let FORDER = ["trend1h", "trend15", "ewo", "rsi", "flow", "obi", "atrvol"];
+  const ftotal = (d) => { const a = (d && d.arena) || {}; return a.factorOrder ? a.factorOrder.filter((k) => k !== "obi").length : 7; };
+  const ui = { data: null, sel: null, tf: "1H", rot: true, hover: false, local: null, apiAt: 0, apiSnap: null, lastRot: Date.now(), chartKey: "", lines: [] };
   const ROT_MS = 18000;
 
   const fmt = (x, d) => (x === null || x === undefined || Number.isNaN(Number(x))) ? "—" : Number(x).toLocaleString("en-US", { minimumFractionDigits: d ?? 2, maximumFractionDigits: d ?? 2 });
@@ -49,7 +50,7 @@ window.LightweightCharts = LightweightChartsLib;
     return snap.challenge100 || {};
   }
   async function loadBars(inst, tf) {
-    const bar = tf === "5m" ? "5m" : "15m";
+    const bar = ["5m", "15m", "1H"].includes(tf) ? tf : "1H";
     if (await detectLocal()) {
       const r = await fetch("api/klines?instId=" + encodeURIComponent(inst) + "&bar=" + bar, { cache: "no-store" });
       const j = await r.json();
@@ -163,6 +164,7 @@ window.LightweightCharts = LightweightChartsLib;
   }
   function renderRadar(d) {
     const a = d.arena || {};
+    if (a.factorOrder) FORDER = a.factorOrder;
     const e = (a.evals || {})[ui.sel];
     const sym = (ui.sel || "").split("-")[0];
     $("r-sym").textContent = sym; $("c-sym").textContent = sym + " 永续";
@@ -171,7 +173,7 @@ window.LightweightCharts = LightweightChartsLib;
     $("c-bias").className = "bias " + (bias === "多头" ? "long" : bias === "空头" ? "short" : "");
     if (!e) { $("r-score").textContent = "—"; $("r-factors").innerHTML = '<div class="sub">等待精审数据</div>'; $("r-decision").textContent = "—"; return; }
     $("r-score").textContent = sgn(e.score, 1); $("r-score").className = "mono score " + cls(e.score);
-    $("r-reso").textContent = "共振 " + e.resonance + "/7 · 方向 " + (e.dir > 0 ? "偏多" : "偏空");
+    $("r-reso").textContent = "共振 " + e.resonance + "/" + ftotal(d) + " · 方向 " + (e.dir > 0 ? "偏多" : "偏空");
     $("r-needle").style.left = "calc(" + (Number(e.score) + 100) / 2 + "% - 2px)";
     const w = a.weights || {};
     const st = a.learnStats || {};
@@ -185,9 +187,16 @@ window.LightweightCharts = LightweightChartsLib;
       if (k === "obi") extra = sgn(e.obi, 2);
       if (k === "ewo") extra = sgn(e.ewo, 3);
       if (k === "atrvol") extra = "ATR " + e.atr15Pct + "%";
+      if (k === "trend") extra = "ADX " + e.adx + " · EMA20 " + px(e.ema20) + " / EMA50 " + px(e.ema50);
+      if (k === "break") extra = "前20根高 " + px(e.hh20) + " / 低 " + px(e.ll20) + " · 1H收盘 " + px(e.close1h);
+      if (k === "ema") extra = "EMA7 " + px(e.ema7) + " / EMA25 " + px(e.ema25);
+      if (k === "ewo" && e.ewoPrev !== undefined) extra = sgn(e.ewo, 3) + "（前一根 " + sgn(e.ewoPrev, 3) + "）";
+      if (k === "rsi" && e.rsi6 !== undefined) extra = "RSI6 " + e.rsi6 + " / RSI14 " + e.rsi14;
+      if (k === "cvd") extra = "CVD " + sgn(e.cvd, 3) + (e.cvdSrc === "real" ? " · OKX 真实主动成交" : " · K线代理");
+      if (k === "obi" && e.rsi6 !== undefined) extra = sgn(e.obi, 2) + " · 仅展示，不参与开仓";
       const s = st[k] || {};
       const hit = s.n ? " · 命中 " + Math.round(s.hit / s.n * 100) + "%" : "";
-      return '<div class="fac"><span>' + FNAMES[k] + '</span><div class="fb"><i></i><b style="left:' + left + "%;width:" + wid + "%;background:" + (v >= 0 ? "#2ee59d" : "#ff5c7a") + '"></b></div><span class="mono ' + cls(v) + '">' + sgn(v, 2) + '</span><span class="w mono" title="自动学习权重' + hit + '">×' + fmt(w[k] ?? 1, 2) + '</span></div><div class="sub" style="margin:-4px 0 0 128px">' + esc(extra) + hit + "</div>";
+      return '<div class="fac"><span>' + (FNAMES[k] || ((d.arena || {}).factorNames || {})[k] || k) + '</span><div class="fb"><i></i><b style="left:' + left + "%;width:" + wid + "%;background:" + (v >= 0 ? "#2ee59d" : "#ff5c7a") + '"></b></div><span class="mono ' + cls(v) + '">' + sgn(v, 2) + '</span><span class="w mono" title="自动学习权重' + hit + '">×' + fmt(w[k] ?? 1, 2) + '</span></div><div class="sub" style="margin:-4px 0 0 128px">' + esc(extra) + hit + "</div>";
     }).join("");
     $("r-decision").textContent = e.decision || "—";
   }
