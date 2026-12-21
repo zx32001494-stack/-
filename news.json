@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 21:23",
- "generatedAtMs": 1797859437870,
- "lastAttempt": "2026-12-21 21:23",
- "lastAttemptMs": 1797859437870,
+ "generatedAt": "2026-12-21 22:11",
+ "generatedAtMs": 1797862291841,
+ "lastAttempt": "2026-12-21 22:11",
+ "lastAttemptMs": 1797862291841,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 464
+   "count": 462
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 4,
-  "bear": 6,
-  "neutral": 11,
+  "bear": 3,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,123 @@
    "kind": "okx"
   },
   {
+   "title": "数据：某巨鲸做空 1 万枚 ETH 后再开 6,500 万美元纳指 100 空单，成为链上最大空头仓位",
+   "url": "https://www.chaincatcher.com/article/2314564",
+   "time": "2026-12-21 22:03",
+   "ts": 1797861836000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币开发人员提出新安全方案，拟在保留现有机制的同时抵御量子计算攻击",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rMGtJOTNEM2dSN0VXakpYU1NyaG9CR2tuWURSZzluaUlEakY1VExweWNHYk5vcG9mMDhXZEkyM3VvNVRaMWJnMG1SazJKa1BZUDdNbE9ZdkRjWTJW?oc=5",
+   "time": "2026-12-21 22:03",
+   "ts": 1797861783000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "MoonPay 将于 2027 年 1 月推出稳定币 Visa 借记卡服务，首批支持 USDC、USDT 和 PYUSD",
+   "url": "https://www.chaincatcher.com/article/2314563",
+   "time": "2026-12-21 22:02",
+   "ts": 1797861722000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币开发者提出新方案，在不放弃现有安全机制的前提下保护比特币",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2dkekw0NlA1b2kwMXR0blI2VklBU0U2V2dYc3hZSFlEU0xZTkJmbmZqNkkyM09tc0VETTZRam94d1pXeE9yTjBURmVHLWQ2dm45N3JIT2xpT2lnZkR5UjNRRU9ad2pSR0lmc0hqVDJHbUY2XzR0alYxTmo2dk8zREh0dmFOZjJjZXlVdXVzanNoT3kzRUFQZVN4bkdUUnZMaThqUUg2bjFFR1k?oc=5",
+   "time": "2026-12-21 21:59",
+   "ts": 1797861570000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy 比特币持仓浮亏扩大至 259.6 亿美元",
+   "url": "https://www.chaincatcher.com/article/2314559",
+   "time": "2026-12-21 21:47",
+   "ts": 1797860837000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币跌破4.5万美元",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxNEIxOUJEcTUxckpPYW9wY21yZ3FPUDBmVkVyRzA4NmVheWowODBVSDU1Zk1za0NpbGdIaDRzNWpyS2xNSnNLUGhPaV9RUWQ3VHRhQ183WDNObFhJVG5GV0o5aw?oc=5",
+   "time": "2026-12-21 21:41",
+   "ts": 1797860497000,
+   "source": "Google News · 东方财富",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy比特币持仓浮亏扩大至259.6亿美元，账面亏损达40.3%",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ0o2cnFKTl9fd1pKbkY0al9YQkppdF9IX21UQ19nWWQydmVEcUZEYWRPUFhzTHd0cWdheHU1Z2RlVDFCNkZjZUJ5dFRGNzBzQzVndGdrTzhQM3AtYjhaZGlNTW8ycjNPcjZhTk5jcDNoZ0x2SE5TSlZHUm9Ucnc2d21vY2Vlem43UkhqbUx1eFZVM2s3TGNHdkF0bVdBZHZZd1N3?oc=5",
+   "time": "2026-12-21 21:39",
+   "ts": 1797860390000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "策略周购比特币增至三倍 持仓达85.5万枚BTC",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOREJUdXRvUTA5NTZuWnFjVjY1czIteWM2QUI3MWQ2bWtCbC1fbzBTdWdrUjVSLXl1VUpUZDVBYWNtd2xiY2M3ejRLWGcyNkZpYjJiM2pkbTFLalRRM2JOdnd4NmF3MERNcEFzRDh5M2RYOW5mMG5FYVJJY1VGMGNCa3VZOHJMQjlUeHN2cjVzcXlOOE9VcUxkZk5CcFRzejh3RDd6Z1hKeXg2RmU1R29MdA?oc=5",
+   "time": "2026-12-21 21:39",
+   "ts": 1797860357000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitmine 披露 ETH 持仓量突破 611.5 万枚，加密资产及现金总规模达 98 亿美元",
+   "url": "https://www.chaincatcher.com/article/2314558",
+   "time": "2026-12-21 21:33",
+   "ts": 1797860038000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币价格预测：未能收复$45,500，下行风险犹存",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObmJvOHEzRGRhZVJ6ZzJNZ1QtYzZTRGNPRXdGUG45YWhUVlVldFFNNTlMVlJaX1JzZVNTcGpXamJDMTl2RVM2QmV3M3JRV2Zzejg1UnJNRktGSnNlN0RmTnRRdUdQNDJmQnU0OUR5anNrRC1OdzJab0NNN21BNHdNY0MzelpQTXRfdklWYlJnUHZMalFiMTlWdzFKa0ZtOEhXUkI0T0ktMHNaS2FBeUNr?oc=5",
+   "time": "2026-12-21 21:33",
+   "ts": 1797860005000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitmine 连续 76 周增持 ETH，持仓达以太坊总供应量约 5%",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBYV0JZMjJaeE9zdkdMV3VDRk9hOVFENW5iTVRaeWJUcUp2NDNvelNoS1VpVkFxcW9MQkdn?oc=5",
+   "time": "2026-12-21 21:33",
+   "ts": 1797859980000,
+   "source": "Google News · Howl.link",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy上周增持1500枚比特币，持仓量达85.5万枚",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oVUc2Ti1UWkp6X1RGSmNXWmFZeURlQzJubm5aM09ieXdYcF82Z19COUwxZWV6b1dpTW5iaDRNeDZLQkFERUZUbF9WTVNJQ29GMndkLTJKNWhYMmRv?oc=5",
+   "time": "2026-12-21 21:32",
+   "ts": 1797859921000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+   "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-21 21:28",
+   "ts": 1797859687000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Strategy 出售普通股回购 3.28 亿美元 STRC 优先股",
    "url": "https://www.chaincatcher.com/article/2314555",
    "time": "2026-12-21 21:15",
@@ -141,30 +258,12 @@
    "kind": "news"
   },
   {
-   "title": "Michael Saylor：净储备增加 6.54 亿美元，Strategy 优先股股息前每股净 BTC 增加 174 聪",
-   "url": "https://www.chaincatcher.com/article/2314554",
-   "time": "2026-12-21 21:08",
-   "ts": 1797858531000,
-   "source": "链捕手",
+   "title": "比特币面临首次“两年连跌”？从 Strategy 250 亿浮亏与 AI 算力吸金看四年周期考验",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzbTlETE1uM0tKUXgtY1FOdXlfWU1RNDJIU3lRY3NYN1VoUXZOYmhuamozcU5wMDhpM3pyNy12dmFYTk0tazNqZzFDNA?oc=5",
+   "time": "2026-12-21 21:15",
+   "ts": 1797858910000,
+   "source": "Google News · www.me.news",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy 上周斥资约 6830 万美元增持 1500 枚比特币",
-   "url": "https://www.chaincatcher.com/article/2314553",
-   "time": "2026-12-21 21:04",
-   "ts": 1797858296000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Strive 以约 45541 美元均价增持 40 枚比特币，累计持仓达 4.435 万枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2314552",
-   "time": "2026-12-21 21:02",
-   "ts": 1797858171000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -173,33 +272,6 @@
    "time": "2026-12-21 21:01",
    "ts": 1797858070000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Peter Schiff：比特币跌破15,500美元将打破底部形态",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTVFTTHU4SG40MHFyVFVVelFWYk5MM2RTcGRub3lxNV9iX1h4MXctbkQwMFZWX1h1VVdKdkNQUDAwMU9fZWczc21UZndUaS1Uck5hWkNTYm9xR014NmlZb3dpMFc2a1N5a0lONENjdFhjZmlIRVVBZE5QZm1IMUFObE5MekNPaVJPYXF6ak1EaUZBS3M?oc=5",
-   "time": "2026-12-21 21:00",
-   "ts": 1797858000000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "KuCoin 内部信引发热议：被欧盟制裁后，交易所该如何应对？",
-   "url": "https://www.chaincatcher.com/article/2314529",
-   "time": "2026-12-21 20:58",
-   "ts": 1797857891000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "如果Satoshi真的转移了比特币，行情会怎么走。",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFhLSWptbXZKb3V2RFZLRlFWME9TenZtRUI5eUg3LTM5RFRrbXdvcXJFYmdiYTE0UXF2T0lFOTZITHFtUjJPeF93di1Wa1M4Qy1oWkRzOHYtRUlRMlNwYlNVTWZSME9KLW5QZk9sbTdnYktHaFFodWNLTFZfMlNCRjV5cDdhRXIyb2J5dWl3RHZ3cWM4Ykt5ZFVxdzJoM1JNM1hhcnoyekVaOG8?oc=5",
-   "time": "2026-12-21 20:56",
-   "ts": 1797857803000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -213,84 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "以太坊拟暂时停用一项验证者惩罚机制，防范量子攻击导致逾13万验证者被误罚",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MTjlmZjlSb0ZlT0J6V0tfM3k1Z3c5TW56R3BDam9GdHFEdmtrcE1xTlJGU1Zlcm56SUltWG5MSDM0N1I5bXpSSWxsd1JmeTlrNS01QkZuNXhkZ3ZaX1RKbzNnVUlxQQ?oc=5",
-   "time": "2026-12-21 20:51",
-   "ts": 1797857475000,
-   "source": "Google News · TradingView",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Peter Schiff 反驳 Saylor：比特币年涨 2% 难养 STRC 股息",
-   "url": "https://www.chaincatcher.com/article/2314549",
-   "time": "2026-12-21 20:50",
-   "ts": 1797857442000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "国际货币基金组织不承认比特币是货币，将加密货币支付比作以物易物",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOakxYb1dsakMzYTh5dGw2RjlVTS1MZzlZSERaRDc3TWdEQUlTXzhmdmo0M0tDMldXUHZHXy1YeHZDZXhBa1VKYmVOYnc0UHJ2dTdpZ2VtQkJxX19TOV9DTWFwMmluRGVmMmQzVFAzR3RfNm5qOGF3MUZnVENUXzE5V0tzM05SbkVmbVhRWWtwYWYyQV9sZ0ktUG5NdWVEQnI5UTZwNVlrSVVFbGZBNnVEemUzMFAydmYzSXBLenk2R0FEWUZBa2JpOXNfNnJWQ0xn?oc=5",
-   "time": "2026-12-21 20:50",
-   "ts": 1797857438000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "ETH动态：因担忧量子攻击，以太坊拟暂停实施一项关键安全罚则",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTUttRF9PV2tkQTF2aTItS1pwcW1PS21ScGhwUFgtV1NCWGMyVmNtRkpUZFdSSkd6UVpFd2ZDV2lqT0RDbU5MUWVtRUM4OXlLUTlDcFhWTVVGZUp1cGhaeTlCdUhsSjloMWMtSGZCci1icjNkSGxaNUt4bTEwWldNUVU2Rzd6ZzNWUFM3U281OTRWRm8tSG9DUmhzMng5WjR4M0xoaW9MOGVmamI4WlprSmZKeFdCQQ?oc=5",
-   "time": "2026-12-21 20:49",
-   "ts": 1797857368000,
-   "source": "Google News · CoinDesk",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊计划因担忧量子攻击而暂停安全惩罚机制",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa2J4NDQ0MlpyVDlkeERMa0lYMWF3ZUhUbkdxa3prSkRRSGRHcVRtdWJKT1ByaHlZeVNEMnN2NFJlX01pNUdpcmlYN0hJLS11Q1hKM1VKU1RkLVlwT2NfNGszeXRGcUJZTWJnRHJ4WXlZUGpveHV4OUtOYlRKWUtaS2VsQTRXS0xSZTBlbmw3TDdYS3JBSnItRElUYWt0OXBfMlBRQnltMXl4eXFlbXdPd1JUTDNqbHA2anpTWg?oc=5",
-   "time": "2026-12-21 20:49",
-   "ts": 1797857368000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Peter Schiff质疑Strategy股息支付逻辑：卖出比特币与年涨幅2%的假设相矛盾",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOampvMEsxU19vb3phN1pEdjl2SW1DMURRZEU4RFpRb1RGYm5GcDA5Y3lxLVRqanpWeDdhZlNqYkVINmpUdk9sbWE1Ym5lekFQUzBFVkJoUXNObUpqX0RRNll0RG1tb0txY3pFMFd3NjNRRFEtUE1SS09wUVAwbEJ6LVhxZktmOW1QZVk4VzdzNVgzOGl6WUlFcFVuekZuNDkwcF92TlFiZy1VeHdsNGc3cGlSWQ?oc=5",
-   "time": "2026-12-21 20:47",
-   "ts": 1797857245000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币低于5万美元时应该买入吗？答案或令你震惊",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaXAzRnA0QXhLNmJycGNKTk1WOG15QkdGS09vSEtfa2hldzRIZ2ZZZENNT25JbW10VkZQTVFRMkpPQk1aLV9ZcWwzcElkcmNSeDBjZGhFOUJZZ1FmZ3IzWEFBQ3FyWkhLWDRZSFV6MTR1eHNTUG9SZE5qLTF2UUNtbDY3YnUzWWZKT0gtZVJiWTVrRFlQa0V3?oc=5",
-   "time": "2026-12-21 20:35",
-   "ts": 1797856500000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
    "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-21 20:14",
    "ts": 1797855292000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-   "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-21 18:08",
-   "ts": 1797847700000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
