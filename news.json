@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 07:04",
- "generatedAtMs": 1797894278139,
- "lastAttempt": "2026-12-22 07:04",
- "lastAttemptMs": 1797894278139,
+ "generatedAt": "2026-12-22 07:22",
+ "generatedAtMs": 1797895336254,
+ "lastAttempt": "2026-12-22 07:22",
+ "lastAttemptMs": 1797895336254,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 3,
-  "neutral": 15,
+  "bear": 2,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+   "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-22 07:08",
+   "ts": 1797894495000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-22 06:20",
@@ -210,15 +219,6 @@
    "ts": 1797877828000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-   "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-22 02:26",
-   "ts": 1797877601000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
    "kind": "news"
   },
   {
