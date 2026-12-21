@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 14:49",
- "generatedAtMs": 1797835761565,
- "lastAttempt": "2026-12-21 14:49",
- "lastAttemptMs": 1797835761565,
+ "generatedAt": "2026-12-21 15:35",
+ "generatedAtMs": 1797838531401,
+ "lastAttempt": "2026-12-21 15:35",
+ "lastAttemptMs": 1797838531401,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 465
+   "count": 467
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,14 +33,23 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 1,
-  "bear": 7,
-  "neutral": 11,
+  "overall": "偏多",
+  "bull": 5,
+  "bear": 2,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
+  {
+   "title": "欧易关于上线 TradFi 永续合约 VT 以及 CAT 的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-vt-and-cat",
+   "time": "2026-12-21 15:20",
+   "ts": 1797837612808,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
   {
    "title": "欧易关于 Exchange OS 上线 xSKHY、xDRAM、xNVDA 及 xMETA 现货交易的公告",
    "url": "https://www.okx.com/zh-hans/help/okx-to-list-exchange-os-spot-trading-pairs-for-xskhy-xdram-xnvda-and-xmeta",
@@ -123,13 +132,94 @@
    "kind": "okx"
   },
   {
-   "title": "关于 EWY 相关产品进入 Post-only 阶段的公告",
-   "url": "https://www.okx.com/zh-hans/help/ewy-corporate-action-update-post-only-phase",
-   "time": "2026-12-15 11:54",
-   "ts": 1797306873924,
-   "source": "OKX 公告 · 交易更新",
+   "title": "法国上市公司Capital B增持了3.88枚比特币，使其持仓总量达到3,571枚比特币。",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR2RSdXlpaktEdUd3UG50bHJadWJSdEpTU2REZHpmYlpPZ2tqR1hsTDRzcHh4OVhvN0xEMUVLcUNYbE5DNjQ2S0o3R3lZVDBuOUlyOUpiRW95V0pRRk5TaEFrTjNXQmZ2NzJySktnOGZPN3JEVTg3c3RwUGdxdUlkQUVyaUNfQXA4a1lPYjhpNGZxVTJuS3o4d01zZGpibW91ZnN3QkVTblZobzZFLWc?oc=5",
+   "time": "2026-12-21 15:29",
+   "ts": 1797838188000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "法国上市公司 Capital B 增持 3.88 枚 BTC，总持仓升至 3571 枚",
+   "url": "https://www.chaincatcher.com/article/2314492",
+   "time": "2026-12-21 15:24",
+   "ts": 1797837890000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "ICE Futures U.S. 允许会员接受 USDC 作为加密期货客户保证金",
+   "url": "https://www.chaincatcher.com/article/2314491",
+   "time": "2026-12-21 15:22",
+   "ts": 1797837775000,
+   "source": "链捕手",
    "judge": "中性",
-   "kind": "okx"
+   "kind": "news"
+  },
+  {
+   "title": "Solana 开发者发布 SIMD-0782 提案：全面禁用 Ed25519 签名交易并启用抗量子恢复机制",
+   "url": "https://www.chaincatcher.com/article/2314490",
+   "time": "2026-12-21 15:22",
+   "ts": 1797837770000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "英国上市公司 The Smarter Web 启动比特币增持计划，初始投入 200 万英镑",
+   "url": "https://www.chaincatcher.com/article/2314489",
+   "time": "2026-12-21 15:21",
+   "ts": 1797837676000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Michael Saylor暗示Strategy或在圣诞节购买比特币",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR0ZDX0ZLUVgwVlJxWmZ0NjJReTg4SHJCNTBud0JkNkVVVHNRMGZJaFFtTFhMNHpaZ1V5UG5GY3E4Si1mX2c0WUdoRkd0ZnhtU1pwcmhuZ0RsUklwTUhaeVpFaDJFZ2YwdktaNlFCaWxhOVJDdWNHeVU3Y0NnS3NhaVp0WnhrUmt5cUt0ak1od1hScExuUVd5TldFZndDa3c?oc=5",
+   "time": "2026-12-21 15:00",
+   "ts": 1797836400000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
+   "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+   "time": "2026-12-21 14:59",
+   "ts": 1797836380000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币跌破4.6万美元，料创2022年以来最差年度表现",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBISWs4Qk9NY3JzZS1QY1BHY1NlQnd4RXBrRXJjN1dSa25DcVM2eHlXX00zVlAzYW9MTG1aWFM0OFlQOUZaNG9aOWl2TGlSRkw1?oc=5",
+   "time": "2026-12-21 14:56",
+   "ts": 1797836179000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin Slips Back Below $46,000 After Weekend Rally Fades",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXdBc2xwVTVRU3hWX2doeTVTQXpuUmZFbkVpLWZmaHl5WC1zQ1dPQ3VqczNVZFo1UmQxMEk3dVQzYUtHeVBFbFA3WWdnMVNJQVBTaW5hdXhhRU1wclpOZ2M2SnJZYmY0dlYzNFcydWY1ZHdLbzVDTWhVSV9tZGx0QjdRSm55VnlGUTI1OTk4X0JrOWdMNEgwVXNfdTM?oc=5",
+   "time": "2026-12-21 14:52",
+   "ts": 1797835920000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：比特币全网算力降至 5 周低点，矿工持币量一周增加 86 枚",
+   "url": "https://www.chaincatcher.com/article/2314483",
+   "time": "2026-12-21 14:47",
+   "ts": 1797835668000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "OKX预言家：年度预测王常见问题| OKX UAE",
@@ -138,6 +228,15 @@
    "ts": 1797835095000,
    "source": "Google News · OKX",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "币安ETH储备暴涨34%至390万枚，以太坊照样三日狂飙15%",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5leE51UHVyNlRMZ190bWU5RU1QRkpuNmtmQ1o5Vk5aZFRVekc1eG5STV8xZ3l6b0kySG5kLURVbkcxTk80bDgyQl9rV2ctQQ?oc=5",
+   "time": "2026-12-21 14:37",
+   "ts": 1797835079000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -168,102 +267,12 @@
    "kind": "news"
   },
   {
-   "title": "比特币现货 ETF 上周净流出 9.02 亿美元，贝莱德 IBIT 流出居首",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbUpkMUkyZ2xNSzZVemhPWlIyZ2xFWUQtS1hXLXl0VV84UnNsTEMwN3NEeXdac0FFUlFvNmhHMWVRRElJV3VmZUxudG5waDRia3ZJZ3BhMllqeDNYaE52VlZ2OGZxWndMaVVoRndGeFJWMW5xX280SGZNZURxRENzR3l5QQ?oc=5",
-   "time": "2026-12-21 14:17",
-   "ts": 1797833859000,
-   "source": "Google News · CryptoRank",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币在短线抛压和超卖技术信号影响下走低",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUHd4SnFSUGlyaENJbmtfcDJaaXdXT1p2WXNPeVhpVm5xQUFyaTdnUFBlM0cyZk9BYnk0bmtMMnNobmxZYnVKVDI4RGx1bWh6Rk5DMVhtamZ3S0pOd1VKRkoxUE96MFBKZ08tN1JPUmZjNDZpTWJqcTlZTksyMzhGSGNPTkNiRkdmbmZheWpfNGtOeWM2bW92T1J2T0Vjei1Xc25GM05uMA?oc=5",
-   "time": "2026-12-21 14:08",
-   "ts": 1797833322000,
-   "source": "Google News · Traders Union",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 近端卖盘更厚，Binance 现货卖盘 1,295.13 万美元，比买盘多 341.03 万美元",
-   "url": "https://www.chaincatcher.com/article/2314478",
-   "time": "2026-12-21 14:05",
-   "ts": 1797833125000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-21 14:00",
    "ts": 1797832800000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Blockaid 披露 Saros 攻击者地址、示例攻击交易及受害合约与资金池",
-   "url": "https://www.chaincatcher.com/article/2314476",
-   "time": "2026-12-21 13:53",
-   "ts": 1797832428000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Tom Lee 回应 Vitalik：ETH 已被视为价值储存资产",
-   "url": "https://www.chaincatcher.com/article/2314475",
-   "time": "2026-12-21 13:51",
-   "ts": 1797832310000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "OKX Star：部分交易所为抢占市场份额炒作缺乏实际用途的代币，无异于杀鸡取卵",
-   "url": "https://www.chaincatcher.com/article/2314473",
-   "time": "2026-12-21 13:47",
-   "ts": 1797832034000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：美国最大比特币 ETF IBIT 空头比例升至约 4.2%",
-   "url": "https://www.chaincatcher.com/article/2314472",
-   "time": "2026-12-21 13:40",
-   "ts": 1797831654000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "DOGE动态：攻击者铸造2亿亿亿枚假代币，狗狗币跨链桥损失500万美元",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRERpbVp6U3pRREJ0NXA5d3JUbF9pcUg4eWRLTGV5SjhYN0VjWk1zWUxqMlUtUVJyX0drRjVIOTdvQlFDang5M0tmdHdxSzBJVEdoeWNrV1ZIYnhuSUU1VzhqOXZjQjZ3YW80YnY0aVlYWmZmdy1QaDVEQUZNRHlpU2dGQnZGd3ZXRHh3YnI0alJyVV9vMjVDbnhFT1JSdnEyck5oT3A0OFBmNWxMdV93dEJrNXBvVnlJV1JyYXliYw?oc=5",
-   "time": "2026-12-21 13:34",
-   "ts": 1797831266000,
-   "source": "Google News · CoinDesk",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "面临量子攻击风险的比特币供应量一个月内减少156万枚",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRkQ0MHhLbXFVc1Q0V2NTSnhYM0VlOTJmaWJxXzd3VGlvbHlMMHcwX0RGOFlpNlVFQnc5VHBHNU9HcklQZTRnd3lDM0gxRmI5RGpGa3ZwYnZQSkR0X1pXamxwNThaaml0VHJOQThPMHVLNXVsY19HeThnQzBJNVNSUWpfVDc0MUp2eTBkNlY4czN0OWxwLXhjNG9rWXZJWk1yR0RFT1M4ekZaQ2lRTVM3ZHh2WkMxSE0?oc=5",
-   "time": "2026-12-21 13:16",
-   "ts": 1797830201000,
-   "source": "Google News · CoinDesk",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "如果中本聪在量子计算机问世之前就将他那500亿美元的比特币转移走，会怎样？ 比特币近期暴跌背后，人们最担心的担忧...",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTFjS05XNjJJSTBzWUNDdndOZ2oxZEE5VEdxeFZVNkw4R1JfV1VYV2FHTGQzME11Q25TWGZleXNvYXFfc3VfU0hFc2YtLVVYZ0ZraUJ1bENfMHkxbmJ6dEhwLUdpbm9qTDFrb3JxSlZ4UWc3SjYyb3ZFVlVEcVBoVUJlY3dOaERmSGpodElsQmZBczRRZGN5bDBZUTRKN1dTNmQwbHQtT1JTeEJRUlRYcWk1cw?oc=5",
-   "time": "2026-12-21 13:07",
-   "ts": 1797829622000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -281,15 +290,6 @@
    "time": "2026-12-21 05:13",
    "ts": 1797801190000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-   "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-21 03:00",
-   "ts": 1797793200000,
-   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   }
