@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 20:26",
- "generatedAtMs": 1797855992373,
- "lastAttempt": "2026-12-21 20:26",
- "lastAttemptMs": 1797855992373,
+ "generatedAt": "2026-12-21 21:23",
+ "generatedAtMs": 1797859437870,
+ "lastAttempt": "2026-12-21 21:23",
+ "lastAttemptMs": 1797859437870,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 469
+   "count": 464
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 11,
-  "neutral": 9,
+  "bull": 4,
+  "bear": 6,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,21 +132,147 @@
    "kind": "okx"
   },
   {
-   "title": "数据：Arbitrum 安全委员会在 Binance 被盗事件中冻结的 7456 万枚 ARB 已充值进 Binance",
-   "url": "https://www.chaincatcher.com/article/2314547",
-   "time": "2026-12-21 20:22",
-   "ts": 1797855721000,
+   "title": "Strategy 出售普通股回购 3.28 亿美元 STRC 优先股",
+   "url": "https://www.chaincatcher.com/article/2314555",
+   "time": "2026-12-21 21:15",
+   "ts": 1797858934000,
    "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Michael Saylor：净储备增加 6.54 亿美元，Strategy 优先股股息前每股净 BTC 增加 174 聪",
+   "url": "https://www.chaincatcher.com/article/2314554",
+   "time": "2026-12-21 21:08",
+   "ts": 1797858531000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy 上周斥资约 6830 万美元增持 1500 枚比特币",
+   "url": "https://www.chaincatcher.com/article/2314553",
+   "time": "2026-12-21 21:04",
+   "ts": 1797858296000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Strive 以约 45541 美元均价增持 40 枚比特币，累计持仓达 4.435 万枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2314552",
+   "time": "2026-12-21 21:02",
+   "ts": 1797858171000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+   "time": "2026-12-21 21:01",
+   "ts": 1797858070000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Peter Schiff：比特币跌破15,500美元将打破底部形态",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTVFTTHU4SG40MHFyVFVVelFWYk5MM2RTcGRub3lxNV9iX1h4MXctbkQwMFZWX1h1VVdKdkNQUDAwMU9fZWczc21UZndUaS1Uck5hWkNTYm9xR014NmlZb3dpMFc2a1N5a0lONENjdFhjZmlIRVVBZE5QZm1IMUFObE5MekNPaVJPYXF6ak1EaUZBS3M?oc=5",
+   "time": "2026-12-21 21:00",
+   "ts": 1797858000000,
+   "source": "Google News · CoinMarketCap",
    "judge": "偏空",
    "kind": "news"
   },
   {
-   "title": "PNUT 团队：超半数代币供应量已进入迁移流程",
-   "url": "https://www.chaincatcher.com/article/2314546",
-   "time": "2026-12-21 20:20",
-   "ts": 1797855603000,
+   "title": "KuCoin 内部信引发热议：被欧盟制裁后，交易所该如何应对？",
+   "url": "https://www.chaincatcher.com/article/2314529",
+   "time": "2026-12-21 20:58",
+   "ts": 1797857891000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "如果Satoshi真的转移了比特币，行情会怎么走。",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFhLSWptbXZKb3V2RFZLRlFWME9TenZtRUI5eUg3LTM5RFRrbXdvcXJFYmdiYTE0UXF2T0lFOTZITHFtUjJPeF93di1Wa1M4Qy1oWkRzOHYtRUlRMlNwYlNVTWZSME9KLW5QZk9sbTdnYktHaFFodWNLTFZfMlNCRjV5cDdhRXIyb2J5dWl3RHZ3cWM4Ykt5ZFVxdzJoM1JNM1hhcnoyekVaOG8?oc=5",
+   "time": "2026-12-21 20:56",
+   "ts": 1797857803000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+   "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-21 20:53",
+   "ts": 1797857635000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊拟暂时停用一项验证者惩罚机制，防范量子攻击导致逾13万验证者被误罚",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MTjlmZjlSb0ZlT0J6V0tfM3k1Z3c5TW56R3BDam9GdHFEdmtrcE1xTlJGU1Zlcm56SUltWG5MSDM0N1I5bXpSSWxsd1JmeTlrNS01QkZuNXhkZ3ZaX1RKbzNnVUlxQQ?oc=5",
+   "time": "2026-12-21 20:51",
+   "ts": 1797857475000,
+   "source": "Google News · TradingView",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Peter Schiff 反驳 Saylor：比特币年涨 2% 难养 STRC 股息",
+   "url": "https://www.chaincatcher.com/article/2314549",
+   "time": "2026-12-21 20:50",
+   "ts": 1797857442000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "国际货币基金组织不承认比特币是货币，将加密货币支付比作以物易物",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOakxYb1dsakMzYTh5dGw2RjlVTS1MZzlZSERaRDc3TWdEQUlTXzhmdmo0M0tDMldXUHZHXy1YeHZDZXhBa1VKYmVOYnc0UHJ2dTdpZ2VtQkJxX19TOV9DTWFwMmluRGVmMmQzVFAzR3RfNm5qOGF3MUZnVENUXzE5V0tzM05SbkVmbVhRWWtwYWYyQV9sZ0ktUG5NdWVEQnI5UTZwNVlrSVVFbGZBNnVEemUzMFAydmYzSXBLenk2R0FEWUZBa2JpOXNfNnJWQ0xn?oc=5",
+   "time": "2026-12-21 20:50",
+   "ts": 1797857438000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "ETH动态：因担忧量子攻击，以太坊拟暂停实施一项关键安全罚则",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTUttRF9PV2tkQTF2aTItS1pwcW1PS21ScGhwUFgtV1NCWGMyVmNtRkpUZFdSSkd6UVpFd2ZDV2lqT0RDbU5MUWVtRUM4OXlLUTlDcFhWTVVGZUp1cGhaeTlCdUhsSjloMWMtSGZCci1icjNkSGxaNUt4bTEwWldNUVU2Rzd6ZzNWUFM3U281OTRWRm8tSG9DUmhzMng5WjR4M0xoaW9MOGVmamI4WlprSmZKeFdCQQ?oc=5",
+   "time": "2026-12-21 20:49",
+   "ts": 1797857368000,
+   "source": "Google News · CoinDesk",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊计划因担忧量子攻击而暂停安全惩罚机制",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa2J4NDQ0MlpyVDlkeERMa0lYMWF3ZUhUbkdxa3prSkRRSGRHcVRtdWJKT1ByaHlZeVNEMnN2NFJlX01pNUdpcmlYN0hJLS11Q1hKM1VKU1RkLVlwT2NfNGszeXRGcUJZTWJnRHJ4WXlZUGpveHV4OUtOYlRKWUtaS2VsQTRXS0xSZTBlbmw3TDdYS3JBSnItRElUYWt0OXBfMlBRQnltMXl4eXFlbXdPd1JUTDNqbHA2anpTWg?oc=5",
+   "time": "2026-12-21 20:49",
+   "ts": 1797857368000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Peter Schiff质疑Strategy股息支付逻辑：卖出比特币与年涨幅2%的假设相矛盾",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOampvMEsxU19vb3phN1pEdjl2SW1DMURRZEU4RFpRb1RGYm5GcDA5Y3lxLVRqanpWeDdhZlNqYkVINmpUdk9sbWE1Ym5lekFQUzBFVkJoUXNObUpqX0RRNll0RG1tb0txY3pFMFd3NjNRRFEtUE1SS09wUVAwbEJ6LVhxZktmOW1QZVk4VzdzNVgzOGl6WUlFcFVuekZuNDkwcF92TlFiZy1VeHdsNGc3cGlSWQ?oc=5",
+   "time": "2026-12-21 20:47",
+   "ts": 1797857245000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币低于5万美元时应该买入吗？答案或令你震惊",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaXAzRnA0QXhLNmJycGNKTk1WOG15QkdGS09vSEtfa2hldzRIZ2ZZZENNT25JbW10VkZQTVFRMkpPQk1aLV9ZcWwzcElkcmNSeDBjZGhFOUJZZ1FmZ3IzWEFBQ3FyWkhLWDRZSFV6MTR1eHNTUG9SZE5qLTF2UUNtbDY3YnUzWWZKT0gtZVJiWTVrRFlQa0V3?oc=5",
+   "time": "2026-12-21 20:35",
+   "ts": 1797856500000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -159,138 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "黄金白银油价齐涨 比特币跳水 市场波动加剧",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UVjNZRkJOSmxFaEJORUMtZDVRX3NTRmZVdkNZbUtvWnpTQjdnQk40eTNlMUJnb2xvSkk5YmZYWXNhanFpZllhMWhQZ3JRVlhOTnpkUktiOG1pQXAwV1JzN21DTmJHZFpHZHZfMWRrTVY?oc=5",
-   "time": "2026-12-21 20:14",
-   "ts": 1797855259000,
-   "source": "Google News · 中华网",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "🚨𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚：比特币跌破 $45,000",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGVxeVdSVExDNko5cGVhTjJSXzZjQzZNcGNnN01FUkVxWE5iWkxXOVZsMEs4OTdMZUE0T2FaSXpYVFlfZW91Ri1vTVQxOVZReGZpYm1mX2VrZGE5YmppRG5DcXMtakd1OVlJbWdRS2ZtdjhzWkV2UHdhTkJwTzdsNDdmckFZSXNab0lJOFpKdzZPZkVIZFBN?oc=5",
-   "time": "2026-12-21 20:11",
-   "ts": 1797855102000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "卡巴斯基披露 iPhone 攻击活动，窃取加密资产并劫持社交账号",
-   "url": "https://www.chaincatcher.com/article/2314544",
-   "time": "2026-12-21 20:08",
-   "ts": 1797854884000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode：比特币跑输美股逾一年，跌势类似2022年熊市但更为持久",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMmJOX2xmRVdFakxzV2NJeHBobWwySWFVNHRxR1lqNTRTQnJoM2wtSVZ2NllaamR2cHlMX2s0V0ZoWlpzWEppbXNqUU5NTjN3bkQzUzllT2tfeXU2am42c0lwZ3JVcXZ0S1dwTmVfbFc1ekZreVNLNzVkTW14anFsZUxEQzBTc0Z0VmhrWFNBellZRGVPOG1CTjJUbUNZLUI5SC1ETzk0QkxyVnFsa0UzdzB3?oc=5",
-   "time": "2026-12-21 19:59",
-   "ts": 1797854363000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode：比特币在纳指下跌日的跌幅大于上涨日的涨幅",
-   "url": "https://www.chaincatcher.com/article/2314541",
-   "time": "2026-12-21 19:52",
-   "ts": 1797853962000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode：比特币持续一年跑输美股，跌势与2022年熊市相似但持续更久",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNakRuTzI3cEZqUUxaLU1zenppR25zU2lLbW1LRkZ0NTl3ZW1jMVAzMnFjM3hlQ29Ra3FaSzUwU01ScTRST0I3Zjdmc3JQdldZRlpnYXFqM3dFM1gtRkJpR3JXLUtwZVRtcUpLM1JqX3lwb0o4eURiLTg4T1EySi1MRXhhSTY1akZwenZHU3lHM1V6NDhxZndQXy1Pd3JucWtGSjc5Sks5bTY?oc=5",
-   "time": "2026-12-21 19:51",
-   "ts": 1797853917000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "分析师：币安 BTC、ETH 等五大加密资产近 30 日爆仓额达 58.4 亿美元，创本轮熊市新高",
-   "url": "https://www.chaincatcher.com/article/2314538",
-   "time": "2026-12-21 19:39",
-   "ts": 1797853198000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币Runes发行平台Etchy两日涨超88%，市值回升至822万美元",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJakpRbkJfQzJLWjAyMEh4VWd4d0tjb0VYV0M0MzliM0pnVmJTMXhGcGRZODkyVGhBVENFcDlzbW8tRTBsMHBNWXEwZ1k2TmNFNm1UVGlR?oc=5",
-   "time": "2026-12-21 19:32",
-   "ts": 1797852763000,
-   "source": "Google News · BlockBeats",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "sTONks：Virtual LP v1 代币合约遭攻击，DeDust 相关流动性池正被抽干",
-   "url": "https://www.chaincatcher.com/article/2314535",
-   "time": "2026-12-21 19:26",
-   "ts": 1797852411000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "19:07:02 财联社12月21日电，比特币跌破45000美元，日内下跌3.09%。",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HTkZjTUtsVzhaZGJfV09Mb0Z4QkdGa0dUdGpxRGJYUlVidHY2S192X25sVEJpMElua1pIcGVacExBQmY2MjlXeA?oc=5",
-   "time": "2026-12-21 19:07",
-   "ts": 1797851222000,
-   "source": "Google News · 财联社",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "DWF Labs：BTC 在 4.1 万美元上方形成筑底区间，假期流动性趋紧或加剧波动",
-   "url": "https://www.chaincatcher.com/article/2314534",
-   "time": "2026-12-21 19:06",
-   "ts": 1797851214000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 跌破 45000 美元",
-   "url": "https://www.chaincatcher.com/article/2314533",
-   "time": "2026-12-21 19:05",
-   "ts": 1797851119000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
    "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-21 18:08",
    "ts": 1797847700000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
-   "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
-   "time": "2026-12-21 16:26",
-   "ts": 1797841577000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
-   "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
-   "time": "2026-12-21 14:59",
-   "ts": 1797836380000,
-   "source": "The Block",
-   "judge": "中性",
    "kind": "news"
   }
  ],
