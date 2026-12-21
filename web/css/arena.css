@@ -86,3 +86,5 @@ th:first-child,td:first-child,td.l,th.l{text-align:left}
 footer{text-align:center}
 @media (max-width:1100px){.kpis{grid-template-columns:repeat(3,1fr)}.grid-main,.grid-low{grid-template-columns:1fr}}
 @media (max-width:640px){.kpis{grid-template-columns:repeat(2,1fr)}.chart{height:320px}}
+
+.lock.cls{color:#7fd4ff;border-color:rgba(127,212,255,.5)}

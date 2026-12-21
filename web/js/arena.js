@@ -154,7 +154,7 @@ window.LightweightCharts = LightweightChartsLib;
       const e = evals[inst] || {};
       const sc = e.score;
       return '<div class="fchip ' + (inst === ui.sel ? "sel" : "") + '" data-inst="' + inst + '">' +
-        '<div class="n">' + esc(inst.split("-")[0]) + (held.has(inst) ? '<span class="lock">持仓锁定</span>' : "") + '<span class="sub">' + esc(e.bias || "") + "</span></div>" +
+        '<div class="n">' + esc(inst.split("-")[0]) + (held.has(inst) ? '<span class="lock">持仓锁定</span>' : "") + ((d.arena || {}).assetClass && ({ stock: "美股", commodity: "商品" }[d.arena.assetClass[inst]]) ? '<span class="lock cls">' + ({ stock: "美股", commodity: "商品" }[d.arena.assetClass[inst]]) + "</span>" : "") + '<span class="sub">' + esc(e.bias || "") + "</span></div>" +
         '<div class="sc mono ' + cls(sc) + '">' + (sc === undefined ? "—" : sgn(sc, 1)) + "</div>" +
         '<div class="sub">共振 ' + (e.resonance ?? "—") + "/7</div></div>";
     }).join("");
