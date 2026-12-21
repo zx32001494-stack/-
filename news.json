@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 19:38",
- "generatedAtMs": 1797853096504,
- "lastAttempt": "2026-12-21 19:38",
- "lastAttemptMs": 1797853096504,
+ "generatedAt": "2026-12-21 19:54",
+ "generatedAtMs": 1797854067336,
+ "lastAttempt": "2026-12-21 19:54",
+ "lastAttemptMs": 1797854067336,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 2,
   "bear": 5,
-  "neutral": 15,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "分析师：币安 BTC、ETH 等五大加密资产近 30 日爆仓额达 58.4 亿美元，创本轮熊市新高",
+   "url": "https://www.chaincatcher.com/article/2314538",
+   "time": "2026-12-21 19:39",
+   "ts": 1797853198000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币Runes发行平台Etchy两日涨超88%，市值回升至822万美元",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJakpRbkJfQzJLWjAyMEh4VWd4d0tjb0VYV0M0MzliM0pnVmJTMXhGcGRZODkyVGhBVENFcDlzbW8tRTBsMHBNWXEwZ1k2TmNFNm1UVGlR?oc=5",
+   "time": "2026-12-21 19:32",
+   "ts": 1797852763000,
+   "source": "Google News · BlockBeats",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "sTONks：Virtual LP v1 代币合约遭攻击，DeDust 相关流动性池正被抽干",
@@ -246,24 +264,6 @@
    "ts": 1797847700000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币将迎来史上首次连续两年年度亏损",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeXBaM1VzWF8xenpGQzlfYUM3TDBWYTRWbkFVYzNJTjJxTW5pTVVXQVBQSnl0c1lxcElzSWJhQkFIdXpZWS1aZ185dEVmZVJmWTQydkZBdmwyLUg5VVpCUmY0TGxwYk5wQUlNUUk4T2h0dUpjaVdJaHlDTm0tSHdNamVpeEU5MXozaUdXbDUtdGE1MHRZQWc2TWZLWFZLbWE0?oc=5",
-   "time": "2026-12-21 18:02",
-   "ts": 1797847350000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "QCP：年末期权到期或放大比特币波动",
-   "url": "https://www.chaincatcher.com/article/2314519",
-   "time": "2026-12-21 18:01",
-   "ts": 1797847306000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
