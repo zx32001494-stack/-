@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 15:48",
- "generatedAtMs": 1797839281055,
- "lastAttempt": "2026-12-21 15:48",
- "lastAttemptMs": 1797839281055,
+ "generatedAt": "2026-12-21 16:17",
+ "generatedAtMs": 1797841079836,
+ "lastAttempt": "2026-12-21 16:17",
+ "lastAttemptMs": 1797841079836,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 470
+   "count": 471
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 5,
+  "bull": 4,
   "bear": 1,
-  "neutral": 14,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,65 @@
    "kind": "okx"
   },
   {
+   "title": "BTC 近端买盘更厚，Coinbase 现货买盘 2,007.06 万美元，比卖盘多 313.83 万美元",
+   "url": "https://www.chaincatcher.com/article/2314501",
+   "time": "2026-12-21 16:10",
+   "ts": 1797840609000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：巨鲸过去 27 天累计将 3504 枚 BTC 换成 114745 枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2314500",
+   "time": "2026-12-21 16:08",
+   "ts": 1797840526000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊价格预测：假日反弹预期遇上机构需求疲软",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUi0tYlZoYnpLb0NhdHFjTEVhOThuaTJYS1BCQ1RvUkU0MHotZ2lhT3UwVEhYemF6UEVJMTUxSEtoN1d0cFRwZ1hucmlBbnoydmtnVHdRS0RtVUN6aWhFdlJHOGtfQ2hERHAzVl9NdkdJTDZqN3dDbVhyeElER18zUHB1dGxvdEpBQTRKNDVGY1M0ZWZ0YUtDdjJLNkFGbUFQ?oc=5",
+   "time": "2026-12-21 15:57",
+   "ts": 1797839843000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "OKX 2026 年度账单上线，预测挑战赛等活动同步开启",
+   "url": "https://www.chaincatcher.com/article/2314498",
+   "time": "2026-12-21 15:48",
+   "ts": 1797839319000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Tom Lee：以太坊是代币化股票、数字美元等领域的共同底层",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMnRaY0lRLWdiQkFVZmd5dXFMMU0wc190Wk1zN29tQWxOaEhhSXVtQTVXWFdTQzF6Zk01bXhZQW9rRnNabmdjUW1kS1RaSlBGX2pEWkFaekpwcWlzT2V1bjcyRkpwTW5fVkZqZGRoN3I3ZlVKQVlzeHk2d2RjeWFTNTV4Ty1ybGZzcjZxRlpSQlJRY1JQaVREVkVaS0JJMmVCbEN4N3FPTnVFQncxeERPeA?oc=5",
+   "time": "2026-12-21 15:48",
+   "ts": 1797839314000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：某巨鲸从 Lido 赎回 20155 枚 ETH，价值约 3060 万美元",
    "url": "https://www.chaincatcher.com/article/2314497",
    "time": "2026-12-21 15:41",
    "ts": 1797838861000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "OpenAI论文引发比特币安全疑虑 Scaramucci：不构成直接威胁",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcmlSa3V1a1lyTUpaRXNKVXl2OXk3alJib2hnZUJhbVdtUmVja2U3TGFJSXFMRlVaZU1aeWVoWXZjNHhVb0JRRlYzZXZxdHUyRFJ4ZnUxdnp1SHdjMFVBNzk4ZVp2TlNUNHNLRUxMOExiem9reVVFNnduaC03a2ktdXpsVDlkdm84WVdfUVl0RU15emZwMGNqa0lWOFYzcDBrWG10cF9tMXdwRXY5RVZEanA1eC1LZF95aXF2RHVnSXZKRXVtY3BOZ0tFUjNXcmRRQ3VSQmh3?oc=5",
+   "time": "2026-12-21 15:35",
+   "ts": 1797838538000,
+   "source": "Google News · 디지털투데이",
    "judge": "中性",
    "kind": "news"
   },
@@ -210,60 +264,6 @@
    "ts": 1797836179000,
    "source": "Google News · 富途牛牛",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Slips Back Below $46,000 After Weekend Rally Fades",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXdBc2xwVTVRU3hWX2doeTVTQXpuUmZFbkVpLWZmaHl5WC1zQ1dPQ3VqczNVZFo1UmQxMEk3dVQzYUtHeVBFbFA3WWdnMVNJQVBTaW5hdXhhRU1wclpOZ2M2SnJZYmY0dlYzNFcydWY1ZHdLbzVDTWhVSV9tZGx0QjdRSm55VnlGUTI1OTk4X0JrOWdMNEgwVXNfdTM?oc=5",
-   "time": "2026-12-21 14:52",
-   "ts": 1797835920000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：比特币全网算力降至 5 周低点，矿工持币量一周增加 86 枚",
-   "url": "https://www.chaincatcher.com/article/2314483",
-   "time": "2026-12-21 14:47",
-   "ts": 1797835668000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "OKX预言家：年度预测王常见问题| OKX UAE",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LMW93Rk5oNm9ZWkV2VTlIbjlXSnNRZTk0QnVBRmc0bnNHZWZJSHV3TFc3cGR2dHpUMGItMWJBLVZMWVowQzIwNlhNczZrSTdxMzRHY0t6S3NBMmRCbmVGZHpZUE4xcTFvR2JrZ2pR?oc=5",
-   "time": "2026-12-21 14:38",
-   "ts": 1797835095000,
-   "source": "Google News · OKX",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币安ETH储备暴涨34%至390万枚，以太坊照样三日狂飙15%",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5leE51UHVyNlRMZ190bWU5RU1QRkpuNmtmQ1o5Vk5aZFRVekc1eG5STV8xZ3l6b0kySG5kLURVbkcxTk80bDgyQl9rV2ctQQ?oc=5",
-   "time": "2026-12-21 14:37",
-   "ts": 1797835079000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币 Ahr999 抄底指标连续第 33 日低于关键阈值 0.3，现报 0.166",
-   "url": "https://www.chaincatcher.com/article/2314481",
-   "time": "2026-12-21 14:28",
-   "ts": 1797834483000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊ICO巨鲸分散10万枚ETH至20个钱包，约1.55亿美元",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSTk0N0wzeWZMaXNjaHU3dmZPQWU1SnJ1TGlldmJMRzhENm12RkpseG02ZzJCWVdDeXJMYXkzd2QxSTBONDZPTkthenN4YWhfcEpzOTRoLTQ5UGNwbWthdXBhVjRzeWFGVnd1ODVab3BaUDJwcjN0eC10cENUeWNqNUhmRQ?oc=5",
-   "time": "2026-12-21 14:18",
-   "ts": 1797833897000,
-   "source": "Google News · CryptoRank",
-   "judge": "中性",
    "kind": "news"
   },
   {
