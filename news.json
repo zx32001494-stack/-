@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 11:09",
- "generatedAtMs": 1797822543827,
- "lastAttempt": "2026-12-21 11:09",
- "lastAttemptMs": 1797822543827,
+ "generatedAt": "2026-12-21 11:19",
+ "generatedAtMs": 1797823148016,
+ "lastAttempt": "2026-12-21 11:19",
+ "lastAttemptMs": 1797823148016,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 462
+   "count": 461
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
-  "bear": 2,
-  "neutral": 16,
+  "bull": 1,
+  "bear": 3,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "HYPE 现货 ETF 上周净流入 983.93 万美元，连续三周净流入",
+   "url": "https://www.chaincatcher.com/article/2314445",
+   "time": "2026-12-21 11:10",
+   "ts": 1797822640000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "XRP 现货 ETF 上周净流出 499.79 万美元",
+   "url": "https://www.chaincatcher.com/article/2314444",
+   "time": "2026-12-21 11:10",
+   "ts": 1797822626000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "比特币密码学升级提案 Waystone：移除自动停用机制，抗量子后备签名改为可选",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaEd6anM5bWtjcHN1OXBVLXhZYVc5RVE2bFlHQy1WXzJuUElVNUo3STEwU1VySHlLRXlNV0h3THJfcU41S0J6WjVOSHlhZUJUYTRfQllKVEI0YnUzc0VKRXRDRjRvbU5WeDNXSmk0SWhqZ3RrOExFVmhsVTlCVEU1T1k5TUpZYVRHM3hVMmJGWEhOM3J4elJHS2FoUnNQZ0JLbzlGTU5PUnJBbGN4MG53elYwaWI1NUxiRWFpNDNSWQ?oc=5",
    "time": "2026-12-21 11:04",
@@ -186,6 +204,15 @@
    "kind": "news"
   },
   {
+   "title": "沉寂15年7个月的比特币钱包异动：500枚BTC转出；4个休眠地址两天转移2037.79枚",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVhpX2dzcm1RcF9jd195a3U5elNYTlpHZXpzV0hfWHg5M0ZENm83aHdkLS1FTXNMaXFYRVd3cnIwQW4yakM1VURwb2k0Q0RrWkhJdTBOc2xZVFlXa0xYc3I0SkRzejRmTW9uR0VBeXRUanZ1bTFhOWg4WDhhaFdmU1NiZnhBWFBFa3FBRGlfTHBmdHNveUVHY28tZw?oc=5",
+   "time": "2026-12-21 10:47",
+   "ts": 1797821221000,
+   "source": "Google News · 디지털투데이",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "RootData 数据：过去 7 日 Bitfinex 链上资产净流出 3.36 亿美元，Bitstamp 净流入 7665 万美元",
    "url": "https://www.chaincatcher.com/article/2314431",
    "time": "2026-12-21 10:15",
@@ -198,7 +225,7 @@
    "title": "Michael Saylor：中本聪价值 500 亿美元的比特币，为何近 18 年无人破解？",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa19sS21nM05pYVA0U2ZUMER6Y0EtbVE3TkJ5X1lTbl9KeklSQ3VjMXFCMU56MVlGMDZHdnRnaTI0cHlhTXNYRlFJZGpiRFRWMks4aHpMSEhra1ZqNFd5cDd0ckhuZVAyY2lIWmotc016dEU5Ymlmd0ZlUjFCYzlldWM2ZjlpVDdXWnVJemVVVEhCUmhxaklPYUZaaFFBOUpBeEVMZ0xubmV5d29yNUE?oc=5",
    "time": "2026-12-21 10:14",
-   "ts": 1797819267000,
+   "ts": 1797819281000,
    "source": "Google News · 深潮TechFlow",
    "judge": "中性",
    "kind": "news"
@@ -227,33 +254,6 @@
    "time": "2026-12-21 10:04",
    "ts": 1797818671000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸自 12 月 12 日以来累计建仓 1.36 万枚 ETH，3 小时前追加 4551.53 枚 ETH，价值 703.7 万美元",
-   "url": "https://www.chaincatcher.com/article/2314426",
-   "time": "2026-12-21 09:44",
-   "ts": 1797817489000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Garrett 从 Binance 提取 2 亿枚 USDT",
-   "url": "https://www.chaincatcher.com/article/2314425",
-   "time": "2026-12-21 09:39",
-   "ts": 1797817193000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊 ICO 巨鲸转移 10 万枚 ETH，价值约 1.55 亿美元",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGVaTGZVMmVmclY2Zmlwd3llZEdMWTBZeXZuY2NLSmppZHMxV2FJS0VnMm5pczVQSEV0R1d2alVGUmhVM2Y2Yjd4Vm1RdHM1anFqbDFSY1N3SElrWUNKaGlTYmFyX3VKTTJ1ZnF2LTh6dGFvY0JFdjFhVW1sbnFfVy1CYWtMUjd0akZ6NGFfSURnWWlhYWhaUktBZzM0Qy1Fbk03U295bDRTajRWMlp2cUx3?oc=5",
-   "time": "2026-12-21 09:11",
-   "ts": 1797815516000,
-   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   },
