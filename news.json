@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 19:22",
- "generatedAtMs": 1797852178290,
- "lastAttempt": "2026-12-21 19:22",
- "lastAttemptMs": 1797852178290,
+ "generatedAt": "2026-12-21 19:38",
+ "generatedAtMs": 1797853096504,
+ "lastAttempt": "2026-12-21 19:38",
+ "lastAttemptMs": 1797853096504,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 467
+   "count": 465
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 4,
-  "neutral": 16,
+  "bear": 5,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "sTONks：Virtual LP v1 代币合约遭攻击，DeDust 相关流动性池正被抽干",
+   "url": "https://www.chaincatcher.com/article/2314535",
+   "time": "2026-12-21 19:26",
+   "ts": 1797852411000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "19:07:02 财联社12月21日电，比特币跌破45000美元，日内下跌3.09%。",
@@ -253,15 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2314519",
    "time": "2026-12-21 18:01",
    "ts": 1797847306000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Venus 提议停止在三条链上的借贷业务",
-   "url": "https://www.chaincatcher.com/article/2314517",
-   "time": "2026-12-21 17:50",
-   "ts": 1797846632000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
