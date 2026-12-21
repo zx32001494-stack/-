@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 00:15",
- "generatedAtMs": 1797869716621,
- "lastAttempt": "2026-12-22 00:15",
- "lastAttemptMs": 1797869716621,
+ "generatedAt": "2026-12-22 00:25",
+ "generatedAtMs": 1797870321262,
+ "lastAttempt": "2026-12-22 00:25",
+ "lastAttemptMs": 1797870321262,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 459
+   "count": 458
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：监测到 7,000 万 USDT 转出 Binance",
+   "url": "https://www.chaincatcher.com/article/2314594",
+   "time": "2026-12-22 00:15",
+   "ts": 1797869706000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "$比特币(BTC.CC)$日线图上的第二个熊旗形态已接近完全成型。我们很可能在今天或明天再次测试旗形顶部，位置在46,...",
@@ -264,15 +273,6 @@
    "ts": 1797863355000,
    "source": "Google News · 富途牛牛",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Optimism 发起拟向币安返还 4,423 万枚 OP 的提案投票将于 12 月 24 日结束",
-   "url": "https://www.chaincatcher.com/article/2314571",
-   "time": "2026-12-21 22:26",
-   "ts": 1797863161000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
