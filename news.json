@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 05:33",
- "generatedAtMs": 1797888787130,
- "lastAttempt": "2026-12-22 05:33",
- "lastAttemptMs": 1797888787130,
+ "generatedAt": "2026-12-22 05:50",
+ "generatedAtMs": 1797889826683,
+ "lastAttempt": "2026-12-22 05:50",
+ "lastAttemptMs": 1797889826683,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 455
+   "count": 457
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+   "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+   "time": "2026-12-22 05:46",
+   "ts": 1797889599000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：ETH 全网合约持仓量 24h 减少 5.09%",
+   "url": "https://www.chaincatcher.com/article/2314624",
+   "time": "2026-12-22 05:42",
+   "ts": 1797889324000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Aave 在以太坊 V3 和 V4 上支持借入 USAT",
    "url": "https://www.chaincatcher.com/article/2314615",
    "time": "2026-12-22 04:28",
@@ -240,15 +258,6 @@
    "kind": "news"
   },
   {
-   "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
-   "url": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
-   "time": "2026-12-22 01:05",
-   "ts": 1797872702000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "数据：监测到 7,000 万 USDT 转出 Binance",
    "url": "https://www.chaincatcher.com/article/2314594",
    "time": "2026-12-22 00:15",
@@ -280,15 +289,6 @@
    "url": "https://www.chaincatcher.com/article/2314576",
    "time": "2026-12-21 22:34",
    "ts": 1797863641000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：RESOLV 24 小时跌超 24%，HEI 跌超 28%",
-   "url": "https://www.chaincatcher.com/article/2314573",
-   "time": "2026-12-21 22:30",
-   "ts": 1797863417000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
