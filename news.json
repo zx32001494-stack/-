@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 00:05",
- "generatedAtMs": 1797869111816,
- "lastAttempt": "2026-12-22 00:05",
- "lastAttemptMs": 1797869111816,
+ "generatedAt": "2026-12-22 00:15",
+ "generatedAtMs": 1797869716621,
+ "lastAttempt": "2026-12-22 00:15",
+ "lastAttemptMs": 1797869716621,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 460
+   "count": 459
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 4,
+  "bull": 3,
   "bear": 3,
-  "neutral": 14,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "$比特币(BTC.CC)$日线图上的第二个熊旗形态已接近完全成型。我们很可能在今天或明天再次测试旗形顶部，位置在46,...",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYlZIUVExcHZac3dVcG53TFZqY2F2V2dSdkxBLTBVQ1doOTc3SGZ2TGk3bjFPc3dLY2NIa2w1QlotWExoUUhXbk1LOGkyZUxfSldjdmx4V0k2Y2g5UVdmTnFSQko2a1ZDdkJHS1JXYWhYYzF1OXRjX2dabWxWQjJCZm80UnYxbUwybEdvNldiSjl4WjFkb3BYeGtVbloxeHpjbHdxQlczc0FyYU0?oc=5",
+   "time": "2026-12-22 00:11",
+   "ts": 1797869487000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
@@ -264,15 +273,6 @@
    "ts": 1797863161000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy Inc连续八周买入比特币，本次购入1,500枚 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Xc2xNMlNPdnVETE9ZNi1TNGxpRGVOc0ppMVlFNmlabkYxcl96ODFLX2FIZ1RIejBfc1VKYXBfZ1FILVRWU0tlcUliSm9rNkxMWWxVcHFoWlB0VWZmUkRwQ21lcjdBQUhQVElYZnhJQmg?oc=5",
-   "time": "2026-12-21 22:22",
-   "ts": 1797862920000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏多",
    "kind": "news"
   },
   {
