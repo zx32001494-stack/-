@@ -5,7 +5,7 @@ window.LightweightCharts = LightweightChartsLib;
   const $ = (id) => document.getElementById(id);
   const FNAMES = { trend1h: "1H 趋势", trend15: "15m EMA15/60", ewo: "EWO(5,35) 动量", rsi: "RSI(12)", flow: "近10m 主动成交差", obi: "盘口前20档失衡", atrvol: "ATR 波动方向" };
   const FORDER = ["trend1h", "trend15", "ewo", "rsi", "flow", "obi", "atrvol"];
-  const ui = { data: null, sel: null, tf: "15m", rot: true, hover: false, local: null, lastRot: Date.now(), chartKey: "", lines: [] };
+  const ui = { data: null, sel: null, tf: "15m", rot: true, hover: false, local: null, apiAt: 0, apiSnap: null, lastRot: Date.now(), chartKey: "", lines: [] };
   const ROT_MS = 18000;
 
   const fmt = (x, d) => (x === null || x === undefined || Number.isNaN(Number(x))) ? "—" : Number(x).toLocaleString("en-US", { minimumFractionDigits: d ?? 2, maximumFractionDigits: d ?? 2 });
@@ -29,8 +29,23 @@ window.LightweightCharts = LightweightChartsLib;
     }
     const cfg = window.OKX_BOARD || {};
     const url = (cfg.snapshotURL || "data/snapshot.json") + "?t=" + Date.now();
-    const r = await fetch(url, { cache: "no-store" });
-    const snap = await r.json();
+    let snap = null;
+    try { const r = await fetch(url, { cache: "no-store" }); if (r.ok) snap = await r.json(); } catch (e) { snap = null; }
+    const age = (s) => { const c = s && s.challenge100; const ms = c && ((c.arena && c.arena.heartbeatMs) || c.updatedAtMs); return ms ? Date.now() - ms : Infinity; };
+    // raw.githubusercontent 有时会缓存几分钟；快照超过 45 秒没更新就改用 GitHub contents 接口（不走 CDN 缓存），最多每 20 秒一次
+    if (age(snap) > 45000 && Date.now() - ui.apiAt > 20000) {
+      ui.apiAt = Date.now();
+      const m = String(cfg.snapshotURL || "").match(/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\/(.+)$/);
+      if (m) {
+        try {
+          const r2 = await fetch("https://api.github.com/repos/" + m[1] + "/" + m[2] + "/contents/" + m[4] + "?ref=" + encodeURIComponent(m[3]) + "&t=" + Date.now(), { cache: "no-store", headers: { Accept: "application/vnd.github.raw" } });
+          if (r2.ok) { const s2 = await r2.json(); if (age(s2) < age(snap)) { snap = s2; ui.apiSnap = s2; } }
+        } catch (e) { /* 保留 raw 结果 */ }
+      }
+    } else if (ui.apiSnap && age(ui.apiSnap) < age(snap)) {
+      snap = ui.apiSnap;
+    }
+    if (!snap) throw new Error("snapshot");
     return snap.challenge100 || {};
   }
   async function loadBars(inst, tf) {
