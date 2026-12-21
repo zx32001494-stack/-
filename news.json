@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 03:40",
- "generatedAtMs": 1797882040585,
- "lastAttempt": "2026-12-22 03:40",
- "lastAttemptMs": 1797882040585,
+ "generatedAt": "2026-12-22 04:02",
+ "generatedAtMs": 1797883377203,
+ "lastAttempt": "2026-12-22 04:02",
+ "lastAttemptMs": 1797883377203,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "空头持续将比特币价格压制在4.5万美元以下，Glassnode警示年末风险",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQelFFdjV4V293Wml1eWNTMXJ4YnpsUmhUazZGUWgwT0VaUmZBX0paTUdPYVJ4Y21DX0NUVDZPUWJsR29QMkFkRXdMXzFSSi1HT0otOHYzUzFBSUxqMXpjZFNhbGFRanFidE9XU29KZl91U1M1eUw4UVlJdlhzcVdqWHJxbHBlTkxjbnZHUlE4LUFCRWt3WG9PNTBBMlVJRFpUMUVrRE1WdFZFTWRDYTZNU0hEZThpOTI1NmowektOcWc0MXF5aEp5cTZKVTNDN29RVGk0T1pzMEZoWTUxN3FyVzhFNEgtcHp4?oc=5",
+   "time": "2026-12-22 03:51",
+   "ts": 1797882682000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "亚当·巴克预计中本聪将转移110万枚比特币应对量子风险",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMDJXbkJoMUN1Vkc4X3ptd0g0ZE1Hd1VFRUpGZGRfVURzMGhCb3oyalFXTVFCR0J3dkpWX3UyN1VNdlVEVUVSRlllSXZ2WGtpVExfeFNMaHdhclNuRWhKbHVyenFvV0l5M1JYdEp3Q05lcVNMN3hKSl9CYkhhSnZ6enBiUG9RVnlpcHcwN2MxaFR6cERmQUJRSEl5SDJjYnhJc3VuTE5nV1JybXp6SHFhdjVUTXhmTzFKekRHZ3k2a3RQdnFhSm0ycml6RmpuOG1lUm5GdTRn?oc=5",
+   "time": "2026-12-22 03:51",
+   "ts": 1797882678000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Arkham 推出比特币量子风险监测面板：追踪 610 万枚 BTC",
    "url": "https://www.chaincatcher.com/article/2314612",
    "time": "2026-12-22 03:35",
@@ -177,21 +195,21 @@
    "kind": "news"
   },
   {
+   "title": "比特币暴跌，韩国散户却“杀”回来了？",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5weGd2SjZmRGI2amFvTHcyalp6eEFsWjhQcUNjb185RVVFbUxHYjY3ay1RTGtxdTRaRkRGb2lQcVh2Zl9ySnJ1NnlRaWhYam12cDF4b2dQdVlpYURMVzJzdWMwZ0RIXzREYWtiNG5kRGxfNm5lR2U5MmpscEFENW8?oc=5",
+   "time": "2026-12-22 03:16",
+   "ts": 1797880570000,
+   "source": "Google News · PANews",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "比特币或首次连续两年收跌 美国现货ETF年内净流出74亿美元",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WMHg2Zk9rQzM5RzY3eWt2cTQyNTJIVGhmRWlDRW9DVFNaMjlVWHk4Rm1LRXBzLWYybHVKdENZLV9kNTE3dzBjWVlSMUpzTVdheUhkZGtGMnNvRC1CbFYtZDNKY0xfYlhWQkduQ0hTZHFqcXo1V2VsQg?oc=5",
    "time": "2026-12-22 03:01",
    "ts": 1797879710000,
    "source": "Google News · 新浪财经",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "亚当·巴克预计中本聪将转移110万枚比特币应对量子风险",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMDJXbkJoMUN1Vkc4X3ptd0g0ZE1Hd1VFRUpGZGRfVURzMGhCb3oyalFXTVFCR0J3dkpWX3UyN1VNdlVEVUVSRlllSXZ2WGtpVExfeFNMaHdhclNuRWhKbHVyenFvV0l5M1JYdEp3Q05lcVNMN3hKSl9CYkhhSnZ6enBiUG9RVnlpcHcwN2MxaFR6cERmQUJRSEl5SDJjYnhJc3VuTE5nV1JybXp6SHFhdjVUTXhmTzFKekRHZ3k2a3RQdnFhSm0ycml6RmpuOG1lUm5GdTRn?oc=5",
-   "time": "2026-12-22 02:52",
-   "ts": 1797879148000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -264,24 +282,6 @@
    "ts": 1797874976000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "SynFutures 在 Base 遭攻击，约 61 万枚 USDC 被转入单一钱包",
-   "url": "https://www.chaincatcher.com/article/2314598",
-   "time": "2026-12-22 01:20",
-   "ts": 1797873652000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "策略周购比特币增至三倍 持仓达85.5万枚BTC",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOREJUdXRvUTA5NTZuWnFjVjY1czIteWM2QUI3MWQ2bWtCbC1fbzBTdWdrUjVSLXl1VUpUZDVBYWNtd2xiY2M3ejRLWGcyNkZpYjJiM2pkbTFLalRRM2JOdnd4NmF3MERNcEFzRDh5M2RYOW5mMG5FYVJJY1VGMGNCa3VZOHJMQjlUeHN2cjVzcXlOOE9VcUxkZk5CcFRzejh3RDd6Z1hKeXg2RmU1R29MdA?oc=5",
-   "time": "2026-12-22 01:19",
-   "ts": 1797873543000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
    "kind": "news"
   },
   {
