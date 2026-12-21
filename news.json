@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 16:17",
- "generatedAtMs": 1797841079836,
- "lastAttempt": "2026-12-21 16:17",
- "lastAttemptMs": 1797841079836,
+ "generatedAt": "2026-12-21 16:48",
+ "generatedAtMs": 1797842921422,
+ "lastAttempt": "2026-12-21 16:48",
+ "lastAttemptMs": 1797842921422,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 471
+   "count": 465
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "Strategy执行董事长发长文力挺比特币安全性：中本聪500亿美元休眠币“坐镇” 破解单把密钥需270年",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ObEJCanlMSU1KNl9UczhrSzFWcGY0THNxM3VVa1FhUmQtVFJYcWlmd000cWcwaU5jOF9nNldyTzF6TDllTWJGZ1NVYWxtQzZrTDN6SU5WUWQydXk0OVlydDVB?oc=5",
+   "time": "2026-12-21 16:36",
+   "ts": 1797842185000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+   "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+   "time": "2026-12-21 16:26",
+   "ts": 1797841577000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币跌破4.6万美元料创2022年以来最差年度表现- 数字货币/ 区块链",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwNHRHWWQ0WG12bEdMdTRhUlFfUUt3Tl9ZUWhzbWt1WXI0T2trdjdtS045NWNTdEVlRTNLaVZ0Ujk3cHpCUVB3YUp6dG1WWER4NTR4TDhGUDU2V1FrTTdYTg?oc=5",
+   "time": "2026-12-21 16:25",
+   "ts": 1797841500000,
+   "source": "Google News · cnBeta.COM",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "BTC 近端买盘更厚，Coinbase 现货买盘 2,007.06 万美元，比卖盘多 313.83 万美元",
    "url": "https://www.chaincatcher.com/article/2314501",
    "time": "2026-12-21 16:10",
@@ -186,15 +213,6 @@
    "kind": "news"
   },
   {
-   "title": "OpenAI论文引发比特币安全疑虑 Scaramucci：不构成直接威胁",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcmlSa3V1a1lyTUpaRXNKVXl2OXk3alJib2hnZUJhbVdtUmVja2U3TGFJSXFMRlVaZU1aeWVoWXZjNHhVb0JRRlYzZXZxdHUyRFJ4ZnUxdnp1SHdjMFVBNzk4ZVp2TlNUNHNLRUxMOExiem9reVVFNnduaC03a2ktdXpsVDlkdm84WVdfUVl0RU15emZwMGNqa0lWOFYzcDBrWG10cF9tMXdwRXY5RVZEanA1eC1LZF95aXF2RHVnSXZKRXVtY3BOZ0tFUjNXcmRRQ3VSQmh3?oc=5",
-   "time": "2026-12-21 15:35",
-   "ts": 1797838538000,
-   "source": "Google News · 디지털투데이",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "法国上市公司Capital B增持了3.88枚比特币，使其持仓总量达到3,571枚比特币。",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR2RSdXlpaktEdUd3UG50bHJadWJSdEpTU2REZHpmYlpPZ2tqR1hsTDRzcHh4OVhvN0xEMUVLcUNYbE5DNjQ2S0o3R3lZVDBuOUlyOUpiRW95V0pRRk5TaEFrTjNXQmZ2NzJySktnOGZPN3JEVTg3c3RwUGdxdUlkQUVyaUNfQXA4a1lPYjhpNGZxVTJuS3o4d01zZGpibW91ZnN3QkVTblZobzZFLWc?oc=5",
    "time": "2026-12-21 15:29",
@@ -240,11 +258,11 @@
    "kind": "news"
   },
   {
-   "title": "Michael Saylor暗示Strategy或在圣诞节购买比特币",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR0ZDX0ZLUVgwVlJxWmZ0NjJReTg4SHJCNTBud0JkNkVVVHNRMGZJaFFtTFhMNHpaZ1V5UG5GY3E4Si1mX2c0WUdoRkd0ZnhtU1pwcmhuZ0RsUklwTUhaeVpFaDJFZ2YwdktaNlFCaWxhOVJDdWNHeVU3Y0NnS3NhaVp0WnhrUmt5cUt0ak1od1hScExuUVd5TldFZndDa3c?oc=5",
-   "time": "2026-12-21 15:00",
-   "ts": 1797836400000,
-   "source": "Google News · CoinMarketCap",
+   "title": "The Smarter Web Company推出比特币积累计划，初始分配200万英镑用于每日购买约1枚比特币",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlNTJpdkF2ejFtRi1IZXk3VTB2SnZENVNTVWJwXzB0MEo5TFJlRm9RT3hlOXprc1FfTnRzT1c1MmwxQ1luWW9WXzJmck9fM1pBY0FmZ0Nn?oc=5",
+   "time": "2026-12-21 15:09",
+   "ts": 1797836958000,
+   "source": "Google News · BlockBeats",
    "judge": "中性",
    "kind": "news"
   },
@@ -255,15 +273,6 @@
    "ts": 1797836380000,
    "source": "The Block",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币跌破4.6万美元，料创2022年以来最差年度表现",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBISWs4Qk9NY3JzZS1QY1BHY1NlQnd4RXBrRXJjN1dSa25DcVM2eHlXX00zVlAzYW9MTG1aWFM0OFlQOUZaNG9aOWl2TGlSRkw1?oc=5",
-   "time": "2026-12-21 14:56",
-   "ts": 1797836179000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -281,15 +290,6 @@
    "time": "2026-12-21 11:52",
    "ts": 1797825123000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
-   "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-   "time": "2026-12-21 05:13",
-   "ts": 1797801190000,
-   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   }
