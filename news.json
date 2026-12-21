@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 03:24",
- "generatedAtMs": 1797881055825,
- "lastAttempt": "2026-12-22 03:24",
- "lastAttemptMs": 1797881055825,
+ "generatedAt": "2026-12-22 03:40",
+ "generatedAtMs": 1797882040585,
+ "lastAttempt": "2026-12-22 03:40",
+ "lastAttemptMs": 1797882040585,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 457
+   "count": 459
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 6,
-  "neutral": 12,
+  "bear": 4,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,51 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Arkham 推出比特币量子风险监测面板：追踪 610 万枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2314612",
+   "time": "2026-12-22 03:35",
+   "ts": 1797881746000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：公开密钥地址中的比特币余额一个月减少 156 万枚",
+   "url": "https://www.chaincatcher.com/article/2314611",
+   "time": "2026-12-22 03:32",
+   "ts": 1797881564000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Solana 代币风险评级出炉，BlackRock 与 VanEck 旗下基金风险最低",
+   "url": "https://www.chaincatcher.com/article/2314610",
+   "time": "2026-12-22 03:30",
+   "ts": 1797881428000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+   "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-22 03:25",
+   "ts": 1797881126000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "重磅：比特币抗量子路线图曝光，Waystone 提案四步走，2027年1月敲定新签名规则",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFcE9nemhadXVGZWJWem5YWGRSWXRJU2lWUWN3dnFLQk4tSnI2cE05WVlKck5DVWpkMnJMY1BTNXdpXzI4aVk4dzBuTVBjZw?oc=5",
+   "time": "2026-12-22 03:16",
+   "ts": 1797880610000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "比特币或首次连续两年收跌 美国现货ETF年内净流出74亿美元",
@@ -240,57 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "汤姆·李Bitmine 17个月达5%以太坊供应目标",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcFB2b3d2OVo5Yi1WSWJBV2pvUC1nQ3hWM0VVZnMyWTZ1OV9RTnhBR0luOWlEVnRQZWs5bmxzcXMyUVZWTmxycEswMUhJYXpDRHI4MF8wRW5fbmU5LURMZ2dtb3VIX1JRYXd4ajFienU4ZjRzM1BGQjJyTlI0czFzLWlrZjZaaERMLUJ6OWFiV1lHVW50b250SWZsRFRqckJjUGctQ29B?oc=5",
-   "time": "2026-12-22 01:18",
-   "ts": 1797873537000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币ETF资金流出9.02亿美元，以太坊结束11周下跌",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZlNYWjJOVW9DNWVHeVFRaHFBcnNWX2M2aDlndjlGNkpuV2xSNG1FRC11RE4yWmxndTJqOGhpU0ZkaUxCT2ZfT050bFpyekIzOUQ2bU5pMmFWY3Vqam4xTzBVNHJlMjBxX1FVQlFLZzRtekJqTUZtblpadFpPNzVTTk45ZEZHMVBJNjBHdUtWdlhsN0xoU29xQzBUQ2ZGZVdPdDNtZnM1NXNjY2VlY3pzMFNnSXJ2RzhEZXQ1WW8xZThuZw?oc=5",
-   "time": "2026-12-22 01:18",
-   "ts": 1797873536000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "国际货币基金组织不承认比特币是货币，将加密货币支付比作以物易物",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOakxYb1dsakMzYTh5dGw2RjlVTS1MZzlZSERaRDc3TWdEQUlTXzhmdmo0M0tDMldXUHZHXy1YeHZDZXhBa1VKYmVOYnc0UHJ2dTdpZ2VtQkJxX19TOV9DTWFwMmluRGVmMmQzVFAzR3RfNm5qOGF3MUZnVENUXzE5V0tzM05SbkVmbVhRWWtwYWYyQV9sZ0ktUG5NdWVEQnI5UTZwNVlrSVVFbGZBNnVEemUzMFAydmYzSXBLenk2R0FEWUZBa2JpOXNfNnJWQ0xn?oc=5",
-   "time": "2026-12-22 01:18",
-   "ts": 1797873536000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid价格跑赢比特币，a16z即将解除质押3400万美元代币",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOE1fVHdyNEU3UVEtdi0tbE50SDJnQTQ5RG41QlQ4cWEtSy1zeDdLb3VWUkt4akx1U0dkSk1rUUR1aXpFSGxjV3VMRjdzV0VRR3N4bXRrWldyMjJjWnBRWFEwUjRSQ1pLbUhudzhBRVk2b3Bibmh0UTJhNGxkUTdldFJLV09Ta3VsdGFNNDgtNWprbkk?oc=5",
-   "time": "2026-12-22 01:15",
-   "ts": 1797873300000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
    "url": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
    "time": "2026-12-22 01:05",
    "ts": 1797872702000,
    "source": "The Block",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-   "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
-   "time": "2026-12-22 00:30",
-   "ts": 1797870654000,
-   "source": "The Block",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
