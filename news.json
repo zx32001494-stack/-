@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 06:08",
- "generatedAtMs": 1797890915278,
- "lastAttempt": "2026-12-22 06:08",
- "lastAttemptMs": 1797890915278,
+ "generatedAt": "2026-12-22 06:32",
+ "generatedAtMs": 1797892348413,
+ "lastAttempt": "2026-12-22 06:32",
+ "lastAttemptMs": 1797892348413,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 454
+   "count": 455
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 4,
-  "neutral": 14,
+  "bear": 3,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-22 06:20",
+   "ts": 1797891625000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
@@ -228,15 +237,6 @@
    "ts": 1797875429000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-   "url": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-22 01:42",
-   "ts": 1797874976000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
    "kind": "news"
   },
   {
