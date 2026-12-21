@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 01:17",
- "generatedAtMs": 1797873435827,
- "lastAttempt": "2026-12-22 01:17",
- "lastAttemptMs": 1797873435827,
+ "generatedAt": "2026-12-22 01:27",
+ "generatedAtMs": 1797874042212,
+ "lastAttempt": "2026-12-22 01:27",
+ "lastAttemptMs": 1797874042212,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 454
+   "count": 453
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 5,
-  "neutral": 16,
+  "bear": 4,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,69 @@
    "kind": "okx"
   },
   {
+   "title": "SynFutures 在 Base 遭攻击，约 61 万枚 USDC 被转入单一钱包",
+   "url": "https://www.chaincatcher.com/article/2314598",
+   "time": "2026-12-22 01:20",
+   "ts": 1797873652000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "策略周购比特币增至三倍 持仓达85.5万枚BTC",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOREJUdXRvUTA5NTZuWnFjVjY1czIteWM2QUI3MWQ2bWtCbC1fbzBTdWdrUjVSLXl1VUpUZDVBYWNtd2xiY2M3ejRLWGcyNkZpYjJiM2pkbTFLalRRM2JOdnd4NmF3MERNcEFzRDh5M2RYOW5mMG5FYVJJY1VGMGNCa3VZOHJMQjlUeHN2cjVzcXlOOE9VcUxkZk5CcFRzejh3RDd6Z1hKeXg2RmU1R29MdA?oc=5",
+   "time": "2026-12-22 01:19",
+   "ts": 1797873543000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "汤姆·李Bitmine 17个月达5%以太坊供应目标",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcFB2b3d2OVo5Yi1WSWJBV2pvUC1nQ3hWM0VVZnMyWTZ1OV9RTnhBR0luOWlEVnRQZWs5bmxzcXMyUVZWTmxycEswMUhJYXpDRHI4MF8wRW5fbmU5LURMZ2dtb3VIX1JRYXd4ajFienU4ZjRzM1BGQjJyTlI0czFzLWlrZjZaaERMLUJ6OWFiV1lHVW50b250SWZsRFRqckJjUGctQ29B?oc=5",
+   "time": "2026-12-22 01:18",
+   "ts": 1797873537000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "展望加密货币未来：Bitget首席执行官陈格蕾谈传统金融、AI安全、量子威胁与2027重点",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdU1zRkNjS3NLWkdfX2lDZ0NaaVg5VFlBMmZfNi1CSkp5Qmx1TmRsRXlCZmlEZ2JsX1AxeHFYR1MySFNpSzJtckxyYkdsWEhiZGk4OVdGV3k1YVQ2YTIyRUhJTVNuMjlYX3dscGhmOVdHTjV0NjE0djdxcDhieEFBWDUzSGlzVnRRdDZUUnBYQXR0UXpYc2I1QnJYcHNraDFJNTdHNmprSnh1OXU0TC1DQ0J0QW9UZVZrMTRXQW9CMlNBdV9RMm1MZFBCY1Y5S2lCS0xEME4zQUwxRU56eE1qSnNfYnZaQjZFOHBvTmNCWEJIeElwcFFyNlJvUnZpSzdZeUE?oc=5",
+   "time": "2026-12-22 01:18",
+   "ts": 1797873537000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币ETF资金流出9.02亿美元，以太坊结束11周下跌",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZlNYWjJOVW9DNWVHeVFRaHFBcnNWX2M2aDlndjlGNkpuV2xSNG1FRC11RE4yWmxndTJqOGhpU0ZkaUxCT2ZfT050bFpyekIzOUQ2bU5pMmFWY3Vqam4xTzBVNHJlMjBxX1FVQlFLZzRtekJqTUZtblpadFpPNzVTTk45ZEZHMVBJNjBHdUtWdlhsN0xoU29xQzBUQ2ZGZVdPdDNtZnM1NXNjY2VlY3pzMFNnSXJ2RzhEZXQ1WW8xZThuZw?oc=5",
+   "time": "2026-12-22 01:18",
+   "ts": 1797873536000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "国际货币基金组织不承认比特币是货币，将加密货币支付比作以物易物",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOakxYb1dsakMzYTh5dGw2RjlVTS1MZzlZSERaRDc3TWdEQUlTXzhmdmo0M0tDMldXUHZHXy1YeHZDZXhBa1VKYmVOYnc0UHJ2dTdpZ2VtQkJxX19TOV9DTWFwMmluRGVmMmQzVFAzR3RfNm5qOGF3MUZnVENUXzE5V0tzM05SbkVmbVhRWWtwYWYyQV9sZ0ktUG5NdWVEQnI5UTZwNVlrSVVFbGZBNnVEemUzMFAydmYzSXBLenk2R0FEWUZBa2JpOXNfNnJWQ0xn?oc=5",
+   "time": "2026-12-22 01:18",
+   "ts": 1797873536000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Hyperliquid价格跑赢比特币，a16z即将解除质押3400万美元代币",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOE1fVHdyNEU3UVEtdi0tbE50SDJnQTQ5RG41QlQ4cWEtSy1zeDdLb3VWUkt4akx1U0dkSk1rUUR1aXpFSGxjV3VMRjdzV0VRR3N4bXRrWldyMjJjWnBRWFEwUjRSQ1pLbUhudzhBRVk2b3Bibmh0UTJhNGxkUTdldFJLV09Ta3VsdGFNNDgtNWprbkk?oc=5",
+   "time": "2026-12-22 01:15",
+   "ts": 1797873300000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Bubblemaps：Cented 关联钱包推出超 1.4 万枚代币，获利 200 万美元",
    "url": "https://www.chaincatcher.com/article/2314597",
    "time": "2026-12-22 01:09",
@@ -168,11 +231,11 @@
    "kind": "news"
   },
   {
-   "title": "展望加密货币未来：Bitget首席执行官陈格蕾谈传统金融、AI安全、量子威胁与2027重点",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdU1zRkNjS3NLWkdfX2lDZ0NaaVg5VFlBMmZfNi1CSkp5Qmx1TmRsRXlCZmlEZ2JsX1AxeHFYR1MySFNpSzJtckxyYkdsWEhiZGk4OVdGV3k1YVQ2YTIyRUhJTVNuMjlYX3dscGhmOVdHTjV0NjE0djdxcDhieEFBWDUzSGlzVnRRdDZUUnBYQXR0UXpYc2I1QnJYcHNraDFJNTdHNmprSnh1OXU0TC1DQ0J0QW9UZVZrMTRXQW9CMlNBdV9RMm1MZFBCY1Y5S2lCS0xEME4zQUwxRU56eE1qSnNfYnZaQjZFOHBvTmNCWEJIeElwcFFyNlJvUnZpSzdZeUE?oc=5",
-   "time": "2026-12-22 00:34",
-   "ts": 1797870876000,
-   "source": "Google News · Bitcoin News",
+   "title": "比特币为何下跌？BTC跟随股市下跌，却未跟随上涨",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdXRKTHREbnJXQnJPSDdMRkZEdXM2U3pBWUZKZ1lKUUYzRHZWc21zaUI2dW5ZRDRiYTB3ZzlKREhrQ1VBWjJaV0ZvWmoxR29WeDFmR3VDd0p4S3RVU2tTbW5LcWdqNzA5cVEweE4yZDNkMmpJWTcxdGFFVEF6SVBadS1wcmJXU0loWl9sRWVscw?oc=5",
+   "time": "2026-12-22 00:45",
+   "ts": 1797871500000,
+   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
@@ -213,74 +276,11 @@
    "kind": "news"
   },
   {
-   "title": "汤姆·李Bitmine 17个月达5%以太坊供应目标",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcFB2b3d2OVo5Yi1WSWJBV2pvUC1nQ3hWM0VVZnMyWTZ1OV9RTnhBR0luOWlEVnRQZWs5bmxzcXMyUVZWTmxycEswMUhJYXpDRHI4MF8wRW5fbmU5LURMZ2dtb3VIX1JRYXd4ajFienU4ZjRzM1BGQjJyTlI0czFzLWlrZjZaaERMLUJ6OWFiV1lHVW50b250SWZsRFRqckJjUGctQ29B?oc=5",
-   "time": "2026-12-21 23:53",
-   "ts": 1797868429000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "纳指一周涨5.5%，比特币跌3.7%：两年期美债收益率升到4.81%，比特币ETF六天流出后首现流入",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBycDlvTlMzdzBuYTVibXdEd3VZUmJ6cmJDcUpkTDFsVXFpdHlQbXdlTGQ2ZVhueXJ0YmtYUUdRcmlYYXAwYzdZbDc2N0xQZkJ0eS1RVXdyT0I1ajFEOFN5T1lDcllvazVmekJaR1ZxYi1JNGxCbGs1ZWFfVHlPWlk?oc=5",
    "time": "2026-12-21 23:39",
    "ts": 1797867545000,
    "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "过去 24 小时全网合约爆仓 2.67 亿美元，主爆多单",
-   "url": "https://www.chaincatcher.com/article/2314592",
-   "time": "2026-12-21 23:37",
-   "ts": 1797867425000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "交易员 Killa：比特币已回补前周长影线 50%，关注 4.3 万至 4.4 万美元支撑",
-   "url": "https://www.chaincatcher.com/article/2314590",
-   "time": "2026-12-21 23:36",
-   "ts": 1797867400000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "中本聪要“动币”了？比特币社区又为抗量子升级路线吵翻了",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9yTXozWEg3cXQ0SVlLUzdXTzdOUTA5X0VveldGMTh5WDRLak1FeXhNRVdHVXg1bGhEMlZ0Wmtnc3hsTDNzT2N4bVNR?oc=5",
-   "time": "2026-12-21 23:12",
-   "ts": 1797865962000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币ETF资金流出9.02亿美元，以太坊结束11周下跌",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZlNYWjJOVW9DNWVHeVFRaHFBcnNWX2M2aDlndjlGNkpuV2xSNG1FRC11RE4yWmxndTJqOGhpU0ZkaUxCT2ZfT050bFpyekIzOUQ2bU5pMmFWY3Vqam4xTzBVNHJlMjBxX1FVQlFLZzRtekJqTUZtblpadFpPNzVTTk45ZEZHMVBJNjBHdUtWdlhsN0xoU29xQzBUQ2ZGZVdPdDNtZnM1NXNjY2VlY3pzMFNnSXJ2RzhEZXQ1WW8xZThuZw?oc=5",
-   "time": "2026-12-21 22:49",
-   "ts": 1797864573000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币开发人员提出新安全方案拟在保留现有机制的同时抵御量子计算攻击- 数字货币/ 区块链",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxMWx5VHNhdTU5bUhCcEhQYWxuUm9QVXlBdllWNTEwU1JIRkE0b3h4MVdQUXIwaDhzZjZWMkwxa1JPUTU0ZG9QRGhiSjhmU3I1SnhlQUphVTNtY2xab21CMQ?oc=5",
-   "time": "2026-12-21 22:47",
-   "ts": 1797864420000,
-   "source": "Google News · cnBeta.COM",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitmine持有610万枚ETH，占以太坊总供应量的5% 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HSVpldXpDVURqaHRDb1d3MVp2OG12STVTTFRxQXJOT013SG1zSGtVQVAxZldtZDFBbVpPWF9wVnU3YllXSzNja2hBNGdqYTlldTh3NkNwNmNUN2hBY3F0RVZObzRhemRCX1Y4WmMzR0E?oc=5",
-   "time": "2026-12-21 22:45",
-   "ts": 1797864300000,
-   "source": "Google News · 英为财情 Investing.com",
    "judge": "中性",
    "kind": "news"
   },
