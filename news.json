@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 18:09",
- "generatedAtMs": 1797847750258,
- "lastAttempt": "2026-12-21 18:09",
- "lastAttemptMs": 1797847750258,
+ "generatedAt": "2026-12-21 18:19",
+ "generatedAtMs": 1797848399655,
+ "lastAttempt": "2026-12-21 18:19",
+ "lastAttemptMs": 1797848399655,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 0,
-  "bear": 1,
-  "neutral": 20,
+  "bear": 2,
+  "neutral": 19,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,38 @@
    "kind": "okx"
   },
   {
-   "title": "比特币将迎来史上首次连续两年年度亏损",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFlZajk3QnJyUzhfQ1h6VjFWVXBfY0xUZEZIeXhmR2tIcnozeHk0dUlsenQxbWRtUDVUSC04a2pfTjd2Y0MxNEptUzhBYWNaX29pQTJaeXdZTUlMdHgxcjBjZncxeWloQng2emg4czlxSXFqd0pnSUhxUHo5UFg5cWlVM0l4eEg2c0I1LWFpc1BUV3E5?oc=5",
-   "time": "2026-12-21 18:05",
-   "ts": 1797847510000,
+   "title": "比特币的量子抗性仅剩两种解决方案：Waystone和Hashstone。",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcGZnQzJYaUVIYUtoTFZqSDRwWnFhM0ZvTW5TUnJyMVNkOXlOSFh2ME9vRFNZUjNqZ0NMT3ZuQ3I1Z3BwLUlsZEhQZERhNUNoZm4tSmxJejA3cWh1dnBGd19uRDlRcUh5ejlfYVczaDRLRkVIU3ZCZTQ5MWFNVmlib3JNcnZ5dkxKR3pFZjg1UGdNbTgtWWhEVHZ3Mk9xVG81Z0t1d3Fob1NJandYT3d3SHpzN1AyZEJUNmRj?oc=5",
+   "time": "2026-12-21 18:09",
+   "ts": 1797847790000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币抗量子只剩两套方案：Waystone 与 Hashstone",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWFByRXVlMEpiekVhcDZzX1FhclJPaXY2TW1mYXo2VndIOW44Vno3RWZpSlFpUm1wN0piTzQwTnBjSWp6YTZCQ3lPWHUtQWs4RHNhRk1fMmx3WVZ1eVR3anY1TEt0RmE2UkQ5eE1iZWYxbDBJR3duTlNMcS1KNUZ6Zjk1VzRURU5xVHEwbnNwUFpKMU9CTFVBS0NIZE0wNVc5X3l6MHlKQm5JMkE?oc=5",
+   "time": "2026-12-21 18:09",
+   "ts": 1797847790000,
    "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+   "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-21 18:08",
+   "ts": 1797847700000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币将迎来史上首次连续两年年度亏损",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeXBaM1VzWF8xenpGQzlfYUM3TDBWYTRWbkFVYzNJTjJxTW5pTVVXQVBQSnl0c1lxcElzSWJhQkFIdXpZWS1aZ185dEVmZVJmWTQydkZBdmwyLUg5VVpCUmY0TGxwYk5wQUlNUUk4T2h0dUpjaVdJaHlDTm0tSHdNamVpeEU5MXozaUdXbDUtdGE1MHRZQWc2TWZLWFZLbWE0?oc=5",
+   "time": "2026-12-21 18:02",
+   "ts": 1797847350000,
+   "source": "Google News · Moomoo",
    "judge": "偏空",
    "kind": "news"
   },
@@ -186,6 +213,15 @@
    "kind": "news"
   },
   {
+   "title": "比特币升级提案 Waystone：移除自动停用机制，抗量子方案大调整",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tYkRCSVA1QUJncnprZExkVmgtTmxDcThDbFVRNW92R1BiM0VtS0kzNExQa29EeTl5YU5XaGZFdHhvQWVBd3o1X1ZwY0xEazBzcWhZV25WTTJtamFGZTQwb2VKeGVFYnkwd282SkxSbGJJdi1xano4Ri1pZl9uekU?oc=5",
+   "time": "2026-12-21 17:31",
+   "ts": 1797845487000,
+   "source": "Google News · PANews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Polymarket 调整加密涨跌市场最小价格变动单位",
    "url": "https://www.chaincatcher.com/article/2314512",
    "time": "2026-12-21 17:29",
@@ -231,33 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "Polygon Labs：计划升级 Plasma 桥合约以适配 Glamsterdam，直接调用 processExits 需提高 Gas 限制",
-   "url": "https://www.chaincatcher.com/article/2314507",
-   "time": "2026-12-21 17:15",
-   "ts": 1797844551000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "华尔街上演做空者联盟，比特币还要跌多久？",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbDY3R0J2U3JYYlUxNVItaG9oMmFfeDNnUmdRUFdNdzQ0VU5RSzBjM1dyODNIa0hDc2lNeE0yVW0tM1UxT1Fsem9URHZuNmJSMmFhZHdWQTJ2ZzB6Mk1sRkV4UWtfR1Q4MWJ6ZDlUTWlLWERnTFNRMlNjZEQ1VUoxNEdmaEFnX0g4WVJGN1JFdENkaDho?oc=5",
-   "time": "2026-12-21 17:15",
-   "ts": 1797844519000,
-   "source": "Google News · 深潮TechFlow",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy执行董事长发长文力挺比特币安全性：中本聪500亿美元休眠币“坐镇” 破解单把密钥需270年",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ObEJCanlMSU1KNl9UczhrSzFWcGY0THNxM3VVa1FhUmQtVFJYcWlmd000cWcwaU5jOF9nNldyTzF6TDllTWJGZ1NVYWxtQzZrTDN6SU5WUWQydXk0OVlydDVB?oc=5",
-   "time": "2026-12-21 16:36",
-   "ts": 1797842185000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
    "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
    "time": "2026-12-21 16:26",
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-21 14:00",
    "ts": 1797832800000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-   "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-21 11:52",
-   "ts": 1797825123000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
