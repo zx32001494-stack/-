@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 17:04",
- "generatedAtMs": 1797843879275,
- "lastAttempt": "2026-12-21 17:04",
- "lastAttemptMs": 1797843879275,
+ "generatedAt": "2026-12-21 18:09",
+ "generatedAtMs": 1797847750258,
+ "lastAttempt": "2026-12-21 18:09",
+ "lastAttemptMs": 1797847750258,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 467
+   "count": 463
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
-  "bull": 4,
+  "overall": "中性",
+  "bull": 0,
   "bear": 1,
-  "neutral": 16,
+  "neutral": 20,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,123 @@
    "kind": "okx"
   },
   {
+   "title": "比特币将迎来史上首次连续两年年度亏损",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFlZajk3QnJyUzhfQ1h6VjFWVXBfY0xUZEZIeXhmR2tIcnozeHk0dUlsenQxbWRtUDVUSC04a2pfTjd2Y0MxNEptUzhBYWNaX29pQTJaeXdZTUlMdHgxcjBjZncxeWloQng2emg4czlxSXFqd0pnSUhxUHo5UFg5cWlVM0l4eEg2c0I1LWFpc1BUV3E5?oc=5",
+   "time": "2026-12-21 18:05",
+   "ts": 1797847510000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "QCP：年末期权到期或放大比特币波动",
+   "url": "https://www.chaincatcher.com/article/2314519",
+   "time": "2026-12-21 18:01",
+   "ts": 1797847306000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Venus 提议停止在三条链上的借贷业务",
+   "url": "https://www.chaincatcher.com/article/2314517",
+   "time": "2026-12-21 17:50",
+   "ts": 1797846632000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "币安合约将上线多个 U 本位 TradFi 永续合约",
+   "url": "https://www.chaincatcher.com/article/2314516",
+   "time": "2026-12-21 17:47",
+   "ts": 1797846420000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：监测到 7,175.05 万 USDT 转入 Binance",
+   "url": "https://www.chaincatcher.com/article/2314514",
+   "time": "2026-12-21 17:45",
+   "ts": 1797846306000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币持续跑输美股：纳指反弹时未能跟涨，ETF资金流出成主要压力",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PejZLSFNWQnUxQk5yM0Q0OXMtdnFHY3dGOGMyYTJxQTQ0dkRNdnNkbE15QVpqQWR4RlJiM0U0SDItaGwzX1hQMjlvUzUtR2tmWkNqc1c1WW5ZYzc5?oc=5",
+   "time": "2026-12-21 17:33",
+   "ts": 1797845606000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Polymarket 调整加密涨跌市场最小价格变动单位",
+   "url": "https://www.chaincatcher.com/article/2314512",
+   "time": "2026-12-21 17:29",
+   "ts": 1797845399000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "中本聪要“动币”了？比特币社区又为抗量子升级路线吵翻了",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aQUE4R0hDUF9acm5yLXVtYkRSOWJwUzdDTnlYOVBxbndHUmtQY2Jwc3JMeUU5bHo3MVZ4N0xuNW1ZcHZPTHFyOUZmZm9oWFVNVjVQelJ1ejVWcnNLbXNkSVNRUTIyRmU1Y0dPcHYtUTNYdUxhX3VHaEN3SUZQZjA?oc=5",
+   "time": "2026-12-21 17:27",
+   "ts": 1797845267000,
+   "source": "Google News · PANews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "RootData 数据：近 30 天稳定币供应规模减少 28.8 亿美元，其中 USDT 减少 48.8 亿美元",
+   "url": "https://www.chaincatcher.com/article/2314511",
+   "time": "2026-12-21 17:23",
+   "ts": 1797845013000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币的后量子和AI升级走到哪一步",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGlJVFRiYnVIcDFJbUNUc3hTYTdqREpSdi1IUEc5ZG5ob2t3LUxZYXpVNnI2UmNTWnBVOEF4TkNoTHBBUUhjeE5qQTNsaWFYVlE4dG9zaXdiUmJjLVdUZVhtNDFDZmhJT05fRHotdHFDTWlhUU1qQ1RrWnRXVWhfSFZ2R3hHSDhkTVl1c2dBZEk2bC0xT2c?oc=5",
+   "time": "2026-12-21 17:23",
+   "ts": 1797844980000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币再次难以跟随华尔街的复苏步伐。原因如下",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMUlHTmtmUjZ0UW9sbWxPNkM0M2N1LW5GSVBaclAwam85RXRybDVya2ZGNGlJbFpiQUlYczNRZ2NTNnNBVHNtQzYwQ0RPVlB6SzgzMkhzaVNZVnRoa2hXNEx5Z3pYbElZN3p0aG1Bdjlsa05jME1uZjQySHNOUlIyMEI2ZElJZ3p2amdqeGhMaGZxWG1YbDAwOVh2MXZTWHBOd0lvZUJlUGJlaW1YRlE?oc=5",
+   "time": "2026-12-21 17:18",
+   "ts": 1797844680000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Polygon Labs：计划升级 Plasma 桥合约以适配 Glamsterdam，直接调用 processExits 需提高 Gas 限制",
+   "url": "https://www.chaincatcher.com/article/2314507",
+   "time": "2026-12-21 17:15",
+   "ts": 1797844551000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "华尔街上演做空者联盟，比特币还要跌多久？",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbDY3R0J2U3JYYlUxNVItaG9oMmFfeDNnUmdRUFdNdzQ0VU5RSzBjM1dyODNIa0hDc2lNeE0yVW0tM1UxT1Fsem9URHZuNmJSMmFhZHdWQTJ2ZzB6Mk1sRkV4UWtfR1Q4MWJ6ZDlUTWlLWERnTFNRMlNjZEQ1VUoxNEdmaEFnX0g4WVJGN1JFdENkaDho?oc=5",
+   "time": "2026-12-21 17:15",
+   "ts": 1797844519000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Strategy执行董事长发长文力挺比特币安全性：中本聪500亿美元休眠币“坐镇” 破解单把密钥需270年",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ObEJCanlMSU1KNl9UczhrSzFWcGY0THNxM3VVa1FhUmQtVFJYcWlmd000cWcwaU5jOF9nNldyTzF6TDllTWJGZ1NVYWxtQzZrTDN6SU5WUWQydXk0OVlydDVB?oc=5",
    "time": "2026-12-21 16:36",
@@ -147,123 +264,6 @@
    "ts": 1797841577000,
    "source": "The Block",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币跌破4.6万美元料创2022年以来最差年度表现- 数字货币/ 区块链",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwNHRHWWQ0WG12bEdMdTRhUlFfUUt3Tl9ZUWhzbWt1WXI0T2trdjdtS045NWNTdEVlRTNLaVZ0Ujk3cHpCUVB3YUp6dG1WWER4NTR4TDhGUDU2V1FrTTdYTg?oc=5",
-   "time": "2026-12-21 16:25",
-   "ts": 1797841500000,
-   "source": "Google News · cnBeta.COM",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Saylor发长文力挺比特币安全性：中本聪500亿美元休眠币“坐镇”，破解单把密钥需270年_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44Mllzdkh2ZTJQS2hnalRVSWpfcDlqOEVXYlhiUEpnVi11TnNsNjVNUl9SQ3Y5U3hITTIxRzFKQWI4Skk4bjB4SFVtZEZOQ2dDajhDWFJnYnlDX2hYQjR1MQ?oc=5",
-   "time": "2026-12-21 16:23",
-   "ts": 1797841393000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 近端买盘更厚，Coinbase 现货买盘 2,007.06 万美元，比卖盘多 313.83 万美元",
-   "url": "https://www.chaincatcher.com/article/2314501",
-   "time": "2026-12-21 16:10",
-   "ts": 1797840609000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：巨鲸过去 27 天累计将 3504 枚 BTC 换成 114745 枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2314500",
-   "time": "2026-12-21 16:08",
-   "ts": 1797840526000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊价格预测：假日反弹预期遇上机构需求疲软",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUi0tYlZoYnpLb0NhdHFjTEVhOThuaTJYS1BCQ1RvUkU0MHotZ2lhT3UwVEhYemF6UEVJMTUxSEtoN1d0cFRwZ1hucmlBbnoydmtnVHdRS0RtVUN6aWhFdlJHOGtfQ2hERHAzVl9NdkdJTDZqN3dDbVhyeElER18zUHB1dGxvdEpBQTRKNDVGY1M0ZWZ0YUtDdjJLNkFGbUFQ?oc=5",
-   "time": "2026-12-21 15:57",
-   "ts": 1797839843000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "OKX 2026 年度账单上线，预测挑战赛等活动同步开启",
-   "url": "https://www.chaincatcher.com/article/2314498",
-   "time": "2026-12-21 15:48",
-   "ts": 1797839319000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Tom Lee：以太坊是代币化股票、数字美元等领域的共同底层",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMnRaY0lRLWdiQkFVZmd5dXFMMU0wc190Wk1zN29tQWxOaEhhSXVtQTVXWFdTQzF6Zk01bXhZQW9rRnNabmdjUW1kS1RaSlBGX2pEWkFaekpwcWlzT2V1bjcyRkpwTW5fVkZqZGRoN3I3ZlVKQVlzeHk2d2RjeWFTNTV4Ty1ybGZzcjZxRlpSQlJRY1JQaVREVkVaS0JJMmVCbEN4N3FPTnVFQncxeERPeA?oc=5",
-   "time": "2026-12-21 15:48",
-   "ts": 1797839314000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸从 Lido 赎回 20155 枚 ETH，价值约 3060 万美元",
-   "url": "https://www.chaincatcher.com/article/2314497",
-   "time": "2026-12-21 15:41",
-   "ts": 1797838861000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "法国上市公司Capital B增持了3.88枚比特币，使其持仓总量达到3,571枚比特币。",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR2RSdXlpaktEdUd3UG50bHJadWJSdEpTU2REZHpmYlpPZ2tqR1hsTDRzcHh4OVhvN0xEMUVLcUNYbE5DNjQ2S0o3R3lZVDBuOUlyOUpiRW95V0pRRk5TaEFrTjNXQmZ2NzJySktnOGZPN3JEVTg3c3RwUGdxdUlkQUVyaUNfQXA4a1lPYjhpNGZxVTJuS3o4d01zZGpibW91ZnN3QkVTblZobzZFLWc?oc=5",
-   "time": "2026-12-21 15:29",
-   "ts": 1797838188000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "法国上市公司 Capital B 增持 3.88 枚 BTC，总持仓升至 3571 枚",
-   "url": "https://www.chaincatcher.com/article/2314492",
-   "time": "2026-12-21 15:24",
-   "ts": 1797837890000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "ICE Futures U.S. 允许会员接受 USDC 作为加密期货客户保证金",
-   "url": "https://www.chaincatcher.com/article/2314491",
-   "time": "2026-12-21 15:22",
-   "ts": 1797837775000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Solana 开发者发布 SIMD-0782 提案：全面禁用 Ed25519 签名交易并启用抗量子恢复机制",
-   "url": "https://www.chaincatcher.com/article/2314490",
-   "time": "2026-12-21 15:22",
-   "ts": 1797837770000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "英国上市公司 The Smarter Web 启动比特币增持计划，初始投入 200 万英镑",
-   "url": "https://www.chaincatcher.com/article/2314489",
-   "time": "2026-12-21 15:21",
-   "ts": 1797837676000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
