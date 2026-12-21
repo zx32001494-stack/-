@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 22:53",
- "generatedAtMs": 1797864814768,
- "lastAttempt": "2026-12-21 22:53",
- "lastAttemptMs": 1797864814768,
+ "generatedAt": "2026-12-21 23:03",
+ "generatedAtMs": 1797865419395,
+ "lastAttempt": "2026-12-21 23:03",
+ "lastAttemptMs": 1797865419395,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -29,7 +29,7 @@
   {
    "name": "The Block",
    "ok": true,
-   "count": 20
+   "count": 19
   }
  ],
  "summary": {
@@ -141,6 +141,24 @@
    "kind": "news"
   },
   {
+   "title": "比特币开发人员提出新安全方案拟在保留现有机制的同时抵御量子计算攻击- 数字货币/ 区块链",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxMWx5VHNhdTU5bUhCcEhQYWxuUm9QVXlBdllWNTEwU1JIRkE0b3h4MVdQUXIwaDhzZjZWMkwxa1JPUTU0ZG9QRGhiSjhmU3I1SnhlQUphVTNtY2xab21CMQ?oc=5",
+   "time": "2026-12-21 22:47",
+   "ts": 1797864420000,
+   "source": "Google News · cnBeta.COM",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bitmine持有610万枚ETH，占以太坊总供应量的5% 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HSVpldXpDVURqaHRDb1d3MVp2OG12STVTTFRxQXJOT013SG1zSGtVQVAxZldtZDFBbVpPWF9wVnU3YllXSzNja2hBNGdqYTlldTh3NkNwNmNUN2hBY3F0RVZObzRhemRCX1Y4WmMzR0E?oc=5",
+   "time": "2026-12-21 22:45",
+   "ts": 1797864300000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
    "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
    "time": "2026-12-21 22:40",
@@ -249,29 +267,11 @@
    "kind": "news"
   },
   {
-   "title": "比特币开发人员提出新安全方案，拟在保留现有机制的同时抵御量子计算攻击",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rMGtJOTNEM2dSN0VXakpYU1NyaG9CR2tuWURSZzluaUlEakY1VExweWNHYk5vcG9mMDhXZEkyM3VvNVRaMWJnMG1SazJKa1BZUDdNbE9ZdkRjWTJW?oc=5",
-   "time": "2026-12-21 22:03",
-   "ts": 1797861783000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "MoonPay 将于 2027 年 1 月推出稳定币 Visa 借记卡服务，首批支持 USDC、USDT 和 PYUSD",
    "url": "https://www.chaincatcher.com/article/2314563",
    "time": "2026-12-21 22:02",
    "ts": 1797861722000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币开发者提出新方案，在不放弃现有安全机制的前提下保护比特币",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2dkekw0NlA1b2kwMXR0blI2VklBU0U2V2dYc3hZSFlEU0xZTkJmbmZqNkkyM09tc0VETTZRam94d1pXeE9yTjBURmVHLWQ2dm45N3JIT2xpT2lnZkR5UjNRRU9ad2pSR0lmc0hqVDJHbUY2XzR0alYxTmo2dk8zREh0dmFOZjJjZXlVdXVzanNoT3kzRUFQZVN4bkdUUnZMaThqUUg2bjFFR1k?oc=5",
-   "time": "2026-12-21 21:59",
-   "ts": 1797861570000,
-   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   },
