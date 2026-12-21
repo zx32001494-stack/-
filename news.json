@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 08:02",
- "generatedAtMs": 1797811370417,
- "lastAttempt": "2026-12-21 08:02",
- "lastAttemptMs": 1797811370417,
+ "generatedAt": "2026-12-21 08:19",
+ "generatedAtMs": 1797812356768,
+ "lastAttempt": "2026-12-21 08:19",
+ "lastAttemptMs": 1797812356768,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 488
+   "count": 486
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 5,
-  "neutral": 13,
+  "bear": 6,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Hyperliquid 地址 0xecb63c...2b00 当前持有 ETH 空单 15,579.79 枚，名义价值 2,400.61 万美元",
+   "url": "https://www.chaincatcher.com/article/2314405",
+   "time": "2026-12-21 08:00",
+   "ts": 1797811230000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "早报｜以太坊过去 24 小时下跌 1.4%；Metis 确认非授权增发事件，跨链桥储备金缺口约 1.2 万枚 METIS",
+   "url": "https://www.chaincatcher.com/article/2314404",
+   "time": "2026-12-21 08:00",
+   "ts": 1797811224000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "胡翌霖：如何看待 AI 与量子攻击对比特币的威胁？",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTVlUzVkoyTWdnVFV6dEQ5MmN1TmNDT2RkNkRMQkVVZnN3UTVyR0tTdENYeW9LRWlvREZBSTBFUWM5N3ZHXzJXQUl5VmFyVVg1UGE0dFBMWEJpYUlPQ1NJMjlkaElFNUVEREU3ZDV0MGktNFFucHJTcmtn?oc=5",
    "time": "2026-12-21 07:45",
@@ -159,7 +177,7 @@
    "kind": "news"
   },
   {
-   "title": "Bitcoin News：币安比特币冷钱包 3 月底前迁至公钥从未在链上出现的地址",
+   "title": "币安比特币冷钱包 3 月底前迁至公钥从未在链上出现的地址",
    "url": "https://www.chaincatcher.com/article/2314402",
    "time": "2026-12-21 07:30",
    "ts": 1797809449000,
@@ -258,29 +276,11 @@
    "kind": "news"
   },
   {
-   "title": "数据：监测到 1 亿 USDT 转出 Binance",
-   "url": "https://www.chaincatcher.com/article/2314389",
-   "time": "2026-12-21 02:27",
-   "ts": 1797791224000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
    "time": "2026-12-21 02:12",
    "ts": 1797790328000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC在CMC100中的权重在两次快照之间变动-1.40个百分点| 头条资讯",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wWExweXh6X2EydzFqdFhjclBKVVYwQWFRbVcyc0R6Vnc2ZjVKN0hQYUdWQlRNb1JzR0UzR3ZxRzZNNUdMUHFDS2hmY21oTlUyQ2d0N3ZIMHpURXoyckNYR1d4YXU0OGxpMG9MYmxnSXJCZmp3?oc=5",
-   "time": "2026-12-21 02:03",
-   "ts": 1797789780000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
