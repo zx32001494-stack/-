@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 01:47",
- "generatedAtMs": 1797875252535,
- "lastAttempt": "2026-12-22 01:47",
- "lastAttemptMs": 1797875252535,
+ "generatedAt": "2026-12-22 01:57",
+ "generatedAtMs": 1797875858274,
+ "lastAttempt": "2026-12-22 01:57",
+ "lastAttemptMs": 1797875858274,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 451
+   "count": 452
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Hazel 向美国银行开放代币化存款网络",
+   "url": "https://www.chaincatcher.com/article/2314599",
+   "time": "2026-12-22 01:50",
+   "ts": 1797875429000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+   "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-22 01:42",
+   "ts": 1797874976000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "SynFutures 在 Base 遭攻击，约 61 万枚 USDC 被转入单一钱包",
@@ -272,24 +290,6 @@
    "time": "2026-12-21 23:39",
    "ts": 1797867545000,
    "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "过去 24 小时全网合约爆仓 2.67 亿美元，主爆多单",
-   "url": "https://www.chaincatcher.com/article/2314592",
-   "time": "2026-12-21 23:37",
-   "ts": 1797867425000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
-   "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
-   "time": "2026-12-21 22:40",
-   "ts": 1797864032000,
-   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   }
