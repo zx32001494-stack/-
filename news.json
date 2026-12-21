@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 09:04",
- "generatedAtMs": 1797815079497,
- "lastAttempt": "2026-12-21 09:04",
- "lastAttemptMs": 1797815079497,
+ "generatedAt": "2026-12-21 09:28",
+ "generatedAtMs": 1797816509455,
+ "lastAttempt": "2026-12-21 09:28",
+ "lastAttemptMs": 1797816509455,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 482
+   "count": 475
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,12 +132,66 @@
    "kind": "okx"
   },
   {
+   "title": "以太坊 ICO 巨鲸转移 10 万枚 ETH，价值约 1.55 亿美元",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGVaTGZVMmVmclY2Zmlwd3llZEdMWTBZeXZuY2NLSmppZHMxV2FJS0VnMm5pczVQSEV0R1d2alVGUmhVM2Y2Yjd4Vm1RdHM1anFqbDFSY1N3SElrWUNKaGlTYmFyX3VKTTJ1ZnF2LTh6dGFvY0JFdjFhVW1sbnFfVy1CYWtMUjd0akZ6NGFfSURnWWlhYWhaUktBZzM0Qy1Fbk03U295bDRTajRWMlp2cUx3?oc=5",
+   "time": "2026-12-21 09:11",
+   "ts": 1797815516000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：以太坊 IC0 巨鲸持有 11 年后将 10 万枚 ETH 分散至 20 个钱包，价值 1.55 亿美元",
+   "url": "https://www.chaincatcher.com/article/2314421",
+   "time": "2026-12-21 09:05",
+   "ts": 1797815148000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Adam Back：中本聪很可能还活着并会移动其持有的比特币",
    "url": "https://www.chaincatcher.com/article/2314419",
    "time": "2026-12-21 08:55",
    "ts": 1797814502000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币核心开发者分裂，量子防御方案陷僵局_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxcEVBRko4R2lFczNvU3pENDZfUFJNb1NhUlZsa29GckJWaWxRbFBqUTV4VVFIVzRXRnZ2MEtyYXFiMmNEV25oTGZHMmcwS1AzMXExSVd6T2VTcnRJTnU3ZA?oc=5",
+   "time": "2026-12-21 08:40",
+   "ts": 1797813646000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币2027 年或冲20 万美元：金融体系面临冲击_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PZkdLSEw2cTBxOWdod0FTMTJPRk1ZY1JkQ2tESGRUY0FYYUg1ODR3SzFzSGpNTjdCQXlmQ0toMExTVWE0RXhqc09HYXJpN2JBLTItZlN0U1VlMmt2ZDJKYw?oc=5",
+   "time": "2026-12-21 08:40",
+   "ts": 1797813641000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币ETF 周净流出9 亿美元，5 大山寨币成资金新宠_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKY25sNDRoMjRyb0dNU0l0THRpaUxkZVlFSDdSa0JwZFZWRmlDaG9hbDJuN3RoUThpMVFtcnFGZlZyOE5MdUNKaHNseXNnQy1kckZNcTJwSm9Kb1pmZmRWUg?oc=5",
+   "time": "2026-12-21 08:40",
+   "ts": 1797813639000,
+   "source": "Google News · 证券之星",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "BTC 失守 4.7 万关口，VIX 暴跌至5，美关键数据引爆市场恐慌_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qTVVqdmpaclZjUTlMQS1EMnpXalZHelNoSUc1NDF0cnlMSnNocF8xN3JwZ251b0xqTjI3c2JVOURldnZXNENtZHlOZkVQM0FkZTRwYzhTOExpS1Q5anVXQQ?oc=5",
+   "time": "2026-12-21 08:40",
+   "ts": 1797813634000,
+   "source": "Google News · 证券之星",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -199,60 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2314405",
    "time": "2026-12-21 08:00",
    "ts": 1797811230000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "早报｜以太坊过去 24 小时下跌 1.4%；Metis 确认非授权增发事件，跨链桥储备金缺口约 1.2 万枚 METIS",
-   "url": "https://www.chaincatcher.com/article/2314404",
-   "time": "2026-12-21 08:00",
-   "ts": 1797811224000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "胡翌霖：如何看待 AI 与量子攻击对比特币的威胁？",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTVlUzVkoyTWdnVFV6dEQ5MmN1TmNDT2RkNkRMQkVVZnN3UTVyR0tTdENYeW9LRWlvREZBSTBFUWM5N3ZHXzJXQUl5VmFyVVg1UGE0dFBMWEJpYUlPQ1NJMjlkaElFNUVEREU3ZDV0MGktNFFucHJTcmtn?oc=5",
-   "time": "2026-12-21 07:45",
-   "ts": 1797810300000,
-   "source": "Google News · 吴说",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Polymarket预计XRP在2028年前涨至2美元概率仅14%",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY1JfSkgwN1ZkblpJRmtYcGpIRzJGT08xaWI5bkxwZTNWTmhFTHNUbFNwTEMySzRFSFlFWXhUMVZqMUhYcXhWOWZUSFlVWUlON0dOcmpkbGMwY0ZSRDVXV1otdXg5YzJwOGpDN3VrbVk1cjc5N3ljRzdhTnA4bFM2dTdTVGNrY2JmeUt6RERFZWxtNlVlQ2ZWX1ljRzlXSldsOG9PRFdYX0daVk1jRmdzTXJ2NnliVk00OGhjNER1aUk?oc=5",
-   "time": "2026-12-21 07:40",
-   "ts": 1797810007000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币安比特币冷钱包 3 月底前迁至公钥从未在链上出现的地址",
-   "url": "https://www.chaincatcher.com/article/2314402",
-   "time": "2026-12-21 07:30",
-   "ts": 1797809449000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Galaxy 估算 Ledger 安全事件或致 211 枚 BTC 损失",
-   "url": "https://www.chaincatcher.com/article/2314401",
-   "time": "2026-12-21 07:20",
-   "ts": 1797808830000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "XRP Ledger 池代币交易修复提案通过投票门槛",
-   "url": "https://www.chaincatcher.com/article/2314397",
-   "time": "2026-12-21 06:45",
-   "ts": 1797806733000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
