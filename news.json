@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 16:48",
- "generatedAtMs": 1797842921422,
- "lastAttempt": "2026-12-21 16:48",
- "lastAttemptMs": 1797842921422,
+ "generatedAt": "2026-12-21 17:04",
+ "generatedAtMs": 1797843879275,
+ "lastAttempt": "2026-12-21 17:04",
+ "lastAttemptMs": 1797843879275,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 465
+   "count": 467
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -36,11 +36,20 @@
   "overall": "偏多",
   "bull": 4,
   "bear": 1,
-  "neutral": 15,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
+  {
+   "title": "OKX 关于上线 xTENCENT，xJD 等统一代币化股票现货交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading",
+   "time": "2026-12-21 17:00",
+   "ts": 1797843611049,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
   {
    "title": "欧易关于上线 TradFi 永续合约 VT 以及 CAT 的公告",
    "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-vt-and-cat",
@@ -123,15 +132,6 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ZIL 置换的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-support-zil-crypto-migration",
-   "time": "2026-12-15 18:35",
-   "ts": 1797330956253,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
    "title": "Strategy执行董事长发长文力挺比特币安全性：中本聪500亿美元休眠币“坐镇” 破解单把密钥需270年",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ObEJCanlMSU1KNl9UczhrSzFWcGY0THNxM3VVa1FhUmQtVFJYcWlmd000cWcwaU5jOF9nNldyTzF6TDllTWJGZ1NVYWxtQzZrTDN6SU5WUWQydXk0OVlydDVB?oc=5",
    "time": "2026-12-21 16:36",
@@ -156,6 +156,15 @@
    "ts": 1797841500000,
    "source": "Google News · cnBeta.COM",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Saylor发长文力挺比特币安全性：中本聪500亿美元休眠币“坐镇”，破解单把密钥需270年_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44Mllzdkh2ZTJQS2hnalRVSWpfcDlqOEVXYlhiUEpnVi11TnNsNjVNUl9SQ3Y5U3hITTIxRzFKQWI4Skk4bjB4SFVtZEZOQ2dDajhDWFJnYnlDX2hYQjR1MQ?oc=5",
+   "time": "2026-12-21 16:23",
+   "ts": 1797841393000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -255,15 +264,6 @@
    "ts": 1797837676000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "The Smarter Web Company推出比特币积累计划，初始分配200万英镑用于每日购买约1枚比特币",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlNTJpdkF2ejFtRi1IZXk3VTB2SnZENVNTVWJwXzB0MEo5TFJlRm9RT3hlOXprc1FfTnRzT1c1MmwxQ1luWW9WXzJmck9fM1pBY0FmZ0Nn?oc=5",
-   "time": "2026-12-21 15:09",
-   "ts": 1797836958000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
    "kind": "news"
   },
   {
