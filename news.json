@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 01:37",
- "generatedAtMs": 1797874647542,
- "lastAttempt": "2026-12-22 01:37",
- "lastAttemptMs": 1797874647542,
+ "generatedAt": "2026-12-22 01:47",
+ "generatedAtMs": 1797875252535,
+ "lastAttempt": "2026-12-22 01:47",
+ "lastAttemptMs": 1797875252535,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 452
+   "count": 451
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 4,
-  "neutral": 17,
+  "bear": 5,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -159,15 +159,6 @@
    "kind": "news"
   },
   {
-   "title": "展望加密货币未来：Bitget首席执行官陈格蕾谈传统金融、AI安全、量子威胁与2027重点",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdU1zRkNjS3NLWkdfX2lDZ0NaaVg5VFlBMmZfNi1CSkp5Qmx1TmRsRXlCZmlEZ2JsX1AxeHFYR1MySFNpSzJtckxyYkdsWEhiZGk4OVdGV3k1YVQ2YTIyRUhJTVNuMjlYX3dscGhmOVdHTjV0NjE0djdxcDhieEFBWDUzSGlzVnRRdDZUUnBYQXR0UXpYc2I1QnJYcHNraDFJNTdHNmprSnh1OXU0TC1DQ0J0QW9UZVZrMTRXQW9CMlNBdV9RMm1MZFBCY1Y5S2lCS0xEME4zQUwxRU56eE1qSnNfYnZaQjZFOHBvTmNCWEJIeElwcFFyNlJvUnZpSzdZeUE?oc=5",
-   "time": "2026-12-22 01:18",
-   "ts": 1797873537000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "比特币ETF资金流出9.02亿美元，以太坊结束11周下跌",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZlNYWjJOVW9DNWVHeVFRaHFBcnNWX2M2aDlndjlGNkpuV2xSNG1FRC11RE4yWmxndTJqOGhpU0ZkaUxCT2ZfT050bFpyekIzOUQ2bU5pMmFWY3Vqam4xTzBVNHJlMjBxX1FVQlFLZzRtekJqTUZtblpadFpPNzVTTk45ZEZHMVBJNjBHdUtWdlhsN0xoU29xQzBUQ2ZGZVdPdDNtZnM1NXNjY2VlY3pzMFNnSXJ2RzhEZXQ1WW8xZThuZw?oc=5",
    "time": "2026-12-22 01:18",
@@ -282,6 +273,15 @@
    "ts": 1797867545000,
    "source": "Google News · PANews",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "过去 24 小时全网合约爆仓 2.67 亿美元，主爆多单",
+   "url": "https://www.chaincatcher.com/article/2314592",
+   "time": "2026-12-21 23:37",
+   "ts": 1797867425000,
+   "source": "链捕手",
+   "judge": "偏空",
    "kind": "news"
   },
   {
