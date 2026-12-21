@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 19:05",
- "generatedAtMs": 1797851104385,
- "lastAttempt": "2026-12-21 19:05",
- "lastAttemptMs": 1797851104385,
+ "generatedAt": "2026-12-21 19:22",
+ "generatedAtMs": 1797852178290,
+ "lastAttempt": "2026-12-21 19:22",
+ "lastAttemptMs": 1797852178290,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 1,
-  "bear": 2,
-  "neutral": 18,
+  "bear": 4,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "19:07:02 财联社12月21日电，比特币跌破45000美元，日内下跌3.09%。",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HTkZjTUtsVzhaZGJfV09Mb0Z4QkdGa0dUdGpxRGJYUlVidHY2S192X25sVEJpMElua1pIcGVacExBQmY2MjlXeA?oc=5",
+   "time": "2026-12-21 19:07",
+   "ts": 1797851222000,
+   "source": "Google News · 财联社",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "DWF Labs：BTC 在 4.1 万美元上方形成筑底区间，假期流动性趋紧或加剧波动",
+   "url": "https://www.chaincatcher.com/article/2314534",
+   "time": "2026-12-21 19:06",
+   "ts": 1797851214000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 跌破 45000 美元",
+   "url": "https://www.chaincatcher.com/article/2314533",
+   "time": "2026-12-21 19:05",
+   "ts": 1797851119000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊Hegotá升级将允许钱包停用旧密钥",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS01Qa2k0cGpnTHpySXh6TU9CMFd3M2IwV3Q3OW1zQ0tpMUtIcXBCUmZBQzJEdXI5c1hzX1paMV9KM1o5OWVhZkxSeTA0OG1sTi03UDlka1d2SS1idlV0VjNJM3k2SnVPeUJYVFVnSHU4azkxUjFubE1BUUh2SDZDQXltYkdUdGJSMTEzdA?oc=5",
+   "time": "2026-12-21 19:00",
+   "ts": 1797850800000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "以太坊ICO大户在6年后将1.5亿美元的ETH分装到20个钱包中",
@@ -227,42 +263,6 @@
    "time": "2026-12-21 17:50",
    "ts": 1797846632000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币安合约将上线多个 U 本位 TradFi 永续合约",
-   "url": "https://www.chaincatcher.com/article/2314516",
-   "time": "2026-12-21 17:47",
-   "ts": 1797846420000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：监测到 7,175.05 万 USDT 转入 Binance",
-   "url": "https://www.chaincatcher.com/article/2314514",
-   "time": "2026-12-21 17:45",
-   "ts": 1797846306000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币持续跑输美股：纳指反弹时未能跟涨，ETF资金流出成主要压力",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PejZLSFNWQnUxQk5yM0Q0OXMtdnFHY3dGOGMyYTJxQTQ0dkRNdnNkbE15QVpqQWR4RlJiM0U0SDItaGwzX1hQMjlvUzUtR2tmWkNqc1c1WW5ZYzc5?oc=5",
-   "time": "2026-12-21 17:33",
-   "ts": 1797845606000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币升级提案 Waystone：移除自动停用机制，抗量子方案大调整",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tYkRCSVA1QUJncnprZExkVmgtTmxDcThDbFVRNW92R1BiM0VtS0kzNExQa29EeTl5YU5XaGZFdHhvQWVBd3o1X1ZwY0xEazBzcWhZV25WTTJtamFGZTQwb2VKeGVFYnkwd282SkxSbGJJdi1xano4Ri1pZl9uekU?oc=5",
-   "time": "2026-12-21 17:31",
-   "ts": 1797845487000,
-   "source": "Google News · PANews",
    "judge": "中性",
    "kind": "news"
   },
