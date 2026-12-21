@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22 04:02",
- "generatedAtMs": 1797883377203,
- "lastAttempt": "2026-12-22 04:02",
- "lastAttemptMs": 1797883377203,
- "fetchOk": true,
- "partial": false,
+ "generatedAt": "2026-12-22 04:18",
+ "generatedAtMs": 1797884335976,
+ "lastAttempt": "2026-12-22 04:18",
+ "lastAttemptMs": 1797884335976,
+ "fetchOk": false,
+ "partial": true,
  "sources": [
   {
    "name": "OKX 官方公告",
@@ -14,12 +14,12 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 459
+   "count": 460
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "name": "Cointelegraph",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
+  "bull": 1,
   "bear": 4,
-  "neutral": 14,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,24 +132,6 @@
    "kind": "okx"
   },
   {
-   "title": "空头持续将比特币价格压制在4.5万美元以下，Glassnode警示年末风险",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQelFFdjV4V293Wml1eWNTMXJ4YnpsUmhUazZGUWgwT0VaUmZBX0paTUdPYVJ4Y21DX0NUVDZPUWJsR29QMkFkRXdMXzFSSi1HT0otOHYzUzFBSUxqMXpjZFNhbGFRanFidE9XU29KZl91U1M1eUw4UVlJdlhzcVdqWHJxbHBlTkxjbnZHUlE4LUFCRWt3WG9PNTBBMlVJRFpUMUVrRE1WdFZFTWRDYTZNU0hEZThpOTI1NmowektOcWc0MXF5aEp5cTZKVTNDN29RVGk0T1pzMEZoWTUxN3FyVzhFNEgtcHp4?oc=5",
-   "time": "2026-12-22 03:51",
-   "ts": 1797882682000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "亚当·巴克预计中本聪将转移110万枚比特币应对量子风险",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMDJXbkJoMUN1Vkc4X3ptd0g0ZE1Hd1VFRUpGZGRfVURzMGhCb3oyalFXTVFCR0J3dkpWX3UyN1VNdlVEVUVSRlllSXZ2WGtpVExfeFNMaHdhclNuRWhKbHVyenFvV0l5M1JYdEp3Q05lcVNMN3hKSl9CYkhhSnZ6enBiUG9RVnlpcHcwN2MxaFR6cERmQUJRSEl5SDJjYnhJc3VuTE5nV1JybXp6SHFhdjVUTXhmTzFKekRHZ3k2a3RQdnFhSm0ycml6RmpuOG1lUm5GdTRn?oc=5",
-   "time": "2026-12-22 03:51",
-   "ts": 1797882678000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Arkham 推出比特币量子风险监测面板：追踪 610 万枚 BTC",
    "url": "https://www.chaincatcher.com/article/2314612",
    "time": "2026-12-22 03:35",
@@ -186,42 +168,6 @@
    "kind": "news"
   },
   {
-   "title": "重磅：比特币抗量子路线图曝光，Waystone 提案四步走，2027年1月敲定新签名规则",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFcE9nemhadXVGZWJWem5YWGRSWXRJU2lWUWN3dnFLQk4tSnI2cE05WVlKck5DVWpkMnJMY1BTNXdpXzI4aVk4dzBuTVBjZw?oc=5",
-   "time": "2026-12-22 03:16",
-   "ts": 1797880610000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币暴跌，韩国散户却“杀”回来了？",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5weGd2SjZmRGI2amFvTHcyalp6eEFsWjhQcUNjb185RVVFbUxHYjY3ay1RTGtxdTRaRkRGb2lQcVh2Zl9ySnJ1NnlRaWhYam12cDF4b2dQdVlpYURMVzJzdWMwZ0RIXzREYWtiNG5kRGxfNm5lR2U5MmpscEFENW8?oc=5",
-   "time": "2026-12-22 03:16",
-   "ts": 1797880570000,
-   "source": "Google News · PANews",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币或首次连续两年收跌 美国现货ETF年内净流出74亿美元",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WMHg2Zk9rQzM5RzY3eWt2cTQyNTJIVGhmRWlDRW9DVFNaMjlVWHk4Rm1LRXBzLWYybHVKdENZLV9kNTE3dzBjWVlSMUpzTVdheUhkZGtGMnNvRC1CbFYtZDNKY0xfYlhWQkduQ0hTZHFqcXo1V2VsQg?oc=5",
-   "time": "2026-12-22 03:01",
-   "ts": 1797879710000,
-   "source": "Google News · 新浪财经",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币之死- 夜雨市场研究",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4tSWJIUGVGRGpCSjg2cG9KN2dJX2hMN3JMSDVIVkVGbzZ4clEwdDU4Y3JQRTltQnJiT2pr?oc=5",
-   "time": "2026-12-22 02:48",
-   "ts": 1797878939000,
-   "source": "Google News · Howl.link",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "数据：若 BTC 突破 47,011 美元，主流 CEX 累计空单清算强度将达 12.79 亿美元",
    "url": "https://www.chaincatcher.com/article/2314604",
    "time": "2026-12-22 02:30",
@@ -240,29 +186,11 @@
    "kind": "news"
   },
   {
-   "title": "BitMine（BMNR）现持有以太坊供应量的5%，达610万枚ETH",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVQ0NHNTS2ZBSzdKb1M2T2tKWkk2MVZyZkFPRjNGYzBTMmM3akxldTlyY1pyamtLZFQ1NDRZRi1SZk5jOENFR1oyV19CUUZwYzJ4dnhqNEpCOUkzRExyYTNNUGZyTUhCQ3VydUMtUEVFeDRKZEhUckZodjFJUFlfbExmMWQ4ZjVRU3YxMnYySG9xaXM?oc=5",
-   "time": "2026-12-22 02:18",
-   "ts": 1797877086000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "JCB 在东京松屋银座测试稳定币支付",
    "url": "https://www.chaincatcher.com/article/2314603",
    "time": "2026-12-22 02:10",
    "ts": 1797876630000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Saylor强硬划红线：比特币量子抗性升级只能自选，绝不搞强制硬分叉",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WNWJwYUh2cUlGU094eTZacU9LbmUyYlRESlJTQzRYTmFZVWhKZmJIc0k2a29rT3B4a3BpRERyN3d4N0lfRENLZ0V5cGxCQQ?oc=5",
-   "time": "2026-12-22 02:01",
-   "ts": 1797876093000,
-   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
    "kind": "news"
   },
@@ -285,12 +213,84 @@
    "kind": "news"
   },
   {
+   "title": "SynFutures 在 Base 遭攻击，约 61 万枚 USDC 被转入单一钱包",
+   "url": "https://www.chaincatcher.com/article/2314598",
+   "time": "2026-12-22 01:20",
+   "ts": 1797873652000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bubblemaps：Cented 关联钱包推出超 1.4 万枚代币，获利 200 万美元",
+   "url": "https://www.chaincatcher.com/article/2314597",
+   "time": "2026-12-22 01:09",
+   "ts": 1797872984000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
    "url": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
    "time": "2026-12-22 01:05",
    "ts": 1797872702000,
    "source": "The Block",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：监测到 7,000 万 USDT 转出 Binance",
+   "url": "https://www.chaincatcher.com/article/2314594",
+   "time": "2026-12-22 00:15",
+   "ts": 1797869706000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "过去 24 小时全网合约爆仓 2.67 亿美元，主爆多单",
+   "url": "https://www.chaincatcher.com/article/2314592",
+   "time": "2026-12-21 23:37",
+   "ts": 1797867425000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "交易员 Killa：比特币已回补前周长影线 50%，关注 4.3 万至 4.4 万美元支撑",
+   "url": "https://www.chaincatcher.com/article/2314590",
+   "time": "2026-12-21 23:36",
+   "ts": 1797867400000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "纳斯达克上市区块链基础设施 BTCS 提前偿还 750 万美元可转债，未偿债券本金降至 1040 万美元",
+   "url": "https://www.chaincatcher.com/article/2314576",
+   "time": "2026-12-21 22:34",
+   "ts": 1797863641000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：RESOLV 24 小时跌超 24%，HEI 跌超 28%",
+   "url": "https://www.chaincatcher.com/article/2314573",
+   "time": "2026-12-21 22:30",
+   "ts": 1797863417000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：美国比特币 ETF 净流入 140 枚 BTC，以太坊 ETF 净流入超 2.2 万枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2314572",
+   "time": "2026-12-21 22:30",
+   "ts": 1797863401000,
+   "source": "链捕手",
+   "judge": "偏多",
    "kind": "news"
   }
  ],
