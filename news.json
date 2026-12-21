@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21 23:34",
- "generatedAtMs": 1797867297581,
- "lastAttempt": "2026-12-21 23:34",
- "lastAttemptMs": 1797867297581,
+ "generatedAt": "2026-12-21 23:45",
+ "generatedAtMs": 1797867902887,
+ "lastAttempt": "2026-12-21 23:45",
+ "lastAttemptMs": 1797867902887,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 462
+   "count": 464
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "纳指一周涨5.5%，比特币跌3.7%：两年期美债收益率升到4.81%，比特币ETF六天流出后首现流入",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBycDlvTlMzdzBuYTVibXdEd3VZUmJ6cmJDcUpkTDFsVXFpdHlQbXdlTGQ2ZVhueXJ0YmtYUUdRcmlYYXAwYzdZbDc2N0xQZkJ0eS1RVXdyT0I1ajFEOFN5T1lDcllvazVmekJaR1ZxYi1JNGxCbGs1ZWFfVHlPWlk?oc=5",
+   "time": "2026-12-21 23:39",
+   "ts": 1797867545000,
+   "source": "Google News · PANews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "过去 24 小时全网合约爆仓 2.67 亿美元，主爆多单",
+   "url": "https://www.chaincatcher.com/article/2314592",
+   "time": "2026-12-21 23:37",
+   "ts": 1797867425000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "交易员 Killa：比特币已回补前周长影线 50%，关注 4.3 万至 4.4 万美元支撑",
+   "url": "https://www.chaincatcher.com/article/2314590",
+   "time": "2026-12-21 23:36",
+   "ts": 1797867400000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币ETF资金流出9.02亿美元，以太坊结束11周下跌",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZlNYWjJOVW9DNWVHeVFRaHFBcnNWX2M2aDlndjlGNkpuV2xSNG1FRC11RE4yWmxndTJqOGhpU0ZkaUxCT2ZfT050bFpyekIzOUQ2bU5pMmFWY3Vqam4xTzBVNHJlMjBxX1FVQlFLZzRtekJqTUZtblpadFpPNzVTTk45ZEZHMVBJNjBHdUtWdlhsN0xoU29xQzBUQ2ZGZVdPdDNtZnM1NXNjY2VlY3pzMFNnSXJ2RzhEZXQ1WW8xZThuZw?oc=5",
    "time": "2026-12-21 22:49",
@@ -240,38 +267,11 @@
    "kind": "news"
   },
   {
-   "title": "分析师：比特币市场逼近历史极端痛苦区间，91.6%的活跃资本处于亏损状态",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wck9VZ2NSSHdLQ1F3ZHVpV2VITjh5UmFHSUxtWVhXTTBuNmJPa1p2YzJhUWpyT0JaNFlISmpCWU9EVzBxeDczWXR4d3ZnU2N3MFlyNEswaFpYV1hodVNfYTdTVWd6dw?oc=5",
-   "time": "2026-12-21 22:10",
-   "ts": 1797862258000,
-   "source": "Google News · TradingView",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-21 22:08",
    "ts": 1797862120000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸做空 1 万枚 ETH 后再开 6,500 万美元纳指 100 空单，成为链上最大空头仓位",
-   "url": "https://www.chaincatcher.com/article/2314564",
-   "time": "2026-12-21 22:03",
-   "ts": 1797861836000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "MoonPay 将于 2027 年 1 月推出稳定币 Visa 借记卡服务，首批支持 USDC、USDT 和 PYUSD",
-   "url": "https://www.chaincatcher.com/article/2314563",
-   "time": "2026-12-21 22:02",
-   "ts": 1797861722000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
