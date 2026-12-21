@@ -3,128 +3,98 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>100U 挑战 10000U</title>
-  <link rel="stylesheet" href="css/app.css" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%2307111e' width='32' height='32'/%3E%3Crect fill='%233ef2a0' x='4' y='4' width='10' height='10'/%3E%3Crect fill='%233ef2a0' x='18' y='4' width='10' height='10' opacity='.6'/%3E%3Crect fill='%233ef2a0' x='4' y='18' width='10' height='10' opacity='.75'/%3E%3Crect fill='%233ef2a0' x='18' y='18' width='10' height='10' opacity='.4'/%3E%3C/svg%3E" />
+  <title>一号 · OKX 永续量化观战台</title>
+  <link rel="stylesheet" href="css/arena.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23060a14' width='32' height='32'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%2338e8ff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23ff4fd8'/%3E%3C/svg%3E" />
 </head>
-<body class="challenge-stage">
-  <div class="app">
-    <header class="card top">
+<body>
+  <div class="bg"></div>
+  <main class="wrap">
+    <header class="top card">
       <div class="brand">
-        <div class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="logo"><i></i></div>
         <div>
-          <h1>OKX 总账户量化看板</h1>
-          <div class="sub">USDT 永续 · 40U 总账户纸面交易 · 时间均为北京时间 (UTC+8)</div>
+          <h1>一号 · OKX 永续量化观战台</h1>
+          <div class="sub">两级漏斗：Stage-1 主流永续海选焦点池 → Stage-2 多因子击球线精审 · 纸面交易 · 北京时间 (UTC+8)</div>
         </div>
       </div>
-      <div class="tickers" id="tickers"></div>
-      <div class="modes">
-        <button type="button" id="m1" class="on">总账户 <span class="mono">1</span></button>
-        <button type="button" id="m4" hidden>全部账本 <span class="mono">4</span></button>
-        <button type="button" id="m3">K线交易台 <span class="mono">3</span></button>
-        <span class="live" id="live">LIVE</span>
-        <span class="mono" id="clock">--:--:--</span>
-        <span class="chip" id="ret">—</span>
-        <button type="button" class="iconbtn" id="cycle" title="每 12 秒轮播">▷</button>
-        <button type="button" class="iconbtn" id="reload" title="刷新">⟳</button>
-        <button type="button" class="iconbtn" id="full" title="全屏">⛶</button>
-        <button type="button" class="iconbtn" id="gear" title="设置">⚙</button>
-      </div>
-      <div class="statusbar">
-        <span class="hb off" id="hb"><i></i>实时</span>
-        <span class="rt-msg" id="rt-msg"></span>
-        <span id="decision">交易决策每 10 分钟一轮，上次 --:--（UTC+8）</span>
+      <div class="status">
+        <span class="hb" id="hb"><i></i><b id="hb-txt">连接中</b></span>
+        <span class="clock mono" id="clock">--:--:--</span>
+        <span class="chip" id="engine-note">—</span>
       </div>
     </header>
-    <section class="kpi4" id="gkpi">
-      <article class="card kpi"><div class="k">总账户权益</div><div class="v mono">—</div><div class="s">基准 40.00 U</div></article>
-      <article class="card kpi g"><div class="k">累计已实现净盈亏 / 浮盈</div><div class="v">—</div><div class="s">数据到达后填入</div></article>
-      <article class="card kpi b"><div class="k">综合胜率 / Profit Factor</div><div class="v">—</div><div class="s">数据到达后填入</div></article>
-      <article class="card kpi a"><div class="k">历史总峰值 / 最大回撤</div><div class="v">—</div><div class="s">数据到达后填入</div></article>
+
+    <section class="kpis" id="kpis">
+      <article class="card kpi big"><div class="k">实时总净值 (USDT)</div><div class="v mono" id="k-eq">—</div><div class="s" id="k-eq-s">含手续费与浮盈</div></article>
+      <article class="card kpi"><div class="k">收益率</div><div class="v mono" id="k-ret">—</div><div class="s" id="k-init">初始资金 —</div></article>
+      <article class="card kpi"><div class="k">胜率</div><div class="v mono" id="k-win">—</div><div class="s" id="k-win-s">—</div></article>
+      <article class="card kpi"><div class="k">最大回撤</div><div class="v mono" id="k-dd">—</div><div class="s" id="k-peak">峰值 —</div></article>
+      <article class="card kpi"><div class="k">已实现净盈亏 / 浮盈</div><div class="v mono" id="k-pnl">—</div><div class="s" id="k-fee">累计手续费 —</div></article>
+      <article class="card kpi"><div class="k">当前仓位</div><div class="v mono" id="k-pos">—</div><div class="s" id="k-pos-s">同向上限 2</div></article>
     </section>
 
-    <section class="arena" id="challenge100" hidden>
-      <div class="arena-frame">
-        <span class="orn tl"></span><span class="orn tr"></span><span class="orn bl"></span><span class="orn br"></span>
-        <div class="crest">
-          <div class="eyebrow"><span class="rule"></span><span>纸面挑战 · 北京时间 <span class="mono" id="ch100-updated">—</span></span><span class="rule"></span></div>
-          <h1 class="grand"><span class="gold">100U</span><i>挑战</i><span class="magenta">10000U</span></h1>
-          <div class="subline" id="ch100-sub">OKX 永续合约 · 多空双向 · 纸面</div>
+    <section class="card focus">
+      <div class="focus-head">
+        <h2>两级漏斗 · 焦点池</h2>
+        <span class="sub" id="stage1-note">—</span>
+        <div class="focus-ctl">
+          <button type="button" id="rot-toggle" class="btn on">自动切镜：开</button>
+          <span class="sub" id="rot-note">每 18 秒轮播 · 悬停暂停</span>
         </div>
-        <div class="hero">
-          <div class="hero-side">
-            <div class="label">起点</div>
-            <div class="side-num mono">100<span>U</span></div>
+      </div>
+      <div class="chips" id="focus-chips"></div>
+    </section>
+
+    <section class="grid-main">
+      <article class="card chart-card">
+        <div class="chart-head">
+          <div class="chart-title"><b id="c-sym">—</b><span class="mono" id="c-px">—</span><span class="bias" id="c-bias">观望</span></div>
+          <div class="tf">
+            <button type="button" class="btn" data-tf="5m">5m</button>
+            <button type="button" class="btn on" data-tf="15m">15m</button>
           </div>
-          <div class="hero-core">
-            <div class="label">当前挑战权益</div>
-            <div class="big mono" id="ch100-equity">—</div>
-            <div class="mult mono" id="ch100-mult">—</div>
-          </div>
-          <div class="hero-side right">
-            <div class="label">目标</div>
-            <div class="side-num mono">10000<span>U</span></div>
-          </div>
+          <div class="legend"><span class="lg e15">EMA15</span><span class="lg e60">EMA60</span><span class="sub" id="c-levels"></span></div>
         </div>
-        <div class="rail">
-          <div class="track"><i id="ch100-bar"></i><b id="ch100-mark"></b></div>
-          <div class="ticks" id="ch100-ticks" aria-hidden="true"></div>
+        <div id="chart" class="chart"></div>
+      </article>
+
+      <article class="card radar">
+        <h2>多因子击球线 · <span id="r-sym">—</span></h2>
+        <div class="score-row"><span class="mono score" id="r-score">—</span><span class="sub" id="r-reso">共振 —</span></div>
+        <div class="meter">
+          <div class="meter-track"><i class="zero"></i><i class="tl l"></i><i class="tl r"></i><i class="sl l"></i><i class="sl r"></i><b id="r-needle"></b></div>
+          <div class="meter-lbl"><span>-100</span><span>-60 强</span><span>-32 击球线</span><span>0</span><span>+32 击球线</span><span>+60 强</span><span>+100</span></div>
         </div>
-        <div class="statrow" id="ch100-kpi"></div>
-        <div class="lower">
-          <div class="panel">
-            <h3>持仓</h3>
-            <div id="ch100-pos"></div>
-          </div>
-          <div class="panel">
-            <h3>已平仓</h3>
-            <div id="ch100-closed"></div>
-          </div>
-        </div>
-        <div class="scan-hidden" hidden>
-          <div id="ch100-gates-note"></div>
-          <div id="ch100-cands"></div>
-          <div id="ch100-log"></div>
-        </div>
+        <div class="factors" id="r-factors"></div>
+        <div class="decision" id="r-decision">—</div>
+      </article>
+    </section>
+
+    <section class="grid-low">
+      <article class="card think">
+        <h2>实时策略思考独白</h2>
+        <div class="stream" id="think"></div>
+      </article>
+      <div class="stack">
+        <article class="card">
+          <h2>当前持仓守护</h2>
+          <div class="tbl-wrap"><table id="pos-tbl"><thead><tr><th>标的</th><th>方向</th><th>入场</th><th>现价</th><th>止损</th><th>守护</th><th>浮盈(扣费)</th><th>时长</th></tr></thead><tbody></tbody></table></div>
+        </article>
+        <article class="card">
+          <h2>实战成交播报 · 已平仓账本</h2>
+          <div class="tbl-wrap tall"><table id="closed-tbl"><thead><tr><th>标的</th><th>方向</th><th>入场</th><th>出场</th><th>净盈亏</th><th>收益率</th><th>手续费</th><th>平仓原因</th><th>平仓时间</th></tr></thead><tbody></tbody></table></div>
+        </article>
       </div>
     </section>
 
-    <section class="deck" id="deck"></section>
-    <div id="view-single" class="split">
-      <div id="single">
-        <section class="card section">
-          <h2 style="margin:0">综合策略 · 实时交易战报</h2>
-          <div class="sub">看板骨架已打开，账户数字到达后自动填入</div>
-        </section>
-        <section class="kpi4">
-          <article class="card kpi"><div class="k">当前账户净值</div><div class="v mono">—</div></article>
-          <article class="card kpi g"><div class="k">已实现净盈亏</div><div class="v">—</div></article>
-          <article class="card kpi b"><div class="k">累计胜率 / PF</div><div class="v">—</div></article>
-          <article class="card kpi a"><div class="k">历史峰值 / 成本与回撤</div><div class="v">—</div></article>
-        </section>
-      </div>
-      <aside class="card side" id="closed-col">
-        <h3 style="margin:0 0 8px">已平仓</h3>
-        <div class="sub">明细到达后显示</div>
-      </aside>
-    </div>
-    <div id="view-wall" class="wall" hidden></div>
-    <div id="view-kline" hidden></div>
-  </div>
-  <aside class="drawer" id="drawer"></aside>
-  <div class="toasts" id="toasts" aria-live="polite"></div>
-  <div class="pinmask" id="pinmask" hidden>
-    <form class="card pinbox" id="pinform">
-      <h3 style="margin:0 0 6px">输入控制 PIN</h3>
-      <p class="sub">只保存在这台浏览器的本地存储里，随请求头发给本机纸面引擎。不会写入页面，也不会用来下单。</p>
-      <input id="pininput" type="password" autocomplete="current-password" placeholder="控制 PIN" />
-      <div class="tools">
-        <button type="submit">确认</button>
-        <button type="button" id="pincancel">取消</button>
-      </div>
-    </form>
-  </div>
+    <section class="card rules">
+      <h2>策略规则（全透明）</h2>
+      <div class="rules-grid" id="rules"></div>
+    </section>
+    <footer class="sub">仅纸面模拟，不连接账户、不下真实订单。行情来自 OKX 公共接口。</footer>
+  </main>
   <script src="config.js"></script>
-  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/arena.js"></script>
 </body>
 </html>
