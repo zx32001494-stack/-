@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 04:52",
- "generatedAtMs": 1797972765868,
- "lastAttempt": "2026-12-23 04:52",
- "lastAttemptMs": 1797972765868,
+ "generatedAt": "2026-12-23 05:02",
+ "generatedAtMs": 1797973371666,
+ "lastAttempt": "2026-12-23 05:02",
+ "lastAttemptMs": 1797973371666,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 551
+   "count": 553
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 3,
-  "bear": 7,
-  "neutral": 13,
+  "overall": "中性",
+  "bull": 4,
+  "bear": 5,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：BTC 突破 47000 美元",
+   "url": "https://www.chaincatcher.com/article/2314865",
+   "time": "2026-12-23 04:51",
+   "ts": 1797972686000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "KBW因比特币安全风险下调Coinbase（COIN）评级",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTFhsRmdabDE0M2l6ZzN5dk1CMDRPSFhKQXFkaWRIelFhMkZ2V1RvT3VudS1oNzlJRU5na2RTSmRyRDJXZGF5NkktV3YzOVQzMDhkeERWeWZBalFLNGdWQVA5QWtjbjVCbG9LODhIa0w3eUlUakpPYUYyemVZWU5FREdoVEZjU0xxemE1MFk0ZG9aOWI2?oc=5",
+   "time": "2026-12-23 04:45",
+   "ts": 1797972300000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "After a 65% drop from its peak, Bitcoin bears expect the price to plummet by more than 70% further.",
@@ -255,24 +273,6 @@
    "ts": 1797967570000,
    "source": "Google News · Bitcoin News",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币价格在4.6万美元下方徘徊，Wintermute警告称可能跌破4万美元",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSlhvQUkwUzJ0d3Y4UzM5VUNjblQwbkhwbmVmSnA4dEY5R0hreHhaQlJZdjZuYmlIY2xRb3FGZlZOZVpoc1BjR3dqMnFKNUJKeTJiS1puWXo0bVFJMHVvSF9mWDdTNkNIMjdVU2t0Z2ZoS0V2MW5GZWFVMklIbVJxaUw2NlBHTHZySzBteTdsXzlicmFva3dyTkxqdllWaDdEcHpVSnE4RF9SbjZ0ZFlfZ0FZSXo4WTVEVFc2X3N0ckVUcWJZQUthSm9DNE5INjNTby1ieFAtSnBjRzlzQkFSQmtPcVprVld2Vnc?oc=5",
-   "time": "2026-12-23 03:24",
-   "ts": 1797967496000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币或首次连续两年收跌 美国现货ETF年内净流出74亿美元",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXR6MkM4RlozM0ZpTGhJM3V0Qmw0a0F4ZGxPejF1R3pDenZRVERkQ3h4TlZOdXNlOXdfdldhV0l0Qi1XNmFxbGx6SHpCM3hFaDRUMlUxNk1HUFhJMGhZRnFnMDR3d0VfcUpJd3JYMHpmN0FBVDlsV0Fsbm5BQlpGeTZB?oc=5",
-   "time": "2026-12-23 03:24",
-   "ts": 1797967440000,
-   "source": "Google News · 新浪网",
-   "judge": "偏空",
    "kind": "news"
   },
   {
