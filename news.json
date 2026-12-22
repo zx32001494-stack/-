@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 22:53",
- "generatedAtMs": 1797951206433,
- "lastAttempt": "2026-12-22 22:53",
- "lastAttemptMs": 1797951206433,
+ "generatedAt": "2026-12-22 23:09",
+ "generatedAtMs": 1797952168294,
+ "lastAttempt": "2026-12-22 23:09",
+ "lastAttemptMs": 1797952168294,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 525
+   "count": 528
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 1,
+  "bull": 0,
   "bear": 1,
-  "neutral": 21,
+  "neutral": 22,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Aragon 推出后量子多签安全方案：已在以太坊及 Polygon 上线",
+   "url": "https://www.chaincatcher.com/article/2314825",
+   "time": "2026-12-22 23:01",
+   "ts": 1797951717000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Solana 基金会 CPO 披露 2027 目标：500 亿美元 RWA 与 250 亿美元稳定币",
+   "url": "https://www.chaincatcher.com/article/2314822",
+   "time": "2026-12-22 22:51",
+   "ts": 1797951105000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Solana：租金支付耗时从 SWIFT 的数天缩短至 Solana 数秒",
@@ -264,24 +282,6 @@
    "ts": 1797944400000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Starknet 公布独立 L1 研究方案，提议与比特币合并挖矿",
-   "url": "https://www.chaincatcher.com/article/2314793",
-   "time": "2026-12-22 20:59",
-   "ts": 1797944391000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Adam Back：比起转移比特币，更愿在当前价位尽可能增持",
-   "url": "https://www.chaincatcher.com/article/2314792",
-   "time": "2026-12-22 20:52",
-   "ts": 1797943924000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
