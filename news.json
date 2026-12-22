@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 14:53",
- "generatedAtMs": 1797922410934,
- "lastAttempt": "2026-12-22 14:53",
- "lastAttemptMs": 1797922410934,
+ "generatedAt": "2026-12-22 15:10",
+ "generatedAtMs": 1797923416329,
+ "lastAttempt": "2026-12-22 15:10",
+ "lastAttemptMs": 1797923416329,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 495
+   "count": 494
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 5,
-  "neutral": 14,
+  "bear": 6,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Web3Auth 为受攻击影响的 Keplr 用户开放恢复表单",
+   "url": "https://www.chaincatcher.com/article/2314739",
+   "time": "2026-12-22 15:00",
+   "ts": 1797922851000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "数据：ETH 跌破 1450 美元",
@@ -264,15 +273,6 @@
    "ts": 1797913804000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸向 4 家交易平台累计转入 54 万枚 SOL，价值约 3090 万美元",
-   "url": "https://www.chaincatcher.com/article/2314711",
-   "time": "2026-12-22 12:09",
-   "ts": 1797912540000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
