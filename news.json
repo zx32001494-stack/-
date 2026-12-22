@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 19:23",
- "generatedAtMs": 1797938594007,
- "lastAttempt": "2026-12-22 19:23",
- "lastAttemptMs": 1797938594007,
+ "generatedAt": "2026-12-22 20:10",
+ "generatedAtMs": 1797941430100,
+ "lastAttempt": "2026-12-22 20:10",
+ "lastAttemptMs": 1797941430100,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 499
+   "count": 504
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 3,
-  "bear": 5,
-  "neutral": 15,
+  "overall": "中性",
+  "bull": 2,
+  "bear": 3,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,51 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+   "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-22 20:01",
+   "ts": 1797940917000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+   "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-22 19:40",
+   "ts": 1797939644000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "币安上线 Kuaishou Technology、Meituan 和 GraniteShares 2x Long NVDA ETF bStocks 交易对",
+   "url": "https://www.chaincatcher.com/article/2314781",
+   "time": "2026-12-22 19:33",
+   "ts": 1797939180000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitget PoolX：锁仓 ETH 解锁 160 万枚 GEN 空投",
+   "url": "https://www.chaincatcher.com/article/2314780",
+   "time": "2026-12-22 19:32",
+   "ts": 1797939148000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：持有 3,253 万美元 BTC 15 倍多单，某地址第五次开单浮盈 17.6 万美元",
+   "url": "https://www.chaincatcher.com/article/2314779",
+   "time": "2026-12-22 19:24",
+   "ts": 1797938697000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "厄瓜多尔议会通过改革：拟将稳定币纳入支付系统，但未明确 100% 储备要求",
@@ -246,51 +291,6 @@
    "ts": 1797925230000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Web3Auth 为受攻击影响的 Keplr 用户开放恢复表单",
-   "url": "https://www.chaincatcher.com/article/2314739",
-   "time": "2026-12-22 15:00",
-   "ts": 1797922851000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 跌破 1450 美元",
-   "url": "https://www.chaincatcher.com/article/2314736",
-   "time": "2026-12-22 14:42",
-   "ts": 1797921758000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "越南 Sovico Group 探索在 Solana 上开展资产代币化",
-   "url": "https://www.chaincatcher.com/article/2314731",
-   "time": "2026-12-22 14:09",
-   "ts": 1797919784000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-22 14:00",
-   "ts": 1797919200000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-   "time": "2026-12-22 12:45",
-   "ts": 1797914700000,
-   "source": "The Block",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
