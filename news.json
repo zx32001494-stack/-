@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 09:03",
- "generatedAtMs": 1797901419225,
- "lastAttempt": "2026-12-22 09:03",
- "lastAttemptMs": 1797901419225,
+ "generatedAt": "2026-12-22 09:17",
+ "generatedAtMs": 1797902271625,
+ "lastAttempt": "2026-12-22 09:17",
+ "lastAttemptMs": 1797902271625,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 460
+   "count": 462
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
+  "bull": 1,
   "bear": 3,
-  "neutral": 15,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "分析师：比特币总需求创 2021 年以来新高，反弹关键在于期货市场需求回暖",
+   "url": "https://www.chaincatcher.com/article/2314659",
+   "time": "2026-12-22 09:13",
+   "ts": 1797902035000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "分析：比特币长期持有者 30 日持仓量下降约 10%，仅 0.56% 流向币安",
+   "url": "https://www.chaincatcher.com/article/2314657",
+   "time": "2026-12-22 09:07",
+   "ts": 1797901676000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Darkfost：稳定币总市值缩水约 300 亿美元，加密市场流动性持续流失",
@@ -271,24 +289,6 @@
    "url": "https://www.chaincatcher.com/article/2314624",
    "time": "2026-12-22 05:42",
    "ts": 1797889324000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Aave 在以太坊 V3 和 V4 上支持借入 USAT",
-   "url": "https://www.chaincatcher.com/article/2314615",
-   "time": "2026-12-22 04:28",
-   "ts": 1797884925000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Arkham 推出比特币量子风险监测面板：追踪 610 万枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2314612",
-   "time": "2026-12-22 03:35",
-   "ts": 1797881746000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
