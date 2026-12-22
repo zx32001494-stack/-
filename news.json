@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 03:52",
- "generatedAtMs": 1797969151561,
- "lastAttempt": "2026-12-23 03:52",
- "lastAttemptMs": 1797969151561,
+ "generatedAt": "2026-12-23 04:08",
+ "generatedAtMs": 1797970128849,
+ "lastAttempt": "2026-12-23 04:08",
+ "lastAttemptMs": 1797970128849,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 548
+   "count": 547
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+   "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-23 03:45",
+   "ts": 1797968713000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "OpenRouter 支持 AI 代理用稳定币购买 Credits",
    "url": "https://www.chaincatcher.com/article/2314848",
    "time": "2026-12-23 01:25",
@@ -151,7 +160,7 @@
   },
   {
    "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-   "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-23 01:15",
    "ts": 1797959735000,
    "source": "Cointelegraph",
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-22 21:37",
    "ts": 1797946629000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-   "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-22 21:00",
-   "ts": 1797944400000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
