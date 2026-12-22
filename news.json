@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 21:52",
- "generatedAtMs": 1797947556441,
- "lastAttempt": "2026-12-22 21:52",
- "lastAttemptMs": 1797947556441,
+ "generatedAt": "2026-12-22 22:09",
+ "generatedAtMs": 1797948540274,
+ "lastAttempt": "2026-12-22 22:09",
+ "lastAttemptMs": 1797948540274,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 513
+   "count": 515
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+   "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-22 22:04",
+   "ts": 1797948298000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Kraken 母公司 Payward 公布 xPO 平台首批融资企业：Abra 与 Virgo 将发行代币化股份",
    "url": "https://www.chaincatcher.com/article/2314804",
    "time": "2026-12-22 21:47",
@@ -244,15 +253,6 @@
    "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-22 20:21",
    "ts": 1797942110000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-   "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-22 20:01",
-   "ts": 1797940917000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
