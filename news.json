@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 06:32",
- "generatedAtMs": 1797978743465,
- "lastAttempt": "2026-12-23 06:32",
- "lastAttemptMs": 1797978743465,
+ "generatedAt": "2026-12-23 06:42",
+ "generatedAtMs": 1797979349298,
+ "lastAttempt": "2026-12-23 06:42",
+ "lastAttemptMs": 1797979349298,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 559
+   "count": 560
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Anthropic研究加密货币抵御量子攻击，比特币短线拉升",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMU9PWVcxX0owdzF1UEhJejF4dkZ5MWhJb2pqRnhSczFMaF9PZFZ4MGdGcFdXazdpSXRBeVNINkZhczQzYVYzcEc1NXhobnRwclcyTDh1NWpaaFVhMElsTEFsc0xldmtHRHB5Z0YtNlltdktDYVRqSEVKNll3TnFSRzRZd29ZR1BXYkpUeS03YW1PX1d5TTc0ZnlJZlZjSlN0MU5UaGZpNm5QdDlKUlZSZ2xRYi1PM1NVVngtWDJ4VHI?oc=5",
+   "time": "2026-12-23 06:38",
+   "ts": 1797979138000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊最新一轮 6.4% 涨势背后是什么？",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNmlTT0FWWlpaVFFsX2dGSmdDOFlxR1k4Mi1fYWp6UGM0cXlIUjF3cENfWUl3QWdUcDZhaDd5eDc0SlgzVFVDdjhkWllEMWdEdTlXa09XVHkyTEtUZTNINU9nenFFakx5RENGcE1TTDA1NTFfV1QtNXd4dThiZXAyZTIwSjR4QTFUY0V1WWJoaTFqb2dpU3lPNlRKQnJwT3hMME0xVA?oc=5",
+   "time": "2026-12-23 06:31",
+   "ts": 1797978660000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：BTC 突破 49000 美元",
    "url": "https://www.chaincatcher.com/article/2314873",
    "time": "2026-12-23 06:23",
@@ -245,24 +263,6 @@
    "time": "2026-12-23 05:12",
    "ts": 1797973970000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase、BNY与Kraken加入Bitmine，推动以太坊量子安全升级",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFhMSjJKLXdTRHI0b25DX2VMczNEMTdNR1NZYzJrR1lJdFpIT3Q2THhsNVNtc3B1Z2ZEb2loSUxCVHVVbF9MTWNzX05aREY2bFRNdXN0ZGR4R1FNQ1h5SXJpZWFyN3p4d0FoUTJRZDVFTkJYa2NDREIwc3lQY3dqdVY2Y3Vod0FI?oc=5",
-   "time": "2026-12-23 05:05",
-   "ts": 1797973506000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC记录报价为47,016.00美元，周回报率与月回报率方向相反| 头条资讯",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Pd3RfM1RrT3Y2Wm0zNnNxN29Bekp3cjJtcG1Hem9SaDhuZGNaaTVJVXFZenFzQVlkUDdoWjhlQTY0U1ZEVDdKUjJQWWQ0ZDMyQ1NZN3I1R25PSnl6cnBxbVZQMlpwSFZtMWEyb1BFeGw0NHJl?oc=5",
-   "time": "2026-12-23 05:03",
-   "ts": 1797973380000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
