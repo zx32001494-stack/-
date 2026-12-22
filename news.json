@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 15:10",
- "generatedAtMs": 1797923416329,
- "lastAttempt": "2026-12-22 15:10",
- "lastAttemptMs": 1797923416329,
+ "generatedAt": "2026-12-22 15:58",
+ "generatedAtMs": 1797926289755,
+ "lastAttempt": "2026-12-22 15:58",
+ "lastAttemptMs": 1797926289755,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 494
+   "count": 495
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 6,
-  "neutral": 13,
+  "bear": 5,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "币安 Alpha 今日 18:00 开放空投领取并交易，门槛 242 积分",
+   "url": "https://www.chaincatcher.com/article/2314744",
+   "time": "2026-12-22 15:40",
+   "ts": 1797925230000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Web3Auth 为受攻击影响的 Keplr 用户开放恢复表单",
@@ -262,15 +271,6 @@
    "url": "https://www.chaincatcher.com/article/2314712",
    "time": "2026-12-22 12:30",
    "ts": 1797913846000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美国 SOL 现货 ETF 昨日总净流出 639.03 万美元，Bitwise BSOL 净流出 650.21 万美元居首",
-   "url": "https://www.chaincatcher.com/article/2314692",
-   "time": "2026-12-22 12:30",
-   "ts": 1797913804000,
    "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
