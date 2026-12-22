@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 04:19",
- "generatedAtMs": 1797970765620,
- "lastAttempt": "2026-12-23 04:19",
- "lastAttemptMs": 1797970765620,
+ "generatedAt": "2026-12-23 04:36",
+ "generatedAtMs": 1797971764234,
+ "lastAttempt": "2026-12-23 04:36",
+ "lastAttemptMs": 1797971764234,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 547
+   "count": 549
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 0,
+  "overall": "中性",
+  "bull": 2,
   "bear": 2,
-  "neutral": 21,
+  "neutral": 19,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Gemini expands prediction market business as crypto trading slows",
+   "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-23 04:29",
+   "ts": 1797971360000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：ETH 突破 1500 美元",
+   "url": "https://www.chaincatcher.com/article/2314859",
+   "time": "2026-12-23 04:28",
+   "ts": 1797971300000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 突破 46000 美元",
+   "url": "https://www.chaincatcher.com/article/2314858",
+   "time": "2026-12-23 04:26",
+   "ts": 1797971174000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
@@ -258,37 +285,10 @@
    "kind": "news"
   },
   {
-   "title": "Kraken 调查法币与加密提现中断问题",
-   "url": "https://www.chaincatcher.com/article/2314812",
-   "time": "2026-12-22 22:25",
-   "ts": 1797949530000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "链上衍生品平台 VPERP 获私人及战略投资者 1500 万美元融资",
-   "url": "https://www.chaincatcher.com/article/2314807",
-   "time": "2026-12-22 22:07",
-   "ts": 1797948475000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
    "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-22 22:04",
    "ts": 1797948298000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-22 21:37",
-   "ts": 1797946629000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
