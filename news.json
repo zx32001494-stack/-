@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 16:23",
- "generatedAtMs": 1797927803724,
- "lastAttempt": "2026-12-22 16:23",
- "lastAttemptMs": 1797927803724,
+ "generatedAt": "2026-12-22 16:34",
+ "generatedAtMs": 1797928442460,
+ "lastAttempt": "2026-12-22 16:34",
+ "lastAttemptMs": 1797928442460,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 3,
+  "bull": 4,
   "bear": 4,
-  "neutral": 15,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "SOL 财库公司 DeFi Development Corp 增持 4950 枚 SOL",
+   "url": "https://www.chaincatcher.com/article/2314753",
+   "time": "2026-12-22 16:29",
+   "ts": 1797928169000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "Looputo：检测到合约异常活动，已将系统 LTV 设为 0 并更新 Keeper 地址",
@@ -255,15 +264,6 @@
    "ts": 1797915311000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "OKX 年度账单显示，资产涨幅 0.61% 位列前 9.78%",
-   "url": "https://www.chaincatcher.com/article/2314716",
-   "time": "2026-12-22 12:50",
-   "ts": 1797915001000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
