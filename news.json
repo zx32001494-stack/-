@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 23:42",
- "generatedAtMs": 1797954153205,
- "lastAttempt": "2026-12-22 23:42",
- "lastAttemptMs": 1797954153205,
+ "generatedAt": "2026-12-22 23:53",
+ "generatedAtMs": 1797954790926,
+ "lastAttempt": "2026-12-22 23:53",
+ "lastAttemptMs": 1797954790926,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：某巨鲸再度向币安和 OKX 存入 6 万枚 HYPE，约合 393 万美元",
+   "url": "https://www.chaincatcher.com/article/2314832",
+   "time": "2026-12-22 23:45",
+   "ts": 1797954320000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "TON Strategy CFO 兼 COO 与总法律顾问将于 2027 年 1 月 31 日离任",
@@ -262,15 +271,6 @@
    "url": "https://www.chaincatcher.com/article/2314799",
    "time": "2026-12-22 21:27",
    "ts": 1797946074000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某神秘巨鲸过去 1 个月将 3914 枚 BTC 兑换为逾 12.72 万枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2314797",
-   "time": "2026-12-22 21:25",
-   "ts": 1797945922000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
