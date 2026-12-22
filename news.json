@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 13:49",
- "generatedAtMs": 1797918558099,
- "lastAttempt": "2026-12-22 13:49",
- "lastAttemptMs": 1797918558099,
+ "generatedAt": "2026-12-22 14:37",
+ "generatedAtMs": 1797921445275,
+ "lastAttempt": "2026-12-22 14:37",
+ "lastAttemptMs": 1797921445275,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 488
+   "count": 496
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 3,
-  "bear": 6,
-  "neutral": 13,
+  "bear": 4,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,60 @@
    "kind": "okx"
   },
   {
+   "title": "越南 Sovico Group 探索在 Solana 上开展资产代币化",
+   "url": "https://www.chaincatcher.com/article/2314731",
+   "time": "2026-12-22 14:09",
+   "ts": 1797919784000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Binance 永续 ETH 在 1,450.10 美元挂出约 736.73 万美元买单",
+   "url": "https://www.chaincatcher.com/article/2314730",
+   "time": "2026-12-22 14:04",
+   "ts": 1797919449000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币现货 ETF 昨日总净流出 2.17 亿美元，贝莱德 IBIT 净流出 1.02 亿美元居首",
+   "url": "https://www.chaincatcher.com/article/2314690",
+   "time": "2026-12-22 14:00",
+   "ts": 1797919201000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-22 14:00",
+   "ts": 1797919200000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊 L2 项目 Eclipse 宣布将关闭主网，并不再进行网络开发",
+   "url": "https://www.chaincatcher.com/article/2314728",
+   "time": "2026-12-22 13:59",
+   "ts": 1797919161000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "韩国计划 2027 年下半年修订《外汇交易法》，推动稳定币跨境支付合法化",
+   "url": "https://www.chaincatcher.com/article/2314725",
+   "time": "2026-12-22 13:48",
+   "ts": 1797918525000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "以太坊现货 ETF 昨日总净流入 2660 万美元，贝莱德 ETHA 净流入 1460 万美元居首",
    "url": "https://www.chaincatcher.com/article/2314691",
    "time": "2026-12-22 13:30",
@@ -222,51 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "数据：若 ETH 跌破 1,432 美元，主流 CEX 累计多单清算强度将达 4.82 亿美元",
-   "url": "https://www.chaincatcher.com/article/2314707",
-   "time": "2026-12-22 12:00",
-   "ts": 1797912030000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "OKX Star 反驳有关 10 项交易所安全漏洞的报告",
-   "url": "https://www.chaincatcher.com/article/2314704",
-   "time": "2026-12-22 11:50",
-   "ts": 1797911447000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Cantor Fitzgerald：将 MARA 评级下调至中性，警告比特币矿业盈利恶化及债务风险",
-   "url": "https://www.chaincatcher.com/article/2314702",
-   "time": "2026-12-22 11:45",
-   "ts": 1797911101000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Lucid、以太坊基金会及 Succinct 合作推出 Sekisho，并发布 ERC-8551 草案",
-   "url": "https://www.chaincatcher.com/article/2314699",
-   "time": "2026-12-22 11:36",
-   "ts": 1797910583000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币安合约将上线 U 本位和币本位次季 0625 交割合约",
-   "url": "https://www.chaincatcher.com/article/2314698",
-   "time": "2026-12-22 11:31",
-   "ts": 1797910319000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-22 08:25",
@@ -281,15 +290,6 @@
    "time": "2026-12-22 07:08",
    "ts": 1797894495000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-   "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
-   "time": "2026-12-22 05:46",
-   "ts": 1797889599000,
-   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   }
