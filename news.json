@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 21:19",
- "generatedAtMs": 1797945585169,
- "lastAttempt": "2026-12-22 21:19",
- "lastAttemptMs": 1797945585169,
+ "generatedAt": "2026-12-22 21:52",
+ "generatedAtMs": 1797947556441,
+ "lastAttempt": "2026-12-22 21:52",
+ "lastAttemptMs": 1797947556441,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 506
+   "count": 513
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 1,
-  "bear": 1,
-  "neutral": 16,
+  "bear": 0,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,60 @@
    "kind": "okx"
   },
   {
+   "title": "Kraken 母公司 Payward 公布 xPO 平台首批融资企业：Abra 与 Virgo 将发行代币化股份",
+   "url": "https://www.chaincatcher.com/article/2314804",
+   "time": "2026-12-22 21:47",
+   "ts": 1797947273000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BitMine 联合 Coinbase、BNY 等成立后量子联盟，拟推动以太坊验证节点升级",
+   "url": "https://www.chaincatcher.com/article/2314803",
+   "time": "2026-12-22 21:37",
+   "ts": 1797946631000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-22 21:37",
+   "ts": 1797946629000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "GMGN 与链上直播平台 Spark 达成战略合作，Spark 成为其官方直播合作伙伴",
+   "url": "https://www.chaincatcher.com/article/2314802",
+   "time": "2026-12-22 21:34",
+   "ts": 1797946446000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Blockstream 向首批企业推出非托管比特币闪电网络互换服务",
+   "url": "https://www.chaincatcher.com/article/2314799",
+   "time": "2026-12-22 21:27",
+   "ts": 1797946074000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某神秘巨鲸过去 1 个月将 3914 枚 BTC 兑换为逾 12.72 万枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2314797",
+   "time": "2026-12-22 21:25",
+   "ts": 1797945922000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Circle 承诺投入 3 亿美元，与 Variational 合作将永续合约交易引入 Arc",
    "url": "https://www.chaincatcher.com/article/2314794",
    "time": "2026-12-22 21:08",
@@ -204,15 +258,6 @@
    "kind": "news"
   },
   {
-   "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-   "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-22 19:40",
-   "ts": 1797939644000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "币安上线 Kuaishou Technology、Meituan 和 GraniteShares 2x Long NVDA ETF bStocks 交易对",
    "url": "https://www.chaincatcher.com/article/2314781",
    "time": "2026-12-22 19:33",
@@ -244,51 +289,6 @@
    "url": "https://www.chaincatcher.com/article/2314777",
    "time": "2026-12-22 19:07",
    "ts": 1797937669000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国司法部查封 48 个域名，涉庞氏骗局式加密投资平台",
-   "url": "https://www.chaincatcher.com/article/2314771",
-   "time": "2026-12-22 18:15",
-   "ts": 1797934527000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：多个代币出现今日新低，AXTIB 跌超 11%",
-   "url": "https://www.chaincatcher.com/article/2314761",
-   "time": "2026-12-22 17:30",
-   "ts": 1797931817000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "分析师：币安 ETH 未平仓合约增 20%，CVD 仍近月内低点",
-   "url": "https://www.chaincatcher.com/article/2314759",
-   "time": "2026-12-22 16:52",
-   "ts": 1797929524000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：SOL Strategies 再次出售 7 万枚 SOL 套现 403 万美元",
-   "url": "https://www.chaincatcher.com/article/2314756",
-   "time": "2026-12-22 16:37",
-   "ts": 1797928669000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "OKX 永续 ETH 在 1,460.00 美元挂出约 1,825 万美元卖单",
-   "url": "https://www.chaincatcher.com/article/2314754",
-   "time": "2026-12-22 16:31",
-   "ts": 1797928297000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
