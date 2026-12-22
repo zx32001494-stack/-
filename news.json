@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 11:02",
- "generatedAtMs": 1797908529400,
- "lastAttempt": "2026-12-22 11:02",
- "lastAttemptMs": 1797908529400,
+ "generatedAt": "2026-12-22 11:13",
+ "generatedAtMs": 1797909214952,
+ "lastAttempt": "2026-12-22 11:13",
+ "lastAttemptMs": 1797909214952,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "日本大和证券计划于 2027 年开展机构加密货币交易业务",
+   "url": "https://www.chaincatcher.com/article/2314693",
+   "time": "2026-12-22 11:08",
+   "ts": 1797908935000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "代币化资产平台 Formation 推出日本高股息策略代币 fJX",
    "url": "https://www.chaincatcher.com/article/2314686",
    "time": "2026-12-22 10:46",
@@ -244,15 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2314670",
    "time": "2026-12-22 09:57",
    "ts": 1797904678000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：鲸鱼解除质押 13.48 万枚 HYPE，向交易所转入约 487 万美元",
-   "url": "https://www.chaincatcher.com/article/2314666",
-   "time": "2026-12-22 09:31",
-   "ts": 1797903103000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
