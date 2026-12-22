@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 15:58",
- "generatedAtMs": 1797926289755,
- "lastAttempt": "2026-12-22 15:58",
- "lastAttemptMs": 1797926289755,
+ "generatedAt": "2026-12-22 16:12",
+ "generatedAtMs": 1797927158078,
+ "lastAttempt": "2026-12-22 16:12",
+ "lastAttemptMs": 1797927158078,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 495
+   "count": 496
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 3,
-  "bear": 5,
-  "neutral": 14,
+  "bear": 3,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Michael Saylor：“中本聪铠甲”仍是 100% 强度，比特币无需仓促升级",
+   "url": "https://www.chaincatcher.com/article/2314582",
+   "time": "2026-12-22 16:08",
+   "ts": 1797926925000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "币安合约对 INITUSDT U 本位永续合约采用最新价格保护机制",
+   "url": "https://www.chaincatcher.com/article/2314748",
+   "time": "2026-12-22 16:01",
+   "ts": 1797926460000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "币安 Alpha 今日 18:00 开放空投领取并交易，门槛 242 积分",
@@ -255,24 +273,6 @@
    "ts": 1797914700000,
    "source": "The Block",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Robert Kiyosaki：在比特币峰值时卖出，此前承认未在顶部离场",
-   "url": "https://www.chaincatcher.com/article/2314713",
-   "time": "2026-12-22 12:34",
-   "ts": 1797914090000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：当前加密恐慌贪婪指数为 11，处于极度恐慌状态",
-   "url": "https://www.chaincatcher.com/article/2314712",
-   "time": "2026-12-22 12:30",
-   "ts": 1797913846000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
