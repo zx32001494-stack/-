@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 10:40",
- "generatedAtMs": 1797907251489,
- "lastAttempt": "2026-12-22 10:40",
- "lastAttemptMs": 1797907251489,
+ "generatedAt": "2026-12-22 10:51",
+ "generatedAtMs": 1797907891203,
+ "lastAttempt": "2026-12-22 10:51",
+ "lastAttemptMs": 1797907891203,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 475
+   "count": 473
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "代币化资产平台 Formation 推出日本高股息策略代币 fJX",
+   "url": "https://www.chaincatcher.com/article/2314686",
+   "time": "2026-12-22 10:46",
+   "ts": 1797907601000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "韩国上市公司 BitMax 宣布计划出售全部 551.5 枚比特币，股价涨停",
+   "url": "https://www.chaincatcher.com/article/2314685",
+   "time": "2026-12-22 10:42",
+   "ts": 1797907376000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "加密市场普遍下跌，SocialFi 板块领跌近 6%",
    "url": "https://www.chaincatcher.com/article/2314682",
    "time": "2026-12-22 10:28",
@@ -235,24 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2314666",
    "time": "2026-12-22 09:31",
    "ts": 1797903103000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase Derivatives 向 SEC 提交规则修订提案：拟扩大证券期货上市范围",
-   "url": "https://www.chaincatcher.com/article/2314665",
-   "time": "2026-12-22 09:30",
-   "ts": 1797903055000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "路透社：币安爱尔兰公司 2025 年税前利润达 30 亿美元，约为 Coinbase 的两倍",
-   "url": "https://www.chaincatcher.com/article/2314661",
-   "time": "2026-12-22 09:19",
-   "ts": 1797902340000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
