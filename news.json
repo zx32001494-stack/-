@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 05:23",
- "generatedAtMs": 1797974582448,
- "lastAttempt": "2026-12-23 05:23",
- "lastAttemptMs": 1797974582448,
+ "generatedAt": "2026-12-23 05:49",
+ "generatedAtMs": 1797976166898,
+ "lastAttempt": "2026-12-23 05:49",
+ "lastAttemptMs": 1797976166898,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 555
+   "count": 558
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 6,
+  "bull": 7,
   "bear": 3,
-  "neutral": 14,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,48 @@
    "kind": "okx"
   },
   {
+   "title": "Polymarket：比特币 2028 年底前激活抗量子数字签名共识升级概率 84%",
+   "url": "https://www.chaincatcher.com/article/2314870",
+   "time": "2026-12-23 05:33",
+   "ts": 1797975233000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 突破 48000 美元",
+   "url": "https://www.chaincatcher.com/article/2314869",
+   "time": "2026-12-23 05:32",
+   "ts": 1797975150000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+   "time": "2026-12-23 05:25",
+   "ts": 1797974707000,
+   "source": "The Block",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "比特币上涨5%，至47141美元。",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mLTFXTTF0aE1lcXZNdFhaOGdXVlVobjJzSkZiQ2ZQWjBvdnNjNEdTS0g3NGNkOXFsQlh1QmtTYkZTbEtDSlBlR21UY1NudzQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9leTgtUXlyb2ZNVWhYbU1BTzV2OHpzOVNFUjEtbFg5akJkaVlqRG15QTdsOUM3amZEM1Y4YUx1eXJTZ1dyS3lzWkRkZw?oc=5",
    "time": "2026-12-23 05:20",
    "ts": 1797974410000,
    "source": "Google News · 手机新浪网",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币贷款清算风险飙升十倍至20%",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcmU2MVZ2cTAtNmtfRy1aWVVrLW5OaHMzQUFVQ1pGRkF2WXEzTDRaTjFjR3JWX1Rpck9xSTZCZUJLcFI2bklUTzZvd3p0VFVFcUdIVW9ucDdyR0dBM1dfanZCVklpTWFJU3RrMUdXSnJFUkxpUGtvU3JUNFFkVHJ6ZDY1anA?oc=5",
+   "time": "2026-12-23 05:20",
+   "ts": 1797974410000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -164,6 +200,15 @@
    "time": "2026-12-23 05:12",
    "ts": 1797973970000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase、BNY与Kraken加入Bitmine，推动以太坊量子安全升级",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFhMSjJKLXdTRHI0b25DX2VMczNEMTdNR1NZYzJrR1lJdFpIT3Q2THhsNVNtc3B1Z2ZEb2loSUxCVHVVbF9MTWNzX05aREY2bFRNdXN0ZGR4R1FNQ1h5SXJpZWFyN3p4d0FoUTJRZDVFTkJYa2NDREIwc3lQY3dqdVY2Y3Vod0FI?oc=5",
+   "time": "2026-12-23 05:05",
+   "ts": 1797973506000,
+   "source": "Google News · Cryptopolitan",
    "judge": "中性",
    "kind": "news"
   },
@@ -222,42 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "26.53 xJD USDT 现货交易",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2OEp6ai01VkFZUExmekt1OThjdjFPcDFPakVRS05fSV9TdS00c19TWElmTmIwWm1KdFQ4eUZoTHFuRmdNMjVxWU8zaU5XWWx5U0ZkN0dyNnNmcG9YZ0xr?oc=5",
-   "time": "2026-12-23 04:38",
-   "ts": 1797971924000,
-   "source": "Google News · OKX",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "44.528 xTENCENT USDT 现货交易",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JSTQ5TmJRanlLblVnSkNWbEJITFRZa0dzLXpZVnVRWGZwNDNSZ3djcTdPSldmRVlpZXAtQ2tZSkdrT0RtVGFBYjdIRjBpOUhsd1piVlRGQjlZLUw3d21RaDEtTkFNUQ?oc=5",
-   "time": "2026-12-23 04:38",
-   "ts": 1797971924000,
-   "source": "Google News · OKX",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Coinbase 代币化股票单周 DEX 交易量突破 10 亿美元",
-   "url": "https://www.chaincatcher.com/article/2314862",
-   "time": "2026-12-23 04:36",
-   "ts": 1797971819000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Bitmine、Coinbase 与银行业巨头 BNY 组建以太坊后量子联盟",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTjdMOXg1dGI4dXpsek5YVFNyeDhKOGRKRVc2M3F4WGFPaUJna3o5SGozaUJ3eF9HOHFzRkpTSXZmR0g5WVpIeUZXaExoaUk3TGY5aFRuMXotb3pjR2R4UGVoUXpYZ1VSRG81V2VZMHlDUGdnUXdTX2U3VldKUGtUT1A1aXN6bFJWaWpoTFYtUHVqMXROLWdlVDFmWlhmWTc0LV9wdDhPbjA1SHFwTm9hM0NjOTRvTXFNTVlDUEZsbzcyYUlq?oc=5",
-   "time": "2026-12-23 04:35",
-   "ts": 1797971749000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Gemini expands prediction market business as crypto trading slows",
    "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-23 04:29",
@@ -282,15 +291,6 @@
    "ts": 1797959735000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-   "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-22 22:04",
-   "ts": 1797948298000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
