@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 09:59",
- "generatedAtMs": 1797904781577,
- "lastAttempt": "2026-12-22 09:59",
- "lastAttemptMs": 1797904781577,
+ "generatedAt": "2026-12-22 10:19",
+ "generatedAtMs": 1797905976081,
+ "lastAttempt": "2026-12-22 10:19",
+ "lastAttemptMs": 1797905976081,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 463
+   "count": 469
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,103 +33,157 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 1,
-  "bear": 3,
-  "neutral": 14,
+  "overall": "中性",
+  "bull": 3,
+  "bear": 2,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
-   "title": "欧易关于 ZIL 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
-   "time": "2026-12-15 18:35",
-   "ts": 1797330956253,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ACE 异常增发事件的处理公告",
-   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
-   "time": "2026-12-09 18:20",
-   "ts": 1796811611084,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ACE 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
-   "time": "2026-12-09 17:50",
-   "ts": 1796809811163,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
-   "time": "2026-12-02 16:00",
-   "ts": 1796198422056,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 VELODROME 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
-   "time": "2026-10-23 18:30",
-   "ts": 1792751410619,
+   "title": "OKX 关于上线 xTENCENT，xJD 等统一代币化股票现货交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading",
+   "time": "2026-12-21 17:00",
+   "ts": 1797843611049,
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "2026 年末礼品公告",
-   "url": "https://www.okx.com/en-us/help/2026",
-   "time": "2026-10-02 20:06",
-   "ts": 1790942784190,
-   "source": "OKX 公告 · 公告",
+   "title": "欧易关于上线 TradFi 永续合约 VT 以及 CAT 的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-vt-and-cat",
+   "time": "2026-12-21 15:20",
+   "ts": 1797837612808,
+   "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易 WebSocket 8443 端口下线公告",
-   "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
-   "time": "2026-09-30 16:53",
-   "ts": 1790758418444,
-   "source": "OKX 公告 · API",
+   "title": "欧易关于 Exchange OS 上线 xSKHY、xDRAM、xNVDA 及 xMETA 现货交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-exchange-os-spot-trading-pairs-for-xskhy-xdram-xnvda-and-xmeta",
+   "time": "2026-12-21 13:30",
+   "ts": 1797831004804,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 XPTUSD，XPDUSD，XCUUSD X-合约（X-Perp）正式上线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-xptusd-xpdusd-and-xcuusd-commodity-x-perps",
+   "time": "2026-12-17 15:15",
+   "ts": 1797491719895,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易闪赚 Lite上线 Saturn，申购 BTC、OKB、RLUSD 或 STRN 即可瓜分 4,000,000 STRN 奖励",
+   "url": "https://www.okx.com/zh-hans/help/okx-flash-earn-lite-strn-is-now-live-subscribe-btc-okb-rlusd-or-strn-to-share-4000000-strn",
+   "time": "2026-12-17 15:00",
+   "ts": 1797490808825,
+   "source": "OKX 公告 · 活动",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "关于 BTC (Babylon 质押) 链上赚币下线公告",
+   "url": "https://www.okx.com/zh-hans/help/btc-babylon-staking-delisting-from-onchain-earn",
+   "time": "2026-12-16 22:36",
+   "ts": 1797431813367,
+   "source": "OKX 公告 · 赚币借贷",
    "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 DORA、ICX、STORJ、ZEUS、ELF 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
-   "time": "2026-09-23 18:00",
-   "ts": 1790157613684,
+   "title": "欧易关于 Exchange OS 上线 META, MAGS 永续合约的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-exchange-os-perpetual-futures-for-meta-mags",
+   "time": "2026-12-16 19:58",
+   "ts": 1797422314384,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "OKX 关于上线 xKUAISHOU，xBILI 等统一代币化股票现货交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+   "time": "2026-12-16 17:00",
+   "ts": 1797411623858,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于部分币对杠杆下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-several-margin-trading-pairs-20261216",
+   "time": "2026-12-16 16:00",
+   "ts": 1797408020146,
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 部分 USD 现货交易对下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-aeon-usd-spot-trading-pair",
-   "time": "2026-09-23 15:00",
-   "ts": 1790146816439,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
+   "title": "欧易关于上线 TradFi 永续合约 ANDD、ANUU、DAMD 以及 NVD 的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-andd-anuu-damd-and-nvd",
+   "time": "2026-12-16 12:00",
+   "ts": 1797393610295,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于部分 USD 现货交易对下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-selected-usd-spot-trading-pairs",
-   "time": "2026-09-10 19:00",
-   "ts": 1789038013041,
-   "source": "OKX 公告 · 下线",
+   "title": "知情人士：野村旗下加密子公司 Laser Digital 已基本暂停交易活动",
+   "url": "https://www.chaincatcher.com/article/2314677",
+   "time": "2026-12-22 10:14",
+   "ts": 1797905643000,
+   "source": "链捕手",
    "judge": "偏空",
-   "kind": "okx"
+   "kind": "news"
+  },
+  {
+   "title": "加密政策每日观察：香港证监会连发两道重磅通函，不达标持牌法团须有序停止提币，网络安全事件限 12 小时内上报",
+   "url": "https://www.chaincatcher.com/article/2314675",
+   "time": "2026-12-22 10:08",
+   "ts": 1797905325000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitget UEX 日报｜Bitmine结束连续76周增持ETH，Strategy仅用一成筹资款买币，标普与纳指四连涨（2026年12月22日）",
+   "url": "https://www.chaincatcher.com/article/2314674",
+   "time": "2026-12-22 10:06",
+   "ts": 1797905211000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy 再斥资 6,830 万美元增持 1,500 枚 BTC，BitMine 以太坊总持仓正式达到全网供应量 5.00%",
+   "url": "https://www.chaincatcher.com/article/2314673",
+   "time": "2026-12-22 10:06",
+   "ts": 1797905170000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "ETH 近端买盘更厚，Hyperliquid 永续买盘 1,533.19 万美元，比卖盘多 571.61 万美元",
+   "url": "https://www.chaincatcher.com/article/2314672",
+   "time": "2026-12-22 10:02",
+   "ts": 1797904969000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Solana 生态观点市场平台 Morfi 完成 250 万美元融资，Solana Labs 等参投",
+   "url": "https://www.chaincatcher.com/article/2314670",
+   "time": "2026-12-22 09:57",
+   "ts": 1797904678000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：鲸鱼解除质押 13.48 万枚 HYPE，向交易所转入约 487 万美元",
@@ -209,60 +263,6 @@
    "time": "2026-12-22 08:25",
    "ts": 1797899154000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "前 Bitcoin Core 开发者回应谷歌密码学警告",
-   "url": "https://www.chaincatcher.com/article/2314646",
-   "time": "2026-12-22 08:20",
-   "ts": 1797898838000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊开发者：下一阶段将启动运行 7.5 万个验证者的开发网，测试后量子共识迁移",
-   "url": "https://www.chaincatcher.com/article/2314643",
-   "time": "2026-12-22 08:08",
-   "ts": 1797898081000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "投行 Cantor Fitzgerald 下调 Strategy 目标价至 149 美元",
-   "url": "https://www.chaincatcher.com/article/2314641",
-   "time": "2026-12-22 08:05",
-   "ts": 1797897942000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 地址 0xf51763...c032 当前持有 BTC 多单 993.627 枚，名义价值 4,471.92 万美元",
-   "url": "https://www.chaincatcher.com/article/2314639",
-   "time": "2026-12-22 08:00",
-   "ts": 1797897649000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "早报｜以太坊过去 24 小时下跌 3.5%；亚利桑那州参议员 Wendy Rogers 提案允许公共资金配置 10% 虚拟货币",
-   "url": "https://www.chaincatcher.com/article/2314637",
-   "time": "2026-12-22 08:00",
-   "ts": 1797897611000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "永续交易基础设施 Orderly 完成约 300 万美元融资",
-   "url": "https://www.chaincatcher.com/article/2314635",
-   "time": "2026-12-22 07:59",
-   "ts": 1797897569000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
