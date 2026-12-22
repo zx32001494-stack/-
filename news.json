@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 08:39",
- "generatedAtMs": 1797899992253,
- "lastAttempt": "2026-12-22 08:39",
- "lastAttemptMs": 1797899992253,
+ "generatedAt": "2026-12-22 09:03",
+ "generatedAtMs": 1797901419225,
+ "lastAttempt": "2026-12-22 09:03",
+ "lastAttemptMs": 1797901419225,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 2,
-  "neutral": 16,
+  "bear": 3,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Darkfost：稳定币总市值缩水约 300 亿美元，加密市场流动性持续流失",
+   "url": "https://www.chaincatcher.com/article/2314654",
+   "time": "2026-12-22 08:49",
+   "ts": 1797900588000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Genesis 清算最大获赔地址六天向 Coinbase Prime 转移 29,850 枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2314651",
+   "time": "2026-12-22 08:45",
+   "ts": 1797900354000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊联合创始人：AI 访问限制促使重新思考去中心化",
+   "url": "https://www.chaincatcher.com/article/2314650",
+   "time": "2026-12-22 08:43",
+   "ts": 1797900187000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
@@ -262,33 +289,6 @@
    "url": "https://www.chaincatcher.com/article/2314612",
    "time": "2026-12-22 03:35",
    "ts": 1797881746000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：公开密钥地址中的比特币余额一个月减少 156 万枚",
-   "url": "https://www.chaincatcher.com/article/2314611",
-   "time": "2026-12-22 03:32",
-   "ts": 1797881564000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Solana 代币风险评级出炉，BlackRock 与 VanEck 旗下基金风险最低",
-   "url": "https://www.chaincatcher.com/article/2314610",
-   "time": "2026-12-22 03:30",
-   "ts": 1797881428000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：若 BTC 突破 47,011 美元，主流 CEX 累计空单清算强度将达 12.79 亿美元",
-   "url": "https://www.chaincatcher.com/article/2314604",
-   "time": "2026-12-22 02:30",
-   "ts": 1797877828000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
