@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 17:32",
- "generatedAtMs": 1797931920431,
- "lastAttempt": "2026-12-22 17:32",
- "lastAttemptMs": 1797931920431,
+ "generatedAt": "2026-12-22 17:48",
+ "generatedAtMs": 1797932916718,
+ "lastAttempt": "2026-12-22 17:48",
+ "lastAttemptMs": 1797932916718,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -35,12 +35,21 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 4,
-  "neutral": 16,
+  "bear": 6,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
+  {
+   "title": "OKX Wallet 关于 X Layer 浏览器支持抗量子地址识别的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-wallet-announcement-on-post-quantum-address-identification-in-x-layer-explorer",
+   "time": "2026-12-22 17:36",
+   "ts": 1797932219071,
+   "source": "OKX 公告 · Web3",
+   "judge": "中性",
+   "kind": "okx"
+  },
   {
    "title": "关于 三星电子 年末现金分红事件 的处理公告",
    "url": "https://www.okx.com/zh-hans/help/notice-on-the-handling-of-samsung-electronics-year-end-cash-dividend-event",
@@ -123,13 +132,22 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于部分币对杠杆下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-several-margin-trading-pairs-20261216",
-   "time": "2026-12-16 16:00",
-   "ts": 1797408020146,
-   "source": "OKX 公告 · 下线",
+   "title": "数据：多个代币出现今日新低，AXTIB 跌超 11%",
+   "url": "https://www.chaincatcher.com/article/2314761",
+   "time": "2026-12-22 17:30",
+   "ts": 1797931817000,
+   "source": "链捕手",
    "judge": "偏空",
-   "kind": "okx"
+   "kind": "news"
+  },
+  {
+   "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+   "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-22 17:27",
+   "ts": 1797931676000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "分析师：币安 ETH 未平仓合约增 20%，CVD 仍近月内低点",
@@ -258,15 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "以太坊 L2 项目 Eclipse 宣布将关闭主网，并不再进行网络开发",
-   "url": "https://www.chaincatcher.com/article/2314728",
-   "time": "2026-12-22 13:59",
-   "ts": 1797919161000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
    "time": "2026-12-22 12:45",
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-22 08:25",
    "ts": 1797899154000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-   "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-22 07:08",
-   "ts": 1797894495000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
