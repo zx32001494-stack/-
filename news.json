@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 13:32",
- "generatedAtMs": 1797917565705,
- "lastAttempt": "2026-12-22 13:32",
- "lastAttemptMs": 1797917565705,
+ "generatedAt": "2026-12-22 13:49",
+ "generatedAtMs": 1797918558099,
+ "lastAttempt": "2026-12-22 13:49",
+ "lastAttemptMs": 1797918558099,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 3,
   "bear": 6,
-  "neutral": 14,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "以太坊现货 ETF 昨日总净流入 2660 万美元，贝莱德 ETHA 净流入 1460 万美元居首",
+   "url": "https://www.chaincatcher.com/article/2314691",
+   "time": "2026-12-22 13:30",
+   "ts": 1797917403000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "Bitget 股票代币 rToken 累计交易额突破 100 亿美元",
@@ -258,15 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "日本大和证券计划于 2027 年开展机构加密货币交易业务",
-   "url": "https://www.chaincatcher.com/article/2314693",
-   "time": "2026-12-22 11:08",
-   "ts": 1797908935000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-22 08:25",
@@ -285,11 +285,11 @@
    "kind": "news"
   },
   {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-22 06:20",
-   "ts": 1797891625000,
-   "source": "Cointelegraph",
+   "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+   "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+   "time": "2026-12-22 05:46",
+   "ts": 1797889599000,
+   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   }
