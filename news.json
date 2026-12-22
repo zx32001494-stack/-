@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 18:05",
- "generatedAtMs": 1797933905451,
- "lastAttempt": "2026-12-22 18:05",
- "lastAttemptMs": 1797933905451,
+ "generatedAt": "2026-12-22 18:21",
+ "generatedAtMs": 1797934865085,
+ "lastAttempt": "2026-12-22 18:21",
+ "lastAttemptMs": 1797934865085,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 496
+   "count": 498
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 6,
+  "bull": 3,
+  "bear": 5,
   "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "美国司法部查封 48 个域名，涉庞氏骗局式加密投资平台",
+   "url": "https://www.chaincatcher.com/article/2314771",
+   "time": "2026-12-22 18:15",
+   "ts": 1797934527000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+   "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-22 18:14",
+   "ts": 1797934455000,
+   "source": "Cointelegraph",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "数据：多个代币出现今日新低，AXTIB 跌超 11%",
@@ -258,15 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币现货 ETF 昨日总净流出 2.17 亿美元，贝莱德 IBIT 净流出 1.02 亿美元居首",
-   "url": "https://www.chaincatcher.com/article/2314690",
-   "time": "2026-12-22 14:00",
-   "ts": 1797919201000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-22 14:00",
@@ -282,15 +291,6 @@
    "ts": 1797914700000,
    "source": "The Block",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-   "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-22 08:25",
-   "ts": 1797899154000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
