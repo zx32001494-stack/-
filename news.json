@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 23:09",
- "generatedAtMs": 1797952168294,
- "lastAttempt": "2026-12-22 23:09",
- "lastAttemptMs": 1797952168294,
+ "generatedAt": "2026-12-22 23:26",
+ "generatedAtMs": 1797953176145,
+ "lastAttempt": "2026-12-22 23:26",
+ "lastAttemptMs": 1797953176145,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 528
+   "count": 530
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "TON Strategy CFO 兼 COO 与总法律顾问将于 2027 年 1 月 31 日离任",
+   "url": "https://www.chaincatcher.com/article/2314826",
+   "time": "2026-12-22 23:18",
+   "ts": 1797952730000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Aragon 推出后量子多签安全方案：已在以太坊及 Polygon 上线",
@@ -262,15 +271,6 @@
    "url": "https://www.chaincatcher.com/article/2314797",
    "time": "2026-12-22 21:25",
    "ts": 1797945922000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Circle 承诺投入 3 亿美元，与 Variational 合作将永续合约交易引入 Arc",
-   "url": "https://www.chaincatcher.com/article/2314794",
-   "time": "2026-12-22 21:08",
-   "ts": 1797944927000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
