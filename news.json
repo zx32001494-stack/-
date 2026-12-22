@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-23 04:36",
- "generatedAtMs": 1797971764234,
- "lastAttempt": "2026-12-23 04:36",
- "lastAttemptMs": 1797971764234,
- "fetchOk": false,
- "partial": true,
+ "generatedAt": "2026-12-23 04:52",
+ "generatedAtMs": 1797972765868,
+ "lastAttempt": "2026-12-23 04:52",
+ "lastAttemptMs": 1797972765868,
+ "fetchOk": true,
+ "partial": false,
  "sources": [
   {
    "name": "OKX 官方公告",
@@ -14,12 +14,12 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 549
+   "count": 551
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "count": 100
   },
   {
    "name": "Cointelegraph",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 2,
-  "bear": 2,
-  "neutral": 19,
+  "overall": "偏空",
+  "bull": 3,
+  "bear": 7,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "After a 65% drop from its peak, Bitcoin bears expect the price to plummet by more than 70% further.",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcllZRVQtYnBxRWxndV9VQ3RZSWVTb2hCQkdFSTI5Rk9aZ0ZmTmlZdUpwc3VzeGx0MGx5V0xLQmQwU0hDRGQzX2FJNFlMRVJLTUJhR09KdE5EWmVWaG8zdW5kckxOTXNZWFkyTkQ3UHlQcUpHWG1Ha1dwNWVMSW1obnl0TUZaV0ZQN3BNNXNQeVJ4NGdZeGRmUw?oc=5",
+   "time": "2026-12-23 04:39",
+   "ts": 1797971986000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "26.53 xJD USDT 现货交易",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2OEp6ai01VkFZUExmekt1OThjdjFPcDFPakVRS05fSV9TdS00c19TWElmTmIwWm1KdFQ4eUZoTHFuRmdNMjVxWU8zaU5XWWx5U0ZkN0dyNnNmcG9YZ0xr?oc=5",
+   "time": "2026-12-23 04:38",
+   "ts": 1797971924000,
+   "source": "Google News · OKX",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "44.528 xTENCENT USDT 现货交易",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JSTQ5TmJRanlLblVnSkNWbEJITFRZa0dzLXpZVnVRWGZwNDNSZ3djcTdPSldmRVlpZXAtQ2tZSkdrT0RtVGFBYjdIRjBpOUhsd1piVlRGQjlZLUw3d21RaDEtTkFNUQ?oc=5",
+   "time": "2026-12-23 04:38",
+   "ts": 1797971924000,
+   "source": "Google News · OKX",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Coinbase 代币化股票单周 DEX 交易量突破 10 亿美元",
+   "url": "https://www.chaincatcher.com/article/2314862",
+   "time": "2026-12-23 04:36",
+   "ts": 1797971819000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Bitmine、Coinbase 与银行业巨头 BNY 组建以太坊后量子联盟",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTjdMOXg1dGI4dXpsek5YVFNyeDhKOGRKRVc2M3F4WGFPaUJna3o5SGozaUJ3eF9HOHFzRkpTSXZmR0g5WVpIeUZXaExoaUk3TGY5aFRuMXotb3pjR2R4UGVoUXpYZ1VSRG81V2VZMHlDUGdnUXdTX2U3VldKUGtUT1A1aXN6bFJWaWpoTFYtUHVqMXROLWdlVDFmWlhmWTc0LV9wdDhPbjA1SHFwTm9hM0NjOTRvTXFNTVlDUEZsbzcyYUlq?oc=5",
+   "time": "2026-12-23 04:35",
+   "ts": 1797971749000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Gemini expands prediction market business as crypto trading slows",
    "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-23 04:29",
@@ -150,12 +195,39 @@
    "kind": "news"
   },
   {
+   "title": "比特币升破46000美元，日内涨2.33%。",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UNUpFbTRidjRjWTcycFhtcGxmTXFMQTBKQ2wyblhvTTF3cklKd0huLURzOGpOVXJkRGgxSmRLWUhMT2RzOG83RHV4SQ?oc=5",
+   "time": "2026-12-23 04:26",
+   "ts": 1797971177000,
+   "source": "Google News · 手机新浪网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：BTC 突破 46000 美元",
    "url": "https://www.chaincatcher.com/article/2314858",
    "time": "2026-12-23 04:26",
    "ts": 1797971174000,
    "source": "链捕手",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Metis重新开放以太坊跨链桥，承诺补偿用户损失",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaFFzT2d0YTNrS1hmLWlneVU5TXdhcExOWTBrY2dFVDBwVDNoOGNrdDJZQ2Y3clpVZEhQR1VLZVVrcndDQnVzc2xHUWhTVWJnbVlXbjFTLTVqX2VMWXpZLTlUaFBEVGRNQ19CNUlua195TWZsamV2SzR4OWRQWlR5Uk5JbTNwNnR4OVNKYjBQTQ?oc=5",
+   "time": "2026-12-23 04:00",
+   "ts": 1797969600000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "较巅峰跌65%后，比特币空头预计币价还会大跌超七成",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8yTE1EMDBQOHdDSlNZWEx2bUt4TTJ5UnBBQlFuUkJyVVNlazVCczBjNjdRVU56VE9GNkdWRHVBZDZSN0llUTRVZVpB?oc=5",
+   "time": "2026-12-23 03:53",
+   "ts": 1797969180000,
+   "source": "Google News · 全天候科技",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -168,21 +240,39 @@
    "kind": "news"
   },
   {
-   "title": "OpenRouter 支持 AI 代理用稳定币购买 Credits",
-   "url": "https://www.chaincatcher.com/article/2314848",
-   "time": "2026-12-23 01:25",
-   "ts": 1797960344000,
-   "source": "链捕手",
+   "title": "比特币ETF资金净流出2.17亿美元，12月流出近20亿美元",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzdoMlZWZkkybklKdjY2NjhUMnUtNnMxLUtkcWtfbkstWDQybEZ6dGxfUDdCRVdYTlRNdmNMbkxwS2VSZHRHOEpQTWR2UEI3cGl3SEVwazk4WGNaMkxKSkpHX0Y2eTJuWUotM1RuVHdiZkNBbTlUQ0dJUmE0ZnNyc3pYQ1R6TExldjh1TFFYZTJNYlJEdndhZmFnS1pKSTB5T1RIMFhNbHJhbjdhUUN1YjRGc2JfMHJVbk1fWDEzTndkUQ?oc=5",
+   "time": "2026-12-23 03:26",
+   "ts": 1797967571000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "196篇开发者论坛帖子揭示比特币加密领域日益加深的分歧",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUm84RUJYZExVZFczdzZZSHpTd0NPeXJEbTB1QzlMb0dKNWlWSmREcFhiLUpocmJiUUx4cFYyVWs0cmxvMmRIR29nbzZ3d3FSaVViQTJSN1BYZU03M3BBazlCNnltdGZIUEI2bWJPaTZ4cWJmNnM0ZTd0RXR5TnZoUFBEdF81ZlNKZXVxUVZJd0JfVWhpRzZZbVg5MS1kamp3M1RKMWh5VWJLeTB2UXExVU12R3hzSlcyWG9ORi1hTHBBWjRaTHVGdjJMTQ?oc=5",
+   "time": "2026-12-23 03:26",
+   "ts": 1797967570000,
+   "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "Coinbase 宣布进入 Code Red：数十亿美元数字资产转移至一次性钱包",
-   "url": "https://www.chaincatcher.com/article/2314847",
-   "time": "2026-12-23 01:21",
-   "ts": 1797960110000,
-   "source": "链捕手",
-   "judge": "中性",
+   "title": "比特币价格在4.6万美元下方徘徊，Wintermute警告称可能跌破4万美元",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSlhvQUkwUzJ0d3Y4UzM5VUNjblQwbkhwbmVmSnA4dEY5R0hreHhaQlJZdjZuYmlIY2xRb3FGZlZOZVpoc1BjR3dqMnFKNUJKeTJiS1puWXo0bVFJMHVvSF9mWDdTNkNIMjdVU2t0Z2ZoS0V2MW5GZWFVMklIbVJxaUw2NlBHTHZySzBteTdsXzlicmFva3dyTkxqdllWaDdEcHpVSnE4RF9SbjZ0ZFlfZ0FZSXo4WTVEVFc2X3N0ckVUcWJZQUthSm9DNE5INjNTby1ieFAtSnBjRzlzQkFSQmtPcVprVld2Vnc?oc=5",
+   "time": "2026-12-23 03:24",
+   "ts": 1797967496000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币或首次连续两年收跌 美国现货ETF年内净流出74亿美元",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXR6MkM4RlozM0ZpTGhJM3V0Qmw0a0F4ZGxPejF1R3pDenZRVERkQ3h4TlZOdXNlOXdfdldhV0l0Qi1XNmFxbGx6SHpCM3hFaDRUMlUxNk1HUFhJMGhZRnFnMDR3d0VfcUpJd3JYMHpmN0FBVDlsV0Fsbm5BQlpGeTZB?oc=5",
+   "time": "2026-12-23 03:24",
+   "ts": 1797967440000,
+   "source": "Google News · 新浪网",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -192,96 +282,6 @@
    "ts": 1797959735000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：比特币 OG Garrett Jin 过去 2 天从币安累计提取 2.55 亿枚 USDT，过去 1 小时再提 5500 万枚",
-   "url": "https://www.chaincatcher.com/article/2314845",
-   "time": "2026-12-23 01:14",
-   "ts": 1797959688000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 爆赚交易员持有价值约 1,589 万美元 ANT 多单",
-   "url": "https://www.chaincatcher.com/article/2314839",
-   "time": "2026-12-23 00:16",
-   "ts": 1797956211000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸再度向币安和 OKX 存入 6 万枚 HYPE，约合 393 万美元",
-   "url": "https://www.chaincatcher.com/article/2314832",
-   "time": "2026-12-22 23:45",
-   "ts": 1797954320000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "TON Strategy CFO 兼 COO 与总法律顾问将于 2027 年 1 月 31 日离任",
-   "url": "https://www.chaincatcher.com/article/2314826",
-   "time": "2026-12-22 23:18",
-   "ts": 1797952730000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Aragon 推出后量子多签安全方案：已在以太坊及 Polygon 上线",
-   "url": "https://www.chaincatcher.com/article/2314825",
-   "time": "2026-12-22 23:01",
-   "ts": 1797951717000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Solana 基金会 CPO 披露 2027 目标：500 亿美元 RWA 与 250 亿美元稳定币",
-   "url": "https://www.chaincatcher.com/article/2314822",
-   "time": "2026-12-22 22:51",
-   "ts": 1797951105000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Solana：租金支付耗时从 SWIFT 的数天缩短至 Solana 数秒",
-   "url": "https://www.chaincatcher.com/article/2314821",
-   "time": "2026-12-22 22:49",
-   "ts": 1797950989000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Vitalik 提出“私有账户抽象”方案，兼顾多账户安全管理与链上隐私保护",
-   "url": "https://www.chaincatcher.com/article/2314820",
-   "time": "2026-12-22 22:39",
-   "ts": 1797950386000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：贝莱德 ETF 地址将逾 2378 枚 BTC 转入 Coinbase Prime",
-   "url": "https://www.chaincatcher.com/article/2314816",
-   "time": "2026-12-22 22:32",
-   "ts": 1797949969000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "KBW 将 Coinbase 评级下调至“与大盘持平”，目标价下调至 104 美元",
-   "url": "https://www.chaincatcher.com/article/2314815",
-   "time": "2026-12-22 22:31",
-   "ts": 1797949887000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
