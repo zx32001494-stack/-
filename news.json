@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 11:25",
- "generatedAtMs": 1797909911834,
- "lastAttempt": "2026-12-22 11:25",
- "lastAttemptMs": 1797909911834,
+ "generatedAt": "2026-12-22 12:49",
+ "generatedAtMs": 1797914940002,
+ "lastAttempt": "2026-12-22 12:49",
+ "lastAttemptMs": 1797914940002,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 472
+   "count": 480
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,13 +34,22 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 5,
-  "neutral": 13,
+  "bull": 1,
+  "bear": 7,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
+  {
+   "title": "关于 三星电子 年末现金分红事件 的处理公告",
+   "url": "https://www.okx.com/zh-hans/help/notice-on-the-handling-of-samsung-electronics-year-end-cash-dividend-event",
+   "time": "2026-12-22 11:46",
+   "ts": 1797911200733,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
   {
    "title": "OKX 关于上线 xTENCENT，xJD 等统一代币化股票现货交易的公告",
    "url": "https://www.okx.com/zh-hans/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading",
@@ -123,13 +132,103 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于上线 TradFi 永续合约 ANDD、ANUU、DAMD 以及 NVD 的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-andd-anuu-damd-and-nvd",
-   "time": "2026-12-16 12:00",
-   "ts": 1797393610295,
-   "source": "OKX 公告 · 上新",
+   "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+   "time": "2026-12-22 12:45",
+   "ts": 1797914700000,
+   "source": "The Block",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Robert Kiyosaki：在比特币峰值时卖出，此前承认未在顶部离场",
+   "url": "https://www.chaincatcher.com/article/2314713",
+   "time": "2026-12-22 12:34",
+   "ts": 1797914090000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：当前加密恐慌贪婪指数为 11，处于极度恐慌状态",
+   "url": "https://www.chaincatcher.com/article/2314712",
+   "time": "2026-12-22 12:30",
+   "ts": 1797913846000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "美国 SOL 现货 ETF 昨日总净流出 639.03 万美元，Bitwise BSOL 净流出 650.21 万美元居首",
+   "url": "https://www.chaincatcher.com/article/2314692",
+   "time": "2026-12-22 12:30",
+   "ts": 1797913804000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某巨鲸向 4 家交易平台累计转入 54 万枚 SOL，价值约 3090 万美元",
+   "url": "https://www.chaincatcher.com/article/2314711",
+   "time": "2026-12-22 12:09",
+   "ts": 1797912540000,
+   "source": "链捕手",
    "judge": "中性",
-   "kind": "okx"
+   "kind": "news"
+  },
+  {
+   "title": "Hyperliquid 地址 0xf08193...e39e 开出 BTC 多单 480.856 枚，名义价值 2,205.61 万美元",
+   "url": "https://www.chaincatcher.com/article/2314710",
+   "time": "2026-12-22 12:03",
+   "ts": 1797912232000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：若 ETH 跌破 1,432 美元，主流 CEX 累计多单清算强度将达 4.82 亿美元",
+   "url": "https://www.chaincatcher.com/article/2314707",
+   "time": "2026-12-22 12:00",
+   "ts": 1797912030000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "OKX Star 反驳有关 10 项交易所安全漏洞的报告",
+   "url": "https://www.chaincatcher.com/article/2314704",
+   "time": "2026-12-22 11:50",
+   "ts": 1797911447000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Cantor Fitzgerald：将 MARA 评级下调至中性，警告比特币矿业盈利恶化及债务风险",
+   "url": "https://www.chaincatcher.com/article/2314702",
+   "time": "2026-12-22 11:45",
+   "ts": 1797911101000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Lucid、以太坊基金会及 Succinct 合作推出 Sekisho，并发布 ERC-8551 草案",
+   "url": "https://www.chaincatcher.com/article/2314699",
+   "time": "2026-12-22 11:36",
+   "ts": 1797910583000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "币安合约将上线 U 本位和币本位次季 0625 交割合约",
+   "url": "https://www.chaincatcher.com/article/2314698",
+   "time": "2026-12-22 11:31",
+   "ts": 1797910319000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "日本大和证券计划于 2027 年开展机构加密货币交易业务",
@@ -168,96 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "数据：持仓一年亏损 1676.2 万美元，某地址六小时卖出 1695 万美元 WBTC 和 stETH",
-   "url": "https://www.chaincatcher.com/article/2314681",
-   "time": "2026-12-22 10:26",
-   "ts": 1797906410000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美国 NEAR、HYPE 现货 ETF 单日合计净流入 313.44 万美元",
-   "url": "https://www.chaincatcher.com/article/2314680",
-   "time": "2026-12-22 10:23",
-   "ts": 1797906236000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：两个地址共抛售 4963 枚 ETH 和 4426 枚 stETH，价值分别为 736 万美元和 647 万美元",
-   "url": "https://www.chaincatcher.com/article/2314679",
-   "time": "2026-12-22 10:21",
-   "ts": 1797906112000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：NMTD 过去 2 小时平仓 959.68 枚比特币多单，亏损 14.6 万美元，仍持有 9700 万美元头寸",
-   "url": "https://www.chaincatcher.com/article/2314678",
-   "time": "2026-12-22 10:20",
-   "ts": 1797906052000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "知情人士：野村旗下加密子公司 Laser Digital 已基本暂停交易活动",
-   "url": "https://www.chaincatcher.com/article/2314677",
-   "time": "2026-12-22 10:14",
-   "ts": 1797905643000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "加密政策每日观察：香港证监会连发两道重磅通函，不达标持牌法团须有序停止提币，网络安全事件限 12 小时内上报",
-   "url": "https://www.chaincatcher.com/article/2314675",
-   "time": "2026-12-22 10:08",
-   "ts": 1797905325000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget UEX 日报｜Bitmine结束连续76周增持ETH，Strategy仅用一成筹资款买币，标普与纳指四连涨（2026年12月22日）",
-   "url": "https://www.chaincatcher.com/article/2314674",
-   "time": "2026-12-22 10:06",
-   "ts": 1797905211000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy 再斥资 6,830 万美元增持 1,500 枚 BTC，BitMine 以太坊总持仓正式达到全网供应量 5.00%",
-   "url": "https://www.chaincatcher.com/article/2314673",
-   "time": "2026-12-22 10:06",
-   "ts": 1797905170000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "ETH 近端买盘更厚，Hyperliquid 永续买盘 1,533.19 万美元，比卖盘多 571.61 万美元",
-   "url": "https://www.chaincatcher.com/article/2314672",
-   "time": "2026-12-22 10:02",
-   "ts": 1797904969000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Solana 生态观点市场平台 Morfi 完成 250 万美元融资，Solana Labs 等参投",
-   "url": "https://www.chaincatcher.com/article/2314670",
-   "time": "2026-12-22 09:57",
-   "ts": 1797904678000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-22 08:25",
@@ -281,15 +290,6 @@
    "time": "2026-12-22 06:20",
    "ts": 1797891625000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-   "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
-   "time": "2026-12-22 05:46",
-   "ts": 1797889599000,
-   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   }
