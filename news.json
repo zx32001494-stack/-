@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 06:05",
- "generatedAtMs": 1797977110016,
- "lastAttempt": "2026-12-23 06:05",
- "lastAttemptMs": 1797977110016,
+ "generatedAt": "2026-12-23 06:32",
+ "generatedAtMs": 1797978743465,
+ "lastAttempt": "2026-12-23 06:32",
+ "lastAttemptMs": 1797978743465,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 8,
+  "bull": 7,
   "bear": 2,
-  "neutral": 13,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：BTC 突破 49000 美元",
+   "url": "https://www.chaincatcher.com/article/2314873",
+   "time": "2026-12-23 06:23",
+   "ts": 1797978183000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Anthropic公开密码学研究GitHub仓库，涉及比特币与Zcash后量子密码升级",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jVUJOdTNlVEI4QkFhZXZoZTJtdEFzN3JRZmE1Q21TdV9CVUhIUDRoemtLcjZWdGNBNWhrbkZuZGs5Mi1MWUxBMkNSN21ScDNjUEk1R0N3?oc=5",
+   "time": "2026-12-23 06:15",
+   "ts": 1797977700000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币 2027 年展望：ETF 资金撤退、Strategy 被迫卖币、矿企转向 AI，谁来接棒买入？",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11NlY3NTVQSHVSVkJtV1M5OTJ2MGdqUDM4R2hnbEFZdEU1UTgxZjVpakJiRGlLQnc5c2tIRU96YlRmNnJVRloyRkhB?oc=5",
+   "time": "2026-12-23 06:08",
+   "ts": 1797977319000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "数据：ETH 突破 1550 美元",
@@ -231,39 +258,12 @@
    "kind": "news"
   },
   {
-   "title": "为什么比特币价格今天上涨了 5.1%？",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMDlPZDBjWVNYakJvOEY3c205YUt3cExadlVudXJLdzMtN3lxTTE0R2h5cWtucWJvRmVqTDVrQVJqTmhSeG5iVkJrbVp1ekQzXzkzX3lIakFXT1Vwb0d5NjlLS2ZXQWpKNnhMcHF5S2dLdThBMXBjbDFSVVU1QXUxOEhaQXRGNEV6YU4za2ZpNm1Fb290NGJtTnNZaGhuSW1HT01hWQ?oc=5",
-   "time": "2026-12-23 05:02",
-   "ts": 1797973375000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Climbs Above $46,000 But Sustained Rebound Remains Elusive -- 2nd Update",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWktSV1pwR00yOTJoSEZ6SmtsckpGVVhfQWh6YzB2SmlZRTdRSEFabXpRanlTUXZQcy14MHlTczJMenAxM0lWR3dHM0lDMzVYU0tDNmZVXzNWYVpFYlZ3RGtwWGdkcEZ5SUctSDhhT1M0eDVIcWxSbU9wNzg2TlVMd1g1dnFpWFZZd0cySi1IQUw0enFXNkFSeDgwZFVLOGxVeEpsNkJjSk55VWJ6?oc=5",
-   "time": "2026-12-23 04:59",
-   "ts": 1797973140000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币重回4.7万美元，24小时涨超5%",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCZWpzaFFNZC1XNVBMT2tYVm5xQmxHZE9DV2V6TGR2bU81d0pSRHlsTGxhYnh3X2lBdTZES1pnRk5mZnlQR29fcEE2azd4TE1udzJF?oc=5",
-   "time": "2026-12-23 04:55",
-   "ts": 1797972915000,
-   "source": "Google News · 大河财立方",
+   "title": "BTC记录报价为47,016.00美元，周回报率与月回报率方向相反| 头条资讯",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Pd3RfM1RrT3Y2Wm0zNnNxN29Bekp3cjJtcG1Hem9SaDhuZGNaaTVJVXFZenFzQVlkUDdoWjhlQTY0U1ZEVDdKUjJQWWQ0ZDMyQ1NZN3I1R25PSnl6cnBxbVZQMlpwSFZtMWEyb1BFeGw0NHJl?oc=5",
+   "time": "2026-12-23 05:03",
+   "ts": 1797973380000,
+   "source": "Google News · CoinMarketCap",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 突破 47000 美元",
-   "url": "https://www.chaincatcher.com/article/2314865",
-   "time": "2026-12-23 04:51",
-   "ts": 1797972686000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
