@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 14:37",
- "generatedAtMs": 1797921445275,
- "lastAttempt": "2026-12-22 14:37",
- "lastAttemptMs": 1797921445275,
+ "generatedAt": "2026-12-22 14:53",
+ "generatedAtMs": 1797922410934,
+ "lastAttempt": "2026-12-22 14:53",
+ "lastAttemptMs": 1797922410934,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 496
+   "count": 495
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 3,
-  "bear": 4,
-  "neutral": 15,
+  "bear": 5,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "数据：ETH 跌破 1450 美元",
+   "url": "https://www.chaincatcher.com/article/2314736",
+   "time": "2026-12-22 14:42",
+   "ts": 1797921758000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "越南 Sovico Group 探索在 Solana 上开展资产代币化",
@@ -262,15 +271,6 @@
    "url": "https://www.chaincatcher.com/article/2314711",
    "time": "2026-12-22 12:09",
    "ts": 1797912540000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 地址 0xf08193...e39e 开出 BTC 多单 480.856 枚，名义价值 2,205.61 万美元",
-   "url": "https://www.chaincatcher.com/article/2314710",
-   "time": "2026-12-22 12:03",
-   "ts": 1797912232000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
