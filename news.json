@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 16:12",
- "generatedAtMs": 1797927158078,
- "lastAttempt": "2026-12-22 16:12",
- "lastAttemptMs": 1797927158078,
+ "generatedAt": "2026-12-22 16:23",
+ "generatedAtMs": 1797927803724,
+ "lastAttempt": "2026-12-22 16:23",
+ "lastAttemptMs": 1797927803724,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 496
+   "count": 498
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 3,
-  "bear": 3,
-  "neutral": 16,
+  "bear": 4,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Looputo：检测到合约异常活动，已将系统 LTV 设为 0 并更新 Keeper 地址",
+   "url": "https://www.chaincatcher.com/article/2314750",
+   "time": "2026-12-22 16:18",
+   "ts": 1797927529000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Michael Saylor：“中本聪铠甲”仍是 100% 强度，比特币无需仓促升级",
@@ -253,15 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2314716",
    "time": "2026-12-22 12:50",
    "ts": 1797915001000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Web3 自营交易平台 AlphaGem 正式上线：通过透明规则和链上结算重建信任",
-   "url": "https://www.chaincatcher.com/article/2314715",
-   "time": "2026-12-22 12:47",
-   "ts": 1797914865000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
