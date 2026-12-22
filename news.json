@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 08:28",
- "generatedAtMs": 1797899320741,
- "lastAttempt": "2026-12-22 08:28",
- "lastAttemptMs": 1797899320741,
+ "generatedAt": "2026-12-22 08:39",
+ "generatedAtMs": 1797899992253,
+ "lastAttempt": "2026-12-22 08:39",
+ "lastAttemptMs": 1797899992253,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 464
+   "count": 460
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+   "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-22 08:25",
+   "ts": 1797899154000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "前 Bitcoin Core 开发者回应谷歌密码学警告",
@@ -272,15 +281,6 @@
    "time": "2026-12-22 03:30",
    "ts": 1797881428000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-   "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-22 03:25",
-   "ts": 1797881126000,
-   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   },
