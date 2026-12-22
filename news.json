@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 07:55",
- "generatedAtMs": 1797897346593,
- "lastAttempt": "2026-12-22 07:55",
- "lastAttemptMs": 1797897346593,
+ "generatedAt": "2026-12-22 08:18",
+ "generatedAtMs": 1797898683059,
+ "lastAttempt": "2026-12-22 08:18",
+ "lastAttemptMs": 1797898683059,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 458
+   "count": 464
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 0,
-  "bear": 2,
-  "neutral": 16,
+  "bear": 1,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,51 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "以太坊开发者：下一阶段将启动运行 7.5 万个验证者的开发网，测试后量子共识迁移",
+   "url": "https://www.chaincatcher.com/article/2314643",
+   "time": "2026-12-22 08:08",
+   "ts": 1797898081000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "投行 Cantor Fitzgerald 下调 Strategy 目标价至 149 美元",
+   "url": "https://www.chaincatcher.com/article/2314641",
+   "time": "2026-12-22 08:05",
+   "ts": 1797897942000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Hyperliquid 地址 0xf51763...c032 当前持有 BTC 多单 993.627 枚，名义价值 4,471.92 万美元",
+   "url": "https://www.chaincatcher.com/article/2314639",
+   "time": "2026-12-22 08:00",
+   "ts": 1797897649000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "早报｜以太坊过去 24 小时下跌 3.5%；亚利桑那州参议员 Wendy Rogers 提案允许公共资金配置 10% 虚拟货币",
+   "url": "https://www.chaincatcher.com/article/2314637",
+   "time": "2026-12-22 08:00",
+   "ts": 1797897611000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "永续交易基础设施 Orderly 完成约 300 万美元融资",
+   "url": "https://www.chaincatcher.com/article/2314635",
+   "time": "2026-12-22 07:59",
+   "ts": 1797897569000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Wintermute：圣诞节前对比特币维持谨慎，预计 4.25 万至 4.8 万美元震荡",
@@ -246,51 +291,6 @@
    "ts": 1797876630000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hazel 向美国银行开放代币化存款网络",
-   "url": "https://www.chaincatcher.com/article/2314599",
-   "time": "2026-12-22 01:50",
-   "ts": 1797875429000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "SynFutures 在 Base 遭攻击，约 61 万枚 USDC 被转入单一钱包",
-   "url": "https://www.chaincatcher.com/article/2314598",
-   "time": "2026-12-22 01:20",
-   "ts": 1797873652000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bubblemaps：Cented 关联钱包推出超 1.4 万枚代币，获利 200 万美元",
-   "url": "https://www.chaincatcher.com/article/2314597",
-   "time": "2026-12-22 01:09",
-   "ts": 1797872984000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：监测到 7,000 万 USDT 转出 Binance",
-   "url": "https://www.chaincatcher.com/article/2314594",
-   "time": "2026-12-22 00:15",
-   "ts": 1797869706000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "过去 24 小时全网合约爆仓 2.67 亿美元，主爆多单",
-   "url": "https://www.chaincatcher.com/article/2314592",
-   "time": "2026-12-21 23:37",
-   "ts": 1797867425000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
