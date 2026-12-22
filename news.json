@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 01:19",
- "generatedAtMs": 1797959979998,
- "lastAttempt": "2026-12-23 01:19",
- "lastAttemptMs": 1797959979998,
+ "generatedAt": "2026-12-23 01:34",
+ "generatedAtMs": 1797960873664,
+ "lastAttempt": "2026-12-23 01:34",
+ "lastAttemptMs": 1797960873664,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 536
+   "count": 539
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 0,
-  "bear": 1,
-  "neutral": 22,
+  "bear": 2,
+  "neutral": 21,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "OpenRouter 支持 AI 代理用稳定币购买 Credits",
+   "url": "https://www.chaincatcher.com/article/2314848",
+   "time": "2026-12-23 01:25",
+   "ts": 1797960344000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase 宣布进入 Code Red：数十亿美元数字资产转移至一次性钱包",
+   "url": "https://www.chaincatcher.com/article/2314847",
+   "time": "2026-12-23 01:21",
+   "ts": 1797960110000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+   "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-23 01:15",
+   "ts": 1797959735000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "数据：比特币 OG Garrett Jin 过去 2 天从币安累计提取 2.55 亿枚 USDT，过去 1 小时再提 5500 万枚",
@@ -249,24 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "Kraken 母公司 Payward 公布 xPO 平台首批融资企业：Abra 与 Virgo 将发行代币化股份",
-   "url": "https://www.chaincatcher.com/article/2314804",
-   "time": "2026-12-22 21:47",
-   "ts": 1797947273000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BitMine 联合 Coinbase、BNY 等成立后量子联盟，拟推动以太坊验证节点升级",
-   "url": "https://www.chaincatcher.com/article/2314803",
-   "time": "2026-12-22 21:37",
-   "ts": 1797946631000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-22 21:37",
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-22 21:00",
    "ts": 1797944400000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
-   "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-22 20:21",
-   "ts": 1797942110000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
