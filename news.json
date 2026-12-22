@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 06:52",
- "generatedAtMs": 1797979954531,
- "lastAttempt": "2026-12-23 06:52",
- "lastAttemptMs": 1797979954531,
+ "generatedAt": "2026-12-23 07:02",
+ "generatedAtMs": 1797980558783,
+ "lastAttempt": "2026-12-23 07:02",
+ "lastAttemptMs": 1797980558783,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 560
+   "count": 561
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：Token Terminal：Tempo 稳定币市值从不足 2.5 亿美元增至 11 亿美元",
+   "url": "https://www.chaincatcher.com/article/2314875",
+   "time": "2026-12-23 06:58",
+   "ts": 1797980281000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "AI巨头出手研究抗量子技术 比特币大涨7%",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zOWlQdTlZbzRpa1JBaUhYYV9KaTFVWlh1aVNpdm05UXNuVGp5VDJXLWk5ZWlxRzN0U1YzU2hsbzJKdkNlQURVbzZIcFBBaFF0MlhDRFh3VDZqQzRxb2JkcnkxZU9QQzdv?oc=5",
+   "time": "2026-12-23 06:54",
+   "ts": 1797980091000,
+   "source": "Google News · 文学城",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "Here’s what happened in crypto today",
@@ -255,24 +273,6 @@
    "ts": 1797974410000,
    "source": "Google News · Cryptopolitan",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币短线走强，Anthropic在GitHub发布量子报告",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOWFVREo1bG80QmdLZW1WNDkwUUdiQUdnaFhqOGE1WEpDQ0stVlItZVVtYzl0ekhvYnktQmFmZ1JXRUhaVU8xUklaS19tQ3c5d0Z1d2lKVkN6UTFFVXFqZklfcmhQM0xucjZib2tpTDY2SWpFUWVNVVhxdHI5V3BlU0JhSVVzMmdMYjN4U3NCaTJ3ZHE2Y3pQeFRzcHRSZzhSTWl0ZERwYw?oc=5",
-   "time": "2026-12-23 05:18",
-   "ts": 1797974336000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币短线大涨，Anthropic在GitHub发布量子报告",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1YWpocVJfemxwanI1U2I4Qmd0M0NGeWxyY1E1bzEtSHpMcENIZzhYMVFtNzRxRHJlYW1yWHZrYzVwREI0NkpCSTRR?oc=5",
-   "time": "2026-12-23 05:17",
-   "ts": 1797974220000,
-   "source": "Google News · 全天候科技",
-   "judge": "偏多",
    "kind": "news"
   },
   {
