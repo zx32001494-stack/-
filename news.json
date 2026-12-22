@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 08:18",
- "generatedAtMs": 1797898683059,
- "lastAttempt": "2026-12-22 08:18",
- "lastAttemptMs": 1797898683059,
+ "generatedAt": "2026-12-22 08:28",
+ "generatedAtMs": 1797899320741,
+ "lastAttempt": "2026-12-22 08:28",
+ "lastAttemptMs": 1797899320741,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 0,
-  "bear": 1,
-  "neutral": 17,
+  "bear": 2,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "前 Bitcoin Core 开发者回应谷歌密码学警告",
+   "url": "https://www.chaincatcher.com/article/2314646",
+   "time": "2026-12-22 08:20",
+   "ts": 1797898838000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "以太坊开发者：下一阶段将启动运行 7.5 万个验证者的开发网，测试后量子共识迁移",
@@ -280,15 +289,6 @@
    "url": "https://www.chaincatcher.com/article/2314604",
    "time": "2026-12-22 02:30",
    "ts": 1797877828000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "JCB 在东京松屋银座测试稳定币支付",
-   "url": "https://www.chaincatcher.com/article/2314603",
-   "time": "2026-12-22 02:10",
-   "ts": 1797876630000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
