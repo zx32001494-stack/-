@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 16:49",
- "generatedAtMs": 1797929364057,
- "lastAttempt": "2026-12-22 16:49",
- "lastAttemptMs": 1797929364057,
+ "generatedAt": "2026-12-22 17:04",
+ "generatedAtMs": 1797930255905,
+ "lastAttempt": "2026-12-22 17:04",
+ "lastAttemptMs": 1797930255905,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 501
+   "count": 498
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "分析师：币安 ETH 未平仓合约增 20%，CVD 仍近月内低点",
+   "url": "https://www.chaincatcher.com/article/2314759",
+   "time": "2026-12-22 16:52",
+   "ts": 1797929524000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：SOL Strategies 再次出售 7 万枚 SOL 套现 403 万美元",
@@ -253,15 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2314728",
    "time": "2026-12-22 13:59",
    "ts": 1797919161000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "韩国计划 2027 年下半年修订《外汇交易法》，推动稳定币跨境支付合法化",
-   "url": "https://www.chaincatcher.com/article/2314725",
-   "time": "2026-12-22 13:48",
-   "ts": 1797918525000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
