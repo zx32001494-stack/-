@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 05:02",
- "generatedAtMs": 1797973371666,
- "lastAttempt": "2026-12-23 05:02",
- "lastAttemptMs": 1797973371666,
+ "generatedAt": "2026-12-23 05:12",
+ "generatedAtMs": 1797973976438,
+ "lastAttempt": "2026-12-23 05:12",
+ "lastAttemptMs": 1797973976438,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 553
+   "count": 554
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "比特币重回4.7万美元，24小时涨超5%",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCZWpzaFFNZC1XNVBMT2tYVm5xQmxHZE9DV2V6TGR2bU81d0pSRHlsTGxhYnh3X2lBdTZES1pnRk5mZnlQR29fcEE2azd4TE1udzJF?oc=5",
+   "time": "2026-12-23 04:55",
+   "ts": 1797972915000,
+   "source": "Google News · 大河财立方",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：BTC 突破 47000 美元",
@@ -264,15 +273,6 @@
    "ts": 1797967571000,
    "source": "Google News · Bitcoin News",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "196篇开发者论坛帖子揭示比特币加密领域日益加深的分歧",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUm84RUJYZExVZFczdzZZSHpTd0NPeXJEbTB1QzlMb0dKNWlWSmREcFhiLUpocmJiUUx4cFYyVWs0cmxvMmRIR29nbzZ3d3FSaVViQTJSN1BYZU03M3BBazlCNnltdGZIUEI2bWJPaTZ4cWJmNnM0ZTd0RXR5TnZoUFBEdF81ZlNKZXVxUVZJd0JfVWhpRzZZbVg5MS1kamp3M1RKMWh5VWJLeTB2UXExVU12R3hzSlcyWG9ORi1hTHBBWjRaTHVGdjJMTQ?oc=5",
-   "time": "2026-12-23 03:26",
-   "ts": 1797967570000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
    "kind": "news"
   },
   {
