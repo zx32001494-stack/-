@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 10:19",
- "generatedAtMs": 1797905976081,
- "lastAttempt": "2026-12-22 10:19",
- "lastAttemptMs": 1797905976081,
+ "generatedAt": "2026-12-22 10:30",
+ "generatedAtMs": 1797906615282,
+ "lastAttempt": "2026-12-22 10:30",
+ "lastAttemptMs": 1797906615282,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 469
+   "count": 474
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 3,
-  "bear": 2,
-  "neutral": 16,
+  "bear": 5,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "加密市场普遍下跌，SocialFi 板块领跌近 6%",
+   "url": "https://www.chaincatcher.com/article/2314682",
+   "time": "2026-12-22 10:28",
+   "ts": 1797906509000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：持仓一年亏损 1676.2 万美元，某地址六小时卖出 1695 万美元 WBTC 和 stETH",
+   "url": "https://www.chaincatcher.com/article/2314681",
+   "time": "2026-12-22 10:26",
+   "ts": 1797906410000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "美国 NEAR、HYPE 现货 ETF 单日合计净流入 313.44 万美元",
+   "url": "https://www.chaincatcher.com/article/2314680",
+   "time": "2026-12-22 10:23",
+   "ts": 1797906236000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：两个地址共抛售 4963 枚 ETH 和 4426 枚 stETH，价值分别为 736 万美元和 647 万美元",
+   "url": "https://www.chaincatcher.com/article/2314679",
+   "time": "2026-12-22 10:21",
+   "ts": 1797906112000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：NMTD 过去 2 小时平仓 959.68 枚比特币多单，亏损 14.6 万美元，仍持有 9700 万美元头寸",
+   "url": "https://www.chaincatcher.com/article/2314678",
+   "time": "2026-12-22 10:20",
+   "ts": 1797906052000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "知情人士：野村旗下加密子公司 Laser Digital 已基本暂停交易活动",
    "url": "https://www.chaincatcher.com/article/2314677",
    "time": "2026-12-22 10:14",
@@ -208,51 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2314661",
    "time": "2026-12-22 09:19",
    "ts": 1797902340000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析师：比特币总需求创 2021 年以来新高，反弹关键在于期货市场需求回暖",
-   "url": "https://www.chaincatcher.com/article/2314659",
-   "time": "2026-12-22 09:13",
-   "ts": 1797902035000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "分析：比特币长期持有者 30 日持仓量下降约 10%，仅 0.56% 流向币安",
-   "url": "https://www.chaincatcher.com/article/2314657",
-   "time": "2026-12-22 09:07",
-   "ts": 1797901676000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Darkfost：稳定币总市值缩水约 300 亿美元，加密市场流动性持续流失",
-   "url": "https://www.chaincatcher.com/article/2314654",
-   "time": "2026-12-22 08:49",
-   "ts": 1797900588000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Genesis 清算最大获赔地址六天向 Coinbase Prime 转移 29,850 枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2314651",
-   "time": "2026-12-22 08:45",
-   "ts": 1797900354000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊联合创始人：AI 访问限制促使重新思考去中心化",
-   "url": "https://www.chaincatcher.com/article/2314650",
-   "time": "2026-12-22 08:43",
-   "ts": 1797900187000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
