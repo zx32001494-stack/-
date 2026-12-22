@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 05:49",
- "generatedAtMs": 1797976166898,
- "lastAttempt": "2026-12-23 05:49",
- "lastAttemptMs": 1797976166898,
+ "generatedAt": "2026-12-23 06:05",
+ "generatedAtMs": 1797977110016,
+ "lastAttempt": "2026-12-23 06:05",
+ "lastAttemptMs": 1797977110016,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 558
+   "count": 559
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 7,
-  "bear": 3,
+  "bull": 8,
+  "bear": 2,
   "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：ETH 突破 1550 美元",
+   "url": "https://www.chaincatcher.com/article/2314872",
+   "time": "2026-12-23 05:51",
+   "ts": 1797976272000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Polymarket交易员预计2028年前比特币将有84%概率升级至量子安全",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUU9RNVpsc3psNTZzOHdlblZPVUg3WVkyYU9RQTZLM0h6X0RoYzR4eWZrU1BqQWRRcWxzaHhya1owUFVVTGFnU0VTQ2pmRm9wWTVUY0FWa0w4SDE0dG5PX1ViWmZQeVUzN0ZEbF9vb2JvQ0UxZ1QxSVl2dW5JbzhvME9VY2hYeUhTMy10dmRxVjhlbTZLUGpld25yZlNXNlNiYlBpcldzWU5tOG1rOVFPbE1lLXo1VlVmR3UyOFh6c19ONVZrNGhpRFBSMWRzVS1lN0tWYkhETHE?oc=5",
+   "time": "2026-12-23 05:49",
+   "ts": 1797976193000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Polymarket：比特币 2028 年底前激活抗量子数字签名共识升级概率 84%",
@@ -246,24 +264,6 @@
    "ts": 1797972686000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "KBW因比特币安全风险下调Coinbase（COIN）评级",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTFhsRmdabDE0M2l6ZzN5dk1CMDRPSFhKQXFkaWRIelFhMkZ2V1RvT3VudS1oNzlJRU5na2RTSmRyRDJXZGF5NkktV3YzOVQzMDhkeERWeWZBalFLNGdWQVA5QWtjbjVCbG9LODhIa0w3eUlUakpPYUYyemVZWU5FREdoVEZjU0xxemE1MFk0ZG9aOWI2?oc=5",
-   "time": "2026-12-23 04:45",
-   "ts": 1797972300000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "After a 65% drop from its peak, Bitcoin bears expect the price to plummet by more than 70% further.",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcllZRVQtYnBxRWxndV9VQ3RZSWVTb2hCQkdFSTI5Rk9aZ0ZmTmlZdUpwc3VzeGx0MGx5V0xLQmQwU0hDRGQzX2FJNFlMRVJLTUJhR09KdE5EWmVWaG8zdW5kckxOTXNZWFkyTkQ3UHlQcUpHWG1Ha1dwNWVMSW1obnl0TUZaV0ZQN3BNNXNQeVJ4NGdZeGRmUw?oc=5",
-   "time": "2026-12-23 04:39",
-   "ts": 1797971986000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
    "kind": "news"
   },
   {
