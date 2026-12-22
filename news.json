@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 05:12",
- "generatedAtMs": 1797973976438,
- "lastAttempt": "2026-12-23 05:12",
- "lastAttemptMs": 1797973976438,
+ "generatedAt": "2026-12-23 05:23",
+ "generatedAtMs": 1797974582448,
+ "lastAttempt": "2026-12-23 05:23",
+ "lastAttemptMs": 1797974582448,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 554
+   "count": 555
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 4,
-  "bear": 5,
+  "overall": "偏多",
+  "bull": 6,
+  "bear": 3,
   "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,60 @@
    "kind": "okx"
   },
   {
+   "title": "比特币上涨5%，至47141美元。",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mLTFXTTF0aE1lcXZNdFhaOGdXVlVobjJzSkZiQ2ZQWjBvdnNjNEdTS0g3NGNkOXFsQlh1QmtTYkZTbEtDSlBlR21UY1NudzQ?oc=5",
+   "time": "2026-12-23 05:20",
+   "ts": 1797974410000,
+   "source": "Google News · 手机新浪网",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币短线走强，Anthropic在GitHub发布量子报告",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOWFVREo1bG80QmdLZW1WNDkwUUdiQUdnaFhqOGE1WEpDQ0stVlItZVVtYzl0ekhvYnktQmFmZ1JXRUhaVU8xUklaS19tQ3c5d0Z1d2lKVkN6UTFFVXFqZklfcmhQM0xucjZib2tpTDY2SWpFUWVNVVhxdHI5V3BlU0JhSVVzMmdMYjN4U3NCaTJ3ZHE2Y3pQeFRzcHRSZzhSTWl0ZERwYw?oc=5",
+   "time": "2026-12-23 05:18",
+   "ts": 1797974336000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币短线大涨，Anthropic在GitHub发布量子报告",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1YWpocVJfemxwanI1U2I4Qmd0M0NGeWxyY1E1bzEtSHpMcENIZzhYMVFtNzRxRHJlYW1yWHZrYzVwREI0NkpCSTRR?oc=5",
+   "time": "2026-12-23 05:17",
+   "ts": 1797974220000,
+   "source": "Google News · 全天候科技",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "美股盘后加密概念股普涨，微策略涨 2.2%，Coinbase 涨 1.6%",
+   "url": "https://www.chaincatcher.com/article/2314867",
+   "time": "2026-12-23 05:12",
+   "ts": 1797973970000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "为什么比特币价格今天上涨了 5.1%？",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMDlPZDBjWVNYakJvOEY3c205YUt3cExadlVudXJLdzMtN3lxTTE0R2h5cWtucWJvRmVqTDVrQVJqTmhSeG5iVkJrbVp1ekQzXzkzX3lIakFXT1Vwb0d5NjlLS2ZXQWpKNnhMcHF5S2dLdThBMXBjbDFSVVU1QXUxOEhaQXRGNEV6YU4za2ZpNm1Fb290NGJtTnNZaGhuSW1HT01hWQ?oc=5",
+   "time": "2026-12-23 05:02",
+   "ts": 1797973375000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin Climbs Above $46,000 But Sustained Rebound Remains Elusive -- 2nd Update",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWktSV1pwR00yOTJoSEZ6SmtsckpGVVhfQWh6YzB2SmlZRTdRSEFabXpRanlTUXZQcy14MHlTczJMenAxM0lWR3dHM0lDMzVYU0tDNmZVXzNWYVpFYlZ3RGtwWGdkcEZ5SUctSDhhT1M0eDVIcWxSbU9wNzg2TlVMd1g1dnFpWFZZd0cySi1IQUw0enFXNkFSeDgwZFVLOGxVeEpsNkJjSk55VWJ6?oc=5",
+   "time": "2026-12-23 04:59",
+   "ts": 1797973140000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "比特币重回4.7万美元，24小时涨超5%",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCZWpzaFFNZC1XNVBMT2tYVm5xQmxHZE9DV2V6TGR2bU81d0pSRHlsTGxhYnh3X2lBdTZES1pnRk5mZnlQR29fcEE2azd4TE1udzJF?oc=5",
    "time": "2026-12-23 04:55",
@@ -213,66 +267,12 @@
    "kind": "news"
   },
   {
-   "title": "数据：ETH 突破 1500 美元",
-   "url": "https://www.chaincatcher.com/article/2314859",
-   "time": "2026-12-23 04:28",
-   "ts": 1797971300000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币升破46000美元，日内涨2.33%。",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UNUpFbTRidjRjWTcycFhtcGxmTXFMQTBKQ2wyblhvTTF3cklKd0huLURzOGpOVXJkRGgxSmRLWUhMT2RzOG83RHV4SQ?oc=5",
-   "time": "2026-12-23 04:26",
-   "ts": 1797971177000,
-   "source": "Google News · 手机新浪网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 突破 46000 美元",
-   "url": "https://www.chaincatcher.com/article/2314858",
-   "time": "2026-12-23 04:26",
-   "ts": 1797971174000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Metis重新开放以太坊跨链桥，承诺补偿用户损失",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaFFzT2d0YTNrS1hmLWlneVU5TXdhcExOWTBrY2dFVDBwVDNoOGNrdDJZQ2Y3clpVZEhQR1VLZVVrcndDQnVzc2xHUWhTVWJnbVlXbjFTLTVqX2VMWXpZLTlUaFBEVGRNQ19CNUlua195TWZsamV2SzR4OWRQWlR5Uk5JbTNwNnR4OVNKYjBQTQ?oc=5",
-   "time": "2026-12-23 04:00",
-   "ts": 1797969600000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "较巅峰跌65%后，比特币空头预计币价还会大跌超七成",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8yTE1EMDBQOHdDSlNZWEx2bUt4TTJ5UnBBQlFuUkJyVVNlazVCczBjNjdRVU56VE9GNkdWRHVBZDZSN0llUTRVZVpB?oc=5",
-   "time": "2026-12-23 03:53",
-   "ts": 1797969180000,
-   "source": "Google News · 全天候科技",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
    "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-23 03:45",
    "ts": 1797968713000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币ETF资金净流出2.17亿美元，12月流出近20亿美元",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzdoMlZWZkkybklKdjY2NjhUMnUtNnMxLUtkcWtfbkstWDQybEZ6dGxfUDdCRVdYTlRNdmNMbkxwS2VSZHRHOEpQTWR2UEI3cGl3SEVwazk4WGNaMkxKSkpHX0Y2eTJuWUotM1RuVHdiZkNBbTlUQ0dJUmE0ZnNyc3pYQ1R6TExldjh1TFFYZTJNYlJEdndhZmFnS1pKSTB5T1RIMFhNbHJhbjdhUUN1YjRGc2JfMHJVbk1fWDEzTndkUQ?oc=5",
-   "time": "2026-12-23 03:26",
-   "ts": 1797967571000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
    "kind": "news"
   },
   {
