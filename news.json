@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 09:17",
- "generatedAtMs": 1797902271625,
- "lastAttempt": "2026-12-22 09:17",
- "lastAttemptMs": 1797902271625,
+ "generatedAt": "2026-12-22 09:35",
+ "generatedAtMs": 1797903340615,
+ "lastAttempt": "2026-12-22 09:35",
+ "lastAttemptMs": 1797903340615,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 462
+   "count": 464
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "数据：鲸鱼解除质押 13.48 万枚 HYPE，向交易所转入约 487 万美元",
+   "url": "https://www.chaincatcher.com/article/2314666",
+   "time": "2026-12-22 09:31",
+   "ts": 1797903103000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase Derivatives 向 SEC 提交规则修订提案：拟扩大证券期货上市范围",
+   "url": "https://www.chaincatcher.com/article/2314665",
+   "time": "2026-12-22 09:30",
+   "ts": 1797903055000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Binance 旗下爱尔兰公司 2025 年税前利润达 30 亿美元，约为 Coinbase 的两倍",
+   "url": "https://www.chaincatcher.com/article/2314661",
+   "time": "2026-12-22 09:19",
+   "ts": 1797902340000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "分析师：比特币总需求创 2021 年以来新高，反弹关键在于期货市场需求回暖",
    "url": "https://www.chaincatcher.com/article/2314659",
    "time": "2026-12-22 09:13",
@@ -240,24 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "Wintermute：圣诞节前对比特币维持谨慎，预计 4.25 万至 4.8 万美元震荡",
-   "url": "https://www.chaincatcher.com/article/2314630",
-   "time": "2026-12-22 07:31",
-   "ts": 1797895870000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "欧洲央行：欧洲银行网络事件数量翻倍，AI 与加密风险受关注",
-   "url": "https://www.chaincatcher.com/article/2314629",
-   "time": "2026-12-22 07:20",
-   "ts": 1797895229000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
    "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-22 07:08",
@@ -281,15 +290,6 @@
    "time": "2026-12-22 05:46",
    "ts": 1797889599000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 全网合约持仓量 24h 减少 5.09%",
-   "url": "https://www.chaincatcher.com/article/2314624",
-   "time": "2026-12-22 05:42",
-   "ts": 1797889324000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   }
