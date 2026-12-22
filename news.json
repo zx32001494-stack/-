@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 22:41",
- "generatedAtMs": 1797950474787,
- "lastAttempt": "2026-12-22 22:41",
- "lastAttemptMs": 1797950474787,
+ "generatedAt": "2026-12-22 22:53",
+ "generatedAtMs": 1797951206433,
+ "lastAttempt": "2026-12-22 22:53",
+ "lastAttemptMs": 1797951206433,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 526
+   "count": 525
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Solana：租金支付耗时从 SWIFT 的数天缩短至 Solana 数秒",
+   "url": "https://www.chaincatcher.com/article/2314821",
+   "time": "2026-12-22 22:49",
+   "ts": 1797950989000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Vitalik 提出“私有账户抽象”方案，兼顾多账户安全管理与链上隐私保护",
+   "url": "https://www.chaincatcher.com/article/2314820",
+   "time": "2026-12-22 22:39",
+   "ts": 1797950386000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：贝莱德 ETF 地址将逾 2378 枚 BTC 转入 Coinbase Prime",
@@ -264,24 +282,6 @@
    "ts": 1797943924000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "VanEck 推出代币化货币市场基金，将通过 Superstate 在以太坊发行份额",
-   "url": "https://www.chaincatcher.com/article/2314789",
-   "time": "2026-12-22 20:40",
-   "ts": 1797943228000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "俄罗斯国家杜马通过法案，非法加密挖矿最高可判五年监禁",
-   "url": "https://www.chaincatcher.com/article/2314786",
-   "time": "2026-12-22 20:29",
-   "ts": 1797942593000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
