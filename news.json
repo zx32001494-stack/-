@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 20:10",
- "generatedAtMs": 1797941430100,
- "lastAttempt": "2026-12-22 20:10",
- "lastAttemptMs": 1797941430100,
+ "generatedAt": "2026-12-22 20:42",
+ "generatedAtMs": 1797943322243,
+ "lastAttempt": "2026-12-22 20:42",
+ "lastAttemptMs": 1797943322243,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 504
+   "count": 501
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 2,
-  "bear": 3,
-  "neutral": 18,
+  "bear": 2,
+  "neutral": 19,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "俄罗斯国家杜马通过法案，非法加密挖矿最高可判五年监禁",
+   "url": "https://www.chaincatcher.com/article/2314786",
+   "time": "2026-12-22 20:29",
+   "ts": 1797942593000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+   "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-22 20:21",
+   "ts": 1797942110000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
    "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-22 20:01",
@@ -213,15 +231,6 @@
    "kind": "news"
   },
   {
-   "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-   "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-22 17:27",
-   "ts": 1797931676000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "分析师：币安 ETH 未平仓合约增 20%，CVD 仍近月内低点",
    "url": "https://www.chaincatcher.com/article/2314759",
    "time": "2026-12-22 16:52",
@@ -280,15 +289,6 @@
    "url": "https://www.chaincatcher.com/article/2314748",
    "time": "2026-12-22 16:01",
    "ts": 1797926460000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币安 Alpha 今日 18:00 开放空投领取并交易，门槛 242 积分",
-   "url": "https://www.chaincatcher.com/article/2314744",
-   "time": "2026-12-22 15:40",
-   "ts": 1797925230000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
