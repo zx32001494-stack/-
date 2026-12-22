@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 12:49",
- "generatedAtMs": 1797914940002,
- "lastAttempt": "2026-12-22 12:49",
- "lastAttemptMs": 1797914940002,
+ "generatedAt": "2026-12-22 13:05",
+ "generatedAtMs": 1797915934004,
+ "lastAttempt": "2026-12-22 13:05",
+ "lastAttemptMs": 1797915934004,
  "fetchOk": false,
  "partial": true,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 480
+   "count": 486
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 7,
+  "bull": 2,
+  "bear": 6,
   "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Bitget 股票代币 rToken 累计交易额突破 100 亿美元",
+   "url": "https://www.chaincatcher.com/article/2314719",
+   "time": "2026-12-22 12:55",
+   "ts": 1797915311000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "OKX 年度账单显示，资产涨幅 0.61% 位列前 9.78%",
+   "url": "https://www.chaincatcher.com/article/2314716",
+   "time": "2026-12-22 12:50",
+   "ts": 1797915001000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Web3 自营交易平台 AlphaGem 正式上线：通过透明规则和链上结算重建信任",
+   "url": "https://www.chaincatcher.com/article/2314715",
+   "time": "2026-12-22 12:47",
+   "ts": 1797914865000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
@@ -237,33 +264,6 @@
    "ts": 1797908935000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "代币化资产平台 Formation 推出日本高股息策略代币 fJX",
-   "url": "https://www.chaincatcher.com/article/2314686",
-   "time": "2026-12-22 10:46",
-   "ts": 1797907601000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "韩国上市公司 BitMax 宣布计划出售全部 551.5 枚比特币，股价涨停",
-   "url": "https://www.chaincatcher.com/article/2314685",
-   "time": "2026-12-22 10:42",
-   "ts": 1797907376000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密市场普遍下跌，SocialFi 板块领跌近 6%",
-   "url": "https://www.chaincatcher.com/article/2314682",
-   "time": "2026-12-22 10:28",
-   "ts": 1797906509000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
