@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 22:08",
- "generatedAtMs": 1798034895512,
- "lastAttempt": "2026-12-23 22:08",
- "lastAttemptMs": 1798034895512,
+ "generatedAt": "2026-12-23 22:22",
+ "generatedAtMs": 1798035751200,
+ "lastAttempt": "2026-12-23 22:22",
+ "lastAttemptMs": 1798035751200,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 666
+   "count": 670
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 2,
+  "bull": 1,
   "bear": 2,
-  "neutral": 14,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "以太坊拟将验证者质押上限提高至8,192 ETH",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdUF0YmpQd1ZTTUEzU2hTWHZnYmtRb0hZam85R1FhTGUza3V3cnV6ZGFZT3FPY1NxVGJoYndJVGctNE5jd0Q0bDJzY2NqNG1rLUdXZXRpdWVvaG9Zc0dyblpnM2FvcTlncy1abjhsWkJaSm5ja1NCbFlzLWZiV09WN2thaTlBdw?oc=5",
+   "time": "2026-12-23 22:11",
+   "ts": 1798035101000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：比特币公钥暴露供应量占比降至 27.8%，仍涉及逾 2617 亿美元 BTC",
+   "url": "https://www.chaincatcher.com/article/2315083",
+   "time": "2026-12-23 22:09",
+   "ts": 1798034973000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币公钥暴露供应量占比降至27.8%，仍涉及超2617亿美元BTC",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55OGs0UEQ3YnItejBNWGRJSzV4eWppZlFucUVDb3ZhVExMVWgweU50WGtsb3RkRUJ6NFVadzhNVm5hNWJ0VzdKdUwtVXJfSTNIU3VnLVdn?oc=5",
+   "time": "2026-12-23 22:07",
+   "ts": 1798034855000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1SEo2c1FPd2lsUnFHdmxJaW9UVl8ycS1JSjhWRDVDNDltNHhKY1BLb3VXdFBXTm45U1d2bmVseXZ3ZDlCQV85X25MN2FWVm92bUVyNWtZTnc3eEphc3ZyMTVCTFJadkxqT1hqb1k3ZWozb2NyWGRyX0hzZ21OZw?oc=5",
+   "time": "2026-12-23 22:05",
+   "ts": 1798034727000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Coinbase 发布 2027 年加密市场展望：比特币尚未确认见底，宏观环境与量子安全担忧仍将主导明年上半年加密市场走势",
    "url": "https://www.chaincatcher.com/article/2315078",
    "time": "2026-12-23 22:04",
@@ -219,42 +255,6 @@
    "ts": 1798032546000,
    "source": "Google News · Bitcoin News",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Garrett Jin 再度从币安提取 1.5 亿枚 USDT，持有资产总额逾 9.2 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315056",
-   "time": "2026-12-23 21:18",
-   "ts": 1798031898000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：贝莱德向 Coinbase Prime 转入价值 8673 万美元 BTC 和 ETH",
-   "url": "https://www.chaincatcher.com/article/2315055",
-   "time": "2026-12-23 21:06",
-   "ts": 1798031204000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析：市值前 20 加密货币仅 3 种年内正收益，HYPE 涨 145.95%",
-   "url": "https://www.chaincatcher.com/article/2315054",
-   "time": "2026-12-23 21:06",
-   "ts": 1798031201000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "知名交易员：BTC 需重新站上本周开盘价以维持上涨动能，否则或将再次测试 4.4 万美元低点",
-   "url": "https://www.chaincatcher.com/article/2315052",
-   "time": "2026-12-23 21:05",
-   "ts": 1798031103000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
