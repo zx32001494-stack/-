@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 12:52",
- "generatedAtMs": 1798001541039,
- "lastAttempt": "2026-12-23 12:52",
- "lastAttemptMs": 1798001541039,
+ "generatedAt": "2026-12-23 13:10",
+ "generatedAtMs": 1798002651254,
+ "lastAttempt": "2026-12-23 13:10",
+ "lastAttemptMs": 1798002651254,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 606
+   "count": 607
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
-  "bull": 5,
-  "bear": 3,
+  "overall": "中性",
+  "bull": 4,
+  "bear": 4,
   "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,12 +132,30 @@
    "kind": "okx"
   },
   {
+   "title": "数据：Garrett 向币安存入 3050 枚 BNB，价值 138 万美元",
+   "url": "https://www.chaincatcher.com/article/2314962",
+   "time": "2026-12-23 12:56",
+   "ts": 1798001809000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Coinbase 2027 市场展望：持有者收益将成估值新标准，ETF 将重回买入主力",
    "url": "https://www.chaincatcher.com/article/2314906",
    "time": "2026-12-23 12:38",
    "ts": 1798000729000,
    "source": "链捕手",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "OKX强硬回击安全组织“10个高危漏洞”指控：多数并非自家代码，保留法律追责权利",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VRVNyS1hjM3VjclYtQXpLX2FnSFFHQzQ3TmhrWVh2VzY2UVJ2YXlBX3pPbnZwY1pJWDB0QW04OTQ2cVBMdllnTGZB?oc=5",
+   "time": "2026-12-23 12:33",
+   "ts": 1798000416000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -195,6 +213,15 @@
    "kind": "news"
   },
   {
+   "title": "国际油价短线跳水，布油跌破91美元，比特币涨超3%，加密货币超12万人爆仓",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU3lETW55cXoyckZybHh0R1ZEOVYzYjdaY015NmVGRGpUQVBpY2stSEVrMWhseDJjM1JzZTV5REVMMXlUd2NNZmRkMnZXdjVoVlFVRXdaaDZlQS1Ibm15WE10ejlrb09aZEQzc1huNmlBamxVb3NUWG5yVTNvUEdYM2ZwRFNwcU4zM2doZQ?oc=5",
+   "time": "2026-12-23 11:44",
+   "ts": 1797997440000,
+   "source": "Google News · 21财经",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Anthropic 公开 222 篇 Claude 密码学笔记：比特币升级方案被挑出漏洞，Zcash 一句评价带动ZEC 大涨",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMSVZXekREVy1FOHRCRkpOSHU0S2V0VGN5TXVlQThVUmpvYmlpNWdCRk1USHFkM3BobVQ2RUQwN1BYcUp1Z1EtN0hHUWJaZGc4bVlfNzgzUGY3b09waEJDczNxMTVaYmVqbndHV2I3RjhIWENyT3AxREl1Q1BpbVU?oc=5",
    "time": "2026-12-23 11:35",
@@ -228,33 +255,6 @@
    "ts": 1797996663000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "万维网联盟 W3C 遭黑客入侵：攻击者曾搜索被盗信息中的加密货币关键词",
-   "url": "https://www.chaincatcher.com/article/2314949",
-   "time": "2026-12-23 11:23",
-   "ts": 1797996237000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "报告：机构持有美国现货比特币 ETF 份额创历史新高，银行持仓首次超过对冲基金",
-   "url": "https://www.chaincatcher.com/article/2314948",
-   "time": "2026-12-23 11:19",
-   "ts": 1797995997000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Alliance 联合创始人：AI 巨头收购区块链安全公司或意在布局链上安全基础设施",
-   "url": "https://www.chaincatcher.com/article/2314945",
-   "time": "2026-12-23 11:14",
-   "ts": 1797995684000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
