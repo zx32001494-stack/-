@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 21:58",
- "generatedAtMs": 1798034290955,
- "lastAttempt": "2026-12-23 21:58",
- "lastAttemptMs": 1798034290955,
+ "generatedAt": "2026-12-23 22:08",
+ "generatedAtMs": 1798034895512,
+ "lastAttempt": "2026-12-23 22:08",
+ "lastAttemptMs": 1798034895512,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 665
+   "count": 666
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 2,
-  "bear": 1,
-  "neutral": 15,
+  "bear": 2,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Coinbase 发布 2027 年加密市场展望：比特币尚未确认见底，宏观环境与量子安全担忧仍将主导明年上半年加密市场走势",
+   "url": "https://www.chaincatcher.com/article/2315078",
+   "time": "2026-12-23 22:04",
+   "ts": 1798034689000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：若 ETH 跌破 1,433 美元，主流 CEX 累计多单清算强度将达 6.08 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315076",
+   "time": "2026-12-23 22:00",
+   "ts": 1798034433000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "彭博社：美国约三分之二加密 ETF 年度手续费收入不足 30 万美元",
@@ -237,24 +255,6 @@
    "ts": 1798031103000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "泽连斯基签署虚拟资产法，乌克兰加密市场将正式合法化",
-   "url": "https://www.chaincatcher.com/article/2315051",
-   "time": "2026-12-23 21:02",
-   "ts": 1798030933000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "实时动态：关键通胀数据发布前，比特币交易价格接近$47,000",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb28yWWJRM0pnamFQVUlPektQY3UwTEpVc044bmt1d2JlTFRtRDdTQWNQMExGcXctdUw5TGd1eGhpRm4tNzdJQ3U5Vy0zVC1JRElGRk95QVVxNEVDdjcteVBzYktIWG1wYlVxSllEVEtpNWFWUDlWdnJfZ2VjUmRSeTcyV0h5S0gyeWJQaWJ2VlFsMlN4ajNsZl9CZUZYdGNLSl9WVA?oc=5",
-   "time": "2026-12-23 20:56",
-   "ts": 1798030581000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
    "kind": "news"
   },
   {
