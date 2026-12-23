@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 21:17",
- "generatedAtMs": 1798031823557,
- "lastAttempt": "2026-12-23 21:17",
- "lastAttemptMs": 1798031823557,
+ "generatedAt": "2026-12-23 21:27",
+ "generatedAtMs": 1798032428276,
+ "lastAttempt": "2026-12-23 21:27",
+ "lastAttemptMs": 1798032428276,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 652
+   "count": 653
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：Garrett Jin 再度从币安提取 1.5 亿枚 USDT，持有资产总额逾 9.2 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315056",
+   "time": "2026-12-23 21:18",
+   "ts": 1798031898000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：贝莱德向 Coinbase Prime 转入价值 8673 万美元 BTC 和 ETH",
@@ -254,15 +263,6 @@
    "time": "2026-12-23 19:56",
    "ts": 1798027014000,
    "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊基金会：推出 EthBench 评估主流 AI 模型对以太坊协议的开发能力",
-   "url": "https://www.chaincatcher.com/article/2315041",
-   "time": "2026-12-23 19:55",
-   "ts": 1798026902000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
