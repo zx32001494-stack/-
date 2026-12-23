@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 03:34",
- "generatedAtMs": 1798054487078,
- "lastAttempt": "2026-12-24 03:34",
- "lastAttemptMs": 1798054487078,
+ "generatedAt": "2026-12-24 03:44",
+ "generatedAtMs": 1798055092741,
+ "lastAttempt": "2026-12-24 03:44",
+ "lastAttemptMs": 1798055092741,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,100 +35,100 @@
  "summary": {
   "overall": "偏多",
   "bull": 4,
-  "bear": 0,
-  "neutral": 14,
+  "bear": 2,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
-   "title": "欧易关于 ZIL 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
-   "time": "2026-12-15 18:35",
-   "ts": 1797330956253,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
+   "title": "關於 ETH (EigenLayer 質押) 鏈上賺幣下線公告",
+   "url": "https://www.okx.com/zh-hans/help/eth-eigenlayer-staking-delisting-from-onchain-earn",
+   "time": "2026-12-24 00:48",
+   "ts": 1798044526320,
+   "source": "OKX 公告 · 赚币借贷",
+   "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ACE 异常增发事件的处理公告",
-   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
-   "time": "2026-12-09 18:20",
-   "ts": 1796811611084,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ACE 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
-   "time": "2026-12-09 17:50",
-   "ts": 1796809811163,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
-   "time": "2026-12-02 16:00",
-   "ts": 1796198422056,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 VELODROME 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
-   "time": "2026-10-23 18:30",
-   "ts": 1792751410619,
+   "title": "欧易关于完成 PNUT 置换的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-completed-pnut-crypto-migration",
+   "time": "2026-12-23 16:00",
+   "ts": 1798012815148,
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "2026 年末礼品公告",
-   "url": "https://www.okx.com/en-us/help/2026",
-   "time": "2026-10-02 20:06",
-   "ts": 1790942784190,
-   "source": "OKX 公告 · 公告",
+   "title": "关于 ETH/BTC 双币赢产品下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/notice-on-the-delisting-of-eth-btc-dual-investment-products",
+   "time": "2026-12-23 14:40",
+   "ts": 1798008033524,
+   "source": "OKX 公告 · 其他",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "OKX Wallet 关于 X Layer 浏览器支持抗量子地址识别的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-wallet-announcement-on-post-quantum-address-identification-in-x-layer-explorer",
+   "time": "2026-12-22 17:36",
+   "ts": 1797932219071,
+   "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易 WebSocket 8443 端口下线公告",
-   "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
-   "time": "2026-09-30 16:53",
-   "ts": 1790758418444,
-   "source": "OKX 公告 · API",
-   "judge": "偏空",
+   "title": "关于 三星电子 年末现金分红事件 的处理公告",
+   "url": "https://www.okx.com/zh-hans/help/notice-on-the-handling-of-samsung-electronics-year-end-cash-dividend-event",
+   "time": "2026-12-22 11:46",
+   "ts": 1797911200733,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 DORA、ICX、STORJ、ZEUS、ELF 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
-   "time": "2026-09-23 18:00",
-   "ts": 1790157613684,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
+   "title": "OKX 关于上线 xTENCENT，xJD 等统一代币化股票现货交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading",
+   "time": "2026-12-21 17:00",
+   "ts": 1797843611049,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 部分 USD 现货交易对下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-aeon-usd-spot-trading-pair",
-   "time": "2026-09-23 15:00",
-   "ts": 1790146816439,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
+   "title": "欧易关于上线 TradFi 永续合约 VT 以及 CAT 的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-vt-and-cat",
+   "time": "2026-12-21 15:20",
+   "ts": 1797837612808,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于部分 USD 现货交易对下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-selected-usd-spot-trading-pairs",
-   "time": "2026-09-10 19:00",
-   "ts": 1789038013041,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
+   "title": "欧易关于 Exchange OS 上线 xSKHY、xDRAM、xNVDA 及 xMETA 现货交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-exchange-os-spot-trading-pairs-for-xskhy-xdram-xnvda-and-xmeta",
+   "time": "2026-12-21 13:30",
+   "ts": 1797831004804,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 XPTUSD，XPDUSD，XCUUSD X-合约（X-Perp）正式上线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-xptusd-xpdusd-and-xcuusd-commodity-x-perps",
+   "time": "2026-12-17 15:15",
+   "ts": 1797491719895,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易闪赚 Lite上线 Saturn，申购 BTC、OKB、RLUSD 或 STRN 即可瓜分 4,000,000 STRN 奖励",
+   "url": "https://www.okx.com/zh-hans/help/okx-flash-earn-lite-strn-is-now-live-subscribe-btc-okb-rlusd-or-strn-to-share-4000000-strn",
+   "time": "2026-12-17 15:00",
+   "ts": 1797490808825,
+   "source": "OKX 公告 · 活动",
+   "judge": "中性",
    "kind": "okx"
   },
   {
@@ -137,6 +137,24 @@
    "time": "2026-12-24 03:31",
    "ts": 1798054262000,
    "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase 将暂停 BLUR、DOLO 等 5 个代币交易",
+   "url": "https://www.chaincatcher.com/article/2315125",
+   "time": "2026-12-24 03:30",
+   "ts": 1798054242000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase：美联储政策和量子威胁担忧将主导2027年初比特币走势",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY3ZibTE2Yl90djFoaFA1MV8wRF9iZjZ5aHQxX3IzLXZId2ZkVWZRdGZQYkNOMFlUOWNiMVhqaXZyVXRMV2kxWm9wN3J4OHBwTnZDUTVmZldRcXZBVjhhU1d3SnRQZEczLXY0cDF0SlprMG9Dc253eGl2LUswdWZ4am5DbFJDNkd1Z2Y0cG1MTGJxeTVnN1JR?oc=5",
+   "time": "2026-12-24 03:30",
+   "ts": 1798054200000,
+   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
@@ -249,15 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币，一度升破4.9万美元",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVW1IcEF2cGM5UVpCTmVrbmdGY0p5YnhmdUl6VzhETC02NnVGVTRiNmZnM2VhbXZHMlFfczdSQTdPTy1VTnA2b3JxNUtsb0lpVnZVcWwyVnB2VHAxUld4dHExbVVHOXFCaFNOUS1lYUw0cXJCblVVd0FLcnBzcURrNEJVeGZzNFBMeldpLQ?oc=5",
-   "time": "2026-12-24 00:22",
-   "ts": 1798042933000,
-   "source": "Google News · 搜狐网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Coinbase 接入 AI 代理 Muse，支持查询投资组合及发起交易请求",
    "url": "https://www.chaincatcher.com/article/2315113",
    "time": "2026-12-24 00:04",
@@ -282,15 +291,6 @@
    "ts": 1798041381000,
    "source": "Google News · Moomoo",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Garrett Jin 再度从币安提取 6831 万美元稳定币，累计提取逾 4.73 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315106",
-   "time": "2026-12-23 23:46",
-   "ts": 1798040785000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   }
  ],
