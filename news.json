@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 10:27",
- "generatedAtMs": 1797992861617,
- "lastAttempt": "2026-12-23 10:27",
- "lastAttemptMs": 1797992861617,
+ "generatedAt": "2026-12-23 10:38",
+ "generatedAtMs": 1797993493302,
+ "lastAttempt": "2026-12-23 10:38",
+ "lastAttemptMs": 1797993493302,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 589
+   "count": 591
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 2,
+  "bull": 1,
   "bear": 2,
-  "neutral": 19,
+  "neutral": 20,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,7 +132,25 @@
    "kind": "okx"
   },
   {
-   "title": "数据：Hut 8 向 FalconX 存入 1623 枚 BTC，价值 7336 万美元，可能出售",
+   "title": "BiyaPay 上线多款币本位活期理财产品，覆盖 USDT、BTC、ETH、SOL 等资产",
+   "url": "https://www.chaincatcher.com/article/2314929",
+   "time": "2026-12-23 10:32",
+   "ts": 1797993171000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "OCC 考虑调整稳定币费用兜底机制",
+   "url": "https://www.chaincatcher.com/article/2314928",
+   "time": "2026-12-23 10:30",
+   "ts": 1797993034000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Hut 8 向 FalconX 存入 1623 枚 BTC，价值 7336 万美元",
    "url": "https://www.chaincatcher.com/article/2314927",
    "time": "2026-12-23 10:24",
    "ts": 1797992690000,
@@ -237,24 +255,6 @@
    "ts": 1797989448000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Anthropic研究似乎纾缓量子计算忧虑 比特币显著反弹",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14TWR2cjBfeGFUQWgyQTEzSC1KdTc4T3NPeVR5WlRrUTIxWXBkX3ljVlNpVmlYWWJvMVdXandiU05wVDR6bUgtWHFfVXhsVkg5cC13bFlJak1ydDA1?oc=5",
-   "time": "2026-12-23 09:30",
-   "ts": 1797989406000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "美国 CFTC 拟制定加密永续合约监管规则",
-   "url": "https://www.chaincatcher.com/article/2314907",
-   "time": "2026-12-23 09:26",
-   "ts": 1797989216000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
