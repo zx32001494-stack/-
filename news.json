@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 00:19",
- "generatedAtMs": 1798042781147,
- "lastAttempt": "2026-12-24 00:19",
- "lastAttemptMs": 1798042781147,
+ "generatedAt": "2026-12-24 00:30",
+ "generatedAtMs": 1798043432709,
+ "lastAttempt": "2026-12-24 00:30",
+ "lastAttemptMs": 1798043432709,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏多",
   "bull": 3,
-  "bear": 2,
-  "neutral": 13,
+  "bear": 1,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,29 @@
    "kind": "okx"
   },
   {
+   "title": "比特币，一度升破4.9万美元",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVW1IcEF2cGM5UVpCTmVrbmdGY0p5YnhmdUl6VzhETC02NnVGVTRiNmZnM2VhbXZHMlFfczdSQTdPTy1VTnA2b3JxNUtsb0lpVnZVcWwyVnB2VHAxUld4dHExbVVHOXFCaFNOUS1lYUw0cXJCblVVd0FLcnBzcURrNEJVeGZzNFBMeldpLQ?oc=5",
+   "time": "2026-12-24 00:22",
+   "ts": 1798042933000,
+   "source": "Google News · 搜狐网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Coinbase 接入 AI 代理 Muse，支持查询投资组合及发起交易请求",
    "url": "https://www.chaincatcher.com/article/2315113",
    "time": "2026-12-24 00:04",
    "ts": 1798041851000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "突发：以太坊基金会推出EthBench，测试人工智能如何构建未来$以太坊(ETH.CC)$升级。 他们还计划利...",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREhtd3IyM1l2bWhzQk1BajByVHRhc1QydFFZaXMwRnliSkNIOTNYWVpISGx2aHRoN0tJWWlxN3NEM1BtVENVTnZJTG1QU0pQTEpDSllvYkVmN0VtbGRBOGhsTnA4U1FzTVBtdE1nSXNxZWZYOW5iclZvelRvOEhoUlNEbnB0dnNhamN1cVdNZFFiUWROOERKd3VmbVBZeGdJcWhCQVh2R1FPeGpCRzBQc2hhMXhTbUJJNjdXcGhCbE9Tdw?oc=5",
+   "time": "2026-12-24 00:01",
+   "ts": 1798041703000,
+   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -246,24 +264,6 @@
    "ts": 1798037749000,
    "source": "The Block",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "嘉信理财：比特币和以太坊前景优于XRP Ledger和Avalanche 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiVzVuc1pYczRDX1I1RWVkemNFcDQ2dXg4cnBfQjBUcEh5VHc3SHdZUk9CY01wRDBaMlA0NjdTdGtvdGRBMjVremZ1dWl3YktVY3VIMnFlMXB0M05wNXNlaGIxb2gtSkRnck5RQVBpTXZ4bkU?oc=5",
-   "time": "2026-12-23 22:43",
-   "ts": 1798036980000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Falls Below $47,000 After Stronger-Than-Expected U.S. Inflation Data -- Update",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWG45YW1NSWk3aHZsTWFwZkpNRHZURGo3OGxpWWFWWUtpNTBEdWhoVmt4VHJhNTZFR2pyVlB6aHNtdEsxc0dSSmg0S082THBSRGhna3BRN1dsY25WSEx6Rk1ZRHcteTJIX3NDUU52UWtmSGUxUFpwdVZtT2Nickh5NVpXMk8zVUgwYVZPWTJLcmYtVHdvb21yZ3puVXZfaDhoamZpbUFGVDVDQ2tCZ180NW1DanFiMGc?oc=5",
-   "time": "2026-12-23 22:33",
-   "ts": 1798036380000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
    "kind": "news"
   },
   {
