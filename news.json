@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 01:43",
- "generatedAtMs": 1798047829443,
- "lastAttempt": "2026-12-24 01:43",
- "lastAttemptMs": 1798047829443,
+ "generatedAt": "2026-12-24 01:53",
+ "generatedAtMs": 1798048434992,
+ "lastAttempt": "2026-12-24 01:53",
+ "lastAttemptMs": 1798048434992,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 691
+   "count": 692
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 活动",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：BTC 全网合约持仓量 24h 增长 6%",
+   "url": "https://www.chaincatcher.com/article/2315121",
+   "time": "2026-12-24 01:42",
+   "ts": 1798047726000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Brickken 称 BKN 代币销售违反持币条款",
+   "url": "https://www.chaincatcher.com/article/2315120",
+   "time": "2026-12-24 01:40",
+   "ts": 1798047631000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-24 01:40",
+   "ts": 1798047618000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Bitcoin’s Attention Vacuum",
@@ -249,24 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "数据：21Shares 从 Coinbase Prime 提取逾 5.79 万枚 HYPE，约合 382 万美元",
-   "url": "https://www.chaincatcher.com/article/2315099",
-   "time": "2026-12-23 23:20",
-   "ts": 1798039244000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "第三次空头挤压后，比特币价格停滞在5万美元下方",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQmpOOFpRYXJpVVExOEF5WE1PLVJmYTRXWjBQNmtFRVA2Q0FBbU5sU09JbHNhb1lFeTdDQ1NHRXdCOURTYzQ5VU5ObUs3c24tVlY2TXlsc3hCWGc4VVZoeXpZWTVEdlcybkNrRXE4UTNZbjY4T0lSTkxyeFBwTjZ1Nm1oWGJmMDJsOHpnWXpKcHhvUm5YZlhDZ1J2VQ?oc=5",
-   "time": "2026-12-23 23:12",
-   "ts": 1798038769000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
    "time": "2026-12-23 22:55",
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-23 20:30",
    "ts": 1798029044000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "How to survive a merry little crypto interrogation this Christmas",
-   "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-23 19:00",
-   "ts": 1798023600000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
