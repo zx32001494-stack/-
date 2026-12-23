@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 13:53",
- "generatedAtMs": 1798005187375,
- "lastAttempt": "2026-12-23 13:53",
- "lastAttemptMs": 1798005187375,
+ "generatedAt": "2026-12-23 14:04",
+ "generatedAtMs": 1798005848429,
+ "lastAttempt": "2026-12-23 14:04",
+ "lastAttemptMs": 1798005848429,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 610
+   "count": 613
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+   "time": "2026-12-23 14:00",
+   "ts": 1798005600000,
+   "source": "The Block",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-23 13:57",
+   "ts": 1798005442000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "狗狗币官方：警告第三方跨链桥 DOGE.GAY 遭黑客攻击，提醒用户谨慎转移资产",
+   "url": "https://www.chaincatcher.com/article/2314968",
+   "time": "2026-12-23 13:55",
+   "ts": 1798005356000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "星展银行向 OKX 转入 1900 枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2314967",
+   "time": "2026-12-23 13:55",
+   "ts": 1798005328000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "46.159 xTENCENT USDT 现货交易",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uaF92U2tmbU94U0F6c2RWZ2hKV0RuZ21lcnBicGhoWDAyNGUwaUZlUFE1QXRIN2ZlNm1zYWhyOW11cF92ZmJTQmVMTktHd3JSSnJqRGVlNHFLQVQ5M3lYZG1nR0hSZw?oc=5",
    "time": "2026-12-23 13:33",
@@ -204,24 +240,6 @@
    "kind": "news"
   },
   {
-   "title": "Anthropic 公开 Claude 密码学研究仓库，探讨比特币与Zcash 后量子升级，ZEC 24 小时涨超30%",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd2ZnSXBoYTdObVdKa2Nac1pOelo1clhvMWszbzlrTzByYlkzamFhY29QNFFLYnQ1aDVjSUNrNnpBUmhXYWRFS3VadTd5a0JmNEJzYXpsY2dTQTR2Vnl1MjRvN0NlR0owYU1RSDZWRW5CdmprSmdGS2hCRURaM3hOMXpGNA?oc=5",
-   "time": "2026-12-23 12:28",
-   "ts": 1798000133000,
-   "source": "Google News · CryptoRank",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase Wallet推出比特币后量子风险预警功能，自动检测公钥已暴露地址",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcjIwX0JQYTVFakFIclp1S3ljRE1WSnNrTGVBTnlSeHo1WXZTQmFxWXZpeUhkZXVYR3QwNmtsSzFzZzZCWGZmUlZrUFpMVzBoZFktUDZ4MzBwZ3Z4djVNSnlpdUp3eHFNckFSVTdlSmw1dEFxN3EzYWo2REhBU3NhcVY3TQ?oc=5",
-   "time": "2026-12-23 12:28",
-   "ts": 1798000122000,
-   "source": "Google News · CryptoRank",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "BTC 近端卖盘更厚，Binance 永续卖盘 2,835.24 万美元，比买盘多 745.16 万美元",
    "url": "https://www.chaincatcher.com/article/2314958",
    "time": "2026-12-23 12:17",
@@ -273,24 +291,6 @@
    "ts": 1797980548000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-23 06:41",
-   "ts": 1797979282000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
-   "time": "2026-12-23 05:25",
-   "ts": 1797974707000,
-   "source": "The Block",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
