@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 22:22",
- "generatedAtMs": 1798035751200,
- "lastAttempt": "2026-12-23 22:22",
- "lastAttemptMs": 1798035751200,
+ "generatedAt": "2026-12-23 22:33",
+ "generatedAtMs": 1798036389757,
+ "lastAttempt": "2026-12-23 22:33",
+ "lastAttemptMs": 1798036389757,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 670
+   "count": 671
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 1,
-  "bear": 2,
-  "neutral": 15,
+  "bear": 3,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "数据：ETH 跌破 1500 美元",
+   "url": "https://www.chaincatcher.com/article/2315086",
+   "time": "2026-12-23 22:24",
+   "ts": 1798035879000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "以太坊拟将验证者质押上限提高至8,192 ETH",
@@ -245,15 +254,6 @@
    "time": "2026-12-23 21:34",
    "ts": 1798032877000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "从购买到消费再到自主托管：深入了解 Block 的比特币生态系统",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOelVtdmRHeHpkY2tWTjJrc1l0MlpXb045RHROUHRvUThJcUVWRnQ0VHFsMFYyMGFjVEdQOGR2MGcxXzdTQzY5b0kyNGtWUWJIOHBRVmdkUzZWVk5HRDZMaURnQXNDaDRaX0hpZ2QxTXlnMnJCUXVNYkctLU1NUHR2S2Nra0lBN0tFWDRKemR1eGFQbzVMMTFRcDkwWjdLLW94Z0hQS2UxYmFKS2pLZ3RkbUpfWW9DZm5JQ2tLWVhqM2pGOXBTdS14RUhkNmZSQVpvcm00?oc=5",
-   "time": "2026-12-23 21:29",
-   "ts": 1798032546000,
-   "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
   },
