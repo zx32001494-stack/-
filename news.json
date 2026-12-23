@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 00:30",
- "generatedAtMs": 1798043432709,
- "lastAttempt": "2026-12-24 00:30",
- "lastAttemptMs": 1798043432709,
+ "generatedAt": "2026-12-24 00:40",
+ "generatedAtMs": 1798044037416,
+ "lastAttempt": "2026-12-24 00:40",
+ "lastAttemptMs": 1798044037416,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 690
+   "count": 691
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 3,
+  "bull": 4,
   "bear": 1,
-  "neutral": 14,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "加密市场反弹，资金费率显示ETH处于中性区间，BTC多头情绪相对更强",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tZVM2N0gzRm9xOVBodThrYXNtaHFZRndvVk1XOXpQNm5YLUZDTWp5OVFJeG9RN2R5eUl4bFhUNEpIMlI4MVFGQlFOaWo4UnRwZmU0aWZn?oc=5",
+   "time": "2026-12-24 00:25",
+   "ts": 1798043100000,
+   "source": "Google News · BlockBeats",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "比特币，一度升破4.9万美元",
@@ -245,15 +254,6 @@
    "time": "2026-12-23 23:08",
    "ts": 1798038529000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase CISO：目前破解单个比特币密钥或需动用AWS全部算力35年",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONVdJLXVXcnpUWk5iOF9PeDJKS3lSQ29ST2xCSlVQcEtDb2pJaDI4R3Rtd1gzbHVLYkR6Ql84WEdDZHBZdmxsQm9LSzdnU1dJdUM2NDdoRzVRUlFVTTJaWlYyLTFlSFQyX2F1SjNZTFJoREFoUXlWaUhsZVdLVWFlU1RQaw?oc=5",
-   "time": "2026-12-23 23:06",
-   "ts": 1798038378000,
-   "source": "Google News · CryptoRank",
    "judge": "中性",
    "kind": "news"
   },
