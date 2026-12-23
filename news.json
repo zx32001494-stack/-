@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 23:10",
- "generatedAtMs": 1798038647283,
- "lastAttempt": "2026-12-23 23:10",
- "lastAttemptMs": 1798038647283,
+ "generatedAt": "2026-12-23 23:21",
+ "generatedAtMs": 1798039286114,
+ "lastAttempt": "2026-12-23 23:21",
+ "lastAttemptMs": 1798039286114,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 676
+   "count": 677
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -168,15 +168,6 @@
    "kind": "news"
   },
   {
-   "title": "以太坊核心开发者已选定抗量子共识提案PQ-Orbit作为Izar升级重点",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa3NpbUFBSDFNcWtYcGtMTzZUWXFCOHhsUk9Gc3c4bkJ1U2VkOUhncGdocXBwLTExZmlyZ1B3Y21EUEk0QVl5VW93aHR5d1ZPcGp1MUFzenRkWGo0WmctV1dxT3FHVzBkT3ZCQkJyb1JMMDdQUWRJTFNHRnkzdnhJY2h5SQ?oc=5",
-   "time": "2026-12-23 22:52",
-   "ts": 1798037524000,
-   "source": "Google News · CryptoRank",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "嘉信理财：比特币和以太坊前景优于XRP Ledger和Avalanche 提供者 Investing.com",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiVzVuc1pYczRDX1I1RWVkemNFcDQ2dXg4cnBfQjBUcEh5VHc3SHdZUk9CY01wRDBaMlA0NjdTdGtvdGRBMjVremZ1dWl3YktVY3VIMnFlMXB0M05wNXNlaGIxb2gtSkRnck5RQVBpTXZ4bkU?oc=5",
    "time": "2026-12-23 22:43",
@@ -264,6 +255,15 @@
    "ts": 1798034433000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "彭博社：美国约三分之二加密 ETF 年度手续费收入不足 30 万美元",
+   "url": "https://www.chaincatcher.com/article/2315075",
+   "time": "2026-12-23 21:49",
+   "ts": 1798033762000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
