@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 23:21",
- "generatedAtMs": 1798039286114,
- "lastAttempt": "2026-12-23 23:21",
- "lastAttemptMs": 1798039286114,
+ "generatedAt": "2026-12-23 23:32",
+ "generatedAtMs": 1798039946610,
+ "lastAttempt": "2026-12-23 23:32",
+ "lastAttemptMs": 1798039946610,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 677
+   "count": 678
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "数据：21Shares 从 Coinbase Prime 提取逾 5.79 万枚 HYPE，约合 382 万美元",
+   "url": "https://www.chaincatcher.com/article/2315099",
+   "time": "2026-12-23 23:20",
+   "ts": 1798039244000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "链上钱包追踪及交易平台 Cielo 宣布停止运营，用户须于 2027 年 1 月 20 日前提取资金",
@@ -255,15 +264,6 @@
    "ts": 1798034433000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "彭博社：美国约三分之二加密 ETF 年度手续费收入不足 30 万美元",
-   "url": "https://www.chaincatcher.com/article/2315075",
-   "time": "2026-12-23 21:49",
-   "ts": 1798033762000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
