@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 10:07",
- "generatedAtMs": 1797991632218,
- "lastAttempt": "2026-12-23 10:07",
- "lastAttemptMs": 1797991632218,
+ "generatedAt": "2026-12-23 10:17",
+ "generatedAtMs": 1797992246775,
+ "lastAttempt": "2026-12-23 10:17",
+ "lastAttemptMs": 1797992246775,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 584
+   "count": 588
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 3,
-  "bear": 3,
-  "neutral": 17,
+  "bull": 2,
+  "bear": 2,
+  "neutral": 19,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "数据：加密交易所 2026 年 11 月传统金融资产永续合约交易量达 1.18 万亿美元，环比增长 55.2%",
+   "url": "https://www.chaincatcher.com/article/2314926",
+   "time": "2026-12-23 10:10",
+   "ts": 1797991856000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitget UEX 日报｜BTC一度逼近5万美元，英伟达遭信用降级跌4.6%，国际油价涨超3%（2026年12月23日）",
+   "url": "https://www.chaincatcher.com/article/2314925",
+   "time": "2026-12-23 10:07",
+   "ts": 1797991623000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某巨鲸通过 Flowdesk 场外买入 5884 枚 ETH，价值 911 万美元",
+   "url": "https://www.chaincatcher.com/article/2314924",
+   "time": "2026-12-23 10:05",
+   "ts": 1797991549000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：BTC 跌破 47000 美元",
    "url": "https://www.chaincatcher.com/article/2314923",
    "time": "2026-12-23 10:04",
@@ -186,6 +213,15 @@
    "kind": "news"
   },
   {
+   "title": "以太坊抗量子升级在即，什么时候才是更换钱包私钥的最佳时机？",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY3I5S05DODc5enhWX3IySFFta0RTeTdMQlVNV21fd2FHMVZDdlN6ZlVoSXhiRkd6cWFuOW45ems4Tl9NR3R4WXQ1ZUxiYXJTWWR5UnhuZ0F0MVN3YjRXR2t6RWRpdTdzc0pyYXBTcTByNjY0YzJMVkk2ekRjSXlRWnFZb2V3OWVYWG5zaVRn?oc=5",
+   "time": "2026-12-23 09:44",
+   "ts": 1797990276000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：处于清算流程中的 FTX / Alameda Research 向 Wintermute 转移 25 万枚 SOL，价值 1484 万美元",
    "url": "https://www.chaincatcher.com/article/2314908",
    "time": "2026-12-23 09:30",
@@ -217,42 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2314905",
    "time": "2026-12-23 09:19",
    "ts": 1797988765000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Trump Media 再向 Bybit 转入 500 枚 BTC，18 天累计转移 2773.8 枚",
-   "url": "https://www.chaincatcher.com/article/2314904",
-   "time": "2026-12-23 09:18",
-   "ts": 1797988737000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：曾在 4400 美元高点止盈 ETH 的实体 2 小时前花费 367 万枚 USDS 买入 2341 枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2314903",
-   "time": "2026-12-23 09:14",
-   "ts": 1797988489000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "DWF Labs 周报：比特币 ETF 走向首个年度净流出，4.1 万美元或成筑底关键",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lQXA2ajBPRWZkMG9KMExWZlJBRGN1Y2JoRW5YNnhzZDJMTkhCa0VNV0E0cGxLaGI1cnlnT09rRFlUejhJcXZhcFh3?oc=5",
-   "time": "2026-12-23 09:10",
-   "ts": 1797988251000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美国加密交易所 2027 年起或对未提交 W-9 税表的用户预扣 24% 税款",
-   "url": "https://www.chaincatcher.com/article/2314900",
-   "time": "2026-12-23 09:08",
-   "ts": 1797988137000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
