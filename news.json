@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 04:05",
- "generatedAtMs": 1798056304214,
- "lastAttempt": "2026-12-24 04:05",
- "lastAttemptMs": 1798056304214,
+ "generatedAt": "2026-12-24 04:20",
+ "generatedAtMs": 1798057258971,
+ "lastAttempt": "2026-12-24 04:20",
+ "lastAttemptMs": 1798057258971,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 4,
+  "bull": 3,
   "bear": 1,
-  "neutral": 14,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "尽管12月遭遇重挫，比特币“圣诞行情”相关讨论量仍激增140%",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQnZQX0UtX3lDUTVGV0l2dWYtWUU1SUR5UVJMal96VHBpRXVyclB5TmVzN21zSVFoMlRtTHJGN0dNeDQ2WVk0eXNxNEM3czh6bkpXTHl0RkVFM0NaX05KTC1PdlVTQkhvLU1zcFNmckJ5VENndmJCWV9mR0hFQXY4ZXFlQ3lNcFRMdVAwUHMwZV9wSGl0V2hUa2hYR3JQN19yWWRXaHRyTU9xZWxXaVBYVGgtdXRhQS1DMC16UGRqQ2VRX1A5RmxIcmdyZEJBYVgxOGc?oc=5",
+   "time": "2026-12-24 04:13",
+   "ts": 1798056786000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
    "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
    "time": "2026-12-24 03:31",
@@ -177,15 +186,6 @@
    "kind": "news"
   },
   {
-   "title": "尽管12月遭遇重挫，比特币“圣诞行情”相关讨论量仍激增140%",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQnZQX0UtX3lDUTVGV0l2dWYtWUU1SUR5UVJMal96VHBpRXVyclB5TmVzN21zSVFoMlRtTHJGN0dNeDQ2WVk0eXNxNEM3czh6bkpXTHl0RkVFM0NaX05KTC1PdlVTQkhvLU1zcFNmckJ5VENndmJCWV9mR0hFQXY4ZXFlQ3lNcFRMdVAwUHMwZV9wSGl0V2hUa2hYR3JQN19yWWRXaHRyTU9xZWxXaVBYVGgtdXRhQS1DMC16UGRqQ2VRX1A5RmxIcmdyZEJBYVgxOGc?oc=5",
-   "time": "2026-12-24 02:55",
-   "ts": 1798052151000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "美国财政部发布州牌照稳定币发行方监管规则",
    "url": "https://www.chaincatcher.com/article/2315124",
    "time": "2026-12-24 02:50",
@@ -199,6 +199,15 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS05HVEE2Tmc4bEJlS0o1M0Q5cjJSZGp3T2dRY3c1XzI4bmd3UTE1SXJMVnJSeERfRjVsV2Fma01iWjBpelg0Q1RRXy1wVzV2MXpLeWYyS21UazctbnZ1UWVGOUxXM25MaHNyOGZqM1dxaFRscE9jYzVVaUtmYndnVUdqREpCZ0w0bnFwVTU2NF85cEtXS0oxd1BVNXgtN09lYVlhY1JVem5UNUF0YVdEWlp1T3NKbElLSS13NUwxRmJNQQ?oc=5",
    "time": "2026-12-24 02:38",
    "ts": 1798051080000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "从购买到消费再到自主托管：深入了解 Block 的比特币生态系统",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOelVtdmRHeHpkY2tWTjJrc1l0MlpXb045RHROUHRvUThJcUVWRnQ0VHFsMFYyMGFjVEdQOGR2MGcxXzdTQzY5b0kyNGtWUWJIOHBRVmdkUzZWVk5HRDZMaURnQXNDaDRaX0hpZ2QxTXlnMnJCUXVNYkctLU1NUHR2S2Nra0lBN0tFWDRKemR1eGFQbzVMMTFRcDkwWjdLLW94Z0hQS2UxYmFKS2pLZ3RkbUpfWW9DZm5JQ2tLWVhqM2pGOXBTdS14RUhkNmZSQVpvcm00?oc=5",
+   "time": "2026-12-24 02:11",
+   "ts": 1798049495000,
    "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
@@ -282,15 +291,6 @@
    "ts": 1798041851000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊价格上涨10%，质押退出队列缩短",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkItdjlvT2NSOGJMZDBjWFcwc3NUMmRWcG5mdVQ5VjFTSGhRcGhpOGhZV1RrMTh6LUxRZXRZVGRQYmN5Umo4aHdjZ1pOVDZfNU9UajFBYllFaTJwLUFybmdnd0ZaR1N3MGQ3ZDR4VmdoaS1kNmF0Vno1dWROTXBqTmhkcW1CbDhkUFBqa3plYUZLNHRPejdV?oc=5",
-   "time": "2026-12-23 23:56",
-   "ts": 1798041401000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
