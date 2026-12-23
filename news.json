@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 08:56",
- "generatedAtMs": 1797987386559,
- "lastAttempt": "2026-12-23 08:56",
- "lastAttemptMs": 1797987386559,
+ "generatedAt": "2026-12-23 09:06",
+ "generatedAtMs": 1797987991708,
+ "lastAttempt": "2026-12-23 09:06",
+ "lastAttemptMs": 1797987991708,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 571
+   "count": 574
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
-  "bull": 5,
+  "overall": "中性",
+  "bull": 4,
   "bear": 3,
-  "neutral": 10,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "比特币大涨，Anthropic发布研究数字钱包如何抵御量子威胁的报告",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FdFFCNWhvZF9rMW12QUxFbEsxY2VaWHVCRlVoQjl4ZUJHN1RXbHQ4aXB2RzV5aHBwYjhfUlZRTk1MX1hSSHRvbkxISUt5SUswVzYzRjMyQWg?oc=5",
+   "time": "2026-12-23 09:02",
+   "ts": 1797987767000,
+   "source": "Google News · 36Kr",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊开发者选定 PQ-Orbit 为 Izar 升级重点",
+   "url": "https://www.chaincatcher.com/article/2314897",
+   "time": "2026-12-23 08:57",
+   "ts": 1797987432000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Anthropic公开量子安全研究笔记 比特币盘中一度涨5.7%至约4.74万美元",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rdGdlV3h3bVRCLXRvYmxlQ3MxT0YySzBiSDBzeUtFT3NhbHh0cFA2ZENBV2VNd21RenJlOFVWNVpOSFplc2xjV3N1VXc?oc=5",
+   "time": "2026-12-23 08:55",
+   "ts": 1797987328000,
+   "source": "Google News · 凤凰网科技",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+   "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-23 08:55",
+   "ts": 1797987318000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin Falls Back But Holds Ground Above Key Level -- Market Talk",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMVV5SlBuOTNKdTBzbXI5QVg0N19UalBjS0VvOWdZZXY3TTRhR0k4RzRtOGYxSzR1dWV1MHd3SWJzb1NReG5zMEFPczRYRTlTZE9tQ2RKTVBBa1RMNVRTRzk5OGpraWJBYkNwUEVCRWxlaGlydlVHWE1EN0FOYmxIU1BwWFQ2TE95R0xoZXV5MFkzbnhwUjRWYU91U25pY1d4cHVxMVNqVFFYclE?oc=5",
+   "time": "2026-12-23 08:52",
+   "ts": 1797987120000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Robinhood：拟于 2027 年底前使平台加密资产抗量子",
    "url": "https://www.chaincatcher.com/article/2314894",
    "time": "2026-12-23 08:29",
@@ -174,15 +219,6 @@
    "ts": 1797984518000,
    "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币大涨，Anthropic发布研究数字钱包如何抵御量子威胁的报告",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OeXptcWpGMTdKLUpOdlRMQ19RMl9FMjNkdGRHVmpSR3VmTVZ2QU1sT3pnQkN2UUlGRGFQOEZXNzBkX3lSVHh6SmNjTkJlbXQ3YlNoS2QzS3N3d0dq?oc=5",
-   "time": "2026-12-23 08:05",
-   "ts": 1797984300000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -231,33 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币日内涨超7% 伊朗称两艘油轮在霍尔木兹海峡触雷起火 | 环球市场 港美股资讯",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CU3NuUzB0V0lyZ181X2VMY2x4Um01RkFtTWhFNk4zeGtNbk5uYUVyX0RIcTc5RXV4VVBhZlc5X01TczRCdHZGMU1oeFdmZVFkcDFFYm92QklCYTNaaUxxUVJn?oc=5",
-   "time": "2026-12-23 07:37",
-   "ts": 1797982620000,
-   "source": "Google News · www.hstong.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密市场强劲反弹比特币突破4.9万美元，ZEC大涨超30%，加密总市值24小时上涨4.7%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TYW9XZ3k5dWNnNkZCYVBNeUFERWdfM2p5T1VuTXNkTWtaNlhhem1oYWs1b0YtNWQ2dksxa0gtSVl6c18xOTBSRm1jcVhPZUlEc0dvWHdR?oc=5",
-   "time": "2026-12-23 07:34",
-   "ts": 1797982440000,
-   "source": "Google News · BlockBeats",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Anthropic 公开密码学研究仓库，涉及比特币与 Zcash 后量子升级",
-   "url": "https://www.chaincatcher.com/article/2314878",
-   "time": "2026-12-23 07:12",
-   "ts": 1797981121000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
    "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-23 07:02",
@@ -282,15 +291,6 @@
    "ts": 1797974707000,
    "source": "The Block",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Gemini expands prediction market business as crypto trading slows",
-   "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-23 04:29",
-   "ts": 1797971360000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
