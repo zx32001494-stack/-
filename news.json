@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 15:10",
- "generatedAtMs": 1798009806675,
- "lastAttempt": "2026-12-23 15:10",
- "lastAttemptMs": 1798009806675,
+ "generatedAt": "2026-12-23 15:20",
+ "generatedAtMs": 1798010412349,
+ "lastAttempt": "2026-12-23 15:20",
+ "lastAttemptMs": 1798010412349,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 623
+   "count": 624
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 2,
-  "bear": 2,
-  "neutral": 18,
+  "bear": 3,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -141,21 +141,21 @@
    "kind": "news"
   },
   {
-   "title": "2027 量子威胁逼近，以太坊私钥迁移窗口与风险",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUZ09XVUNDMzl1MXBvSEkyUy1EdXNaSzJ1TEtzaHNKZGNVMW9kdW1xZnZaN1Znb2Q2bzVJR2NVM1J1XzdGVV90b3dfSVZGLV9XdjJHY21uOFpuckRs?oc=5",
-   "time": "2026-12-23 14:47",
-   "ts": 1798008421000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "BTC动态：Anthropic旗下Claude评估比特币应对量子威胁的预案，有何发现？",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORzQzMXFJX2xvbWhoanNVcHRVOTRtU2NHaWd6LVlYUEQ0bzRlNllPbWw4Wnd5akEwRGFGQ1lCM0g5UFpSRFRrQ2R0b3c5MGtSZmNqRGJ0dG45NEVxaFAwWHMySnc0OEdyMFg2eE9MaDJTZG5oU21VZ1VQaXhYNmFlMmRja2l6ZFBlV2Y3ZkFfR19wOUY0TF9qeXdDSWN3eTBMd29ScDMtVmZxZXZBaDZJR2xwcUlaOXNYSEJOMzdKVDVxYWpx?oc=5",
    "time": "2026-12-23 14:43",
    "ts": 1798008182000,
    "source": "Google News · CoinDesk",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "突发：加密货币市场出现疯狂操纵。 受Anthropic量子计算恐慌影响，比特币崩盘。 现在随着Anthropi...",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaWVndmtqVEh3b0tiMVFscGNzTTRwM0oydDFGMHdVMlg3MkdscDBHbVRGMV9ZUE5EMUo1YTRST3JvMy1DOHhtTEhiR3hXUWY3TDZUMHFPalNCRHRDQi1FYXR4N1Nld3N2VUhHTENNRjRibTZUb29hNWFMandjVDc5a2tsMlRtX1VrczVwR1pFNWNhZklmY2RhTk5SQmluUnluMl9nTmpoY1F6MjhlMEJycXpXb0s0N0Ryd3BhSFhtMVRyMEx1S3FJUktGU3dMTzg?oc=5",
+   "time": "2026-12-23 14:37",
+   "ts": 1798007872000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
    "kind": "news"
   },
   {
