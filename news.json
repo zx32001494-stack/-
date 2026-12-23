@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 03:24",
- "generatedAtMs": 1798053882491,
- "lastAttempt": "2026-12-24 03:24",
- "lastAttemptMs": 1798053882491,
+ "generatedAt": "2026-12-24 03:34",
+ "generatedAtMs": 1798054487078,
+ "lastAttempt": "2026-12-24 03:34",
+ "lastAttemptMs": 1798054487078,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+   "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+   "time": "2026-12-24 03:31",
+   "ts": 1798054262000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
    "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-24 03:00",
@@ -200,15 +209,6 @@
    "time": "2026-12-24 01:40",
    "ts": 1798047618000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin’s Attention Vacuum",
-   "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
-   "time": "2026-12-24 01:27",
-   "ts": 1798046820000,
-   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   },
