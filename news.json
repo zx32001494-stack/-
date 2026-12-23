@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 02:54",
- "generatedAtMs": 1798052065163,
- "lastAttempt": "2026-12-24 02:54",
- "lastAttemptMs": 1798052065163,
+ "generatedAt": "2026-12-24 03:04",
+ "generatedAtMs": 1798052671853,
+ "lastAttempt": "2026-12-24 03:04",
+ "lastAttemptMs": 1798052671853,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 691
+   "count": 692
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏多",
   "bull": 4,
-  "bear": 2,
-  "neutral": 17,
+  "bear": 1,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 活动",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+   "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-24 03:00",
+   "ts": 1798052413000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "尽管12月遭遇重挫，比特币“圣诞行情”相关讨论量仍激增140%",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQnZQX0UtX3lDUTVGV0l2dWYtWUU1SUR5UVJMal96VHBpRXVyclB5TmVzN21zSVFoMlRtTHJGN0dNeDQ2WVk0eXNxNEM3czh6bkpXTHl0RkVFM0NaX05KTC1PdlVTQkhvLU1zcFNmckJ5VENndmJCWV9mR0hFQXY4ZXFlQ3lNcFRMdVAwUHMwZV9wSGl0V2hUa2hYR3JQN19yWWRXaHRyTU9xZWxXaVBYVGgtdXRhQS1DMC16UGRqQ2VRX1A5RmxIcmdyZEJBYVgxOGc?oc=5",
+   "time": "2026-12-24 02:55",
+   "ts": 1798052151000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美国财政部发布州牌照稳定币发行方监管规则",
+   "url": "https://www.chaincatcher.com/article/2315124",
+   "time": "2026-12-24 02:50",
+   "ts": 1798051831000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "比特币量子搜索热度攀升近6倍 X平台活动激增58倍",
@@ -263,33 +290,6 @@
    "time": "2026-12-23 23:46",
    "ts": 1798040785000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：监测到 9,000 万 USDT 转出 Binance",
-   "url": "https://www.chaincatcher.com/article/2315105",
-   "time": "2026-12-23 23:39",
-   "ts": 1798040345000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币安：部分 P2P 功能出现异常，正积极修复",
-   "url": "https://www.chaincatcher.com/article/2315104",
-   "time": "2026-12-23 23:38",
-   "ts": 1798040335000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
-   "time": "2026-12-23 22:55",
-   "ts": 1798037749000,
-   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   }
