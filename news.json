@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 23:42",
- "generatedAtMs": 1798040552886,
- "lastAttempt": "2026-12-23 23:42",
- "lastAttemptMs": 1798040552886,
+ "generatedAt": "2026-12-23 23:56",
+ "generatedAtMs": 1798041362168,
+ "lastAttempt": "2026-12-23 23:56",
+ "lastAttemptMs": 1798041362168,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 683
+   "count": 685
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "数据：Garrett Jin 再度从币安提取 6831 万美元稳定币，累计提取逾 4.73 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315106",
+   "time": "2026-12-23 23:46",
+   "ts": 1798040785000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：监测到 9,000 万 USDT 转出 Binance",
    "url": "https://www.chaincatcher.com/article/2315105",
    "time": "2026-12-23 23:39",
@@ -164,6 +173,15 @@
    "time": "2026-12-23 23:20",
    "ts": 1798039244000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "第三次空头挤压后，比特币价格停滞在5万美元下方",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQmpOOFpRYXJpVVExOEF5WE1PLVJmYTRXWjBQNmtFRVA2Q0FBbU5sU09JbHNhb1lFeTdDQ1NHRXdCOURTYzQ5VU5ObUs3c24tVlY2TXlsc3hCWGc4VVZoeXpZWTVEdlcybkNrRXE4UTNZbjY4T0lSTkxyeFBwTjZ1Nm1oWGJmMDJsOHpnWXpKcHhvUm5YZlhDZ1J2VQ?oc=5",
+   "time": "2026-12-23 23:12",
+   "ts": 1798038769000,
+   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
@@ -245,24 +263,6 @@
    "time": "2026-12-23 22:11",
    "ts": 1798035101000,
    "source": "Google News · Cryptopolitan",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：比特币公钥暴露供应量占比降至 27.8%，仍涉及逾 2617 亿美元 BTC",
-   "url": "https://www.chaincatcher.com/article/2315083",
-   "time": "2026-12-23 22:09",
-   "ts": 1798034973000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币公钥暴露供应量占比降至27.8%，仍涉及超2617亿美元BTC",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55OGs0UEQ3YnItejBNWGRJSzV4eWppZlFucUVDb3ZhVExMVWgweU50WGtsb3RkRUJ6NFVadzhNVm5hNWJ0VzdKdUwtVXJfSTNIU3VnLVdn?oc=5",
-   "time": "2026-12-23 22:07",
-   "ts": 1798034855000,
-   "source": "Google News · BlockBeats",
    "judge": "中性",
    "kind": "news"
   },
