@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 20:36",
- "generatedAtMs": 1798029399423,
- "lastAttempt": "2026-12-23 20:36",
- "lastAttemptMs": 1798029399423,
+ "generatedAt": "2026-12-23 20:46",
+ "generatedAtMs": 1798030007444,
+ "lastAttempt": "2026-12-23 20:46",
+ "lastAttemptMs": 1798030007444,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 647
+   "count": 646
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,12 +132,39 @@
    "kind": "okx"
   },
   {
+   "title": "ARK Invest：超级智能加剧中心化趋势，比特币作为真正去中心化的资产将愈发珍贵",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MMzNUZlVkdU8zODFXcVY0emlSOG02WFZfZlJCMVlNZ1JxcjJ2RmMtbVRxLXZqc3hiRjJVbEdwWFRKbU8yUG1JWElLbzh1QVQ2Wno2MG5n?oc=5",
+   "time": "2026-12-23 20:42",
+   "ts": 1798029777000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
    "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-23 20:30",
    "ts": 1798029044000,
    "source": "Cointelegraph",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "EthSystems提出以太坊隐私系统抗量子升级方案：优先替换加密与证明机制，签名迁移留待Hegotá",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWFdGQ1dvMHhFbVFVQ0NMZDJfejJ0MEVHYmJZaXdIenVxZDV4T1JINlc5RGg2WGkwQ0RseHczUFM1MWxSSVpJRjl6Wms3N2pkbWMyUVFJbVBaYWN5QlpaSWMtb3Mzdw?oc=5",
+   "time": "2026-12-23 20:29",
+   "ts": 1798028983000,
+   "source": "Google News · TradingView",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ 开始反弹并重新测试的时候了",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFZU1BNDRLLVFPQUhWeHYwQWk2dmNhRzBZSjVONWVXVEY4ZE12SGtJUGZ5dEJGOW91VHhZdERXdkJObkJITzhYTGhvWXczR1dvNHhFZ2FCR1RydW1Kc1ZDa3ROcGFxSU5aNUN0SEU0UWxzSXVDci1iZHE2c0lLdw?oc=5",
+   "time": "2026-12-23 20:25",
+   "ts": 1798028735000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -222,15 +249,6 @@
    "kind": "news"
   },
   {
-   "title": "随着$106亿到期日临近，比特币交易员坚守低至$35,000的对冲头寸",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaDZ0ZUc1aTJaN3l1QmVTSVVTLXQ2TDhRaVFnM0FOQm1uSDRyYWhIS1Y2Qk1pS0NPVHhBVU9pOWo3Q0RvMjFPWjRDYlJ0alJZOG9FckhBNlVySnExVThxVC1PdDQtQlhfMFNaN1I1V1RoY3pzTmMyRjM1TEZDSklONHk3R19ycEhBcnhvbGNlWDN2OG5ocDF4dXFmZ2c1am9iekE?oc=5",
-   "time": "2026-12-23 19:09",
-   "ts": 1798024194000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "106亿美元合约到期在即，比特币交易员仍持有对冲头寸，以防币价跌至3.5万美元",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWFNjZFJqYkdfRnBBZ2FNdVVFTnpsQjZZeE1TQ3J3MmlqVmJpR0JLMEJvT3MzRGI1cFVoRzdZQ043b3QwdmVUZTJ5cTRlWFVHbWY4bmFBREVfWk5DdkFkVkNieEVpSDNtMWhfTjA5WDZRdGRGQ0tEaTNud2R0d3hIemVobi1UQmhYZEl3ZXk3QnE4QnMwaENtQXZhdVlMQjltYm45OWNhTzA2QVhzYkNobFRBV3B6Vk9na3pka29jWThlYm9oOTRN?oc=5",
    "time": "2026-12-23 19:05",
@@ -240,11 +258,11 @@
    "kind": "news"
   },
   {
-   "title": "Adam Back：量子风险修复方案不会动用Satoshi Nakamoto的比特币",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVUtbE1qb2MtVy1zNlV1TVZYaExqanhjWGthbEljME1pdUdWbTVyQUdERVV1cmEycWFBei1MN3FpemRneHNCUy11MGNZdHVrZmw2NDdwbkY5LUpZV0tWdG1iZjhXdEd2Z0lkQUNuY1hlUlVTZGMxUXFfNDQwdkJwbWhhc1RsT0Exd05FODZDY2R4LVg4OVE?oc=5",
-   "time": "2026-12-23 19:00",
-   "ts": 1798023600000,
-   "source": "Google News · CoinMarketCap",
+   "title": "随着$106亿到期日临近，比特币交易员坚守低至$35,000的对冲头寸",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmRMVHRlWHltZ3NUcDVWN2xlQTgxQk5OZHRwSnoxN3U3TVFlclFBWWhxV3FNbk1JOURHNG0tTllsT2k3cTh1emZUZmo2djd3TW9DSDJ1VzdlSTdEZVNKRllXZHVQVjI2VjNoWlcxazlaM1h6U0tseUxLNUphRW5HVkREMnZ5SE9rN2h1RE9vS1Z3aVZ3Vnc?oc=5",
+   "time": "2026-12-23 19:05",
+   "ts": 1798023930000,
+   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   },
@@ -255,24 +273,6 @@
    "ts": 1798023600000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$ $Strategy (MSTR.US)$",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHZfZnpwSjBnWjlOY0ZQd2E0Q3RuWTg4X2F3WU9qMDdaTExscWpBQ1JvdURyTUxLbTF4OUE1ZEdTcDRKcXBZaS1IeXZvcWFDLXVsMU82Q0FKVE5kUFBDdVh2ZHFuLUxJaEh2My1SZUV6OW83bDhkc2RZbnBuTnhSN2JvdFYtM1dJelZrSjhneFdKdkNW?oc=5",
-   "time": "2026-12-23 18:55",
-   "ts": 1798023331000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "法国工作组建议将回购交易作为代币化重点",
-   "url": "https://www.chaincatcher.com/article/2315031",
-   "time": "2026-12-23 18:53",
-   "ts": 1798023228000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
