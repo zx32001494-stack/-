@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 20:46",
- "generatedAtMs": 1798030007444,
- "lastAttempt": "2026-12-23 20:46",
- "lastAttemptMs": 1798030007444,
+ "generatedAt": "2026-12-23 20:56",
+ "generatedAtMs": 1798030614080,
+ "lastAttempt": "2026-12-23 20:56",
+ "lastAttemptMs": 1798030614080,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 646
+   "count": 647
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 3,
+  "bull": 4,
   "bear": 3,
-  "neutral": 13,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "ARK Invest：超级智能加剧中心化趋势，BTC 作为真正去中心化的资产将愈发珍贵",
+   "url": "https://www.chaincatcher.com/article/2315048",
+   "time": "2026-12-23 20:45",
+   "ts": 1798029957000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "交易员Killa：比特币反弹后遭关键区域压制，短线或面临回测4.4万美元风险",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFZjUDhySXhFQXVNVlM3Ni1KUW5laHZ2Wi1ZeS1DY1Q2M2FSNVgySEtMZWVEcVdtR1E0bXdEem03OTNtZGZSZExLTGZZRFJJYlIxUC1OLVl4dnNDd3pXb3BQVkw4WGNsOG84NThkOFVReE9Pb0RBSUI2WS1VQkdyN19rN054V2hueHZUTDdSSDJVRWVUVzE5aHp6UHJfREV4Szl4N3JVZmJ3UQ?oc=5",
+   "time": "2026-12-23 20:45",
+   "ts": 1798029933000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "ARK Invest：超级智能加剧中心化趋势，比特币作为真正去中心化的资产将愈发珍贵",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MMzNUZlVkdU8zODFXcVY0emlSOG02WFZfZlJCMVlNZ1JxcjJ2RmMtbVRxLXZqc3hiRjJVbEdwWFRKbU8yUG1JWElLbzh1QVQ2Wno2MG5n?oc=5",
    "time": "2026-12-23 20:42",
@@ -146,15 +164,6 @@
    "time": "2026-12-23 20:30",
    "ts": 1798029044000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "EthSystems提出以太坊隐私系统抗量子升级方案：优先替换加密与证明机制，签名迁移留待Hegotá",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMWFdGQ1dvMHhFbVFVQ0NMZDJfejJ0MEVHYmJZaXdIenVxZDV4T1JINlc5RGg2WGkwQ0RseHczUFM1MWxSSVpJRjl6Wms3N2pkbWMyUVFJbVBaYWN5QlpaSWMtb3Mzdw?oc=5",
-   "time": "2026-12-23 20:29",
-   "ts": 1798028983000,
-   "source": "Google News · TradingView",
    "judge": "中性",
    "kind": "news"
   },
@@ -254,15 +263,6 @@
    "time": "2026-12-23 19:05",
    "ts": 1798023930000,
    "source": "Google News · CoinDesk",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "随着$106亿到期日临近，比特币交易员坚守低至$35,000的对冲头寸",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmRMVHRlWHltZ3NUcDVWN2xlQTgxQk5OZHRwSnoxN3U3TVFlclFBWWhxV3FNbk1JOURHNG0tTllsT2k3cTh1emZUZmo2djd3TW9DSDJ1VzdlSTdEZVNKRllXZHVQVjI2VjNoWlcxazlaM1h6U0tseUxLNUphRW5HVkREMnZ5SE9rN2h1RE9vS1Z3aVZ3Vnc?oc=5",
-   "time": "2026-12-23 19:05",
-   "ts": 1798023930000,
-   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   },
