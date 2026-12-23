@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 14:14",
- "generatedAtMs": 1798006453811,
- "lastAttempt": "2026-12-23 14:14",
- "lastAttemptMs": 1798006453811,
+ "generatedAt": "2026-12-23 14:24",
+ "generatedAtMs": 1798007058828,
+ "lastAttempt": "2026-12-23 14:24",
+ "lastAttemptMs": 1798007058828,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 615
+   "count": 617
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 5,
+  "bull": 4,
   "bear": 5,
-  "neutral": 8,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,7 +132,34 @@
    "kind": "okx"
   },
   {
-   "title": "以太坊抗量子计算方案更有利于头部ETH质押者",
+   "title": "以太坊重排「后量子」路线图：从钱包到 AA，将迎来新的战略使命？",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBQMUl6VmxoY3hIMXJMajk0Xzk5ZEt2U25mX3R0aTRZZGVTeW1VSFltR254WjRSaml5OWNtMFk3cmloc2tnVWVGVnVB?oc=5",
+   "time": "2026-12-23 14:14",
+   "ts": 1798006492000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "币安研究院：Anthropic 审查非突破，9 项要点中 5 项已推进",
+   "url": "https://www.chaincatcher.com/article/2314971",
+   "time": "2026-12-23 14:11",
+   "ts": 1798006269000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Bitmine Immersion Technologies (BMNR)宣布，其ETH持仓量为Hanno Raggiunto6,116,000枚代币，加密货币、现金及可交易证券的总价值达98亿美元",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYkd0YkJ3QnU3OHp6Nld2VGIzdURKVDQ2ZTBMejRibWpRZDVTeHZfR3ZkVUtSUWRjRURjYTh5UEtoYmFvUzBpekVXb3ZRc0E4V1o0Nm9LOWpiN1lyd05VMzkycWhfNDNKUmFrMmRLMGlWSENoVWhuYUNGdnpsZkJVR3dQSkYtTG9DMHRnS21nQnhjaEdLNi04NUZBNGU3VGFPZ3lKZGZlSkpTTnNXdnotLTAwU01QUTdqYVZ2bDJoYw?oc=5",
+   "time": "2026-12-23 14:09",
+   "ts": 1798006140000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊抗量子方案更有利于ETH质押大户",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM1QybFZtazZIZW1hT0RZLUkwTXdlWXZ1bFZlWHhhZGJ2N1FaYWtRZkhEWW9QbjVsS3hIRFpycktXVldiRWx1MVhZN2NoMGpwSXdJUDZjNkFmZXdtYzBrV3ktWHZqOXhBNVpORFc3d0lCMmljdFptNnZtUWJUWU0zZjRSRktYdHBmblcyVWVEdUpJdTcwaUJBaEFIR25FYTAzazVIZE8wVkY4SjlOWDV2MGhzV3FjdFl5UmJj?oc=5",
    "time": "2026-12-23 14:02",
    "ts": 1798005751000,
@@ -183,6 +210,15 @@
    "ts": 1798005328000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Claude警告比特币量子方案或致共享通道资金冻结",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONEJvTV9rZV9PWHZDVEhlN09HcmNCYzhzcW9wc1NhQm5zQzAtaGN1ek9FZERoTHdxdEFYNmJKeTYtRnVOM3VTLVctYV9NdEZiZElvR2Zzc0MtWUtnRXFqbWZnT3l0UzNBUzByb2EwRW5FZm9ZS3RtNG8yTmFEMm9HdURRQ0VMdw?oc=5",
+   "time": "2026-12-23 13:41",
+   "ts": 1798004491000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -237,42 +273,6 @@
    "ts": 1798001809000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 2027 市场展望：持有者收益将成估值新标准，ETF 将重回买入主力",
-   "url": "https://www.chaincatcher.com/article/2314906",
-   "time": "2026-12-23 12:38",
-   "ts": 1798000729000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "OKX强硬回击安全组织“10个高危漏洞”指控：多数并非自家代码，保留法律追责权利",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VRVNyS1hjM3VjclYtQXpLX2FnSFFHQzQ3TmhrWVh2VzY2UVJ2YXlBX3pPbnZwY1pJWDB0QW04OTQ2cVBMdllnTGZB?oc=5",
-   "time": "2026-12-23 12:33",
-   "ts": 1798000416000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 近端卖盘更厚，Binance 永续卖盘 2,835.24 万美元，比买盘多 745.16 万美元",
-   "url": "https://www.chaincatcher.com/article/2314958",
-   "time": "2026-12-23 12:17",
-   "ts": 1797999444000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "智能合约之父 Nic Carter：当人们意识到 AI 能大幅加速安全加密技术开发，比特币价格将飙升",
-   "url": "https://www.chaincatcher.com/article/2314956",
-   "time": "2026-12-23 12:15",
-   "ts": 1797999359000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
