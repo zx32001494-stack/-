@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 09:16",
- "generatedAtMs": 1797988598134,
- "lastAttempt": "2026-12-23 09:16",
- "lastAttemptMs": 1797988598134,
+ "generatedAt": "2026-12-23 09:26",
+ "generatedAtMs": 1797989203088,
+ "lastAttempt": "2026-12-23 09:26",
+ "lastAttemptMs": 1797989203088,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 576
+   "count": 575
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏多",
   "bull": 4,
-  "bear": 3,
-  "neutral": 11,
+  "bear": 2,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Coinbase 首席信息安全官：破解单个比特币密钥或需 AWS 全部算力运行 35 年",
+   "url": "https://www.chaincatcher.com/article/2314905",
+   "time": "2026-12-23 09:19",
+   "ts": 1797988765000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Trump Media 再向 Bybit 转入 500 枚 BTC，18 天累计转移 2773.8 枚",
+   "url": "https://www.chaincatcher.com/article/2314904",
+   "time": "2026-12-23 09:18",
+   "ts": 1797988737000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：曾在 4400 美元高点止盈 ETH 的实体 2 小时前花费 367 万枚 USDS 买入 2341 枚 ETH",
    "url": "https://www.chaincatcher.com/article/2314903",
    "time": "2026-12-23 09:14",
@@ -177,11 +195,29 @@
    "kind": "news"
   },
   {
+   "title": "比特币陷 4.1-5.1 万区间，Glassnode：假日波动中等需耐心 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40TS0wckJwTjFNQ2NlMWlhaTEtaGlQWDdkNkZia2M2TkFRZ3ptTWJQd016OVFLZ0lBOXFFcTEtYnV2ZnA3Zkd5dXhZNHAwN3ZUV0hOV3hXcF9EeXBGWUV1RWxNeTJjRFdFbUpWRk1DbzE?oc=5",
+   "time": "2026-12-23 08:58",
+   "ts": 1797987480000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "以太坊开发者选定 PQ-Orbit 为 Izar 升级重点",
    "url": "https://www.chaincatcher.com/article/2314897",
    "time": "2026-12-23 08:57",
    "ts": 1797987432000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "八部门力挺民企进重大项目，比特币却首次连跌两年|金科股份|金融界|国资委|英伟达|京东|追觅_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kNUNpV1EzaU1EMjlUUXNUUHZ1dEhvRWRwUjd5SnphS0FsTHgyUlFZWU5kVU9HcDV5dE15azFheUVfUTFvQ0JkMERMX1dzNmxqa1VwYU9DQUFBNkVRTTBOZDQzdw?oc=5",
+   "time": "2026-12-23 08:57",
+   "ts": 1797987420000,
+   "source": "Google News · 手机新浪网",
    "judge": "中性",
    "kind": "news"
   },
@@ -227,42 +263,6 @@
    "time": "2026-12-23 08:27",
    "ts": 1797985659000,
    "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase Wallet 上线比特币公钥暴露预警，提示迁移至新地址",
-   "url": "https://www.chaincatcher.com/article/2314892",
-   "time": "2026-12-23 08:18",
-   "ts": 1797985100000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 发布 2027 年加密市场展望：关注持币收益、代币化资产及比特币期权市场",
-   "url": "https://www.chaincatcher.com/article/2314890",
-   "time": "2026-12-23 08:13",
-   "ts": 1797984781000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "一文读懂以太坊 EIP-7702：普通钱包如何变成智能钱包，又有哪些安全风险？",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1USkQ2NU0wbUxNcVhneXhjN0EwTEt4VHR2QVhNdmhNUlg0a0w3SFVsWUxlOV9tZWVyTXloa1R6cXFYd19oRTRtYzZB?oc=5",
-   "time": "2026-12-23 08:08",
-   "ts": 1797984518000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 近端买盘更厚，Binance 永续买盘 2,217.36 万美元，比卖盘多 636.81 万美元",
-   "url": "https://www.chaincatcher.com/article/2314887",
-   "time": "2026-12-23 08:00",
-   "ts": 1797984038000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
