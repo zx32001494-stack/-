@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 21:06",
- "generatedAtMs": 1798031218765,
- "lastAttempt": "2026-12-23 21:06",
- "lastAttemptMs": 1798031218765,
+ "generatedAt": "2026-12-23 21:17",
+ "generatedAtMs": 1798031823557,
+ "lastAttempt": "2026-12-23 21:17",
+ "lastAttemptMs": 1798031823557,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 649
+   "count": 652
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏多",
   "bull": 4,
-  "bear": 2,
-  "neutral": 13,
+  "bear": 1,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "数据：贝莱德向 Coinbase Prime 转入价值 8673 万美元 BTC 和 ETH",
+   "url": "https://www.chaincatcher.com/article/2315055",
+   "time": "2026-12-23 21:06",
+   "ts": 1798031204000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "分析：市值前 20 加密货币仅 3 种年内正收益，HYPE 涨 145.95%",
+   "url": "https://www.chaincatcher.com/article/2315054",
+   "time": "2026-12-23 21:06",
+   "ts": 1798031201000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "知名交易员：BTC 需重新站上本周开盘价以维持上涨动能，否则或将再次测试 4.4 万美元低点",
+   "url": "https://www.chaincatcher.com/article/2315052",
+   "time": "2026-12-23 21:05",
+   "ts": 1798031103000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "AI 本应攻破比特币。 Claude刚刚评估了比特币拟议的量子升级，报告称其证明了一个源自2019 年的猜想。 A...",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQenZBb3ZDeE5VX3RMVEl4YVZYYjdSZ0I4WEZtWTZiU0V1amItZm9yekxOMzR0YU1VRDNEQURjRG1YUV9aRnA0TlJzczd4MjgtLU1pUWdrUGpfU3M3TTNydnJwWURucWdoQkM1MmxYSDR0WjNkU3JkeHU2YmgwSFdOMVJaUThnYlJzMTZTdTVtdEN5VWZ3QUpkN3YyTEF5NVBKZWdzZU9YZEZlZnVic01uaFowRFc3ZVpoTUlNSw?oc=5",
+   "time": "2026-12-23 21:02",
+   "ts": 1798030961000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "泽连斯基签署虚拟资产法，乌克兰加密市场将正式合法化",
    "url": "https://www.chaincatcher.com/article/2315051",
    "time": "2026-12-23 21:02",
@@ -195,15 +231,6 @@
    "kind": "news"
   },
   {
-   "title": "$比特币 (BTC.CC)$ 开始反弹并重新测试的时候了",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFZU1BNDRLLVFPQUhWeHYwQWk2dmNhRzBZSjVONWVXVEY4ZE12SGtJUGZ5dEJGOW91VHhZdERXdkJObkJITzhYTGhvWXczR1dvNHhFZ2FCR1RydW1Kc1ZDa3ROcGFxSU5aNUN0SEU0UWxzSXVDci1iZHE2c0lLdw?oc=5",
-   "time": "2026-12-23 20:25",
-   "ts": 1798028735000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "数据：Arthur Hayes 近半个月累计买入 HYPE、UNI 等约 875 万美元山寨币",
    "url": "https://www.chaincatcher.com/article/2315046",
    "time": "2026-12-23 20:19",
@@ -235,33 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2315041",
    "time": "2026-12-23 19:55",
    "ts": 1798026902000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊基金会推出AI基准测试EthBench，评估17款模型实现以太坊协议规范的能力",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZM18zUGtuZXI1WnZkbkNmSHQtUFFmWHI0QjhaSkVFNl8wTUN1YlVjNk5relFMbXhiLUpXUFQxZmFlU2cxTHlpN3JlS1hfN2hpUkh5Zmdra0RfMFpyOWFnUmxNZzJMQQ?oc=5",
-   "time": "2026-12-23 19:54",
-   "ts": 1798026893000,
-   "source": "Google News · TradingView",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：比特币未实现亏损供应占比一周内下降 13.4 个百分点，降至 48.1%",
-   "url": "https://www.chaincatcher.com/article/2315040",
-   "time": "2026-12-23 19:47",
-   "ts": 1798026477000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode：TradFi 永续合约交易量已超越 ETH 及其他山寨币总和",
-   "url": "https://www.chaincatcher.com/article/2315037",
-   "time": "2026-12-23 19:44",
-   "ts": 1798026295000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
