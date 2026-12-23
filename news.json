@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 19:39",
- "generatedAtMs": 1798025943663,
- "lastAttempt": "2026-12-23 19:39",
- "lastAttemptMs": 1798025943663,
+ "generatedAt": "2026-12-23 19:52",
+ "generatedAtMs": 1798026726490,
+ "lastAttempt": "2026-12-23 19:52",
+ "lastAttemptMs": 1798026726490,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 645
+   "count": 648
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,17 +33,26 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
-  "bull": 4,
-  "bear": 2,
-  "neutral": 12,
+  "overall": "偏空",
+  "bull": 3,
+  "bear": 5,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
+   "title": "OKX Wallet 关于 X Layer 浏览器支持抗量子地址识别的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-wallet-announcement-on-post-quantum-address-identification-in-x-layer-explorer",
+   "time": "2026-12-22 17:36",
+   "ts": 1797932219071,
+   "source": "OKX 公告 · Web3",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
    "title": "欧易关于 ZIL 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-support-zil-crypto-migration",
    "time": "2026-12-15 18:35",
    "ts": 1797330956253,
    "source": "OKX 公告 · 下线",
@@ -51,8 +60,17 @@
    "kind": "okx"
   },
   {
+   "title": "OKX 将于 2026年12月15日对 Nitro Spreads 进行计划维护 (1)",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-perform-scheduled-maintenance-on-nitro-spreads-on-dec-15-2026",
+   "time": "2026-12-14 21:22",
+   "ts": 1797254577398,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
    "title": "欧易关于 ACE 异常增发事件的处理公告",
-   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-announces-ace-user-protection-and-repurchase-plan",
    "time": "2026-12-09 18:20",
    "ts": 1796811611084,
    "source": "OKX 公告 · 下线",
@@ -61,7 +79,7 @@
   },
   {
    "title": "欧易关于 ACE 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-delist-ace-spot-trading-pairs",
    "time": "2026-12-09 17:50",
    "ts": 1796809811163,
    "source": "OKX 公告 · 下线",
@@ -69,8 +87,35 @@
    "kind": "okx"
   },
   {
+   "title": "欧易关于上线 STRN/USDT (Saturn) 现货交易的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-list-strn-usdt-strn-for-spot-trading",
+   "time": "2026-12-09 12:00",
+   "ts": 1796788811166,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于上线 BTC、ETH 简易期权的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-lists-btc-and-eth-simple-options",
+   "time": "2026-12-04 19:46",
+   "ts": 1796384770667,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "关于简易期权持仓参考价格展示口径调整的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/notice-on-changes-to-reference-prices-displayed-for-simple-options-positions",
+   "time": "2026-12-03 19:04",
+   "ts": 1796295867785,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
    "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
    "time": "2026-12-02 16:00",
    "ts": 1796198422056,
    "source": "OKX 公告 · 下线",
@@ -78,58 +123,40 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于 VELODROME 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
-   "time": "2026-10-23 18:30",
-   "ts": 1792751410619,
+   "title": "欧易关于 ZETA 置换的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-support-zeta-crypto-migration",
+   "time": "2026-11-26 18:00",
+   "ts": 1795687218036,
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "2026 年末礼品公告",
-   "url": "https://www.okx.com/en-us/help/2026",
-   "time": "2026-10-02 20:06",
-   "ts": 1790942784190,
-   "source": "OKX 公告 · 公告",
+   "title": "数据：比特币未实现亏损供应占比一周内下降 13.4 个百分点，降至 48.1%",
+   "url": "https://www.chaincatcher.com/article/2315040",
+   "time": "2026-12-23 19:47",
+   "ts": 1798026477000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Glassnode：TradFi 永续合约交易量已超越 ETH 及其他山寨币总和",
+   "url": "https://www.chaincatcher.com/article/2315037",
+   "time": "2026-12-23 19:44",
+   "ts": 1798026295000,
+   "source": "链捕手",
    "judge": "中性",
-   "kind": "okx"
+   "kind": "news"
   },
   {
-   "title": "欧易 WebSocket 8443 端口下线公告",
-   "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
-   "time": "2026-09-30 16:53",
-   "ts": 1790758418444,
-   "source": "OKX 公告 · API",
+   "title": "数据：Paribu 攻击者已将大部分被盗资产兑换为 6719 枚 ETH，约合 1018 万美元",
+   "url": "https://www.chaincatcher.com/article/2315036",
+   "time": "2026-12-23 19:42",
+   "ts": 1798026120000,
+   "source": "链捕手",
    "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 DORA、ICX、STORJ、ZEUS、ELF 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
-   "time": "2026-09-23 18:00",
-   "ts": 1790157613684,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 部分 USD 现货交易对下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-aeon-usd-spot-trading-pair",
-   "time": "2026-09-23 15:00",
-   "ts": 1790146816439,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于部分 USD 现货交易对下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-selected-usd-spot-trading-pairs",
-   "time": "2026-09-10 19:00",
-   "ts": 1789038013041,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
+   "kind": "news"
   },
   {
    "title": "Bitget 开启 rToken 百亿交易巅峰赛，解锁 66,666 USDT 等值苹果股票",
@@ -138,6 +165,15 @@
    "ts": 1798025492000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币宽幅震荡：振幅将近7成，ETF遭遇净流出",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZWZEOUZQZlN4SnREUTBLNWc2eWo2ajV1YXJ3VVdxWlNidGhjNk1hTi1xcUEyT3Q2NlU0eFdUM2pYSWRncUVmbTQxdktaSXp5X3BZWE5KRVVUVmZtVUdPT281UEZNNDVuMVBQQVlIRm42dThmM2lQUGtjYW1XeWFXZGVqRFJSY2lpdkoyOA?oc=5",
+   "time": "2026-12-23 19:30",
+   "ts": 1798025400000,
+   "source": "Google News · 21财经",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -228,42 +264,6 @@
    "ts": 1798021440000,
    "source": "Google News · Moomoo",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Recovery Looks Tough Without Sustained ETF Inflows -- Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWG5Ob0d1VnhOZnhxNXhvaFpJQUV1N3Nxbzg0YWZ0MkdkZW11ZTJDREwwdUg5RGJ6VGpBUEN6aUFIQXN6VkJkMWE4SnluLWl4T3ZQczVlY0Y0UDc4YVNuLWVqaUZpRl9UTFNRNWdVLUNEazk4clktX01DRTh4Z1Q5M3NOMkNEeW5jQ1hNQ1BVQ29TTk5teXV5YUFjbVRsQ1JSdl85M09oZm9NTWlKQ2s0MmlVekZEN3ZuQkpJ?oc=5",
-   "time": "2026-12-23 18:17",
-   "ts": 1798021062000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "波动性持续高企，交易者严阵以待：比特币能否守住近期涨幅？每周展望",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaWVHRGVoZUUwOGQ1VE03bmJ1b3dBRkxfRHZlbEtFSXppQXc3ZE1iU0c4S1dNQ3psRnQ0MkxyZ0ZEdXJlMGtSTWZBcUI5QXpEVE9EQzAwN0lCeldZUjdBMmRFS2dwclMwRkV3RmtENGdsSGJmWnVZNU5QRDd1NUJJbkFKV2psOGEzUTJsMy1oYV9wVWlnck5rcG1qTzVVNlRMMlVJRGRSUQ?oc=5",
-   "time": "2026-12-23 18:15",
-   "ts": 1798020900000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Could Rise If PCE Data Weakens Dollar -- Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVU1BMGlYT0cwakpaOEpDNEkxek1nZ0o1REl6dEh3MjVmd1VTX2EyVWFWTjlpR1R1cEZNcExPeU9SUEFWVFFuLW04UnEwZE1MUTNsVUE1b2FnUGpLUE1ydjcyMWVSTHdJdDUzTlpFNnZtR1cwMzVZS2lmNWx0YWNiZjRjNjBId2ZteE56RXducVl4aW0tZTh4Q2hpa1c1d3RVa1hGQUhHMWx2dw?oc=5",
-   "time": "2026-12-23 18:12",
-   "ts": 1798020720000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CoinGecko：Bitget、币安分别领跑 10 月和 11 月 Pre-IPO 永续合约交易量",
-   "url": "https://www.chaincatcher.com/article/2315022",
-   "time": "2026-12-23 18:10",
-   "ts": 1798020645000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
