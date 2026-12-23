@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 09:57",
- "generatedAtMs": 1797991026181,
- "lastAttempt": "2026-12-23 09:57",
- "lastAttemptMs": 1797991026181,
+ "generatedAt": "2026-12-23 10:07",
+ "generatedAtMs": 1797991632218,
+ "lastAttempt": "2026-12-23 10:07",
+ "lastAttemptMs": 1797991632218,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 580
+   "count": 584
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
-  "bull": 5,
-  "bear": 2,
-  "neutral": 16,
+  "overall": "中性",
+  "bull": 3,
+  "bear": 3,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "数据：BTC 跌破 47000 美元",
+   "url": "https://www.chaincatcher.com/article/2314923",
+   "time": "2026-12-23 10:04",
+   "ts": 1797991465000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Binance 现货 BTC 在 46,999 美元挂出约 705 万美元买单，距现价约 0.53%",
+   "url": "https://www.chaincatcher.com/article/2314921",
+   "time": "2026-12-23 10:01",
+   "ts": 1797991316000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "疑似黑客将 1.515 万枚 ETH 存入 Aave 借出 734 万 USDC 后买入 4700 枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2314920",
+   "time": "2026-12-23 09:59",
+   "ts": 1797991188000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：神秘实体过去 18 小时再次将 104.967 枚 BTC 和 2.69 万枚 USDC 兑换为 3228 枚 ETH，总价值 481.7 万美元",
+   "url": "https://www.chaincatcher.com/article/2314916",
+   "time": "2026-12-23 09:55",
+   "ts": 1797990948000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Artema Labs 推出新比特币后量子签名方案 Winter Solstice：签名长度仅 198 字节",
    "url": "https://www.chaincatcher.com/article/2314915",
    "time": "2026-12-23 09:54",
@@ -218,42 +254,6 @@
    "time": "2026-12-23 09:08",
    "ts": 1797988137000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币突破$49,000，Anthropic量子研究提振市场信心 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SU08yazlzNktrdFZRU3FURDFvYUNCRV95YXpKR3YwY1N0VmRLdk1MbVFyTXNFUG5IazVVN1lqaUROb29CeUo1UmFRQ3VHOWN3TWViZlFpZThqVHhEOWROd0tlTDI4bi1nRkNJUktrUHBpaHc?oc=5",
-   "time": "2026-12-23 09:08",
-   "ts": 1797988080000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币大涨，Anthropic发布研究数字钱包如何抵御量子威胁的报告",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FdFFCNWhvZF9rMW12QUxFbEsxY2VaWHVCRlVoQjl4ZUJHN1RXbHQ4aXB2RzV5aHBwYjhfUlZRTk1MX1hSSHRvbkxISUt5SUswVzYzRjMyQWg?oc=5",
-   "time": "2026-12-23 09:02",
-   "ts": 1797987767000,
-   "source": "Google News · 36Kr",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Anthropic 发布 Claude 关于比特币和 Zcash 的后量子研究笔记",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQjVOU1ZjcGhvT19LT2hnMkxhczJJT0NvdUJSSVdHRkkwd3ZDRFF6WndBQXpRRmN3c29kZUFXQ01NZVBJbHF2aG1KOXZfWnJzVW1xNjdiWmI4dk9WTFEtU0pzUjBQMnZpREpqUjFnU1FvNVRYUDVUd29SQlFNRldFVFhFUG5MTlc5dVFxMFJQUzhvbUpnS3NoSFFn?oc=5",
-   "time": "2026-12-23 09:02",
-   "ts": 1797987725000,
-   "source": "Google News · Unite.AI",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币陷 4.1-5.1 万区间，Glassnode：假日波动中等需耐心",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lblhycnp0OGtfSlMtUjhOLUkyZEtja0FpNGhpc3NsQ0l2R090TndpS00xUUEtal9YdUhncGUtWWpKUTNTSHRkWUJ3R3E?oc=5",
-   "time": "2026-12-23 08:58",
-   "ts": 1797987492000,
-   "source": "Google News · 凤凰网",
    "judge": "中性",
    "kind": "news"
   },
