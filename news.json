@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 14:04",
- "generatedAtMs": 1798005848429,
- "lastAttempt": "2026-12-23 14:04",
- "lastAttemptMs": 1798005848429,
+ "generatedAt": "2026-12-23 14:14",
+ "generatedAtMs": 1798006453811,
+ "lastAttempt": "2026-12-23 14:14",
+ "lastAttemptMs": 1798006453811,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 613
+   "count": 615
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
+  "overall": "中性",
   "bull": 5,
-  "bear": 3,
-  "neutral": 10,
+  "bear": 5,
+  "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "以太坊抗量子计算方案更有利于头部ETH质押者",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM1QybFZtazZIZW1hT0RZLUkwTXdlWXZ1bFZlWHhhZGJ2N1FaYWtRZkhEWW9QbjVsS3hIRFpycktXVldiRWx1MVhZN2NoMGpwSXdJUDZjNkFmZXdtYzBrV3ktWHZqOXhBNVpORFc3d0lCMmljdFptNnZtUWJUWU0zZjRSRktYdHBmblcyVWVEdUpJdTcwaUJBaEFIR25FYTAzazVIZE8wVkY4SjlOWDV2MGhzV3FjdFl5UmJj?oc=5",
+   "time": "2026-12-23 14:02",
+   "ts": 1798005751000,
+   "source": "Google News · CoinDesk",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币现货 ETF 昨日总净流出 7730 万美元，Bitwise BITB 净流出 4500 万美元居首",
+   "url": "https://www.chaincatcher.com/article/2314934",
+   "time": "2026-12-23 14:00",
+   "ts": 1798005601000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
@@ -258,24 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "RootData 股票现货交易所榜单：Binance、Bitget、Gate 位列前三",
-   "url": "https://www.chaincatcher.com/article/2314953",
-   "time": "2026-12-23 11:58",
-   "ts": 1797998288000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Anthropic公司的克劳德凭借量子研究点燃了比特币和Zcash的涨势",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM3Jkd0dmczNiclNDN3g3MkJBSmlOVGg3SXNMaVNmRVJ1TGRkWF9laVlBMmtwNVQ2b3AxbDJIRzdhU1ktSEIwZ0ZySUFCRmhFUlhkM2NEdks0cFdFaFJwRlY5Sl9hMEZlX3EwdHoxaUE5bG5XV293QkxPdHBPZ1ZBS0VZZzI5U1cwU3FDbXIwVTh6Y3VONldpX3RKRG9CbEc3cHhHVHpjaF94c3NMRGJUY2ZjTzh6Uk9OOU9scFJkLWhLM2FsUWZadzNCSXNRQQ?oc=5",
-   "time": "2026-12-23 11:48",
-   "ts": 1797997695000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
    "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-23 08:55",
@@ -285,12 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+   "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
    "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-23 07:02",
    "ts": 1797980548000,
    "source": "Cointelegraph",
-   "judge": "中性",
+   "judge": "偏空",
    "kind": "news"
   }
  ],
