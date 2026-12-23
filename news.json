@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 08:20",
- "generatedAtMs": 1797985209144,
- "lastAttempt": "2026-12-23 08:20",
- "lastAttemptMs": 1797985209144,
+ "generatedAt": "2026-12-23 08:36",
+ "generatedAtMs": 1797986177921,
+ "lastAttempt": "2026-12-23 08:36",
+ "lastAttemptMs": 1797986177921,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 576
+   "count": 575
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Robinhood：拟于 2027 年底前使平台加密资产抗量子",
+   "url": "https://www.chaincatcher.com/article/2314894",
+   "time": "2026-12-23 08:29",
+   "ts": 1797985781000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ 圣诞树 [再见]",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZWEwaWM0NHgtWHloc0JTVGJUMHR5TVJRS3FMaEt2RWRQZmE2NXplOXdOb2xPby1IQnBrUDhFaGctSzdfQTkwTm9KdjNPRFVremlkaVVRalR4MFhfLTZTZzVaTzBBZ2NsYW4tcTdseFJxdENpeHlJX1BvZlpNdGQ5d1l3SGM4dmJQRlRz?oc=5",
+   "time": "2026-12-23 08:27",
+   "ts": 1797985659000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Coinbase Wallet 上线比特币公钥暴露预警，提示迁移至新地址",
    "url": "https://www.chaincatcher.com/article/2314892",
    "time": "2026-12-23 08:18",
@@ -240,29 +258,11 @@
    "kind": "news"
   },
   {
-   "title": "Anthropic公司的克劳德凭借量子研究点燃了比特币和Zcash的涨势",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM3Jkd0dmczNiclNDN3g3MkJBSmlOVGg3SXNMaVNmRVJ1TGRkWF9laVlBMmtwNVQ2b3AxbDJIRzdhU1ktSEIwZ0ZySUFCRmhFUlhkM2NEdks0cFdFaFJwRlY5Sl9hMEZlX3EwdHoxaUE5bG5XV293QkxPdHBPZ1ZBS0VZZzI5U1cwU3FDbXIwVTh6Y3VONldpX3RKRG9CbEc3cHhHVHpjaF94c3NMRGJUY2ZjTzh6Uk9OOU9scFJkLWhLM2FsUWZadzNCSXNRQQ?oc=5",
-   "time": "2026-12-23 07:02",
-   "ts": 1797980548000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
    "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-23 07:02",
    "ts": 1797980548000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Token Terminal：Tempo 稳定币市值从不足 2.5 亿美元增至 11 亿美元",
-   "url": "https://www.chaincatcher.com/article/2314875",
-   "time": "2026-12-23 06:58",
-   "ts": 1797980281000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
