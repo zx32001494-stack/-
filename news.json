@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 12:36",
- "generatedAtMs": 1798000580653,
- "lastAttempt": "2026-12-23 12:36",
- "lastAttemptMs": 1798000580653,
+ "generatedAt": "2026-12-23 12:52",
+ "generatedAtMs": 1798001541039,
+ "lastAttempt": "2026-12-23 12:52",
+ "lastAttemptMs": 1798001541039,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 604
+   "count": 606
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Coinbase 2027 市场展望：持有者收益将成估值新标准，ETF 将重回买入主力",
+   "url": "https://www.chaincatcher.com/article/2314906",
+   "time": "2026-12-23 12:38",
+   "ts": 1798000729000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Anthropic 公开 Claude 密码学研究仓库，探讨比特币与Zcash 后量子升级，ZEC 24 小时涨超30%",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd2ZnSXBoYTdObVdKa2Nac1pOelo1clhvMWszbzlrTzByYlkzamFhY29QNFFLYnQ1aDVjSUNrNnpBUmhXYWRFS3VadTd5a0JmNEJzYXpsY2dTQTR2Vnl1MjRvN0NlR0owYU1RSDZWRW5CdmprSmdGS2hCRURaM3hOMXpGNA?oc=5",
    "time": "2026-12-23 12:28",
@@ -182,6 +191,15 @@
    "time": "2026-12-23 11:58",
    "ts": 1797998288000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Anthropic 公开 222 篇 Claude 密码学笔记：比特币升级方案被挑出漏洞，Zcash 一句评价带动ZEC 大涨",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMSVZXekREVy1FOHRCRkpOSHU0S2V0VGN5TXVlQThVUmpvYmlpNWdCRk1USHFkM3BobVQ2RUQwN1BYcUp1Z1EtN0hHUWJaZGc4bVlfNzgzUGY3b09waEJDczNxMTVaYmVqbndHV2I3RjhIWENyT3AxREl1Q1BpbVU?oc=5",
+   "time": "2026-12-23 11:35",
+   "ts": 1797996952000,
+   "source": "Google News · PANews",
    "judge": "中性",
    "kind": "news"
   },
@@ -237,24 +255,6 @@
    "ts": 1797995684000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币核心开发者 Greg Maxwell 支持 Hashstone 软分叉提案：主张保留现有签名机制",
-   "url": "https://www.chaincatcher.com/article/2314944",
-   "time": "2026-12-23 11:12",
-   "ts": 1797995576000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国 HYPE、NEAR 现货 ETF 单日合计净流入 480.63 万美元",
-   "url": "https://www.chaincatcher.com/article/2314943",
-   "time": "2026-12-23 11:07",
-   "ts": 1797995260000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
