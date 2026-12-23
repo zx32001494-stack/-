@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 00:54",
- "generatedAtMs": 1798044885130,
- "lastAttempt": "2026-12-24 00:54",
- "lastAttemptMs": 1798044885130,
+ "generatedAt": "2026-12-24 01:09",
+ "generatedAtMs": 1798045783064,
+ "lastAttempt": "2026-12-24 01:09",
+ "lastAttemptMs": 1798045783064,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 692
+   "count": 691
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Sei 原生 USDC 及 Circle 跨链转账协议上线",
+   "url": "https://www.chaincatcher.com/article/2315118",
+   "time": "2026-12-24 01:00",
+   "ts": 1798045257000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "风险偏好减弱，ETF资金流入有限，令以太坊走势受限",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmxHU3RlNmh2WlhMZF90dk5vQVhvcFBfbEozelAtZGhCVTZ5Q2R4WGRIX01tUXZQNzhjOUZWX3FLTXQ5N0NMc2dmU0h1X1p6Ykh1RUhxOS1SQmdEZ29qRkZTTUpYVzYtMjJmSkcxLVd3S1gxWFBPOEd4Y211NGVucUV4S1p3Z2d6Qjd6b1dIQ3ZNQjBJZ2VWRVBvcnpqR2x3blNR?oc=5",
    "time": "2026-12-24 00:43",
@@ -245,15 +254,6 @@
    "time": "2026-12-23 23:12",
    "ts": 1798038769000,
    "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "链上钱包追踪及交易平台 Cielo 宣布停止运营，用户须于 2027 年 1 月 20 日前提取资金",
-   "url": "https://www.chaincatcher.com/article/2315096",
-   "time": "2026-12-23 23:09",
-   "ts": 1798038577000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
