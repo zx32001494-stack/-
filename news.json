@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 07:48",
- "generatedAtMs": 1797983302462,
- "lastAttempt": "2026-12-23 07:48",
- "lastAttemptMs": 1797983302462,
+ "generatedAt": "2026-12-23 08:04",
+ "generatedAtMs": 1797984265709,
+ "lastAttempt": "2026-12-23 08:04",
+ "lastAttemptMs": 1797984265709,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 567
+   "count": 569
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏多",
   "bull": 5,
-  "bear": 2,
-  "neutral": 11,
+  "bear": 3,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "比特币价格反弹，Anthropic研究缓解量子威胁担忧",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94dmc2aHptNW5qSEVXNHJMVmVUNnRJN2x0WW1oVXZwTHZmcFB3LUdSUmxNcGVxNEJUMEhjbEtFNjgxTUhlM1oyM2dJaXpRaDcz?oc=5",
+   "time": "2026-12-23 07:59",
+   "ts": 1797983994000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "数据：BTC 跌破 48000 美元",
@@ -258,21 +267,12 @@
    "kind": "news"
   },
   {
-   "title": "数据：BTC 突破 49000 美元",
-   "url": "https://www.chaincatcher.com/article/2314873",
-   "time": "2026-12-23 06:23",
-   "ts": 1797978183000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Anthropic公开密码学研究GitHub仓库，涉及比特币与Zcash后量子密码升级",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jVUJOdTNlVEI4QkFhZXZoZTJtdEFzN3JRZmE1Q21TdV9CVUhIUDRoemtLcjZWdGNBNWhrbkZuZGs5Mi1MWUxBMkNSN21ScDNjUEk1R0N3?oc=5",
-   "time": "2026-12-23 06:15",
-   "ts": 1797977700000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
+   "title": "Samson Mow警告：比特币量子抗性之争或催生“对手激活客户端”，重演2017年区块大小战争",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBqWUNKd2NJSnVwQ0VnRnF4MXJCbEhycGx0QTU3dHBBOTFOTFhETDdiN2pUYUw3QmlCbTQ2QWlCeGFFWWRFR2htdThn?oc=5",
+   "time": "2026-12-23 06:29",
+   "ts": 1797978562000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏空",
    "kind": "news"
   },
   {
