@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 22:46",
- "generatedAtMs": 1798037218878,
- "lastAttempt": "2026-12-23 22:46",
- "lastAttemptMs": 1798037218878,
+ "generatedAt": "2026-12-23 23:00",
+ "generatedAtMs": 1798038030766,
+ "lastAttempt": "2026-12-23 23:00",
+ "lastAttemptMs": 1798038030766,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 673
+   "count": 674
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 4,
-  "neutral": 13,
+  "bear": 3,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+   "time": "2026-12-23 22:55",
+   "ts": 1798037749000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊核心开发者已选定抗量子共识提案PQ-Orbit作为Izar升级重点",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa3NpbUFBSDFNcWtYcGtMTzZUWXFCOHhsUk9Gc3c4bkJ1U2VkOUhncGdocXBwLTExZmlyZ1B3Y21EUEk0QVl5VW93aHR5d1ZPcGp1MUFzenRkWGo0WmctV1dxT3FHVzBkT3ZCQkJyb1JMMDdQUWRJTFNHRnkzdnhJY2h5SQ?oc=5",
+   "time": "2026-12-23 22:52",
+   "ts": 1798037524000,
+   "source": "Google News · CryptoRank",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "嘉信理财：比特币和以太坊前景优于XRP Ledger和Avalanche 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiVzVuc1pYczRDX1I1RWVkemNFcDQ2dXg4cnBfQjBUcEh5VHc3SHdZUk9CY01wRDBaMlA0NjdTdGtvdGRBMjVremZ1dWl3YktVY3VIMnFlMXB0M05wNXNlaGIxb2gtSkRnck5RQVBpTXZ4bkU?oc=5",
+   "time": "2026-12-23 22:43",
+   "ts": 1798036980000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Bitcoin Falls Below $47,000 After Stronger-Than-Expected U.S. Inflation Data -- Update",
@@ -240,24 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "今日美国比特币ETF净流出3,241枚BTC，以太坊ETF净流出17,315枚ETH",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2p2UDVobWZxVTFOZmN3VV9PVkJZUFY4OGVQSUtZaGYxWUNpQ25mRlZqeThTWHc4dUxQN2lCazBtMldSUTFnSEtjcHVCeklsRHFjeGptZUFFX2lSa012alhHLWpwZlNwdDB1SnA0dzBWdXZXMUV3eDRKOFVtNjlLVlBrazktNlRDZ05nUGNHY25WSXVnMFE?oc=5",
-   "time": "2026-12-23 21:37",
-   "ts": 1798033059000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "12月23日更新： #比特币ETF： 1日净流量：-3,241 $比特币(BTC.CC)$(-$1.5297亿)🔴...",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeGp1Z3VfUFNBXzFpMG8zU1k4LWdCUzRuakdBaFhyS1JMOVZkdm5FWDJYQTAyUS0yVGt2Q05reXFkaDRtNW9VYnh6WXAzcERBczJfc3ZGVGl5OGYwNWVFMWVrQXA1a0xpSHlCMVE4REloZUlhc0tveGx1LXJ0YXFsUVpaR1VpcHc5N2JFOFVvQVJFU0JMa2d3SE1KZG5DZHB2YXh4QVo0VmxZQmc2YjlN?oc=5",
-   "time": "2026-12-23 21:37",
-   "ts": 1798033031000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
    "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-23 20:30",
@@ -282,15 +291,6 @@
    "ts": 1798018694000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "China takes another swing at Bitcoin mining, this time targets rig production",
-   "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-23 17:00",
-   "ts": 1798016417000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
