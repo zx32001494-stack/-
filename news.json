@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 23:32",
- "generatedAtMs": 1798039946610,
- "lastAttempt": "2026-12-23 23:32",
- "lastAttemptMs": 1798039946610,
+ "generatedAt": "2026-12-23 23:42",
+ "generatedAtMs": 1798040552886,
+ "lastAttempt": "2026-12-23 23:42",
+ "lastAttemptMs": 1798040552886,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 678
+   "count": 683
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "数据：监测到 9,000 万 USDT 转出 Binance",
+   "url": "https://www.chaincatcher.com/article/2315105",
+   "time": "2026-12-23 23:39",
+   "ts": 1798040345000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "币安：部分 P2P 功能出现异常，正积极修复",
+   "url": "https://www.chaincatcher.com/article/2315104",
+   "time": "2026-12-23 23:38",
+   "ts": 1798040335000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "瑞穗旗下资管公司与 Ondo 签署备忘录，探索日本 ETF 代币化",
+   "url": "https://www.chaincatcher.com/article/2315101",
+   "time": "2026-12-23 23:36",
+   "ts": 1798040178000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：21Shares 从 Coinbase Prime 提取逾 5.79 万枚 HYPE，约合 382 万美元",
    "url": "https://www.chaincatcher.com/article/2315099",
    "time": "2026-12-23 23:20",
@@ -237,33 +264,6 @@
    "ts": 1798034855000,
    "source": "Google News · BlockBeats",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1SEo2c1FPd2lsUnFHdmxJaW9UVl8ycS1JSjhWRDVDNDltNHhKY1BLb3VXdFBXTm45U1d2bmVseXZ3ZDlCQV85X25MN2FWVm92bUVyNWtZTnc3eEphc3ZyMTVCTFJadkxqT1hqb1k3ZWozb2NyWGRyX0hzZ21OZw?oc=5",
-   "time": "2026-12-23 22:05",
-   "ts": 1798034727000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 发布 2027 年加密市场展望：比特币尚未确认见底，宏观环境与量子安全担忧仍将主导明年上半年加密市场走势",
-   "url": "https://www.chaincatcher.com/article/2315078",
-   "time": "2026-12-23 22:04",
-   "ts": 1798034689000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：若 ETH 跌破 1,433 美元，主流 CEX 累计多单清算强度将达 6.08 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315076",
-   "time": "2026-12-23 22:00",
-   "ts": 1798034433000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
