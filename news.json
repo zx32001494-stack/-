@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 09:06",
- "generatedAtMs": 1797987991708,
- "lastAttempt": "2026-12-23 09:06",
- "lastAttemptMs": 1797987991708,
+ "generatedAt": "2026-12-23 09:16",
+ "generatedAtMs": 1797988598134,
+ "lastAttempt": "2026-12-23 09:16",
+ "lastAttemptMs": 1797988598134,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 574
+   "count": 576
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "数据：曾在 4400 美元高点止盈 ETH 的实体 2 小时前花费 367 万枚 USDS 买入 2341 枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2314903",
+   "time": "2026-12-23 09:14",
+   "ts": 1797988489000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "DWF Labs 周报：比特币 ETF 走向首个年度净流出，4.1 万美元或成筑底关键",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lQXA2ajBPRWZkMG9KMExWZlJBRGN1Y2JoRW5YNnhzZDJMTkhCa0VNV0E0cGxLaGI1cnlnT09rRFlUejhJcXZhcFh3?oc=5",
+   "time": "2026-12-23 09:10",
+   "ts": 1797988251000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "美国加密交易所 2027 年起或对未提交 W-9 税表的用户预扣 24% 税款",
+   "url": "https://www.chaincatcher.com/article/2314900",
+   "time": "2026-12-23 09:08",
+   "ts": 1797988137000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币突破$49,000，Anthropic量子研究提振市场信心 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SU08yazlzNktrdFZRU3FURDFvYUNCRV95YXpKR3YwY1N0VmRLdk1MbVFyTXNFUG5IazVVN1lqaUROb29CeUo1UmFRQ3VHOWN3TWViZlFpZThqVHhEOWROd0tlTDI4bi1nRkNJUktrUHBpaHc?oc=5",
+   "time": "2026-12-23 09:08",
+   "ts": 1797988080000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "比特币大涨，Anthropic发布研究数字钱包如何抵御量子威胁的报告",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FdFFCNWhvZF9rMW12QUxFbEsxY2VaWHVCRlVoQjl4ZUJHN1RXbHQ4aXB2RzV5aHBwYjhfUlZRTk1MX1hSSHRvbkxISUt5SUswVzYzRjMyQWg?oc=5",
    "time": "2026-12-23 09:02",
@@ -226,42 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2314887",
    "time": "2026-12-23 08:00",
    "ts": 1797984038000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "早报｜比特币过去 24 小时上涨 6.6%；Stripe 旗下 Bridge 获 OCC 最终批准设立信托银行",
-   "url": "https://www.chaincatcher.com/article/2314885",
-   "time": "2026-12-23 08:00",
-   "ts": 1797984011000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币价格反弹，Anthropic研究缓解量子威胁担忧",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94dmc2aHptNW5qSEVXNHJMVmVUNnRJN2x0WW1oVXZwTHZmcFB3LUdSUmxNcGVxNEJUMEhjbEtFNjgxTUhlM1oyM2dJaXpRaDcz?oc=5",
-   "time": "2026-12-23 07:59",
-   "ts": 1797983994000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 跌破 48000 美元",
-   "url": "https://www.chaincatcher.com/article/2314881",
-   "time": "2026-12-23 07:39",
-   "ts": 1797982791000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode：比特币圣诞期间或维持盘整，短期趋势仍偏空",
-   "url": "https://www.chaincatcher.com/article/2314880",
-   "time": "2026-12-23 07:37",
-   "ts": 1797982659000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
