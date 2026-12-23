@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 09:46",
- "generatedAtMs": 1797990414697,
- "lastAttempt": "2026-12-23 09:46",
- "lastAttemptMs": 1797990414697,
+ "generatedAt": "2026-12-23 09:57",
+ "generatedAtMs": 1797991026181,
+ "lastAttempt": "2026-12-23 09:57",
+ "lastAttemptMs": 1797991026181,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 579
+   "count": 580
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Artema Labs 推出新比特币后量子签名方案 Winter Solstice：签名长度仅 198 字节",
+   "url": "https://www.chaincatcher.com/article/2314915",
+   "time": "2026-12-23 09:54",
+   "ts": 1797990896000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "联合创始人维塔利克·布特林谈 Anthropic 的 Claude 加密技术：注意——“别对这里的混淆协议过于兴奋”",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM1BkOUpqalJqcGpQUUtMQVlOeHZOWFNjazA1QkI1OXJBOThQMzVGeE1DUnA1Z1BkWV81c0JqMTFqQjQyRUNISFo3Mi1EU0E0YU5fd3BMZXNVQ0RDc2hUZzJFTTJHMXZKNkNyTEpjRGdzVDdWeWxqYVdKNG11aTBxZ3pkN05JZzZmNHhxcC11LVpKODd6c1dDOXpTZ0E4MVZ6UDJybW8yZG5mdVlrQ0pCakw5V052b0drd2wyS21FN1Y?oc=5",
+   "time": "2026-12-23 09:50",
+   "ts": 1797990642000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：处于清算流程中的 FTX / Alameda Research 向 Wintermute 转移 25 万枚 SOL，价值 1484 万美元",
    "url": "https://www.chaincatcher.com/article/2314908",
    "time": "2026-12-23 09:30",
@@ -231,29 +249,11 @@
    "kind": "news"
   },
   {
-   "title": "比特币陷 4.1-5.1 万区间，Glassnode：假日波动中等需耐心 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40TS0wckJwTjFNQ2NlMWlhaTEtaGlQWDdkNkZia2M2TkFRZ3ptTWJQd016OVFLZ0lBOXFFcTEtYnV2ZnA3Zkd5dXhZNHAwN3ZUV0hOV3hXcF9EeXBGWUV1RWxNeTJjRFdFbUpWRk1DbzE?oc=5",
+   "title": "比特币陷 4.1-5.1 万区间，Glassnode：假日波动中等需耐心",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lblhycnp0OGtfSlMtUjhOLUkyZEtja0FpNGhpc3NsQ0l2R090TndpS00xUUEtal9YdUhncGUtWWpKUTNTSHRkWUJ3R3E?oc=5",
    "time": "2026-12-23 08:58",
-   "ts": 1797987480000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊开发者选定 PQ-Orbit 为 Izar 升级重点",
-   "url": "https://www.chaincatcher.com/article/2314897",
-   "time": "2026-12-23 08:57",
-   "ts": 1797987432000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "八部门力挺民企进重大项目，比特币却首次连跌两年|金科股份|金融界|国资委|英伟达|京东|追觅_新浪新闻",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kNUNpV1EzaU1EMjlUUXNUUHZ1dEhvRWRwUjd5SnphS0FsTHgyUlFZWU5kVU9HcDV5dE15azFheUVfUTFvQ0JkMERMX1dzNmxqa1VwYU9DQUFBNkVRTTBOZDQzdw?oc=5",
-   "time": "2026-12-23 08:57",
-   "ts": 1797987420000,
-   "source": "Google News · 手机新浪网",
+   "ts": 1797987492000,
+   "source": "Google News · 凤凰网",
    "judge": "中性",
    "kind": "news"
   },
