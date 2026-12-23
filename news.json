@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 14:24",
- "generatedAtMs": 1798007058828,
- "lastAttempt": "2026-12-23 14:24",
- "lastAttemptMs": 1798007058828,
+ "generatedAt": "2026-12-23 14:40",
+ "generatedAtMs": 1798008039919,
+ "lastAttempt": "2026-12-23 14:40",
+ "lastAttemptMs": 1798008039919,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 617
+   "count": 625
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 4,
-  "bear": 5,
-  "neutral": 9,
+  "overall": "偏空",
+  "bull": 2,
+  "bear": 4,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,47 @@
    "kind": "okx"
   },
   {
+   "title": "比特币开发者 Antoine Poinsot：后量子升级分歧在于量子破解风险判断",
+   "url": "https://www.chaincatcher.com/article/2314980",
+   "time": "2026-12-23 14:32",
+   "ts": 1798007535000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币何时触底？CZ称要等到所有人都失去希望",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQamJsWVNiTGZ2VUh1U1VtazhCZUpyLUdaeU5YcV9JeG5VSlBPWDZicm15ZXRITFJTTmxqTTgyU2hXcm04d2VXNDI5YVJWUkJKbXM2N08wcjBSTkwtOWg2dWh3YWZwV3RiTXZhS1gzMXZZMjhBRmtoMlNWRU5kaUlFTzN0WDhPbmpEQlE?oc=5",
+   "time": "2026-12-23 14:30",
+   "ts": 1798007400000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Hyperliquid 永续 ETH 在 1,526.30 美元挂出约 584.56 万美元卖单",
+   "url": "https://www.chaincatcher.com/article/2314975",
+   "time": "2026-12-23 14:24",
+   "ts": 1798007079000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "以太坊重排「后量子」路线图：从钱包到 AA，将迎来新的战略使命？",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBQMUl6VmxoY3hIMXJMajk0Xzk5ZEt2U25mX3R0aTRZZGVTeW1VSFltR254WjRSaml5OWNtMFk3cmloc2tnVWVGVnVB?oc=5",
    "time": "2026-12-23 14:14",
    "ts": 1798006492000,
    "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊技术分析：买方主导价格走势，涨势延续",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWUFBUVhoSC1sWXlhd0UxOGlpeFY1anNhdDNZNUVCTWhoZTVJLTV0REMxSllZZlVtMGw3eU5ack5XNklhaGVmQ0kyTHNGSmhHR1VvQ01DSFJwdnliSThHMGMyRWN6ZldDUXo4WGY2ajhhTE1hMkhXSGZxdWFZTmMyVXFXWDFoQ0EyOGEwM20zWk9pWUhmS01iZ2tQd0Z3MjFnZ2QxVVVyRQ?oc=5",
+   "time": "2026-12-23 14:13",
+   "ts": 1798006429000,
+   "source": "Google News · Traders Union",
    "judge": "中性",
    "kind": "news"
   },
@@ -155,6 +191,15 @@
    "time": "2026-12-23 14:09",
    "ts": 1798006140000,
    "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币涨势强劲，但在 47,114 美元处遭遇阻力",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVc0Q25zMnlyQjZON2QwX2w5TXJQVGlLQWUtTjJCSURkRHIzVm9kdlJXbWlWRWY3cm0zb1MtNm1BR25NWWNhODQ5RWJycV9HUHpvREdJSXJ0WHJacFZhczNjWS1tcXZhZXlDOXpvaFpGTDloejQxQWxjNDdBNVFTUU91cmxEOEZURGNPS2VERnZlX2VFcWpVQk9IZmo2VXk4Q3ZVOTNzSQ?oc=5",
+   "time": "2026-12-23 14:08",
+   "ts": 1798006128000,
+   "source": "Google News · Traders Union",
    "judge": "中性",
    "kind": "news"
   },
@@ -227,51 +272,6 @@
    "time": "2026-12-23 13:33",
    "ts": 1798004001000,
    "source": "Google News · OKX",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "1,510.3 xMELI USDT 现货交易",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xdjZiemtEa2FPTVNnUzk1bnlmaElfWEs0RnlhZ3ktMzdUTGhwV04tcGlBd196eW9nUDZkZ3dKd3VRb1BRU21HTWY0T21LSjNnQ25wSFVEbndkRVVwbTc5YmxB?oc=5",
-   "time": "2026-12-23 13:33",
-   "ts": 1798004001000,
-   "source": "Google News · OKX",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密市场最新一轮反弹中，ZEC跑赢BTC，但这只是故事的一半",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWTJVTW5vSkhIUjViYWdQc2tTRTR2a3FBQ2o4NEdKRDJKcTdIcGxLVjlwTEtXYks0VWdwNjYwX0pldVBHWXJIT1Z5c0R6cW1KbTZybHZneTRoQ2hiMjI4Q0xMamZCTFdTd1NzUGR1QlItWV8tWkQ1TGVnRmdrMlo1QUhyZDRBU0JCaGVMOGgzeThjUzJSbXdkdEU0TXRGZUpQclh5WUx5WGd3a1RBQmYtWUFTWDdtZ3hfY2lXR3o3NEdGMkpN?oc=5",
-   "time": "2026-12-23 13:21",
-   "ts": 1798003299000,
-   "source": "Google News · CoinDesk",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "在加密货币市场的最新反弹中，Zcash的表现优于比特币。但这还只是事情的一半。",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQWlMTVJCQ0xIcm1lR1lBMFEwUDdzZk5LelBPY3BQNERBQzQ5ZHVscU15dVpWS3dpdllhT2VhSUw4SkdWLWFfU09lcXFfeTFTR2xhUzVLQ1RQN3lsNnVhSVVNUzJwM3dKVHRqSjlDR2N6cmpFZW5aMEdHT1ExSUtLTEUtYkR3NXB6dHA3WUJzUHdtRkxtQ2RMNnNoTjN1Yjc4?oc=5",
-   "time": "2026-12-23 13:21",
-   "ts": 1798003299000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊现货 ETF 昨日总净流出 3250 万美元",
-   "url": "https://www.chaincatcher.com/article/2314937",
-   "time": "2026-12-23 13:15",
-   "ts": 1798002903000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Garrett 向币安存入 3050 枚 BNB，价值 138 万美元",
-   "url": "https://www.chaincatcher.com/article/2314962",
-   "time": "2026-12-23 12:56",
-   "ts": 1798001809000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
