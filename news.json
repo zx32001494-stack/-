@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 13:10",
- "generatedAtMs": 1798002651254,
- "lastAttempt": "2026-12-23 13:10",
- "lastAttemptMs": 1798002651254,
+ "generatedAt": "2026-12-23 13:24",
+ "generatedAtMs": 1798003491654,
+ "lastAttempt": "2026-12-23 13:24",
+ "lastAttemptMs": 1798003491654,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 607
+   "count": 608
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "以太坊现货 ETF 昨日总净流出 3250 万美元",
+   "url": "https://www.chaincatcher.com/article/2314937",
+   "time": "2026-12-23 13:15",
+   "ts": 1798002903000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "数据：Garrett 向币安存入 3050 枚 BNB，价值 138 万美元",
    "url": "https://www.chaincatcher.com/article/2314962",
    "time": "2026-12-23 12:56",
@@ -165,15 +174,6 @@
    "ts": 1798000133000,
    "source": "Google News · CryptoRank",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：2025年10月以来美国现货比特币ETF累计流出140亿美元",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUUYzMEYzWU9rd0w4b1hnYlFiT0xGVXZjZHpWWkE2OFp2V0FzXzhHay1raE0tZEMyMURTRWlfNVgwcmpFeWNmYXJZY0V0XzVfTlVETUlDTHI1U1hxWkZhTkk3YVNWUjgxUWQ3Z1BKb2g3WEotZkZQTF9FTkFDSUN2WmhzZw?oc=5",
-   "time": "2026-12-23 12:28",
-   "ts": 1798000127000,
-   "source": "Google News · CryptoRank",
-   "judge": "偏空",
    "kind": "news"
   },
   {
