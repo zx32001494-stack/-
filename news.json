@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 23:56",
- "generatedAtMs": 1798041362168,
- "lastAttempt": "2026-12-23 23:56",
- "lastAttemptMs": 1798041362168,
+ "generatedAt": "2026-12-24 00:09",
+ "generatedAtMs": 1798042175698,
+ "lastAttempt": "2026-12-24 00:09",
+ "lastAttemptMs": 1798042175698,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 685
+   "count": 690
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 1,
-  "bear": 3,
-  "neutral": 14,
+  "overall": "中性",
+  "bull": 3,
+  "bear": 2,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Coinbase 接入 AI 代理 Muse，支持查询投资组合及发起交易请求",
+   "url": "https://www.chaincatcher.com/article/2315113",
+   "time": "2026-12-24 00:04",
+   "ts": 1798041851000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊价格上涨10%，质押退出队列缩短",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkItdjlvT2NSOGJMZDBjWFcwc3NUMmRWcG5mdVQ5VjFTSGhRcGhpOGhZV1RrMTh6LUxRZXRZVGRQYmN5Umo4aHdjZ1pOVDZfNU9UajFBYllFaTJwLUFybmdnd0ZaR1N3MGQ3ZDR4VmdoaS1kNmF0Vno1dWROTXBqTmhkcW1CbDhkUFBqa3plYUZLNHRPejdV?oc=5",
+   "time": "2026-12-23 23:56",
+   "ts": 1798041401000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Anthropic 带动的比特币这波拉升全被抹平了。 走弱。",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzBaOWY2WjZpaXRLWHh0YkZVeW5sOHZEOTRGR2VUZUZCclNKSDNnQ0xWSDNFREZkOHYzVjhNbzdPUlJ2a3J5Nmh1b3poemtFVU1JZnE4R05SSHQxMGs5c1BXYWJzSnVSSzZyUkEtekdDU05EOEpWR0hxZ3B4OVV2RG9JcDNFTlFEN1JyZ2ZWY0owVVZneThmUjRqMlo1V1ViNzUxYVJlTk1oS2ZzcldFaUl2UnFQcGpzMG9Id1l6aHg5UQ?oc=5",
+   "time": "2026-12-23 23:56",
+   "ts": 1798041381000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "数据：Garrett Jin 再度从币安提取 6831 万美元稳定币，累计提取逾 4.73 亿美元",
@@ -237,33 +264,6 @@
    "ts": 1798036380000,
    "source": "Google News · Moomoo",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 跌破 1500 美元",
-   "url": "https://www.chaincatcher.com/article/2315086",
-   "time": "2026-12-23 22:24",
-   "ts": 1798035879000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "超过2610亿美元的比特币已暴露公钥在过去30天里，拥有已暴露公钥的比特币原生供应量占比已从35.8%降至27.8%...",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRFdJY3hWc2JwRGplbm9ydTFKYTVQTEtqVWFEOWs5RVFlZlNNdGN2TVpzMFRfNDdXV0NraFpsZ1RKNWpnZFV5UW5BaktXenEzaTFwLUljLXR2U21tNjdfRk15cUExNnRwSHBKTURGRE5FejRYYi1jdWFhOU8zNjlZQkdWZWx3dXR2d0IweG5KUnczeFZiT1hhT0VEbk1CNTZHRE1UWDd1WWo1NFB3QU5PSTlkOA?oc=5",
-   "time": "2026-12-23 22:21",
-   "ts": 1798035701000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊拟将验证者质押上限提高至8,192 ETH",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdUF0YmpQd1ZTTUEzU2hTWHZnYmtRb0hZam85R1FhTGUza3V3cnV6ZGFZT3FPY1NxVGJoYndJVGctNE5jd0Q0bDJzY2NqNG1rLUdXZXRpdWVvaG9Zc0dyblpnM2FvcTlncy1abjhsWkJaSm5ja1NCbFlzLWZiV09WN2thaTlBdw?oc=5",
-   "time": "2026-12-23 22:11",
-   "ts": 1798035101000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "中性",
    "kind": "news"
   },
   {
