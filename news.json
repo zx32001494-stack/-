@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 05:20",
- "generatedAtMs": 1798060803278,
- "lastAttempt": "2026-12-24 05:20",
- "lastAttemptMs": 1798060803278,
+ "generatedAt": "2026-12-24 05:36",
+ "generatedAtMs": 1798061763403,
+ "lastAttempt": "2026-12-24 05:36",
+ "lastAttemptMs": 1798061763403,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-24 05:19",
+   "ts": 1798060740000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "美英欧 2026 年加密制裁达 73 项，受制裁实体流入降至 599 亿美元",
    "url": "https://www.chaincatcher.com/article/2315134",
    "time": "2026-12-24 05:15",
@@ -236,15 +245,6 @@
    "time": "2026-12-24 02:11",
    "ts": 1798049495000,
    "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-   "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-24 02:08",
-   "ts": 1798049308000,
-   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   },
