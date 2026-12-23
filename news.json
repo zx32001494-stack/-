@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 11:34",
- "generatedAtMs": 1797996871830,
- "lastAttempt": "2026-12-23 11:34",
- "lastAttemptMs": 1797996871830,
+ "generatedAt": "2026-12-23 12:05",
+ "generatedAtMs": 1797998718647,
+ "lastAttempt": "2026-12-23 12:05",
+ "lastAttemptMs": 1797998718647,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 600
+   "count": 599
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 5,
+  "bull": 6,
   "bear": 1,
-  "neutral": 17,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,39 @@
    "kind": "okx"
   },
   {
+   "title": "RootData 股票现货交易所榜单：Binance、Bitget、Gate 位列前三",
+   "url": "https://www.chaincatcher.com/article/2314953",
+   "time": "2026-12-23 11:58",
+   "ts": 1797998288000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Geth 发布 v1.17.12 版本支持以太坊 Glamsterdam 主网升级",
+   "url": "https://www.chaincatcher.com/article/2314952",
+   "time": "2026-12-23 11:34",
+   "ts": 1797996896000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Anthropic 开始帮忙保护比特币了，但谁来拯救我的仓位？",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOW4yQ1ZIa0JockpJUC02WFNKN2I5ZmYyUVVnZVpoa2lpUkFOUlNpeldMNVlhSVZCejJiTEhqX2MyR1k1azg2eDdZd2ZiNmtxSTFrX2hFa0N0Ym9XVzVyUm1JdG93NFkteFNrTzBrXzJ6Z1pfeEtqRG1wS0xaVDhWWTZUM3hUb2lCMnZPa1JyMDZ2T2FnSzF1Mg?oc=5",
    "time": "2026-12-23 11:32",
    "ts": 1797996731000,
    "source": "Google News · 深潮TechFlow",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "火币 HTX 首席分析师 Cloud：量子叙事反转推动比特币反弹，年底前难改宽幅震荡格局",
+   "url": "https://www.chaincatcher.com/article/2314951",
+   "time": "2026-12-23 11:31",
+   "ts": 1797996663000,
+   "source": "链捕手",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -228,33 +255,6 @@
    "ts": 1797994723000,
    "source": "Google News · 联合早报",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "46.84 xTENCENT USDT 现货交易",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVS0ttWVZPNDF1SDdtU1FzVVhpejN4cDFuTjBuMGNJUGtyLUlhb0h3VGM1VWFoRGFHN2lhZ20zX0hCSEtVSUNSNW1SRVJTN0FNaGVUSlRmNEkzTHR5VkFGR29B?oc=5",
-   "time": "2026-12-23 10:52",
-   "ts": 1797994377000,
-   "source": "Google News · OKX",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "26.785 xJD USDT 现货交易",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02bHlYM2dNQm5mVTl6QUlWaENZQzlqcHdjYWVjVGRjaURmNVl3bUVnSWJoeU1oMGJsWWJRMlZfN2s3S214LTRBTGZEcU5WbDYwU25DNjJianlTX1E?oc=5",
-   "time": "2026-12-23 10:52",
-   "ts": 1797994377000,
-   "source": "Google News · OKX",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BiyaPay 上线多款币本位活期理财产品，覆盖 USDT、BTC、ETH、SOL 等资产",
-   "url": "https://www.chaincatcher.com/article/2314929",
-   "time": "2026-12-23 10:32",
-   "ts": 1797993171000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
