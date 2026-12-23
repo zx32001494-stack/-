@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 20:16",
- "generatedAtMs": 1798028174577,
- "lastAttempt": "2026-12-23 20:16",
- "lastAttemptMs": 1798028174577,
+ "generatedAt": "2026-12-23 20:26",
+ "generatedAtMs": 1798028779403,
+ "lastAttempt": "2026-12-23 20:26",
+ "lastAttemptMs": 1798028779403,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 644
+   "count": 647
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 2,
-  "bear": 5,
+  "overall": "中性",
+  "bull": 3,
+  "bear": 4,
   "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：Arthur Hayes 近半个月累计买入 HYPE、UNI 等约 875 万美元山寨币",
+   "url": "https://www.chaincatcher.com/article/2315046",
+   "time": "2026-12-23 20:19",
+   "ts": 1798028394000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：监测到 3,000 万 USDT 转出 Binance",
+   "url": "https://www.chaincatcher.com/article/2315043",
+   "time": "2026-12-23 20:15",
+   "ts": 1798028106000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "以太坊基金会：推出 EthBench 评估主流 AI 模型对以太坊协议的开发能力",
@@ -244,24 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2315030",
    "time": "2026-12-23 18:51",
    "ts": 1798023110000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "RootData 股票交易所榜单全面升级，新增多维度筛选、AI 数据解读及平台对比功能",
-   "url": "https://www.chaincatcher.com/article/2315027",
-   "time": "2026-12-23 18:36",
-   "ts": 1798022217000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：若 BTC 跌破 44,917 美元，主流 CEX 累计多单清算强度将达 11.5 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315024",
-   "time": "2026-12-23 18:30",
-   "ts": 1798021827000,
    "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
