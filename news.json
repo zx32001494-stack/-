@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 20:56",
- "generatedAtMs": 1798030614080,
- "lastAttempt": "2026-12-23 20:56",
- "lastAttemptMs": 1798030614080,
+ "generatedAt": "2026-12-23 21:06",
+ "generatedAtMs": 1798031218765,
+ "lastAttempt": "2026-12-23 21:06",
+ "lastAttemptMs": 1798031218765,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 647
+   "count": 649
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏多",
   "bull": 4,
-  "bear": 3,
-  "neutral": 12,
+  "bear": 2,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "泽连斯基签署虚拟资产法，乌克兰加密市场将正式合法化",
+   "url": "https://www.chaincatcher.com/article/2315051",
+   "time": "2026-12-23 21:02",
+   "ts": 1798030933000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "实时动态：关键通胀数据发布前，比特币交易价格接近$47,000",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb28yWWJRM0pnamFQVUlPektQY3UwTEpVc044bmt1d2JlTFRtRDdTQWNQMExGcXctdUw5TGd1eGhpRm4tNzdJQ3U5Vy0zVC1JRElGRk95QVVxNEVDdjcteVBzYktIWG1wYlVxSllEVEtpNWFWUDlWdnJfZ2VjUmRSeTcyV0h5S0gyeWJQaWJ2VlFsMlN4ajNsZl9CZUZYdGNLSl9WVA?oc=5",
+   "time": "2026-12-23 20:56",
+   "ts": 1798030581000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Sol Strategies 披露 1.021 亿美元亏损，并披露已获豁免的违约",
+   "url": "https://www.chaincatcher.com/article/2315049",
+   "time": "2026-12-23 20:55",
+   "ts": 1798030528000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "ARK Invest：超级智能加剧中心化趋势，BTC 作为真正去中心化的资产将愈发珍贵",
    "url": "https://www.chaincatcher.com/article/2315048",
    "time": "2026-12-23 20:45",
@@ -213,6 +240,15 @@
    "kind": "news"
   },
   {
+   "title": "以太坊基金会推出AI基准测试EthBench，评估17款模型实现以太坊协议规范的能力",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZM18zUGtuZXI1WnZkbkNmSHQtUFFmWHI0QjhaSkVFNl8wTUN1YlVjNk5relFMbXhiLUpXUFQxZmFlU2cxTHlpN3JlS1hfN2hpUkh5Zmdra0RfMFpyOWFnUmxNZzJMQQ?oc=5",
+   "time": "2026-12-23 19:54",
+   "ts": 1798026893000,
+   "source": "Google News · TradingView",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：比特币未实现亏损供应占比一周内下降 13.4 个百分点，降至 48.1%",
    "url": "https://www.chaincatcher.com/article/2315040",
    "time": "2026-12-23 19:47",
@@ -227,42 +263,6 @@
    "time": "2026-12-23 19:44",
    "ts": 1798026295000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Paribu 攻击者已将大部分被盗资产兑换为 6719 枚 ETH，约合 1018 万美元",
-   "url": "https://www.chaincatcher.com/article/2315036",
-   "time": "2026-12-23 19:42",
-   "ts": 1798026120000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget 开启 rToken 百亿交易巅峰赛，解锁 66,666 USDT 等值苹果股票",
-   "url": "https://www.chaincatcher.com/article/2315035",
-   "time": "2026-12-23 19:31",
-   "ts": 1798025492000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币宽幅震荡：振幅将近7成，ETF遭遇净流出",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZWZEOUZQZlN4SnREUTBLNWc2eWo2ajV1YXJ3VVdxWlNidGhjNk1hTi1xcUEyT3Q2NlU0eFdUM2pYSWRncUVmbTQxdktaSXp5X3BZWE5KRVVUVmZtVUdPT281UEZNNDVuMVBQQVlIRm42dThmM2lQUGtjYW1XeWFXZGVqRFJSY2lpdkoyOA?oc=5",
-   "time": "2026-12-23 19:30",
-   "ts": 1798025400000,
-   "source": "Google News · 21财经",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "106亿美元合约到期在即，比特币交易员仍持有对冲头寸，以防币价跌至3.5万美元",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWFNjZFJqYkdfRnBBZ2FNdVVFTnpsQjZZeE1TQ3J3MmlqVmJpR0JLMEJvT3MzRGI1cFVoRzdZQ043b3QwdmVUZTJ5cTRlWFVHbWY4bmFBREVfWk5DdkFkVkNieEVpSDNtMWhfTjA5WDZRdGRGQ0tEaTNud2R0d3hIemVobi1UQmhYZEl3ZXk3QnE4QnMwaENtQXZhdVlMQjltYm45OWNhTzA2QVhzYkNobFRBV3B6Vk9na3pka29jWThlYm9oOTRN?oc=5",
-   "time": "2026-12-23 19:05",
-   "ts": 1798023930000,
-   "source": "Google News · CoinDesk",
    "judge": "中性",
    "kind": "news"
   },
