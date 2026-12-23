@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 04:20",
- "generatedAtMs": 1798057258971,
- "lastAttempt": "2026-12-24 04:20",
- "lastAttemptMs": 1798057258971,
+ "generatedAt": "2026-12-24 04:51",
+ "generatedAtMs": 1798059119270,
+ "lastAttempt": "2026-12-24 04:51",
+ "lastAttemptMs": 1798059119270,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 691
+   "count": 692
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -168,15 +168,6 @@
    "kind": "news"
   },
   {
-   "title": "摩根大通提示新买入机会：比特币上涨潜力已高过黄金！",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCSHFURFFLOGwtd3ZSUUtkT284VVM2a3h2SXE0ZmRtQW9JNHpSeDUxRWxqYUh5T1ZSRjRnelYwVUhRWlNNUTF1LQ?oc=5",
-   "time": "2026-12-24 03:04",
-   "ts": 1798052655000,
-   "source": "Google News · 财联社",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
    "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-24 03:00",
@@ -291,6 +282,15 @@
    "ts": 1798041851000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊价格上涨10%，质押退出队列缩短",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkItdjlvT2NSOGJMZDBjWFcwc3NUMmRWcG5mdVQ5VjFTSGhRcGhpOGhZV1RrMTh6LUxRZXRZVGRQYmN5Umo4aHdjZ1pOVDZfNU9UajFBYllFaTJwLUFybmdnd0ZaR1N3MGQ3ZDR4VmdoaS1kNmF0Vno1dWROTXBqTmhkcW1CbDhkUFBqa3plYUZLNHRPejdV?oc=5",
+   "time": "2026-12-23 23:56",
+   "ts": 1798041401000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏多",
    "kind": "news"
   }
  ],
