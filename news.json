@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 15:20",
- "generatedAtMs": 1798010412349,
- "lastAttempt": "2026-12-23 15:20",
- "lastAttemptMs": 1798010412349,
+ "generatedAt": "2026-12-23 15:30",
+ "generatedAtMs": 1798011018461,
+ "lastAttempt": "2026-12-23 15:30",
+ "lastAttemptMs": 1798011018461,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -36,7 +36,7 @@
   "overall": "中性",
   "bull": 2,
   "bear": 3,
-  "neutral": 17,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "BiyaPay 上线币本位活期理财，覆盖 USDT、BTC、ETH、SOL 等数字资产",
+   "url": "https://www.chaincatcher.com/article/2314986",
+   "time": "2026-12-23 15:20",
+   "ts": 1798010457000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "74 亿美元撤离：比特币 ETF 的“蜜月期”在 2026 年终结",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WeE56dmNlQTgtdTRIb1lxb29RbmZfOG1IZE9vT0xUSzVhMEsxUU56QWJwNnFUWDBpSkx3SGs0cDNtb3Q1eHZBTWFB?oc=5",
+   "time": "2026-12-23 15:16",
+   "ts": 1798010175000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币年内重挫后迎90亿美元期权到期 圣诞假期流动性真空或放大波动",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOTJJM3VqX2VOWHgwcElvY1JDZmNrNHVXRkpWU1g1eUl1MUxZM2FGS05IelVBcENVcUg0ZFRTLTlBMWVzQUFfbWFUODEyMHNjWlRuRHlnMno1ckVhYW9waThDV1VLbXpGampZZHM1ZWxFalROQklPeEIxNjBXejZhS1RyQ1NVT1kxcHdSRG5ub0dQeDl0ek1tVktSdmQwd0ZiU1BIR1doQUU?oc=5",
+   "time": "2026-12-23 15:07",
+   "ts": 1798009677000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "安全机构预警：排名前 100 的 ERC-20 代币中约八成管理密钥暴露于量子攻击及 AI 辅助攻击风险之下",
@@ -228,33 +255,6 @@
    "ts": 1798006269000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Bitmine Immersion Technologies (BMNR)宣布，其ETH持仓量为Hanno Raggiunto6,116,000枚代币，加密货币、现金及可交易证券的总价值达98亿美元",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYkd0YkJ3QnU3OHp6Nld2VGIzdURKVDQ2ZTBMejRibWpRZDVTeHZfR3ZkVUtSUWRjRURjYTh5UEtoYmFvUzBpekVXb3ZRc0E4V1o0Nm9LOWpiN1lyd05VMzkycWhfNDNKUmFrMmRLMGlWSENoVWhuYUNGdnpsZkJVR3dQSkYtTG9DMHRnS21nQnhjaEdLNi04NUZBNGU3VGFPZ3lKZGZlSkpTTnNXdnotLTAwU01QUTdqYVZ2bDJoYw?oc=5",
-   "time": "2026-12-23 14:09",
-   "ts": 1798006140000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币涨势强劲，但在 47,114 美元处遭遇阻力",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVc0Q25zMnlyQjZON2QwX2w5TXJQVGlLQWUtTjJCSURkRHIzVm9kdlJXbWlWRWY3cm0zb1MtNm1BR25NWWNhODQ5RWJycV9HUHpvREdJSXJ0WHJacFZhczNjWS1tcXZhZXlDOXpvaFpGTDloejQxQWxjNDdBNVFTUU91cmxEOEZURGNPS2VERnZlX2VFcWpVQk9IZmo2VXk4Q3ZVOTNzSQ?oc=5",
-   "time": "2026-12-23 14:08",
-   "ts": 1798006128000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CMC数据显示ETH报1,520.08美元，周度与月度回报率方向相反| 头条资讯",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9meFhjS2hEYTZqNGZHcWxiNHlOc3BxTjhtX01rQlZaZEpaSkRKWW1INmdpTm9jemNybnZYcHRENHNJbWpqaTRfNGpKVE1zczRSYVdjYUNnc19yeTFBSGtPSWZrb3lYUFJ0TlZyMjRzYl94emw4?oc=5",
-   "time": "2026-12-23 14:03",
-   "ts": 1798005780000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
    "kind": "news"
   },
   {
