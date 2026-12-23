@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 02:34",
- "generatedAtMs": 1798050855804,
- "lastAttempt": "2026-12-24 02:34",
- "lastAttemptMs": 1798050855804,
+ "generatedAt": "2026-12-24 02:44",
+ "generatedAtMs": 1798051459973,
+ "lastAttempt": "2026-12-24 02:44",
+ "lastAttemptMs": 1798051459973,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 692
+   "count": 690
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 活动",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "比特币量子搜索热度攀升近6倍 X平台活动激增58倍",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS05HVEE2Tmc4bEJlS0o1M0Q5cjJSZGp3T2dRY3c1XzI4bmd3UTE1SXJMVnJSeERfRjVsV2Fma01iWjBpelg0Q1RRXy1wVzV2MXpLeWYyS21UazctbnZ1UWVGOUxXM25MaHNyOGZqM1dxaFRscE9jYzVVaUtmYndnVUdqREpCZ0w0bnFwVTU2NF85cEtXS0oxd1BVNXgtN09lYVlhY1JVem5UNUF0YVdEWlp1T3NKbElLSS13NUwxRmJNQQ?oc=5",
+   "time": "2026-12-24 02:38",
+   "ts": 1798051080000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
@@ -273,15 +282,6 @@
    "ts": 1798040335000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "瑞穗旗下资管公司与 Ondo 签署备忘录，探索日本 ETF 代币化",
-   "url": "https://www.chaincatcher.com/article/2315101",
-   "time": "2026-12-23 23:36",
-   "ts": 1798040178000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
