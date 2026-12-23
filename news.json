@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 22:33",
- "generatedAtMs": 1798036389757,
- "lastAttempt": "2026-12-23 22:33",
- "lastAttemptMs": 1798036389757,
+ "generatedAt": "2026-12-23 22:46",
+ "generatedAtMs": 1798037218878,
+ "lastAttempt": "2026-12-23 22:46",
+ "lastAttemptMs": 1798037218878,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 671
+   "count": 673
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 3,
-  "neutral": 14,
+  "bear": 4,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,30 @@
    "kind": "okx"
   },
   {
+   "title": "Bitcoin Falls Below $47,000 After Stronger-Than-Expected U.S. Inflation Data -- Update",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWG45YW1NSWk3aHZsTWFwZkpNRHZURGo3OGxpWWFWWUtpNTBEdWhoVmt4VHJhNTZFR2pyVlB6aHNtdEsxc0dSSmg0S082THBSRGhna3BRN1dsY25WSEx6Rk1ZRHcteTJIX3NDUU52UWtmSGUxUFpwdVZtT2Nickh5NVpXMk8zVUgwYVZPWTJLcmYtVHdvb21yZ3puVXZfaDhoamZpbUFGVDVDQ2tCZ180NW1DanFiMGc?oc=5",
+   "time": "2026-12-23 22:33",
+   "ts": 1798036380000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "数据：ETH 跌破 1500 美元",
    "url": "https://www.chaincatcher.com/article/2315086",
    "time": "2026-12-23 22:24",
    "ts": 1798035879000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "超过2610亿美元的比特币已暴露公钥在过去30天里，拥有已暴露公钥的比特币原生供应量占比已从35.8%降至27.8%...",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRFdJY3hWc2JwRGplbm9ydTFKYTVQTEtqVWFEOWs5RVFlZlNNdGN2TVpzMFRfNDdXV0NraFpsZ1RKNWpnZFV5UW5BaktXenEzaTFwLUljLXR2U21tNjdfRk15cUExNnRwSHBKTURGRE5FejRYYi1jdWFhOU8zNjlZQkdWZWx3dXR2d0IweG5KUnczeFZiT1hhT0VEbk1CNTZHRE1UWDd1WWo1NFB3QU5PSTlkOA?oc=5",
+   "time": "2026-12-23 22:21",
+   "ts": 1798035701000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -236,24 +254,6 @@
    "time": "2026-12-23 21:37",
    "ts": 1798033031000,
    "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Galaxy Digital 过去 24 小时向币安和 Bybit 存入逾 15.18 万枚 HYPE，约合 1010 万美元",
-   "url": "https://www.chaincatcher.com/article/2315069",
-   "time": "2026-12-23 21:35",
-   "ts": 1798032921000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 将 DAWN 纳入上币路线图",
-   "url": "https://www.chaincatcher.com/article/2315068",
-   "time": "2026-12-23 21:34",
-   "ts": 1798032877000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
