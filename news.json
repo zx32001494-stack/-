@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 14:54",
- "generatedAtMs": 1798008879561,
- "lastAttempt": "2026-12-23 14:54",
- "lastAttemptMs": 1798008879561,
+ "generatedAt": "2026-12-23 15:10",
+ "generatedAtMs": 1798009806675,
+ "lastAttempt": "2026-12-23 15:10",
+ "lastAttemptMs": 1798009806675,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 625
+   "count": 623
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 2,
-  "bear": 4,
-  "neutral": 16,
+  "bear": 2,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -159,6 +159,24 @@
    "kind": "news"
   },
   {
+   "title": "CMC数据显示LEO日变动为-2.05%，走势与比特币相反| 头条资讯",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yQXBfUF9DT0lZbXJVUG96V2ZJMGdwUkpZMHk1SFpOQWNzY0FlLUViVE9mNGxvRlFMZmM3UTNMZW5XWHZzQ1hBMEZnY3NFNWsxbmVna1RDTTVRS0M4SFNUVTYzZFhFUnBQclFBZHhKWkRwT1FR?oc=5",
+   "time": "2026-12-23 14:33",
+   "ts": 1798007580000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "CMC数据显示：BTC周涨幅为+6.19%，月跌幅为-23.21%",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiTlhpLVc3WDdGYzJkcHE1MWtUOW9iWmtISG5CcFAtM3RyZnlNSE5UYjdzQ3hlX2VYQzRFWk1nbFBKeExPeW8xaXRScTVqdWRFQWV3ZEh0U2ZGdHpSV1hSVURTYnJEejhxNWtreHdkZ19qTTNY?oc=5",
+   "time": "2026-12-23 14:33",
+   "ts": 1798007580000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币开发者 Antoine Poinsot：后量子升级分歧在于量子破解风险判断",
    "url": "https://www.chaincatcher.com/article/2314980",
    "time": "2026-12-23 14:32",
@@ -231,21 +249,12 @@
    "kind": "news"
   },
   {
-   "title": "以太坊抗量子方案更有利于ETH质押大户",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM1QybFZtazZIZW1hT0RZLUkwTXdlWXZ1bFZlWHhhZGJ2N1FaYWtRZkhEWW9QbjVsS3hIRFpycktXVldiRWx1MVhZN2NoMGpwSXdJUDZjNkFmZXdtYzBrV3ktWHZqOXhBNVpORFc3d0lCMmljdFptNnZtUWJUWU0zZjRSRktYdHBmblcyVWVEdUpJdTcwaUJBaEFIR25FYTAzazVIZE8wVkY4SjlOWDV2MGhzV3FjdFl5UmJj?oc=5",
-   "time": "2026-12-23 14:02",
-   "ts": 1798005751000,
-   "source": "Google News · CoinDesk",
+   "title": "CMC数据显示ETH报1,520.08美元，周度与月度回报率方向相反| 头条资讯",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9meFhjS2hEYTZqNGZHcWxiNHlOc3BxTjhtX01rQlZaZEpaSkRKWW1INmdpTm9jemNybnZYcHRENHNJbWpqaTRfNGpKVE1zczRSYVdjYUNnc19yeTFBSGtPSWZrb3lYUFJ0TlZyMjRzYl94emw4?oc=5",
+   "time": "2026-12-23 14:03",
+   "ts": 1798005780000,
+   "source": "Google News · CoinMarketCap",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币现货 ETF 昨日总净流出 7730 万美元，Bitwise BITB 净流出 4500 万美元居首",
-   "url": "https://www.chaincatcher.com/article/2314934",
-   "time": "2026-12-23 14:00",
-   "ts": 1798005601000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -264,15 +273,6 @@
    "ts": 1798005442000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "狗狗币官方：警告第三方跨链桥 DOGE.GAY 遭黑客攻击，提醒用户谨慎转移资产",
-   "url": "https://www.chaincatcher.com/article/2314968",
-   "time": "2026-12-23 13:55",
-   "ts": 1798005356000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
