@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 12:19",
- "generatedAtMs": 1797999552057,
- "lastAttempt": "2026-12-23 12:19",
- "lastAttemptMs": 1797999552057,
+ "generatedAt": "2026-12-23 12:36",
+ "generatedAtMs": 1798000580653,
+ "lastAttempt": "2026-12-23 12:36",
+ "lastAttemptMs": 1798000580653,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 599
+   "count": 604
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 6,
-  "bear": 1,
-  "neutral": 16,
+  "bull": 5,
+  "bear": 3,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "Anthropic 公开 Claude 密码学研究仓库，探讨比特币与Zcash 后量子升级，ZEC 24 小时涨超30%",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd2ZnSXBoYTdObVdKa2Nac1pOelo1clhvMWszbzlrTzByYlkzamFhY29QNFFLYnQ1aDVjSUNrNnpBUmhXYWRFS3VadTd5a0JmNEJzYXpsY2dTQTR2Vnl1MjRvN0NlR0owYU1RSDZWRW5CdmprSmdGS2hCRURaM3hOMXpGNA?oc=5",
+   "time": "2026-12-23 12:28",
+   "ts": 1798000133000,
+   "source": "Google News · CryptoRank",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：2025年10月以来美国现货比特币ETF累计流出140亿美元",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUUYzMEYzWU9rd0w4b1hnYlFiT0xGVXZjZHpWWkE2OFp2V0FzXzhHay1raE0tZEMyMURTRWlfNVgwcmpFeWNmYXJZY0V0XzVfTlVETUlDTHI1U1hxWkZhTkk3YVNWUjgxUWQ3Z1BKb2g3WEotZkZQTF9FTkFDSUN2WmhzZw?oc=5",
+   "time": "2026-12-23 12:28",
+   "ts": 1798000127000,
+   "source": "Google News · CryptoRank",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase Wallet推出比特币后量子风险预警功能，自动检测公钥已暴露地址",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcjIwX0JQYTVFakFIclp1S3ljRE1WSnNrTGVBTnlSeHo1WXZTQmFxWXZpeUhkZXVYR3QwNmtsSzFzZzZCWGZmUlZrUFpMVzBoZFktUDZ4MzBwZ3Z4djVNSnlpdUp3eHFNckFSVTdlSmw1dEFxN3EzYWo2REhBU3NhcVY3TQ?oc=5",
+   "time": "2026-12-23 12:28",
+   "ts": 1798000122000,
+   "source": "Google News · CryptoRank",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "BTC 近端卖盘更厚，Binance 永续卖盘 2,835.24 万美元，比买盘多 745.16 万美元",
+   "url": "https://www.chaincatcher.com/article/2314958",
+   "time": "2026-12-23 12:17",
+   "ts": 1797999444000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "智能合约之父 Nic Carter：当人们意识到 AI 能大幅加速安全加密技术开发，比特币价格将飙升",
+   "url": "https://www.chaincatcher.com/article/2314956",
+   "time": "2026-12-23 12:15",
+   "ts": 1797999359000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "RootData 股票现货交易所榜单：Binance、Bitget、Gate 位列前三",
    "url": "https://www.chaincatcher.com/article/2314953",
    "time": "2026-12-23 11:58",
@@ -152,8 +197,8 @@
   {
    "title": "Anthropic 开始帮忙保护比特币了，但谁来拯救我的仓位？",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOW4yQ1ZIa0JockpJUC02WFNKN2I5ZmYyUVVnZVpoa2lpUkFOUlNpeldMNVlhSVZCejJiTEhqX2MyR1k1azg2eDdZd2ZiNmtxSTFrX2hFa0N0Ym9XVzVyUm1JdG93NFkteFNrTzBrXzJ6Z1pfeEtqRG1wS0xaVDhWWTZUM3hUb2lCMnZPa1JyMDZ2T2FnSzF1Mg?oc=5",
-   "time": "2026-12-23 11:32",
-   "ts": 1797996731000,
+   "time": "2026-12-23 11:31",
+   "ts": 1797996704000,
    "source": "Google News · 深潮TechFlow",
    "judge": "中性",
    "kind": "news"
@@ -209,51 +254,6 @@
    "time": "2026-12-23 11:07",
    "ts": 1797995260000,
    "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "加密市场小幅反弹，PayFi 板块领涨超 4%，BTC 突破 4.7 万美元",
-   "url": "https://www.chaincatcher.com/article/2314942",
-   "time": "2026-12-23 11:07",
-   "ts": 1797995258000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "RootData：BASED 将于一周后解锁价值约 348 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2314940",
-   "time": "2026-12-23 11:00",
-   "ts": 1797994810000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData：LIT 将于一周后解锁价值约 3125 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2314939",
-   "time": "2026-12-23 11:00",
-   "ts": 1797994806000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Binance 与中国台湾金控公司 KGI 等签署 RWA 代币化合作备忘录：或迈出代币化 IPO 新产品关键一步",
-   "url": "https://www.chaincatcher.com/article/2314933",
-   "time": "2026-12-23 10:59",
-   "ts": 1797994743000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Anthropic研究应对量子计算威胁 比特币一度大涨逾7%",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GSFpLSVNZZ285WGJFMHNxbnNSdUViS0xIdlBCOHJ5UzFiRHhmWU5GTFp4eE5GMHU2U29wZHpuTnlTcmxNLXNlcHRSajFjeDdOMklib0YyODZsLU81U2NtRjIza1JVbVVxcHBjVS1LQQ?oc=5",
-   "time": "2026-12-23 10:58",
-   "ts": 1797994723000,
-   "source": "Google News · 联合早报",
    "judge": "偏多",
    "kind": "news"
   },
