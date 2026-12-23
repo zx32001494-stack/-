@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 20:26",
- "generatedAtMs": 1798028779403,
- "lastAttempt": "2026-12-23 20:26",
- "lastAttemptMs": 1798028779403,
+ "generatedAt": "2026-12-23 20:36",
+ "generatedAtMs": 1798029399423,
+ "lastAttempt": "2026-12-23 20:36",
+ "lastAttemptMs": 1798029399423,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 3,
-  "bear": 4,
-  "neutral": 12,
+  "bear": 3,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+   "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-23 20:30",
+   "ts": 1798029044000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：Arthur Hayes 近半个月累计买入 HYPE、UNI 等约 875 万美元山寨币",
    "url": "https://www.chaincatcher.com/article/2315046",
    "time": "2026-12-23 20:19",
@@ -146,6 +155,15 @@
    "time": "2026-12-23 20:15",
    "ts": 1798028106000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊基金会阐述AI发展方向，致力于构建支持ETH支付的去中心化隐私AI推理网络",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Kbmk0eXV1aktBbEpFdTFjWURGUUVfQU9HUml3dXlhd1FmMVpJSkV2X0sxVktNdjhxdFgyQnhYOENLTFNmYzRycjhzSHZibW5oLTFaS1Z3?oc=5",
+   "time": "2026-12-23 19:56",
+   "ts": 1798027014000,
+   "source": "Google News · BlockBeats",
    "judge": "中性",
    "kind": "news"
   },
@@ -258,15 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "土耳其加密交易平台 Paribu 热钱包遭攻击，损失约 1360 万美元",
-   "url": "https://www.chaincatcher.com/article/2315030",
-   "time": "2026-12-23 18:51",
-   "ts": 1798023110000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-23 17:38",
@@ -281,15 +290,6 @@
    "time": "2026-12-23 17:00",
    "ts": 1798016417000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-   "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-   "time": "2026-12-23 15:31",
-   "ts": 1798011107000,
-   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   }
