@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 03:44",
- "generatedAtMs": 1798055092741,
- "lastAttempt": "2026-12-24 03:44",
- "lastAttemptMs": 1798055092741,
+ "generatedAt": "2026-12-24 03:54",
+ "generatedAtMs": 1798055698943,
+ "lastAttempt": "2026-12-24 03:54",
+ "lastAttemptMs": 1798055698943,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -159,6 +159,15 @@
    "kind": "news"
   },
   {
+   "title": "摩根大通提示新买入机会：比特币上涨潜力已高过黄金！",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCSHFURFFLOGwtd3ZSUUtkT284VVM2a3h2SXE0ZmRtQW9JNHpSeDUxRWxqYUh5T1ZSRjRnelYwVUhRWlNNUTF1LQ?oc=5",
+   "time": "2026-12-24 03:04",
+   "ts": 1798052655000,
+   "source": "Google News · 财联社",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
    "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-24 03:00",
@@ -281,15 +290,6 @@
    "time": "2026-12-23 23:56",
    "ts": 1798041401000,
    "source": "Google News · CoinMarketCap",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Anthropic 带动的比特币这波拉升全被抹平了。 走弱。",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzBaOWY2WjZpaXRLWHh0YkZVeW5sOHZEOTRGR2VUZUZCclNKSDNnQ0xWSDNFREZkOHYzVjhNbzdPUlJ2a3J5Nmh1b3poemtFVU1JZnE4R05SSHQxMGs5c1BXYWJzSnVSSzZyUkEtekdDU05EOEpWR0hxZ3B4OVV2RG9JcDNFTlFEN1JyZ2ZWY0owVVZneThmUjRqMlo1V1ViNzUxYVJlTk1oS2ZzcldFaUl2UnFQcGpzMG9Id1l6aHg5UQ?oc=5",
-   "time": "2026-12-23 23:56",
-   "ts": 1798041381000,
-   "source": "Google News · Moomoo",
    "judge": "偏多",
    "kind": "news"
   }
