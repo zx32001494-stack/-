@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 21:27",
- "generatedAtMs": 1798032428276,
- "lastAttempt": "2026-12-23 21:27",
- "lastAttemptMs": 1798032428276,
+ "generatedAt": "2026-12-23 21:37",
+ "generatedAtMs": 1798033032751,
+ "lastAttempt": "2026-12-23 21:37",
+ "lastAttemptMs": 1798033032751,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 653
+   "count": 661
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Coinbase 将 DAWN 纳入上币路线图",
+   "url": "https://www.chaincatcher.com/article/2315068",
+   "time": "2026-12-23 21:34",
+   "ts": 1798032877000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "从购买到消费再到自主托管：深入了解 Block 的比特币生态系统",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOelVtdmRHeHpkY2tWTjJrc1l0MlpXb045RHROUHRvUThJcUVWRnQ0VHFsMFYyMGFjVEdQOGR2MGcxXzdTQzY5b0kyNGtWUWJIOHBRVmdkUzZWVk5HRDZMaURnQXNDaDRaX0hpZ2QxTXlnMnJCUXVNYkctLU1NUHR2S2Nra0lBN0tFWDRKemR1eGFQbzVMMTFRcDkwWjdLLW94Z0hQS2UxYmFKS2pLZ3RkbUpfWW9DZm5JQ2tLWVhqM2pGOXBTdS14RUhkNmZSQVpvcm00?oc=5",
+   "time": "2026-12-23 21:29",
+   "ts": 1798032546000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：Garrett Jin 再度从币安提取 1.5 亿枚 USDT，持有资产总额逾 9.2 亿美元",
    "url": "https://www.chaincatcher.com/article/2315056",
    "time": "2026-12-23 21:18",
@@ -246,24 +264,6 @@
    "ts": 1798028394000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：监测到 3,000 万 USDT 转出 Binance",
-   "url": "https://www.chaincatcher.com/article/2315043",
-   "time": "2026-12-23 20:15",
-   "ts": 1798028106000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊基金会阐述AI发展方向，致力于构建支持ETH支付的去中心化隐私AI推理网络",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Kbmk0eXV1aktBbEpFdTFjWURGUUVfQU9HUml3dXlhd1FmMVpJSkV2X0sxVktNdjhxdFgyQnhYOENLTFNmYzRycjhzSHZibW5oLTFaS1Z3?oc=5",
-   "time": "2026-12-23 19:56",
-   "ts": 1798027014000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
    "kind": "news"
   },
   {
