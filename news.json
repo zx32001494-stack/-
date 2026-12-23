@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 19:52",
- "generatedAtMs": 1798026726490,
- "lastAttempt": "2026-12-23 19:52",
- "lastAttemptMs": 1798026726490,
+ "generatedAt": "2026-12-23 20:04",
+ "generatedAtMs": 1798027493982,
+ "lastAttempt": "2026-12-23 20:04",
+ "lastAttemptMs": 1798027493982,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 648
+   "count": 645
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
+  "bull": 2,
   "bear": 5,
-  "neutral": 11,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "以太坊基金会：推出 EthBench 评估主流 AI 模型对以太坊协议的开发能力",
+   "url": "https://www.chaincatcher.com/article/2315041",
+   "time": "2026-12-23 19:55",
+   "ts": 1798026902000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：比特币未实现亏损供应占比一周内下降 13.4 个百分点，降至 48.1%",
@@ -255,15 +264,6 @@
    "ts": 1798021827000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy增持比特币，塞勒淡化量子威胁",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40LTNrMGhIWW83ZU9YZ1FXVmZCeXdPYy04ZndsS1dELUY1anBxMk1pNTFYd3RoRlFYSlRmOER6X1FCUGREN2Y0NzVoRV9BeHFsRm1nOTNmWEVTZmZW?oc=5",
-   "time": "2026-12-23 18:24",
-   "ts": 1798021440000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
    "kind": "news"
   },
   {
