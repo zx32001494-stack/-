@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 10:38",
- "generatedAtMs": 1797993493302,
- "lastAttempt": "2026-12-23 10:38",
- "lastAttemptMs": 1797993493302,
+ "generatedAt": "2026-12-23 11:34",
+ "generatedAtMs": 1797996871830,
+ "lastAttempt": "2026-12-23 11:34",
+ "lastAttemptMs": 1797996871830,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 591
+   "count": 600
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 1,
-  "bear": 2,
-  "neutral": 20,
+  "overall": "偏多",
+  "bull": 5,
+  "bear": 1,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,129 +132,129 @@
    "kind": "okx"
   },
   {
+   "title": "Anthropic 开始帮忙保护比特币了，但谁来拯救我的仓位？",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOW4yQ1ZIa0JockpJUC02WFNKN2I5ZmYyUVVnZVpoa2lpUkFOUlNpeldMNVlhSVZCejJiTEhqX2MyR1k1azg2eDdZd2ZiNmtxSTFrX2hFa0N0Ym9XVzVyUm1JdG93NFkteFNrTzBrXzJ6Z1pfeEtqRG1wS0xaVDhWWTZUM3hUb2lCMnZPa1JyMDZ2T2FnSzF1Mg?oc=5",
+   "time": "2026-12-23 11:32",
+   "ts": 1797996731000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "万维网联盟 W3C 遭黑客入侵：攻击者曾搜索被盗信息中的加密货币关键词",
+   "url": "https://www.chaincatcher.com/article/2314949",
+   "time": "2026-12-23 11:23",
+   "ts": 1797996237000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "报告：机构持有美国现货比特币 ETF 份额创历史新高，银行持仓首次超过对冲基金",
+   "url": "https://www.chaincatcher.com/article/2314948",
+   "time": "2026-12-23 11:19",
+   "ts": 1797995997000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Alliance 联合创始人：AI 巨头收购区块链安全公司或意在布局链上安全基础设施",
+   "url": "https://www.chaincatcher.com/article/2314945",
+   "time": "2026-12-23 11:14",
+   "ts": 1797995684000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币核心开发者 Greg Maxwell 支持 Hashstone 软分叉提案：主张保留现有签名机制",
+   "url": "https://www.chaincatcher.com/article/2314944",
+   "time": "2026-12-23 11:12",
+   "ts": 1797995576000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美国 HYPE、NEAR 现货 ETF 单日合计净流入 480.63 万美元",
+   "url": "https://www.chaincatcher.com/article/2314943",
+   "time": "2026-12-23 11:07",
+   "ts": 1797995260000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "加密市场小幅反弹，PayFi 板块领涨超 4%，BTC 突破 4.7 万美元",
+   "url": "https://www.chaincatcher.com/article/2314942",
+   "time": "2026-12-23 11:07",
+   "ts": 1797995258000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "RootData：BASED 将于一周后解锁价值约 348 万美元的代币",
+   "url": "https://www.chaincatcher.com/article/2314940",
+   "time": "2026-12-23 11:00",
+   "ts": 1797994810000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "RootData：LIT 将于一周后解锁价值约 3125 万美元的代币",
+   "url": "https://www.chaincatcher.com/article/2314939",
+   "time": "2026-12-23 11:00",
+   "ts": 1797994806000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Binance 与中国台湾金控公司 KGI 等签署 RWA 代币化合作备忘录：或迈出代币化 IPO 新产品关键一步",
+   "url": "https://www.chaincatcher.com/article/2314933",
+   "time": "2026-12-23 10:59",
+   "ts": 1797994743000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Anthropic研究应对量子计算威胁 比特币一度大涨逾7%",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GSFpLSVNZZ285WGJFMHNxbnNSdUViS0xIdlBCOHJ5UzFiRHhmWU5GTFp4eE5GMHU2U29wZHpuTnlTcmxNLXNlcHRSajFjeDdOMklib0YyODZsLU81U2NtRjIza1JVbVVxcHBjVS1LQQ?oc=5",
+   "time": "2026-12-23 10:58",
+   "ts": 1797994723000,
+   "source": "Google News · 联合早报",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "46.84 xTENCENT USDT 现货交易",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVS0ttWVZPNDF1SDdtU1FzVVhpejN4cDFuTjBuMGNJUGtyLUlhb0h3VGM1VWFoRGFHN2lhZ20zX0hCSEtVSUNSNW1SRVJTN0FNaGVUSlRmNEkzTHR5VkFGR29B?oc=5",
+   "time": "2026-12-23 10:52",
+   "ts": 1797994377000,
+   "source": "Google News · OKX",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "26.785 xJD USDT 现货交易",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02bHlYM2dNQm5mVTl6QUlWaENZQzlqcHdjYWVjVGRjaURmNVl3bUVnSWJoeU1oMGJsWWJRMlZfN2s3S214LTRBTGZEcU5WbDYwU25DNjJianlTX1E?oc=5",
+   "time": "2026-12-23 10:52",
+   "ts": 1797994377000,
+   "source": "Google News · OKX",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "BiyaPay 上线多款币本位活期理财产品，覆盖 USDT、BTC、ETH、SOL 等资产",
    "url": "https://www.chaincatcher.com/article/2314929",
    "time": "2026-12-23 10:32",
    "ts": 1797993171000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "OCC 考虑调整稳定币费用兜底机制",
-   "url": "https://www.chaincatcher.com/article/2314928",
-   "time": "2026-12-23 10:30",
-   "ts": 1797993034000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Hut 8 向 FalconX 存入 1623 枚 BTC，价值 7336 万美元",
-   "url": "https://www.chaincatcher.com/article/2314927",
-   "time": "2026-12-23 10:24",
-   "ts": 1797992690000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：加密交易所 2026 年 11 月传统金融资产永续合约交易量达 1.18 万亿美元，环比增长 55.2%",
-   "url": "https://www.chaincatcher.com/article/2314926",
-   "time": "2026-12-23 10:10",
-   "ts": 1797991856000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊抗量子升级在即，什么时候才是更换钱包私钥的最佳时机？",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUQmQxQ3pjbTBnRTNYUFNUcmZwc05YV2VwNGpXckRBd21oZ2VoVVpoMHAySEgySWJLbVotV3RhLUs2Ri1ZV0ZpWEtPc0ZJTnk1ejNLSG5uS0ZKQXBLUTdfLXhkNGNfNE1GMDZJMlFvRlctSFNoZ0dQY3l4Z0RxQnc?oc=5",
-   "time": "2026-12-23 10:10",
-   "ts": 1797991815000,
-   "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget UEX 日报｜BTC一度逼近5万美元，英伟达遭信用降级跌4.6%，国际油价涨超3%（2026年12月23日）",
-   "url": "https://www.chaincatcher.com/article/2314925",
-   "time": "2026-12-23 10:07",
-   "ts": 1797991623000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸通过 Flowdesk 场外买入 5884 枚 ETH，价值 911 万美元",
-   "url": "https://www.chaincatcher.com/article/2314924",
-   "time": "2026-12-23 10:05",
-   "ts": 1797991549000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 跌破 47000 美元",
-   "url": "https://www.chaincatcher.com/article/2314923",
-   "time": "2026-12-23 10:04",
-   "ts": 1797991465000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Binance 现货 BTC 在 46,999 美元挂出约 705 万美元买单，距现价约 0.53%",
-   "url": "https://www.chaincatcher.com/article/2314921",
-   "time": "2026-12-23 10:01",
-   "ts": 1797991316000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "疑似黑客将 1.515 万枚 ETH 存入 Aave 借出 734 万 USDC 后买入 4700 枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2314920",
-   "time": "2026-12-23 09:59",
-   "ts": 1797991188000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：神秘实体过去 18 小时再次将 104.967 枚 BTC 和 2.69 万枚 USDC 兑换为 3228 枚 ETH，总价值 481.7 万美元",
-   "url": "https://www.chaincatcher.com/article/2314916",
-   "time": "2026-12-23 09:55",
-   "ts": 1797990948000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Artema Labs 推出新比特币后量子签名方案 Winter Solstice：签名长度仅 198 字节",
-   "url": "https://www.chaincatcher.com/article/2314915",
-   "time": "2026-12-23 09:54",
-   "ts": 1797990896000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "联合创始人维塔利克·布特林谈 Anthropic 的 Claude 加密技术：注意——“别对这里的混淆协议过于兴奋”",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM1BkOUpqalJqcGpQUUtMQVlOeHZOWFNjazA1QkI1OXJBOThQMzVGeE1DUnA1Z1BkWV81c0JqMTFqQjQyRUNISFo3Mi1EU0E0YU5fd3BMZXNVQ0RDc2hUZzJFTTJHMXZKNkNyTEpjRGdzVDdWeWxqYVdKNG11aTBxZ3pkN05JZzZmNHhxcC11LVpKODd6c1dDOXpTZ0E4MVZ6UDJybW8yZG5mdVlrQ0pCakw5V052b0drd2wyS21FN1Y?oc=5",
-   "time": "2026-12-23 09:50",
-   "ts": 1797990642000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：处于清算流程中的 FTX / Alameda Research 向 Wintermute 转移 25 万枚 SOL，价值 1484 万美元",
-   "url": "https://www.chaincatcher.com/article/2314908",
-   "time": "2026-12-23 09:30",
-   "ts": 1797989448000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
