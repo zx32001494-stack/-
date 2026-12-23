@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 08:04",
- "generatedAtMs": 1797984265709,
- "lastAttempt": "2026-12-23 08:04",
- "lastAttemptMs": 1797984265709,
+ "generatedAt": "2026-12-23 08:20",
+ "generatedAtMs": 1797985209144,
+ "lastAttempt": "2026-12-23 08:20",
+ "lastAttemptMs": 1797985209144,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 569
+   "count": 576
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,60 @@
    "kind": "okx"
   },
   {
+   "title": "Coinbase Wallet 上线比特币公钥暴露预警，提示迁移至新地址",
+   "url": "https://www.chaincatcher.com/article/2314892",
+   "time": "2026-12-23 08:18",
+   "ts": 1797985100000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase 发布 2027 年加密市场展望：关注持币收益、代币化资产及比特币期权市场",
+   "url": "https://www.chaincatcher.com/article/2314890",
+   "time": "2026-12-23 08:13",
+   "ts": 1797984781000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "一文读懂以太坊 EIP-7702：普通钱包如何变成智能钱包，又有哪些安全风险？",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1USkQ2NU0wbUxNcVhneXhjN0EwTEt4VHR2QVhNdmhNUlg0a0w3SFVsWUxlOV9tZWVyTXloa1R6cXFYd19oRTRtYzZB?oc=5",
+   "time": "2026-12-23 08:08",
+   "ts": 1797984518000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币大涨，Anthropic发布研究数字钱包如何抵御量子威胁的报告",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OeXptcWpGMTdKLUpOdlRMQ19RMl9FMjNkdGRHVmpSR3VmTVZ2QU1sT3pnQkN2UUlGRGFQOEZXNzBkX3lSVHh6SmNjTkJlbXQ3YlNoS2QzS3N3d0dq?oc=5",
+   "time": "2026-12-23 08:05",
+   "ts": 1797984300000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "BTC 近端买盘更厚，Binance 永续买盘 2,217.36 万美元，比卖盘多 636.81 万美元",
+   "url": "https://www.chaincatcher.com/article/2314887",
+   "time": "2026-12-23 08:00",
+   "ts": 1797984038000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "早报｜比特币过去 24 小时上涨 6.6%；Stripe 旗下 Bridge 获 OCC 最终批准设立信托银行",
+   "url": "https://www.chaincatcher.com/article/2314885",
+   "time": "2026-12-23 08:00",
+   "ts": 1797984011000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "比特币价格反弹，Anthropic研究缓解量子威胁担忧",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94dmc2aHptNW5qSEVXNHJMVmVUNnRJN2x0WW1oVXZwTHZmcFB3LUdSUmxNcGVxNEJUMEhjbEtFNjgxTUhlM1oyM2dJaXpRaDcz?oc=5",
    "time": "2026-12-23 07:59",
@@ -213,66 +267,12 @@
    "kind": "news"
   },
   {
-   "title": "AI巨头出手研究抗量子技术 比特币大涨7%",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2FSYW9CNWE0all0eGJFaE15Q2xxSEFjRmN3VGZuNHZHYm1qMU1WZmVxUFVWNmt6ZFAyX19ab2pRSzFBbEdfNFVZUFhMdkJRajhIUWFrU09LLWhOd0F4OGp5SXVHVl9tYmQwNXRfcHlmV2pmOUR3R2JhTDBGM2RPTQ?oc=5",
-   "time": "2026-12-23 06:54",
-   "ts": 1797980091000,
-   "source": "Google News · 文学城",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Bitmine Immersion Technologies (BMNR) 宣布与Anchorage Digital、BitGo、BNY、Coinbase、Ethereum Institutional、Ethlabs、Fireblocks 和 Kraken（隶属于Payward）成立后量子机构联盟，以保障以太坊的未来",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUHVZOS1yMDlWMWtRSHRqUjlCclZfTDM2cXFrYlBRa2lNUGFJZHNUTGx4d2lLVlBvOGxXNWdYM1NhMXJJaGdkaUh0WElPU3dVbGpSWERzMWpPUUJXTXhPNFYtVGpobndSYnJHTWJ1RDlfbDE2eUU5NUpRV1BibGJhako1ZVpzZTR5TTFQVC1BSG51NlBRYXdOWTZaLUVORGZ4T3VfbUNiUjI0T1N0eVJldFpFbk1yZVdFdS1BeGlQSQ?oc=5",
-   "time": "2026-12-23 06:54",
-   "ts": 1797980040000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-23 06:41",
    "ts": 1797979282000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Anthropic研究加密货币抵御量子攻击，比特币短线拉升",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMU9PWVcxX0owdzF1UEhJejF4dkZ5MWhJb2pqRnhSczFMaF9PZFZ4MGdGcFdXazdpSXRBeVNINkZhczQzYVYzcEc1NXhobnRwclcyTDh1NWpaaFVhMElsTEFsc0xldmtHRHB5Z0YtNlltdktDYVRqSEVKNll3TnFSRzRZd29ZR1BXYkpUeS03YW1PX1d5TTc0ZnlJZlZjSlN0MU5UaGZpNm5QdDlKUlZSZ2xRYi1PM1NVVngtWDJ4VHI?oc=5",
-   "time": "2026-12-23 06:38",
-   "ts": 1797979138000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币因Anthropic量子研究大涨，加密股票全线走高 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PMmNVNEZRel90dTF0Rll0WkZva0ZZbXNNTmZuRVAyTFJGUW54dnhxdk91T3ozQnhoSlFqN1d3eE1icS02U1hOMEFSdnpTRGRHVW40aGpDZ1RKSjc3eHZJN0VHZ21NZ0Q1eXJZZFZDbVM?oc=5",
-   "time": "2026-12-23 06:34",
-   "ts": 1797978840000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊最新一轮 6.4% 涨势背后是什么？",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNmlTT0FWWlpaVFFsX2dGSmdDOFlxR1k4Mi1fYWp6UGM0cXlIUjF3cENfWUl3QWdUcDZhaDd5eDc0SlgzVFVDdjhkWllEMWdEdTlXa09XVHkyTEtUZTNINU9nenFFakx5RENGcE1TTDA1NTFfV1QtNXd4dThiZXAyZTIwSjR4QTFUY0V1WWJoaTFqb2dpU3lPNlRKQnJwT3hMME0xVA?oc=5",
-   "time": "2026-12-23 06:31",
-   "ts": 1797978660000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Samson Mow警告：比特币量子抗性之争或催生“对手激活客户端”，重演2017年区块大小战争",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBqWUNKd2NJSnVwQ0VnRnF4MXJCbEhycGx0QTU3dHBBOTFOTFhETDdiN2pUYUw3QmlCbTQ2QWlCeGFFWWRFR2htdThn?oc=5",
-   "time": "2026-12-23 06:29",
-   "ts": 1797978562000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏空",
    "kind": "news"
   },
   {
