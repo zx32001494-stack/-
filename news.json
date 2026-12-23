@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 06:07",
- "generatedAtMs": 1798063676462,
- "lastAttempt": "2026-12-24 06:07",
- "lastAttemptMs": 1798063676462,
+ "generatedAt": "2026-12-24 06:38",
+ "generatedAtMs": 1798065526096,
+ "lastAttempt": "2026-12-24 06:38",
+ "lastAttemptMs": 1798065526096,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 697
+   "count": 699
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 2,
+  "bull": 3,
   "bear": 2,
-  "neutral": 15,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "比特币将迎史上首次两年连跌！传统“四年周期”面临失效考验 2027年能否重返牛市？",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYlQ2S2V1Y0dZVm9yZW94UGJTZ0h4dlBHYm8xNDk5RjNzT3NtOVpkU29lcDh4VUdmTjRKTHVRU291a09QVEUwcWpsaGo3b1RZQk9WVG1NSVljR2RWY0ZjNVNiRlk5WHZwV2RJWG9mYTBSNkZERWVqdVByazhqODlXZXpSVG9UY0dKcW5QcVhzeHNoUE1BOTF0Y1Rmaw?oc=5",
+   "time": "2026-12-24 06:35",
+   "ts": 1798065317000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "156万枚比特币突然“搬家”，谁在提前逃离量子风险？",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT0JTWXZ2OWpqYWJ6NTM3czJvWTJTQ3lUTS11RWZRcFNZNjZoNng4LVNheDAzRVlXZWNQMTZiekZwRTFRMVdJR1o2WXpsb056cWtjRHBma2YzakNKbTBsS1hGWHBDNF9mRU9lVEh3U3VhQ3JTNmsxMlpfclFRTWVLWHJ5RQ?oc=5",
+   "time": "2026-12-24 06:25",
+   "ts": 1798064705000,
+   "source": "Google News · 新浪网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "T. Rowe Price 负责人：解决量子风险后比特币增长前景可观",
+   "url": "https://www.chaincatcher.com/article/2315135",
+   "time": "2026-12-24 06:15",
+   "ts": 1798064143000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "XRP Ledger 加速抗量子计划 美议员敦促行动",
@@ -262,33 +289,6 @@
    "url": "https://www.chaincatcher.com/article/2315121",
    "time": "2026-12-24 01:42",
    "ts": 1798047726000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Brickken 称 BKN 代币销售违反持币条款",
-   "url": "https://www.chaincatcher.com/article/2315120",
-   "time": "2026-12-24 01:40",
-   "ts": 1798047631000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "摩根士丹利策略师称比特币已进入机构化新阶段",
-   "url": "https://www.chaincatcher.com/article/2315119",
-   "time": "2026-12-24 01:20",
-   "ts": 1798046429000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Sei 原生 USDC 及 Circle 跨链转账协议上线",
-   "url": "https://www.chaincatcher.com/article/2315118",
-   "time": "2026-12-24 01:00",
-   "ts": 1798045257000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
