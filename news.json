@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 21:48",
- "generatedAtMs": 1798033686633,
- "lastAttempt": "2026-12-23 21:48",
- "lastAttemptMs": 1798033686633,
+ "generatedAt": "2026-12-23 21:58",
+ "generatedAtMs": 1798034290955,
+ "lastAttempt": "2026-12-23 21:58",
+ "lastAttemptMs": 1798034290955,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 664
+   "count": 665
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
-  "bull": 3,
+  "overall": "中性",
+  "bull": 2,
   "bear": 1,
-  "neutral": 14,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,39 @@
    "kind": "okx"
   },
   {
+   "title": "彭博社：美国约三分之二加密 ETF 年度手续费收入不足 30 万美元",
+   "url": "https://www.chaincatcher.com/article/2315075",
+   "time": "2026-12-23 21:49",
+   "ts": 1798033762000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Blockstream 研究总监：Anthropic 比特币研究与社区工作大量重叠",
+   "url": "https://www.chaincatcher.com/article/2315073",
+   "time": "2026-12-23 21:47",
+   "ts": 1798033629000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Anthropic新研究缓解量子威胁担忧 比特币一度升破4.9万美元",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5T3hLY0l6bERGcUFxeGh3YTJ0dGg5LWpESDdLNDNwMkk4QUN3MVhpSnRORU5kOWJpYzlGeHJTLWhJY01KS29KVTAtU25TV2lkNF9mekFTc2lMT0tOS054dQ?oc=5",
    "time": "2026-12-23 21:43",
    "ts": 1798033393000,
    "source": "Google News · 东方财富",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "今日美国比特币ETF净流出3,241枚BTC，以太坊ETF净流出17,315枚ETH",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2p2UDVobWZxVTFOZmN3VV9PVkJZUFY4OGVQSUtZaGYxWUNpQ25mRlZqeThTWHc4dUxQN2lCazBtMldSUTFnSEtjcHVCeklsRHFjeGptZUFFX2lSa012alhHLWpwZlNwdDB1SnA0dzBWdXZXMUV3eDRKOFVtNjlLVlBrazktNlRDZ05nUGNHY25WSXVnMFE?oc=5",
+   "time": "2026-12-23 21:37",
+   "ts": 1798033059000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -228,33 +255,6 @@
    "ts": 1798030581000,
    "source": "Google News · 富途牛牛",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Sol Strategies 披露 1.021 亿美元亏损，并披露已获豁免的违约",
-   "url": "https://www.chaincatcher.com/article/2315049",
-   "time": "2026-12-23 20:55",
-   "ts": 1798030528000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "ARK Invest：超级智能加剧中心化趋势，BTC 作为真正去中心化的资产将愈发珍贵",
-   "url": "https://www.chaincatcher.com/article/2315048",
-   "time": "2026-12-23 20:45",
-   "ts": 1798029957000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "交易员Killa：比特币反弹后遭关键区域压制，短线或面临回测4.4万美元风险",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFZjUDhySXhFQXVNVlM3Ni1KUW5laHZ2Wi1ZeS1DY1Q2M2FSNVgySEtMZWVEcVdtR1E0bXdEem03OTNtZGZSZExLTGZZRFJJYlIxUC1OLVl4dnNDd3pXb3BQVkw4WGNsOG84NThkOFVReE9Pb0RBSUI2WS1VQkdyN19rN054V2hueHZUTDdSSDJVRWVUVzE5aHp6UHJfREV4Szl4N3JVZmJ3UQ?oc=5",
-   "time": "2026-12-23 20:45",
-   "ts": 1798029933000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏多",
    "kind": "news"
   },
   {
