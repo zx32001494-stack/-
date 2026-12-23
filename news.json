@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 04:51",
- "generatedAtMs": 1798059119270,
- "lastAttempt": "2026-12-24 04:51",
- "lastAttemptMs": 1798059119270,
+ "generatedAt": "2026-12-24 05:20",
+ "generatedAtMs": 1798060803278,
+ "lastAttempt": "2026-12-24 05:20",
+ "lastAttemptMs": 1798060803278,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 692
+   "count": 697
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
+  "overall": "中性",
   "bull": 3,
-  "bear": 1,
-  "neutral": 15,
+  "bear": 2,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "美英欧 2026 年加密制裁达 73 项，受制裁实体流入降至 599 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315134",
+   "time": "2026-12-24 05:15",
+   "ts": 1798060536000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+   "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+   "time": "2026-12-24 05:12",
+   "ts": 1798060367000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Zcash联合创始人警告：比特币必须应对量子威胁，否则将面临淘汰风险 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wWFJSZjRja2tzbVg1V3VqODZLdXJOMFBpWmxNa0M0RmVrbF91V2IyWEsxTjhWTEpESFJJa1g4RlZ3OTBGUEJZcjlaLWpfSHpFaVB3THlMUkJ3V195cHhNaTkxVU1hQ0VLcnYxTmlQSV9adXM?oc=5",
+   "time": "2026-12-24 04:56",
+   "ts": 1798059360000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "尽管12月遭遇重挫，比特币“圣诞行情”相关讨论量仍激增140%",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQnZQX0UtX3lDUTVGV0l2dWYtWUU1SUR5UVJMal96VHBpRXVyclB5TmVzN21zSVFoMlRtTHJGN0dNeDQ2WVk0eXNxNEM3czh6bkpXTHl0RkVFM0NaX05KTC1PdlVTQkhvLU1zcFNmckJ5VENndmJCWV9mR0hFQXY4ZXFlQ3lNcFRMdVAwUHMwZV9wSGl0V2hUa2hYR3JQN19yWWRXaHRyTU9xZWxXaVBYVGgtdXRhQS1DMC16UGRqQ2VRX1A5RmxIcmdyZEJBYVgxOGc?oc=5",
    "time": "2026-12-24 04:13",
@@ -165,6 +192,15 @@
    "ts": 1798054200000,
    "source": "Google News · CoinMarketCap",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "摩根大通提示新买入机会：比特币上涨潜力已高过黄金！",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCSHFURFFLOGwtd3ZSUUtkT284VVM2a3h2SXE0ZmRtQW9JNHpSeDUxRWxqYUh5T1ZSRjRnelYwVUhRWlNNUTF1LQ?oc=5",
+   "time": "2026-12-24 03:04",
+   "ts": 1798052655000,
+   "source": "Google News · 财联社",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -231,15 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-   "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-24 01:40",
-   "ts": 1798047618000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "摩根士丹利策略师称比特币已进入机构化新阶段",
    "url": "https://www.chaincatcher.com/article/2315119",
    "time": "2026-12-24 01:20",
@@ -263,33 +290,6 @@
    "time": "2026-12-24 00:43",
    "ts": 1798044235000,
    "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "加密市场反弹，资金费率显示ETH处于中性区间，BTC多头情绪相对更强",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tZVM2N0gzRm9xOVBodThrYXNtaHFZRndvVk1XOXpQNm5YLUZDTWp5OVFJeG9RN2R5eUl4bFhUNEpIMlI4MVFGQlFOaWo4UnRwZmU0aWZn?oc=5",
-   "time": "2026-12-24 00:25",
-   "ts": 1798043100000,
-   "source": "Google News · BlockBeats",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 接入 AI 代理 Muse，支持查询投资组合及发起交易请求",
-   "url": "https://www.chaincatcher.com/article/2315113",
-   "time": "2026-12-24 00:04",
-   "ts": 1798041851000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊价格上涨10%，质押退出队列缩短",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkItdjlvT2NSOGJMZDBjWFcwc3NUMmRWcG5mdVQ5VjFTSGhRcGhpOGhZV1RrMTh6LUxRZXRZVGRQYmN5Umo4aHdjZ1pOVDZfNU9UajFBYllFaTJwLUFybmdnd0ZaR1N3MGQ3ZDR4VmdoaS1kNmF0Vno1dWROTXBqTmhkcW1CbDhkUFBqa3plYUZLNHRPejdV?oc=5",
-   "time": "2026-12-23 23:56",
-   "ts": 1798041401000,
-   "source": "Google News · CoinMarketCap",
    "judge": "偏多",
    "kind": "news"
   }
