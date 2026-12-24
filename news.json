@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 12:32",
- "generatedAtMs": 1798086776018,
- "lastAttempt": "2026-12-24 12:32",
- "lastAttemptMs": 1798086776018,
+ "generatedAt": "2026-12-24 12:46",
+ "generatedAtMs": 1798087599278,
+ "lastAttempt": "2026-12-24 12:46",
+ "lastAttemptMs": 1798087599278,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 4,
-  "neutral": 19,
+  "bear": 5,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：当前加密恐慌贪婪指数为 14，处于极度恐慌状态",
+   "url": "https://www.chaincatcher.com/article/2315217",
+   "time": "2026-12-24 12:30",
+   "ts": 1798086646000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "币安将扩大监控标签范围，新增 BB、JOE 等 8 种代币",
+   "url": "https://www.chaincatcher.com/article/2315216",
+   "time": "2026-12-24 12:30",
+   "ts": 1798086633000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "韩国央行：71% 受访银行及券商拟通过合作或股权投资开展稳定币业务",
@@ -240,30 +258,12 @@
    "kind": "news"
   },
   {
-   "title": "新加坡警方与 Tether 在 6 小时内追回约 383.7 万枚 USDT",
-   "url": "https://www.chaincatcher.com/article/2315190",
-   "time": "2026-12-24 10:54",
-   "ts": 1798080889000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
    "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-24 10:53",
    "ts": 1798080787000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "中国着手将比特币挖矿禁令扩大至硬件制造商",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYUUya1pKRmJMdG1jcWJXb2paUy1zQ0RmWlkyaWFqNFdMZklzWlBYNlNBS1NoNV9aM2ZpaWhjai1kX2RZUkdqM3htbzNyZE52TVFGaHA5LWh1SjJ0cVNTeXQzUjVmODEtNnJ1U0dyMTBhaEtZUHJzUGFvR1h5aDRRWEFmamd3LXdOOTY5ekdpUHdmZnh6WTg5X1l0dDlLQ3hrS3FiMnM4R0JXazVNNzhLNkUyWURSaV9XSkFTVWlzREY?oc=5",
-   "time": "2026-12-24 10:50",
-   "ts": 1798080619000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -276,19 +276,19 @@
    "kind": "news"
   },
   {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-24 05:19",
-   "ts": 1798060740000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
    "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
    "time": "2026-12-24 05:12",
    "ts": 1798060367000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+   "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+   "time": "2026-12-24 03:31",
+   "ts": 1798054262000,
    "source": "The Block",
    "judge": "中性",
    "kind": "news"
