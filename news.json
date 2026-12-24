@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 13:16",
- "generatedAtMs": 1798089416714,
- "lastAttempt": "2026-12-24 13:16",
- "lastAttemptMs": 1798089416714,
+ "generatedAt": "2026-12-24 13:27",
+ "generatedAtMs": 1798090022520,
+ "lastAttempt": "2026-12-24 13:27",
+ "lastAttemptMs": 1798090022520,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 710
+   "count": 712
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 5,
-  "neutral": 18,
+  "bear": 6,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "FT：特朗普家族参股加密项目价值缩水约 85 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315221",
+   "time": "2026-12-24 13:17",
+   "ts": 1798089459000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊现货 ETF 昨日总净流出 1370 万美元",
+   "url": "https://www.chaincatcher.com/article/2315196",
+   "time": "2026-12-24 13:15",
+   "ts": 1798089302000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "韩国三家银行：呼吁放宽稳定币发行商 15% 持股限制",
@@ -235,24 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2315202",
    "time": "2026-12-24 11:09",
    "ts": 1798081790000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "某巨鲸偿还 356 天前借入的 HYPE 贷款，2 小时后以 20 倍杠杆做多 100 枚 BTC，仓位价值 471 万美元",
-   "url": "https://www.chaincatcher.com/article/2315200",
-   "time": "2026-12-24 11:02",
-   "ts": 1798081369000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Binance 永续 BTC 在 47,200 美元挂出约 815 万美元卖单",
-   "url": "https://www.chaincatcher.com/article/2315198",
-   "time": "2026-12-24 11:01",
-   "ts": 1798081300000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
