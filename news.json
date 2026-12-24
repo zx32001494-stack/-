@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 14:17",
- "generatedAtMs": 1798093054430,
- "lastAttempt": "2026-12-24 14:17",
- "lastAttemptMs": 1798093054430,
+ "generatedAt": "2026-12-24 14:27",
+ "generatedAtMs": 1798093659537,
+ "lastAttempt": "2026-12-24 14:27",
+ "lastAttemptMs": 1798093659537,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 711
+   "count": 714
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 1,
-  "bear": 4,
+  "overall": "中性",
+  "bull": 2,
+  "bear": 3,
   "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "数据：ETH 突破 1550 美元",
+   "url": "https://www.chaincatcher.com/article/2315232",
+   "time": "2026-12-24 14:21",
+   "ts": 1798093316000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "拟议比特币后量子方案 SHRINCS 或使小额余额手续费超 1%",
+   "url": "https://www.chaincatcher.com/article/2315231",
+   "time": "2026-12-24 14:17",
+   "ts": 1798093063000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币财库公司遭遇生存危机，谁能熬过 2027 年？",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QR1BxUWdTTWQtUVVZbzdubll5QWJxcERKNm9QZ0pIVFYtQ1M5SDdCaG1YYmpKdnZCX3hCMUpnLXIwU01ETUF3T2lhdEFMNGVHUmxwM3BaUjdZZVI4Ul9ZVVhBb20?oc=5",
    "time": "2026-12-24 14:15",
@@ -147,6 +165,15 @@
    "ts": 1798092664000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币在量子安全浪潮扩展至银行业之际稳守$47,600附近 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLbWVsclFnVzdUenIweV9jdWhzaDV3V3BGX1RGQVlxX0ZBOVZlWG9CNnJ4VkM1QUdXNzk2cmRSS3hSY3FnNmxwVUx3NGxGa2h4a1VnWVZUdkY4ZkVhcFhVajRWelh3UVEwNEZZMWFOQ20tRGs?oc=5",
+   "time": "2026-12-24 14:11",
+   "ts": 1798092660000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -237,33 +264,6 @@
    "ts": 1798090216000,
    "source": "Google News · Cryptopolitan",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析师：比特币矿工收入指标 Puell Multiple 降至 2022 年 12 月以来最低",
-   "url": "https://www.chaincatcher.com/article/2315224",
-   "time": "2026-12-24 13:29",
-   "ts": 1798090197000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "FT：特朗普家族参股加密项目价值缩水约 85 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315221",
-   "time": "2026-12-24 13:17",
-   "ts": 1798089459000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊现货 ETF 昨日总净流出 1370 万美元",
-   "url": "https://www.chaincatcher.com/article/2315196",
-   "time": "2026-12-24 13:15",
-   "ts": 1798089302000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
