@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 08:34",
- "generatedAtMs": 1798072443010,
- "lastAttempt": "2026-12-24 08:34",
- "lastAttemptMs": 1798072443010,
+ "generatedAt": "2026-12-24 08:49",
+ "generatedAtMs": 1798073392977,
+ "lastAttempt": "2026-12-24 08:49",
+ "lastAttemptMs": 1798073392977,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 693
+   "count": 699
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏多",
   "bull": 2,
-  "bear": 1,
-  "neutral": 16,
+  "bear": 0,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "摩洛哥加密资产法案拟于 12 月 24 日提交政府审议",
+   "url": "https://www.chaincatcher.com/article/2315155",
+   "time": "2026-12-24 08:44",
+   "ts": 1798073085000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Tether CEO ：有信心新年初具备可靠后量子方案",
+   "url": "https://www.chaincatcher.com/article/2315154",
+   "time": "2026-12-24 08:44",
+   "ts": 1798073058000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美国 HYPE、ZEC 现货 ETF 单日合计净流入 2133.11 万美元",
+   "url": "https://www.chaincatcher.com/article/2315151",
+   "time": "2026-12-24 08:38",
+   "ts": 1798072713000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "巴西前经济部长被警方指控涉嫌参与加密货币投资骗局",
+   "url": "https://www.chaincatcher.com/article/2315150",
+   "time": "2026-12-24 08:37",
+   "ts": 1798072620000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Aave V3 在以太坊核心市场启用动态借贷上限机制",
@@ -231,15 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币 Puell Multiple 重回 16,600 美元时期水平，矿工盈利压力与期货降温同步示警",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xYUdOMWZLZ3FzTzJqbnMyeVNrS0RSYmZyS1NWcjBPWjIzQWc0QXpPdHB4U010WTFpcXRzQWJkbEpxSTRMU0Y0?oc=5",
-   "time": "2026-12-24 05:37",
-   "ts": 1798061847000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-24 05:19",
@@ -249,38 +276,11 @@
    "kind": "news"
   },
   {
-   "title": "美英欧 2026 年加密制裁达 73 项，受制裁实体流入降至 599 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315134",
-   "time": "2026-12-24 05:15",
-   "ts": 1798060536000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
    "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
    "time": "2026-12-24 05:12",
    "ts": 1798060367000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Zcash联合创始人警告：比特币必须应对量子威胁，否则将面临淘汰风险 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wWFJSZjRja2tzbVg1V3VqODZLdXJOMFBpWmxNa0M0RmVrbF91V2IyWEsxTjhWTEpESFJJa1g4RlZ3OTBGUEJZcjlaLWpfSHpFaVB3THlMUkJ3V195cHhNaTkxVU1hQ0VLcnYxTmlQSV9adXM?oc=5",
-   "time": "2026-12-24 04:56",
-   "ts": 1798059360000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "尽管12月遭遇重挫，比特币“圣诞行情”相关讨论量仍激增140%",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQnZQX0UtX3lDUTVGV0l2dWYtWUU1SUR5UVJMal96VHBpRXVyclB5TmVzN21zSVFoMlRtTHJGN0dNeDQ2WVk0eXNxNEM3czh6bkpXTHl0RkVFM0NaX05KTC1PdlVTQkhvLU1zcFNmckJ5VENndmJCWV9mR0hFQXY4ZXFlQ3lNcFRMdVAwUHMwZV9wSGl0V2hUa2hYR3JQN19yWWRXaHRyTU9xZWxXaVBYVGgtdXRhQS1DMC16UGRqQ2VRX1A5RmxIcmdyZEJBYVgxOGc?oc=5",
-   "time": "2026-12-24 04:13",
-   "ts": 1798056786000,
-   "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
   },
