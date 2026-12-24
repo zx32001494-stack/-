@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 09:56",
- "generatedAtMs": 1798077370487,
- "lastAttempt": "2026-12-24 09:56",
- "lastAttemptMs": 1798077370487,
+ "generatedAt": "2026-12-24 10:06",
+ "generatedAtMs": 1798077975456,
+ "lastAttempt": "2026-12-24 10:06",
+ "lastAttemptMs": 1798077975456,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 707
+   "count": 710
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 2,
-  "bear": 3,
-  "neutral": 14,
+  "bear": 4,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Brale 推出后量子协议 Nx，支持稳定币跨 30 条区块链清算与结算",
+   "url": "https://www.chaincatcher.com/article/2315176",
+   "time": "2026-12-24 09:57",
+   "ts": 1798077470000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "法国 BoursoBank、Fortuneo 获 MiCA 许可：将拓展加密货币交易服务",
    "url": "https://www.chaincatcher.com/article/2315172",
    "time": "2026-12-24 09:50",
@@ -150,7 +159,7 @@
    "kind": "news"
   },
   {
-   "title": "SOL 财库公司老板地址再向 FalconX 转入 30 万枚 SOL，月内累计转出 145.9 万枚并提回 4,864 万 USDC",
+   "title": "Kyle Samani再向FalconX转入30万枚SOL，月内累计转出145.9万枚并提回4,864万USDC",
    "url": "https://www.chaincatcher.com/article/2315169",
    "time": "2026-12-24 09:39",
    "ts": 1798076340000,
@@ -245,15 +254,6 @@
    "time": "2026-12-24 08:37",
    "ts": 1798072620000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CMC数据显示，VVV日变动为+10.82%，与比特币方向相反| 头条资讯",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ONlZFUlIzLTYzamR0WnYzQUtWcTcxSkJjZ3AtNF8tNi1jdDhUdkRDTlhZdk5LbzNUOVRPaVZPSVpCZjJLMTQtX19aUlIxRTdfN2hWVFY1Sk1UelE1cWxTRUNySW5wbHpIS0lOUDV1RkZYYWND?oc=5",
-   "time": "2026-12-24 08:33",
-   "ts": 1798072380000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
