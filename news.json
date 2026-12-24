@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 12:22",
- "generatedAtMs": 1798086170033,
- "lastAttempt": "2026-12-24 12:22",
- "lastAttemptMs": 1798086170033,
+ "generatedAt": "2026-12-24 12:32",
+ "generatedAtMs": 1798086776018,
+ "lastAttempt": "2026-12-24 12:32",
+ "lastAttemptMs": 1798086776018,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 711
+   "count": 710
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "韩国央行：71% 受访银行及券商拟通过合作或股权投资开展稳定币业务",
+   "url": "https://www.chaincatcher.com/article/2315215",
+   "time": "2026-12-24 12:28",
+   "ts": 1798086531000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "CZ：AI 和量子计算并非加密敌人，比特币若停止升级或被淘汰",
@@ -254,15 +263,6 @@
    "time": "2026-12-24 10:50",
    "ts": 1798080619000,
    "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "花旗向美 SEC 提交申请拟推出挂钩贝莱德比特币 ETF 的结构化债券",
-   "url": "https://www.chaincatcher.com/article/2315188",
-   "time": "2026-12-24 10:47",
-   "ts": 1798080469000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
