@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 13:06",
- "generatedAtMs": 1798088810190,
- "lastAttempt": "2026-12-24 13:06",
- "lastAttemptMs": 1798088810190,
+ "generatedAt": "2026-12-24 13:16",
+ "generatedAtMs": 1798089416714,
+ "lastAttempt": "2026-12-24 13:16",
+ "lastAttemptMs": 1798089416714,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 709
+   "count": 710
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "韩国三家银行：呼吁放宽稳定币发行商 15% 持股限制",
+   "url": "https://www.chaincatcher.com/article/2315219",
+   "time": "2026-12-24 13:05",
+   "ts": 1798088749000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：当前加密恐慌贪婪指数为 14，处于极度恐慌状态",
    "url": "https://www.chaincatcher.com/article/2315217",
    "time": "2026-12-24 12:30",
@@ -244,15 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2315198",
    "time": "2026-12-24 11:01",
    "ts": 1798081300000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData 股票现货交易所榜单：Bitget、Coinbase、Gate 位列前三",
-   "url": "https://www.chaincatcher.com/article/2315191",
-   "time": "2026-12-24 10:55",
-   "ts": 1798080942000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
