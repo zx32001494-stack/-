@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 09:37",
- "generatedAtMs": 1798076249518,
- "lastAttempt": "2026-12-24 09:37",
- "lastAttemptMs": 1798076249518,
+ "generatedAt": "2026-12-24 09:56",
+ "generatedAtMs": 1798077370487,
+ "lastAttempt": "2026-12-24 09:56",
+ "lastAttemptMs": 1798077370487,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 703
+   "count": 707
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 2,
-  "bear": 2,
-  "neutral": 15,
+  "bear": 3,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "法国 BoursoBank、Fortuneo 获 MiCA 许可：将拓展加密货币交易服务",
+   "url": "https://www.chaincatcher.com/article/2315172",
+   "time": "2026-12-24 09:50",
+   "ts": 1798077045000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "某地址创建新钱包后向 Hyperliquid 存入 551 万美元 USDC 并 1 倍做多 20 亿枚 PUMP，仓位价值 552 万美元",
+   "url": "https://www.chaincatcher.com/article/2315171",
+   "time": "2026-12-24 09:46",
+   "ts": 1798076808000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "SOL 财库公司老板地址再向 FalconX 转入 30 万枚 SOL，月内累计转出 145.9 万枚并提回 4,864 万 USDC",
+   "url": "https://www.chaincatcher.com/article/2315169",
+   "time": "2026-12-24 09:39",
+   "ts": 1798076340000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Kraken 联席 CEO：一起欧洲银行盗窃案的攻击者利用 DeFi 抵押被盗资产并借入 ETH",
+   "url": "https://www.chaincatcher.com/article/2315168",
+   "time": "2026-12-24 09:39",
+   "ts": 1798076340000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Titan Relay 将 6,283 枚 ETH 充值进 Kraken，价值 939 万美元",
    "url": "https://www.chaincatcher.com/article/2315166",
    "time": "2026-12-24 09:13",
@@ -222,47 +258,11 @@
    "kind": "news"
   },
   {
-   "title": "Aave V3 在以太坊核心市场启用动态借贷上限机制",
-   "url": "https://www.chaincatcher.com/article/2315147",
-   "time": "2026-12-24 08:21",
-   "ts": 1798071717000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "AlphaGem 正式上线：以链上规则与 USDC 结算提升交易透明度",
-   "url": "https://www.chaincatcher.com/article/2315142",
-   "time": "2026-12-24 08:01",
-   "ts": 1798070505000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 地址 0x1ee7a7...edf5 反手做多 BTC 460 枚，名义价值 2,165.63 万美元",
-   "url": "https://www.chaincatcher.com/article/2315141",
-   "time": "2026-12-24 08:00",
-   "ts": 1798070436000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
    "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
    "time": "2026-12-24 07:31",
    "ts": 1798068662000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "中国着手将比特币挖矿禁令扩大至硬件制造商",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYUUya1pKRmJMdG1jcWJXb2paUy1zQ0RmWlkyaWFqNFdMZklzWlBYNlNBS1NoNV9aM2ZpaWhjai1kX2RZUkdqM3htbzNyZE52TVFGaHA5LWh1SjJ0cVNTeXQzUjVmODEtNnJ1U0dyMTBhaEtZUHJzUGFvR1h5aDRRWEFmamd3LXdOOTY5ekdpUHdmZnh6WTg5X1l0dDlLQ3hrS3FiMnM4R0JXazVNNzhLNkUyWURSaV9XSkFTVWlzREY?oc=5",
-   "time": "2026-12-24 07:22",
-   "ts": 1798068121000,
-   "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
   },
