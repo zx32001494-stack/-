@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 13:37",
- "generatedAtMs": 1798090634047,
- "lastAttempt": "2026-12-24 13:37",
- "lastAttemptMs": 1798090634047,
+ "generatedAt": "2026-12-24 13:47",
+ "generatedAtMs": 1798091239546,
+ "lastAttempt": "2026-12-24 13:47",
+ "lastAttemptMs": 1798091239546,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 713
+   "count": 714
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,15 +35,15 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 6,
-  "neutral": 17,
+  "bear": 4,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
    "title": "欧易关于 ZENT、DEGEN、SCR 现货下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
    "time": "2026-12-24 10:58",
    "ts": 1798081103726,
    "source": "OKX 公告 · 下线",
@@ -51,85 +51,112 @@
    "kind": "okx"
   },
   {
-   "title": "關於 ETH (EigenLayer 質押) 鏈上賺幣下線公告",
-   "url": "https://www.okx.com/zh-hans/help/eth-eigenlayer-staking-delisting-from-onchain-earn",
-   "time": "2026-12-24 00:48",
-   "ts": 1798044526320,
-   "source": "OKX 公告 · 赚币借贷",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于完成 PNUT 置换的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-completed-pnut-crypto-migration",
-   "time": "2026-12-23 16:00",
-   "ts": 1798012815148,
-   "source": "OKX 公告 · 上新",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "关于 ETH/BTC 双币赢产品下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/notice-on-the-delisting-of-eth-btc-dual-investment-products",
-   "time": "2026-12-23 14:40",
-   "ts": 1798008033524,
-   "source": "OKX 公告 · 其他",
+   "title": "欧易关于 ZIL 置换的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
+   "time": "2026-12-15 18:35",
+   "ts": 1797330956253,
+   "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "OKX Wallet 关于 X Layer 浏览器支持抗量子地址识别的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-wallet-announcement-on-post-quantum-address-identification-in-x-layer-explorer",
-   "time": "2026-12-22 17:36",
-   "ts": 1797932219071,
-   "source": "OKX 公告 · Web3",
-   "judge": "中性",
+   "title": "欧易关于 ACE 异常增发事件的处理公告",
+   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
+   "time": "2026-12-09 18:20",
+   "ts": 1796811611084,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "关于 三星电子 年末现金分红事件 的处理公告",
-   "url": "https://www.okx.com/zh-hans/help/notice-on-the-handling-of-samsung-electronics-year-end-cash-dividend-event",
-   "time": "2026-12-22 11:46",
-   "ts": 1797911200733,
-   "source": "OKX 公告 · 交易更新",
-   "judge": "中性",
+   "title": "欧易关于 ACE 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
+   "time": "2026-12-09 17:50",
+   "ts": 1796809811163,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "OKX 关于上线 xTENCENT，xJD 等统一代币化股票现货交易的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading",
-   "time": "2026-12-21 17:00",
-   "ts": 1797843611049,
+   "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
+   "time": "2026-12-02 16:00",
+   "ts": 1796198422056,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 VELODROME 置换的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
+   "time": "2026-10-23 18:30",
+   "ts": 1792751410619,
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于上线 TradFi 永续合约 VT 以及 CAT 的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-vt-and-cat",
-   "time": "2026-12-21 15:20",
-   "ts": 1797837612808,
-   "source": "OKX 公告 · 上新",
+   "title": "2026 年末礼品公告",
+   "url": "https://www.okx.com/en-us/help/2026",
+   "time": "2026-10-02 20:06",
+   "ts": 1790942784190,
+   "source": "OKX 公告 · 公告",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 Exchange OS 上线 xSKHY、xDRAM、xNVDA 及 xMETA 现货交易的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-list-exchange-os-spot-trading-pairs-for-xskhy-xdram-xnvda-and-xmeta",
-   "time": "2026-12-21 13:30",
-   "ts": 1797831004804,
-   "source": "OKX 公告 · 上新",
-   "judge": "中性",
+   "title": "欧易 WebSocket 8443 端口下线公告",
+   "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
+   "time": "2026-09-30 16:53",
+   "ts": 1790758418444,
+   "source": "OKX 公告 · API",
+   "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 XPTUSD，XPDUSD，XCUUSD X-合约（X-Perp）正式上线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-list-xptusd-xpdusd-and-xcuusd-commodity-x-perps",
-   "time": "2026-12-17 15:15",
-   "ts": 1797491719895,
-   "source": "OKX 公告 · 上新",
-   "judge": "中性",
+   "title": "欧易关于 DORA、ICX、STORJ、ZEUS、ELF 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
+   "time": "2026-09-23 18:00",
+   "ts": 1790157613684,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "欧易关于 部分 USD 现货交易对下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-aeon-usd-spot-trading-pair",
+   "time": "2026-09-23 15:00",
+   "ts": 1790146816439,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "SOL Strategies 自 9 月以来出售约 35% SOL 偿债",
+   "url": "https://www.chaincatcher.com/article/2315227",
+   "time": "2026-12-24 13:44",
+   "ts": 1798091063000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币腰斩市场持续低迷 加密货币ETF面临需求滑坡危机",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CMlZlYlJQRzdCcTBKS1JTa3JvT2MxSzRJWXdxeHJkY1JrWkhYcUJDWWhaa3A2U2VEcWcwYmE2clhOT0pwVk9OOEsxVWhmb01BU0c2TVN0WTRwTDZoLWpMYmljQkx3LWtEcHphZUJNMA?oc=5",
+   "time": "2026-12-24 13:34",
+   "ts": 1798090479000,
+   "source": "Google News · 联合早报",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "GPT-6.3 Astra 登顶以太坊基金会新 AI 编程基准测试",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV1p3VVFsTkdEXzdYODRQd0t3bHA3TmNLclhUSWZEU1Q2RTdub2I3VEU4WkJUa243ZUZ0YkRaRE9zYU0zU014OFlSY0h4ZG1yRklHNDV4dWxPREZiUmdUaXFWMnZndV9XX3dwY1hSRUYyVFRNWDQ0TVZNc0VndEJmOFcwbw?oc=5",
+   "time": "2026-12-24 13:30",
+   "ts": 1798090216000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "分析师：比特币矿工收入指标 Puell Multiple 降至 2022 年 12 月以来最低",
@@ -227,33 +254,6 @@
    "time": "2026-12-24 11:44",
    "ts": 1798083856000,
    "source": "Google News · CryptoRank",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：CFG 涨超 6%，多个代币出现冲高回落",
-   "url": "https://www.chaincatcher.com/article/2315209",
-   "time": "2026-12-24 11:30",
-   "ts": 1798083015000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "分析：2011 年沉睡至今的 8 个比特币地址曾持有 8 万枚 BTC，2025 年通过 Galaxy OTC 出售",
-   "url": "https://www.chaincatcher.com/article/2315206",
-   "time": "2026-12-24 11:28",
-   "ts": 1798082929000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData 港股现货交易所榜单：Gate、Binance、OKX 位列前三，合计成交额占比达 96.99%",
-   "url": "https://www.chaincatcher.com/article/2315203",
-   "time": "2026-12-24 11:28",
-   "ts": 1798082928000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
