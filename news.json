@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 19:11",
- "generatedAtMs": 1798110687964,
- "lastAttempt": "2026-12-24 19:11",
- "lastAttemptMs": 1798110687964,
+ "generatedAt": "2026-12-24 22:32",
+ "generatedAtMs": 1798122769541,
+ "lastAttempt": "2026-12-24 22:32",
+ "lastAttemptMs": 1798122769541,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 706
+   "count": 695
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
-  "bull": 5,
+  "overall": "中性",
+  "bull": 2,
   "bear": 3,
-  "neutral": 11,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,60 @@
    "kind": "okx"
   },
   {
+   "title": "数据：58bro.eth 今日从币安提取 2000 枚 ETH，价值 311 万美元",
+   "url": "https://www.chaincatcher.com/article/2315317",
+   "time": "2026-12-24 22:29",
+   "ts": 1798122588000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Michael Saylor展望2140年：最后一枚比特币已被挖出，网络仍将持续运行",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVkF6R1k0TEV5UmE5OWlra1VHSXhQMTNhMXhqNFJFU1pVUWZybmZHdW5hQkZwbWRWZ19GNGk3ZnFrMWpZNURhb1VZcHc2TUtsSnoxSnU3QzJoeldGRDBqMGV1Qjk0MGUzN3d5MFk4UjVqaGtZMkl0Y0h5RE5zaEJ6TzZYV3EtNnhHcHRTZWFURTFURjU5Q3E0eUJRS1JfQQ?oc=5",
+   "time": "2026-12-24 22:22",
+   "ts": 1798122123000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Michael Saylor 预测 2140 年最后一枚比特币被挖出，中本聪持币仍未动",
+   "url": "https://www.chaincatcher.com/article/2315316",
+   "time": "2026-12-24 22:21",
+   "ts": 1798122105000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "DTCC：逾 100 种证券符合代币化条件",
+   "url": "https://www.chaincatcher.com/article/2315313",
+   "time": "2026-12-24 22:15",
+   "ts": 1798121729000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "WEEX 小丑牌圣诞派对火热开启：集牌冲榜开盲盒，瓜分 15 万 USDT 奖池",
+   "url": "https://www.chaincatcher.com/article/2315311",
+   "time": "2026-12-24 22:12",
+   "ts": 1798121544000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "WEEX 上线圣诞小丑牌活动：交易集卡，每日瓜分最高 20,000 USDT 奖池",
+   "url": "https://www.chaincatcher.com/article/2315309",
+   "time": "2026-12-24 22:04",
+   "ts": 1798121046000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "CZ 最新专访：比特币总在绝望中见底，真遇量子威胁，4 天就能升级",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5T1R2dWxhV1NUbXNpYXY1OU1hMldxSUZha0V0VzdNR2RjalRtSVFmUmxCS3NJa3dMT0l3dFVCbWR4bVN6WVBtVzZVRjMzellUUElwMWxqYWF6S29LRDE5SDl3c2Utdl8weDNqbWVjaw?oc=5",
    "time": "2026-12-24 22:03",
@@ -141,11 +195,29 @@
    "kind": "news"
   },
   {
+   "title": "火币 HTX 将于 12 月 24 日 22:00 开放 TRON（Tron Inc.）股票代币交易",
+   "url": "https://www.chaincatcher.com/article/2315308",
+   "time": "2026-12-24 22:01",
+   "ts": 1798120883000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
    "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
    "time": "2026-12-24 22:01",
    "ts": 1798120862000,
    "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美股盘前加密概念股普涨，微策略涨 4.4%，Circle 涨 3.7%",
+   "url": "https://www.chaincatcher.com/article/2315305",
+   "time": "2026-12-24 21:51",
+   "ts": 1798120310000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -195,15 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "摩根大通提示新买入机会：比特币上涨潜力已高过黄金！",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCSHFURFFLOGwtd3ZSUUtkT284VVM2a3h2SXE0ZmRtQW9JNHpSeDUxRWxqYUh5T1ZSRjRnelYwVUhRWlNNUTF1LQ?oc=5",
-   "time": "2026-12-24 21:08",
-   "ts": 1798117716000,
-   "source": "Google News · 财联社",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "比特币宽幅震荡：振幅将近7成，ETF遭遇净流出",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZjJKSGt6QkM2RklNaUtNRUtWMjlwME9Ob3duU04tc1VuaDFGcmZLcngxa2NtMzBSeVBHRW1TZWtaS2RxZkxSbzl1VHJuSEtwVVFZbE1rT2VCM3ktZUVFZW5rZGptdUNzcWVjRGpDa3pZTUFKWmZabjZBUDBqOEZRbXJR?oc=5",
    "time": "2026-12-24 21:04",
@@ -213,74 +276,11 @@
    "kind": "news"
   },
   {
-   "title": "油价回落及科技股反弹提振风险偏好 比特币重返4.8万美元上方 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CSnZZaHBCY1lOYmFEeDVZbVFnWXlxOVdCZFZFbGhQYjdJdjdkeG9MWHNxaWhWZzVwVU50dG5EeFBQMHpKUnNHT0I5enJteU1wMGlVRElIT3VLYnpnNW9RT01kRkVxeUdvUEdoWWFOblQ?oc=5",
-   "time": "2026-12-24 20:30",
-   "ts": 1798115400000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Russia’s largest bank Sberbank rolls out crypto trading",
    "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-24 20:24",
    "ts": 1798115056000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币价格预测：假日反弹将于 49.6K 美元关口迎考",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1JYSFZ4SWdaZXF0UlN0ejhla0pYQlhXVGhwenQ1aWxUSUVwb2VFWWctX0lxX3AyLUtOdHEwTkVhRnNRdExpRnJUSWpraXFLM0dCTDY2YWtNNEtNT0ZyYkZ6VF9aeDFjeUdyTEJmZDlOSGJXTXhTU0plTnNvYS1fN1FueWIwdkdKYk50VG50aGwzUm5GTUxMcXpFdGFQNDVSZUNtbEppRlNDalE?oc=5",
-   "time": "2026-12-24 19:56",
-   "ts": 1798113399000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "杜兰特靠比特币赚钱后与詹姆斯联手打造国际篮球联赛",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WdFRnYU92QXdwRG8tNEY4V3BIUHloUm83QlFFZk1razBqZFdWNUNUWkVBYzZnZXVEWWcya3Z3cG0xZ3UtM1hNNWlfck43LTNpZTVqc3RCVEFBMTJTSEYtSGxldzlid1FORFNrQmFJWnVmX28?oc=5",
-   "time": "2026-12-24 19:52",
-   "ts": 1798113122000,
-   "source": "Google News · 新浪网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "中美贸易休战延长，比特币突破48K美元",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYnJOWmV5ZkJNNVVWZFFVOWhTdlh4VnBXWGtyU1Z0cV9VeS1mdmhqZHZaeVlrVk43bXU0VmdzVEJkX0lfVWx4TWhiT1FoYzZGTEI0d0E0cEllOGgwOUpxMTAtRk5YdjA1dDFrdUo3TE5sTVdYR3BiOGYzYkhrZ2NfZF9n?oc=5",
-   "time": "2026-12-24 19:45",
-   "ts": 1798112725000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "市场版图不断扩张，X Layer 如何承接新需求？｜OKX年记",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54Ykczb2FwYmNyb3VsVkF6NU9ZRDJNVDg4Wjc4SWhQRnBhTWxwWmtSekJndURzY2l2NmJHNzR4VWxoQkRwdURramQ2c181X09CT1IwX0xUVEhaM3YtLXRjR3dNUGZxQm9TOWNRNzdvLUhERkJsTmt6ZGFFMFhXY1E?oc=5",
-   "time": "2026-12-24 19:32",
-   "ts": 1798111966000,
-   "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 全网合约持仓量 24h 增长 5.19%",
-   "url": "https://www.chaincatcher.com/article/2315284",
-   "time": "2026-12-24 18:42",
-   "ts": 1798108924000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 近端买盘更厚，Binance 永续买盘 5,573.73 万美元，比卖盘多 2,981.85 万美元",
-   "url": "https://www.chaincatcher.com/article/2315277",
-   "time": "2026-12-24 18:17",
-   "ts": 1798107456000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
