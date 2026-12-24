@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 13:57",
- "generatedAtMs": 1798091843414,
- "lastAttempt": "2026-12-24 13:57",
- "lastAttemptMs": 1798091843414,
+ "generatedAt": "2026-12-24 14:07",
+ "generatedAtMs": 1798092448415,
+ "lastAttempt": "2026-12-24 14:07",
+ "lastAttemptMs": 1798092448415,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 710
+   "count": 712
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
-  "bear": 5,
+  "bull": 1,
+  "bear": 4,
   "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "一项拟议中的比特币昆腾修复方案可能会收取小额余额超过1%的手续费",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNnc3TXhPN2ZtWkVHN041NHpBNmhFcGs1OUNsZ1NPYXBnSkpndWNwTllGdFh6V3NoUjRIbkFYLS10aWZUQ09FTmw3VkwzR21QeWdKSkFOd1phcl9BM0dodjlSdzlCVi1LYzA1XzRnYmxfYXp0eldQWU1aQnpCMVh3bWJ5TWVpNHhHZVY3cEVFbVVHbk9sbnRHYzZjZlRBV3NMakt1OQ?oc=5",
+   "time": "2026-12-24 14:01",
+   "ts": 1798092083000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "巨鲸从 OKX 提取 493 枚 BTC，近两个月累计提取 6779 枚",
+   "url": "https://www.chaincatcher.com/article/2315228",
+   "time": "2026-12-24 14:00",
+   "ts": 1798092044000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币现货 ETF 昨日总净流入 1980 万美元，贝莱德 IBIT 净流入 5870 万美元居首",
+   "url": "https://www.chaincatcher.com/article/2315195",
+   "time": "2026-12-24 14:00",
+   "ts": 1798092001000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-24 14:00",
+   "ts": 1798092000000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "SOL Strategies 自 9 月以来出售约 35% SOL 偿债",
@@ -231,33 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "Trade xyz 花费 590.99 枚 HYPE 在 Hyperliquid 上线 ANDURIL 永续合约",
-   "url": "https://www.chaincatcher.com/article/2315212",
-   "time": "2026-12-24 12:00",
-   "ts": 1798084809000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "X Layer主网上线后量子签名验证，OKX Wallet后量子支持即将推出",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzZrU0h1M0IwQnNPdzZNYS1DUkVZNTlmVGRGZkNzLXFlSHZwZlAyWHVEQUhwdnVEb0ZncnRERTh5RWJCUzF5QmIwWkxZOURld3hOWTludVR5SDNwZFBVRDJsMTFhczhzdjh2ejVtQUFkb0RtRTlZLWxkaUt3QXVvRmZJaw?oc=5",
-   "time": "2026-12-24 11:44",
-   "ts": 1798083856000,
-   "source": "Google News · CryptoRank",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：CFG 涨超 6%，多个代币出现冲高回落",
-   "url": "https://www.chaincatcher.com/article/2315209",
-   "time": "2026-12-24 11:30",
-   "ts": 1798083015000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
    "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-24 10:53",
@@ -280,15 +289,6 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
    "time": "2026-12-24 05:12",
    "ts": 1798060367000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
-   "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
-   "time": "2026-12-24 03:31",
-   "ts": 1798054262000,
    "source": "The Block",
    "judge": "中性",
    "kind": "news"
