@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 13:27",
- "generatedAtMs": 1798090022520,
- "lastAttempt": "2026-12-24 13:27",
- "lastAttemptMs": 1798090022520,
+ "generatedAt": "2026-12-24 13:37",
+ "generatedAtMs": 1798090634047,
+ "lastAttempt": "2026-12-24 13:37",
+ "lastAttemptMs": 1798090634047,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 712
+   "count": 713
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "分析师：比特币矿工收入指标 Puell Multiple 降至 2022 年 12 月以来最低",
+   "url": "https://www.chaincatcher.com/article/2315224",
+   "time": "2026-12-24 13:29",
+   "ts": 1798090197000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "FT：特朗普家族参股加密项目价值缩水约 85 亿美元",
    "url": "https://www.chaincatcher.com/article/2315221",
    "time": "2026-12-24 13:17",
@@ -244,15 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2315203",
    "time": "2026-12-24 11:28",
    "ts": 1798082928000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "香港证监会：将 MoonExe 列为可疑投资产品，涉汇集用户 USDT 向企业提供资金",
-   "url": "https://www.chaincatcher.com/article/2315202",
-   "time": "2026-12-24 11:09",
-   "ts": 1798081790000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
