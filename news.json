@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 22:42",
- "generatedAtMs": 1798123374050,
- "lastAttempt": "2026-12-24 22:42",
- "lastAttemptMs": 1798123374050,
+ "generatedAt": "2026-12-24 23:31",
+ "generatedAtMs": 1798126314567,
+ "lastAttempt": "2026-12-24 23:31",
+ "lastAttemptMs": 1798126314567,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 2,
+  "overall": "偏多",
+  "bull": 5,
   "bear": 1,
-  "neutral": 16,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,87 @@
    "kind": "okx"
   },
   {
+   "title": "XRP Ledger 与以太坊共同瞄准 2027 量子切换",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX1ZhRmNlUWJxMElBSFd5TDhHblFRakZCNllRN3FQcG8wLUFkSnhPV1NqMXd6NHRFVHY4cXU3RlI1S2dQNVJ6SGpKRFhWOEV2SEU5RHVNMEVQa1VRLXk3MEtWVDJZY3NXalc1OG9xcWNkcXpsOGFvd2RIU1l3WG5BdzlR?oc=5",
+   "time": "2026-12-24 23:30",
+   "ts": 1798126238000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊升破1600美元，日内涨5.05%。",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91NDhrUnZMeU1VaDFFeU1zU09WQW02cGgtdmNHNDNlNnVZSjdsNjk4T3pEWE5MZlVBbHBuNllJRDBLd3RxTkFOdGZWdGFhNEk?oc=5",
+   "time": "2026-12-24 23:13",
+   "ts": 1798125181000,
+   "source": "Google News · 新浪网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：ETH 突破 1600 美元",
+   "url": "https://www.chaincatcher.com/article/2315329",
+   "time": "2026-12-24 23:12",
+   "ts": 1798125138000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "CMC数据显示：ETH周回报率为+6.26%，月回报率为-6.85%，形成对比| 头条资讯",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlMUNzb2hVbnlJSHZ3R3prNjRRcTljeDUyYVRMNXBmcDlCNGk4OWhKMTN6OU5XTGl0QWFFaG5pUkhIVUlCdHhBUHZMN09IVGR6TExjME5uSlhiNDkyQng0M1dWeVNjMTZSVHRYYVBpYV9BOGJW?oc=5",
+   "time": "2026-12-24 23:03",
+   "ts": 1798124580000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "OCC 重新评估《GENIUS 法案》下支付稳定币发行商运营资金要求，估计所需缓冲总额约 13 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315327",
+   "time": "2026-12-24 23:02",
+   "ts": 1798124564000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Hyperliquid 12 个月收入 7.48 亿美元，超过以太坊、Solana、BNB Chain 收入总和",
+   "url": "https://www.chaincatcher.com/article/2315326",
+   "time": "2026-12-24 23:01",
+   "ts": 1798124510000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 突破 49000 美元",
+   "url": "https://www.chaincatcher.com/article/2315323",
+   "time": "2026-12-24 22:52",
+   "ts": 1798123940000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币上涨3%，加密......_7x24快讯_新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDZUtpUkhsTlh3LWF5RXFNV01oYUFFeXZfUjg5eTUxTnNHdDBMaFpGYnFEN2VzbFE2TGVJc25hRGlSRkJOTklzOHM3bw?oc=5",
+   "time": "2026-12-24 22:38",
+   "ts": 1798123111000,
+   "source": "Google News · 新浪网",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "10万美元梦碎？2027年比特币最大看涨押注仅7万美元，空头保险押在4万",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWV2hBR3E3OEpZaXA2NXRsMTZPeDhTSDgxWDRmaWQ1NTFOaGZpb05wN3UwMHBsTExzMDBFUDNFLXNlOUdMS3ZR?oc=5",
+   "time": "2026-12-24 22:37",
+   "ts": 1798123048000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "火币 HTX 正式上线 TRON 美股代币，进一步连接波场生态与传统资本市场",
    "url": "https://www.chaincatcher.com/article/2315321",
    "time": "2026-12-24 22:34",
@@ -177,93 +258,12 @@
    "kind": "news"
   },
   {
-   "title": "Michael Saylor 预测 2140 年最后一枚比特币被挖出，中本聪持币仍未动",
-   "url": "https://www.chaincatcher.com/article/2315316",
-   "time": "2026-12-24 22:21",
-   "ts": 1798122105000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "DTCC：逾 100 种证券符合代币化条件",
-   "url": "https://www.chaincatcher.com/article/2315313",
-   "time": "2026-12-24 22:15",
-   "ts": 1798121729000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "WEEX 小丑牌圣诞派对火热开启：集牌冲榜开盲盒，瓜分 15 万 USDT 奖池",
-   "url": "https://www.chaincatcher.com/article/2315311",
-   "time": "2026-12-24 22:12",
-   "ts": 1798121544000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "WEEX 上线圣诞小丑牌活动：交易集卡，每日瓜分最高 20,000 USDT 奖池",
-   "url": "https://www.chaincatcher.com/article/2315309",
-   "time": "2026-12-24 22:04",
-   "ts": 1798121046000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CZ 最新专访：比特币总在绝望中见底，真遇量子威胁，4 天就能升级",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5T1R2dWxhV1NUbXNpYXY1OU1hMldxSUZha0V0VzdNR2RjalRtSVFmUmxCS3NJa3dMT0l3dFVCbWR4bVN6WVBtVzZVRjMzellUUElwMWxqYWF6S29LRDE5SDl3c2Utdl8weDNqbWVjaw?oc=5",
-   "time": "2026-12-24 22:03",
-   "ts": 1798121025000,
-   "source": "Google News · 深潮TechFlow",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "火币 HTX 将于 12 月 24 日 22:00 开放 TRON（Tron Inc.）股票代币交易",
-   "url": "https://www.chaincatcher.com/article/2315308",
-   "time": "2026-12-24 22:01",
-   "ts": 1798120883000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
    "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
    "time": "2026-12-24 22:01",
    "ts": 1798120862000,
    "source": "The Block",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美股盘前加密概念股普涨，微策略涨 4.4%，Circle 涨 3.7%",
-   "url": "https://www.chaincatcher.com/article/2315305",
-   "time": "2026-12-24 21:51",
-   "ts": 1798120310000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币涨势提振Coinbase Global Inc、Strategy Inc和Robinhood Markets Inc股价提供者Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hUFF3VlJUV2lPNlM5Y2Y5ampyb1VlY0w4dGtLYWhGSWdJTDctWG1meXBCQ1dzakViVUVDVHNyV0xva3ZLYUgyWGFfeV81OGhtS3VNSEN4VFgyaTd0UnFoRXRSNGhKUk41N21RMnFoQXU?oc=5",
-   "time": "2026-12-24 21:44",
-   "ts": 1798119840000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币上涨3.5%，......_7x24快讯_新浪财经",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZOFJiZk1vU2JSSGZubjdhNHc1Ny1qVjEyemcyRFRNQVJHVTYyT1kxODN6Vlktb1p4Um5LU01BbGFKYWRYT3djaFhCRQ?oc=5",
-   "time": "2026-12-24 21:34",
-   "ts": 1798119268000,
-   "source": "Google News · 新浪网",
-   "judge": "偏多",
    "kind": "news"
   },
   {
