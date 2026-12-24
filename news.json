@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 14:27",
- "generatedAtMs": 1798093659537,
- "lastAttempt": "2026-12-24 14:27",
- "lastAttemptMs": 1798093659537,
+ "generatedAt": "2026-12-24 19:01",
+ "generatedAtMs": 1798110079058,
+ "lastAttempt": "2026-12-24 19:01",
+ "lastAttemptMs": 1798110079058,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 714
+   "count": 708
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 2,
-  "bear": 3,
-  "neutral": 14,
+  "bull": 4,
+  "bear": 4,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,84 +132,147 @@
    "kind": "okx"
   },
   {
-   "title": "数据：ETH 突破 1550 美元",
-   "url": "https://www.chaincatcher.com/article/2315232",
-   "time": "2026-12-24 14:21",
-   "ts": 1798093316000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "拟议比特币后量子方案 SHRINCS 或使小额余额手续费超 1%",
-   "url": "https://www.chaincatcher.com/article/2315231",
-   "time": "2026-12-24 14:17",
-   "ts": 1798093063000,
+   "title": "数据：ETH 全网合约持仓量 24h 增长 5.19%",
+   "url": "https://www.chaincatcher.com/article/2315284",
+   "time": "2026-12-24 18:42",
+   "ts": 1798108924000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "比特币财库公司遭遇生存危机，谁能熬过 2027 年？",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QR1BxUWdTTWQtUVVZbzdubll5QWJxcERKNm9QZ0pIVFYtQ1M5SDdCaG1YYmpKdnZCX3hCMUpnLXIwU01ETUF3T2lhdEFMNGVHUmxwM3BaUjdZZVI4Ul9ZVVhBb20?oc=5",
-   "time": "2026-12-24 14:15",
-   "ts": 1798092904000,
+   "title": "比特币富豪的“私人城邦”梦：在加勒比海自建法庭，只允许加密银行",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVms2QWdnWXVpUm9Tc0EzNVRkVFZva2J0dkdkYUhWSF91bkdCTGhYZWJ2ZXY2bDlkUFdnYkpJU2FSdHl3NnFKNGhMYi10WVlUWGJTS3VvLU85RDR2Y29sc3pDMUFlSEZnLURfMkN4S3hQQUY2b0xqRFpIMkI0Sk16ekNWa21IZw?oc=5",
+   "time": "2026-12-24 18:20",
+   "ts": 1798107647000,
    "source": "Google News · 深潮TechFlow",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "分析师：XRP 近 30 日交易所流出约 41.58 亿枚",
-   "url": "https://www.chaincatcher.com/article/2315230",
-   "time": "2026-12-24 14:11",
-   "ts": 1798092664000,
+   "title": "BTC 近端买盘更厚，Binance 永续买盘 5,573.73 万美元，比卖盘多 2,981.85 万美元",
+   "url": "https://www.chaincatcher.com/article/2315277",
+   "time": "2026-12-24 18:17",
+   "ts": 1798107456000,
    "source": "链捕手",
-   "judge": "偏空",
+   "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "比特币在量子安全浪潮扩展至银行业之际稳守$47,600附近 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLbWVsclFnVzdUenIweV9jdWhzaDV3V3BGX1RGQVlxX0ZBOVZlWG9CNnJ4VkM1QUdXNzk2cmRSS3hSY3FnNmxwVUx3NGxGa2h4a1VnWVZUdkY4ZkVhcFhVajRWelh3UVEwNEZZMWFOQ20tRGs?oc=5",
-   "time": "2026-12-24 14:11",
-   "ts": 1798092660000,
+   "title": "比特币 Ahr999 抄底指标连续第 36 日低于关键阈值 0.3，现报 0.17",
+   "url": "https://www.chaincatcher.com/article/2315276",
+   "time": "2026-12-24 18:14",
+   "ts": 1798107243000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币圣诞周已连续四年收跌",
+   "url": "https://www.chaincatcher.com/article/2315275",
+   "time": "2026-12-24 18:04",
+   "ts": 1798106687000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美股盘前| 圣诞节前夕美股期指齐升，黄金、白银升约1%，比特币重返4.8万美元提供者Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44dWJYUlRaUW9qb0YzOW5aaG91WGp6ZU1jVlp5cEJXZWwxM0REbGtMMThqVmN4QkRfV2ZuSTBFaEdodDVJVldFb1N2RjQzbk5nLXlVQTFQc3VGZGZvTDdURlFuZ0Jmb0o5ZjA4VGxLWmI?oc=5",
+   "time": "2026-12-24 17:41",
+   "ts": 1798105260000,
    "source": "Google News · 英为财情 Investing.com",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "ETH 近端买盘更厚，Hyperliquid 永续买盘 1,256.34 万美元，比卖盘多 671.63 万美元",
-   "url": "https://www.chaincatcher.com/article/2315229",
-   "time": "2026-12-24 14:08",
-   "ts": 1798092527000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "一项拟议中的比特币昆腾修复方案可能会收取小额余额超过1%的手续费",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNnc3TXhPN2ZtWkVHN041NHpBNmhFcGs1OUNsZ1NPYXBnSkpndWNwTllGdFh6V3NoUjRIbkFYLS10aWZUQ09FTmw3VkwzR21QeWdKSkFOd1phcl9BM0dodjlSdzlCVi1LYzA1XzRnYmxfYXp0eldQWU1aQnpCMVh3bWJ5TWVpNHhHZVY3cEVFbVVHbk9sbnRHYzZjZlRBV3NMakt1OQ?oc=5",
-   "time": "2026-12-24 14:01",
-   "ts": 1798092083000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "巨鲸从 OKX 提取 493 枚 BTC，近两个月累计提取 6779 枚",
-   "url": "https://www.chaincatcher.com/article/2315228",
-   "time": "2026-12-24 14:00",
-   "ts": 1798092044000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币现货 ETF 昨日总净流入 1980 万美元，贝莱德 IBIT 净流入 5870 万美元居首",
-   "url": "https://www.chaincatcher.com/article/2315195",
-   "time": "2026-12-24 14:00",
-   "ts": 1798092001000,
+   "title": "分析师：比特币合约持仓量与资金费率同步走高，多头正持续加码",
+   "url": "https://www.chaincatcher.com/article/2315269",
+   "time": "2026-12-24 17:26",
+   "ts": 1798104363000,
    "source": "链捕手",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "阿联酋要求加密货币平台明年起收集用户税务数据",
+   "url": "https://www.chaincatcher.com/article/2315267",
+   "time": "2026-12-24 17:14",
+   "ts": 1798103687000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+   "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-24 17:08",
+   "ts": 1798103288000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币熊市之下：微策略浮亏逾240亿美元，股价年内已跌去近60%",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KZmQydGdXdFZXZDRRd0VkdlM3NnVid1poU1F5ZEpscXZISXZnR3NBRm85ZVNsNUFUQkctY0hsUXBNcmRxanppZVAtTjR4WlcxNXBoMGNmOTY2cXV6R1h0TQ?oc=5",
+   "time": "2026-12-24 17:04",
+   "ts": 1798103040000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币 2027 年展望：ETF 资金撤退、Strategy 被迫卖币、矿企转向 AI，谁来接棒买入？",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVFKNzFsN1A2bGhkRWdpSW81WDl2YlFNamVxaVkwZ29CR2EySmkzWmw0ZDZzdEZJOFJuRzAxNzhjSTc4MDNxdjhKMkJ0Z3R3NVFzLVhLSnZiSmkzUnJycks0SlFyQnRReFFKYjV3N0YzSlMwYldMYjJKYmxyMmFRVFdKOEZPa1g5b0J1Q1ltakFQTHlPbnBFSGhseEVuVjhLSVoxNjJGYw?oc=5",
+   "time": "2026-12-24 16:55",
+   "ts": 1798102533000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "对话 CZ：如果比特币停止升级，AI 和量子计算最终会杀死它",
+   "url": "https://www.chaincatcher.com/article/2315266",
+   "time": "2026-12-24 16:53",
+   "ts": 1798102417000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "欧易关于 ZENT、DEGEN、SCR 现货下线的公告",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVUg4ODBwX2pYcjdxRlluMi1zN1AwazdlUzJCSDJkNXIxbGpUR196YlFGRnlPaUhKMWNuYndZUE1TX3BDeFFQUFBYbzltN2ZKZmo2RHcydUFVTkdoUjJVOHl3WEFmN0VLaEFzQWVoYUx5bFJkc2ExNm1EdDJESlRWTV9yRWFvLVZXMFp1ZWZUMm4?oc=5",
+   "time": "2026-12-24 16:30",
+   "ts": 1798101043000,
+   "source": "Google News · OKX",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "顶级笨蛋钱 0x64 增持约 300 万美元 BTC 多单，前一日两次反手获利约 55 万美元",
+   "url": "https://www.chaincatcher.com/article/2315256",
+   "time": "2026-12-24 16:25",
+   "ts": 1798100752000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+   "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+   "time": "2026-12-24 16:25",
+   "ts": 1798100711000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Binance 永续 ETH 在 1,570.00 美元挂出约 902.81 万美元卖单",
+   "url": "https://www.chaincatcher.com/article/2315254",
+   "time": "2026-12-24 16:12",
+   "ts": 1798099955000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -222,75 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "BTC动态：比特币抗量子安全方案下，小额余额面临1美元手续费",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRFhWT2Fwczk2STRWRGVGczJoNVByTUNJaU1XV21MSGgtU282bVBjQ09fR253U24wN0NqQXZPbGVPLVUwWGlud19BeGlTOVh4WENIWFpoOWh3YmpxOENpU2xWWnBBRmFNUGdSeU5fUEczeEJfQnIxRzZuNFV5aHJMdG12ekNLMEFSMkFNLW90YmJ0NEdOQ2padHBCMlhVbHBzSl94QjFvYmVyMkxwYnNsYlVXVXNBUFY2bVVZTUhaOTA?oc=5",
-   "time": "2026-12-24 13:59",
-   "ts": 1798091983000,
-   "source": "Google News · CoinDesk",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "某巨鲸过去两个月从OKX累计提取6779枚BTC，当前浮亏约1.28亿美元",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdUJpZWMyODd4MS1hV3BIM2VidHk5VVFoZ2dkMVBydHJZMHBpaXVBUFJZT2xaWVJ0TWpGN24zS05yY1k4TllMbGU1UkFvQXgxN2p6WGNaWDUzaF95UFAxcERLX1Z4T3l1aXg2YXZNSnNtaDRoemRZdVh2TlJidXFZLWdVTldRalBYdl9UTGZPWVY2NTVBOEd5R3VXZ0JuUG8?oc=5",
-   "time": "2026-12-24 13:49",
-   "ts": 1798091392000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "SOL Strategies 自 9 月以来出售约 35% SOL 偿债",
-   "url": "https://www.chaincatcher.com/article/2315227",
-   "time": "2026-12-24 13:44",
-   "ts": 1798091063000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币腰斩市场持续低迷 加密货币ETF面临需求滑坡危机",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CMlZlYlJQRzdCcTBKS1JTa3JvT2MxSzRJWXdxeHJkY1JrWkhYcUJDWWhaa3A2U2VEcWcwYmE2clhOT0pwVk9OOEsxVWhmb01BU0c2TVN0WTRwTDZoLWpMYmljQkx3LWtEcHphZUJNMA?oc=5",
-   "time": "2026-12-24 13:34",
-   "ts": 1798090479000,
-   "source": "Google News · 联合早报",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "GPT-6.3 Astra 登顶以太坊基金会新 AI 编程基准测试",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV1p3VVFsTkdEXzdYODRQd0t3bHA3TmNLclhUSWZEU1Q2RTdub2I3VEU4WkJUa243ZUZ0YkRaRE9zYU0zU014OFlSY0h4ZG1yRklHNDV4dWxPREZiUmdUaXFWMnZndV9XX3dwY1hSRUYyVFRNWDQ0TVZNc0VndEJmOFcwbw?oc=5",
-   "time": "2026-12-24 13:30",
-   "ts": 1798090216000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
    "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-24 10:53",
    "ts": 1798080787000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
-   "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
-   "time": "2026-12-24 07:31",
-   "ts": 1798068662000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
-   "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
-   "time": "2026-12-24 05:12",
-   "ts": 1798060367000,
-   "source": "The Block",
-   "judge": "中性",
    "kind": "news"
   }
  ],
