@@ -125,7 +125,7 @@
   }
 
   function drawChart(A, inst, W) {
-    const H = 486, L = 74, R = 126, T = 46, B = 384;
+    const H = 420, L = 74, R = 126, T = 46, B = 384;
     const plotR = W - R, futW = Math.max(190, (plotR - L) * 0.2), futL = plotR - futW;
     const bars = A.bars, n = bars.length;
     const step = (futL - L - 10) / n;
@@ -180,22 +180,19 @@
     const path = (P, col, mk) => { const m = P.pts.length; let d = ""; P.pts.forEach((v, j) => { d += (j ? " L" : "M") + (j ? fx(j, m) : x0).toFixed(1) + "," + yOf(v).toFixed(1); }); return '<path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#' + uid + mk + ')"/>'; };
     s.push(path(A.main, "#22c55e", "G"));
     s.push(path(A.weak, "#f87171", "R"));
-    // 未来区标签：统一放在推演区底部的说明块里，避免和路径、价位线互相遮挡
-    const bx = L, bw2 = plotR - L, by = B + 34;
-    s.push('<rect x="' + bx.toFixed(1) + '" y="' + by.toFixed(1) + '" width="' + bw2.toFixed(1) + '" height="60" rx="3" fill="#0b0f17" opacity="0.82" stroke="#2b3139"/>');
-
-    const fs = W < 900 ? 12 : 13;
-    const c1 = bx + 10, c2 = bx + (bw2) * 0.36, c3 = bx + (bw2) * 0.68;
-    s.push('<text x="' + c1.toFixed(1) + '" y="' + (by + 24).toFixed(1) + '" fill="#4ade80" font-size="' + fs + '" font-weight="700">' + esc(A.main.labels[0]) + '</text>');
-    s.push('<text x="' + c1.toFixed(1) + '" y="' + (by + 46).toFixed(1) + '" fill="#4ade80" font-size="' + fs + '" font-weight="700">' + esc(A.main.labels[1]) + '</text>');
-    s.push('<text x="' + c2.toFixed(1) + '" y="' + (by + 24).toFixed(1) + '" fill="#fca5a5" font-size="' + fs + '" font-weight="600">' + esc(A.weak.labels[0]) + '</text>');
-    s.push('<text x="' + c2.toFixed(1) + '" y="' + (by + 46).toFixed(1) + '" fill="#94a3b8" font-size="' + (fs - 1) + '">' + (A.side === "long" ? "做多参考" : "做空参考") + ' · 纯代码推演，非开仓指令</text>');
-    s.push('<text x="' + c3.toFixed(1) + '" y="' + (by + 36).toFixed(1) + '" font-size="' + (fs + 0.5) + '" font-weight="700"><tspan fill="#f0b90b">参考进场 ' + px(A.entry) + '</tspan><tspan fill="#fb7185" dx="14">止损 ' + px(A.sl) + '</tspan><tspan fill="#34d399" dx="14">止盈 ' + px(A.tp) + '</tspan></text>');
     // 参考进场 / 止损 / 止盈：只在推演区画短虚线，并在线左端用小色块短标签
-    const lv = (v, col, txt) => { const y = yOf(v); return '<line x1="' + futL.toFixed(1) + '" y1="' + y.toFixed(1) + '" x2="' + plotR + '" y2="' + y.toFixed(1) + '" stroke="' + col + '" stroke-width="1.3" stroke-dasharray="2,3"/><rect x="' + (futL - 30).toFixed(1) + '" y="' + (y - 8).toFixed(1) + '" width="28" height="16" rx="2" fill="' + col + '"/><text x="' + (futL - 16).toFixed(1) + '" y="' + (y + 4).toFixed(1) + '" fill="#0b0f17" font-size="10.5" font-weight="700" text-anchor="middle">' + txt + '</text>'; };
-    s.push(lv(A.entry, "#f0b90b", "进场"));
-    s.push(lv(A.sl, "#fb7185", "止损"));
-    s.push(lv(A.tp, "#34d399", "止盈"));
+    // 进场/止损/止盈小标签放在推演区左缘外侧（最新K线右侧的空隙），按纵向间距错开，避免压住路径箭头和右侧价格标签
+    const lvItems = [[A.entry, "#f0b90b", "进场"], [A.sl, "#fb7185", "止损"], [A.tp, "#34d399", "止盈"]].map((t) => ({ v: t[0], col: t[1], txt: t[2], y: yOf(t[0]) })).sort((a, b) => a.y - b.y);
+    for (let i = 1; i < lvItems.length; i++) if (lvItems[i].y - lvItems[i - 1].y < 17) lvItems[i].y = lvItems[i - 1].y + 17;
+    if (lvItems[2].y > B - 8) { const d = lvItems[2].y - (B - 8); lvItems.forEach((t) => { t.y -= d; }); }
+    if (lvItems[0].y < T + 8) { const d = T + 8 - lvItems[0].y; lvItems.forEach((t) => { t.y += d; }); }
+    lvItems.forEach((t) => {
+      const y0 = yOf(t.v);
+      s.push('<line x1="' + futL.toFixed(1) + '" y1="' + y0.toFixed(1) + '" x2="' + plotR + '" y2="' + y0.toFixed(1) + '" stroke="' + t.col + '" stroke-width="1.3" stroke-dasharray="2,3"/>');
+      if (Math.abs(t.y - y0) > 1) s.push('<line x1="' + (futL - 2).toFixed(1) + '" y1="' + y0.toFixed(1) + '" x2="' + (futL - 2).toFixed(1) + '" y2="' + t.y.toFixed(1) + '" stroke="' + t.col + '" stroke-width="1"/>');
+      s.push('<rect x="' + (futL - 31).toFixed(1) + '" y="' + (t.y - 8).toFixed(1) + '" width="28" height="16" rx="2" fill="' + t.col + '"/>');
+      s.push('<text x="' + (futL - 17).toFixed(1) + '" y="' + (t.y + 4).toFixed(1) + '" fill="#0b0f17" font-size="10.5" font-weight="700" text-anchor="middle">' + t.txt + '</text>');
+    });
     // 右侧价格标签
     const rx = plotR + R / 2;
     const tag = (v, fill, bg, txt) => { const y = yOf(v); return '<rect x="' + (plotR + 6) + '" y="' + (y - 11).toFixed(1) + '" width="' + (R - 12) + '" height="22" rx="3" fill="' + bg + '"/><text x="' + rx.toFixed(1) + '" y="' + (y + 4).toFixed(1) + '" fill="' + fill + '" font-size="11.5" font-weight="700" text-anchor="middle">' + txt + " " + px(v) + '</text>'; };
@@ -205,6 +202,18 @@
     tags.forEach(({ t, y }) => s.push('<rect x="' + (plotR + 6) + '" y="' + (y - 11).toFixed(1) + '" width="' + (R - 12) + '" height="22" rx="3" fill="' + t[2] + '"/><text x="' + rx.toFixed(1) + '" y="' + (y + 4).toFixed(1) + '" fill="' + t[1] + '" font-size="11.5" font-weight="700" text-anchor="middle">' + t[3] + " " + px(t[0]) + '</text>'));
     s.push('</svg>');
     return s.join("");
+  }
+
+  function captionBox(A) {
+    return '<div class="fc-cap">' +
+      '<div class="fc-cap-row">' +
+        '<span class="fc-cap-main"><b>' + esc(A.main.labels[0]) + '</b><b>' + esc(A.main.labels[1]) + '</b></span>' +
+        '<span class="fc-cap-weak"><b>' + esc(A.weak.labels[0]) + '</b><i>' + (A.side === "long" ? "做多参考" : "做空参考") + ' · 纯代码推演，非开仓指令</i></span>' +
+      '</div>' +
+      '<div class="fc-cap-row fc-cap-lv">' +
+        '<span class="am">参考进场 ' + px(A.entry) + '</span><span class="sl">止损 ' + px(A.sl) + '</span><span class="tp">止盈 ' + px(A.tp) + '</span>' +
+      '</div>' +
+    '</div>';
   }
 
   function infoBox(A) {
@@ -266,7 +275,7 @@
     const html = tfs.map((tf) => {
       const d = st.data[st.inst + "|" + tf];
       if (!d || !d.A) return '<div class="fc-cell"><div class="fc-empty">' + (d && d.err ? esc(d.err) : "正在读取 OKX 公共 K 线…") + '</div></div>';
-      return '<div class="fc-cell">' + drawChart(d.A, st.inst, W) + infoBox(d.A) + (d.stale ? '<div class="fc-warn">本次刷新失败，显示的是 ' + bjHM(d.at) + ' 的数据</div>' : "") + '</div>';
+      return '<div class="fc-cell">' + drawChart(d.A, st.inst, W) + captionBox(d.A) + infoBox(d.A) + (d.stale ? '<div class="fc-warn">本次刷新失败，显示的是 ' + bjHM(d.at) + ' 的数据</div>' : "") + '</div>';
     }).join("");
     body.className = "fc-body" + (st.mode === "both" ? " two" : "");
     body.innerHTML = html;
