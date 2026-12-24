@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 02:30",
- "generatedAtMs": 1798137044876,
- "lastAttempt": "2026-12-25 02:30",
- "lastAttemptMs": 1798137044876,
+ "generatedAt": "2026-12-25 02:40",
+ "generatedAtMs": 1798137649332,
+ "lastAttempt": "2026-12-25 02:40",
+ "lastAttemptMs": 1798137649332,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 686
+   "count": 687
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 5,
-  "bear": 4,
-  "neutral": 10,
+  "overall": "偏空",
+  "bull": 4,
+  "bear": 6,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "美股盘后加密概念股普跌，微策略跌 1.9%，Circle 跌 1.1%",
+   "url": "https://www.chaincatcher.com/article/2315342",
+   "time": "2026-12-25 02:36",
+   "ts": 1798137410000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：ETH 跌破 1550 美元",
+   "url": "https://www.chaincatcher.com/article/2315341",
+   "time": "2026-12-25 02:35",
+   "ts": 1798137318000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：若 BTC 跌破 46,437 美元，主流 CEX 累计多单清算强度将达 13.92 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315340",
+   "time": "2026-12-25 02:30",
+   "ts": 1798137028000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Blockworks的Jason Yanowitz：比特币将在2027年底达到8.5万美元",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3ZDNG1fZ0lsZUVJUV9OeUJ4NFVibUJnZFJYMnJKdGtzWGpfbWp0Wkh1N0phVnBhUHZkSC1GWWVGS1RhNHkyNDZrejY3Z0FOanZMX1VMT0Nld1I4b3BEWWRyQzJGU0Z6OHE5ZGpMaWZYWEw0UENPaURqZGVDdXJHaGRyVG1TWEJ4REE0aXNHeFRMWEk?oc=5",
+   "time": "2026-12-25 02:30",
+   "ts": 1798137000000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Gate.io 比特币持仓量暴增6.41亿美元，超过币安、Bybit、OKX 三家之和，巨鲸真的出手了？",
@@ -236,42 +272,6 @@
    "time": "2026-12-24 23:30",
    "ts": 1798126238000,
    "source": "Google News · Cryptopolitan",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币ETF单月失血65亿美元！2027年救场买家竟是对冲盘？",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9saEloMjBYVEo2R05OWXVCM3BlNnc4Q0VfR21lZGZEaFlIUXJfQS1pYzZVVV9TNVlzZmtzeGI3Qm43N19HSkhRdEJQNDA4QQ?oc=5",
-   "time": "2026-12-24 23:26",
-   "ts": 1798126018000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊升破1600美元，日内涨5.05%。",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91NDhrUnZMeU1VaDFFeU1zU09WQW02cGgtdmNHNDNlNnVZSjdsNjk4T3pEWE5MZlVBbHBuNllJRDBLd3RxTkFOdGZWdGFhNEk?oc=5",
-   "time": "2026-12-24 23:13",
-   "ts": 1798125181000,
-   "source": "Google News · 新浪网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 突破 1600 美元",
-   "url": "https://www.chaincatcher.com/article/2315329",
-   "time": "2026-12-24 23:12",
-   "ts": 1798125138000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "CMC数据显示：ETH周回报率为+6.26%，月回报率为-6.85%，形成对比| 头条资讯",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlMUNzb2hVbnlJSHZ3R3prNjRRcTljeDUyYVRMNXBmcDlCNGk4OWhKMTN6OU5XTGl0QWFFaG5pUkhIVUlCdHhBUHZMN09IVGR6TExjME5uSlhiNDkyQng0M1dWeVNjMTZSVHRYYVBpYV9BOGJW?oc=5",
-   "time": "2026-12-24 23:03",
-   "ts": 1798124580000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
