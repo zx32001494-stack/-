@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 08:49",
- "generatedAtMs": 1798073392977,
- "lastAttempt": "2026-12-24 08:49",
- "lastAttemptMs": 1798073392977,
+ "generatedAt": "2026-12-24 09:05",
+ "generatedAtMs": 1798074353377,
+ "lastAttempt": "2026-12-24 09:05",
+ "lastAttemptMs": 1798074353377,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 699
+   "count": 702
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
+  "overall": "中性",
   "bull": 2,
-  "bear": 0,
-  "neutral": 17,
+  "bear": 2,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "比特币与以太坊 ETF 流出创纪录，资金正从加密市场撤向现金",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aRXROYjg4clppTUdjQURWTkFXOXVWZnI4NjBFWk55dk1Ia2xITFBBZzJWOTlucEhRZU5saHlhcmJuTzlHSUJfRkNJa1VCc3pvLWxUbndtc3BMVk9nbVA3enZ0WG5fRWs?oc=5",
+   "time": "2026-12-24 09:04",
+   "ts": 1798074295000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "跨链聚合平台 Jumper 将 JUMP 代币 TGE 推迟至 2027 年一季度",
+   "url": "https://www.chaincatcher.com/article/2315159",
+   "time": "2026-12-24 08:57",
+   "ts": 1798073822000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Michael Saylor 演讲：Strategy 计划买下未来新开采的全部比特币",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUk5uLXBzVFMyQkF6VVZ5MUllX29sTk90TGp3Q0dOWTZhcThXcWs4U0FhcExmNllsOXRHbVBVcU1TcU5DTm50ZmlrY1dUMjU0LUZGVUZPV2dwZ3h5Rmd2emFuVFR6eXM2Z2JvQW5ocVU0QmtDX29VSF82MUR3Qm15UWFPdGxxS01zcEYyQlZKTzRiNHVWYkU0?oc=5",
+   "time": "2026-12-24 08:56",
+   "ts": 1798073760000,
+   "source": "Google News · 吴说",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某巨鲸将 2500 枚 BTC 转入币安，价值 1.17 亿美元，亏损 412 万美元",
+   "url": "https://www.chaincatcher.com/article/2315156",
+   "time": "2026-12-24 08:46",
+   "ts": 1798073208000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "摩洛哥加密资产法案拟于 12 月 24 日提交政府审议",
@@ -227,42 +263,6 @@
    "time": "2026-12-24 06:31",
    "ts": 1798065078000,
    "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "156万枚比特币突然“搬家”，谁在提前逃离量子风险？",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT0JTWXZ2OWpqYWJ6NTM3czJvWTJTQ3lUTS11RWZRcFNZNjZoNng4LVNheDAzRVlXZWNQMTZiekZwRTFRMVdJR1o2WXpsb056cWtjRHBma2YzakNKbTBsS1hGWHBDNF9mRU9lVEh3U3VhQ3JTNmsxMlpfclFRTWVLWHJ5RQ?oc=5",
-   "time": "2026-12-24 06:25",
-   "ts": 1798064705000,
-   "source": "Google News · 新浪网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "T. Rowe Price 负责人：解决量子风险后比特币增长前景可观",
-   "url": "https://www.chaincatcher.com/article/2315135",
-   "time": "2026-12-24 06:15",
-   "ts": 1798064143000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币将迎史上首次两年连跌！传统“四年周期”面临失效考验2027年能否重返牛市？_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nT1NKVm4yTV85dGhnd0NuYVBZT3ZfaTVBclZ0TlE1M0VOZVMyRzk2T1haVUtPdy0wc3RfZ3RqSDRUR1ZGejZjdzgwWnBJNGEtdE1XMUhfeEYyZnlqTXd1TA?oc=5",
-   "time": "2026-12-24 06:00",
-   "ts": 1798063200000,
-   "source": "Google News · 证券之星",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "XRP Ledger 加速抗量子计划 美议员敦促行动",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMzZPNkN1Ujd1VFZZWXU2aXRZOEtfZEMtWUlPaHZ1eFRiN1dJVFE4Um5lVkJtTzFXdUxJOFJMN2ZwYzJFYUNPTlRadVh3MkZOUzdRNjhCMEM2ejlOY1piRG1MMHhQMGR3Z1JlbnpVd2FQX054MHhOaF9FS01nbV9MUTI3RTkzajIzNmJIU2VFbUFHUHNjRTJBV2RrbHFqQQ?oc=5",
-   "time": "2026-12-24 05:51",
-   "ts": 1798062715000,
-   "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
   },
