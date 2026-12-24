@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 01:40",
- "generatedAtMs": 1798134021597,
- "lastAttempt": "2026-12-25 01:40",
- "lastAttemptMs": 1798134021597,
+ "generatedAt": "2026-12-25 01:50",
+ "generatedAtMs": 1798134626337,
+ "lastAttempt": "2026-12-25 01:50",
+ "lastAttemptMs": 1798134626337,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 687
+   "count": 689
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Gate.io 比特币持仓量暴增6.41亿美元，超过币安、Bybit、OKX 三家之和，巨鲸真的出手了？",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB3MHhuX19TbVZ5RGk3MjJzNDlVTnd1Zk12dnRpNXVRVVBpV1I3NUV4NTlpYjhMNjZrNlJqaGV4QVZXczd2RlhIVExR?oc=5",
+   "time": "2026-12-25 01:28",
+   "ts": 1798133317000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "MARA Holdings Inc股价今日上涨，比特币圣诞前夕强势反弹 提供者 Investing.com",
@@ -263,15 +272,6 @@
    "time": "2026-12-24 23:03",
    "ts": 1798124580000,
    "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "OCC 重新评估《GENIUS 法案》下支付稳定币发行商运营资金要求，估计所需缓冲总额约 13 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315327",
-   "time": "2026-12-24 23:02",
-   "ts": 1798124564000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
