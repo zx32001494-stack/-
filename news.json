@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 22:32",
- "generatedAtMs": 1798122769541,
- "lastAttempt": "2026-12-24 22:32",
- "lastAttemptMs": 1798122769541,
+ "generatedAt": "2026-12-24 22:42",
+ "generatedAtMs": 1798123374050,
+ "lastAttempt": "2026-12-24 22:42",
+ "lastAttemptMs": 1798123374050,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 695
+   "count": 691
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 2,
-  "bear": 3,
-  "neutral": 14,
+  "bear": 1,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,7 +132,34 @@
    "kind": "okx"
   },
   {
-   "title": "数据：58bro.eth 今日从币安提取 2000 枚 ETH，价值 311 万美元",
+   "title": "火币 HTX 正式上线 TRON 美股代币，进一步连接波场生态与传统资本市场",
+   "url": "https://www.chaincatcher.com/article/2315321",
+   "time": "2026-12-24 22:34",
+   "ts": 1798122882000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美股盘中加密概念股普涨，微策略涨 2.6%，Circle 涨 2.2%",
+   "url": "https://www.chaincatcher.com/article/2315319",
+   "time": "2026-12-24 22:30",
+   "ts": 1798122653000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：HOME 涨超 10%，多个代币出现探底回升",
+   "url": "https://www.chaincatcher.com/article/2315318",
+   "time": "2026-12-24 22:30",
+   "ts": 1798122618000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某巨鲸今日从币安提取 2000 枚 ETH，约合 311 万美元",
    "url": "https://www.chaincatcher.com/article/2315317",
    "time": "2026-12-24 22:29",
    "ts": 1798122588000,
@@ -246,33 +273,6 @@
    "ts": 1798118701000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "史诗级魔咒？数据显示比特币过去15年有67%的圣诞周下跌，已连续四年收负",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBRZDY4Z1JPOFFvTnp6RjVyUzNDZWtHSWJMZVA5STJmSDQwaFVBUEFzVjhrMVk2blA4ODJUWklSdG1pclRXaGluMWV3?oc=5",
-   "time": "2026-12-24 21:23",
-   "ts": 1798118600000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Rises Above $48,000 in Thin Holiday Trading --- Update",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQblF1VjZ4MnFwMGtLbFdGZ3o1blBxVXlNOWh6ZWFERW5OSlNXaHgyZGJBQjhGZnl2dHoxVFVUT3FhVE51bWw0R2tNdjRPX0dZN24yWjhQOThKN3dzZkVFU05QdG1zWklaQjNqb1o3bDZhU0dVMVF1dXdRMzRHeDBJblZtaHk1Y0psd1VrekdabXkwT0ppRncxVzBENHBDZjBmUUpZMWJiMGE?oc=5",
-   "time": "2026-12-24 21:19",
-   "ts": 1798118340000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币宽幅震荡：振幅将近7成，ETF遭遇净流出",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZjJKSGt6QkM2RklNaUtNRUtWMjlwME9Ob3duU04tc1VuaDFGcmZLcngxa2NtMzBSeVBHRW1TZWtaS2RxZkxSbzl1VHJuSEtwVVFZbE1rT2VCM3ktZUVFZW5rZGptdUNzcWVjRGpDa3pZTUFKWmZabjZBUDBqOEZRbXJR?oc=5",
-   "time": "2026-12-24 21:04",
-   "ts": 1798117440000,
-   "source": "Google News · 新浪网",
-   "judge": "偏空",
    "kind": "news"
   },
   {
