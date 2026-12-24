@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 14:07",
- "generatedAtMs": 1798092448415,
- "lastAttempt": "2026-12-24 14:07",
- "lastAttemptMs": 1798092448415,
+ "generatedAt": "2026-12-24 14:17",
+ "generatedAtMs": 1798093054430,
+ "lastAttempt": "2026-12-24 14:17",
+ "lastAttemptMs": 1798093054430,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 712
+   "count": 711
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "比特币财库公司遭遇生存危机，谁能熬过 2027 年？",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QR1BxUWdTTWQtUVVZbzdubll5QWJxcERKNm9QZ0pIVFYtQ1M5SDdCaG1YYmpKdnZCX3hCMUpnLXIwU01ETUF3T2lhdEFMNGVHUmxwM3BaUjdZZVI4Ul9ZVVhBb20?oc=5",
+   "time": "2026-12-24 14:15",
+   "ts": 1798092904000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "分析师：XRP 近 30 日交易所流出约 41.58 亿枚",
+   "url": "https://www.chaincatcher.com/article/2315230",
+   "time": "2026-12-24 14:11",
+   "ts": 1798092664000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "ETH 近端买盘更厚，Hyperliquid 永续买盘 1,256.34 万美元，比卖盘多 671.63 万美元",
+   "url": "https://www.chaincatcher.com/article/2315229",
+   "time": "2026-12-24 14:08",
+   "ts": 1798092527000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "一项拟议中的比特币昆腾修复方案可能会收取小额余额超过1%的手续费",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNnc3TXhPN2ZtWkVHN041NHpBNmhFcGs1OUNsZ1NPYXBnSkpndWNwTllGdFh6V3NoUjRIbkFYLS10aWZUQ09FTmw3VkwzR21QeWdKSkFOd1phcl9BM0dodjlSdzlCVi1LYzA1XzRnYmxfYXp0eldQWU1aQnpCMVh3bWJ5TWVpNHhHZVY3cEVFbVVHbk9sbnRHYzZjZlRBV3NMakt1OQ?oc=5",
    "time": "2026-12-24 14:01",
@@ -164,6 +191,24 @@
    "time": "2026-12-24 14:00",
    "ts": 1798092000000,
    "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BTC动态：比特币抗量子安全方案下，小额余额面临1美元手续费",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRFhWT2Fwczk2STRWRGVGczJoNVByTUNJaU1XV21MSGgtU282bVBjQ09fR253U24wN0NqQXZPbGVPLVUwWGlud19BeGlTOVh4WENIWFpoOWh3YmpxOENpU2xWWnBBRmFNUGdSeU5fUEczeEJfQnIxRzZuNFV5aHJMdG12ekNLMEFSMkFNLW90YmJ0NEdOQ2padHBCMlhVbHBzSl94QjFvYmVyMkxwYnNsYlVXVXNBUFY2bVVZTUhaOTA?oc=5",
+   "time": "2026-12-24 13:59",
+   "ts": 1798091983000,
+   "source": "Google News · CoinDesk",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "某巨鲸过去两个月从OKX累计提取6779枚BTC，当前浮亏约1.28亿美元",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdUJpZWMyODd4MS1hV3BIM2VidHk5VVFoZ2dkMVBydHJZMHBpaXVBUFJZT2xaWVJ0TWpGN24zS05yY1k4TllMbGU1UkFvQXgxN2p6WGNaWDUzaF95UFAxcERLX1Z4T3l1aXg2YXZNSnNtaDRoemRZdVh2TlJidXFZLWdVTldRalBYdl9UTGZPWVY2NTVBOEd5R3VXZ0JuUG8?oc=5",
+   "time": "2026-12-24 13:49",
+   "ts": 1798091392000,
+   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   },
@@ -219,51 +264,6 @@
    "ts": 1798089302000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "韩国三家银行：呼吁放宽稳定币发行商 15% 持股限制",
-   "url": "https://www.chaincatcher.com/article/2315219",
-   "time": "2026-12-24 13:05",
-   "ts": 1798088749000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：当前加密恐慌贪婪指数为 14，处于极度恐慌状态",
-   "url": "https://www.chaincatcher.com/article/2315217",
-   "time": "2026-12-24 12:30",
-   "ts": 1798086646000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "币安将扩大监控标签范围，新增 BB、JOE 等 8 种代币",
-   "url": "https://www.chaincatcher.com/article/2315216",
-   "time": "2026-12-24 12:30",
-   "ts": 1798086633000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "韩国央行：71% 受访银行及券商拟通过合作或股权投资开展稳定币业务",
-   "url": "https://www.chaincatcher.com/article/2315215",
-   "time": "2026-12-24 12:28",
-   "ts": 1798086531000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CZ：AI 和量子计算并非加密敌人，比特币若停止升级或被淘汰",
-   "url": "https://www.chaincatcher.com/article/2315213",
-   "time": "2026-12-24 12:03",
-   "ts": 1798085039000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
