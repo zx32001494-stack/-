@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 13:47",
- "generatedAtMs": 1798091239546,
- "lastAttempt": "2026-12-24 13:47",
- "lastAttemptMs": 1798091239546,
+ "generatedAt": "2026-12-24 13:57",
+ "generatedAtMs": 1798091843414,
+ "lastAttempt": "2026-12-24 13:57",
+ "lastAttemptMs": 1798091843414,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 714
+   "count": 710
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 4,
-  "neutral": 15,
+  "bear": 5,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -240,21 +240,21 @@
    "kind": "news"
   },
   {
-   "title": "Strive CEO：若比特币2027年底跌至3.5万美元，公司可能被迫出售少量BTC",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkFFTmFEVGcxUDJIUkMwc1pXc2NBMGpPa0NjSFNzaGYwbkM4YU8tWjNCUzJ4cDJmaEhNdWtpZjhkVXlldmgzT1VBNkZZVDlvWHozRmpMakQ5UHctZXloc29ZNXg4Yk5uaURKbzNEUUM4VXFxZVdPRkJmS0NjalhIUktzaw?oc=5",
-   "time": "2026-12-24 11:44",
-   "ts": 1798083858000,
-   "source": "Google News · CryptoRank",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "X Layer主网上线后量子签名验证，OKX Wallet后量子支持即将推出",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzZrU0h1M0IwQnNPdzZNYS1DUkVZNTlmVGRGZkNzLXFlSHZwZlAyWHVEQUhwdnVEb0ZncnRERTh5RWJCUzF5QmIwWkxZOURld3hOWTludVR5SDNwZFBVRDJsMTFhczhzdjh2ejVtQUFkb0RtRTlZLWxkaUt3QXVvRmZJaw?oc=5",
    "time": "2026-12-24 11:44",
    "ts": 1798083856000,
    "source": "Google News · CryptoRank",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：CFG 涨超 6%，多个代币出现冲高回落",
+   "url": "https://www.chaincatcher.com/article/2315209",
+   "time": "2026-12-24 11:30",
+   "ts": 1798083015000,
+   "source": "链捕手",
+   "judge": "偏空",
    "kind": "news"
   },
   {
