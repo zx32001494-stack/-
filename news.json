@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 09:05",
- "generatedAtMs": 1798074353377,
- "lastAttempt": "2026-12-24 09:05",
- "lastAttemptMs": 1798074353377,
+ "generatedAt": "2026-12-24 09:37",
+ "generatedAtMs": 1798076249518,
+ "lastAttempt": "2026-12-24 09:37",
+ "lastAttemptMs": 1798076249518,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 702
+   "count": 703
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,10 +132,19 @@
    "kind": "okx"
   },
   {
+   "title": "Titan Relay 将 6,283 枚 ETH 充值进 Kraken，价值 939 万美元",
+   "url": "https://www.chaincatcher.com/article/2315166",
+   "time": "2026-12-24 09:13",
+   "ts": 1798074835000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币与以太坊 ETF 流出创纪录，资金正从加密市场撤向现金",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aRXROYjg4clppTUdjQURWTkFXOXVWZnI4NjBFWk55dk1Ia2xITFBBZzJWOTlucEhRZU5saHlhcmJuTzlHSUJfRkNJa1VCc3pvLWxUbndtc3BMVk9nbVA3enZ0WG5fRWs?oc=5",
    "time": "2026-12-24 09:04",
-   "ts": 1798074295000,
+   "ts": 1798074284000,
    "source": "Google News · 深潮TechFlow",
    "judge": "偏空",
    "kind": "news"
@@ -204,6 +213,15 @@
    "kind": "news"
   },
   {
+   "title": "CMC数据显示，VVV日变动为+10.82%，与比特币方向相反| 头条资讯",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ONlZFUlIzLTYzamR0WnYzQUtWcTcxSkJjZ3AtNF8tNi1jdDhUdkRDTlhZdk5LbzNUOVRPaVZPSVpCZjJLMTQtX19aUlIxRTdfN2hWVFY1Sk1UelE1cWxTRUNySW5wbHpIS0lOUDV1RkZYYWND?oc=5",
+   "time": "2026-12-24 08:33",
+   "ts": 1798072380000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Aave V3 在以太坊核心市场启用动态借贷上限机制",
    "url": "https://www.chaincatcher.com/article/2315147",
    "time": "2026-12-24 08:21",
@@ -245,24 +263,6 @@
    "time": "2026-12-24 07:22",
    "ts": 1798068121000,
    "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Tether 的 USDT 已在比特币网络上线",
-   "url": "https://www.chaincatcher.com/article/2315138",
-   "time": "2026-12-24 07:15",
-   "ts": 1798067728000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2美元买比特币、链上杠杆鼻祖，居然资产归零了",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0wOUU2SGU0czNLN0VWT3REZVdjOG5idjRlSHNwZHZJUktMYjRTSlc4MlphNEp0MU13ZGpSNk0tcjgxVTdtZzBhQnFR?oc=5",
-   "time": "2026-12-24 06:31",
-   "ts": 1798065078000,
-   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
    "kind": "news"
   },
