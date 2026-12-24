@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 08:18",
- "generatedAtMs": 1798071495699,
- "lastAttempt": "2026-12-24 08:18",
- "lastAttemptMs": 1798071495699,
+ "generatedAt": "2026-12-24 08:34",
+ "generatedAtMs": 1798072443010,
+ "lastAttempt": "2026-12-24 08:34",
+ "lastAttemptMs": 1798072443010,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 697
+   "count": 693
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 2,
-  "bear": 2,
-  "neutral": 15,
+  "bear": 1,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Aave V3 在以太坊核心市场启用动态借贷上限机制",
+   "url": "https://www.chaincatcher.com/article/2315147",
+   "time": "2026-12-24 08:21",
+   "ts": 1798071717000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "AlphaGem 正式上线：以链上规则与 USDC 结算提升交易透明度",
    "url": "https://www.chaincatcher.com/article/2315142",
    "time": "2026-12-24 08:01",
@@ -177,15 +186,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币将迎史上首次两年连跌！传统“四年周期”面临失效考验 2027年能否重返牛市？",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYlQ2S2V1Y0dZVm9yZW94UGJTZ0h4dlBHYm8xNDk5RjNzT3NtOVpkU29lcDh4VUdmTjRKTHVRU291a09QVEUwcWpsaGo3b1RZQk9WVG1NSVljR2RWY0ZjNVNiRlk5WHZwV2RJWG9mYTBSNkZERWVqdVByazhqODlXZXpSVG9UY0dKcW5QcVhzeHNoUE1BOTF0Y1Rmaw?oc=5",
-   "time": "2026-12-24 06:35",
-   "ts": 1798065317000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "2美元买比特币、链上杠杆鼻祖，居然资产归零了",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0wOUU2SGU0czNLN0VWT3REZVdjOG5idjRlSHNwZHZJUktMYjRTSlc4MlphNEp0MU13ZGpSNk0tcjgxVTdtZzBhQnFR?oc=5",
    "time": "2026-12-24 06:31",
@@ -210,6 +210,15 @@
    "ts": 1798064143000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币将迎史上首次两年连跌！传统“四年周期”面临失效考验2027年能否重返牛市？_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nT1NKVm4yTV85dGhnd0NuYVBZT3ZfaTVBclZ0TlE1M0VOZVMyRzk2T1haVUtPdy0wc3RfZ3RqSDRUR1ZGejZjdzgwWnBJNGEtdE1XMUhfeEYyZnlqTXd1TA?oc=5",
+   "time": "2026-12-24 06:00",
+   "ts": 1798063200000,
+   "source": "Google News · 证券之星",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -282,15 +291,6 @@
    "ts": 1798054262000,
    "source": "The Block",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 将暂停 BLUR、DOLO 等 5 个代币交易",
-   "url": "https://www.chaincatcher.com/article/2315125",
-   "time": "2026-12-24 03:30",
-   "ts": 1798054242000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
