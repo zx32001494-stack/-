@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-24 19:01",
- "generatedAtMs": 1798110079058,
- "lastAttempt": "2026-12-24 19:01",
- "lastAttemptMs": 1798110079058,
- "fetchOk": true,
- "partial": false,
+ "generatedAt": "2026-12-24 19:11",
+ "generatedAtMs": 1798110687964,
+ "lastAttempt": "2026-12-24 19:11",
+ "lastAttemptMs": 1798110687964,
+ "fetchOk": false,
+ "partial": true,
  "sources": [
   {
    "name": "OKX 官方公告",
@@ -14,12 +14,12 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 708
+   "count": 706
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "name": "Cointelegraph",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏多",
   "bull": 4,
-  "bear": 4,
-  "neutral": 11,
+  "bear": 2,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -141,15 +141,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币富豪的“私人城邦”梦：在加勒比海自建法庭，只允许加密银行",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVms2QWdnWXVpUm9Tc0EzNVRkVFZva2J0dkdkYUhWSF91bkdCTGhYZWJ2ZXY2bDlkUFdnYkpJU2FSdHl3NnFKNGhMYi10WVlUWGJTS3VvLU85RDR2Y29sc3pDMUFlSEZnLURfMkN4S3hQQUY2b0xqRFpIMkI0Sk16ekNWa21IZw?oc=5",
-   "time": "2026-12-24 18:20",
-   "ts": 1798107647000,
-   "source": "Google News · 深潮TechFlow",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "BTC 近端买盘更厚，Binance 永续买盘 5,573.73 万美元，比卖盘多 2,981.85 万美元",
    "url": "https://www.chaincatcher.com/article/2315277",
    "time": "2026-12-24 18:17",
@@ -173,15 +164,6 @@
    "time": "2026-12-24 18:04",
    "ts": 1798106687000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美股盘前| 圣诞节前夕美股期指齐升，黄金、白银升约1%，比特币重返4.8万美元提供者Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44dWJYUlRaUW9qb0YzOW5aaG91WGp6ZU1jVlp5cEJXZWwxM0REbGtMMThqVmN4QkRfV2ZuSTBFaEdodDVJVldFb1N2RjQzbk5nLXlVQTFQc3VGZGZvTDdURlFuZ0Jmb0o5ZjA4VGxLWmI?oc=5",
-   "time": "2026-12-24 17:41",
-   "ts": 1798105260000,
-   "source": "Google News · 英为财情 Investing.com",
    "judge": "中性",
    "kind": "news"
   },
@@ -213,39 +195,12 @@
    "kind": "news"
   },
   {
-   "title": "比特币熊市之下：微策略浮亏逾240亿美元，股价年内已跌去近60%",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KZmQydGdXdFZXZDRRd0VkdlM3NnVid1poU1F5ZEpscXZISXZnR3NBRm85ZVNsNUFUQkctY0hsUXBNcmRxanppZVAtTjR4WlcxNXBoMGNmOTY2cXV6R1h0TQ?oc=5",
-   "time": "2026-12-24 17:04",
-   "ts": 1798103040000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币 2027 年展望：ETF 资金撤退、Strategy 被迫卖币、矿企转向 AI，谁来接棒买入？",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVFKNzFsN1A2bGhkRWdpSW81WDl2YlFNamVxaVkwZ29CR2EySmkzWmw0ZDZzdEZJOFJuRzAxNzhjSTc4MDNxdjhKMkJ0Z3R3NVFzLVhLSnZiSmkzUnJycks0SlFyQnRReFFKYjV3N0YzSlMwYldMYjJKYmxyMmFRVFdKOEZPa1g5b0J1Q1ltakFQTHlPbnBFSGhseEVuVjhLSVoxNjJGYw?oc=5",
-   "time": "2026-12-24 16:55",
-   "ts": 1798102533000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "对话 CZ：如果比特币停止升级，AI 和量子计算最终会杀死它",
    "url": "https://www.chaincatcher.com/article/2315266",
    "time": "2026-12-24 16:53",
    "ts": 1798102417000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "欧易关于 ZENT、DEGEN、SCR 现货下线的公告",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVUg4ODBwX2pYcjdxRlluMi1zN1AwazdlUzJCSDJkNXIxbGpUR196YlFGRnlPaUhKMWNuYndZUE1TX3BDeFFQUFBYbzltN2ZKZmo2RHcydUFVTkdoUjJVOHl3WEFmN0VLaEFzQWVoYUx5bFJkc2ExNm1EdDJESlRWTV9yRWFvLVZXMFp1ZWZUMm4?oc=5",
-   "time": "2026-12-24 16:30",
-   "ts": 1798101043000,
-   "source": "Google News · OKX",
-   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -271,6 +226,51 @@
    "url": "https://www.chaincatcher.com/article/2315254",
    "time": "2026-12-24 16:12",
    "ts": 1798099955000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 突破 48000 美元",
+   "url": "https://www.chaincatcher.com/article/2315253",
+   "time": "2026-12-24 16:05",
+   "ts": 1798099555000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "俄罗斯联邦储蓄银行上线比特币、以太坊交易",
+   "url": "https://www.chaincatcher.com/article/2315247",
+   "time": "2026-12-24 15:28",
+   "ts": 1798097289000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Binance 合约更新传统资产永续合约手续费折扣",
+   "url": "https://www.chaincatcher.com/article/2315246",
+   "time": "2026-12-24 15:28",
+   "ts": 1798097282000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "UXUY 创始人 Kevin 发布公开信：要做所有 BTC 空头及行业看空者的最大对手盘",
+   "url": "https://www.chaincatcher.com/article/2315242",
+   "time": "2026-12-24 15:16",
+   "ts": 1798096571000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Solana：2026 年已有 86 天非投票交易超 1 亿笔",
+   "url": "https://www.chaincatcher.com/article/2315240",
+   "time": "2026-12-24 14:50",
+   "ts": 1798095010000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
