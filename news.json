@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 15:25",
- "generatedAtMs": 1798183502589,
- "lastAttempt": "2026-12-25 15:25",
- "lastAttemptMs": 1798183502589,
+ "generatedAt": "2026-12-25 15:55",
+ "generatedAtMs": 1798185329106,
+ "lastAttempt": "2026-12-25 15:55",
+ "lastAttemptMs": 1798185329106,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 648
+   "count": 651
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 6,
-  "bear": 4,
+  "bull": 7,
+  "bear": 3,
   "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "数据：BTC 突破 50000 美元",
+   "url": "https://www.chaincatcher.com/article/2315443",
+   "time": "2026-12-25 15:51",
+   "ts": 1798185065000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "对话Benjamin Cowen：比特币或已进入“失落的十年”，2027年难创新高但有望复苏",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4WXBXSHRsNjlLWm1ZVzFZLTZ6NlBBN2llWC1HMjBtc2tlRlJjMkhpZjV4SlFvUU8wMm5JZk9SLUF2T3NnNU1nb2MzTnI1VlZhbHpDTWIxMElhX0lEbjBPbmxxRk0wb1VVUU9ER0lHd2NwZVJDakUtT2owWVN0UTg?oc=5",
+   "time": "2026-12-25 15:46",
+   "ts": 1798184789000,
+   "source": "Google News · PANews",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "日本首个信托型日元稳定币 JPYSC 将于 2027 年 1 月 6 日开启公链流通",
+   "url": "https://www.chaincatcher.com/article/2315440",
+   "time": "2026-12-25 15:37",
+   "ts": 1798184241000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币逼近$50,000，加密货币延续圣诞节反弹行情 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MYmJNbGxiR3ZhWVljNmpvZGdFd2RsT0tGaDM1bXprT092RXU2bmc0Uk1lQUZBSGZBUjhXaEpvbjVRS3RZVGJJeFJvMlhSUUZMaGtsV0NBdVhja2E5Wm50T3pyQ2VUSG9UQWJzQjc2RXprdzA?oc=5",
+   "time": "2026-12-25 15:33",
+   "ts": 1798183980000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "富达蒂默认错：比特币熊市底判错30%",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVBKSER6Wld6UTdhZU42d01TU1BDT0hrQ1VCcHZXY245ajA0S0lrMmlrQUVUQXFEMDZDVW92YjJMMEZjRVJCeG91NTFnQTRfclBpdWRIaG4tcGlfbFRpbWh1eXBvNG45ZWJkWlNPVXJZX0d1TC1pV0hwSVdRSkY3N0NwN1RVeGhvc29aVEZhdzRLRlNhNzltMHVrY2ltSmRsU1FPMGEtWlRHRzRHSGc?oc=5",
+   "time": "2026-12-25 15:25",
+   "ts": 1798183531000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "某地址部分止盈 BTC 多单，剩余仓位价值约 3038 万美元",
    "url": "https://www.chaincatcher.com/article/2315436",
    "time": "2026-12-25 15:12",
@@ -204,29 +249,11 @@
    "kind": "news"
   },
   {
-   "title": "2026跨年资产回顾：比特币腰斩、黄金承压，美股为何上涨？",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yV1o4TzBuZldNdmVWMFBZV3JmUlN2WTF6MjBRMDJLMEF1OVBuZU1CNFhRaWxmS3BXdzlEZExzNE9VUWpRaUpFMEZn?oc=5",
-   "time": "2026-12-25 14:05",
-   "ts": 1798178719000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "比特币开盘跳空高开，盘中买盘支撑强劲，推动价格上涨",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYkRYZzJlWEhPWHI1dVB1TlNJZFktMTUxcExfS293VTJiaWlVX2RoUGtMVW9xRkZ0OUhzQWsxWW5MZ0x2WC1zd0dwVnBGSG51V0wyYUhFQUFnM29BdjZwdGZtOEctZUpJSHpSMFFUXzJVazQ5N21NZmtjZVQ4ZGZjXzdKR0pxUHRDWktVMGdnVzdWMEZoTG91MUJmalF0YVZxSGgwdldrSQ?oc=5",
    "time": "2026-12-25 14:03",
    "ts": 1798178623000,
    "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币现货 ETF 昨日总净流入 2.817 亿美元，富达 FBTC 净流入 1.408 亿美元居首",
-   "url": "https://www.chaincatcher.com/article/2315396",
-   "time": "2026-12-25 14:00",
-   "ts": 1798178401000,
-   "source": "链捕手",
    "judge": "偏多",
    "kind": "news"
   },
@@ -237,33 +264,6 @@
    "ts": 1798178400000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币安工作人员：提醒用户警惕资产被盗后的二次诈骗",
-   "url": "https://www.chaincatcher.com/article/2315428",
-   "time": "2026-12-25 13:57",
-   "ts": 1798178275000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget 加密货币永续合约 5bps 交易深度达 1,932 万美元，连续三个月保持领先",
-   "url": "https://www.chaincatcher.com/article/2315426",
-   "time": "2026-12-25 13:42",
-   "ts": 1798177376000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币第四季度下跌 46.1%，创 2022 年第二季度以来最大季度跌幅",
-   "url": "https://www.chaincatcher.com/article/2315421",
-   "time": "2026-12-25 13:22",
-   "ts": 1798176178000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
