@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 19:20",
- "generatedAtMs": 1798197622189,
- "lastAttempt": "2026-12-25 19:20",
- "lastAttemptMs": 1798197622189,
+ "generatedAt": "2026-12-25 19:30",
+ "generatedAtMs": 1798198226478,
+ "lastAttempt": "2026-12-25 19:30",
+ "lastAttemptMs": 1798198226478,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 655
+   "count": 653
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "2026年比特币最佳交易日：空头挤压、国债回购与量子利好",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORC1HTGR5dkc4UGFQQVg2TGI0WFJTQzEzVEVZcTBweG80ck9oNmNVRm95VENWajNObjJpWlN6S1paVmZaVVk4S0wzbDBxbUs2Uk0ySmVFa01jZjZyc19qUzYyNnVVSWd5T3JVMnJCeS1seG1TbjBwa1kxanB4S1ljUmM4OHRGOHlhS2xuQjE1X0ktUEU2WUpwQU5SaFFWbGhPdmp3OFVUU3I0UDZPaTZ5LWZjMU9oVkZWU0JZdXlLSlBzdw?oc=5",
+   "time": "2026-12-25 19:21",
+   "ts": 1798197706000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Hyperliquid 地址 0xf51763...c032 平掉 BTC 多单 437.922 枚，名义价值 2,198.35 万美元",
    "url": "https://www.chaincatcher.com/article/2315477",
    "time": "2026-12-25 19:08",
@@ -246,15 +255,6 @@
    "ts": 1798192048000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 突破 1600 美元",
-   "url": "https://www.chaincatcher.com/article/2315465",
-   "time": "2026-12-25 17:45",
-   "ts": 1798191945000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
