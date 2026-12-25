@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 16:50",
- "generatedAtMs": 1798188628483,
- "lastAttempt": "2026-12-25 16:50",
- "lastAttemptMs": 1798188628483,
+ "generatedAt": "2026-12-25 17:00",
+ "generatedAtMs": 1798189234141,
+ "lastAttempt": "2026-12-25 17:00",
+ "lastAttemptMs": 1798189234141,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 651
+   "count": 652
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "日本区块链协会：提出 9 项加密税制改革建议，涵盖分离课税及法人税调整",
+   "url": "https://www.chaincatcher.com/article/2315456",
+   "time": "2026-12-25 16:58",
+   "ts": 1798189136000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "日本金融厅：拟将加密资产衍生品纳入保证金利息免税特例",
@@ -255,15 +264,6 @@
    "ts": 1798183500000,
    "source": "Google News · 英为财情 Investing.com",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "某地址部分止盈 BTC 多单，剩余仓位价值约 3038 万美元",
-   "url": "https://www.chaincatcher.com/article/2315436",
-   "time": "2026-12-25 15:12",
-   "ts": 1798182758000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
