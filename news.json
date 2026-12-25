@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 09:13",
- "generatedAtMs": 1798161234450,
- "lastAttempt": "2026-12-25 09:13",
- "lastAttemptMs": 1798161234450,
+ "generatedAt": "2026-12-25 09:23",
+ "generatedAtMs": 1798161839192,
+ "lastAttempt": "2026-12-25 09:23",
+ "lastAttemptMs": 1798161839192,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 666
+   "count": 663
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 4,
-  "bear": 3,
-  "neutral": 12,
+  "overall": "偏空",
+  "bull": 2,
+  "bear": 4,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "加密项目 Voyager 宣布永久关闭：代币不再发行且预售资金不予退款",
+   "url": "https://www.chaincatcher.com/article/2315371",
+   "time": "2026-12-25 09:15",
+   "ts": 1798161346000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "以色列下令冻结 53 个加密货币钱包：涉及资产约 600 万美元",
    "url": "https://www.chaincatcher.com/article/2315370",
    "time": "2026-12-25 09:06",
@@ -204,6 +213,15 @@
    "kind": "news"
   },
   {
+   "title": "比特币年末下跌，持仓者仍可收割亏损",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aMmdTX2lDYWxUdmRha1lsZ05PVWw5cEZWS1BuRWtqWXMzNEFwR1RxVXozVjhkWkJlZW5HSFh2NXg0a0dDcU5laUFTWGNrT0xBZ1dtdUJnU25acHdsVzFPel9SQmF1M0dnVUZubnBlQjBacHc2WnVRMDBmRDFiRUk?oc=5",
+   "time": "2026-12-25 08:20",
+   "ts": 1798158057000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Kyle Samani 今日解质押 22 万枚 SOL，转 10 万枚至 FalconX",
    "url": "https://www.chaincatcher.com/article/2315360",
    "time": "2026-12-25 08:16",
@@ -237,24 +255,6 @@
    "ts": 1798156977000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "早报｜比特币过去 24 小时上涨 4.6%；美国财政部发布州牌照稳定币发行方监管规则",
-   "url": "https://www.chaincatcher.com/article/2315352",
-   "time": "2026-12-25 08:00",
-   "ts": 1798156812000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "MN Fund 创始人：关注 ETH/BTC 0.03–0.031 买入区间，看好 2027 年山寨币行情",
-   "url": "https://www.chaincatcher.com/article/2315351",
-   "time": "2026-12-25 07:56",
-   "ts": 1798156608000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
