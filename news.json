@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 20:11",
- "generatedAtMs": 1798200669036,
- "lastAttempt": "2026-12-25 20:11",
- "lastAttemptMs": 1798200669036,
+ "generatedAt": "2026-12-25 20:36",
+ "generatedAtMs": 1798202170632,
+ "lastAttempt": "2026-12-25 20:36",
+ "lastAttemptMs": 1798202170632,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 651
+   "count": 654
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
-  "bull": 6,
-  "bear": 4,
+  "overall": "偏空",
+  "bull": 4,
+  "bear": 6,
   "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "日本数字厅设立 PQC 迁移工作组，加速抗量子加密应对",
+   "url": "https://www.chaincatcher.com/article/2315485",
+   "time": "2026-12-25 20:33",
+   "ts": 1798202037000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "日本游戏公司 enish 终止以 SOL 为核心的加密资产财库业务，取消 4 亿日元购币资金安排",
+   "url": "https://www.chaincatcher.com/article/2315484",
+   "time": "2026-12-25 20:32",
+   "ts": 1798201929000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase 回应约 8000 万美元自有资产被盗：漏洞已修复，客户资金不受影响",
+   "url": "https://www.chaincatcher.com/article/2315483",
+   "time": "2026-12-25 20:14",
+   "ts": 1798200864000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Butter 被盗超 300 万美元，OKX 该负多少责任？",
+   "url": "https://www.chaincatcher.com/article/2315471",
+   "time": "2026-12-25 20:10",
+   "ts": 1798200636000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Bitcoin Cash 在技术信号不一、卖压持续之际保持坚挺：每周分析",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXJ1TzFMbGlrUnZ3NUxQOXZ2WHlFZkNESlVIWVZ2NmQxZTNscHJzMEUzUmllanljb0RzQzZNSkp3b2NtVlNjbFR3aE8yWjV3clJkSTBoMXhfRS0tY1NOcnJJZXpOQTgzejE3U3U0d09SS09HTlhDdjVZbm8tbWVybzBFVzdnd3pTeDJheTZKbk5HU1ZPdVl0Y0pQVjNsQ3d6OGJ0SA?oc=5",
    "time": "2026-12-25 19:49",
@@ -219,42 +255,6 @@
    "ts": 1798196028000,
    "source": "Google News · Moomoo",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "某以太坊早期巨鲸时隔一个多月重新买入ETH，花费3000万USDT购入18367枚",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaFdpUE5kazhwSHhiSEFxclBPdk51T2NWd2JaQmM3QmhHSktSVWgtU0hWc01HaElMSWxQeTJGR0hVM0JqYVFkanJLQi1XYXdLSjh0cTRfNXR2eU1aV3plSWFDOWZCUjU3cE95dTEzSmRublNlX24tb1F5OVBld2libG13UU5RbEl3a19FZFcwWmhkMXV3UGl6bHc5QU5VZU0?oc=5",
-   "time": "2026-12-25 18:53",
-   "ts": 1798196012000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "疑似同一鲸鱼从 Coinbase 提取超 8600 万美元并买入 ETH",
-   "url": "https://www.chaincatcher.com/article/2315473",
-   "time": "2026-12-25 18:51",
-   "ts": 1798195871000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "今日加密市场：比特币突破$50K，近$400M仓位遭清算",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTGl5bEhJUW9oUkFpaGRtd0Q2clZpaFMxcEtXTnhXZFlvaFhtMEI5SXlTdzhRUWV1bGFmLVN0VkxnM3VhZ3F3cldJdW1VekplTm5GbWRGeXhXWjZGa2JWS0NBeER1VE1qRVpib2tRSFVqZzBiSzV2cUZUNjRsdHFSSlY3cGkweEJfM3NRLXRNVUhCd2s5RVkzbg?oc=5",
-   "time": "2026-12-25 18:22",
-   "ts": 1798194151000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget 私人财富管理上线「美债增强套利 4 号」，引入加密与美股双市场套利策略",
-   "url": "https://www.chaincatcher.com/article/2315470",
-   "time": "2026-12-25 18:05",
-   "ts": 1798193133000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
