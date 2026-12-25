@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 23:00",
- "generatedAtMs": 1798210818114,
- "lastAttempt": "2026-12-25 23:00",
- "lastAttemptMs": 1798210818114,
+ "generatedAt": "2026-12-25 23:10",
+ "generatedAtMs": 1798211422541,
+ "lastAttempt": "2026-12-25 23:10",
+ "lastAttemptMs": 1798211422541,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 638
+   "count": 636
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 5,
-  "bear": 7,
-  "neutral": 9,
+  "bear": 5,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+   "time": "2026-12-25 23:01",
+   "ts": 1798210863000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2027年以太坊价格预测：ETH能否达到10,000美元？",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON05Nbmh5RHZVdHoySF9NaUwwZHJaRDdEUGxrai05MUpQWHFJMFJkRGR4ak5xRHZ1aFBrSHNQVnZ2ZldMeG95cVYwT0pkRHM0Z2xoM3YxQlIxdjJiSGIyaXFGVURYZFozenVjOVR4NHVlTHJ2VXRnM2dTemg4akdjcQ?oc=5",
+   "time": "2026-12-25 23:00",
+   "ts": 1798210800000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Lido 节点运营商 Launchnodes 发生安全事件，其负责质押的 ETH 将陆续转出",
@@ -267,30 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "数据：Coinbase 攻击者关联 80 个地址转移 8601 万美元，追踪钱包持有 8641 万美元资产",
-   "url": "https://www.chaincatcher.com/article/2315492",
-   "time": "2026-12-25 21:17",
-   "ts": 1798204673000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-25 17:42",
    "ts": 1798191745000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-25 16:44",
-   "ts": 1798188247000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
