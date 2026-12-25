@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 22:30",
- "generatedAtMs": 1798209030841,
- "lastAttempt": "2026-12-25 22:30",
- "lastAttemptMs": 1798209030841,
+ "generatedAt": "2026-12-25 22:40",
+ "generatedAtMs": 1798209636742,
+ "lastAttempt": "2026-12-25 22:40",
+ "lastAttemptMs": 1798209636742,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 645
+   "count": 638
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
+  "bull": 4,
   "bear": 7,
-  "neutral": 9,
+  "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -141,6 +141,24 @@
    "kind": "news"
   },
   {
+   "title": "12月25日更新： #比特币ETF： 1D NetFlow：+2,187$比特币(BTC.CC)$（+1.0877亿...",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHpQTjE5SkFpbVEyX0t1X3JXOHZhYWJKck9CcUlFX0FVWFNpcm9oX1BHTjk1NkxOTm14bkNsaEFsRDFqU3FVMDg1dklsU3NtUFFMWGZ1RDBYbHdCbFI4MW5uTF9PZ2JLUnpnNUE3VHdqTTdvd3VGSGdlVFNfZEdkX1ZZSUE3U1R1akx5ZFFZUWpZYmp6YmR4YXBkMVZHMHlVTjYxV2t3WVZ6bDV2bUFB?oc=5",
+   "time": "2026-12-25 22:27",
+   "ts": 1798208851000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ 继续上涨前需要构筑支撑",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5odmtqazJXV2FrXzJvaXE4Wl8zOEhhOE9MRkpOM2Y0UGN0Q3VETUlZbUtFUXQzQk9POHlFYjdyXzA3SV9DS3J3SlRRNTNKVWxoX243emREajlVYjBOUzJyMGkweFFzSE9ESC1nbDVnVmhBcmhtclFwc0d4VHpsUQ?oc=5",
+   "time": "2026-12-25 22:22",
+   "ts": 1798208567000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Fuel 网络 DEX o2：现货订单簿合约漏洞已修复，用户资金安全",
    "url": "https://www.chaincatcher.com/article/2315500",
    "time": "2026-12-25 22:15",
@@ -183,6 +201,15 @@
    "ts": 1798205953000,
    "source": "Google News · 区块周刊BlockWeeks",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "受制裁的俄罗斯银行巨头Sberbank向所有客户开放比特币交易- 数字货币/ 区块链",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoSFRhRG1EeGFGb3VLTHFlZXY4dTU0Q0ViNS1Kby1kNjdEdXhSdFFSdWJJMFYtMzlqTTZSeDBVZVBUa3lxYjJKOWFpa1R3TXZVb2w3R2FDMDl1N3BVQ25Ybg?oc=5",
+   "time": "2026-12-25 21:34",
+   "ts": 1798205640000,
+   "source": "Google News · cnBeta.COM",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -231,15 +258,6 @@
    "kind": "news"
   },
   {
-   "title": "圣诞节期间的#比特币历史价格🎅 2013 - $682 2014 - $319 2015 - $456 20...",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVFNGT2cxem91RkxQYkRVN0NPV0V0Z3BBUnpLWHJTWmRGaWVzandLU29nUDU4cVYwQU5pLVYxS1UxTmw0dlFCQnI5aVhwc2h3Vm0wU1U4Skh4ZV8yTlVnMjZpS2RaUFllZTJPTEZSd2Iyb2JBU3NsMWUyQ3pPQ2FVM0plQVN4SThzeHdUUlVFdGxYNXdIMGJNY2RlR0NFMm1vc2pUcXlvRU1EOXA5QVBnYnJlRWIxeHhjVDJCLQ?oc=5",
-   "time": "2026-12-25 21:01",
-   "ts": 1798203712000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "美 SEC 近期三项监管举措推动传统金融与加密市场融合，股票上链及券商持币路径逐步明晰",
    "url": "https://www.chaincatcher.com/article/2315489",
    "time": "2026-12-25 21:01",
@@ -254,24 +272,6 @@
    "time": "2026-12-25 20:45",
    "ts": 1798202722000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析师：黑客将 Coinbase 被盗稳定币兑换为 ETH 后或进一步转入 Tornado Cash",
-   "url": "https://www.chaincatcher.com/article/2315486",
-   "time": "2026-12-25 20:44",
-   "ts": 1798202665000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "受制裁的俄罗斯银行巨头Sberbank向所有客户开放比特币交易",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Mdml2ckRrNkVlUEtBVl96bWVRQXI3SVZ5WUtGREpCNndqM3dJQ1Q3Mk94LUM3THVKQjRyODVkMXFzVnNFT1ROMG40RmNYTlNsUlJyV1U3ZlpTM1Z4?oc=5",
-   "time": "2026-12-25 20:41",
-   "ts": 1798202465000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
