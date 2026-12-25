@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 09:34",
- "generatedAtMs": 1798162445922,
- "lastAttempt": "2026-12-25 09:34",
- "lastAttemptMs": 1798162445922,
+ "generatedAt": "2026-12-25 09:44",
+ "generatedAtMs": 1798163050297,
+ "lastAttempt": "2026-12-25 09:44",
+ "lastAttemptMs": 1798163050297,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 661
+   "count": 659
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,17 +33,17 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 2,
-  "bear": 4,
-  "neutral": 13,
+  "bear": 3,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
    "title": "欧易关于 ZENT、DEGEN、SCR 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
    "time": "2026-12-24 10:58",
    "ts": 1798081103726,
    "source": "OKX 公告 · 下线",
@@ -51,8 +51,17 @@
    "kind": "okx"
   },
   {
+   "title": "OKX Wallet 关于 X Layer 浏览器支持抗量子地址识别的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-wallet-announcement-on-post-quantum-address-identification-in-x-layer-explorer",
+   "time": "2026-12-22 17:36",
+   "ts": 1797932219071,
+   "source": "OKX 公告 · Web3",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
    "title": "欧易关于 ZIL 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-support-zil-crypto-migration",
    "time": "2026-12-15 18:35",
    "ts": 1797330956253,
    "source": "OKX 公告 · 下线",
@@ -60,8 +69,17 @@
    "kind": "okx"
   },
   {
+   "title": "OKX 将于 2026年12月15日对 Nitro Spreads 进行计划维护 (1)",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-perform-scheduled-maintenance-on-nitro-spreads-on-dec-15-2026",
+   "time": "2026-12-14 21:22",
+   "ts": 1797254577398,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
    "title": "欧易关于 ACE 异常增发事件的处理公告",
-   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-announces-ace-user-protection-and-repurchase-plan",
    "time": "2026-12-09 18:20",
    "ts": 1796811611084,
    "source": "OKX 公告 · 下线",
@@ -70,7 +88,7 @@
   },
   {
    "title": "欧易关于 ACE 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-delist-ace-spot-trading-pairs",
    "time": "2026-12-09 17:50",
    "ts": 1796809811163,
    "source": "OKX 公告 · 下线",
@@ -78,8 +96,35 @@
    "kind": "okx"
   },
   {
+   "title": "欧易关于上线 STRN/USDT (Saturn) 现货交易的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-list-strn-usdt-strn-for-spot-trading",
+   "time": "2026-12-09 12:00",
+   "ts": 1796788811166,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于上线 BTC、ETH 简易期权的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-lists-btc-and-eth-simple-options",
+   "time": "2026-12-04 19:46",
+   "ts": 1796384770667,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "关于简易期权持仓参考价格展示口径调整的公告",
+   "url": "https://www.okx.com/zh-hans-sg/help/notice-on-changes-to-reference-prices-displayed-for-simple-options-positions",
+   "time": "2026-12-03 19:04",
+   "ts": 1796295867785,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
    "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
+   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
    "time": "2026-12-02 16:00",
    "ts": 1796198422056,
    "source": "OKX 公告 · 下线",
@@ -87,49 +132,22 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于 VELODROME 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
-   "time": "2026-10-23 18:30",
-   "ts": 1792751410619,
-   "source": "OKX 公告 · 上新",
+   "title": "2026年加密股：普通加密股跌59%",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWHpwcENlTExFRDNvalNLd0lNWFVNaGxGcmZNdWVJRXlPZ19yTHJaaHNob2xwdEVub0dneUt1WVBFR0RLNFZBM09vSmx6ZG56WG1PMThRSzdidnd4eTdzZHVHbnhjWFp0dHZHNFRlczNOajFXM3hsQVRsdGp6N25qaHRkVXladFE3Mm0ya3lMUEZuNm9qWXBv?oc=5",
+   "time": "2026-12-25 09:42",
+   "ts": 1798162943000,
+   "source": "Google News · Bitcoin News",
    "judge": "中性",
-   "kind": "okx"
+   "kind": "news"
   },
   {
-   "title": "2026 年末礼品公告",
-   "url": "https://www.okx.com/en-us/help/2026",
-   "time": "2026-10-02 20:06",
-   "ts": 1790942784190,
-   "source": "OKX 公告 · 公告",
+   "title": "过去 12 个月超 7 万枚沉睡 BTC 发生转移，价值约 33.18 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315373",
+   "time": "2026-12-25 09:35",
+   "ts": 1798162550000,
+   "source": "链捕手",
    "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易 WebSocket 8443 端口下线公告",
-   "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
-   "time": "2026-09-30 16:53",
-   "ts": 1790758418444,
-   "source": "OKX 公告 · API",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 DORA、ICX、STORJ、ZEUS、ELF 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
-   "time": "2026-09-23 18:00",
-   "ts": 1790157613684,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 部分 USD 现货交易对下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-aeon-usd-spot-trading-pair",
-   "time": "2026-09-23 15:00",
-   "ts": 1790146816439,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
+   "kind": "news"
   },
   {
    "title": "加密项目 Voyager 宣布永久关闭：代币不再发行且预售资金不予退款",
@@ -237,24 +255,6 @@
    "ts": 1798157521000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 永续 BTC 在 49,136 美元挂出约 511.32 万美元卖单",
-   "url": "https://www.chaincatcher.com/article/2315354",
-   "time": "2026-12-25 08:08",
-   "ts": 1798157322000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "THORChain：将在 v3.23 版本修复 BTC 和 ETH 交易间歇性暂停问题",
-   "url": "https://www.chaincatcher.com/article/2315353",
-   "time": "2026-12-25 08:02",
-   "ts": 1798156977000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
