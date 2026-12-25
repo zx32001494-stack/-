@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 15:55",
- "generatedAtMs": 1798185329106,
- "lastAttempt": "2026-12-25 15:55",
- "lastAttemptMs": 1798185329106,
+ "generatedAt": "2026-12-25 16:10",
+ "generatedAtMs": 1798186206528,
+ "lastAttempt": "2026-12-25 16:10",
+ "lastAttemptMs": 1798186206528,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 651
+   "count": 653
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,16 +34,16 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 7,
+  "bull": 6,
   "bear": 3,
-  "neutral": 10,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
    "title": "关于 Butter Network 安全事件的声明",
-   "url": "https://www.okx.com/zh-hans-sg/help/statement-on-the-butter-network-security-incident",
+   "url": "https://www.okx.com/zh-hans/help/statement-on-the-butter-network-security-incident",
    "time": "2026-12-25 12:44",
    "ts": 1798173867346,
    "source": "OKX 公告 · Web3",
@@ -52,7 +52,7 @@
   },
   {
    "title": "欧易关于 ZENT、DEGEN、SCR 现货下线的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
    "time": "2026-12-24 10:58",
    "ts": 1798081103726,
    "source": "OKX 公告 · 下线",
@@ -60,8 +60,35 @@
    "kind": "okx"
   },
   {
+   "title": "關於 ETH (EigenLayer 質押) 鏈上賺幣下線公告",
+   "url": "https://www.okx.com/zh-hans/help/eth-eigenlayer-staking-delisting-from-onchain-earn",
+   "time": "2026-12-24 00:48",
+   "ts": 1798044526320,
+   "source": "OKX 公告 · 赚币借贷",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于完成 PNUT 置换的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-completed-pnut-crypto-migration",
+   "time": "2026-12-23 16:00",
+   "ts": 1798012815148,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "关于 ETH/BTC 双币赢产品下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/notice-on-the-delisting-of-eth-btc-dual-investment-products",
+   "time": "2026-12-23 14:40",
+   "ts": 1798008033524,
+   "source": "OKX 公告 · 其他",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
    "title": "OKX Wallet 关于 X Layer 浏览器支持抗量子地址识别的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-wallet-announcement-on-post-quantum-address-identification-in-x-layer-explorer",
+   "url": "https://www.okx.com/zh-hans/help/okx-wallet-announcement-on-post-quantum-address-identification-in-x-layer-explorer",
    "time": "2026-12-22 17:36",
    "ts": 1797932219071,
    "source": "OKX 公告 · Web3",
@@ -69,67 +96,67 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ZIL 置换的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-support-zil-crypto-migration",
-   "time": "2026-12-15 18:35",
-   "ts": 1797330956253,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "OKX 将于 2026年12月15日对 Nitro Spreads 进行计划维护 (1)",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-perform-scheduled-maintenance-on-nitro-spreads-on-dec-15-2026",
-   "time": "2026-12-14 21:22",
-   "ts": 1797254577398,
+   "title": "关于 三星电子 年末现金分红事件 的处理公告",
+   "url": "https://www.okx.com/zh-hans/help/notice-on-the-handling-of-samsung-electronics-year-end-cash-dividend-event",
+   "time": "2026-12-22 11:46",
+   "ts": 1797911200733,
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ACE 异常增发事件的处理公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-announces-ace-user-protection-and-repurchase-plan",
-   "time": "2026-12-09 18:20",
-   "ts": 1796811611084,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ACE 现货下线的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-delist-ace-spot-trading-pairs",
-   "time": "2026-12-09 17:50",
-   "ts": 1796809811163,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于上线 STRN/USDT (Saturn) 现货交易的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-list-strn-usdt-strn-for-spot-trading",
-   "time": "2026-12-09 12:00",
-   "ts": 1796788811166,
+   "title": "OKX 关于上线 xTENCENT，xJD 等统一代币化股票现货交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading",
+   "time": "2026-12-21 17:00",
+   "ts": 1797843611049,
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于上线 BTC、ETH 简易期权的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-lists-btc-and-eth-simple-options",
-   "time": "2026-12-04 19:46",
-   "ts": 1796384770667,
-   "source": "OKX 公告 · 交易更新",
+   "title": "欧易关于上线 TradFi 永续合约 VT 以及 CAT 的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-vt-and-cat",
+   "time": "2026-12-21 15:20",
+   "ts": 1797837612808,
+   "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "关于简易期权持仓参考价格展示口径调整的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/notice-on-changes-to-reference-prices-displayed-for-simple-options-positions",
-   "time": "2026-12-03 19:04",
-   "ts": 1796295867785,
-   "source": "OKX 公告 · 交易更新",
+   "title": "欧易关于 Exchange OS 上线 xSKHY、xDRAM、xNVDA 及 xMETA 现货交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-exchange-os-spot-trading-pairs-for-xskhy-xdram-xnvda-and-xmeta",
+   "time": "2026-12-21 13:30",
+   "ts": 1797831004804,
+   "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "15:53:14【比特币站上5万美元关口 过去24小时涨1.48%】",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9yckd3MnJIaWsyVEF5ZzFHSkpaQnBvNWxlNEw1cUJxUFlueHdPTU9DTktmajB0NDBHa0dkZmo3Q1lncDVxbmU2Mw?oc=5",
+   "time": "2026-12-25 16:01",
+   "ts": 1798185717000,
+   "source": "Google News · 财联社",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2026 加密 ETF 大洗牌：近百亿美元撤离 BTC 和 ETH",
+   "url": "https://www.chaincatcher.com/article/2315445",
+   "time": "2026-12-25 16:00",
+   "ts": 1798185627000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币短暂回升至5万美元上方",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTEJRSXZFRHdVeVN0cG5pUXhPT2hZTmpCcWJiSlFFR21VUHQ4dHRkVjFHeUZzeDBvczVCc2N1SDRlMUUzcnBpUGgxWlYta1FmR3RZcU9HN1ZnR3RmXzFESHR5aDlvM240dFVMZERnT2pYRWRqVTRPUjRUOFMxaTUzZ1hnbGhjNXF1MzFXNzZLQQ?oc=5",
+   "time": "2026-12-25 16:00",
+   "ts": 1798185600000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "数据：BTC 突破 50000 美元",
@@ -169,10 +196,10 @@
   },
   {
    "title": "富达蒂默认错：比特币熊市底判错30%",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVBKSER6Wld6UTdhZU42d01TU1BDT0hrQ1VCcHZXY245ajA0S0lrMmlrQUVUQXFEMDZDVW92YjJMMEZjRVJCeG91NTFnQTRfclBpdWRIaG4tcGlfbFRpbWh1eXBvNG45ZWJkWlNPVXJZX0d1TC1pV0hwSVdRSkY3N0NwN1RVeGhvc29aVEZhdzRLRlNhNzltMHVrY2ltSmRsU1FPMGEtWlRHRzRHSGc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGo0NU45RUhSUHQyd0RWbVhEcmZBOUVHLU44R0MtMHBEdDdvc1VzRHc0ZGhpZXY1WnRBZ0UtODhBY3JDY29uQ2luVms4Vk5vcUFESUNKQWlDTDhDam1JQWRNaHZfWDZ6VWhEbXhYSHhnV09rd284dkotNWVDempDb0RUQWpvVERNd0ZpYjE0OWh4WjNoMmVvTkhpaHhvUFctVGc?oc=5",
    "time": "2026-12-25 15:25",
    "ts": 1798183531000,
-   "source": "Google News · Moomoo",
+   "source": "Google News · 富途牛牛",
    "judge": "偏空",
    "kind": "news"
   },
@@ -226,33 +253,6 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcW1qLXlBb3hqdnphWmozZUxZbWFpc1AtdVJkMVRvVUw0YWxlemE2TGFCb0ZTQ2RXR094UjlRdFY0T1JzZ05sRzdxVVFaMEdRQWxUSjlMVjBwMk1WdENJb2JYblFsZkp1SjlsR0tVUGY4SVJTUmV5THdDSkpPM3A1blZuWndaaGdkdnNCaWpIQVN3OHpjZ1FxcGFtaTJXZnhHWF9qQnhzTQ?oc=5",
    "time": "2026-12-25 14:21",
    "ts": 1798179706000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 地址 0xecb63c...2b00 当前持有 BTC 空单 442.778 枚，名义价值 2,201.01 万美元",
-   "url": "https://www.chaincatcher.com/article/2315430",
-   "time": "2026-12-25 14:15",
-   "ts": 1798179301000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币走高逼近5万美元，油价下滑、科技股反弹",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjMwQUt0eTVmSXBsNjZ1MDc5UGkwbzVQV3R2eWo5RTB0Nm92YTJXcWo5R1FfM2VFN0JzWWtxRnFyTzNmQW0xRWY0U3Y1c3BZZnRXQjZKVWZLUVFJRy1TRjBfV0lQX3BveWJLVFRwTTR3UmRJbEpsdndhUUcyd0RfV1VZNFFrdHlyaUJmRU1FdVdzVVpaN3BIaEU2T1RNd2licFZkZHc3M2YwUG50MS1LdmozTlVWdw?oc=5",
-   "time": "2026-12-25 14:12",
-   "ts": 1798179141000,
-   "source": "Google News · CoinDesk",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币开盘跳空高开，盘中买盘支撑强劲，推动价格上涨",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYkRYZzJlWEhPWHI1dVB1TlNJZFktMTUxcExfS293VTJiaWlVX2RoUGtMVW9xRkZ0OUhzQWsxWW5MZ0x2WC1zd0dwVnBGSG51V0wyYUhFQUFnM29BdjZwdGZtOEctZUpJSHpSMFFUXzJVazQ5N21NZmtjZVQ4ZGZjXzdKR0pxUHRDWktVMGdnVzdWMEZoTG91MUJmalF0YVZxSGgwdldrSQ?oc=5",
-   "time": "2026-12-25 14:03",
-   "ts": 1798178623000,
    "source": "Google News · Traders Union",
    "judge": "偏多",
    "kind": "news"
