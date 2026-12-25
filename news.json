@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 18:50",
- "generatedAtMs": 1798195807917,
- "lastAttempt": "2026-12-25 18:50",
- "lastAttemptMs": 1798195807917,
+ "generatedAt": "2026-12-25 19:00",
+ "generatedAtMs": 1798196412885,
+ "lastAttempt": "2026-12-25 19:00",
+ "lastAttemptMs": 1798196412885,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 651
+   "count": 654
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 6,
+  "bull": 8,
   "bear": 2,
-  "neutral": 13,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,48 @@
    "kind": "okx"
   },
   {
+   "title": "某以太坊早期巨鲸花费 3000 万 USDT 买入 18367 枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2315476",
+   "time": "2026-12-25 18:56",
+   "ts": 1798196197000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊ICO巨鲸买入18,367 ETH",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUV4azdRSDhpUVNMYkRVTFJaYVNVUFZfcjlOZ1RFdmVfLTk0WUh5RTJLZjNGX3R2QWw5ZVp6cGNyc0FaOXhHdkN2NHVBS0I3dElCVDY3V0RpQ3JVd1NaYnoxVFBZdGFyQUtENWl5djBMdXdpY1lYdW02bXhtRlllMGhrU2pTZzB2Umk0?oc=5",
+   "time": "2026-12-25 18:53",
+   "ts": 1798196028000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "疑似同一鲸鱼从 Coinbase 提取超 8600 万美元并买入 ETH",
+   "url": "https://www.chaincatcher.com/article/2315473",
+   "time": "2026-12-25 18:51",
+   "ts": 1798195871000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "多个疑似同一鲸鱼钱包从Coinbase提取超8,600万美元并买入41,791枚ETH",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6bXhwQklvRHRDUFJOaVhCSXJ4V3pQSEpPQ1R4VmZndGNqNDkzbnd4ZEtqdDJEanAxLVY2ZHdtT1g1T2c2YXhJY1d3cmdYem1CYWJGUmVR?oc=5",
    "time": "2026-12-25 18:27",
    "ts": 1798194434000,
    "source": "Google News · BlockBeats",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "今日加密市场：比特币突破$50K，近$400M仓位遭清算",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTGl5bEhJUW9oUkFpaGRtd0Q2clZpaFMxcEtXTnhXZFlvaFhtMEI5SXlTdzhRUWV1bGFmLVN0VkxnM3VhZ3F3cldJdW1VekplTm5GbWRGeXhXWjZGa2JWS0NBeER1VE1qRVpib2tRSFVqZzBiSzV2cUZUNjRsdHFSSlY3cGkweEJfM3NRLXRNVUhCd2s5RVkzbg?oc=5",
+   "time": "2026-12-25 18:22",
+   "ts": 1798194151000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -231,48 +267,12 @@
    "kind": "news"
   },
   {
-   "title": "日本区块链协会：提出 9 项加密税制改革建议，涵盖分离课税及法人税调整",
-   "url": "https://www.chaincatcher.com/article/2315456",
-   "time": "2026-12-25 16:58",
-   "ts": 1798189136000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "日本金融厅：拟将加密资产衍生品纳入保证金利息免税特例",
-   "url": "https://www.chaincatcher.com/article/2315454",
-   "time": "2026-12-25 16:45",
-   "ts": 1798188343000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币大涨！突破50000美元关口，近24小时全球加密货币市场超6.6万人被爆仓",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUkZFN29ZZ1JHVzVyaGFxckY3cmt2THRfcmdka2NhYjA3ZnpLcENkdTVIZFhHVXZFOGVwTU1FX0ttTnhBMDFtMEV1Tm9wTWY0eU9XR0hnNmoycVlCdlZSa09wUzJHQ2lDdTVZcWtOQ1ZrOTBudkU2ZndpOEJhcU1IbXY1VjJ6VS14TEdGcw?oc=5",
-   "time": "2026-12-25 16:45",
-   "ts": 1798188300000,
-   "source": "Google News · 21财经",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
    "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-25 16:44",
    "ts": 1798188247000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "某巨鲸 21 天内通过 THORChain 将 2,617.5 枚 BTC 换为 80,538 枚 ETH，约 1.19 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315452",
-   "time": "2026-12-25 16:37",
-   "ts": 1798187879000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
