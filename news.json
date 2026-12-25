@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 10:14",
- "generatedAtMs": 1798164865504,
- "lastAttempt": "2026-12-25 10:14",
- "lastAttemptMs": 1798164865504,
+ "generatedAt": "2026-12-25 10:24",
+ "generatedAtMs": 1798165470587,
+ "lastAttempt": "2026-12-25 10:24",
+ "lastAttemptMs": 1798165470587,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "OKX 永续 ETH 在 1,566.00 美元挂出约 501.4 万美元买单",
+   "url": "https://www.chaincatcher.com/article/2315381",
+   "time": "2026-12-25 10:10",
+   "ts": 1798164632000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：某地址通过 Aave 质押借贷加仓 200.7 枚 WBTC，总投入 1000 万美元",
    "url": "https://www.chaincatcher.com/article/2315379",
    "time": "2026-12-25 09:58",
@@ -231,6 +240,15 @@
    "kind": "news"
   },
   {
+   "title": "记录显示BTC报价49,307.97美元，周回报率与月回报率方向相反| 头条资讯",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XX3FpS0UzeUZRWDlNRFl3QXNBeFpWM1ZvdGotbmt1ODFGaURsXy1JQnJaNmNjTGZHOEMzQ05YVG5LbGViZURqY0RMSTJFWTg5M0JsRDV1TjExRE9tOERhNXNuNVNzdlQ4RHFlam9JOWVudmlw?oc=5",
+   "time": "2026-12-25 09:03",
+   "ts": 1798160580000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "AI 抢走了比特币的叙事， 却可能成为加密货币最大的用户",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpaERESUt6S3haLTgxNlVnUV84eklUSS1jN1NZclUyd3NWWHdvYTIzenZuaHU0TjhaeHBKeWlNWFRwd2FibUpyX1VMT0lLcUZCRmZMUnZubVM1TVpfc0dSODV0empLMUotUTlnQUVBMFhzSXZ1emV2dEw5cGN3cm8?oc=5",
    "time": "2026-12-25 09:01",
@@ -244,24 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2315366",
    "time": "2026-12-25 08:57",
    "ts": 1798160275000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币网络 2026 年累计交易手续费创 2010 年以来年度最低",
-   "url": "https://www.chaincatcher.com/article/2315365",
-   "time": "2026-12-25 08:47",
-   "ts": 1798159667000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "土耳其加密交易所 Paribu 向未经授权提现关联钱包发链上消息：要求 48 小时内归还资产",
-   "url": "https://www.chaincatcher.com/article/2315363",
-   "time": "2026-12-25 08:39",
-   "ts": 1798159183000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
