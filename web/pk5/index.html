@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>五号 · 量子短线全自动引擎 · 纸面 100U</title>
+<link rel="stylesheet" href="css/app.css?v=20261225-scifi1" />
+<script src="vendor/lightweight-charts-5.0.9.global.js"></script>
+<script src="config.js?v=20261225-scifi1"></script>
+</head>
+<body>
+<div class="bg-grid"></div>
+<div class="bg-orb orb-1"></div>
+<div class="bg-orb orb-2"></div>
+<div class="scanline"></div>
+
+<div class="hud-shell">
+  <header class="topbar glass">
+    <div class="brand">
+      <div class="core-reactor">
+        <div class="ring r1"></div>
+        <div class="ring r2"></div>
+        <div class="core-dot">5</div>
+      </div>
+      <div>
+        <div class="title-row">
+          <h1>五号 · 量子短线引擎</h1>
+          <span class="chip chip-cyan">全自动 · 死机器</span>
+          <span class="chip chip-violet">纸面 100U</span>
+          <span class="chip chip-green">OKX 最高杠杆</span>
+        </div>
+        <p class="sub">
+          主流币 (BTC/ETH/SOL/BNB/XRP) + 主流美股永续 (NVDA/AAPL/TSLA/MSFT/MSTR/SPY/QQQ) · 5m 放量突破 + 1H 顺势 + 震荡区间识别 · 最长持仓 ≤ 2H 绝不长拿 · 仅公共行情
+        </p>
+      </div>
+    </div>
+    <div class="top-right">
+      <div class="live-status">
+        <span class="pulse-dot" id="liveDot"></span>
+        <span id="liveLabel">链路同步中</span>
+      </div>
+      <div class="clock-box">
+        <div class="clock-label">北京时间 UTC+8</div>
+        <div class="mono clock" id="clock">--:--:--</div>
+      </div>
+      <div class="cycle-pill mono" id="cyclePill">SCAN #0</div>
+    </div>
+  </header>
+
+  <section class="kpi-grid">
+    <div class="kpi glass">
+      <div class="kpi-k">当前净值 (起始 100U)</div>
+      <div class="kpi-v mono" id="kpiEquity">100.00 U</div>
+      <div class="kpi-s mono" id="kpiNet">净收益 +0.00 U (+0.00%)</div>
+    </div>
+    <div class="kpi glass">
+      <div class="kpi-k">已实现 / 实时浮盈</div>
+      <div class="kpi-v mono" id="kpiRealized">+0.00 U</div>
+      <div class="kpi-s mono" id="kpiFloat">浮盈 +0.00 U · 手续费 0.00 U</div>
+    </div>
+    <div class="kpi glass">
+      <div class="kpi-k">胜率 / 笔数</div>
+      <div class="kpi-v mono" id="kpiWr">0.0%</div>
+      <div class="kpi-s mono" id="kpiWl">0 胜 / 0 负 · 持仓 0/3</div>
+    </div>
+    <div class="kpi glass">
+      <div class="kpi-k">最大回撤 / 持仓上限</div>
+      <div class="kpi-v mono" id="kpiDd">0.00%</div>
+      <div class="kpi-s mono">单笔风控 1.2% · 超时 ≤ 120m</div>
+    </div>
+  </section>
+
+  <section class="regime-hud glass">
+    <div class="radar-left">
+      <div class="radar-scope">
+        <div class="radar-sweep"></div>
+        <div class="radar-cross"></div>
+      </div>
+      <div>
+        <div class="hud-k">实时行情状态识别 (TREND / RANGE)</div>
+        <div class="regime-dom" id="regimeDom">扫描中...</div>
+        <div class="hud-s" id="regimeSub">趋势敢于放量开单 · 震荡区间自动标注箱体上下沿，拒绝中轴追单</div>
+      </div>
+    </div>
+    <div class="regime-badges" id="regimeBadges">
+      <div class="rbadge up"><span>趋势上涨</span><b id="cntUp">0</b></div>
+      <div class="rbadge dn"><span>趋势下跌</span><b id="cntDn">0</b></div>
+      <div class="rbadge rng"><span>震荡区间</span><b id="cntRng">0</b></div>
+    </div>
+    <div class="bt-mini">
+      <div class="hud-k">实测手续费 0.10% RT · 样本外验证</div>
+      <div class="bt-row mono" id="btMini">OOS(38天): +7.33U · 71笔 · 胜率57.7% · 回撤11.29% · 均持39.5m</div>
+      <div class="hud-s mono" id="btSub">IS +9.73U (58.7%, DD 6.36%) · VAL +6.37U (64.7%, DD 2.92%) · 0.12%压力 +5.58U</div>
+    </div>
+  </section>
+
+  <section class="main-grid">
+    <div class="chart-panel glass">
+      <div class="panel-head">
+        <div class="chart-title-wrap">
+          <span class="sym-badge mono" id="chartSym">BTC</span>
+          <span class="price-big mono" id="chartPrice">--</span>
+          <span class="chg-pill mono" id="chartChg">0.00%</span>
+          <span class="reg-pill" id="chartReg">--</span>
+          <span class="lev-pill mono" id="chartLev">100x</span>
+        </div>
+        <div class="chart-meta mono" id="chartMeta">5m K线 · 箱体上下沿 + 突破位 + 持仓止盈止损叠加</div>
+      </div>
+      <div class="chart-box" id="klineBox"></div>
+      <div class="chart-foot mono" id="chartFoot">
+        <span>1H 方向: <b id="cfDir">--</b></span>
+        <span>5m ADX: <b id="cfAdx">--</b></span>
+        <span>ATR%: <b id="cfAtr">--</b></span>
+        <span>量比: <b id="cfVol">--</b></span>
+        <span>箱体位置: <b id="cfBox">--</b></span>
+        <span>状态: <b id="cfNote">--</b></span>
+      </div>
+    </div>
+
+    <div class="watch-panel glass">
+      <div class="panel-head">
+        <div class="panel-title">主流雷达矩阵 <span class="muted">(点击切图)</span></div>
+        <div class="filter-tabs">
+          <button class="ftab active" data-cat="all">全部 (12)</button>
+          <button class="ftab" data-cat="crypto">主流币 (5)</button>
+          <button class="ftab" data-cat="stock">主流美股 (7)</button>
+        </div>
+      </div>
+      <div class="watch-list" id="watchList"></div>
+    </div>
+  </section>
+
+  <section class="bottom-grid">
+    <div class="panel glass">
+      <div class="panel-head">
+        <div class="panel-title">实时持仓 <span class="muted">(≤2H 短线自动管理)</span></div>
+        <span class="mono muted" id="openMeta">0 / 3 槽位</span>
+      </div>
+      <div class="table-wrap">
+        <table class="hud-table">
+          <thead>
+            <tr>
+              <th>合约</th><th>方向/杠杆</th><th>开仓 / 现价</th><th>止损 / 止盈</th><th>名义 / 保证金</th><th>浮盈 (ROE)</th><th>剩余时限</th>
+            </tr>
+          </thead>
+          <tbody id="openBody"><tr><td colspan="7" class="empty">当前空仓 · 全自动监听放量突破信号中</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel glass">
+      <div class="panel-head">
+        <div class="panel-title">最近平仓记录 <span class="muted">(已扣 0.10% 来回手续费)</span></div>
+        <span class="mono muted" id="closedMeta">0 笔</span>
+      </div>
+      <div class="table-wrap">
+        <table class="hud-table">
+          <thead>
+            <tr>
+              <th>时间</th><th>合约</th><th>方向</th><th>开/平价</th><th>持仓</th><th>净利</th><th>原因</th>
+            </tr>
+          </thead>
+          <tbody id="closedBody"><tr><td colspan="7" class="empty">暂无平仓记录</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel glass log-panel">
+    <div class="panel-head">
+      <div class="panel-title">引擎实时遥测日志</div>
+      <span class="mono muted" id="snapTime">快照: --</span>
+    </div>
+    <div class="log-stream mono" id="logStream"></div>
+  </section>
+</div>
+
+<script src="js/app.js?v=20261225-scifi1"></script>
+</body>
+</html>
