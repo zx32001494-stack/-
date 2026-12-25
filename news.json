@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 21:50",
- "generatedAtMs": 1798206629316,
- "lastAttempt": "2026-12-25 21:50",
- "lastAttemptMs": 1798206629316,
+ "generatedAt": "2026-12-25 22:00",
+ "generatedAtMs": 1798207234905,
+ "lastAttempt": "2026-12-25 22:00",
+ "lastAttemptMs": 1798207234905,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 648
+   "count": 647
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 8,
-  "neutral": 11,
+  "bull": 3,
+  "bear": 6,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,29 @@
    "kind": "okx"
   },
   {
+   "title": "Binance Wallet 推出跨链桥保护计划，初始预算 100 万美元",
+   "url": "https://www.chaincatcher.com/article/2315497",
+   "time": "2026-12-25 21:56",
+   "ts": 1798207003000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：过去 1 小时 Binance 净流入 7,821.4 万 USDT",
    "url": "https://www.chaincatcher.com/article/2315495",
    "time": "2026-12-25 21:44",
    "ts": 1798206244000,
    "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币暴涨突破5万美元大关！巨鲸15天狂扫8万枚BTC",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5aUHJDOTlGeC1GZkpFcGlrUFZtRktaWEZubjdqdlFqMk9TT1hYMFVIeDRRWEY3T1RnMHVIT0NmLVRRUHY4SWZj?oc=5",
+   "time": "2026-12-25 21:39",
+   "ts": 1798205953000,
+   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "偏多",
    "kind": "news"
   },
@@ -255,24 +273,6 @@
    "ts": 1798201929000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 回应约 8000 万美元自有资产被盗：漏洞已修复，客户资金不受影响",
-   "url": "https://www.chaincatcher.com/article/2315483",
-   "time": "2026-12-25 20:14",
-   "ts": 1798200864000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Butter 被盗超 300 万美元，OKX 该负多少责任？",
-   "url": "https://www.chaincatcher.com/article/2315471",
-   "time": "2026-12-25 20:10",
-   "ts": 1798200636000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
