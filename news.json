@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 02:52",
- "generatedAtMs": 1798224778726,
- "lastAttempt": "2026-12-26 02:52",
- "lastAttemptMs": 1798224778726,
+ "generatedAt": "2026-12-26 03:03",
+ "generatedAtMs": 1798225384781,
+ "lastAttempt": "2026-12-26 03:03",
+ "lastAttemptMs": 1798225384781,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 618
+   "count": 617
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
-  "bear": 4,
-  "neutral": 13,
+  "overall": "偏空",
+  "bull": 2,
+  "bear": 6,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,21 +132,21 @@
    "kind": "okx"
   },
   {
+   "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+   "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+   "time": "2026-12-26 03:01",
+   "ts": 1798225262000,
+   "source": "The Block",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Bitcoin went mainstream, but can it stay revolutionary?",
    "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-26 02:00",
    "ts": 1798221600000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Fred Krueger指出，自2010年以来，比特币已上涨逾1,000,000倍",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTFVBOXJLaGVQeWhmRmM3WDdCSk14bHBzcldvLXRPcmxtbkZLOGh4VzRQa0JDVGI0bEVEOHhkUzkxZ2E3X3hVSVU2cWxKNHVTb0NOZkpNTmFOSkN2RnRKbVZJYnBZRUl2bGlSekZreWdxcHBrYlZIS3J3RzNOQmFLVGdQQkxBVUFRbEFTNG94aF9lRThfQXRDbEtn?oc=5",
-   "time": "2026-12-26 00:52",
-   "ts": 1798217539000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -276,21 +276,21 @@
    "kind": "news"
   },
   {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-25 21:33",
-   "ts": 1798205618000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "阿联酋“间谍亲王”支持的投资者清退特朗普家族拟议加密银行 49% 股权",
    "url": "https://www.chaincatcher.com/article/2315493",
    "time": "2026-12-25 21:22",
    "ts": 1798204967000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Coinbase 攻击者关联 80 个地址转移 8601 万美元，追踪钱包持有 8641 万美元资产",
+   "url": "https://www.chaincatcher.com/article/2315492",
+   "time": "2026-12-25 21:17",
+   "ts": 1798204673000,
+   "source": "链捕手",
+   "judge": "偏空",
    "kind": "news"
   }
  ],
