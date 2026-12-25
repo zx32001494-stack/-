@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 03:47",
- "generatedAtMs": 1798228061351,
- "lastAttempt": "2026-12-26 03:47",
- "lastAttemptMs": 1798228061351,
+ "generatedAt": "2026-12-26 04:12",
+ "generatedAtMs": 1798229577191,
+ "lastAttempt": "2026-12-26 04:12",
+ "lastAttemptMs": 1798229577191,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 612
+   "count": 611
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 7,
-  "neutral": 11,
+  "bear": 6,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -138,6 +138,15 @@
    "ts": 1798225262000,
    "source": "The Block",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "我圣诞节唯一的愿望就是比特币触底——本周回顾",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWlxNzlEODFydWYxb0tsbFZsMzdZOEdHWTNLQVFJUUhsM21zcjJ1OGVia0cyZ2dpUUtIcWstd3M1b2JGTnBqTWZpWGJyT1VpY1RTb3dlRjFRc3E1STlBQ3FsbDRpel91NVROakpGU2FPLXlQVzkyLTd3WlpMMlBreV81Q1lZa01SdHcyRV8zdk9tU1dHbmpjUThfbEJNUVpjd2loSzhPcThNVmFWTmZYeHRVdkc?oc=5",
+   "time": "2026-12-26 02:44",
+   "ts": 1798224244000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -280,15 +289,6 @@
    "url": "https://www.chaincatcher.com/article/2315492",
    "time": "2026-12-25 21:17",
    "ts": 1798204673000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Peter Schiff：勿错过 5 万美元上方卖出比特币的机会，或再无此机会",
-   "url": "https://www.chaincatcher.com/article/2315490",
-   "time": "2026-12-25 21:03",
-   "ts": 1798203836000,
    "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
