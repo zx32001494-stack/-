@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 17:30",
- "generatedAtMs": 1798191047706,
- "lastAttempt": "2026-12-25 17:30",
- "lastAttemptMs": 1798191047706,
+ "generatedAt": "2026-12-25 17:53",
+ "generatedAtMs": 1798192406986,
+ "lastAttempt": "2026-12-25 17:53",
+ "lastAttemptMs": 1798192406986,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 656
+   "count": 658
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
+  "overall": "偏多",
+  "bull": 4,
   "bear": 2,
-  "neutral": 14,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "Adam Back 谈比特币后量子地址，建议增加 Schnorr 支持",
+   "url": "https://www.chaincatcher.com/article/2315467",
+   "time": "2026-12-25 17:47",
+   "ts": 1798192048000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：ETH 突破 1600 美元",
+   "url": "https://www.chaincatcher.com/article/2315465",
+   "time": "2026-12-25 17:45",
+   "ts": 1798191945000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-25 17:42",
+   "ts": 1798191745000,
+   "source": "Cointelegraph",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "交易时刻：比特币圣诞拉升！正死磕5万-5.2万卖压，守住4.75万方能延续反弹",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GNlBpVWo4T0hoT3NvRmN5YW9qMXZnZjZaanA4RTBZNE1TUk9YZ2VuSjdGWGRRZENxMG9zYzQ0SUM3alJNa1JHYXRiNm50Nm1oTzlrcjF0djFEdTJHOUYzNU1JRlZOcmpGQTNMV1doSlFWZGw2MncwUmhFNlFaVnM?oc=5",
+   "time": "2026-12-25 17:39",
+   "ts": 1798191593000,
+   "source": "Google News · PANews",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "阿根廷税务机构更新金融账户信息交换规则：将电子货币、央行数字货币及部分间接加密资产投资纳入申报范围",
    "url": "https://www.chaincatcher.com/article/2315461",
    "time": "2026-12-25 17:11",
@@ -174,6 +210,15 @@
    "ts": 1798188343000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币大涨！突破50000美元关口，近24小时全球加密货币市场超6.6万人被爆仓",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUkZFN29ZZ1JHVzVyaGFxckY3cmt2THRfcmdka2NhYjA3ZnpLcENkdTVIZFhHVXZFOGVwTU1FX0ttTnhBMDFtMEV1Tm9wTWY0eU9XR0hnNmoycVlCdlZSa09wUzJHQ2lDdTVZcWtOQ1ZrOTBudkU2ZndpOEJhcU1IbXY1VjJ6VS14TEdGcw?oc=5",
+   "time": "2026-12-25 16:45",
+   "ts": 1798188300000,
+   "source": "Google News · 21财经",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -231,42 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "2026 加密 ETF 大洗牌：近百亿美元撤离 BTC 和 ETH",
-   "url": "https://www.chaincatcher.com/article/2315445",
-   "time": "2026-12-25 16:00",
-   "ts": 1798185627000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 突破 50000 美元",
-   "url": "https://www.chaincatcher.com/article/2315443",
-   "time": "2026-12-25 15:51",
-   "ts": 1798185065000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "对话Benjamin Cowen：比特币或已进入“失落的十年”，2027年难创新高但有望复苏",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4WXBXSHRsNjlLWm1ZVzFZLTZ6NlBBN2llWC1HMjBtc2tlRlJjMkhpZjV4SlFvUU8wMm5JZk9SLUF2T3NnNU1nb2MzTnI1VlZhbHpDTWIxMElhX0lEbjBPbmxxRk0wb1VVUU9ER0lHd2NwZVJDakUtT2owWVN0UTg?oc=5",
-   "time": "2026-12-25 15:46",
-   "ts": 1798184789000,
-   "source": "Google News · PANews",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币逼近5万美元，加密货币延续圣诞节反弹行情 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MYmJNbGxiR3ZhWVljNmpvZGdFd2RsT0tGaDM1bXprT092RXU2bmc0Uk1lQUZBSGZBUjhXaEpvbjVRS3RZVGJJeFJvMlhSUUZMaGtsV0NBdVhja2E5Wm50T3pyQ2VUSG9UQWJzQjc2RXprdzA?oc=5",
-   "time": "2026-12-25 15:39",
-   "ts": 1798184372000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-25 14:00",
@@ -281,15 +290,6 @@
    "time": "2026-12-25 09:49",
    "ts": 1798163340000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "The year in data: 5 charts that show how crypto changed in 2026",
-   "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
-   "time": "2026-12-25 04:01",
-   "ts": 1798142462000,
-   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   }
