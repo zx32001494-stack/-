@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>五号 · 主流币趋势全仓引擎 v4.1 · 纸面 100U</title>
+<title>五号 · 资金费率反拥挤趋势引擎 v4.2 · 纸面 100U</title>
 <link rel="stylesheet" href="css/app.css?v=20261225-scifi1" />
 <script src="vendor/lightweight-charts-5.0.9.global.js"></script>
 <script src="config.js?v=20261225-scifi1"></script>
@@ -24,13 +24,13 @@
       </div>
       <div>
         <div class="title-row">
-          <h1>五号 · 主流币趋势全仓引擎 v4.1</h1>
+          <h1 id="pageTitle">五号 · 资金费率反拥挤趋势引擎 v4.2</h1>
           <span class="chip chip-cyan">全自动 · 死机器</span>
           <span class="chip chip-violet">纸面 100U</span>
-          <span class="chip chip-green">单仓 8x 全仓</span>
+          <span class="chip chip-green" id="sizeChip">25% 仓位 / 40x（等效 10x 净敞口）</span>
         </div>
         <p class="sub">
-          CORE4 主流币 BTC/ETH/SOL/XRP · 4H 顺势 + 1H 放量压缩突破 · 无小止盈纯趋势吊灯追踪 · 共享单仓最高 8x 全仓 · 0 爆仓 · 仅公共行情
+          CORE4 主流币 BTC/ETH/SOL/XRP · 4H 顺势 + 1H 放量压缩突破 · OKX 资金费率反拥挤过滤 · 无小止盈纯趋势吊灯追踪 · 共享单仓 25% 仓位 × 40x（等效 10x 净敞口）· 0 爆仓 · 仅公共行情
         </p>
       </div>
     </div>
@@ -66,7 +66,7 @@
     <div class="kpi glass">
       <div class="kpi-k">最大回撤 / 持仓上限</div>
       <div class="kpi-v mono" id="kpiDd">0.00%</div>
-      <div class="kpi-s mono">单仓 8x 全仓 · 吊灯移动追踪 · 最长持仓 14 天</div>
+      <div class="kpi-s mono" id="kpiSize">25% 仓位 / 40x（等效 10x 净敞口）· 吊灯移动追踪 · 最长持仓 14 天</div>
     </div>
   </section>
 
@@ -91,6 +91,20 @@
       <div class="hud-k">实测手续费 0.10% RT · 样本外验证</div>
       <div class="bt-row mono" id="btMini">OOS(38.6天): +106.82U (+2.77U/天) · 19笔 · 胜率73.7% · 回撤44.9% · 0强平</div>
       <div class="hud-s mono" id="btSub">近13天 +41.02U (+3.18U/天, 胜率85.7%, DD 22.7%) · 0.12%压力 +100.72U</div>
+    </div>
+  </section>
+
+
+  <section class="panel glass" id="fundingPanel">
+    <div class="panel-head">
+      <div class="panel-title">资金费率反拥挤过滤 <span class="muted">(OKX 8H 已结算 · 168小时滚动 z 分数)</span></div>
+      <span class="mono muted" id="fundRule">多头 fr_z &gt; +1.0 拦截 · 空头 fr_z &lt; -1.0 拦截 · 多币同时触发选最不拥挤</span>
+    </div>
+    <div class="table-wrap">
+      <table class="hud-table">
+        <thead><tr><th>合约</th><th>fr_z</th><th>最近结算费率</th><th>结算时间 (北京)</th><th>做多</th><th>做空</th><th>数据状态</th></tr></thead>
+        <tbody id="fundBody"><tr><td colspan="7" class="empty">资金费率加载中</td></tr></tbody>
+      </table>
     </div>
   </section>
 
@@ -175,6 +189,6 @@
   </section>
 </div>
 
-<script src="js/app.js?v=20261225-scifi1"></script>
+<script src="js/app.js?v=20261226-funding1"></script>
 </body>
 </html>

@@ -83,7 +83,7 @@
     var regEl = $('chartReg');
     regEl.textContent = ev.regimeCn || '扫描中';
     regEl.className = 'reg-pill ' + (ev.regime || 'range');
-    $('chartLev').textContent = (ev.maxLev || 50) + 'x 最高杠杆';
+    $('chartLev').textContent = (snap && snap.sizingLabel) ? snap.sizingLabel : '25% 仓位 / 40x（等效 10x 净敞口）';
     $('cfDir').textContent = ev.d1h > 0 ? '多头 ↑' : (ev.d1h < 0 ? '空头 ↓' : '震荡 ↔');
     $('cfAdx').textContent = ev.adx5 !== undefined ? ev.adx5 : '--';
     $('cfAtr').textContent = (ev.atrPct !== undefined ? ev.atrPct : '--') + '%';
@@ -119,7 +119,7 @@
         '<div><div class="w-top"><span class="w-sym">' + w.symbol + '</span>' +
         '<span class="w-cat">' + (w.category === 'crypto' ? '主流币' : '美股') + '</span>' +
         '<span class="reg-pill ' + w.regime + '">' + w.regimeCn + '</span></div>' +
-        '<div class="w-note">' + (w.note || '监听中') + ' · 量比 ' + w.volRatio + 'x · ' + w.maxLev + 'x</div>' +
+        '<div class="w-note">' + (w.note || '监听中') + ' · 量比 ' + w.volRatio + 'x · fr_z ' + (w.frZ === null || w.frZ === undefined ? '--' : fmtSign(w.frZ, 2)) + '</div>' +
         '<div class="box-bar" title="3H震荡箱体位置 ' + w.boxPos + '%"><div class="box-fill" style="left:' + posLeft + '%"></div></div></div>' +
         '<div><div class="w-px">' + fmtPx(w.price) + '</div>' +
         '<div class="w-px ' + chgCls + '" style="font-size:11.5px">' + fmtSign(w.chg24h, 2) + '%</div></div></div>';
@@ -128,39 +128,65 @@
       el.addEventListener('click', function () { loadChart(el.dataset.sym); });
     });
   }
+  function renderFunding() {
+    var body = $('fundBody');
+    if (!body) return;
+    var fg = (snap && snap.fundingGate) || null;
+    if (!fg || !fg.coins) { body.innerHTML = '<tr><td colspan="7" class="empty">资金费率加载中</td></tr>'; return; }
+    if (fg.rule && $('fundRule')) $('fundRule').textContent = fg.rule;
+    body.innerHTML = Object.keys(fg.coins).map(function (k) {
+      var c = fg.coins[k];
+      var z = (c.frZ === null || c.frZ === undefined) ? '--' : fmtSign(c.frZ, 2);
+      var rate = (c.lastRate === null || c.lastRate === undefined) ? '--' : (Number(c.lastRate) * 100).toFixed(4) + '%';
+      var lg = c.frZ === null || c.frZ === undefined ? '<span class="muted">数据缺失·不开仓</span>' : (c.longBlocked ? '<span class="neg">过热拦截</span>' : '<span class="pos">允许</span>');
+      var sh = c.frZ === null || c.frZ === undefined ? '<span class="muted">数据缺失·不开仓</span>' : (c.shortBlocked ? '<span class="neg">过冷拦截</span>' : '<span class="pos">允许</span>');
+      var st = c.error ? ('<span class="neg">接口异常·用缓存</span>') : (c.stale ? '<span class="muted">缓存</span>' : '<span class="pos">实时</span>');
+      return '<tr><td><b>' + k + '</b></td><td class="mono">' + z + '</td><td class="mono">' + rate + '</td><td class="mono">' + (c.lastSettled || '--') + '</td><td>' + lg + '</td><td>' + sh + '</td><td>' + st + '</td></tr>';
+    }).join('');
+  }
   function render() {
     if (!snap) return;
     var acc = snap.account || {};
     var rt = snap.runtime || {};
-    $('liveDot').className = 'pulse-dot' + (rt.error ? ' err' : '');
-    $('liveLabel').textContent = rt.error ? '重连中' : (CFG.isLocal ? '本机实时直连' : '云端快照同步');
-    $('cyclePill').textContent = 'SCAN #' + (rt.cycle || 0);
+    $('liveDot').className = 'pulse-dot' + ((rt.error || snap.error) ? ' err' : '');
+    $('liveLabel').textContent = (rt.error || snap.error) ? '重连中' : (CFG.isLocal ? '本机实时直连' : '云端快照同步');
+    $('cyclePill').textContent = 'SCAN #' + (rt.cycle || snap.cycle || 0);
     $('snapTime').textContent = '最新快照: ' + (snap.generatedAt || '--');
-    $('kpiEquity').textContent = Number(acc.equity || 100).toFixed(2) + ' U';
+    $('kpiEquity').textContent = Number(acc.equity !== undefined ? acc.equity : (snap.equity || 0)).toFixed(2) + ' U';
     var netEl = $('kpiNet');
-    netEl.textContent = '净收益 ' + fmtSign(acc.netPnl, 2) + ' U (' + fmtSign(acc.netPct, 2) + '%)';
-    netEl.className = 'kpi-s mono ' + ((acc.netPnl || 0) >= 0 ? 'pos' : 'neg');
+    var netV = acc.netPnl !== undefined ? acc.netPnl : (snap.net || 0); var baseV = Number(snap.base || 100);
+    netEl.textContent = '净收益 ' + fmtSign(netV, 2) + ' U (' + fmtSign(acc.netPct !== undefined ? acc.netPct : netV / baseV * 100, 2) + '%)';
+    netEl.className = 'kpi-s mono ' + ((netV || 0) >= 0 ? 'pos' : 'neg');
     var rEl = $('kpiRealized');
-    rEl.textContent = fmtSign(acc.realized, 2) + ' U';
-    rEl.className = 'kpi-v mono ' + ((acc.realized || 0) >= 0 ? 'pos' : 'neg');
-    $('kpiFloat').textContent = '浮盈 ' + fmtSign(acc.floating, 2) + ' U · 手续费 ' + Number(acc.fees || 0).toFixed(2) + ' U';
-    $('kpiWr').textContent = Number(acc.winRate || 0).toFixed(1) + '%';
-    $('kpiWl').textContent = (acc.wins || 0) + ' 胜 / ' + (acc.losses || 0) + ' 负 · 持仓 ' + (acc.openCount || 0) + '/' + (acc.maxOpen || 3);
-    $('kpiDd').textContent = Number(acc.maxDdPct || 0).toFixed(2) + '%';
+    var realV = acc.realized !== undefined ? acc.realized : (snap.realized || 0);
+    rEl.textContent = fmtSign(realV, 2) + ' U';
+    rEl.className = 'kpi-v mono ' + ((realV || 0) >= 0 ? 'pos' : 'neg');
+    $('kpiFloat').textContent = '浮盈 ' + fmtSign(acc.floating !== undefined ? acc.floating : snap.floating, 2) + ' U · 手续费 ' + Number(acc.fees !== undefined ? acc.fees : (snap.fees || 0)).toFixed(2) + ' U';
+    $('kpiWr').textContent = Number(acc.winRate !== undefined ? acc.winRate : (snap.wr || 0)).toFixed(1) + '%';
+    $('kpiWl').textContent = (acc.wins !== undefined ? acc.wins : (snap.wins || 0)) + ' 胜 / ' + (acc.losses !== undefined ? acc.losses : (snap.losses || 0)) + ' 负 · 持仓 ' + (acc.openCount !== undefined ? acc.openCount : (snap.openCount || 0)) + '/' + (acc.maxOpen || snap.maxPos || 1);
+    $('kpiDd').textContent = Number(acc.maxDdPct !== undefined ? acc.maxDdPct : (snap.maxDd || 0)).toFixed(2) + '%';
     var rs = snap.regimeSummary || {};
+    if (!snap.regimeSummary && snap.regimes) { rs = { counts: snap.regimes }; }
     var cnt = rs.counts || {};
     $('regimeDom').textContent = rs.dominant || '扫描中';
     $('cntUp').textContent = cnt.uptrend || 0;
     $('cntDn').textContent = cnt.downtrend || 0;
     $('cntRng').textContent = cnt.range || 0;
-    if (snap.backtest && snap.backtest.OOS) {
+    if (snap.version && $('pageTitle')) { $('pageTitle').textContent = '五号 · 资金费率反拥挤趋势引擎 ' + String(snap.version).split('-')[0]; document.title = '五号 · ' + snap.version + ' · 纸面 100U'; }
+    if (snap.sizingLabel) { if ($('sizeChip')) $('sizeChip').textContent = snap.sizingLabel; if ($('kpiSize')) $('kpiSize').textContent = snap.sizingLabel + ' · 吊灯移动追踪 · 最长持仓 14 天'; }
+    renderFunding();
+    if (snap.backtest && snap.backtest.windows && snap.backtest.windows.OOS_38d) {
+      var wo = snap.backtest.windows.OOS_38d, wf = snap.backtest.windows.FRESH_13d || {};
+      $('btMini').textContent = 'OOS(38.6天): ' + fmtSign(wo.net, 2) + 'U (' + fmtSign(wo.d1_mean, 2) + 'U/天) · ' + wo.trades + '笔 · 胜率' + wo.wr + '% · 回撤' + wo.dd_pct + '% · 0强平';
+      $('btSub').textContent = '近13天 ' + fmtSign(wf.net, 2) + 'U (' + fmtSign(wf.d1_mean, 2) + 'U/天, 胜率' + wf.wr + '%, 回撤' + wf.dd_pct + '%) · 0.12%压力 ' + fmtSign(wo.stress_net, 2) + 'U';
+    } else if (snap.backtest && snap.backtest.OOS) {
       var o = snap.backtest.OOS, i = snap.backtest.IS, v = snap.backtest.VAL;
       $('btMini').textContent = 'OOS(' + o.window + '): ' + fmtSign(o.net, 2) + 'U · ' + o.trades + '笔 · 胜率' + o.winRate + '% · 回撤' + o.dd + '% · 均持' + o.avgHoldMin + 'm';
       $('btSub').textContent = 'IS ' + fmtSign(i.net, 2) + 'U (' + i.winRate + '%, DD ' + i.dd + '%) · VAL ' + fmtSign(v.net, 2) + 'U (' + v.winRate + '%, DD ' + v.dd + '%) · 0.12%压力 ' + fmtSign(o.netStress12, 2) + 'U';
     }
     renderWatch();
     var open = snap.open || [];
-    $('openMeta').textContent = open.length + ' / ' + (acc.maxOpen || 3) + ' 槽位';
+    $('openMeta').textContent = open.length + ' / ' + (acc.maxOpen || snap.maxPos || 1) + ' 槽位';
     var nowMs = Date.now();
     $('openBody').innerHTML = open.length ? open.map(function (p) {
       var leftMin = Math.max(0, Math.round(((p.deadlineMs || nowMs) - nowMs) / 60000));
