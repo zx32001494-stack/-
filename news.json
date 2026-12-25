@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 23:10",
- "generatedAtMs": 1798211422541,
- "lastAttempt": "2026-12-25 23:10",
- "lastAttemptMs": 1798211422541,
+ "generatedAt": "2026-12-25 23:20",
+ "generatedAtMs": 1798212028769,
+ "lastAttempt": "2026-12-25 23:20",
+ "lastAttemptMs": 1798212028769,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 636
+   "count": 635
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "加密财库模式年度回顾：部分退出囤币战略，头部企业转向资产收益",
+   "url": "https://www.chaincatcher.com/article/2315507",
+   "time": "2026-12-25 23:17",
+   "ts": 1798211871000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
@@ -273,15 +282,6 @@
    "ts": 1798205501000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "阿联酋“间谍亲王”支持的投资者清退特朗普家族拟议加密银行 49% 股权",
-   "url": "https://www.chaincatcher.com/article/2315493",
-   "time": "2026-12-25 21:22",
-   "ts": 1798204967000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
