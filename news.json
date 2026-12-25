@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 10:56",
- "generatedAtMs": 1798167373466,
- "lastAttempt": "2026-12-25 10:56",
- "lastAttemptMs": 1798167373466,
+ "generatedAt": "2026-12-25 11:06",
+ "generatedAtMs": 1798167978161,
+ "lastAttempt": "2026-12-25 11:06",
+ "lastAttemptMs": 1798167978161,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 659
+   "count": 660
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "RootData：ZETA 将于一周后解锁价值约 100 万美元的代币",
+   "url": "https://www.chaincatcher.com/article/2315399",
+   "time": "2026-12-25 11:00",
+   "ts": 1798167605000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Arthur Hayes 谈资产配置，一半加密、一半黄金",
@@ -255,15 +264,6 @@
    "ts": 1798163019000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "2026年加密股：普通加密股跌59%",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWHpwcENlTExFRDNvalNLd0lNWFVNaGxGcmZNdWVJRXlPZ19yTHJaaHNob2xwdEVub0dneUt1WVBFR0RLNFZBM09vSmx6ZG56WG1PMThRSzdidnd4eTdzZHVHbnhjWFp0dHZHNFRlczNOajFXM3hsQVRsdGp6N25qaHRkVXladFE3Mm0ya3lMUEZuNm9qWXBv?oc=5",
-   "time": "2026-12-25 09:42",
-   "ts": 1798162943000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
    "kind": "news"
   },
   {
