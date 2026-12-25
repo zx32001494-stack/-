@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 21:20",
- "generatedAtMs": 1798204812811,
- "lastAttempt": "2026-12-25 21:20",
- "lastAttemptMs": 1798204812811,
+ "generatedAt": "2026-12-25 21:30",
+ "generatedAtMs": 1798205417377,
+ "lastAttempt": "2026-12-25 21:30",
+ "lastAttemptMs": 1798205417377,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 652
+   "count": 650
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "阿联酋“间谍亲王”支持的投资者清退特朗普家族拟议加密银行 49% 股权",
+   "url": "https://www.chaincatcher.com/article/2315493",
+   "time": "2026-12-25 21:22",
+   "ts": 1798204967000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：Coinbase 攻击者关联 80 个地址转移 8601 万美元，追踪钱包持有 8641 万美元资产",
    "url": "https://www.chaincatcher.com/article/2315492",
    "time": "2026-12-25 21:17",
@@ -245,15 +254,6 @@
    "time": "2026-12-25 19:49",
    "ts": 1798199389000,
    "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Ripple 正推进 XRP 抗量子迁移，ML-DSA-44 等 4 种方案已在 AlphaNet 运行",
-   "url": "https://www.chaincatcher.com/article/2315480",
-   "time": "2026-12-25 19:38",
-   "ts": 1798198690000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
