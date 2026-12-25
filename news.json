@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 10:46",
- "generatedAtMs": 1798166764455,
- "lastAttempt": "2026-12-25 10:46",
- "lastAttemptMs": 1798166764455,
+ "generatedAt": "2026-12-25 10:56",
+ "generatedAtMs": 1798167373466,
+ "lastAttempt": "2026-12-25 10:56",
+ "lastAttemptMs": 1798167373466,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 655
+   "count": 659
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Arthur Hayes 谈资产配置，一半加密、一半黄金",
+   "url": "https://www.chaincatcher.com/article/2315392",
+   "time": "2026-12-25 10:52",
+   "ts": 1798167163000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "加密隐私层 Umbra 底层协议 Nimbus 完成后量子升级",
+   "url": "https://www.chaincatcher.com/article/2315391",
+   "time": "2026-12-25 10:51",
+   "ts": 1798167061000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "加密政策每日观察：美国财政部敲定《GENIUS Act》最终规则，设立州级监管“实质相似”标准与 12 个月安全港",
    "url": "https://www.chaincatcher.com/article/2315387",
    "time": "2026-12-25 10:43",
@@ -245,24 +263,6 @@
    "time": "2026-12-25 09:42",
    "ts": 1798162943000,
    "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "过去 12 个月超 7 万枚沉睡 BTC 发生转移，价值约 33.18 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315373",
-   "time": "2026-12-25 09:35",
-   "ts": 1798162550000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密项目 Voyager 宣布永久关闭：代币不再发行且预售资金不予退款",
-   "url": "https://www.chaincatcher.com/article/2315371",
-   "time": "2026-12-25 09:15",
-   "ts": 1798161346000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
