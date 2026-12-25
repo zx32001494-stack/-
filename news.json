@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 06:38",
- "generatedAtMs": 1798238296616,
- "lastAttempt": "2026-12-26 06:38",
- "lastAttemptMs": 1798238296616,
+ "generatedAt": "2026-12-26 07:07",
+ "generatedAtMs": 1798240076618,
+ "lastAttempt": "2026-12-26 07:07",
+ "lastAttemptMs": 1798240076618,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 599
+   "count": 595
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 2,
   "bear": 7,
-  "neutral": 11,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "交易员评估 ETF 资金流入连续性及其对资金流风险的影响，以太坊价格走高",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWZmdzJTUnVWTWU4VzhnR1NubzN2TjVMaTJvNVFmTXpPYzRiVTFRX0hjcnJKalYyaVFwVC1mQ3VTZmV4X2RIYU5lMU9WaXpIMlo5RFpxUlVBaGkyeWI4QU9fQ1NLY2dLZ3h2bmNvdUotdjRaZDRnS2EzS3owdDlXSHcxQ2dka1l6dnFpeUctWnN6anozckFR?oc=5",
+   "time": "2026-12-26 06:41",
+   "ts": 1798238509000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "美国与中国维持贸易休战，政策不确定性降低，推动比特币上涨",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaENQTmZnVG5CTE5jMnZkMnZKS0gzSFFuSUs1MlgzeGVMa0J1VEx6QXoyZHR3RlZYWXNmeHMxUTdHYUJaa0k0a1piV2l6MlJ0WXpIY1VyUlltMjdwbzlfOFZLT0xkUlJTUHVmV1VaTl9iVEEyeXBqRU1PYUtnaXZ3Y0xlVkFCRDFjb0Zrbld3UTRLNWpkUVc4bU9ZVjJCWVk?oc=5",
+   "time": "2026-12-26 06:31",
+   "ts": 1798237863000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
@@ -267,30 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "今夜，大幅拉升！6.83万人爆仓！两大消息，突袭比特币",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QOVBKc1VFbmJhTU52dW1IX3otM2FDWFBFTDZYUGd2TWJjSlRkR2QxQy1SLUR0bkdvSXMzVGpuNHJkUTFpdlRGMGdhd3NKNlUtZGJ6V1RiQkxlVHVhSEV0eA?oc=5",
-   "time": "2026-12-25 21:57",
-   "ts": 1798207051000,
-   "source": "Google News · 证券之星",
+   "title": "今夜大幅拉升，6.83万人爆仓，两大消息突袭比特币",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zOTZuZDVwTjRVQlBNUFdoYThJbzBOZThhZXJxQzc1cTNscFR5VVlZemFrUlBQVC11RE5HVWh6dWVqZUVmaUdLanBpMXo5M3JE?oc=5",
+   "time": "2026-12-25 21:59",
+   "ts": 1798207156000,
+   "source": "Google News · 凤凰网财经",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Binance Wallet 推出跨链桥保护计划，初始预算 100 万美元",
-   "url": "https://www.chaincatcher.com/article/2315497",
-   "time": "2026-12-25 21:56",
-   "ts": 1798207003000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：过去 1 小时 Binance 净流入 7,821.4 万 USDT",
-   "url": "https://www.chaincatcher.com/article/2315495",
-   "time": "2026-12-25 21:44",
-   "ts": 1798206244000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
