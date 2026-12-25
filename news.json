@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 19:30",
- "generatedAtMs": 1798198226478,
- "lastAttempt": "2026-12-25 19:30",
- "lastAttemptMs": 1798198226478,
+ "generatedAt": "2026-12-25 19:40",
+ "generatedAtMs": 1798198831435,
+ "lastAttempt": "2026-12-25 19:40",
+ "lastAttemptMs": 1798198831435,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 653
+   "count": 652
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏多",
   "bull": 7,
-  "bear": 3,
-  "neutral": 11,
+  "bear": 4,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Ripple 正推进 XRP 抗量子迁移，ML-DSA-44 等 4 种方案已在 AlphaNet 运行",
+   "url": "https://www.chaincatcher.com/article/2315480",
+   "time": "2026-12-25 19:38",
+   "ts": 1798198690000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "分析：约 8000 万美元资产从 Coinbase 提出，疑有企业或银行遭攻击",
+   "url": "https://www.chaincatcher.com/article/2315479",
+   "time": "2026-12-25 19:33",
+   "ts": 1798198391000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "年终盘点之加密货币：华尔街加速拥抱区块链，比特币却跌逾四成！量子安全与机构撤资成2027年考验",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc1VfcTEydm5Yd05VbmhiX3R3WWs5ckhtanB2RnlKbDRYOVZLV2k0eVBHOGtXNzduZ1BsUi1LNDF6bjlLVm8xdmM2NDBvM2I0Ni0yZFBmeVRTNzRuNTF1ajBualllbXNTd3lCQ045SkhBNFBFa3FSU2RhRTlPVE1Kd3hhYS1Na0dLb21KM05mNWVrY2lrTFVSOHdKc1RQbV9sQl9FLU9PMVdJcUxSM2c?oc=5",
+   "time": "2026-12-25 19:30",
+   "ts": 1798198238000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "2026年比特币最佳交易日：空头挤压、国债回购与量子利好",
@@ -226,33 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2315470",
    "time": "2026-12-25 18:05",
    "ts": 1798193133000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某钱包从 Coinbase 提出约 8000 万美元资产并兑换 ETH 和 DAI",
-   "url": "https://www.chaincatcher.com/article/2315468",
-   "time": "2026-12-25 17:59",
-   "ts": 1798192783000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "3.58万枚沉睡比特币集体苏醒！仅2.3%流入交易所，抛售警报未拉响",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5wTTg1OGtXcUtydy1UMi1mNWRvWFRtWE41QUR5dlhwemxiQVRFUk1seU5GcXprMm1HUEhVazgtdTNrUVJPRXdJ?oc=5",
-   "time": "2026-12-25 17:53",
-   "ts": 1798192415000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Adam Back 谈比特币后量子地址，建议增加 Schnorr 支持",
-   "url": "https://www.chaincatcher.com/article/2315467",
-   "time": "2026-12-25 17:47",
-   "ts": 1798192048000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
