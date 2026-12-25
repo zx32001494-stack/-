@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 19:00",
- "generatedAtMs": 1798196412885,
- "lastAttempt": "2026-12-25 19:00",
- "lastAttemptMs": 1798196412885,
+ "generatedAt": "2026-12-25 19:10",
+ "generatedAtMs": 1798197018095,
+ "lastAttempt": "2026-12-25 19:10",
+ "lastAttemptMs": 1798197018095,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 8,
-  "bear": 2,
+  "bull": 7,
+  "bear": 3,
   "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Hyperliquid 地址 0xf51763...c032 平掉 BTC 多单 437.922 枚，名义价值 2,198.35 万美元",
+   "url": "https://www.chaincatcher.com/article/2315477",
+   "time": "2026-12-25 19:08",
+   "ts": 1798196931000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币重返48000美元，较历史高点振幅近7成，美国相关ETF年内遭抛售超70亿美元，华尔街大幅下调明年预期",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ2NhTHlmMmhaWHNJSzdtYkdBOVBGTmhWWFc5VzEzZ0txTnJRR29ORjNWM3FJT1VYQl9uNGgwdTRpZ1BNZU9jVUNqblBEWnVFaXlWdVJ4d1diYktWa0FROXhWMU1ycU9TVWpnUGZnTkdFUF9hc3pxMlNjUkZ0d2tabjJB?oc=5",
+   "time": "2026-12-25 19:01",
+   "ts": 1798196460000,
+   "source": "Google News · 新浪网",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币能否在2027年复苏？答案取决于后量子解决方案",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSHR0ZUJ4UlNzMnU3bWNQZ0tZVUJhbFB3dUw4OVpNNDR1NUtYVHZNcloyUDRwQVpMYld6d0pIVWdKTzd3U0I3QnVrcVdKRWNyNFlHcVkxcENUdmZFUGl0cGVITzViQnc2bm16NWp2SEhXclhQTGZGcU5jbzJHRTU2QXBEdTFpVDE0Zkpv?oc=5",
+   "time": "2026-12-25 19:00",
+   "ts": 1798196400000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "某以太坊早期巨鲸花费 3000 万 USDT 买入 18367 枚 ETH",
@@ -237,33 +264,6 @@
    "ts": 1798191593000,
    "source": "Google News · PANews",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币暴涨突破5万美元后闪回！48,440美元才是多头的真正大考",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5hdGppUUVOTnFsYzVZMTQydE5qSUh3TVRDU2p2b3c5T20tZVpKdGhYTG5kRkstNDB2SkRlcmR6Q3I2NVQ1N2Nr?oc=5",
-   "time": "2026-12-25 17:37",
-   "ts": 1798191457000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "阿根廷税务机构更新金融账户信息交换规则：将电子货币、央行数字货币及部分间接加密资产投资纳入申报范围",
-   "url": "https://www.chaincatcher.com/article/2315461",
-   "time": "2026-12-25 17:11",
-   "ts": 1798189907000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData：EIGEN 将于一周后解锁价值约 274 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2315457",
-   "time": "2026-12-25 17:00",
-   "ts": 1798189205000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
