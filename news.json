@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 12:43",
- "generatedAtMs": 1798173829184,
- "lastAttempt": "2026-12-25 12:43",
- "lastAttemptMs": 1798173829184,
+ "generatedAt": "2026-12-25 13:38",
+ "generatedAtMs": 1798177139829,
+ "lastAttempt": "2026-12-25 13:38",
+ "lastAttemptMs": 1798177139829,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 654
+   "count": 652
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,14 +33,23 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 2,
-  "bear": 2,
-  "neutral": 15,
+  "overall": "偏多",
+  "bull": 7,
+  "bear": 3,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
+  {
+   "title": "关于 Butter Network 安全事件的声明",
+   "url": "https://www.okx.com/zh-hans-sg/help/statement-on-the-butter-network-security-incident",
+   "time": "2026-12-25 12:44",
+   "ts": 1798173867346,
+   "source": "OKX 公告 · Web3",
+   "judge": "中性",
+   "kind": "okx"
+  },
   {
    "title": "欧易关于 ZENT、DEGEN、SCR 现货下线的公告",
    "url": "https://www.okx.com/zh-hans-sg/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
@@ -123,13 +132,67 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
-   "time": "2026-12-02 16:00",
-   "ts": 1796198422056,
-   "source": "OKX 公告 · 下线",
+   "title": "比特币第四季度下跌 46.1%，创 2022 年第二季度以来最大季度跌幅",
+   "url": "https://www.chaincatcher.com/article/2315421",
+   "time": "2026-12-25 13:22",
+   "ts": 1798176178000,
+   "source": "链捕手",
    "judge": "偏空",
-   "kind": "okx"
+   "kind": "news"
+  },
+  {
+   "title": "以太坊现货 ETF 昨日总净流入 3640 万美元",
+   "url": "https://www.chaincatcher.com/article/2315397",
+   "time": "2026-12-25 13:15",
+   "ts": 1798175702000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "美国 XRP 现货 ETF 单日总净流入 443.63 万美元",
+   "url": "https://www.chaincatcher.com/article/2315420",
+   "time": "2026-12-25 13:06",
+   "ts": 1798175201000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "美国 SOL 现货 ETF 单日总净流入 410.76 万美元",
+   "url": "https://www.chaincatcher.com/article/2315419",
+   "time": "2026-12-25 13:06",
+   "ts": 1798175200000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币跌了一半，这五只加密股票却上涨超 20%",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5dldmWTlLT19DTWJuWGZVMFFfNDlObUhlOVhMMFhSX3ZWMklJdDE4QzBKcXFsOGpsS0IwZmFuMEs5UXY1RnVQMC1R?oc=5",
+   "time": "2026-12-25 13:04",
+   "ts": 1798175046000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "美国 SOL 现货 ETF 昨日总净流入 410.764 万美元",
+   "url": "https://www.chaincatcher.com/article/2315398",
+   "time": "2026-12-25 13:00",
+   "ts": 1798174803000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊执行客户端 ethrex 发布 v35.0 版本：主网全节点约 170 GiB",
+   "url": "https://www.chaincatcher.com/article/2315418",
+   "time": "2026-12-25 12:57",
+   "ts": 1798174679000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Arthur Hayes：以太坊是 DeFi 安全层，上层应用估值上升将推动 ETH 上涨",
@@ -191,69 +254,6 @@
    "time": "2026-12-25 11:18",
    "ts": 1798168680000,
    "source": "Google News · 财联社",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget PoolX 将上线 STRATO 锁仓活动，锁仓 BTC 解锁 11 万枚 STRATO",
-   "url": "https://www.chaincatcher.com/article/2315402",
-   "time": "2026-12-25 11:11",
-   "ts": 1798168312000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData：ZETA 将于一周后解锁价值约 100 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2315399",
-   "time": "2026-12-25 11:00",
-   "ts": 1798167605000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Arthur Hayes 谈资产配置，一半加密、一半黄金",
-   "url": "https://www.chaincatcher.com/article/2315392",
-   "time": "2026-12-25 10:52",
-   "ts": 1798167163000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密隐私层 Umbra 底层协议 Nimbus 完成后量子升级",
-   "url": "https://www.chaincatcher.com/article/2315391",
-   "time": "2026-12-25 10:51",
-   "ts": 1798167061000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密政策每日观察：美国财政部敲定《GENIUS Act》最终规则，设立州级监管“实质相似”标准与 12 个月安全港",
-   "url": "https://www.chaincatcher.com/article/2315387",
-   "time": "2026-12-25 10:43",
-   "ts": 1798166603000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Remixpoint 再斥资 4,000 万日元购入 5.22 枚 BTC，The Smarter Web Company 比特币持仓升至 2,120.72 枚",
-   "url": "https://www.chaincatcher.com/article/2315386",
-   "time": "2026-12-25 10:42",
-   "ts": 1798166520000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密市场普涨，PayFi 板块领涨超 6%，BTC 逼近 5 万美元",
-   "url": "https://www.chaincatcher.com/article/2315385",
-   "time": "2026-12-25 10:41",
-   "ts": 1798166490000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
