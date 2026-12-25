@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 00:17",
- "generatedAtMs": 1798215470128,
- "lastAttempt": "2026-12-26 00:17",
- "lastAttemptMs": 1798215470128,
+ "generatedAt": "2026-12-26 01:12",
+ "generatedAtMs": 1798218768810,
+ "lastAttempt": "2026-12-26 01:12",
+ "lastAttemptMs": 1798218768810,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 628
+   "count": 622
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -36,7 +36,7 @@
   "overall": "偏空",
   "bull": 3,
   "bear": 5,
-  "neutral": 13,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Fred Krueger指出，自2010年以来，比特币已上涨逾1,000,000倍",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTFVBOXJLaGVQeWhmRmM3WDdCSk14bHBzcldvLXRPcmxtbkZLOGh4VzRQa0JDVGI0bEVEOHhkUzkxZ2E3X3hVSVU2cWxKNHVTb0NOZkpNTmFOSkN2RnRKbVZJYnBZRUl2bGlSekZreWdxcHBrYlZIS3J3RzNOQmFLVGdQQkxBVUFRbEFTNG94aF9lRThfQXRDbEtn?oc=5",
+   "time": "2026-12-26 00:52",
+   "ts": 1798217539000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
@@ -258,24 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币暴涨突破5万美元大关！巨鲸15天狂扫8万枚BTC",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5aUHJDOTlGeC1GZkpFcGlrUFZtRktaWEZubjdqdlFqMk9TT1hYMFVIeDRRWEY3T1RnMHVIT0NmLVRRUHY4SWZj?oc=5",
-   "time": "2026-12-25 21:39",
-   "ts": 1798205953000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "受制裁的俄罗斯银行巨头Sberbank向所有客户开放比特币交易- 数字货币/ 区块链",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoSFRhRG1EeGFGb3VLTHFlZXY4dTU0Q0ViNS1Kby1kNjdEdXhSdFFSdWJJMFYtMzlqTTZSeDBVZVBUa3lxYjJKOWFpa1R3TXZVb2w3R2FDMDl1N3BVQ25Ybg?oc=5",
-   "time": "2026-12-25 21:34",
-   "ts": 1798205640000,
-   "source": "Google News · cnBeta.COM",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-25 21:33",
@@ -291,6 +282,15 @@
    "ts": 1798205501000,
    "source": "Cointelegraph",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "阿联酋“间谍亲王”支持的投资者清退特朗普家族拟议加密银行 49% 股权",
+   "url": "https://www.chaincatcher.com/article/2315493",
+   "time": "2026-12-25 21:22",
+   "ts": 1798204967000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   }
  ],
