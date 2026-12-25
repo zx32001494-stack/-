@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 10:24",
- "generatedAtMs": 1798165470587,
- "lastAttempt": "2026-12-25 10:24",
- "lastAttemptMs": 1798165470587,
+ "generatedAt": "2026-12-25 10:34",
+ "generatedAtMs": 1798166075269,
+ "lastAttempt": "2026-12-25 10:34",
+ "lastAttemptMs": 1798166075269,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 657
+   "count": 652
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "以太坊后量子签名之争： Circle 力推 ML-DSA ，开发者押注哈希签名",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PdmhNQzJ6bnVNRl8yckNfeUExSEJnSGZsUnRWSkVzUjlHRThsN01zbnlBWC1nSlEtelBaOFU3SVhMOURKVUF5LWV0c01OQQ?oc=5",
+   "time": "2026-12-25 10:22",
+   "ts": 1798165376000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "OKX 永续 ETH 在 1,566.00 美元挂出约 501.4 万美元买单",
@@ -254,15 +263,6 @@
    "time": "2026-12-25 09:01",
    "ts": 1798160463000,
    "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CryptoQuant：目前约有 160 万枚 ETH 排队等待退出质押，价值约 23.4 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315366",
-   "time": "2026-12-25 08:57",
-   "ts": 1798160275000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
