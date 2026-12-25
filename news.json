@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 11:06",
- "generatedAtMs": 1798167978161,
- "lastAttempt": "2026-12-25 11:06",
- "lastAttemptMs": 1798167978161,
+ "generatedAt": "2026-12-25 11:42",
+ "generatedAtMs": 1798170121316,
+ "lastAttempt": "2026-12-25 11:42",
+ "lastAttemptMs": 1798170121316,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 3,
+  "bull": 2,
   "bear": 3,
-  "neutral": 13,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Four Pillars：12 家机构 2026 年加密预测命中率 47%",
+   "url": "https://www.chaincatcher.com/article/2315404",
+   "time": "2026-12-25 11:22",
+   "ts": 1798168949000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitget PoolX 将上线 STRATO 锁仓活动，锁仓 BTC 解锁 11 万枚 STRATO",
+   "url": "https://www.chaincatcher.com/article/2315402",
+   "time": "2026-12-25 11:11",
+   "ts": 1798168312000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "RootData：ZETA 将于一周后解锁价值约 100 万美元的代币",
@@ -246,24 +264,6 @@
    "ts": 1798163269000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "AI 原生链上交易平台 1024EX 完成 200 万美元融资，投后估值达 8000 万美元",
-   "url": "https://www.chaincatcher.com/article/2315376",
-   "time": "2026-12-25 09:46",
-   "ts": 1798163205000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币反弹逼近 5 万美元，ZEC 涨超 14%",
-   "url": "https://www.chaincatcher.com/article/2315375",
-   "time": "2026-12-25 09:43",
-   "ts": 1798163019000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
