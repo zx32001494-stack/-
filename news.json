@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 16:10",
- "generatedAtMs": 1798186206528,
- "lastAttempt": "2026-12-25 16:10",
- "lastAttemptMs": 1798186206528,
+ "generatedAt": "2026-12-25 16:20",
+ "generatedAtMs": 1798186812511,
+ "lastAttempt": "2026-12-25 16:20",
+ "lastAttemptMs": 1798186812511,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
-  "bull": 6,
+  "overall": "中性",
+  "bull": 4,
   "bear": 3,
-  "neutral": 12,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "ETH 近端卖盘更厚，Binance 永续卖盘 3,043.33 万美元，比买盘多 167.98 万美元",
+   "url": "https://www.chaincatcher.com/article/2315450",
+   "time": "2026-12-25 16:17",
+   "ts": 1798186652000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某巨鲸从 Coinbase 提取 274 万枚 upsidedowncat-3 并兑换为 1732 枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2315449",
+   "time": "2026-12-25 16:13",
+   "ts": 1798186429000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ 我去睡了。圣诞快乐。抱歉在这版块里烦到大家了",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVnBqbzN5Tnp0Y2FWLTZfXy1ZcE1OLW9CNmlpaTFKVTNtYjE4V1FpTUZTc0tvSjJQWkZaU0wyUEVlckplaTN3SU90QkVNTlExQmVpNFpLQlhJd2c1OFhyU2YyNFhKbmdEeUtTU0tQek13ZjJhQXFRYUxON2NjUVY4bWxxUEs1MEZZTl8xZmF3TG9mM08zbHV3THlWVFg4dzVCTFhpc0dJQll1T19l?oc=5",
+   "time": "2026-12-25 16:06",
+   "ts": 1798186014000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "15:53:14【比特币站上5万美元关口 过去24小时涨1.48%】",
@@ -228,33 +255,6 @@
    "ts": 1798181119000,
    "source": "Google News · CoinDesk",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$ 要来了 👀",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSXRwZ1AtcGU4T3pKcUhPdmdPaDBITWZieHA4Z3ZCMkp0eUttMllUd29oY0JVRDdfZVpaYUJlemRpeVI5WUdjN1JyME1vclJkczFnWjZlSndGZ2ZGczVXaVdxaEZBdVhUQ3lrNFVwR0pmeUxhMmx5N0tJeHA0ZGRKSlZlSGtrQk92bWc?oc=5",
-   "time": "2026-12-25 14:42",
-   "ts": 1798180921000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币ETF平安夜吸金2.817亿美元，全周净流入却仅760万，被以太坊ETF反超",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1BWlRkdUhfSWJKdU12OUtuNE9aZGVLZTFobXpwNkJ3V3JGMkhSbEltYkNwaWNzLVJvUnRxNm5mN1NmZHJZWWtr?oc=5",
-   "time": "2026-12-25 14:42",
-   "ts": 1798180921000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊价格预测：盘整行情预示可能向上突破 $1,663",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcW1qLXlBb3hqdnphWmozZUxZbWFpc1AtdVJkMVRvVUw0YWxlemE2TGFCb0ZTQ2RXR094UjlRdFY0T1JzZ05sRzdxVVFaMEdRQWxUSjlMVjBwMk1WdENJb2JYblFsZkp1SjlsR0tVUGY4SVJTUmV5THdDSkpPM3A1blZuWndaaGdkdnNCaWpIQVN3OHpjZ1FxcGFtaTJXZnhHWF9qQnhzTQ?oc=5",
-   "time": "2026-12-25 14:21",
-   "ts": 1798179706000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
    "kind": "news"
   },
   {
