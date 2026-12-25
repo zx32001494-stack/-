@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>三号 · Fly 纸面交易台</title>
-<link rel="stylesheet" href="css/app.css?v=20261213-fit" />
+<title>三号 · 按行情状态切策略 · 纸面</title>
+<link rel="stylesheet" href="css/app.css?v=20261225-regime" />
 <script src="vendor/lightweight-charts-5.0.9.global.js"></script>
-<script src="config.js"></script>
+<script src="config.js?v=20261225-regime"></script>
 </head>
 <body>
 <div class="shell">
@@ -14,8 +14,8 @@
     <div class="brand">
       <div class="mark"></div>
       <div>
-        <div class="title-row"><h1>三号 · Fly 专属纸面账户</h1><span class="badge paper">纸面</span><span class="badge fly">vs ChatGPT</span></div>
-        <p class="sub">OKX USDT 永续 · 全仓 · <span id="symCount">239</span> 个合约（全部 OKX U 本位永续，去掉没量的） · 4H 定方向 · 1H 区间突破入场 · 70% 分批 + 保本 + ATR 追踪 · 北京时间</p>
+        <div class="title-row"><h1>三号 · 按行情状态切策略</h1><span class="badge paper">纸面</span><span class="badge fly">regime_switch</span></div>
+        <p class="sub">OKX USDT 永续 · 全仓 · <span id="symCount">239</span> 个合约 · 先判行情状态再换打法（趋势突破 / 震荡回归 / 高波动顺势 / 急跌做空）· 70% 分批 + 保本 + ATR 追踪 · 北京时间</p>
       </div>
     </div>
     <div class="top-meta">
@@ -24,6 +24,16 @@
       <span class="runpill" id="armedPill">—</span>
     </div>
   </header>
+
+  <section class="regime-board" id="regimeBoard">
+    <div class="regime-main">
+      <div class="regime-k">当前主导行情</div>
+      <div class="regime-v" id="regimeDom">—</div>
+      <div class="regime-s" id="regimePlayHint">打法随状态切换 · 纯代码纸面</div>
+    </div>
+    <div class="regime-counts" id="regimeCounts"></div>
+    <div class="regime-note">上涨趋势→突破做多 · 下跌趋势→跌破做空 · 震荡→区间回归 · 高波动→顺势突破 · 急跌→只做空。不含 AI / 实盘下单。</div>
+  </section>
 
   <section class="tiles">
     <article class="tile t-cyan"><div class="tile-k">实时权益</div><div class="tile-v mono" id="eq">—</div><div class="tile-s">起步 <span class="mono" id="base">100</span> U · <span id="ret">—</span></div></article>
@@ -50,11 +60,11 @@
       </div>
       <div id="tv" class="tv"></div>
       <div class="legend mono" id="legend">—</div>
-      <div class="legend2"><span class="lg e"></span>开仓 <span class="lg s"></span>止损 <span class="lg t"></span>分批止盈 <span class="lg r"></span>突破触发位</div>
+      <div class="legend2"><span class="lg e"></span>开仓 <span class="lg s"></span>止损 <span class="lg t"></span>分批止盈 <span class="lg r"></span>突破/区间触发位</div>
     </div>
     <div class="side">
       <div class="card"><div class="card-h">当前持仓 <span class="muted mono" id="openCount">0</span></div><div id="openList" class="poslist"></div></div>
-      <div class="card"><div class="card-h">方向判定（4H 趋势 · 1H 触发）</div><div id="trendList" class="trendlist"></div></div>
+      <div class="card"><div class="card-h">行情状态 · 当前打法</div><div id="trendList" class="trendlist"></div></div>
     </div>
   </section>
 
@@ -69,8 +79,8 @@
     <div class="card"><div class="card-h">回测与样本外（扣费后，100U 起）</div><div id="btBox" class="bt"></div></div>
     <div class="card"><div class="card-h">运行日志</div><div id="logs" class="logs mono"></div></div>
   </section>
-  <footer class="foot">三号为 Fly 独立纸面账户，仅读取 OKX 公共行情，不含任何实盘下单或密钥输入 · 时间均为北京时间 (UTC+8)</footer>
+  <footer class="foot">三号为 Fly 独立纸面账户 · 按行情状态切策略 · 仅读取 OKX 公共行情，不含任何实盘下单或密钥输入 · 时间均为北京时间 (UTC+8)</footer>
 </div>
-<script src="js/app.js?v=20261216-universe"></script>
+<script src="js/app.js?v=20261225-regime"></script>
 </body>
 </html>

@@ -64,3 +64,20 @@ body{background:linear-gradient(rgba(56,189,248,.035) 1px,transparent 1px),linea
 .bt{font-size:.8rem}.bt table{width:100%;border-collapse:collapse}.bt td,.bt th{padding:5px 6px;border-bottom:1px solid rgba(56,189,248,.08);text-align:left}.bt th{color:var(--muted);font-weight:500}
 .logs{max-height:260px;overflow:auto;font-size:.76rem;color:var(--muted);line-height:1.6}
 .foot{margin-top:14px;color:var(--muted);font-size:.74rem;text-align:center}
+
+/* 2026-12-25 regime switch board */
+.regime-board{display:grid;grid-template-columns:240px 1fr;gap:12px;align-items:stretch;margin:10px 0 6px;padding:14px 16px;border-radius:16px;border:1px solid rgba(56,189,248,.3);background:linear-gradient(135deg,rgba(14,30,48,.95),rgba(8,18,32,.92));box-shadow:0 0 0 1px rgba(125,211,252,.05) inset}
+.regime-main{display:flex;flex-direction:column;gap:4px;min-width:0}
+.regime-k{font-size:.72rem;color:var(--muted);letter-spacing:.04em}
+.regime-v{font-size:1.4rem;font-weight:700;color:#7dd3fc}
+.regime-s{font-size:.78rem;color:#a5b4fc}
+.regime-counts{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.regime-chip{border:1px solid rgba(56,189,248,.22);border-radius:999px;padding:4px 10px;font-size:.75rem;background:rgba(7,14,26,.65)}
+.regime-chip b{color:#e2e8f0;margin-right:4px}
+.regime-chip.uptrend{border-color:rgba(52,211,153,.45);color:#6ee7b7}
+.regime-chip.downtrend,.regime-chip.crash{border-color:rgba(251,113,133,.45);color:#fda4af}
+.regime-chip.range{border-color:rgba(251,191,36,.4);color:#fde68a}
+.regime-chip.volatile{border-color:rgba(167,139,250,.45);color:#c4b5fd}
+.regime-note{grid-column:1/-1;font-size:.72rem;color:var(--muted);line-height:1.45;margin-top:2px}
+@media(max-width:820px){.regime-board{grid-template-columns:1fr}}
+.badge.fly{background:rgba(129,140,248,.18);color:#c7d2fe;border:1px solid rgba(129,140,248,.35)}

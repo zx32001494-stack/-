@@ -101,7 +101,7 @@
     const add = (p, color, title, style = 2) => { if (Number.isFinite(num(p))) lines.push(series.createPriceLine({ price: num(p), color, lineWidth: 2, lineStyle: style, axisLabelVisible: true, title })); };
     const tr = (snap.trends || {})[activeSym] || {};
     const pill = $("trendPill");
-    pill.textContent = activeSym + " · " + (tr.label || "—") + (tr.rsi3 != null ? " · RSI3 " + fmt(tr.rsi3, 0) : "");
+    pill.textContent = activeSym + " · " + (tr.regimeCn || tr.label || "—") + (tr.playbookCn ? " · " + tr.playbookCn : "") + (tr.rsi3 != null ? " · RSI3 " + fmt(tr.rsi3, 0) : "");
     pill.className = "trendpill " + (tr.trend > 0 ? "up" : tr.trend < 0 ? "dn" : "");
     const pos = (snap.open || []).find((p) => p.symbol === activeSym);
     if (pos) {
@@ -143,7 +143,34 @@
     $("wr").textContent = g.closed ? fmt(g.winRatePct, 1) + "%" : "—";
     $("wl").textContent = (g.wins || 0) + " 胜 / " + (g.losses || 0) + " 负 · 共 " + (g.closed || 0) + " 笔";
     $("dd").textContent = fmt((g.maxDd || 0) * 100, 2) + "%"; $("peak").textContent = fmt(g.peak);
-    $("armedPill").textContent = snap.runtime && snap.runtime.strategyArmed ? "策略运行中 · 纸面" : "策略未启用";
+    $("armedPill").textContent = snap.runtime && snap.runtime.strategyArmed
+      ? ("按行情切策略 · 纸面" + (snap.strategyName ? "" : ""))
+      : "策略未启用";
+    if (snap.runtime && snap.runtime.strategyArmed && snap.marketRegime && snap.marketRegime.dominantCn) {
+      $("armedPill").textContent = "运行中 · " + snap.marketRegime.dominantCn;
+    }
+    renderRegime();
+  }
+
+  const REGIME_CN = {uptrend:"趋势上涨",downtrend:"趋势下跌",range:"震荡",volatile:"高波动",crash:"急跌",unknown:"数据不足"};
+  function renderRegime() {
+    const mr = (snap && snap.marketRegime) || {};
+    const dom = mr.dominantCn || REGIME_CN[mr.dominant] || (snap.strategyName || "按行情状态切策略");
+    if ($("regimeDom")) $("regimeDom").textContent = dom;
+    if ($("regimePlayHint")) {
+      const samples = mr.samples || [];
+      const btc = samples.find((x) => x.symbol === "BTC") || samples[0];
+      $("regimePlayHint").textContent = btc
+        ? ("BTC 打法：" + (btc.playbookCn || btc.playbook || "—") + (btc.hasSignal ? " · 有信号" : " · 等待触发"))
+        : ((snap.strategyDesc || "打法随状态切换 · 纯代码纸面"));
+    }
+    const counts = mr.counts || {};
+    const order = ["uptrend","downtrend","range","volatile","crash","unknown"];
+    if ($("regimeCounts")) {
+      $("regimeCounts").innerHTML = order.filter((k) => counts[k]).map((k) =>
+        '<span class="regime-chip ' + k + '"><b>' + (REGIME_CN[k] || k) + '</b>' + counts[k] + "</span>"
+      ).join("") || '<span class="muted">等待行情状态统计</span>';
+    }
   }
   function renderTicks() {
     const box = $("tickers");
@@ -169,7 +196,7 @@
         '<div class="row"><span class="k">' + (p.partialDone ? "追踪止损" : "止损") + '</span><span class="mono dn">' + px(p.sl) + "</span></div>" +
         '<div class="row"><span class="k">分批止盈 70%</span><span class="mono up">' + (p.partialDone ? "已成交" : px(p.tp1 || p.tp)) + "</span></div>" +
         '<div class="row"><span class="k">名义 / 保证金</span><span class="mono">' + fmt(p.notional) + " / " + fmt(p.margin) + " U · " + fmt(p.leverage, 0) + "x · 全仓</span></div></div>";
-    }).join("") : '<div class="muted" style="padding:8px">暂无持仓 · 等待 4H 顺势下的 1H 突破信号</div>';
+    }).join("") : '<div class="muted" style="padding:8px">暂无持仓 · 等待当前行情状态下的入场信号</div>';
   }
   function renderTrends() {
     const tr = snap.trends || {};
@@ -180,7 +207,9 @@
       const p = prices[s]; let dist = "";
       if (p && x.trend > 0 && x.rangeHi) dist = "距触发 " + sg((x.rangeHi / p - 1) * 100) + "%";
       if (p && x.trend < 0 && x.rangeLo) dist = "距触发 " + sg((x.rangeLo / p - 1) * 100) + "%";
-      return '<div class="trenditem" data-s="' + s + '"><b>' + s + '</b><div><div class="' + c + '">' + (x.label || "—") + ' <span class="muted">' + dist + '</span></div><div class="bar"><i style="width:' + r + "%;background:" + col + '"></i></div></div><span class="mono muted">RSI3 ' + fmt(r, 0) + "</span></div>";
+      const rg = x.regimeCn || x.label || "—";
+      const pb = x.playbookCn || "";
+      return '<div class="trenditem" data-s="' + s + '"><b>' + s + '</b><div><div class="' + c + '">' + rg + (pb ? (" · " + pb) : "") + ' <span class="muted">' + dist + '</span></div><div class="bar"><i style="width:' + r + "%;background:" + col + '"></i></div></div><span class="mono muted">' + (x.hasSignal ? "有信号" : ("RSI3 " + fmt(r, 0))) + "</span></div>";
     }).join("");
   }
   function renderTrades() {
