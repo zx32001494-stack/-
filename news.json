@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 23:47",
- "generatedAtMs": 1798213654939,
- "lastAttempt": "2026-12-25 23:47",
- "lastAttemptMs": 1798213654939,
+ "generatedAt": "2026-12-25 23:57",
+ "generatedAtMs": 1798214259701,
+ "lastAttempt": "2026-12-25 23:57",
+ "lastAttemptMs": 1798214259701,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 634
+   "count": 633
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "10 家上市比特币矿企已商业化约 1.5 GW AI 算力",
+   "url": "https://www.chaincatcher.com/article/2315510",
+   "time": "2026-12-25 23:49",
+   "ts": 1798213785000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "加密财库模式年度回顾：部分退出囤币战略，头部企业转向资产收益",
@@ -273,15 +282,6 @@
    "ts": 1798205501000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "阿联酋“间谍亲王”支持的投资者清退特朗普家族拟议加密银行 49% 股权",
-   "url": "https://www.chaincatcher.com/article/2315493",
-   "time": "2026-12-25 21:22",
-   "ts": 1798204967000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
