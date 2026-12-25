@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 17:53",
- "generatedAtMs": 1798192406986,
- "lastAttempt": "2026-12-25 17:53",
- "lastAttemptMs": 1798192406986,
+ "generatedAt": "2026-12-25 18:03",
+ "generatedAtMs": 1798193010676,
+ "lastAttempt": "2026-12-25 18:03",
+ "lastAttemptMs": 1798193010676,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 4,
+  "bull": 5,
   "bear": 2,
-  "neutral": 13,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "数据：某钱包从 Coinbase 提出约 8000 万美元资产并兑换 ETH 和 DAI",
+   "url": "https://www.chaincatcher.com/article/2315468",
+   "time": "2026-12-25 17:59",
+   "ts": 1798192783000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Adam Back 谈比特币后量子地址，建议增加 Schnorr 支持",
    "url": "https://www.chaincatcher.com/article/2315467",
    "time": "2026-12-25 17:47",
@@ -164,6 +173,15 @@
    "time": "2026-12-25 17:39",
    "ts": 1798191593000,
    "source": "Google News · PANews",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币暴涨突破5万美元后闪回！48,440美元才是多头的真正大考",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5hdGppUUVOTnFsYzVZMTQydE5qSUh3TVRDU2p2b3c5T20tZVpKdGhYTG5kRkstNDB2SkRlcmR6Q3I2NVQ1N2Nr?oc=5",
+   "time": "2026-12-25 17:37",
+   "ts": 1798191457000,
+   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "偏多",
    "kind": "news"
   },
@@ -254,24 +272,6 @@
    "time": "2026-12-25 16:13",
    "ts": 1798186429000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$ 我去睡了。圣诞快乐。抱歉在这版块里烦到大家了",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVnBqbzN5Tnp0Y2FWLTZfXy1ZcE1OLW9CNmlpaTFKVTNtYjE4V1FpTUZTc0tvSjJQWkZaU0wyUEVlckplaTN3SU90QkVNTlExQmVpNFpLQlhJd2c1OFhyU2YyNFhKbmdEeUtTU0tQek13ZjJhQXFRYUxON2NjUVY4bWxxUEs1MEZZTl8xZmF3TG9mM08zbHV3THlWVFg4dzVCTFhpc0dJQll1T19l?oc=5",
-   "time": "2026-12-25 16:06",
-   "ts": 1798186014000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "15:53:14【比特币站上5万美元关口 过去24小时涨1.48%】",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9yckd3MnJIaWsyVEF5ZzFHSkpaQnBvNWxlNEw1cUJxUFlueHdPTU9DTktmajB0NDBHa0dkZmo3Q1lncDVxbmU2Mw?oc=5",
-   "time": "2026-12-25 16:01",
-   "ts": 1798185717000,
-   "source": "Google News · 财联社",
    "judge": "中性",
    "kind": "news"
   },
