@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 18:03",
- "generatedAtMs": 1798193010676,
- "lastAttempt": "2026-12-25 18:03",
- "lastAttemptMs": 1798193010676,
+ "generatedAt": "2026-12-25 18:13",
+ "generatedAtMs": 1798193615671,
+ "lastAttempt": "2026-12-25 18:13",
+ "lastAttemptMs": 1798193615671,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,11 +132,29 @@
    "kind": "okx"
   },
   {
+   "title": "Bitget 私人财富管理上线「美债增强套利 4 号」，引入加密与美股双市场套利策略",
+   "url": "https://www.chaincatcher.com/article/2315470",
+   "time": "2026-12-25 18:05",
+   "ts": 1798193133000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：某钱包从 Coinbase 提出约 8000 万美元资产并兑换 ETH 和 DAI",
    "url": "https://www.chaincatcher.com/article/2315468",
    "time": "2026-12-25 17:59",
    "ts": 1798192783000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "3.58万枚沉睡比特币集体苏醒！仅2.3%流入交易所，抛售警报未拉响",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5wTTg1OGtXcUtydy1UMi1mNWRvWFRtWE41QUR5dlhwemxiQVRFUk1seU5GcXprMm1HUEhVazgtdTNrUVJPRXdJ?oc=5",
+   "time": "2026-12-25 17:53",
+   "ts": 1798192415000,
+   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
    "kind": "news"
   },
@@ -159,7 +177,7 @@
    "kind": "news"
   },
   {
-   "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
+   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-25 17:42",
    "ts": 1798191745000,
@@ -253,24 +271,6 @@
    "url": "https://www.chaincatcher.com/article/2315452",
    "time": "2026-12-25 16:37",
    "ts": 1798187879000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "ETH 近端卖盘更厚，Binance 永续卖盘 3,043.33 万美元，比买盘多 167.98 万美元",
-   "url": "https://www.chaincatcher.com/article/2315450",
-   "time": "2026-12-25 16:17",
-   "ts": 1798186652000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸从 Coinbase 提取 274 万枚 upsidedowncat-3 并兑换为 1732 枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2315449",
-   "time": "2026-12-25 16:13",
-   "ts": 1798186429000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
