@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 02:02",
- "generatedAtMs": 1798221755554,
- "lastAttempt": "2026-12-26 02:02",
- "lastAttemptMs": 1798221755554,
+ "generatedAt": "2026-12-26 02:12",
+ "generatedAtMs": 1798222360289,
+ "lastAttempt": "2026-12-26 02:12",
+ "lastAttemptMs": 1798222360289,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 3,
-  "bear": 5,
-  "neutral": 12,
+  "bear": 4,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+   "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-26 02:00",
+   "ts": 1798221600000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Fred Krueger指出，自2010年以来，比特币已上涨逾1,000,000倍",
@@ -273,15 +282,6 @@
    "ts": 1798205618000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-25 21:31",
-   "ts": 1798205501000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
    "kind": "news"
   },
   {
