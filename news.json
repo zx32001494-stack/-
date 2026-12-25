@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 20:00",
- "generatedAtMs": 1798200041813,
- "lastAttempt": "2026-12-25 20:00",
- "lastAttemptMs": 1798200041813,
+ "generatedAt": "2026-12-25 20:11",
+ "generatedAtMs": 1798200669036,
+ "lastAttempt": "2026-12-25 20:11",
+ "lastAttemptMs": 1798200669036,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 7,
+  "bull": 6,
   "bear": 4,
-  "neutral": 10,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -159,11 +159,11 @@
    "kind": "news"
   },
   {
-   "title": "年终盘点之加密货币：华尔街加速拥抱区块链，比特币却跌逾四成！量子安全与机构撤资成2027年考验提供者智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6OW9laC1mMnhFVVRTQVg5amJ2Z29iVC1SbFpyRXN0RnB6R2ZiVnRwSkVabVJmZlBFSzd2bHowVzZLYnFlM2I0OUM4ckJNNkdGUUtMN204UklEOWdZYUtrZEd5dXRZNDM3dmNvdWY0VjM?oc=5",
+   "title": "年终盘点之加密货币：华尔街加速拥抱区块链，比特币却跌逾四成！量子安全与机构撤资成2027年考验_大风号",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xZUpLd3hZVDVyUnJiOFk1UUluZ2VPSnhFdFpac3FvX0FEYk5CbDhTdkpwb2YzY0ZYb05ZUkZab0VhSWExamhwakdPQ2c?oc=5",
    "time": "2026-12-25 19:22",
-   "ts": 1798197720000,
-   "source": "Google News · 英为财情 Investing.com",
+   "ts": 1798197733000,
+   "source": "Google News · 凤凰网",
    "judge": "中性",
    "kind": "news"
   },
@@ -240,20 +240,20 @@
    "kind": "news"
   },
   {
-   "title": "多个疑似同一鲸鱼钱包从Coinbase提取超8,600万美元并买入41,791枚ETH",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6bXhwQklvRHRDUFJOaVhCSXJ4V3pQSEpPQ1R4VmZndGNqNDkzbnd4ZEtqdDJEanAxLVY2ZHdtT1g1T2c2YXhJY1d3cmdYem1CYWJGUmVR?oc=5",
-   "time": "2026-12-25 18:27",
-   "ts": 1798194434000,
-   "source": "Google News · BlockBeats",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "今日加密市场：比特币突破$50K，近$400M仓位遭清算",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTGl5bEhJUW9oUkFpaGRtd0Q2clZpaFMxcEtXTnhXZFlvaFhtMEI5SXlTdzhRUWV1bGFmLVN0VkxnM3VhZ3F3cldJdW1VekplTm5GbWRGeXhXWjZGa2JWS0NBeER1VE1qRVpib2tRSFVqZzBiSzV2cUZUNjRsdHFSSlY3cGkweEJfM3NRLXRNVUhCd2s5RVkzbg?oc=5",
    "time": "2026-12-25 18:22",
    "ts": 1798194151000,
    "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitget 私人财富管理上线「美债增强套利 4 号」，引入加密与美股双市场套利策略",
+   "url": "https://www.chaincatcher.com/article/2315470",
+   "time": "2026-12-25 18:05",
+   "ts": 1798193133000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
