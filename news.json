@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 09:44",
- "generatedAtMs": 1798163050297,
- "lastAttempt": "2026-12-25 09:44",
- "lastAttemptMs": 1798163050297,
+ "generatedAt": "2026-12-25 09:54",
+ "generatedAtMs": 1798163657097,
+ "lastAttempt": "2026-12-25 09:54",
+ "lastAttemptMs": 1798163657097,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 659
+   "count": 660
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 2,
-  "bear": 3,
-  "neutral": 14,
+  "bear": 2,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "数据：曾获利 505 万美元的波段聪明钱向币安充值 1750 枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2315377",
+   "time": "2026-12-25 09:47",
+   "ts": 1798163269000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "AI 原生链上交易平台 1024EX 完成 200 万美元融资，投后估值达 8000 万美元",
+   "url": "https://www.chaincatcher.com/article/2315376",
+   "time": "2026-12-25 09:46",
+   "ts": 1798163205000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币反弹逼近 5 万美元，ZEC 涨超 14%",
+   "url": "https://www.chaincatcher.com/article/2315375",
+   "time": "2026-12-25 09:43",
+   "ts": 1798163019000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "2026年加密股：普通加密股跌59%",
@@ -228,33 +255,6 @@
    "ts": 1798158652000,
    "source": "Google News · 21财经",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币年末下跌，持仓者仍可收割亏损",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aMmdTX2lDYWxUdmRha1lsZ05PVWw5cEZWS1BuRWtqWXMzNEFwR1RxVXozVjhkWkJlZW5HSFh2NXg0a0dDcU5laUFTWGNrT0xBZ1dtdUJnU25acHdsVzFPel9SQmF1M0dnVUZubnBlQjBacHc2WnVRMDBmRDFiRUk?oc=5",
-   "time": "2026-12-25 08:20",
-   "ts": 1798158057000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Kyle Samani 今日解质押 22 万枚 SOL，转 10 万枚至 FalconX",
-   "url": "https://www.chaincatcher.com/article/2315360",
-   "time": "2026-12-25 08:16",
-   "ts": 1798157798000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "富达全球宏观主管：若股市于 2027 年迎来估值重估，比特币或将跟随上涨",
-   "url": "https://www.chaincatcher.com/article/2315357",
-   "time": "2026-12-25 08:12",
-   "ts": 1798157521000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
