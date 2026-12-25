@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 19:50",
- "generatedAtMs": 1798199436467,
- "lastAttempt": "2026-12-25 19:50",
- "lastAttemptMs": 1798199436467,
+ "generatedAt": "2026-12-25 20:00",
+ "generatedAtMs": 1798200041813,
+ "lastAttempt": "2026-12-25 20:00",
+ "lastAttemptMs": 1798200041813,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Bitcoin Cash 在技术信号不一、卖压持续之际保持坚挺：每周分析",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXJ1TzFMbGlrUnZ3NUxQOXZ2WHlFZkNESlVIWVZ2NmQxZTNscHJzMEUzUmllanljb0RzQzZNSkp3b2NtVlNjbFR3aE8yWjV3clJkSTBoMXhfRS0tY1NOcnJJZXpOQTgzejE3U3U0d09SS09HTlhDdjVZbm8tbWVybzBFVzdnd3pTeDJheTZKbk5HU1ZPdVl0Y0pQVjNsQ3d6OGJ0SA?oc=5",
+   "time": "2026-12-25 19:49",
+   "ts": 1798199389000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Ripple 正推进 XRP 抗量子迁移，ML-DSA-44 等 4 种方案已在 AlphaNet 运行",
    "url": "https://www.chaincatcher.com/article/2315480",
    "time": "2026-12-25 19:38",
@@ -150,11 +159,11 @@
    "kind": "news"
   },
   {
-   "title": "年终盘点之加密货币：华尔街加速拥抱区块链，比特币却跌逾四成！量子安全与机构撤资成2027年考验",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc1VfcTEydm5Yd05VbmhiX3R3WWs5ckhtanB2RnlKbDRYOVZLV2k0eVBHOGtXNzduZ1BsUi1LNDF6bjlLVm8xdmM2NDBvM2I0Ni0yZFBmeVRTNzRuNTF1ajBualllbXNTd3lCQ045SkhBNFBFa3FSU2RhRTlPVE1Kd3hhYS1Na0dLb21KM05mNWVrY2lrTFVSOHdKc1RQbV9sQl9FLU9PMVdJcUxSM2c?oc=5",
-   "time": "2026-12-25 19:30",
-   "ts": 1798198238000,
-   "source": "Google News · 富途牛牛",
+   "title": "年终盘点之加密货币：华尔街加速拥抱区块链，比特币却跌逾四成！量子安全与机构撤资成2027年考验提供者智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6OW9laC1mMnhFVVRTQVg5amJ2Z29iVC1SbFpyRXN0RnB6R2ZiVnRwSkVabVJmZlBFSzd2bHowVzZLYnFlM2I0OUM4ckJNNkdGUUtMN204UklEOWdZYUtrZEd5dXRZNDM3dmNvdWY0VjM?oc=5",
+   "time": "2026-12-25 19:22",
+   "ts": 1798197720000,
+   "source": "Google News · 英为财情 Investing.com",
    "judge": "中性",
    "kind": "news"
   },
@@ -245,15 +254,6 @@
    "time": "2026-12-25 18:22",
    "ts": 1798194151000,
    "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget 私人财富管理上线「美债增强套利 4 号」，引入加密与美股双市场套利策略",
-   "url": "https://www.chaincatcher.com/article/2315470",
-   "time": "2026-12-25 18:05",
-   "ts": 1798193133000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
