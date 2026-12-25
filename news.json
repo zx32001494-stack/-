@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 08:53",
- "generatedAtMs": 1798160023845,
- "lastAttempt": "2026-12-25 08:53",
- "lastAttemptMs": 1798160023845,
+ "generatedAt": "2026-12-25 09:03",
+ "generatedAtMs": 1798160628858,
+ "lastAttempt": "2026-12-25 09:03",
+ "lastAttemptMs": 1798160628858,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 665
+   "count": 666
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 5,
+  "bull": 4,
   "bear": 4,
-  "neutral": 10,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "AI 抢走了比特币的叙事， 却可能成为加密货币最大的用户",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpaERESUt6S3haLTgxNlVnUV84eklUSS1jN1NZclUyd3NWWHdvYTIzenZuaHU0TjhaeHBKeWlNWFRwd2FibUpyX1VMT0lLcUZCRmZMUnZubVM1TVpfc0dSODV0empLMUotUTlnQUVBMFhzSXZ1emV2dEw5cGN3cm8?oc=5",
+   "time": "2026-12-25 09:01",
+   "ts": 1798160463000,
+   "source": "Google News · PANews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "CryptoQuant：目前约有 160 万枚 ETH 排队等待退出质押，价值约 23.4 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315366",
+   "time": "2026-12-25 08:57",
+   "ts": 1798160275000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "比特币网络 2026 年累计交易手续费创 2010 年以来年度最低",
@@ -236,24 +254,6 @@
    "time": "2026-12-25 07:18",
    "ts": 1798154327000,
    "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币反弹近3% 全年计跌幅逾四成料将打破以往四年周期走势",
-   "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxOSGpndGJLbTJCQjFfa0NBSHgtanRKTnZPTVExQkx1UlNmQzhtNklHUlJ5YzY2RFFXUkRPSS1TaTRUUVdvRmEtejhDTWZHbGpfQVpRUDRfanZkX05felZreW85QVlDVElrdlhINXp2bl9aTHppd21UamtwOXg3akc2V2pubFoxeXNhNTZzM3hURWN3ZHhZcXM3STBJcl8xdklQUUQ4MHlSWWJ2NHAtWThzM1dCMUl5ZHdMalJUYXRDdEQzM0h6clJVMkRIZ3ZIVm5FTFhrV1FNQV9mM0Z4WVV6dnU3bnZQOFI3RVVjdUdjdGNvbl9WOWF0NjRKa2JfbEktWDlUSzF1dV9fSjRIUTk5bS1JYmg1NUxuM1B6VmM5M1NVSkFPeEdiN2NDa1M5QUl4dnVHTGM5SEwxYjlyblpMaHF2WUVTWkVrMXNUYkpVa0UxRUNGWURDcFU4aUJvQTViUnd5X1VoUElkYWMtTHZhZmJyTzQ3TW44SEdudXFzWDQ?oc=5",
-   "time": "2026-12-25 07:05",
-   "ts": 1798153500000,
-   "source": "Google News · TVB",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Utexo在比特币主网上推出USDT，但供应量为零",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTkhxdHRIR1BpX0VpMThaXzdDN3JvdmFtM3RqTUJJd3VQOUR0UklmOXFnZFdZeGxQMTFrSjNoSUltdUxTbnQ1a1dUOUpyVWUyQy1CZExGeFhKdWRMVkhOdkFORkRYSzdPb05CTHNWMTljeG9lQ2h0ZjVVSm9TUVVzWWFWU0M1dElremcw?oc=5",
-   "time": "2026-12-25 06:45",
-   "ts": 1798152300000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
