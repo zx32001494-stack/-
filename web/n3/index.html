@@ -6,9 +6,9 @@
 <meta name="theme-color" content="#02040b" />
 <title>三号 · 实时量子指挥舱 · 纸面</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300e5ff'/%3E%3Cstop offset='1' stop-color='%2300f5a0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23030a18'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='url(%23g)' stroke-width='2' opacity='.6'/%3E%3Cpath d='M32 8 53 20v24L32 56 11 44V20z' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='41' font-family='monospace' font-size='24' font-weight='700' text-anchor='middle' fill='%23e8fbff'%3E3%3C/text%3E%3C/svg%3E" />
-<link rel="stylesheet" href="css/app.css?v=20261226-flagship" />
+<link rel="stylesheet" href="css/app.css?v=20261226-close" />
 <script src="vendor/lightweight-charts-5.0.9.global.js"></script>
-<script src="config.js?v=20261226-flagship"></script>
+<script src="config.js?v=20261226-close"></script>
 </head>
 <body>
 <canvas id="bgfx" aria-hidden="true"></canvas>
@@ -32,8 +32,9 @@
         <div class="eyebrow mono">NO.3 <i>//</i> QUANT CORE</div>
         <div class="title-row">
           <h1>三号 <em>量子指挥舱</em></h1>
-          <span class="badge paper">纸面</span>
-          <span class="badge code">纯代码 · 无 AI</span>
+          <span class="badge paper" id="modeBadge">纸面</span>
+          <span class="badge code">纯代码 · 量化引擎</span>
+          <span class="badge code desk-only" id="deskUnivBadge">45 标的 · 主流币+美股</span>
         </div>
         <p class="sub" id="stratSub">OKX USDT 永续 · 全仓 · 15m 压缩突破 · 北京时间</p>
       </div>
@@ -42,6 +43,12 @@
       <div class="live" id="liveBox"><span class="pulse" id="liveDot"></span><span id="liveLabel">连接中</span><span class="tele mono" id="wsTele">— ms · 0 笔</span></div>
       <div class="clockbox"><div class="clock mono" id="clock">--:--:--</div><div class="clock-sub mono">北京时间 UTC+8</div></div>
       <div class="runpill" id="armedPill">—</div>
+      <div class="desk-ctrl">
+        <button class="btn-mon" id="btnMonitor" title="点击暂停或恢复 24H 自动监控"><span class="mdot"></span><span id="btnMonitorTxt">24H 监控运行中</span></button>
+        <button class="btn-hud" id="btnScanNow" title="立即触发全市场扫描">⚡ 扫描</button>
+        <button class="btn-hud" id="btnLan" title="复制局域网手机看盘地址">📱 手机看盘</button>
+        <button class="btn-hud accent" id="btnSettings">⚙ 策略配置</button>
+      </div>
     </div>
   </header>
 
@@ -98,7 +105,15 @@
   <section class="radar hud">
     <div class="sec-h">
       <div class="sec-t"><span class="sec-mark"></span><b>行情雷达</b><span class="muted" id="tickN"></span><span class="muted" id="tickSrc"></span></div>
-      <input id="tickFind" type="search" placeholder="搜索合约" autocomplete="off" />
+      <div class="radar-tools">
+        <div class="cat-tabs" id="radarCatTabs">
+          <button class="cat-tab on" data-cat="all">全部 (45)</button>
+          <button class="cat-tab" data-cat="core">核心10币 (10)</button>
+          <button class="cat-tab" data-cat="crypto_ext">扩展主流币 (15)</button>
+          <button class="cat-tab" data-cat="stock">美股永续 (20)</button>
+        </div>
+        <input id="tickFind" type="search" placeholder="搜索合约 / 中文名" autocomplete="off" />
+      </div>
     </div>
     <div class="tickgrid" id="tickers"></div>
   </section>
@@ -114,10 +129,30 @@
       </div>
       <div class="tvwrap"><div id="tv" class="tv"></div><div class="xread mono" id="xread"></div></div>
       <div class="legend mono" id="legend">—</div>
-      <div class="legend2"><span class="lg e"></span>开仓 <span class="lg s"></span>止损 / 追踪 <span class="lg t"></span>分批止盈 <span class="lg r"></span>突破触发位</div>
+      <div class="legend2"><span class="lg e"></span>开仓 <span class="lg s"></span>止损 / 追踪 <span class="lg t"></span>分批止盈 <span class="lg r"></span>突破触发位 / 限价平仓</div>
     </div>
     <div class="side">
-      <div class="card hud"><div class="card-h"><span class="sec-t"><span class="sec-mark"></span>当前持仓</span> <span class="muted mono" id="openCount">0</span><span class="muted" id="posSrc"></span></div><div id="openList" class="poslist"></div></div>
+      <div class="card hud">
+        <div class="card-h">
+          <span class="sec-t"><span class="sec-mark"></span>当前持仓 <span class="muted mono" id="openCount">0</span><span class="muted" id="posSrc"></span></span>
+          <div class="pos-head-r">
+            <button class="btn-close-all" id="btnCloseAll" disabled title="以当前市价一键平掉所有持仓">全部一键平仓</button>
+          </div>
+        </div>
+        <div id="openList" class="poslist"></div>
+      </div>
+
+      <div class="card hud desk-block" id="newsCard">
+        <div class="card-h">
+          <span class="sec-t"><span class="sec-mark"></span>实时财经快讯 · 中文直译 & 多空研判</span>
+          <div class="pos-head-r">
+            <span class="muted mono" id="newsTime">—</span>
+            <button class="btn-mini" id="btnRefreshNews">刷新</button>
+          </div>
+        </div>
+        <div id="newsList" class="news-list"><div class="empty">正在拉取加密 / 美股 / 宏观实时快讯并自动翻译…</div></div>
+      </div>
+
       <div class="card hud"><div class="card-h"><span class="sec-t"><span class="sec-mark"></span>各币行情状态</span></div><div id="trendList" class="trendlist"></div></div>
     </div>
   </section>
@@ -133,8 +168,125 @@
     <div class="card hud"><div class="card-h"><span class="sec-t"><span class="sec-mark"></span>回测与样本外（扣费后，100U 起）</span></div><div id="btBox" class="bt"></div></div>
     <div class="card hud"><div class="card-h"><span class="sec-t"><span class="sec-mark"></span>运行日志</span></div><div id="logs" class="logs mono"></div></div>
   </section>
-  <footer class="foot">三号为 Fly 独立纸面账户 · 浏览器直连 OKX 公共 WebSocket 实时行情 · 仅读取公共行情，不含任何实盘下单或密钥 · 时间均为北京时间 (UTC+8) · 账本快照 <span class="mono" id="snapAt">—</span></footer>
+  <footer class="foot" id="footTxt">三号为 Fly 独立纸面账户 · 浏览器直连 OKX 公共 WebSocket 实时行情 · 纯代码量化策略引擎 · 时间均为北京时间 (UTC+8) · 账本快照 <span class="mono" id="snapAt">—</span></footer>
 </div>
-<script src="js/app.js?v=20261226-flagship"></script>
+
+<!-- 限价平仓弹窗 -->
+<div class="modal-mask" id="limitModal">
+  <div class="modal hud holo">
+    <div class="modal-h">
+      <span id="limitModalTitle">限价平仓</span>
+      <button class="btn-mini" data-close-modal="limitModal">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="m-hint" id="limitModalInfo">—</div>
+      <div class="m-field">
+        <label>目标限价平仓价格 (USDT)</label>
+        <input type="number" id="limitPxInput" step="any" placeholder="输入限价" />
+      </div>
+      <div class="m-quick" id="limitQuickBtns">
+        <button class="btn-mini" data-lmt-pct="-0.5">-0.5%</button>
+        <button class="btn-mini" data-lmt-pct="0">当前标记价</button>
+        <button class="btn-mini" data-lmt-pct="0.5">+0.5%</button>
+        <button class="btn-mini" data-lmt-pct="1.0">+1.0%</button>
+        <button class="btn-mini" data-lmt-pct="2.0">+2.0%</button>
+      </div>
+      <div class="m-hint">若当前价已满足限价（多单现价≥限价 / 空单现价≤限价）将立即成交；否则挂单等待引擎触及限价自动平仓并记录「手动限价平仓」。</div>
+    </div>
+    <div class="modal-f">
+      <button class="btn-hud" data-close-modal="limitModal">取消</button>
+      <button class="btn-hud accent" id="btnConfirmLimit">确认限价平仓</button>
+    </div>
+  </div>
+</div>
+
+<!-- 全部一键平仓确认弹窗 -->
+<div class="modal-mask" id="closeAllModal">
+  <div class="modal hud holo">
+    <div class="modal-h">
+      <span>确认全部一键平仓</span>
+      <button class="btn-mini" data-close-modal="closeAllModal">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="m-warn" id="closeAllWarn">即将以当前实时市价平掉所有持仓。</div>
+      <div class="m-hint">平仓后将扣除真实 OKX 0.05% 单边手续费（往返 0.10%），并在成交记录与运行日志中登记「全部一键平仓」与净盈亏。</div>
+    </div>
+    <div class="modal-f">
+      <button class="btn-hud" data-close-modal="closeAllModal">取消</button>
+      <button class="btn-close-all" id="btnConfirmCloseAll">确认全部平仓</button>
+    </div>
+  </div>
+</div>
+
+<!-- 静态 GitHub Pages 控制端配置/提示弹窗 -->
+<div class="modal-mask" id="apiSetupModal">
+  <div class="modal hud holo">
+    <div class="modal-h">
+      <span>连接三号引擎控制接口</span>
+      <button class="btn-mini" data-close-modal="apiSetupModal">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="m-hint">当前页面部署在静态 GitHub Pages 上，无法直接执行平仓写操作。你可以：</div>
+      <div class="m-hint">1. 直接打开本地桌面端三号，或访问本机引擎地址 <span class="mono">http://127.0.0.1:18798/ui/</span>；<br>2. 或在下方填写你的三号引擎 API 地址（如本机/隧道地址）与 PIN，保存后即可在当前页面一键平仓；<br>3. 或直接告诉 Fly 帮你平仓。</div>
+      <div class="m-field">
+        <label>三号引擎 API 地址（留空则清除）</label>
+        <input type="text" id="apiBaseInput" placeholder="例如 http://127.0.0.1:18798" />
+      </div>
+      <div class="m-field">
+        <label>控制 PIN（非本机访问时必填，可选）</label>
+        <input type="password" id="apiPinInput" placeholder="X-Board-Pin（可选）" />
+      </div>
+    </div>
+    <div class="modal-f">
+      <button class="btn-hud" data-close-modal="apiSetupModal">关闭</button>
+      <button class="btn-hud accent" id="btnSaveApiSetup">保存并继续</button>
+    </div>
+  </div>
+</div>
+
+<!-- 桌面端策略配置弹窗 -->
+<div class="modal-mask" id="settingsModal">
+  <div class="modal hud holo">
+    <div class="modal-h">
+      <span>⚙ 策略与账户配置</span>
+      <button class="btn-mini" data-close-modal="settingsModal">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="m-field">
+        <label>默认保证金比例滑块：<strong class="mono" id="cfgMarginVal" style="color:var(--cyan)">25%</strong></label>
+        <input type="range" id="cfgMargin" min="5" max="50" step="1" value="25" />
+        <div class="m-hint">默认 25%，按并发持仓自动分仓并叠加全仓 0 爆仓硬止损。</div>
+      </div>
+      <div class="m-field">
+        <label>最高杠杆上限：<strong class="mono" id="cfgLevVal" style="color:var(--cyan)">100x</strong></label>
+        <input type="range" id="cfgLev" min="5" max="100" step="5" value="100" />
+        <div class="m-hint">实际开仓杠杆 = min(此处上限, OKX 该标的真实最高杠杆)。</div>
+      </div>
+      <div class="m-field">
+        <label>监控资产范围</label>
+        <div class="m-checks">
+          <label class="m-chk"><input type="checkbox" id="cfgCore" checked /> 核心 10 大主流币</label>
+          <label class="m-chk"><input type="checkbox" id="cfgExt" checked /> 扩展 15 大主流币</label>
+          <label class="m-chk"><input type="checkbox" id="cfgStock" checked /> 20 大美股永续</label>
+        </div>
+      </div>
+      <div class="m-field">
+        <label>运行模式</label>
+        <select id="cfgMode">
+          <option value="paper">纸面交易 (Paper · 推荐)</option>
+          <option value="demo">OKX 模拟盘 (Demo)</option>
+          <option value="live">OKX 实盘 (Live)</option>
+        </select>
+      </div>
+    </div>
+    <div class="modal-f">
+      <button class="btn-hud" data-close-modal="settingsModal">取消</button>
+      <button class="btn-hud accent" id="btnSaveSettings">保存并立即生效</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="js/app.js?v=20261226-close"></script>
 </body>
 </html>
