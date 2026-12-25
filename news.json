@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 16:30",
- "generatedAtMs": 1798187418622,
- "lastAttempt": "2026-12-25 16:30",
- "lastAttemptMs": 1798187418622,
+ "generatedAt": "2026-12-25 16:40",
+ "generatedAtMs": 1798188023506,
+ "lastAttempt": "2026-12-25 16:40",
+ "lastAttemptMs": 1798188023506,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 651
+   "count": 650
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 4,
+  "overall": "偏多",
+  "bull": 5,
   "bear": 3,
-  "neutral": 14,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,30 @@
    "kind": "okx"
   },
   {
+   "title": "某巨鲸 21 天内通过 THORChain 将 2,617.5 枚 BTC 换为 80,538 枚 ETH，约 1.19 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315452",
+   "time": "2026-12-25 16:37",
+   "ts": 1798187879000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "ETH 近端卖盘更厚，Binance 永续卖盘 3,043.33 万美元，比买盘多 167.98 万美元",
    "url": "https://www.chaincatcher.com/article/2315450",
    "time": "2026-12-25 16:17",
    "ts": 1798186652000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "某地址从Coinbase提取274万枚USDC，并买入1732枚ETH",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sUmFPU0JFZVdIQ19lOVNsbDBIeG5pVm8xaW5UdHdpMlhNTG5KUzNlaU9EUjZRai1NM19TU2todDNTRnlpNGVGd0FRWjZldERXNmstT2tB?oc=5",
+   "time": "2026-12-25 16:16",
+   "ts": 1798186615000,
+   "source": "Google News · BlockBeats",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -222,11 +240,11 @@
    "kind": "news"
   },
   {
-   "title": "富达蒂默认错：比特币熊市底判错30%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGo0NU45RUhSUHQyd0RWbVhEcmZBOUVHLU44R0MtMHBEdDdvc1VzRHc0ZGhpZXY1WnRBZ0UtODhBY3JDY29uQ2luVms4Vk5vcUFESUNKQWlDTDhDam1JQWRNaHZfWDZ6VWhEbXhYSHhnV09rd284dkotNWVDempDb0RUQWpvVERNd0ZpYjE0OWh4WjNoMmVvTkhpaHhvUFctVGc?oc=5",
+   "title": "富达蒂默认错：比特币熊市底判错 30% 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EUVN3QnBxVExDSW0zUkJkeE9iWnV4N0VXVkFwczN3ejZnNTM0ZmNMTi0tQWNjUk9GZEJaRzM1ZUdfaW9fVHgyYW92VHVvWWNTX0JubHF4NDhZZVBEZk0wWlZ5TmVjODAzenhuYnhyNTc?oc=5",
    "time": "2026-12-25 15:25",
-   "ts": 1798183531000,
-   "source": "Google News · 富途牛牛",
+   "ts": 1798183500000,
+   "source": "Google News · 英为财情 Investing.com",
    "judge": "偏空",
    "kind": "news"
   },
@@ -236,24 +254,6 @@
    "time": "2026-12-25 15:12",
    "ts": 1798182758000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "圣诞前夜比特币 ETF 吸引 2.817 亿美元",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTndrVFdiMl83cUR4ZmRDYUxLYWxHTFlNR1ZOTlpUcURPMHBOTXl1SGlSUG04WGlsWGdPckw0Z3ZxUVJydExOSElTaVV5b2I3aGF2UGdWakx4bFZyV09MTnlrS2NZSVZ0MmVabUVOQlRLNlRIcnRJNm5BNWUtQUNMaC1xTDh0RXd3LWhudTFxRXE?oc=5",
-   "time": "2026-12-25 15:01",
-   "ts": 1798182113000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "中国比特币挖矿禁令或波及向全球供货的BTC矿机工厂",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0hDX0N0SUFwUzNlejFHaXFaTzgxUW1YNGFvdWVxeEJQN3A3b3c2akQ2SjVWYlRaWkNlS1VhbXlCdEhWMzRCNXE3SGFucW1jcGlmcmVMbTlDYU95el9hbjNrTUNQc3F5WDF5MFl5aUt6QVhVNS0zR1NvUnlTRWM2eHllbWM3Ynd6ODM1dXNlRU4tTW82VHhlZjdycFYtUm9kSUhtMWZOOV8wZkU0Y1VqajNQMFpxX09WZXZ0Yw?oc=5",
-   "time": "2026-12-25 14:45",
-   "ts": 1798181119000,
-   "source": "Google News · CoinDesk",
    "judge": "中性",
    "kind": "news"
   },
