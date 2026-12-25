@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 06:03",
- "generatedAtMs": 1798236231351,
- "lastAttempt": "2026-12-26 06:03",
- "lastAttemptMs": 1798236231351,
+ "generatedAt": "2026-12-26 06:38",
+ "generatedAtMs": 1798238296616,
+ "lastAttempt": "2026-12-26 06:38",
+ "lastAttemptMs": 1798238296616,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 600
+   "count": 599
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -138,6 +138,15 @@
    "ts": 1798235446000,
    "source": "Cointelegraph",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Claudia，我陪你一起拿住比特币。🧡 https://t.co/DduT1g5mKW",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZS1wNmQ1MTlsTmw4bGpkLVo1bWR2Mkx5ektQV1hDMDBuSzRwY1J2VS1JeFRxSnJpbjRGRUVqOFlsOGcwRTVvb0dSOU1vcEpMYTRzQ3diRWZ2bTgweS1relBSMzVqdjR2ZXpEdXYwelBObGU1bTJlSndCdEJ4dWJ4SmNwSXd5LUpTcDR0NDNEX2xDU045a0RXNw?oc=5",
+   "time": "2026-12-26 05:50",
+   "ts": 1798235440000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -282,15 +291,6 @@
    "ts": 1798206244000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "阿联酋“间谍亲王”支持的投资者清退特朗普家族拟议加密银行 49% 股权",
-   "url": "https://www.chaincatcher.com/article/2315493",
-   "time": "2026-12-25 21:22",
-   "ts": 1798204967000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   }
  ],
