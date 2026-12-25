@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 07:16",
- "generatedAtMs": 1798154195228,
- "lastAttempt": "2026-12-25 07:16",
- "lastAttemptMs": 1798154195228,
+ "generatedAt": "2026-12-25 08:19",
+ "generatedAtMs": 1798157983933,
+ "lastAttempt": "2026-12-25 08:19",
+ "lastAttemptMs": 1798157983933,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 673
+   "count": 668
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 3,
-  "bear": 4,
-  "neutral": 12,
+  "bull": 5,
+  "bear": 5,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,69 @@
    "kind": "okx"
   },
   {
+   "title": "富达全球宏观主管：若股市于 2027 年迎来估值重估，比特币或将跟随上涨",
+   "url": "https://www.chaincatcher.com/article/2315357",
+   "time": "2026-12-25 08:12",
+   "ts": 1798157521000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Hyperliquid 永续 BTC 在 49,136 美元挂出约 511.32 万美元卖单",
+   "url": "https://www.chaincatcher.com/article/2315354",
+   "time": "2026-12-25 08:08",
+   "ts": 1798157322000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "THORChain：将在 v3.23 版本修复 BTC 和 ETH 交易间歇性暂停问题",
+   "url": "https://www.chaincatcher.com/article/2315353",
+   "time": "2026-12-25 08:02",
+   "ts": 1798156977000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "早报｜比特币过去 24 小时上涨 4.6%；美国财政部发布州牌照稳定币发行方监管规则",
+   "url": "https://www.chaincatcher.com/article/2315352",
+   "time": "2026-12-25 08:00",
+   "ts": 1798156812000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "MN Fund 创始人：关注 ETH/BTC 0.03–0.031 买入区间，看好 2027 年山寨币行情",
+   "url": "https://www.chaincatcher.com/article/2315351",
+   "time": "2026-12-25 07:56",
+   "ts": 1798156608000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "2026年加密税务亏损收割：比特币ETF洗售规则",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fdFk3WW5LeWpCZUtEYy1jcDlmNVRZQ1VIRE0zWnlyTGJ4OEgyRjdZV2VSck0wNS1UakNycWVSd2diNmRDbmlPckluZ21aUQ?oc=5",
+   "time": "2026-12-25 07:38",
+   "ts": 1798155502000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "2026年加密股：普通加密股跌59%",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWHpwcENlTExFRDNvalNLd0lNWFVNaGxGcmZNdWVJRXlPZ19yTHJaaHNob2xwdEVub0dneUt1WVBFR0RLNFZBM09vSmx6ZG56WG1PMThRSzdidnd4eTdzZHVHbnhjWFp0dHZHNFRlczNOajFXM3hsQVRsdGp6N25qaHRkVXladFE3Mm0ya3lMUEZuNm9qWXBv?oc=5",
+   "time": "2026-12-25 07:18",
+   "ts": 1798154327000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币反弹近3% 全年计跌幅逾四成料将打破以往四年周期走势",
    "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxOSGpndGJLbTJCQjFfa0NBSHgtanRKTnZPTVExQkx1UlNmQzhtNklHUlJ5YzY2RFFXUkRPSS1TaTRUUVdvRmEtejhDTWZHbGpfQVpRUDRfanZkX05felZreW85QVlDVElrdlhINXp2bl9aTHppd21UamtwOXg3akc2V2pubFoxeXNhNTZzM3hURWN3ZHhZcXM3STBJcl8xdklQUUQ4MHlSWWJ2NHAtWThzM1dCMUl5ZHdMalJUYXRDdEQzM0h6clJVMkRIZ3ZIVm5FTFhrV1FNQV9mM0Z4WVV6dnU3bnZQOFI3RVVjdUdjdGNvbl9WOWF0NjRKa2JfbEktWDlUSzF1dV9fSjRIUTk5bS1JYmg1NUxuM1B6VmM5M1NVSkFPeEdiN2NDa1M5QUl4dnVHTGM5SEwxYjlyblpMaHF2WUVTWkVrMXNUYkpVa0UxRUNGWURDcFU4aUJvQTViUnd5X1VoUElkYWMtTHZhZmJyTzQ3TW44SEdudXFzWDQ?oc=5",
    "time": "2026-12-25 07:05",
@@ -195,75 +258,12 @@
    "kind": "news"
   },
   {
-   "title": "美国通胀预期升温，推动比特币上涨并引发美联储加息猜测",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0tQUGdmd1JvNUxLVnVvMmJuQjA3b1FuT2NEZ3diUjJJbGRlZUhkUVZlLVllbHFHWVdZNHZYbllmNlBlcldxam41MjR4S3pUQjR2cEdnMzE0YmJUaFlOUWZ1bHVPQ281Vks0dWw5eFlnTHF6OHZUd1BTUjB3QldLOGFTODJ2WEdJLUZxODJocEV1VUJ0M0xlemNuYzZLYzg?oc=5",
-   "time": "2026-12-25 04:48",
-   "ts": 1798145338000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "The year in data: 5 charts that show how crypto changed in 2026",
    "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
    "time": "2026-12-25 04:01",
    "ts": 1798142462000,
    "source": "The Block",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Sberbank应用上线Bitcoin和Ethereum交易",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2VRQVFPMTIySHBtZHBpWnRTZ05nS2MtbjNtNGtSTENNZ2pKZVdWaF9MaW1lbDVzM0w4QTEtUWZzc25WUnpBalkxT0NaOVJma2xPMmFweFZqdU5fT1pXejlISV9BbmlwSVlVaFRpLVJqQ09maFpHeVpOZlByeGoxME5idVhDNDMwVENiWWdpaENzNG5udFVV?oc=5",
-   "time": "2026-12-25 04:00",
-   "ts": 1798142400000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币逼近5万美元 市场对量子计算威胁的担忧缓解",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EQkQxenZWMGlXbDEzcEJ2ZWM0c1I4c2ZCT0JPYURsMWViZHRaakdjVGpCOElNZnc3RFFCNlZKU250bGlUVF9ZRDJDMA?oc=5",
-   "time": "2026-12-25 03:37",
-   "ts": 1798141022000,
-   "source": "Google News · 新浪网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Michael Saylor：比特币将在2140年最后一枚币挖出后继续存在",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLTlPQnlBb3VIeHdrVjI0SEEtaFJzZWZqaHllZl8teThNamswUVJEOUZjaHVjdEZOYm5keTlSQ25CSmE2R0s2WUI3RnV0TzB3YlpoQjNzQ0FTZkI2OTFSRHhHOGt0VUxTT2hvSE0tbTZ2d0dLQlh6azVKc0pXak9GRmVZdWpFbHVRUTJGd1hIeDh3SDV4SlE?oc=5",
-   "time": "2026-12-25 03:30",
-   "ts": 1798140600000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币即将迎来11年来首次连续第三个6个月收阴…… 上次发生这种情况时，$比特币(BTC.CC)$在短短2年半时间内...",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmpoQXJLNmhqS3dOVjl5NWNhZjVCRm9nbWF1d3FQWkMtTUdPVVBMMkc4Z2tSaUxYZVl2M0xQZGhNam1sMmpyZlh5QWFhaTZEM2QwNmxTWllxVjgtajEwT1lPRzFQR21KQVpNbGJHNmFkYkdQZ1NhU2QzRWcyUGVpNHNZTDBPejRsX3QxV3FUOHdlSXE1RG1QekhveXM3OEV2Z1NLMXIxbWdOWlZHV2JxcVNB?oc=5",
-   "time": "2026-12-25 03:22",
-   "ts": 1798140175000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币、黄金与标普500：2026谁更胜一筹？",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0tVX0pJRDZrY2ZmY1NqMkptLUhlenZyVGwwVF9pSW53NmZMQ2YzdzBDV0xyRlVPTnJGc1lqajg5OVBab2Z6b3AzckhLZWJtY3YzVk9RS2NNQlVFTWlDa0NpT2pmWGdEd2hZeTRuWTdROHVIT0lIU0Y3Z3FaSVBaM3VlVkFISHRrX3dFczVFdXVGRVJtNW5uSHA3S0d6X001MWc?oc=5",
-   "time": "2026-12-25 03:13",
-   "ts": 1798139606000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "现货 ETF 资金流出可能加剧以太坊的流动性挑战，尤其是在机构情绪停滞不前的情况下",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWGZpeUZMNXZwRzNUSUFvRGhWcmdDMGp0Sl9QeEJvWXlGbHNmcUZGMEEyU1hqZnVsNDJQd1FmTWM1WlNPVVhaWjVrbzNfSG52S2RvejNXMjJ0aXdoUTktUkpkZF82cjdROVF2cDB2SzJ0RDEzZ3owLTJEVWhyaVdhLTMydkVfbUF6ZzloYnd5VGRSc1NVak5vNkEwZw?oc=5",
-   "time": "2026-12-25 02:53",
-   "ts": 1798138439000,
-   "source": "Google News · Traders Union",
-   "judge": "偏空",
    "kind": "news"
   },
   {
