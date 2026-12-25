@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 13:38",
- "generatedAtMs": 1798177139829,
- "lastAttempt": "2026-12-25 13:38",
- "lastAttemptMs": 1798177139829,
+ "generatedAt": "2026-12-25 15:25",
+ "generatedAtMs": 1798183502589,
+ "lastAttempt": "2026-12-25 15:25",
+ "lastAttemptMs": 1798183502589,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 652
+   "count": 648
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 7,
-  "bear": 3,
+  "bull": 6,
+  "bear": 4,
   "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,129 +132,138 @@
    "kind": "okx"
   },
   {
+   "title": "某地址部分止盈 BTC 多单，剩余仓位价值约 3038 万美元",
+   "url": "https://www.chaincatcher.com/article/2315436",
+   "time": "2026-12-25 15:12",
+   "ts": 1798182758000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "圣诞前夜比特币 ETF 吸引 2.817 亿美元",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTndrVFdiMl83cUR4ZmRDYUxLYWxHTFlNR1ZOTlpUcURPMHBOTXl1SGlSUG04WGlsWGdPckw0Z3ZxUVJydExOSElTaVV5b2I3aGF2UGdWakx4bFZyV09MTnlrS2NZSVZ0MmVabUVOQlRLNlRIcnRJNm5BNWUtQUNMaC1xTDh0RXd3LWhudTFxRXE?oc=5",
+   "time": "2026-12-25 15:01",
+   "ts": 1798182113000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "中国比特币挖矿禁令或波及向全球供货的BTC矿机工厂",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0hDX0N0SUFwUzNlejFHaXFaTzgxUW1YNGFvdWVxeEJQN3A3b3c2akQ2SjVWYlRaWkNlS1VhbXlCdEhWMzRCNXE3SGFucW1jcGlmcmVMbTlDYU95el9hbjNrTUNQc3F5WDF5MFl5aUt6QVhVNS0zR1NvUnlTRWM2eHllbWM3Ynd6ODM1dXNlRU4tTW82VHhlZjdycFYtUm9kSUhtMWZOOV8wZkU0Y1VqajNQMFpxX09WZXZ0Yw?oc=5",
+   "time": "2026-12-25 14:45",
+   "ts": 1798181119000,
+   "source": "Google News · CoinDesk",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ 要来了 👀",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSXRwZ1AtcGU4T3pKcUhPdmdPaDBITWZieHA4Z3ZCMkp0eUttMllUd29oY0JVRDdfZVpaYUJlemRpeVI5WUdjN1JyME1vclJkczFnWjZlSndGZ2ZGczVXaVdxaEZBdVhUQ3lrNFVwR0pmeUxhMmx5N0tJeHA0ZGRKSlZlSGtrQk92bWc?oc=5",
+   "time": "2026-12-25 14:42",
+   "ts": 1798180921000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币ETF平安夜吸金2.817亿美元，全周净流入却仅760万，被以太坊ETF反超",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1BWlRkdUhfSWJKdU12OUtuNE9aZGVLZTFobXpwNkJ3V3JGMkhSbEltYkNwaWNzLVJvUnRxNm5mN1NmZHJZWWtr?oc=5",
+   "time": "2026-12-25 14:42",
+   "ts": 1798180921000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊价格预测：盘整行情预示可能向上突破 $1,663",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcW1qLXlBb3hqdnphWmozZUxZbWFpc1AtdVJkMVRvVUw0YWxlemE2TGFCb0ZTQ2RXR094UjlRdFY0T1JzZ05sRzdxVVFaMEdRQWxUSjlMVjBwMk1WdENJb2JYblFsZkp1SjlsR0tVUGY4SVJTUmV5THdDSkpPM3A1blZuWndaaGdkdnNCaWpIQVN3OHpjZ1FxcGFtaTJXZnhHWF9qQnhzTQ?oc=5",
+   "time": "2026-12-25 14:21",
+   "ts": 1798179706000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Hyperliquid 地址 0xecb63c...2b00 当前持有 BTC 空单 442.778 枚，名义价值 2,201.01 万美元",
+   "url": "https://www.chaincatcher.com/article/2315430",
+   "time": "2026-12-25 14:15",
+   "ts": 1798179301000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币走高逼近5万美元，油价下滑、科技股反弹",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjMwQUt0eTVmSXBsNjZ1MDc5UGkwbzVQV3R2eWo5RTB0Nm92YTJXcWo5R1FfM2VFN0JzWWtxRnFyTzNmQW0xRWY0U3Y1c3BZZnRXQjZKVWZLUVFJRy1TRjBfV0lQX3BveWJLVFRwTTR3UmRJbEpsdndhUUcyd0RfV1VZNFFrdHlyaUJmRU1FdVdzVVpaN3BIaEU2T1RNd2licFZkZHc3M2YwUG50MS1LdmozTlVWdw?oc=5",
+   "time": "2026-12-25 14:12",
+   "ts": 1798179141000,
+   "source": "Google News · CoinDesk",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "2026跨年资产回顾：比特币腰斩、黄金承压，美股为何上涨？",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yV1o4TzBuZldNdmVWMFBZV3JmUlN2WTF6MjBRMDJLMEF1OVBuZU1CNFhRaWxmS3BXdzlEZExzNE9VUWpRaUpFMEZn?oc=5",
+   "time": "2026-12-25 14:05",
+   "ts": 1798178719000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币开盘跳空高开，盘中买盘支撑强劲，推动价格上涨",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYkRYZzJlWEhPWHI1dVB1TlNJZFktMTUxcExfS293VTJiaWlVX2RoUGtMVW9xRkZ0OUhzQWsxWW5MZ0x2WC1zd0dwVnBGSG51V0wyYUhFQUFnM29BdjZwdGZtOEctZUpJSHpSMFFUXzJVazQ5N21NZmtjZVQ4ZGZjXzdKR0pxUHRDWktVMGdnVzdWMEZoTG91MUJmalF0YVZxSGgwdldrSQ?oc=5",
+   "time": "2026-12-25 14:03",
+   "ts": 1798178623000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币现货 ETF 昨日总净流入 2.817 亿美元，富达 FBTC 净流入 1.408 亿美元居首",
+   "url": "https://www.chaincatcher.com/article/2315396",
+   "time": "2026-12-25 14:00",
+   "ts": 1798178401000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-25 14:00",
+   "ts": 1798178400000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "币安工作人员：提醒用户警惕资产被盗后的二次诈骗",
+   "url": "https://www.chaincatcher.com/article/2315428",
+   "time": "2026-12-25 13:57",
+   "ts": 1798178275000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bitget 加密货币永续合约 5bps 交易深度达 1,932 万美元，连续三个月保持领先",
+   "url": "https://www.chaincatcher.com/article/2315426",
+   "time": "2026-12-25 13:42",
+   "ts": 1798177376000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币第四季度下跌 46.1%，创 2022 年第二季度以来最大季度跌幅",
    "url": "https://www.chaincatcher.com/article/2315421",
    "time": "2026-12-25 13:22",
    "ts": 1798176178000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊现货 ETF 昨日总净流入 3640 万美元",
-   "url": "https://www.chaincatcher.com/article/2315397",
-   "time": "2026-12-25 13:15",
-   "ts": 1798175702000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "美国 XRP 现货 ETF 单日总净流入 443.63 万美元",
-   "url": "https://www.chaincatcher.com/article/2315420",
-   "time": "2026-12-25 13:06",
-   "ts": 1798175201000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "美国 SOL 现货 ETF 单日总净流入 410.76 万美元",
-   "url": "https://www.chaincatcher.com/article/2315419",
-   "time": "2026-12-25 13:06",
-   "ts": 1798175200000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币跌了一半，这五只加密股票却上涨超 20%",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5dldmWTlLT19DTWJuWGZVMFFfNDlObUhlOVhMMFhSX3ZWMklJdDE4QzBKcXFsOGpsS0IwZmFuMEs5UXY1RnVQMC1R?oc=5",
-   "time": "2026-12-25 13:04",
-   "ts": 1798175046000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "美国 SOL 现货 ETF 昨日总净流入 410.764 万美元",
-   "url": "https://www.chaincatcher.com/article/2315398",
-   "time": "2026-12-25 13:00",
-   "ts": 1798174803000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊执行客户端 ethrex 发布 v35.0 版本：主网全节点约 170 GiB",
-   "url": "https://www.chaincatcher.com/article/2315418",
-   "time": "2026-12-25 12:57",
-   "ts": 1798174679000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Arthur Hayes：以太坊是 DeFi 安全层，上层应用估值上升将推动 ETH 上涨",
-   "url": "https://www.chaincatcher.com/article/2315412",
-   "time": "2026-12-25 12:14",
-   "ts": 1798172088000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 卖盘更厚，Coinbase 现货卖盘 2,475 万美元，比买盘多 450.23 万美元",
-   "url": "https://www.chaincatcher.com/article/2315411",
-   "time": "2026-12-25 12:14",
-   "ts": 1798172065000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget 上线 Roblox、安森美等 5 只股票永续合约",
-   "url": "https://www.chaincatcher.com/article/2315409",
-   "time": "2026-12-25 12:02",
-   "ts": 1798171361000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "圣诞节重磅考验！92亿美元期权集中到期，比特币能否守住45000美元？",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13a0FVZjlJeDBCN1d3bWdGTUpOeUdrYW5xRkZTbGdwZ09QRXo5VVg2XzM3WHQ4SVBIUXY3OWxxNE5feVlYTGVGUEJxZGFYOXA4ZDZYNF9zb0tvcGVia0dEMWVqRDk2QzJNN0NHN3AxR2o2ZUNnaklXTg?oc=5",
-   "time": "2026-12-25 11:50",
-   "ts": 1798170653000,
-   "source": "Google News · FX168财经",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "荷兰法院判处比特币洗钱案被告 36 个月监禁：出狱 9 天后转移 5.48 枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2315408",
-   "time": "2026-12-25 11:42",
-   "ts": 1798170164000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Four Pillars：12 家机构 2026 年加密预测命中率 47%",
-   "url": "https://www.chaincatcher.com/article/2315404",
-   "time": "2026-12-25 11:22",
-   "ts": 1798168949000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币明年Q1或反弹至9万美元 但加密老兵警告：只是死猫反弹",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFNzQ0MUJLampIMjlPN0JLbDJSclBuV3RxMXBlV2czbUYyYndWSm9iMkJNVXNCNk5Dd0dISHc4TUNzdGhwbF9jWg?oc=5",
-   "time": "2026-12-25 11:18",
-   "ts": 1798168680000,
-   "source": "Google News · 财联社",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -282,15 +291,6 @@
    "ts": 1798131662000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-   "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-25 00:26",
-   "ts": 1798129560000,
-   "source": "Cointelegraph",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
