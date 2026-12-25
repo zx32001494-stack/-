@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 20:36",
- "generatedAtMs": 1798202170632,
- "lastAttempt": "2026-12-25 20:36",
- "lastAttemptMs": 1798202170632,
+ "generatedAt": "2026-12-25 20:46",
+ "generatedAtMs": 1798202774487,
+ "lastAttempt": "2026-12-25 20:46",
+ "lastAttemptMs": 1798202774487,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 654
+   "count": 652
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 4,
-  "bear": 6,
-  "neutral": 11,
+  "bull": 2,
+  "bear": 7,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "分析师：黑客将 Coinbase 被盗稳定币兑换为 ETH 后或进一步转入 Tornado Cash",
+   "url": "https://www.chaincatcher.com/article/2315486",
+   "time": "2026-12-25 20:44",
+   "ts": 1798202665000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊重返1600美元上方 过去24小时涨超2%",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wU09iR2JKNEg4LXoyMG9iTEpiNzQ5Mm5IclUwVWhTZzRoYWpqcy02dHBTQzJKZUFiMEJ4dXNmS3pvcDc4U0xBOWNJaw?oc=5",
+   "time": "2026-12-25 20:35",
+   "ts": 1798202147000,
+   "source": "Google News · 新浪网",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "日本数字厅设立 PQC 迁移工作组，加速抗量子加密应对",
@@ -237,24 +255,6 @@
    "ts": 1798196400000,
    "source": "Google News · CoinMarketCap",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "某以太坊早期巨鲸花费 3000 万 USDT 买入 18367 枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2315476",
-   "time": "2026-12-25 18:56",
-   "ts": 1798196197000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊ICO巨鲸买入18,367 ETH",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUV4azdRSDhpUVNMYkRVTFJaYVNVUFZfcjlOZ1RFdmVfLTk0WUh5RTJLZjNGX3R2QWw5ZVp6cGNyc0FaOXhHdkN2NHVBS0I3dElCVDY3V0RpQ3JVd1NaYnoxVFBZdGFyQUtENWl5djBMdXdpY1lYdW02bXhtRlllMGhrU2pTZzB2Umk0?oc=5",
-   "time": "2026-12-25 18:53",
-   "ts": 1798196028000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
    "kind": "news"
   },
   {
