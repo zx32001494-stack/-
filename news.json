@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 16:40",
- "generatedAtMs": 1798188023506,
- "lastAttempt": "2026-12-25 16:40",
- "lastAttemptMs": 1798188023506,
+ "generatedAt": "2026-12-25 16:50",
+ "generatedAtMs": 1798188628483,
+ "lastAttempt": "2026-12-25 16:50",
+ "lastAttemptMs": 1798188628483,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 650
+   "count": 651
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
-  "bull": 5,
+  "overall": "中性",
+  "bull": 4,
   "bear": 3,
-  "neutral": 13,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "日本金融厅：拟将加密资产衍生品纳入保证金利息免税特例",
+   "url": "https://www.chaincatcher.com/article/2315454",
+   "time": "2026-12-25 16:45",
+   "ts": 1798188343000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-25 16:44",
+   "ts": 1798188247000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "某巨鲸 21 天内通过 THORChain 将 2,617.5 枚 BTC 换为 80,538 枚 ETH，约 1.19 亿美元",
    "url": "https://www.chaincatcher.com/article/2315452",
    "time": "2026-12-25 16:37",
@@ -192,15 +210,6 @@
    "ts": 1798185627000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币短暂回升至5万美元上方",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTEJRSXZFRHdVeVN0cG5pUXhPT2hZTmpCcWJiSlFFR21VUHQ4dHRkVjFHeUZzeDBvczVCc2N1SDRlMUUzcnBpUGgxWlYta1FmR3RZcU9HN1ZnR3RmXzFESHR5aDlvM240dFVMZERnT2pYRWRqVTRPUjRUOFMxaTUzZ1hnbGhjNXF1MzFXNzZLQQ?oc=5",
-   "time": "2026-12-25 16:00",
-   "ts": 1798185600000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -282,15 +291,6 @@
    "ts": 1798142462000,
    "source": "The Block",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-   "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-   "time": "2026-12-25 01:01",
-   "ts": 1798131662000,
-   "source": "The Block",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
