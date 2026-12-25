@@ -3,23 +3,35 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="theme-color" content="#03060d" />
+<meta name="theme-color" content="#02040b" />
 <title>三号 · 实时量子指挥舱 · 纸面</title>
-<link rel="stylesheet" href="css/app.css?v=20261226-hud" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300e5ff'/%3E%3Cstop offset='1' stop-color='%2300f5a0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23030a18'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='url(%23g)' stroke-width='2' opacity='.6'/%3E%3Cpath d='M32 8 53 20v24L32 56 11 44V20z' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='41' font-family='monospace' font-size='24' font-weight='700' text-anchor='middle' fill='%23e8fbff'%3E3%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="css/app.css?v=20261226-flagship" />
 <script src="vendor/lightweight-charts-5.0.9.global.js"></script>
-<script src="config.js?v=20261226-hud"></script>
+<script src="config.js?v=20261226-flagship"></script>
 </head>
 <body>
-<div class="bg-grid" aria-hidden="true"></div>
+<canvas id="bgfx" aria-hidden="true"></canvas>
+<div class="bg-vignette" aria-hidden="true"></div>
 <div class="bg-scan" aria-hidden="true"></div>
-<div class="bg-glow" aria-hidden="true"></div>
+
+<div class="marquee" id="marquee" aria-label="实时行情滚动带">
+  <div class="mq-label"><span class="mq-dot"></span>OKX 实时</div>
+  <div class="mq-view"><div class="mq-track" id="mqTrack"><span class="mq-wait">行情接入中…</span></div></div>
+</div>
+
 <div class="shell">
   <header class="topbar hud">
     <div class="brand">
-      <div class="mark"><span></span></div>
-      <div>
+      <div class="emblem" aria-hidden="true">
+        <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
+        <span class="sweep"></span>
+        <span class="core">3</span>
+      </div>
+      <div class="brand-txt">
+        <div class="eyebrow mono">NO.3 <i>//</i> QUANT CORE</div>
         <div class="title-row">
-          <h1>三号 <em>QUANT COMMAND</em></h1>
+          <h1>三号 <em>量子指挥舱</em></h1>
           <span class="badge paper">纸面</span>
           <span class="badge code">纯代码 · 无 AI</span>
         </div>
@@ -27,25 +39,49 @@
       </div>
     </div>
     <div class="top-meta">
-      <div class="live" id="liveBox"><span class="pulse" id="liveDot"></span><span id="liveLabel">连接中</span></div>
-      <div class="clock mono" id="clock">--:--:--</div>
+      <div class="live" id="liveBox"><span class="pulse" id="liveDot"></span><span id="liveLabel">连接中</span><span class="tele mono" id="wsTele">— ms · 0 笔</span></div>
+      <div class="clockbox"><div class="clock mono" id="clock">--:--:--</div><div class="clock-sub mono">北京时间 UTC+8</div></div>
       <div class="runpill" id="armedPill">—</div>
     </div>
   </header>
 
   <section class="hero">
-    <article class="hero-eq hud">
-      <div class="k">实时总权益 <span class="tag" id="eqSrc">WS</span></div>
-      <div class="hero-v mono" id="eq">—</div>
-      <div class="hero-s">起步 <span class="mono" id="base">100</span> U · 收益率 <span id="ret">—</span></div>
-      <div class="spark" id="spark" aria-hidden="true"></div>
+    <article class="hero-eq hud holo">
+      <div class="holo-in">
+        <div class="eq-top">
+          <div class="k">实时总权益 <span class="tag" id="eqSrc">WS</span></div>
+          <div class="eq-code mono">EQUITY · LIVE</div>
+        </div>
+        <div class="hero-v mono" id="eq">—</div>
+        <div class="hero-s">起步 <span class="mono" id="base">100</span> U · 收益率 <span id="ret">—</span> · 峰值 <span class="mono" id="peakHero">—</span> U</div>
+        <div class="spark" id="spark" aria-hidden="true">
+          <svg id="sparkSvg" viewBox="0 0 600 120" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="spkFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e5ff" stop-opacity=".38"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></linearGradient>
+              <linearGradient id="spkLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#00e5ff"/><stop offset="1" stop-color="#00f5a0"/></linearGradient>
+              <filter id="spkGlow" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <path id="sparkArea" d="" fill="url(#spkFill)"></path>
+            <path id="sparkLine" d="" fill="none" stroke="url(#spkLine)" stroke-width="2.2" vector-effect="non-scaling-stroke" filter="url(#spkGlow)"></path>
+          </svg>
+          <span class="spark-dot" id="sparkDot"></span>
+          <span class="spark-cap mono" id="sparkCap">已实现净值曲线</span>
+        </div>
+      </div>
     </article>
     <div class="hero-tiles">
-      <article class="tile hud t-green"><div class="k">累计净利（扣费）</div><div class="v mono" id="net">—</div><div class="s">已实现 <span class="mono" id="realized">—</span> + 浮动</div></article>
-      <article class="tile hud t-amber"><div class="k">实时浮动盈亏</div><div class="v mono" id="floating">—</div><div class="s">持仓 <span id="openN">0</span> 笔 · 上限 <span id="openCap">4</span></div></article>
-      <article class="tile hud t-cyan"><div class="k">已实现净利</div><div class="v mono" id="realized2">—</div><div class="s">累计手续费 <span class="mono" id="fees">—</span> U</div></article>
-      <article class="tile hud t-blue"><div class="k">纸面胜率</div><div class="v mono" id="wr">—</div><div class="s" id="wl">0 胜 / 0 负</div></article>
-      <article class="tile hud t-purple"><div class="k">最大回撤</div><div class="v mono" id="dd">—</div><div class="s">峰值 <span class="mono" id="peak">—</span> U</div></article>
+      <article class="tile hud pod t-green"><div class="pod-ico">Σ</div><div class="k">累计净利（扣费）</div><div class="v mono" id="net">—</div><div class="s">已实现 <span class="mono" id="realized">—</span> + 浮动</div><span class="pod-bar"></span></article>
+      <article class="tile hud pod t-amber"><div class="pod-ico">≈</div><div class="k">实时浮动盈亏</div><div class="v mono" id="floating">—</div><div class="s">持仓 <span id="openN">0</span> 笔 · 上限 <span id="openCap">4</span></div><span class="pod-bar"></span></article>
+      <article class="tile hud pod t-cyan"><div class="pod-ico">✓</div><div class="k">已实现净利</div><div class="v mono" id="realized2">—</div><div class="s">累计手续费 <span class="mono" id="fees">—</span> U</div><span class="pod-bar"></span></article>
+      <article class="tile hud pod t-blue gauge-pod">
+        <div class="gauge" aria-hidden="true">
+          <svg viewBox="0 0 80 80"><circle class="g-bg" cx="40" cy="40" r="32"/><circle class="g-fg" id="wrArc" cx="40" cy="40" r="32" stroke-dasharray="201.06" stroke-dashoffset="201.06"/><circle class="g-in" cx="40" cy="40" r="25"/></svg>
+          <span class="gauge-t mono" id="wrGauge">—</span>
+        </div>
+        <div class="gauge-txt"><div class="k">纸面胜率</div><div class="v mono" id="wr">—</div><div class="s" id="wl">0 胜 / 0 负</div></div>
+        <span class="pod-bar"></span>
+      </article>
+      <article class="tile hud pod t-purple"><div class="pod-ico">▽</div><div class="k">最大回撤</div><div class="v mono" id="dd">—</div><div class="ddbar"><i id="ddBar"></i></div><div class="s">峰值 <span class="mono" id="peak">—</span> U</div><span class="pod-bar"></span></article>
     </div>
   </section>
 
@@ -61,7 +97,7 @@
 
   <section class="radar hud">
     <div class="sec-h">
-      <div><b>行情雷达</b><span class="muted" id="tickN"></span><span class="muted" id="tickSrc"></span></div>
+      <div class="sec-t"><span class="sec-mark"></span><b>行情雷达</b><span class="muted" id="tickN"></span><span class="muted" id="tickSrc"></span></div>
       <input id="tickFind" type="search" placeholder="搜索合约" autocomplete="off" />
     </div>
     <div class="tickgrid" id="tickers"></div>
@@ -69,34 +105,36 @@
 
   <section class="maingrid">
     <div class="card hud chart-panel">
+      <i class="ret tl"></i><i class="ret tr"></i><i class="ret bl"></i><i class="ret br"></i>
+      <div class="chart-title"><span class="sec-mark"></span><b>K 线终端</b><span class="muted mono" id="chartSym">BTC-USDT-SWAP</span></div>
       <div class="chart-head">
         <div class="symtabs" id="symtabs"></div>
         <div class="tftabs" id="tftabs"></div>
         <div class="trendpill" id="trendPill">—</div>
       </div>
-      <div id="tv" class="tv"></div>
+      <div class="tvwrap"><div id="tv" class="tv"></div><div class="xread mono" id="xread"></div></div>
       <div class="legend mono" id="legend">—</div>
       <div class="legend2"><span class="lg e"></span>开仓 <span class="lg s"></span>止损 / 追踪 <span class="lg t"></span>分批止盈 <span class="lg r"></span>突破触发位</div>
     </div>
     <div class="side">
-      <div class="card hud"><div class="card-h">当前持仓 <span class="muted mono" id="openCount">0</span><span class="muted" id="posSrc"></span></div><div id="openList" class="poslist"></div></div>
-      <div class="card hud"><div class="card-h">各币行情状态</div><div id="trendList" class="trendlist"></div></div>
+      <div class="card hud"><div class="card-h"><span class="sec-t"><span class="sec-mark"></span>当前持仓</span> <span class="muted mono" id="openCount">0</span><span class="muted" id="posSrc"></span></div><div id="openList" class="poslist"></div></div>
+      <div class="card hud"><div class="card-h"><span class="sec-t"><span class="sec-mark"></span>各币行情状态</span></div><div id="trendList" class="trendlist"></div></div>
     </div>
   </section>
 
   <section class="card hud">
-    <div class="card-h">成交记录 · 开仓 / 平仓（北京时间）</div>
+    <div class="card-h"><span class="sec-t"><span class="sec-mark"></span>成交记录 · 开仓 / 平仓（北京时间）</span></div>
     <div class="table-wrap"><table class="trades"><thead><tr>
       <th>合约</th><th>方向</th><th>开仓时间</th><th>开仓点位</th><th>平仓时间</th><th>平仓点位</th><th>净利 U</th><th>平仓原因</th><th>持仓</th>
     </tr></thead><tbody id="tradesBody"></tbody></table></div>
   </section>
 
   <section class="grid2">
-    <div class="card hud"><div class="card-h">回测与样本外（扣费后，100U 起）</div><div id="btBox" class="bt"></div></div>
-    <div class="card hud"><div class="card-h">运行日志</div><div id="logs" class="logs mono"></div></div>
+    <div class="card hud"><div class="card-h"><span class="sec-t"><span class="sec-mark"></span>回测与样本外（扣费后，100U 起）</span></div><div id="btBox" class="bt"></div></div>
+    <div class="card hud"><div class="card-h"><span class="sec-t"><span class="sec-mark"></span>运行日志</span></div><div id="logs" class="logs mono"></div></div>
   </section>
   <footer class="foot">三号为 Fly 独立纸面账户 · 浏览器直连 OKX 公共 WebSocket 实时行情 · 仅读取公共行情，不含任何实盘下单或密钥 · 时间均为北京时间 (UTC+8) · 账本快照 <span class="mono" id="snapAt">—</span></footer>
 </div>
-<script src="js/app.js?v=20261226-hud"></script>
+<script src="js/app.js?v=20261226-flagship"></script>
 </body>
 </html>
