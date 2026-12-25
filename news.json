@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 08:19",
- "generatedAtMs": 1798157983933,
- "lastAttempt": "2026-12-25 08:19",
- "lastAttemptMs": 1798157983933,
+ "generatedAt": "2026-12-25 08:53",
+ "generatedAtMs": 1798160023845,
+ "lastAttempt": "2026-12-25 08:53",
+ "lastAttemptMs": 1798160023845,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 668
+   "count": 665
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 5,
-  "bear": 5,
-  "neutral": 9,
+  "bear": 4,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "比特币网络 2026 年累计交易手续费创 2010 年以来年度最低",
+   "url": "https://www.chaincatcher.com/article/2315365",
+   "time": "2026-12-25 08:47",
+   "ts": 1798159667000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "土耳其加密交易所 Paribu 向未经授权提现关联钱包发链上消息：要求 48 小时内归还资产",
+   "url": "https://www.chaincatcher.com/article/2315363",
+   "time": "2026-12-25 08:39",
+   "ts": 1798159183000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "俄罗斯加密投资者在迪拜坠亡，生前负债超 1200 万美元",
+   "url": "https://www.chaincatcher.com/article/2315362",
+   "time": "2026-12-25 08:35",
+   "ts": 1798158917000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美股ETF追踪 | 加密概念杠杆ETF领涨 做空比特币ETF跌超10%",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHZIbGNUM1Z4UnVEcjVZUHIxRzg4amJJeVlZUG9wQUZvMGpjYUdKWEpTczVEMmdzdFE4OFctT0V5RlBvTnFWeGJVSE9HdVJ2MkFQUGhHSE84bnZUS1dvQlJIU0o0Yy1BTFR2VkN4WE5DcThQNzdJd1J5UTJfbHBZZ0loQldabGU1ak02Mg?oc=5",
+   "time": "2026-12-25 08:30",
+   "ts": 1798158600000,
+   "source": "Google News · 21财经",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Kyle Samani 今日解质押 22 万枚 SOL，转 10 万枚至 FalconX",
+   "url": "https://www.chaincatcher.com/article/2315360",
+   "time": "2026-12-25 08:16",
+   "ts": 1798157798000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "富达全球宏观主管：若股市于 2027 年迎来估值重估，比特币或将跟随上涨",
    "url": "https://www.chaincatcher.com/article/2315357",
    "time": "2026-12-25 08:12",
@@ -209,51 +254,6 @@
    "time": "2026-12-25 06:45",
    "ts": 1798152300000,
    "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "隔夜美股 | “圣诞老人行情”启动 三大指数收涨 比特币一度逼近5万美元关口 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MOGw2UW56TG1acXZ5anRNc0VzRW0tVE0zb0wzUi12M2NESXNUUm1tSXZIbkl1ZUNOMWRBc2tya3VrRG0zZmlrS0VTeXN0S1ZrYTZzTndjMTBZQjJvTDNfS2JYamZxNU1lVmZ5Yk5QeWI?oc=5",
-   "time": "2026-12-25 06:00",
-   "ts": 1798149600000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026财经大事｜黄仁勋出轨震撼AI界 比特币现末日恐慌 股神巴菲特谢幕",
-   "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPV0d0LUljWnhQMDFaSjBkNVdEWUNoQmhFWXM0WkdOTF8wSlJMZDBjSXZaY1lPWkR5Q2phRU15dEJRUWNmcGlHamlzcXIwODdZTkRFM2JiQzNmS1FmemR1cVJKRU9zM245OXRjMjJjMlBKbUJNeTlaaTlqemxfeU1WRmFNUTJLTThMTEM5enNFb3BScWVDU1E2ekVWeTNnWFVGdHFFLXM3S1hOYVgxcTNHanVkSnJMeUVBcmN6SXByNThqUm9YV3pxLWs4YVlUOTZMTTMzakNfZnZLTGhlQkdMTm15SFEzWC1EZndrMlYtU2toVVBoRTZpNUJrRmJlN1JEejZWZkFJZG14d1lmU05qZW1UQ1NWWDM5ODF1a19HeXhhZlJpSzNoSHBHOW45OXpqTE93Q2NHS0hzN05IY3Z6dG1VOGxDS05qbW9jZXdHLXRzSXUzbk5RWnh3MFFUeUNtcHVVd1UxRmpONVI1N3U5NlowMXpxbTNCOTVKcXZGM2d5dVU5dkNkMmZiS0hTU25mN3diNnVkTGhEWU00MWpvWV9xek5IVUhocmwzRGt5RDNOYloycHNFTTVacw?oc=5",
-   "time": "2026-12-25 06:00",
-   "ts": 1798149600000,
-   "source": "Google News · 星島頭條",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美股ETF追踪 | 加密概念杠杆ETF领涨 做空比特币ETF跌超10%",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mTVpxd2xJb3I5cS1NMnNNNXE1Vl93ajlTcVhBU2pmcHp0clZVNjNYWHJCU2NNcG1LTVpqLVVxZk41VkJwOG1YUk5jOWxHbFMzV3pNbG1DdlNCcG1oZl9zLXI2SQ?oc=5",
-   "time": "2026-12-25 05:56",
-   "ts": 1798149417000,
-   "source": "Google News · 东方财富",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币逼近5万美元市场对量子计算威胁的担忧缓解- 数字货币/ 区块链",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xdV9SdDItWUl3akRVNlU4eWJxN2RDdzJIWWY3Wml2Y25iY3BicTVuQU13VjFGekFMc2t1MnluVUdUSTdJUmVJWnpDVXhTangwc1NvUkItajVaMVBIRWNzcw?oc=5",
-   "time": "2026-12-25 05:38",
-   "ts": 1798148280000,
-   "source": "Google News · cnBeta.COM",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Elysium 预编译测试网上线 Alpha 版：测试网合约可读取 HyperCore 订单簿并下单",
-   "url": "https://www.chaincatcher.com/article/2315348",
-   "time": "2026-12-25 05:14",
-   "ts": 1798146888000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
