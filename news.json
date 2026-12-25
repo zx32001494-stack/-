@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 07:21",
- "generatedAtMs": 1798240913290,
- "lastAttempt": "2026-12-26 07:21",
- "lastAttemptMs": 1798240913290,
+ "generatedAt": "2026-12-26 07:31",
+ "generatedAtMs": 1798241519090,
+ "lastAttempt": "2026-12-26 07:31",
+ "lastAttemptMs": 1798241519090,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 594
+   "count": 595
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Kyle Samani 再次向 FalconX 存入 17 万枚 SOL",
+   "url": "https://www.chaincatcher.com/article/2315516",
+   "time": "2026-12-26 07:24",
+   "ts": 1798241066000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "交易员评估 ETF 资金流入连续性及其对资金流风险的影响，以太坊价格走高",
@@ -282,15 +291,6 @@
    "ts": 1798208130000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "今夜大幅拉升，6.83万人爆仓，两大消息突袭比特币",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zOTZuZDVwTjRVQlBNUFdoYThJbzBOZThhZXJxQzc1cTNscFR5VVlZemFrUlBQVC11RE5HVWh6dWVqZUVmaUdLanBpMXo5M3JE?oc=5",
-   "time": "2026-12-25 21:59",
-   "ts": 1798207156000,
-   "source": "Google News · 凤凰网财经",
-   "judge": "中性",
    "kind": "news"
   }
  ],
