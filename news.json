@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 19:10",
- "generatedAtMs": 1798197018095,
- "lastAttempt": "2026-12-25 19:10",
- "lastAttemptMs": 1798197018095,
+ "generatedAt": "2026-12-25 19:20",
+ "generatedAtMs": 1798197622189,
+ "lastAttempt": "2026-12-25 19:20",
+ "lastAttemptMs": 1798197622189,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 654
+   "count": 655
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -177,6 +177,15 @@
    "kind": "news"
   },
   {
+   "title": "某以太坊早期巨鲸时隔一个多月重新买入ETH，花费3000万USDT购入18367枚",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaFdpUE5kazhwSHhiSEFxclBPdk51T2NWd2JaQmM3QmhHSktSVWgtU0hWc01HaElMSWxQeTJGR0hVM0JqYVFkanJLQi1XYXdLSjh0cTRfNXR2eU1aV3plSWFDOWZCUjU3cE95dTEzSmRublNlX24tb1F5OVBld2libG13UU5RbEl3a19FZFcwWmhkMXV3UGl6bHc5QU5VZU0?oc=5",
+   "time": "2026-12-25 18:53",
+   "ts": 1798196012000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "疑似同一鲸鱼从 Coinbase 提取超 8600 万美元并买入 ETH",
    "url": "https://www.chaincatcher.com/article/2315473",
    "time": "2026-12-25 18:51",
@@ -254,15 +263,6 @@
    "time": "2026-12-25 17:42",
    "ts": 1798191745000,
    "source": "Cointelegraph",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "交易时刻：比特币圣诞拉升！正死磕5万-5.2万卖压，守住4.75万方能延续反弹",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GNlBpVWo4T0hoT3NvRmN5YW9qMXZnZjZaanA4RTBZNE1TUk9YZ2VuSjdGWGRRZENxMG9zYzQ0SUM3alJNa1JHYXRiNm50Nm1oTzlrcjF0djFEdTJHOUYzNU1JRlZOcmpGQTNMV1doSlFWZGw2MncwUmhFNlFaVnM?oc=5",
-   "time": "2026-12-25 17:39",
-   "ts": 1798191593000,
-   "source": "Google News · PANews",
    "judge": "偏多",
    "kind": "news"
   },
