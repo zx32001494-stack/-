@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 20:46",
- "generatedAtMs": 1798202774487,
- "lastAttempt": "2026-12-25 20:46",
- "lastAttemptMs": 1798202774487,
+ "generatedAt": "2026-12-25 21:20",
+ "generatedAtMs": 1798204812811,
+ "lastAttempt": "2026-12-25 21:20",
+ "lastAttemptMs": 1798204812811,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 1,
   "bear": 7,
-  "neutral": 12,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,66 @@
    "kind": "okx"
   },
   {
+   "title": "数据：Coinbase 攻击者关联 80 个地址转移 8601 万美元，追踪钱包持有 8641 万美元资产",
+   "url": "https://www.chaincatcher.com/article/2315492",
+   "time": "2026-12-25 21:17",
+   "ts": 1798204673000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Peter Schiff：勿错过 5 万美元上方卖出比特币的机会，或再无此机会",
+   "url": "https://www.chaincatcher.com/article/2315490",
+   "time": "2026-12-25 21:03",
+   "ts": 1798203836000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "圣诞节期间的#比特币历史价格🎅 2013 - $682 2014 - $319 2015 - $456 20...",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVFNGT2cxem91RkxQYkRVN0NPV0V0Z3BBUnpLWHJTWmRGaWVzandLU29nUDU4cVYwQU5pLVYxS1UxTmw0dlFCQnI5aVhwc2h3Vm0wU1U4Skh4ZV8yTlVnMjZpS2RaUFllZTJPTEZSd2Iyb2JBU3NsMWUyQ3pPQ2FVM0plQVN4SThzeHdUUlVFdGxYNXdIMGJNY2RlR0NFMm1vc2pUcXlvRU1EOXA5QVBnYnJlRWIxeHhjVDJCLQ?oc=5",
+   "time": "2026-12-25 21:01",
+   "ts": 1798203712000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美 SEC 近期三项监管举措推动传统金融与加密市场融合，股票上链及券商持币路径逐步明晰",
+   "url": "https://www.chaincatcher.com/article/2315489",
+   "time": "2026-12-25 21:01",
+   "ts": 1798203709000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Hyperunit 花费 19.48 万美元购入 5 个 Hyperliquid HIP-3 永续交易代码",
+   "url": "https://www.chaincatcher.com/article/2315487",
+   "time": "2026-12-25 20:45",
+   "ts": 1798202722000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "分析师：黑客将 Coinbase 被盗稳定币兑换为 ETH 后或进一步转入 Tornado Cash",
    "url": "https://www.chaincatcher.com/article/2315486",
    "time": "2026-12-25 20:44",
    "ts": 1798202665000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "受制裁的俄罗斯银行巨头Sberbank向所有客户开放比特币交易",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Mdml2ckRrNkVlUEtBVl96bWVRQXI3SVZ5WUtGREpCNndqM3dJQ1Q3Mk94LUM3THVKQjRyODVkMXFzVnNFT1ROMG40RmNYTlNsUlJyV1U3ZlpTM1Z4?oc=5",
+   "time": "2026-12-25 20:41",
+   "ts": 1798202465000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -200,60 +254,6 @@
    "time": "2026-12-25 19:38",
    "ts": 1798198690000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析：约 8000 万美元资产从 Coinbase 提出，疑有企业或银行遭攻击",
-   "url": "https://www.chaincatcher.com/article/2315479",
-   "time": "2026-12-25 19:33",
-   "ts": 1798198391000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "年终盘点之加密货币：华尔街加速拥抱区块链，比特币却跌逾四成！量子安全与机构撤资成2027年考验_大风号",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xZUpLd3hZVDVyUnJiOFk1UUluZ2VPSnhFdFpac3FvX0FEYk5CbDhTdkpwb2YzY0ZYb05ZUkZab0VhSWExamhwakdPQ2c?oc=5",
-   "time": "2026-12-25 19:22",
-   "ts": 1798197733000,
-   "source": "Google News · 凤凰网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026年比特币最佳交易日：空头挤压、国债回购与量子利好",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORC1HTGR5dkc4UGFQQVg2TGI0WFJTQzEzVEVZcTBweG80ck9oNmNVRm95VENWajNObjJpWlN6S1paVmZaVVk4S0wzbDBxbUs2Uk0ySmVFa01jZjZyc19qUzYyNnVVSWd5T3JVMnJCeS1seG1TbjBwa1kxanB4S1ljUmM4OHRGOHlhS2xuQjE1X0ktUEU2WUpwQU5SaFFWbGhPdmp3OFVUU3I0UDZPaTZ5LWZjMU9oVkZWU0JZdXlLSlBzdw?oc=5",
-   "time": "2026-12-25 19:21",
-   "ts": 1798197706000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 地址 0xf51763...c032 平掉 BTC 多单 437.922 枚，名义价值 2,198.35 万美元",
-   "url": "https://www.chaincatcher.com/article/2315477",
-   "time": "2026-12-25 19:08",
-   "ts": 1798196931000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币重返48000美元，较历史高点振幅近7成，美国相关ETF年内遭抛售超70亿美元，华尔街大幅下调明年预期",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ2NhTHlmMmhaWHNJSzdtYkdBOVBGTmhWWFc5VzEzZ0txTnJRR29ORjNWM3FJT1VYQl9uNGgwdTRpZ1BNZU9jVUNqblBEWnVFaXlWdVJ4d1diYktWa0FROXhWMU1ycU9TVWpnUGZnTkdFUF9hc3pxMlNjUkZ0d2tabjJB?oc=5",
-   "time": "2026-12-25 19:01",
-   "ts": 1798196460000,
-   "source": "Google News · 新浪网",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币能否在2027年复苏？答案取决于后量子解决方案",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSHR0ZUJ4UlNzMnU3bWNQZ0tZVUJhbFB3dUw4OVpNNDR1NUtYVHZNcloyUDRwQVpMYld6d0pIVWdKTzd3U0I3QnVrcVdKRWNyNFlHcVkxcENUdmZFUGl0cGVITzViQnc2bm16NWp2SEhXclhQTGZGcU5jbzJHRTU2QXBEdTFpVDE0Zkpv?oc=5",
-   "time": "2026-12-25 19:00",
-   "ts": 1798196400000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
