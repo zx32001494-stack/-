@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 10:34",
- "generatedAtMs": 1798166075269,
- "lastAttempt": "2026-12-25 10:34",
- "lastAttemptMs": 1798166075269,
+ "generatedAt": "2026-12-25 10:46",
+ "generatedAtMs": 1798166764455,
+ "lastAttempt": "2026-12-25 10:46",
+ "lastAttemptMs": 1798166764455,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 652
+   "count": 655
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "加密政策每日观察：美国财政部敲定《GENIUS Act》最终规则，设立州级监管“实质相似”标准与 12 个月安全港",
+   "url": "https://www.chaincatcher.com/article/2315387",
+   "time": "2026-12-25 10:43",
+   "ts": 1798166603000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Remixpoint 再斥资 4,000 万日元购入 5.22 枚 BTC，The Smarter Web Company 比特币持仓升至 2,120.72 枚",
+   "url": "https://www.chaincatcher.com/article/2315386",
+   "time": "2026-12-25 10:42",
+   "ts": 1798166520000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "加密市场普涨，PayFi 板块领涨超 6%，BTC 逼近 5 万美元",
+   "url": "https://www.chaincatcher.com/article/2315385",
+   "time": "2026-12-25 10:41",
+   "ts": 1798166490000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitget UEX 日报｜BTC一度逼近5万美元，中美贸易休战延长半年，特朗普称将签署芯片限制法案（2026年12月25日）",
+   "url": "https://www.chaincatcher.com/article/2315383",
+   "time": "2026-12-25 10:39",
+   "ts": 1798166383000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "以太坊后量子签名之争： Circle 力推 ML-DSA ，开发者押注哈希签名",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PdmhNQzJ6bnVNRl8yckNfeUExSEJnSGZsUnRWSkVzUjlHRThsN01zbnlBWC1nSlEtelBaOFU3SVhMOURKVUF5LWV0c01OQQ?oc=5",
    "time": "2026-12-25 10:22",
@@ -227,42 +263,6 @@
    "time": "2026-12-25 09:15",
    "ts": 1798161346000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以色列下令冻结 53 个加密货币钱包：涉及资产约 600 万美元",
-   "url": "https://www.chaincatcher.com/article/2315370",
-   "time": "2026-12-25 09:06",
-   "ts": 1798160814000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：比特币 94.8 亿美元期权于圣诞节到期",
-   "url": "https://www.chaincatcher.com/article/2315369",
-   "time": "2026-12-25 09:05",
-   "ts": 1798160731000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "记录显示BTC报价49,307.97美元，周回报率与月回报率方向相反| 头条资讯",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XX3FpS0UzeUZRWDlNRFl3QXNBeFpWM1ZvdGotbmt1ODFGaURsXy1JQnJaNmNjTGZHOEMzQ05YVG5LbGViZURqY0RMSTJFWTg5M0JsRDV1TjExRE9tOERhNXNuNVNzdlQ4RHFlam9JOWVudmlw?oc=5",
-   "time": "2026-12-25 09:03",
-   "ts": 1798160580000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "AI 抢走了比特币的叙事， 却可能成为加密货币最大的用户",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpaERESUt6S3haLTgxNlVnUV84eklUSS1jN1NZclUyd3NWWHdvYTIzenZuaHU0TjhaeHBKeWlNWFRwd2FibUpyX1VMT0lLcUZCRmZMUnZubVM1TVpfc0dSODV0empLMUotUTlnQUVBMFhzSXZ1emV2dEw5cGN3cm8?oc=5",
-   "time": "2026-12-25 09:01",
-   "ts": 1798160463000,
-   "source": "Google News · PANews",
    "judge": "中性",
    "kind": "news"
   },
