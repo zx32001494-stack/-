@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 17:00",
- "generatedAtMs": 1798189234141,
- "lastAttempt": "2026-12-25 17:00",
- "lastAttemptMs": 1798189234141,
+ "generatedAt": "2026-12-25 17:10",
+ "generatedAtMs": 1798189839049,
+ "lastAttempt": "2026-12-25 17:10",
+ "lastAttemptMs": 1798189839049,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 652
+   "count": 655
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏多",
   "bull": 4,
-  "bear": 3,
-  "neutral": 14,
+  "bear": 2,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "RootData：EIGEN 将于一周后解锁价值约 274 万美元的代币",
+   "url": "https://www.chaincatcher.com/article/2315457",
+   "time": "2026-12-25 17:00",
+   "ts": 1798189205000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "日本区块链协会：提出 9 项加密税制改革建议，涵盖分离课税及法人税调整",
@@ -255,15 +264,6 @@
    "ts": 1798183980000,
    "source": "Google News · 英为财情 Investing.com",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "富达蒂默认错：比特币熊市底判错 30% 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EUVN3QnBxVExDSW0zUkJkeE9iWnV4N0VXVkFwczN3ejZnNTM0ZmNMTi0tQWNjUk9GZEJaRzM1ZUdfaW9fVHgyYW92VHVvWWNTX0JubHF4NDhZZVBEZk0wWlZ5TmVjODAzenhuYnhyNTc?oc=5",
-   "time": "2026-12-25 15:25",
-   "ts": 1798183500000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏空",
    "kind": "news"
   },
   {
