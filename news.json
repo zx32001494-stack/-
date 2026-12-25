@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 22:20",
- "generatedAtMs": 1798208425919,
- "lastAttempt": "2026-12-25 22:20",
- "lastAttemptMs": 1798208425919,
+ "generatedAt": "2026-12-25 22:30",
+ "generatedAtMs": 1798209030841,
+ "lastAttempt": "2026-12-25 22:30",
+ "lastAttemptMs": 1798209030841,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "韩国拟于 2027 年下半年推动稳定币跨境交易制度化，计划修订《外汇交易法》和《特金法》",
+   "url": "https://www.chaincatcher.com/article/2315501",
+   "time": "2026-12-25 22:29",
+   "ts": 1798208988000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Fuel 网络 DEX o2：现货订单簿合约漏洞已修复，用户资金安全",
@@ -263,15 +272,6 @@
    "time": "2026-12-25 20:41",
    "ts": 1798202465000,
    "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊重返1600美元上方 过去24小时涨超2%",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wU09iR2JKNEg4LXoyMG9iTEpiNzQ5Mm5IclUwVWhTZzRoYWpqcy02dHBTQzJKZUFiMEJ4dXNmS3pvcDc4U0xBOWNJaw?oc=5",
-   "time": "2026-12-25 20:35",
-   "ts": 1798202147000,
-   "source": "Google News · 新浪网",
    "judge": "中性",
    "kind": "news"
   },
