@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 09:03",
- "generatedAtMs": 1798160628858,
- "lastAttempt": "2026-12-25 09:03",
- "lastAttemptMs": 1798160628858,
+ "generatedAt": "2026-12-25 09:13",
+ "generatedAtMs": 1798161234450,
+ "lastAttempt": "2026-12-25 09:13",
+ "lastAttemptMs": 1798161234450,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 4,
-  "bear": 4,
-  "neutral": 11,
+  "bear": 3,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "以色列下令冻结 53 个加密货币钱包：涉及资产约 600 万美元",
+   "url": "https://www.chaincatcher.com/article/2315370",
+   "time": "2026-12-25 09:06",
+   "ts": 1798160814000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：比特币 94.8 亿美元期权于圣诞节到期",
+   "url": "https://www.chaincatcher.com/article/2315369",
+   "time": "2026-12-25 09:05",
+   "ts": 1798160731000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "AI 抢走了比特币的叙事， 却可能成为加密货币最大的用户",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpaERESUt6S3haLTgxNlVnUV84eklUSS1jN1NZclUyd3NWWHdvYTIzenZuaHU0TjhaeHBKeWlNWFRwd2FibUpyX1VMT0lLcUZCRmZMUnZubVM1TVpfc0dSODV0empLMUotUTlnQUVBMFhzSXZ1emV2dEw5cGN3cm8?oc=5",
    "time": "2026-12-25 09:01",
@@ -180,7 +198,7 @@
    "title": "美股ETF追踪 | 加密概念杠杆ETF领涨 做空比特币ETF跌超10%",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHZIbGNUM1Z4UnVEcjVZUHIxRzg4amJJeVlZUG9wQUZvMGpjYUdKWEpTczVEMmdzdFE4OFctT0V5RlBvTnFWeGJVSE9HdVJ2MkFQUGhHSE84bnZUS1dvQlJIU0o0Yy1BTFR2VkN4WE5DcThQNzdJd1J5UTJfbHBZZ0loQldabGU1ak02Mg?oc=5",
    "time": "2026-12-25 08:30",
-   "ts": 1798158600000,
+   "ts": 1798158652000,
    "source": "Google News · 21财经",
    "judge": "中性",
    "kind": "news"
@@ -237,24 +255,6 @@
    "ts": 1798156608000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "2026年加密税务亏损收割：比特币ETF洗售规则",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fdFk3WW5LeWpCZUtEYy1jcDlmNVRZQ1VIRE0zWnlyTGJ4OEgyRjdZV2VSck0wNS1UakNycWVSd2diNmRDbmlPckluZ21aUQ?oc=5",
-   "time": "2026-12-25 07:38",
-   "ts": 1798155502000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "2026年加密股：普通加密股跌59%",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWHpwcENlTExFRDNvalNLd0lNWFVNaGxGcmZNdWVJRXlPZ19yTHJaaHNob2xwdEVub0dneUt1WVBFR0RLNFZBM09vSmx6ZG56WG1PMThRSzdidnd4eTdzZHVHbnhjWFp0dHZHNFRlczNOajFXM3hsQVRsdGp6N25qaHRkVXladFE3Mm0ya3lMUEZuNm9qWXBv?oc=5",
-   "time": "2026-12-25 07:18",
-   "ts": 1798154327000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
    "kind": "news"
   },
   {
