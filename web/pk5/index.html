@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>五号 · 量子短线全自动引擎 · 纸面 100U</title>
+<title>五号 · 主流币趋势全仓引擎 v4.1 · 纸面 100U</title>
 <link rel="stylesheet" href="css/app.css?v=20261225-scifi1" />
 <script src="vendor/lightweight-charts-5.0.9.global.js"></script>
 <script src="config.js?v=20261225-scifi1"></script>
@@ -24,13 +24,13 @@
       </div>
       <div>
         <div class="title-row">
-          <h1>五号 · 量子短线引擎</h1>
+          <h1>五号 · 主流币趋势全仓引擎 v4.1</h1>
           <span class="chip chip-cyan">全自动 · 死机器</span>
           <span class="chip chip-violet">纸面 100U</span>
-          <span class="chip chip-green">OKX 最高杠杆</span>
+          <span class="chip chip-green">单仓 8x 全仓</span>
         </div>
         <p class="sub">
-          主流币 (BTC/ETH/SOL/BNB/XRP) + 主流美股永续 (NVDA/AAPL/TSLA/MSFT/MSTR/SPY/QQQ) · 5m 放量突破 + 1H 顺势 + 震荡区间识别 · 最长持仓 ≤ 2H 绝不长拿 · 仅公共行情
+          CORE4 主流币 BTC/ETH/SOL/XRP · 4H 顺势 + 1H 放量压缩突破 · 无小止盈纯趋势吊灯追踪 · 共享单仓最高 8x 全仓 · 0 爆仓 · 仅公共行情
         </p>
       </div>
     </div>
@@ -61,12 +61,12 @@
     <div class="kpi glass">
       <div class="kpi-k">胜率 / 笔数</div>
       <div class="kpi-v mono" id="kpiWr">0.0%</div>
-      <div class="kpi-s mono" id="kpiWl">0 胜 / 0 负 · 持仓 0/3</div>
+      <div class="kpi-s mono" id="kpiWl">0 胜 / 0 负 · 持仓 0/1</div>
     </div>
     <div class="kpi glass">
       <div class="kpi-k">最大回撤 / 持仓上限</div>
       <div class="kpi-v mono" id="kpiDd">0.00%</div>
-      <div class="kpi-s mono">单笔风控 1.2% · 超时 ≤ 120m</div>
+      <div class="kpi-s mono">单仓 8x 全仓 · 吊灯移动追踪 · 最长持仓 14 天</div>
     </div>
   </section>
 
@@ -89,8 +89,8 @@
     </div>
     <div class="bt-mini">
       <div class="hud-k">实测手续费 0.10% RT · 样本外验证</div>
-      <div class="bt-row mono" id="btMini">OOS(38天): +7.33U · 71笔 · 胜率57.7% · 回撤11.29% · 均持39.5m</div>
-      <div class="hud-s mono" id="btSub">IS +9.73U (58.7%, DD 6.36%) · VAL +6.37U (64.7%, DD 2.92%) · 0.12%压力 +5.58U</div>
+      <div class="bt-row mono" id="btMini">OOS(38.6天): +106.82U (+2.77U/天) · 19笔 · 胜率73.7% · 回撤44.9% · 0强平</div>
+      <div class="hud-s mono" id="btSub">近13天 +41.02U (+3.18U/天, 胜率85.7%, DD 22.7%) · 0.12%压力 +100.72U</div>
     </div>
   </section>
 
@@ -104,7 +104,7 @@
           <span class="reg-pill" id="chartReg">--</span>
           <span class="lev-pill mono" id="chartLev">100x</span>
         </div>
-        <div class="chart-meta mono" id="chartMeta">5m K线 · 箱体上下沿 + 突破位 + 持仓止盈止损叠加</div>
+        <div class="chart-meta mono" id="chartMeta">1H K线 · BB/KC 压缩通道 + 4H 趋势 + 持仓吊灯移动止损叠加</div>
       </div>
       <div class="chart-box" id="klineBox"></div>
       <div class="chart-foot mono" id="chartFoot">
