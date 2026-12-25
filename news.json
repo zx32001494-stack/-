@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25 21:40",
- "generatedAtMs": 1798206024024,
- "lastAttempt": "2026-12-25 21:40",
- "lastAttemptMs": 1798206024024,
+ "generatedAt": "2026-12-25 21:50",
+ "generatedAtMs": 1798206629316,
+ "lastAttempt": "2026-12-25 21:50",
+ "lastAttemptMs": 1798206629316,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 647
+   "count": 648
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 2,
   "bear": 8,
-  "neutral": 12,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：过去 1 小时 Binance 净流入 7,821.4 万 USDT",
+   "url": "https://www.chaincatcher.com/article/2315495",
+   "time": "2026-12-25 21:44",
+   "ts": 1798206244000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "Here’s what happened in crypto today",
@@ -264,15 +273,6 @@
    "ts": 1798200636000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Cash 在技术信号不一、卖压持续之际保持坚挺：每周分析",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXJ1TzFMbGlrUnZ3NUxQOXZ2WHlFZkNESlVIWVZ2NmQxZTNscHJzMEUzUmllanljb0RzQzZNSkp3b2NtVlNjbFR3aE8yWjV3clJkSTBoMXhfRS0tY1NOcnJJZXpOQTgzejE3U3U0d09SS09HTlhDdjVZbm8tbWVybzBFVzdnd3pTeDJheTZKbk5HU1ZPdVl0Y0pQVjNsQ3d6OGJ0SA?oc=5",
-   "time": "2026-12-25 19:49",
-   "ts": 1798199389000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
    "kind": "news"
   },
   {
