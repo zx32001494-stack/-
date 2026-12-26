@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 12:14",
- "generatedAtMs": 1798258458628,
- "lastAttempt": "2026-12-26 12:14",
- "lastAttemptMs": 1798258458628,
+ "generatedAt": "2026-12-26 12:40",
+ "generatedAtMs": 1798260012983,
+ "lastAttempt": "2026-12-26 12:40",
+ "lastAttemptMs": 1798260012983,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 573
+   "count": 569
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 4,
-  "neutral": 14,
+  "bull": 2,
+  "bear": 5,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "⚡ AI威胁与分叉标的：我为何仍坚持对比特币和以太坊的定投计划",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYVdOLVV5Z0l1M2VIbm9ZN3lSbjItM2JGdjV1blM0clhrTGRXTk5TX3JhcktwSGtnZ195NTZFQWlkM2g0UEpjeTBJcnFyeFctZWdkcGpvc25Pd3JIZzBSdlVLYXZSekJGTHVxR255LTRiYkJjSW9Nc3dQWFZ5Tk9adHo5aVFqTFVGbGFSb1A5dEJzekdsdklDSmllZHVveHpwTEdWNUdxTUctMUlEWlE?oc=5",
+   "time": "2026-12-26 12:35",
+   "ts": 1798259756000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：当前加密恐慌贪婪指数为 14，处于极度恐慌状态",
+   "url": "https://www.chaincatcher.com/article/2315570",
+   "time": "2026-12-26 12:30",
+   "ts": 1798259445000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Strive CEO：比特币或迎历史性买入时机",
+   "url": "https://www.chaincatcher.com/article/2315569",
+   "time": "2026-12-26 12:28",
+   "ts": 1798259286000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ $Strategy (MSTR.US)$",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUZ2eXRLNERYekQzaHJ0VW5lakJUbHc0OHRkX2tlZUdyUXJTb1VEeFVIYU1oZlZpcUxtYjQyTTBINTlvQ1hHR240OXQyY3haX3gxXzhrUnRXdXZGdUx3U0llVkVUMHk0THBoR0FmbkRCUU95TFRhQWxQelNPbjZWbkxndWZ3TEttQkFpX3hmUkpSS2ty?oc=5",
+   "time": "2026-12-26 12:08",
+   "ts": 1798258109000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Binance 现货 BTC 在 48,788 美元挂出约 731.82 万美元买单",
    "url": "https://www.chaincatcher.com/article/2315568",
    "time": "2026-12-26 12:01",
@@ -156,15 +192,6 @@
    "ts": 1798257358000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "萨尔瓦多在30天内累计持有153万美元比特币🇸🇻 萨尔瓦多于2小时前又将其储备增加了1枚比特币原生币（当前价格为...",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSzVzNkRWQWZER0QzUlF6TmFMY0llcjJJOGNDMnhyQmhycmd6aFBsaXJxVV9ZamUzdFpLSW9ZVTh3VldQUjZaRnR5Q0hJaUlxOFVYY2RKNlhBMnhhM0F0a1d3OTB1NVRqYjFsMHVkLTJSbE5fSzN1QWtrdFFYQ3N6U2I5WUlJSE1vUlF0YlgyMDVCLV95UGppcFQ2YXdDUWFjWmNlTWNWd25GbjRIeDU4?oc=5",
-   "time": "2026-12-26 11:51",
-   "ts": 1798257112000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -226,33 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2315543",
    "time": "2026-12-26 10:17",
    "ts": 1798251475000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密货币普涨，比特币接近5万美元",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14M2xrZDRWdWFEcHVla0tIZTFoaF9zcS0tV2JURjJaRUQ4dzQtUWRpWWZscm1KUXh0SmRKSHZJTUV1TjBfRjAwX1U1Yl9ZSHdiNzd6N0F2S3VwTUlzQlpqZkNVS0VvZw?oc=5",
-   "time": "2026-12-26 10:11",
-   "ts": 1798251103000,
-   "source": "Google News · 东方财富",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "日本最大电力公司出售其比特币挖矿业务。温泉或助其重获新生。",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTVF5OGNxb20weDBFY3hGQTJTbW1pZ1JoT3hCTlNnUi1sYW5ic2VFUkZDSlgxUTVGT0h4QlFVdDFPdUhvYnA1T24teEhRWDVWZ2M0c0RIZklGNFMzbXRrRkFETHVUTHRadzFKajlMME9BcjdwbzNOSG1aZXFqQ1k5QURWLXBPbHNPdXFtMHJUMWxRWGVqZHdBMFo3MUtXaURiWmYyS0VRNHNYd1NIdFFR?oc=5",
-   "time": "2026-12-26 10:06",
-   "ts": 1798250815000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "东京电力电网公司出售比特币挖矿子公司 Agile Energy X，后者计划利用温泉伴生天然气重启业务",
-   "url": "https://www.chaincatcher.com/article/2315541",
-   "time": "2026-12-26 10:05",
-   "ts": 1798250749000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
