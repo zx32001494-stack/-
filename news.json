@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 21:41",
- "generatedAtMs": 1798292505734,
- "lastAttempt": "2026-12-26 21:41",
- "lastAttemptMs": 1798292505734,
+ "generatedAt": "2026-12-26 22:39",
+ "generatedAtMs": 1798295969586,
+ "lastAttempt": "2026-12-26 22:39",
+ "lastAttemptMs": 1798295969586,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 519
+   "count": 510
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 6,
-  "neutral": 10,
+  "bear": 5,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "数据：多个代币出现冲高回落，CATI 24 小时跌超 27%",
+   "url": "https://www.chaincatcher.com/article/2315632",
+   "time": "2026-12-26 22:30",
+   "ts": 1798295416000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Adam Back 提议比特币抗量子升级引入可选签名切换机制",
+   "url": "https://www.chaincatcher.com/article/2315630",
+   "time": "2026-12-26 22:17",
+   "ts": 1798294677000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "分析：BTC 突破两周收窄震荡区间上沿，持续站上 5.1 万美元或重回看涨格局",
+   "url": "https://www.chaincatcher.com/article/2315629",
+   "time": "2026-12-26 22:04",
+   "ts": 1798293888000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "彭博社策略师：比特币下行动能正在增强，流动性退潮或波及各类资产",
+   "url": "https://www.chaincatcher.com/article/2315628",
+   "time": "2026-12-26 21:58",
+   "ts": 1798293504000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：XRP 未平仓合约价值单日增加 8040 万美元",
+   "url": "https://www.chaincatcher.com/article/2315627",
+   "time": "2026-12-26 21:43",
+   "ts": 1798292624000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：过去 7 日 CEX 净流入 1283.38 枚 BTC",
    "url": "https://www.chaincatcher.com/article/2315626",
    "time": "2026-12-26 21:23",
@@ -213,57 +258,12 @@
    "kind": "news"
   },
   {
-   "title": "数据：监测到 7,739.98 万 USDT 转入 Binance",
-   "url": "https://www.chaincatcher.com/article/2315620",
-   "time": "2026-12-26 20:24",
-   "ts": 1798287844000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析师：比特币永续合约在美国交易时段录得 14.7 亿美元净买入",
-   "url": "https://www.chaincatcher.com/article/2315618",
-   "time": "2026-12-26 20:12",
-   "ts": 1798287175000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "欧盟 MiCA 加密登记册被指存在链接失效及记录重复问题",
-   "url": "https://www.chaincatcher.com/article/2315617",
-   "time": "2026-12-26 20:12",
-   "ts": 1798287125000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某 Hyperliquid 交易者 30 日亏损 700 万美元，转开 25 倍 BTC 多单",
-   "url": "https://www.chaincatcher.com/article/2315616",
-   "time": "2026-12-26 20:01",
-   "ts": 1798286494000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-26 20:00",
    "ts": 1798286400000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hayes 预警 AI 泡沫破裂：BTC 反弹至9 万美元后迎2008 式崩盘_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zV0JILVZ2MmUxZ3hZc1oya3RTamRSNmdJbGhrcnpiR1VZMExha0lWbWhvdzhvOTU0YkJGNDFzZVJra0dvSFNyTE9Cc2hhRHhhRHVtRHJwcVJGazZBal9oaA?oc=5",
-   "time": "2026-12-26 19:26",
-   "ts": 1798284403000,
-   "source": "Google News · 证券之星",
-   "judge": "偏空",
    "kind": "news"
   },
   {
