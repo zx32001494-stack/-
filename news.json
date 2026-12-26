@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 11:25",
- "generatedAtMs": 1798255526894,
- "lastAttempt": "2026-12-26 11:25",
- "lastAttemptMs": 1798255526894,
+ "generatedAt": "2026-12-26 11:49",
+ "generatedAtMs": 1798256967731,
+ "lastAttempt": "2026-12-26 11:49",
+ "lastAttemptMs": 1798256967731,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 567
+   "count": 570
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 3,
-  "neutral": 16,
+  "bear": 4,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Tether 与 Circle 同泰国央行、SEC 讨论稳定币监管，同名钱包转账限制有望放宽",
+   "url": "https://www.chaincatcher.com/article/2315561",
+   "time": "2026-12-26 11:36",
+   "ts": 1798256190000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：多个代币出现冲高回落，ARK、WLFI、POWR、DIA 等触及今日新低",
+   "url": "https://www.chaincatcher.com/article/2315558",
+   "time": "2026-12-26 11:30",
+   "ts": 1798255817000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "RootData：2Z 将于一周后解锁价值约 187 万美元的代币",
    "url": "https://www.chaincatcher.com/article/2315556",
    "time": "2026-12-26 11:00",
@@ -173,15 +191,6 @@
    "time": "2026-12-26 10:17",
    "ts": 1798251475000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$ 让这波行情继续冲……",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRG81RjFuUlBSdndXUTAxY0h1VUdISG93U3kzVjVXa3Vaa2JBSDBuaWpaZWFOcGFPcjRIQnV5SFExc2tLc0UzbUJVSEVoTjhKV1B2aFZ0TUJIMVBJWVJ5RHRPcmE5LVNhNURtdDNYV212YVp1bnVCczdnWno5SmNEcnZnYVVCVnFxdmdQbXpnZlZSb1RiT0lBbVpsUQ?oc=5",
-   "time": "2026-12-26 10:17",
-   "ts": 1798251473000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -246,15 +255,6 @@
    "ts": 1798250230000,
    "source": "Google News · 证券之星",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Lido 营运商Launchnodes 遭入侵，26.4 万 ETH 验证者预防性退出_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OSk11OHJQdENPQU0zY2tzVTF0U09hRUo3d2RMQ2Q5MS0yQ3dIOWFtZE04ZjFPeVVQNEhFYU9FSmxpYWlWcEs5bXl4UjZhZjNEWFNRd3p0b3lGNGVWOWZDYw?oc=5",
-   "time": "2026-12-26 09:56",
-   "ts": 1798250208000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
    "kind": "news"
   },
   {
