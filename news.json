@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 02:38",
- "generatedAtMs": 1798310289302,
- "lastAttempt": "2026-12-27 02:38",
- "lastAttemptMs": 1798310289302,
+ "generatedAt": "2026-12-27 03:04",
+ "generatedAtMs": 1798311886373,
+ "lastAttempt": "2026-12-27 03:04",
+ "lastAttemptMs": 1798311886373,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 484
+   "count": 482
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -168,15 +168,6 @@
    "kind": "news"
   },
   {
-   "title": "2026年761枚卡萨西乌斯硬币解锁1.04亿美元比特币",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEgzZUVSbVkyYVQ0Sl8wWl9Ka3R2dG1kWVZGRkpjNjc4ZGdya01CN0VQOWtoQlRraE1YOHBudV8tN1V1cUZMbm9sZnk5ZTFtNU1zYTZVREdhU3BKMEV2Ui11X19VYmVMZmlxMmgyMEh2MXY1Zk5KV0lHSXlOSk1pNFZMN2NmNWN0QnNwZUliMGttRlVXbkdjcXJ2YldCQ0o3N2dtRjcxbW8tbzBLOWJZVFpn?oc=5",
-   "time": "2026-12-27 01:24",
-   "ts": 1798305868000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "比特币算力跌破1 ZH/s，创深度回撤之一",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN3ZkT0JmTDQ2Y0thdmk0LXc1X3FBUG9CRmVwYmxVZWNER3IyVzFadHhGcjlkdjlTYzM4TzF2Smx5LVN5VzQ4MDJNX1V4Mi1OT0lNMnBCYzl0SlVETUtSNHFNbFFad0F6US1BTC1PRHpRbU5hOWRVNG5YaWdqMnl6MQ?oc=5",
    "time": "2026-12-27 00:55",
@@ -209,6 +200,15 @@
    "time": "2026-12-26 23:30",
    "ts": 1798299004000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "北京某原副局长，不收现金收比特币，变卖套现700余万元，用来买房与还钱；法院认定构成受贿罪、洗钱罪，获刑11年，并处罚金130万元",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCTG9acXJJQnBaVnExR1Y1RmtMdThJVTBxNVFPV2hJM2Z0RFdHd29kQ3N1U0U5Y2ZmX2RKaVVfbEtUVjMxX3NYTDJ4b1lzYkNsU2RhaGpHWnA4QVFteThsWA?oc=5",
+   "time": "2026-12-26 23:15",
+   "ts": 1798298112000,
+   "source": "Google News · ThePaper.cn",
    "judge": "中性",
    "kind": "news"
   },
