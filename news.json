@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 05:05",
- "generatedAtMs": 1798319154149,
- "lastAttempt": "2026-12-27 05:05",
- "lastAttemptMs": 1798319154149,
+ "generatedAt": "2026-12-27 06:10",
+ "generatedAtMs": 1798323045938,
+ "lastAttempt": "2026-12-27 06:10",
+ "lastAttemptMs": 1798323045938,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 478
+   "count": 475
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 3,
   "bear": 5,
-  "neutral": 11,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,15 +130,6 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
-  },
-  {
-   "title": "2026年761枚卡萨西乌斯硬币解锁1.04亿美元比特币",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEgzZUVSbVkyYVQ0Sl8wWl9Ka3R2dG1kWVZGRkpjNjc4ZGdya01CN0VQOWtoQlRraE1YOHBudV8tN1V1cUZMbm9sZnk5ZTFtNU1zYTZVREdhU3BKMEV2Ui11X19VYmVMZmlxMmgyMEh2MXY1Zk5KV0lHSXlOSk1pNFZMN2NmNWN0QnNwZUliMGttRlVXbkdjcXJ2YldCQ0o3N2dtRjcxbW8tbzBLOWJZVFpn?oc=5",
-   "time": "2026-12-27 03:53",
-   "ts": 1798314820000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
   },
   {
    "title": "美国加息猜测升温，影响风险偏好，比特币走势震荡",
@@ -282,6 +273,15 @@
    "ts": 1798292624000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：过去 7 日 CEX 净流入 1283.38 枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2315626",
+   "time": "2026-12-26 21:23",
+   "ts": 1798291439000,
+   "source": "链捕手",
+   "judge": "偏多",
    "kind": "news"
   },
   {
