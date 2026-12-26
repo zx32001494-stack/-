@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 15:42",
- "generatedAtMs": 1798270968936,
- "lastAttempt": "2026-12-26 15:42",
- "lastAttemptMs": 1798270968936,
+ "generatedAt": "2026-12-26 16:05",
+ "generatedAtMs": 1798272350442,
+ "lastAttempt": "2026-12-26 16:05",
+ "lastAttemptMs": 1798272350442,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 558
+   "count": 554
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "币安已向不丹 GMC 央行申请批准，2027 年起服务由 Binance Asia 提供",
+   "url": "https://www.chaincatcher.com/article/2315589",
+   "time": "2026-12-26 15:47",
+   "ts": 1798271259000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "TradeXYZ 上线 Polymarket 私募市场永续合约",
    "url": "https://www.chaincatcher.com/article/2315586",
    "time": "2026-12-26 15:13",
@@ -146,6 +155,15 @@
    "time": "2026-12-26 15:07",
    "ts": 1798268870000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币企近5万美元关 Anthropic研探讨数字钱包如何抵御量子威胁",
+   "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNUEpQUF95VG03NThsYWF3UTZnalNBU0NvQzZ3X2lCWlR0TzBUaFZzZUxvZFdfOW1FZTRDVjJwQm5SNzJHOFpNSEF0NFZJemxIRFFtcmJ0ZV96Sk1ZT29mbkN0eDZ3ZXp4ZVpmbGZlRHhuZVJwYkxZNDNqQnJKdDdmTDloeTNkczdSUmQ4bXJ2X2V6UVQ5RE9XTE5sbDJPZHdZUWU5WmhRNVk4STR3R1dldzA1eV95WVZ3TWhWck5HaWVpZDdQRE1ySlcxQ1NkMWdicF9PUUY2LU9Db2xTcnhpblpJVG84NDJjaFpCeXdyVnVDUnlrRE1PYWx5SlN2ejhwcElsOTBFV25JejdGY0JOeU42TDJXdXJ3ZHJSdUotOVBKeWhyT1VJWXBQcy0zVW1ENHpxVGVOTnVYYk13ZXU4a2xuVVBDSldGOG94aGNxRk16a1AzVmhKQ2xtQ25SZVVBem5RTGxNdWE2OFUzdENhX0Utb1pxQ01fTXNDSzk4WkoxQ28xb29HOHZLd1BORURGYnRNaEZ5Mi16WlRqMEMzN3I0d1UwN1lq?oc=5",
+   "time": "2026-12-26 14:50",
+   "ts": 1798267800000,
+   "source": "Google News · 香港01",
    "judge": "中性",
    "kind": "news"
   },
@@ -236,24 +254,6 @@
    "time": "2026-12-26 14:05",
    "ts": 1798265107000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitdeer 本周出售 231.6 枚 BTC，继续维持比特币零持仓",
-   "url": "https://www.chaincatcher.com/article/2315574",
-   "time": "2026-12-26 13:39",
-   "ts": 1798263587000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitdeer 每周比特币聚焦",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU2lDT3FqQjVSN2s2Mm9nM2tpMG9LYmJkaFZaVXRWQUx6eTdyQjN5WmpzZ0VfYVhXelpUajdUcGFfX3lXYVRaT1MtQ0pWbklZZklHbWF2N2Ntc21PTWtvS1E4NlI3bnFvdVFJN0E2Nmx2RDIwMENhWEFSdEpXMHZPZXdzZ0dOYnRzTTRSWm5Hanlfa1ZaZjg3Wg?oc=5",
-   "time": "2026-12-26 13:39",
-   "ts": 1798263542000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
