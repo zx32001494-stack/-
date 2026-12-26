@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 08:02",
- "generatedAtMs": 1798243335178,
- "lastAttempt": "2026-12-26 08:02",
- "lastAttemptMs": 1798243335178,
+ "generatedAt": "2026-12-26 08:12",
+ "generatedAtMs": 1798243939178,
+ "lastAttempt": "2026-12-26 08:12",
+ "lastAttemptMs": 1798243939178,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 591
+   "count": 587
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "BTC 近端买盘更厚，Binance 现货买盘 1,012.51 万美元，比卖盘多 156.06 万美元",
+   "url": "https://www.chaincatcher.com/article/2315520",
+   "time": "2026-12-26 08:01",
+   "ts": 1798243274000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "早报｜以太坊过去 24 小时上涨 1.8%；Cosmos 创始人旗下项目 Gno.land 遭漏洞攻击，攻击者未经授权提取 100 万枚 GNOT",
+   "url": "https://www.chaincatcher.com/article/2315519",
+   "time": "2026-12-26 08:00",
+   "ts": 1798243211000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Kyle Samani 再次向 FalconX 存入 17 万枚 SOL",
@@ -272,24 +290,6 @@
    "time": "2026-12-25 22:43",
    "ts": 1798209780000,
    "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "韩国拟于 2027 年下半年推动稳定币跨境交易制度化，计划修订《外汇交易法》和《特金法》",
-   "url": "https://www.chaincatcher.com/article/2315501",
-   "time": "2026-12-25 22:29",
-   "ts": 1798208988000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "12月25日更新： #比特币ETF： 1D NetFlow：+2,187$比特币(BTC.CC)$（+1.0877亿...",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHpQTjE5SkFpbVEyX0t1X3JXOHZhYWJKck9CcUlFX0FVWFNpcm9oX1BHTjk1NkxOTm14bkNsaEFsRDFqU3FVMDg1dklsU3NtUFFMWGZ1RDBYbHdCbFI4MW5uTF9PZ2JLUnpnNUE3VHdqTTdvd3VGSGdlVFNfZEdkX1ZZSUE3U1R1akx5ZFFZUWpZYmp6YmR4YXBkMVZHMHlVTjYxV2t3WVZ6bDV2bUFB?oc=5",
-   "time": "2026-12-25 22:27",
-   "ts": 1798208851000,
-   "source": "Google News · Moomoo",
    "judge": "偏空",
    "kind": "news"
   }
