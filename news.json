@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 14:00",
- "generatedAtMs": 1798264844996,
- "lastAttempt": "2026-12-26 14:00",
- "lastAttemptMs": 1798264844996,
+ "generatedAt": "2026-12-26 14:10",
+ "generatedAtMs": 1798265449270,
+ "lastAttempt": "2026-12-26 14:10",
+ "lastAttemptMs": 1798265449270,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 565
+   "count": 564
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 5,
-  "neutral": 11,
+  "bear": 6,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "比特币看跌与看涨期权日均权利金差额收窄70%",
+   "url": "https://www.chaincatcher.com/article/2315575",
+   "time": "2026-12-26 14:05",
+   "ts": 1798265107000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币跌破49000美元，狗狗币价格仅剩0.049美元",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmNWYTdxMWRtNnFkdG1RZERNT01KQXJma0d0NGVUXzhvVkdmM1d1RUtHSHZKaUNIUWVzLTBIaFNDbEZQVFpOcS1ZSjdhc01ibHZSaFNfN1pmUWlSVF9IQ1ZKNjZhRVZNT3k0N0dGLU0xZWtWb3pnMnkzTmg4dlVTUkYxUENZNjJvNlB6aw?oc=5",
+   "time": "2026-12-26 13:49",
+   "ts": 1798264140000,
+   "source": "Google News · 搜狐网",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Bitdeer 本周出售 231.6 枚 BTC，继续维持比特币零持仓",
    "url": "https://www.chaincatcher.com/article/2315574",
    "time": "2026-12-26 13:39",
@@ -164,6 +182,15 @@
    "time": "2026-12-26 12:35",
    "ts": 1798259756000,
    "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "北京某原副局长，不收现金收比特币，变卖套现700余万元，用来买房与还钱……最终因受贿罪、洗钱罪数罪并罚，获刑11年",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wOG5ZYkNvQWdLbFlwRVZKcTg5ZHp0MmpZbGRMMV83QjJ3WkppdXhrMFhHY1JMQWFyQ3dReUZQVU05VHk1LWRwbVFvbFcyZE5QeTdBRG5lWkRzeUNxUmlmTw?oc=5",
+   "time": "2026-12-26 12:34",
+   "ts": 1798259644000,
+   "source": "Google News · ThePaper.cn",
    "judge": "中性",
    "kind": "news"
   },
@@ -228,33 +255,6 @@
    "ts": 1798255817000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "RootData：2Z 将于一周后解锁价值约 187 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2315556",
-   "time": "2026-12-26 11:00",
-   "ts": 1798254019000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData：Q 将于一周后解锁价值约 615 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2315555",
-   "time": "2026-12-26 11:00",
-   "ts": 1798254015000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CryptoPunk #5217 时隔 5 年再易主，2021 年曾以 2250 枚 ETH 成交",
-   "url": "https://www.chaincatcher.com/article/2315548",
-   "time": "2026-12-26 10:50",
-   "ts": 1798253444000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
