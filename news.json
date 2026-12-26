@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 02:28",
- "generatedAtMs": 1798309684442,
- "lastAttempt": "2026-12-27 02:28",
- "lastAttemptMs": 1798309684442,
+ "generatedAt": "2026-12-27 02:38",
+ "generatedAtMs": 1798310289302,
+ "lastAttempt": "2026-12-27 02:38",
+ "lastAttemptMs": 1798310289302,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
+  "bull": 2,
   "bear": 6,
-  "neutral": 10,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -138,6 +138,15 @@
    "ts": 1798308759000,
    "source": "The Block",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊上涨，机构ETF资金流出与投资者需求变化备受关注",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZk4zRFdOb2VoMFBpeWp2MERYblluczVTTWZ3YTlJNFQ0bFdSenR4OU5tYjNrU2lOYURFVjRjSVB4T3JUNE1OMzJtd1VsNE5FMnZjbXN0R240QWhrTVpmLUF3ajIwVzBRRzlsZ1c5NV84VnZ4MmZDaVI4aFJSWlVpU29tb29HWFFNMWdUeUYwcG85MWhucmZGazU5T2JMUXRh?oc=5",
+   "time": "2026-12-27 02:05",
+   "ts": 1798308346000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -264,15 +273,6 @@
    "ts": 1798292624000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：过去 7 日 CEX 净流入 1283.38 枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2315626",
-   "time": "2026-12-26 21:23",
-   "ts": 1798291439000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
