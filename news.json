@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 21:07",
- "generatedAtMs": 1798290470269,
- "lastAttempt": "2026-12-26 21:07",
- "lastAttemptMs": 1798290470269,
+ "generatedAt": "2026-12-26 21:41",
+ "generatedAtMs": 1798292505734,
+ "lastAttempt": "2026-12-26 21:41",
+ "lastAttemptMs": 1798292505734,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 535
+   "count": 519
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "数据：过去 7 日 CEX 净流入 1283.38 枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2315626",
+   "time": "2026-12-26 21:23",
+   "ts": 1798291439000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币圣诞反弹后跌破50K美元，山寨币普跌",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa1RmMUl2a29mam5EYUpQdG52LU0zUUZTM1BNZlhYSXI5YktwZ0Rmclh6Y0FDcHdRVU5pTHBzU1U2VFRJZ05VZTg4bHRlc2E0ZWRtcW0zOWJlUm1JT1N1NTZOOExZRHFrd3Q0dVFwcXJYNS1JRmd3THNvcG9CR0Nhb1o3MGg5R1prNWpyd0M0aFMxNm5lVm5V?oc=5",
+   "time": "2026-12-26 21:20",
+   "ts": 1798291200000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "麦克格隆警告比特币将跌破黄金价10倍",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkV2cEU0UUJ2V1ljVWFUbG44czFQUFJpbXVrTDhEalNvZ0pnSkdnbnYwTVY3R1VTbmNNdlJNTHhLbVFmX2kwR0ZnOUJsQWNMc0p6N1plMm5ROWpPTUpxU3Vuakl1WlRLdTdXNXVUZWdtdXlSZHh2eW54Yk1LS1lKVTFKd21Sa05JVU5GQWFqb2RLeEpnLTc1RHlNcDQ2MlhCSS02R3FvNA?oc=5",
+   "time": "2026-12-26 21:18",
+   "ts": 1798291122000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "研究：识别比特币犯罪钱包的 AI 模型表现被高估",
+   "url": "https://www.chaincatcher.com/article/2315624",
+   "time": "2026-12-26 21:06",
+   "ts": 1798290385000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "2026年比特币ETF：创纪录资金流出与首次亏损年",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPenE3Sk5vbWpHNGZQcUQwTnBMVGNNNmV6REY2OHQ0dlBtR29rZ0VGN0hGcTY4aThwVkQzM2k0TXBnSXQ3MVFHdldlUnFicW9ueWlPaFhHSzJxYlNpS2lnWWw4N0thZUtsMzZjNmVGaTdLQkJDOXg4UW5RWDJzdmpfem9vZHlVblY5MmUzSXZKRjd0Ym5iYUhvMk5SUGFqSjlhWDMtMlhqMDJLYS1IVW8ycUs1dkhTdw?oc=5",
    "time": "2026-12-26 20:54",
@@ -228,42 +264,6 @@
    "ts": 1798284403000,
    "source": "Google News · 证券之星",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "考恩：比特币历史低点窗口1 月 14 日关闭_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55Ni1QM1ZZOWtvMkVEclZ2WFZtZ1ZpTE80VUo0SjJ6Q2YySXBhNUFVV2VKWEpDWlc5S05wV2NIVnRjM1dGMFhUUVh0akdSdUVJSDNESlBwWU9sYUtJaTRCcw?oc=5",
-   "time": "2026-12-26 19:26",
-   "ts": 1798284374000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊 1 月 7 日暂停罚没：防伪造指控致诚实节点受损 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzb2IweV9LVE0wWXRTQldTWDdCcVk2X24wSFZYRXhpc0c0NlAtZkhfRzJFOU1SZVEya2N3VENFYzlLYjhtbzUzSTNxRXBUMzV6YTZ3cjJmd2FpNTFQZGoxQXVHZlVRZDA4U3ZLLVk2bXo?oc=5",
-   "time": "2026-12-26 19:26",
-   "ts": 1798284360000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "562 万 BTC 面临量子威胁，289 个地址集中27% 风险敞口_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52dVR2SmNGSDNZTFhVUG5UOFdEbHdSTDFoUkdHWTgxYzB3Z1dHQWRMaG9zV1dCVlYyQ2FvdDFzSUdVSENDRVNtNXdKTERHZlVDRmdpZy13bkZmUXRWWHNhNA?oc=5",
-   "time": "2026-12-26 19:25",
-   "ts": 1798284358000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "微策略(MSTR.US) 斥资 147 亿美元增持BTC，每股含金量反降8.7%_全球市场_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpV2NKT3MtbUJZa1hHY19yN3hCTG1vVTRvR2djVEZGazNUWXZXbGdSYkxTdi1WZk9IZmdMTGE0dTk4Y3lZRmliVUowdjdnd2ZlN18wcGhoNUxSNDBlQTA1ag?oc=5",
-   "time": "2026-12-26 19:25",
-   "ts": 1798284355000,
-   "source": "Google News · 证券之星",
-   "judge": "偏多",
    "kind": "news"
   },
   {
