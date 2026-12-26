@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 19:38",
- "generatedAtMs": 1798285115886,
- "lastAttempt": "2026-12-26 19:38",
- "lastAttemptMs": 1798285115886,
+ "generatedAt": "2026-12-26 19:48",
+ "generatedAtMs": 1798285721051,
+ "lastAttempt": "2026-12-26 19:48",
+ "lastAttemptMs": 1798285721051,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 540
+   "count": 538
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 2,
   "bear": 7,
-  "neutral": 11,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "以太坊1 月 7 日暂停罚没：防伪造指控致诚实节点受损_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WUl9TTTY2bEQ0VGFWU0NqZW1NdzZhSUJiM1A1UXh1R2pIUHF6QkwzVWNnVW92ZXhVR3ZfeGFqSGZ2UnRzaTlmMVBENEhleTB1Y2ZPVVY3T0R0RTlXZ3lzVw?oc=5",
+   "time": "2026-12-26 19:26",
+   "ts": 1798284419000,
+   "source": "Google News · 证券之星",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Hayes 预警 AI 泡沫破裂：BTC 反弹至9 万美元后迎2008 式崩盘_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zV0JILVZ2MmUxZ3hZc1oya3RTamRSNmdJbGhrcnpiR1VZMExha0lWbWhvdzhvOTU0YkJGNDFzZVJra0dvSFNyTE9Cc2hhRHhhRHVtRHJwcVJGazZBal9oaA?oc=5",
+   "time": "2026-12-26 19:26",
+   "ts": 1798284403000,
+   "source": "Google News · 证券之星",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "考恩：比特币历史低点窗口1 月 14 日关闭_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55Ni1QM1ZZOWtvMkVEclZ2WFZtZ1ZpTE80VUo0SjJ6Q2YySXBhNUFVV2VKWEpDWlc5S05wV2NIVnRjM1dGMFhUUVh0akdSdUVJSDNESlBwWU9sYUtJaTRCcw?oc=5",
+   "time": "2026-12-26 19:26",
+   "ts": 1798284374000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "562 万 BTC 面临量子威胁，289 个地址集中27% 风险敞口_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52dVR2SmNGSDNZTFhVUG5UOFdEbHdSTDFoUkdHWTgxYzB3Z1dHQWRMaG9zV1dCVlYyQ2FvdDFzSUdVSENDRVNtNXdKTERHZlVDRmdpZy13bkZmUXRWWHNhNA?oc=5",
+   "time": "2026-12-26 19:25",
+   "ts": 1798284358000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "微策略(MSTR.US) 斥资 147 亿美元增持 BTC，每股含金量反降 8.7% 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4d1IyTks0UkxNZGxWWmhOSV9EOFp4SUx5RUtSQ2o2WFJBdlI3azFpb3Y1d2pnTHRpZndPUWxFZXIweGkxMTltOVNxU0plenZ1NkduVk9qMVFSdkoxc2ZnaVBLaG1nbGltdEVESU5KaHI?oc=5",
+   "time": "2026-12-26 19:25",
+   "ts": 1798284300000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "2026年比特币ETF：创纪录资金流出与首次亏损年",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPenE3Sk5vbWpHNGZQcUQwTnBMVGNNNmV6REY2OHQ0dlBtR29rZ0VGN0hGcTY4aThwVkQzM2k0TXBnSXQ3MVFHdldlUnFicW9ueWlPaFhHSzJxYlNpS2lnWWw4N0thZUtsMzZjNmVGaTdLQkJDOXg4UW5RWDJzdmpfem9vZHlVblY5MmUzSXZKRjd0Ym5iYUhvMk5SUGFqSjlhWDMtMlhqMDJLYS1IVW8ycUs1dkhTdw?oc=5",
    "time": "2026-12-26 19:19",
@@ -186,6 +231,15 @@
    "kind": "news"
   },
   {
+   "title": "比特币，重回5万美元！",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94ZlRnSlZDcXJuOFFvbDl3eEFpVnJwbERoYWJVYlNyYmFGTllKVkpvYkFrb0lmR2I2QVhWcS13R3ZxVzl3OVhrU0F0RGhFV00tSG9QSEZTdVVtdUNnaXVVdWRMX3VUZw?oc=5",
+   "time": "2026-12-26 17:53",
+   "ts": 1798278837000,
+   "source": "Google News · 东方财富",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Arthur Hayes：交易 HYPE 获利后将用于日常开支和买入比特币",
    "url": "https://www.chaincatcher.com/article/2315603",
    "time": "2026-12-26 17:50",
@@ -195,66 +249,12 @@
    "kind": "news"
   },
   {
-   "title": "比特币，重回5万美元",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FeW5Zcm45eWNHMExUcVQyeU9BSFlfd28ydEVremN1RDJCY1ZkQUtaMG5CSHVTbFVCa0R1T1lydGJOcWR4bEdFSmt0Ulk2UU03?oc=5",
-   "time": "2026-12-26 17:49",
-   "ts": 1798278582000,
-   "source": "Google News · 凤凰网财经",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Solana 隐私层 Umbra：已下线 V1 资金池出现异常活动被紧急关闭",
    "url": "https://www.chaincatcher.com/article/2315601",
    "time": "2026-12-26 17:31",
    "ts": 1798277507000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：多个代币出现今日新低，ADA 等触及本周新低",
-   "url": "https://www.chaincatcher.com/article/2315600",
-   "time": "2026-12-26 17:30",
-   "ts": 1798277417000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "加纳央行行长：计划于 2027 年推出加密货币牌照制度",
-   "url": "https://www.chaincatcher.com/article/2315599",
-   "time": "2026-12-26 17:28",
-   "ts": 1798277334000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "XRP Ledger 新提案：销毁 Ripple 托管的 308 亿枚 XRP，价值约 253 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315597",
-   "time": "2026-12-26 17:26",
-   "ts": 1798277216000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CryptoQuant 分析师：比特币算力跌破 1 ZH/s",
-   "url": "https://www.chaincatcher.com/article/2315594",
-   "time": "2026-12-26 16:41",
-   "ts": 1798274518000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 地址 0xdf954b...7d72 当前持有 BTC 和 ETH 空单，名义价值分别为 5,276.65 万美元和 5,970.83 万美元",
-   "url": "https://www.chaincatcher.com/article/2315591",
-   "time": "2026-12-26 16:20",
-   "ts": 1798273210000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
