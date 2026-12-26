@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 17:07",
- "generatedAtMs": 1798276042770,
- "lastAttempt": "2026-12-26 17:07",
- "lastAttemptMs": 1798276042770,
+ "generatedAt": "2026-12-26 17:40",
+ "generatedAtMs": 1798278048979,
+ "lastAttempt": "2026-12-26 17:40",
+ "lastAttemptMs": 1798278048979,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "Solana 隐私层 Umbra：已下线 V1 资金池出现异常活动被紧急关闭",
+   "url": "https://www.chaincatcher.com/article/2315601",
+   "time": "2026-12-26 17:31",
+   "ts": 1798277507000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：多个代币出现今日新低，ADA 等触及本周新低",
+   "url": "https://www.chaincatcher.com/article/2315600",
+   "time": "2026-12-26 17:30",
+   "ts": 1798277417000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "加纳央行行长：计划于 2027 年推出加密货币牌照制度",
+   "url": "https://www.chaincatcher.com/article/2315599",
+   "time": "2026-12-26 17:28",
+   "ts": 1798277334000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "XRP Ledger 新提案：销毁 Ripple 托管的 308 亿枚 XRP，价值约 253 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315597",
+   "time": "2026-12-26 17:26",
+   "ts": 1798277216000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "CryptoQuant 分析师：比特币算力跌破 1 ZH/s",
    "url": "https://www.chaincatcher.com/article/2315594",
    "time": "2026-12-26 16:41",
@@ -219,42 +255,6 @@
    "ts": 1798266543000,
    "source": "Google News · Traders Union",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币跌破49000美元，狗狗币价格仅剩0.049美元",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcExhdkNEX09vOG1RYTJ0MHpSQVhxUnJmbGo1bGxwQkNJOEJaRGJOeWUtbXZUdS1xWGM4T1F4WlhyaGRPV0ZfTzhIWlFCQ09wVVVzME92cC1QWFJZbW1TdXJHanpVRHMwLUMwT3FfQnAyaUJvUGZYeTdyOEpGbGdFQ2JaeVE5bkNnclFxSw?oc=5",
-   "time": "2026-12-26 14:20",
-   "ts": 1798266027000,
-   "source": "Google News · 搜狐网",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Salus CMO：Coinbase 攻击者曾向 Bybit 转移约 60.4 万枚 USDC，Bybit 已冻结相关资金",
-   "url": "https://www.chaincatcher.com/article/2315578",
-   "time": "2026-12-26 14:13",
-   "ts": 1798265636000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Binance 永续 BTC 在 49,100 美元挂出约 2,395 万美元卖单",
-   "url": "https://www.chaincatcher.com/article/2315577",
-   "time": "2026-12-26 14:12",
-   "ts": 1798265550000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币价格展望：卖方持续限制上行，横盘交易可能性较大",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONTgtUmJoZ0ZVbTd5SDdRMlc1MGN1azJjakdnZjF6aERGX3A5VlFGX2ZDMU9DQVdNd0V2c1lyZzVHS1Mwb05hNHZlN1FJN3JuUjdGMl9BSUU0TXg0ME9WYzc5c2JwLXYtWDVJTVpqSGRUTUtlMHJHZWxhcHc3a2htck5zMlN6ZDVySm1pajJoV1NJXzZqaTVwTXRLNjM1ajZrSE03SmI4Zw?oc=5",
-   "time": "2026-12-26 14:09",
-   "ts": 1798265380000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
    "kind": "news"
   },
   {
