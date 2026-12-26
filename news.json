@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 09:06",
- "generatedAtMs": 1798247197278,
- "lastAttempt": "2026-12-26 09:06",
- "lastAttemptMs": 1798247197278,
+ "generatedAt": "2026-12-26 09:35",
+ "generatedAtMs": 1798248905420,
+ "lastAttempt": "2026-12-26 09:35",
+ "lastAttemptMs": 1798248905420,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 3,
+  "overall": "中性",
+  "bull": 4,
   "bear": 5,
-  "neutral": 11,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "10x Research ：以太坊趋势模型出现看涨信号，反转仍待关键价位",
+   "url": "https://www.chaincatcher.com/article/2315533",
+   "time": "2026-12-26 09:27",
+   "ts": 1798248420000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "日本央行与三大银行测试区块链代币化央行货币",
+   "url": "https://www.chaincatcher.com/article/2315530",
+   "time": "2026-12-26 09:12",
+   "ts": 1798247565000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ $瑞波币 (XRP.CC)$ $莱特币 (LTC.CC)$",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlJDZm9lWVluNWtqM29NaEdyTGVWaFlocDdoeEpMckJrMHhLYWxFRHQzM3dlajF1d2QxeEU5UXlVMWY3TU1LWU9qUl9OTFI0RkR0UmNDb2FsQWpOa0xfaUphV2ZYMUN3S0lLY2xxSFRIblRnZnJIWDVfdWJwOTlnQWRGWWdjSVV2QS1lQzFvcGE0Wk1EYndKSmV5eWdmcXh6bmlMRnBn?oc=5",
+   "time": "2026-12-26 09:09",
+   "ts": 1798247367000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "韩国法院首次将加密货币价格操纵定性为诈骗，涉案金额达 300 亿韩元",
    "url": "https://www.chaincatcher.com/article/2315527",
    "time": "2026-12-26 08:55",
@@ -186,6 +213,15 @@
    "kind": "news"
   },
   {
+   "title": "早报｜以太坊过去 24 小时上涨 1.8%；Cosmos 创始人旗下项目 Gno.land...",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Qc2d1c2gzM1hTSVhIR1ctbFk3WG44STdIWnBZajZpbGVPRjNITFQ0c3JJV1BQREpXNkVBS2NKWm14UFFuTXF5VUFDNS1UQlFhUGdvcVpNUQ?oc=5",
+   "time": "2026-12-26 08:00",
+   "ts": 1798243211000,
+   "source": "Google News · ChainCatcher",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Lido 遭黑客攻击后启动 20 天以太坊验证者重组",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9heVd2bzJQLV8tajlCcUM5NlJNNUcxbFdmQUdWcUd6bW0xbHdMa1d1NFV0UERsWmNCWVFHSE9aS3VWdHRyYkNpSk5tTHI3NWdiRUdBV0RGMk45cmtRMEdnVjdwWW4xZXcyQi1rMHZZbW9xU05xVlVLYjE1ZGg?oc=5",
    "time": "2026-12-26 07:46",
@@ -222,48 +258,12 @@
    "kind": "news"
   },
   {
-   "title": "美国与中国维持贸易休战，政策不确定性降低，推动比特币上涨",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaENQTmZnVG5CTE5jMnZkMnZKS0gzSFFuSUs1MlgzeGVMa0J1VEx6QXoyZHR3RlZYWXNmeHMxUTdHYUJaa0k0a1piV2l6MlJ0WXpIY1VyUlltMjdwbzlfOFZLT0xkUlJTUHVmV1VaTl9iVEEyeXBqRU1PYUtnaXZ3Y0xlVkFCRDFjb0Zrbld3UTRLNWpkUVc4bU9ZVjJCWVk?oc=5",
-   "time": "2026-12-26 06:31",
-   "ts": 1798237863000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "20:35:11【以太坊重返1600美元上方 过去24小时涨超2%】",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zTWtSYjVsRlZBYjN6Q2gwZldNVXBjVWhXU1RVWEdwdU5KV1I5X0R4Q3JpdUNqZk5XYzcxSkhoMTYyNVlsazAtZw?oc=5",
-   "time": "2026-12-26 06:15",
-   "ts": 1798236905000,
-   "source": "Google News · 财联社",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-26 05:50",
    "ts": 1798235446000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Claudia，我陪你一起拿住比特币。🧡 https://t.co/DduT1g5mKW",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZS1wNmQ1MTlsTmw4bGpkLVo1bWR2Mkx5ektQV1hDMDBuSzRwY1J2VS1JeFRxSnJpbjRGRUVqOFlsOGcwRTVvb0dSOU1vcEpMYTRzQ3diRWZ2bTgweS1relBSMzVqdjR2ZXpEdXYwelBObGU1bTJlSndCdEJ4dWJ4SmNwSXd5LUpTcDR0NDNEX2xDU045a0RXNw?oc=5",
-   "time": "2026-12-26 05:50",
-   "ts": 1798235440000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 全网合约持仓量 24h 增长 6.23%",
-   "url": "https://www.chaincatcher.com/article/2315515",
-   "time": "2026-12-26 05:42",
-   "ts": 1798234924000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
