@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 01:12",
- "generatedAtMs": 1798305146885,
- "lastAttempt": "2026-12-27 01:12",
- "lastAttemptMs": 1798305146885,
+ "generatedAt": "2026-12-27 01:40",
+ "generatedAtMs": 1798306837341,
+ "lastAttempt": "2026-12-27 01:40",
+ "lastAttemptMs": 1798306837341,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 488
+   "count": 487
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 6,
-  "neutral": 10,
+  "bear": 5,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "一项为期11年的回顾研究发现，比特币的“圣诞行情”声誉大多是个神话",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGVmS2I4STBYaTNuWXN0R0NMX25SVHJ2Q2o3SUhDV3RnVFhVR2dSY0ltNFNLRGNBXzhfa2p1enNiNHBGSGNuUVBlTHFkOEJjZUxURnFZbHJybXFZazNpZnJxcjlMTVhwZFBDZlJ1ZlRTclkxMG1DUDJQSWNnOWV3SDlYeUpBMENubzNjZmNKRTREdGpzQTlR?oc=5",
+   "time": "2026-12-27 01:39",
+   "ts": 1798306753000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2026年761枚卡萨西乌斯硬币解锁1.04亿美元比特币",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEgzZUVSbVkyYVQ0Sl8wWl9Ka3R2dG1kWVZGRkpjNjc4ZGdya01CN0VQOWtoQlRraE1YOHBudV8tN1V1cUZMbm9sZnk5ZTFtNU1zYTZVREdhU3BKMEV2Ui11X19VYmVMZmlxMmgyMEh2MXY1Zk5KV0lHSXlOSk1pNFZMN2NmNWN0QnNwZUliMGttRlVXbkdjcXJ2YldCQ0o3N2dtRjcxbW8tbzBLOWJZVFpn?oc=5",
+   "time": "2026-12-27 01:24",
+   "ts": 1798305868000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币算力跌破1 ZH/s，创深度回撤之一",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN3ZkT0JmTDQ2Y0thdmk0LXc1X3FBUG9CRmVwYmxVZWNER3IyVzFadHhGcjlkdjlTYzM4TzF2Smx5LVN5VzQ4MDJNX1V4Mi1OT0lNMnBCYzl0SlVETUtSNHFNbFFad0F6US1BTC1PRHpRbU5hOWRVNG5YaWdqMnl6MQ?oc=5",
    "time": "2026-12-27 00:55",
@@ -146,15 +164,6 @@
    "time": "2026-12-27 00:15",
    "ts": 1798301722000,
    "source": "Google News · Cryptopolitan",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "不收现金，收比特币，北京某原副局长套现700余万，构成受贿罪、“自洗钱”罪，最高法：利用虚拟货币洗钱的案件，数量和金额都在增长#一财情报局 （编辑：Stone）",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS3pWdXNWRFEyNlM3RktBdmZsM0taM2ZOZEJPQ3h1TGpxZWVpMGVrby1IMVZZQVFiUmtXeW83QVZMNEw1bVl5QW1sZlNXV25oRWtEU2g1VURJSlRELWJUT0sxMy0tbklIaGJFMkV1ek0zRHhvVWFPRWp1ckx3VFhOR3Q0cEVTc2pS?oc=5",
-   "time": "2026-12-27 00:14",
-   "ts": 1798301669000,
-   "source": "Google News · 搜狐网",
    "judge": "中性",
    "kind": "news"
   },
@@ -174,15 +183,6 @@
    "ts": 1798299004000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "彭博分析师：比特币兑黄金比率2027年或跌破10倍",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX05rV3d5eVJNM0xjOU5wYjhsN1VKZHBRbW50VkVyenJQSXlKek94ZXRVLW5lczBXNmowTjgxVWRRT3lOaE1RX2h6aWNrX3M5em9QaGcxWWUxcVVXV1pqS0xremRNR2FlYnFneVdEdk9YTGVoZ2duV011NkZKRUx2RVA2UHVkTU1CanQ5Z2duOGxuT051TkZuS1A0LTRaMHJ0?oc=5",
-   "time": "2026-12-26 23:00",
-   "ts": 1798297242000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
    "kind": "news"
   },
   {
