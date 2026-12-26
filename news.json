@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 09:35",
- "generatedAtMs": 1798248905420,
- "lastAttempt": "2026-12-26 09:35",
- "lastAttemptMs": 1798248905420,
+ "generatedAt": "2026-12-26 10:15",
+ "generatedAtMs": 1798251326918,
+ "lastAttempt": "2026-12-26 10:15",
+ "lastAttemptMs": 1798251326918,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 585
+   "count": 572
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 4,
-  "bear": 5,
-  "neutral": 10,
+  "bull": 3,
+  "bear": 4,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "日本最大电力公司出售其比特币挖矿业务。温泉或助其重获新生。",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTVF5OGNxb20weDBFY3hGQTJTbW1pZ1JoT3hCTlNnUi1sYW5ic2VFUkZDSlgxUTVGT0h4QlFVdDFPdUhvYnA1T24teEhRWDVWZ2M0c0RIZklGNFMzbXRrRkFETHVUTHRadzFKajlMME9BcjdwbzNOSG1aZXFqQ1k5QURWLXBPbHNPdXFtMHJUMWxRWGVqZHdBMFo3MUtXaURiWmYyS0VRNHNYd1NIdFFR?oc=5",
+   "time": "2026-12-26 10:06",
+   "ts": 1798250815000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "东京电力电网公司出售比特币挖矿子公司 Agile Energy X，后者计划利用温泉伴生天然气重启业务",
+   "url": "https://www.chaincatcher.com/article/2315541",
+   "time": "2026-12-26 10:05",
+   "ts": 1798250749000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "ETH 近端买盘更厚，Binance 永续买盘 3,217.86 万美元，比卖盘多 126.57 万美元",
+   "url": "https://www.chaincatcher.com/article/2315540",
+   "time": "2026-12-26 10:01",
+   "ts": 1798250486000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "分析：以太坊趋势模型出现看涨信号，但仍需突破关键价位",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTZFQ1NvdVc3aE5fRlZNTVBoX0JNY1lSYjhNWE1mcDQzMzM2TTFQOFJGRFh2YTVlRGkxbE1KUUhZcm1DTEdGOG1tQUtGNnRIemxxRUItOWJCeUotU1A4VC1kdFVFd0JlSU1adml2aTJaZlkzY3lySHc0czBtSkxOejR2Nmhsck85QUk3S0lsRmoxS0NPOUFFT2RRU2V6cWl1V3JFU1pzcHhqUQ?oc=5",
+   "time": "2026-12-26 09:54",
+   "ts": 1798250098000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "10x Research ：以太坊趋势模型出现看涨信号，反转仍待关键价位",
    "url": "https://www.chaincatcher.com/article/2315533",
    "time": "2026-12-26 09:27",
@@ -218,42 +254,6 @@
    "time": "2026-12-26 08:00",
    "ts": 1798243211000,
    "source": "Google News · ChainCatcher",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Lido 遭黑客攻击后启动 20 天以太坊验证者重组",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9heVd2bzJQLV8tajlCcUM5NlJNNUcxbFdmQUdWcUd6bW0xbHdMa1d1NFV0UERsWmNCWVFHSE9aS3VWdHRyYkNpSk5tTHI3NWdiRUdBV0RGMk45cmtRMEdnVjdwWW4xZXcyQi1rMHZZbW9xU05xVlVLYjE1ZGg?oc=5",
-   "time": "2026-12-26 07:46",
-   "ts": 1798242370000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Kyle Samani 再次向 FalconX 存入 17 万枚 SOL",
-   "url": "https://www.chaincatcher.com/article/2315516",
-   "time": "2026-12-26 07:24",
-   "ts": 1798241066000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币ETF假期周收涨，净流入282M美元",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLUZoeHZOUmZBb1U5NlJRaHZXVXRJX0oyTVZwcXNpUVFVWXEtZWpwNHlXaVJuSmhaR3pkZEFEOHJNbzU5U2VfaFp3Zmh5dnp4RjlvZGo0aU5tZ3pjT3lGYVUySjJOdEswd0NhcEk2dXJiRkVpVkdMZG5UbjM0eDNRT0ZMamhrUHc?oc=5",
-   "time": "2026-12-26 07:08",
-   "ts": 1798240099000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "交易员评估 ETF 资金流入连续性及其对资金流风险的影响，以太坊价格走高",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWZmdzJTUnVWTWU4VzhnR1NubzN2TjVMaTJvNVFmTXpPYzRiVTFRX0hjcnJKalYyaVFwVC1mQ3VTZmV4X2RIYU5lMU9WaXpIMlo5RFpxUlVBaGkyeWI4QU9fQ1NLY2dLZ3h2bmNvdUotdjRaZDRnS2EzS3owdDlXSHcxQ2dka1l6dnFpeUctWnN6anozckFR?oc=5",
-   "time": "2026-12-26 06:41",
-   "ts": 1798238509000,
-   "source": "Google News · Traders Union",
    "judge": "偏多",
    "kind": "news"
   },
