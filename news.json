@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 11:49",
- "generatedAtMs": 1798256967731,
- "lastAttempt": "2026-12-26 11:49",
- "lastAttemptMs": 1798256967731,
+ "generatedAt": "2026-12-26 12:14",
+ "generatedAtMs": 1798258458628,
+ "lastAttempt": "2026-12-26 12:14",
+ "lastAttemptMs": 1798258458628,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 570
+   "count": 573
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
+  "bull": 1,
   "bear": 4,
-  "neutral": 15,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "Binance 现货 BTC 在 48,788 美元挂出约 731.82 万美元买单",
+   "url": "https://www.chaincatcher.com/article/2315568",
+   "time": "2026-12-26 12:01",
+   "ts": 1798257708000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "萨尔瓦多比特币储备达 7876.37 枚，30 天增持 31 枚",
+   "url": "https://www.chaincatcher.com/article/2315567",
+   "time": "2026-12-26 11:56",
+   "ts": 1798257389000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 跌破 49000 美元",
+   "url": "https://www.chaincatcher.com/article/2315566",
+   "time": "2026-12-26 11:55",
+   "ts": 1798257358000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "萨尔瓦多在30天内累计持有153万美元比特币🇸🇻 萨尔瓦多于2小时前又将其储备增加了1枚比特币原生币（当前价格为...",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSzVzNkRWQWZER0QzUlF6TmFMY0llcjJJOGNDMnhyQmhycmd6aFBsaXJxVV9ZamUzdFpLSW9ZVTh3VldQUjZaRnR5Q0hJaUlxOFVYY2RKNlhBMnhhM0F0a1d3OTB1NVRqYjFsMHVkLTJSbE5fSzN1QWtrdFFYQ3N6U2I5WUlJSE1vUlF0YlgyMDVCLV95UGppcFQ2YXdDUWFjWmNlTWNWd25GbjRIeDU4?oc=5",
+   "time": "2026-12-26 11:51",
+   "ts": 1798257112000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Tether 与 Circle 同泰国央行、SEC 讨论稳定币监管，同名钱包转账限制有望放宽",
    "url": "https://www.chaincatcher.com/article/2315561",
    "time": "2026-12-26 11:36",
@@ -219,42 +255,6 @@
    "ts": 1798250749000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "ETH 近端买盘更厚，Binance 永续买盘 3,217.86 万美元，比卖盘多 126.57 万美元",
-   "url": "https://www.chaincatcher.com/article/2315540",
-   "time": "2026-12-26 10:01",
-   "ts": 1798250486000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "日本最大电力公司已出售比特币挖矿业务，一处温泉或助该业务重获新生",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVWpuZ2tlaVNNUDVkc3dNSkFabXlaTjM1a1R3Qm9OcVp3S2Y5N0l2RFUxckMxNG9aWmE5ekUxU0x0V3M0V0gycnRyeVBiNXQwTEtWLXZneWQwM2MtalhXeVpvdzQ0dmd6OE81SFhQUGVoWVNWLXdIRGtGb01JdWMtVWZwdUtzNHhzSXhfZWJhbTBSYmtKYm5od0cyZFZvZkxON01nY0FRNktrTmF0QUtEMFA0RHNKcXV5UWNGUC1qVkVyOW05Q2hVQ3VNa25kSnIzSVFLMVV1VQ?oc=5",
-   "time": "2026-12-26 10:00",
-   "ts": 1798250400000,
-   "source": "Google News · CoinDesk",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase(COIN.US) 遭窃8000 万美元，BTC 回撤至4.9 万美元_全球市场_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjcU4yZVZIVE5WNFRQQW1nVGN6QlVHSFk1NDBPTjk5enR1QkZmdXlnRWVoMTlPbFlxeTl0TFUzLWlNNkptbGEtbHU4MmhhTGlORXhJUUdJSVZEcnZmQmU1Tg?oc=5",
-   "time": "2026-12-26 09:57",
-   "ts": 1798250238000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "彼得·希夫再发警告：比特币破5 万即抛，历史预测全复盘_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjSmlyaXFFenlacS02MjhHTkw2M1BNWWxtSTVzRHFvb3lVUmpUREtEd3pGZExpcFlETzNvLUlXT25zZDh5QkZUZ0lLOUdYYUcwbjgwcThmLWpEekpOd2RkaA?oc=5",
-   "time": "2026-12-26 09:57",
-   "ts": 1798250230000,
-   "source": "Google News · 证券之星",
-   "judge": "偏空",
    "kind": "news"
   },
   {
