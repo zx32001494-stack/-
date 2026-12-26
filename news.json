@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 14:37",
- "generatedAtMs": 1798267075203,
- "lastAttempt": "2026-12-26 14:37",
- "lastAttemptMs": 1798267075203,
+ "generatedAt": "2026-12-26 15:07",
+ "generatedAtMs": 1798268866986,
+ "lastAttempt": "2026-12-26 15:07",
+ "lastAttemptMs": 1798268866986,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 556
+   "count": 558
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 7,
-  "neutral": 10,
+  "bull": 0,
+  "bear": 9,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Boss Token 遭闪电贷式重入攻击：攻击者单笔交易盗取 11,125 枚 BOSS 并兑换为 23.42 枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2315580",
+   "time": "2026-12-26 14:39",
+   "ts": 1798267184000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "某大户清仓近 1.2 万枚 ETH，获利约 80.8 万美元",
    "url": "https://www.chaincatcher.com/article/2315579",
    "time": "2026-12-26 14:31",
@@ -141,11 +150,29 @@
    "kind": "news"
   },
   {
+   "title": "以太坊ETF 年内净流出17.4 亿美元，贝莱德(BLK.US) ETHB 逆势吸金_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HZ3RKbXVTRXlTdEVxUUFZNlBYLTQ3UXRUV2V6SEpMc2xIRHhEU1BzeWEtRjE1WDhmMTBoam9yWlNscjlhXzVzd1NCaVIycjUyT0w2c1NCNVIxcklLTTZLUg?oc=5",
+   "time": "2026-12-26 14:31",
+   "ts": 1798266668000,
+   "source": "Google News · 证券之星",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Butter 被盗超 300 万美元，OKX 该负多少责任？",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Xa0NpSVBsRnl1enltQ0hCR0MwdXRZYzBpQXJ5QzVBYURmQ2ViakFLelhkdUJYamtqa0p4SFBaV21LOG5vUEhOZzZ3?oc=5",
    "time": "2026-12-26 14:30",
    "ts": 1798266636000,
    "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊在 $1,522 支撑位附近盘整，超卖信号限制进一步抛售",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN3gzX3p2bXRlS0xRT1hwaGgtZ0tKa1o0OE5PbmRYY01NSGVfYnpSQ0VSYmoxN3I0UkMxLVRFZV9SMkoxcXZuVFFtdEd0RGJhX1ZZY3p5eXVNbUpHbm9yMGc3b3Rkb2Y4VXRRZ01ZM25OUk5NZDBSTl93UTVfZ0tCemF2TDM1MDFDemZrb2pxd3hEUmlCbzA3VUlBSFcyWXppSjE0Zm82Yw?oc=5",
+   "time": "2026-12-26 14:29",
+   "ts": 1798266543000,
+   "source": "Google News · Traders Union",
    "judge": "偏空",
    "kind": "news"
   },
@@ -173,6 +200,15 @@
    "time": "2026-12-26 14:12",
    "ts": 1798265550000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币价格展望：卖方持续限制上行，横盘交易可能性较大",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONTgtUmJoZ0ZVbTd5SDdRMlc1MGN1azJjakdnZjF6aERGX3A5VlFGX2ZDMU9DQVdNd0V2c1lyZzVHS1Mwb05hNHZlN1FJN3JuUjdGMl9BSUU0TXg0ME9WYzc5c2JwLXYtWDVJTVpqSGRUTUtlMHJHZWxhcHc3a2htck5zMlN6ZDVySm1pajJoV1NJXzZqaTVwTXRLNjM1ajZrSE03SmI4Zw?oc=5",
+   "time": "2026-12-26 14:09",
+   "ts": 1798265380000,
+   "source": "Google News · Traders Union",
    "judge": "中性",
    "kind": "news"
   },
@@ -218,42 +254,6 @@
    "time": "2026-12-26 12:35",
    "ts": 1798259756000,
    "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "北京某原副局长，不收现金收比特币，变卖套现700余万元，用来买房与还钱……最终因受贿罪、洗钱罪数罪并罚，获刑11年",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wOG5ZYkNvQWdLbFlwRVZKcTg5ZHp0MmpZbGRMMV83QjJ3WkppdXhrMFhHY1JMQWFyQ3dReUZQVU05VHk1LWRwbVFvbFcyZE5QeTdBRG5lWkRzeUNxUmlmTw?oc=5",
-   "time": "2026-12-26 12:34",
-   "ts": 1798259644000,
-   "source": "Google News · ThePaper.cn",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：当前加密恐慌贪婪指数为 14，处于极度恐慌状态",
-   "url": "https://www.chaincatcher.com/article/2315570",
-   "time": "2026-12-26 12:30",
-   "ts": 1798259445000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Strive CEO：比特币或迎历史性买入时机",
-   "url": "https://www.chaincatcher.com/article/2315569",
-   "time": "2026-12-26 12:28",
-   "ts": 1798259286000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Binance 现货 BTC 在 48,788 美元挂出约 731.82 万美元买单",
-   "url": "https://www.chaincatcher.com/article/2315568",
-   "time": "2026-12-26 12:01",
-   "ts": 1798257708000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
