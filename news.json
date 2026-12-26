@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 19:48",
- "generatedAtMs": 1798285721051,
- "lastAttempt": "2026-12-26 19:48",
- "lastAttemptMs": 1798285721051,
+ "generatedAt": "2026-12-26 20:08",
+ "generatedAtMs": 1798286909021,
+ "lastAttempt": "2026-12-26 20:08",
+ "lastAttemptMs": 1798286909021,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 538
+   "count": 536
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -36,23 +36,14 @@
   "overall": "偏空",
   "bull": 2,
   "bear": 7,
-  "neutral": 10,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
-   "title": "关于 Butter Network 安全事件的声明",
-   "url": "https://www.okx.com/zh-hans/help/statement-on-the-butter-network-security-incident",
-   "time": "2026-12-25 12:44",
-   "ts": 1798173867346,
-   "source": "OKX 公告 · Web3",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
    "title": "欧易关于 ZENT、DEGEN、SCR 现货下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
    "time": "2026-12-24 10:58",
    "ts": 1798081103726,
    "source": "OKX 公告 · 下线",
@@ -60,76 +51,103 @@
    "kind": "okx"
   },
   {
-   "title": "關於 ETH (EigenLayer 質押) 鏈上賺幣下線公告",
-   "url": "https://www.okx.com/zh-hans/help/eth-eigenlayer-staking-delisting-from-onchain-earn",
-   "time": "2026-12-24 00:48",
-   "ts": 1798044526320,
-   "source": "OKX 公告 · 赚币借贷",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于完成 PNUT 置换的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-completed-pnut-crypto-migration",
-   "time": "2026-12-23 16:00",
-   "ts": 1798012815148,
-   "source": "OKX 公告 · 上新",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "关于 ETH/BTC 双币赢产品下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/notice-on-the-delisting-of-eth-btc-dual-investment-products",
-   "time": "2026-12-23 14:40",
-   "ts": 1798008033524,
-   "source": "OKX 公告 · 其他",
+   "title": "欧易关于 ZIL 置换的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
+   "time": "2026-12-15 18:35",
+   "ts": 1797330956253,
+   "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "OKX Wallet 关于 X Layer 浏览器支持抗量子地址识别的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-wallet-announcement-on-post-quantum-address-identification-in-x-layer-explorer",
-   "time": "2026-12-22 17:36",
-   "ts": 1797932219071,
-   "source": "OKX 公告 · Web3",
-   "judge": "中性",
+   "title": "欧易关于 ACE 异常增发事件的处理公告",
+   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
+   "time": "2026-12-09 18:20",
+   "ts": 1796811611084,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "关于 三星电子 年末现金分红事件 的处理公告",
-   "url": "https://www.okx.com/zh-hans/help/notice-on-the-handling-of-samsung-electronics-year-end-cash-dividend-event",
-   "time": "2026-12-22 11:46",
-   "ts": 1797911200733,
-   "source": "OKX 公告 · 交易更新",
-   "judge": "中性",
+   "title": "欧易关于 ACE 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
+   "time": "2026-12-09 17:50",
+   "ts": 1796809811163,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "OKX 关于上线 xTENCENT，xJD 等统一代币化股票现货交易的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading",
-   "time": "2026-12-21 17:00",
-   "ts": 1797843611049,
+   "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
+   "time": "2026-12-02 16:00",
+   "ts": 1796198422056,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 VELODROME 置换的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
+   "time": "2026-10-23 18:30",
+   "ts": 1792751410619,
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于上线 TradFi 永续合约 VT 以及 CAT 的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-vt-and-cat",
-   "time": "2026-12-21 15:20",
-   "ts": 1797837612808,
-   "source": "OKX 公告 · 上新",
+   "title": "2026 年末礼品公告",
+   "url": "https://www.okx.com/en-us/help/2026",
+   "time": "2026-10-02 20:06",
+   "ts": 1790942784190,
+   "source": "OKX 公告 · 公告",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 Exchange OS 上线 xSKHY、xDRAM、xNVDA 及 xMETA 现货交易的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-list-exchange-os-spot-trading-pairs-for-xskhy-xdram-xnvda-and-xmeta",
-   "time": "2026-12-21 13:30",
-   "ts": 1797831004804,
-   "source": "OKX 公告 · 上新",
-   "judge": "中性",
+   "title": "欧易 WebSocket 8443 端口下线公告",
+   "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
+   "time": "2026-09-30 16:53",
+   "ts": 1790758418444,
+   "source": "OKX 公告 · API",
+   "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "欧易关于 DORA、ICX、STORJ、ZEUS、ELF 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
+   "time": "2026-09-23 18:00",
+   "ts": 1790157613684,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 部分 USD 现货交易对下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-aeon-usd-spot-trading-pair",
+   "time": "2026-09-23 15:00",
+   "ts": 1790146816439,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "数据：某 Hyperliquid 交易者 30 日亏损 700 万美元，转开 25 倍 BTC 多单",
+   "url": "https://www.chaincatcher.com/article/2315616",
+   "time": "2026-12-26 20:01",
+   "ts": 1798286494000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-26 20:00",
+   "ts": 1798286400000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "以太坊1 月 7 日暂停罚没：防伪造指控致诚实节点受损_滚动新闻_财经",
@@ -168,11 +186,11 @@
    "kind": "news"
   },
   {
-   "title": "微策略(MSTR.US) 斥资 147 亿美元增持 BTC，每股含金量反降 8.7% 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4d1IyTks0UkxNZGxWWmhOSV9EOFp4SUx5RUtSQ2o2WFJBdlI3azFpb3Y1d2pnTHRpZndPUWxFZXIweGkxMTltOVNxU0plenZ1NkduVk9qMVFSdkoxc2ZnaVBLaG1nbGltdEVESU5KaHI?oc=5",
+   "title": "微策略(MSTR.US) 斥资 147 亿美元增持BTC，每股含金量反降8.7%_全球市场_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpV2NKT3MtbUJZa1hHY19yN3hCTG1vVTRvR2djVEZGazNUWXZXbGdSYkxTdi1WZk9IZmdMTGE0dTk4Y3lZRmliVUowdjdnd2ZlN18wcGhoNUxSNDBlQTA1ag?oc=5",
    "time": "2026-12-26 19:25",
-   "ts": 1798284300000,
-   "source": "Google News · 英为财情 Investing.com",
+   "ts": 1798284355000,
+   "source": "Google News · 证券之星",
    "judge": "偏多",
    "kind": "news"
   },
@@ -231,15 +249,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币，重回5万美元！",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94ZlRnSlZDcXJuOFFvbDl3eEFpVnJwbERoYWJVYlNyYmFGTllKVkpvYkFrb0lmR2I2QVhWcS13R3ZxVzl3OVhrU0F0RGhFV00tSG9QSEZTdVVtdUNnaXVVdWRMX3VUZw?oc=5",
-   "time": "2026-12-26 17:53",
-   "ts": 1798278837000,
-   "source": "Google News · 东方财富",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Arthur Hayes：交易 HYPE 获利后将用于日常开支和买入比特币",
    "url": "https://www.chaincatcher.com/article/2315603",
    "time": "2026-12-26 17:50",
@@ -249,12 +258,12 @@
    "kind": "news"
   },
   {
-   "title": "Solana 隐私层 Umbra：已下线 V1 资金池出现异常活动被紧急关闭",
-   "url": "https://www.chaincatcher.com/article/2315601",
-   "time": "2026-12-26 17:31",
-   "ts": 1798277507000,
-   "source": "链捕手",
-   "judge": "偏空",
+   "title": "比特币，重回5万美元",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FeW5Zcm45eWNHMExUcVQyeU9BSFlfd28ydEVremN1RDJCY1ZkQUtaMG5CSHVTbFVCa0R1T1lydGJOcWR4bEdFSmt0Ulk2UU03?oc=5",
+   "time": "2026-12-26 17:49",
+   "ts": 1798278582000,
+   "source": "Google News · 凤凰网财经",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-26 02:00",
    "ts": 1798221600000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-26 00:04",
-   "ts": 1798214698000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
