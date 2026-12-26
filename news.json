@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 08:38",
- "generatedAtMs": 1798245523638,
- "lastAttempt": "2026-12-26 08:38",
- "lastAttemptMs": 1798245523638,
+ "generatedAt": "2026-12-26 09:06",
+ "generatedAtMs": 1798247197278,
+ "lastAttempt": "2026-12-26 09:06",
+ "lastAttemptMs": 1798247197278,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 584
+   "count": 585
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 6,
-  "neutral": 10,
+  "bear": 5,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "韩国法院首次将加密货币价格操纵定性为诈骗，涉案金额达 300 亿韩元",
+   "url": "https://www.chaincatcher.com/article/2315527",
+   "time": "2026-12-26 08:55",
+   "ts": 1798246544000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊客户端 Lighthouse 发布 v9：要求节点运营者于 2027 年 1 月 7 日前完成升级",
+   "url": "https://www.chaincatcher.com/article/2315524",
+   "time": "2026-12-26 08:37",
+   "ts": 1798245464000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：某巨鲸将 23 天前买入的 1.1992 万枚 ETH 全部卖出，盈利 70 万美元",
@@ -249,15 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "数据：DIA 24 小时跌超 17%，多个代币出现冲高回落",
-   "url": "https://www.chaincatcher.com/article/2315513",
-   "time": "2026-12-26 04:30",
-   "ts": 1798230617000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
    "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
    "time": "2026-12-26 03:01",
@@ -281,15 +290,6 @@
    "time": "2026-12-26 00:04",
    "ts": 1798214698000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "10 家上市比特币矿企已商业化约 1.5 GW AI 算力",
-   "url": "https://www.chaincatcher.com/article/2315510",
-   "time": "2026-12-25 23:49",
-   "ts": 1798213785000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   }
