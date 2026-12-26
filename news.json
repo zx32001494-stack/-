@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 20:37",
- "generatedAtMs": 1798288628950,
- "lastAttempt": "2026-12-26 20:37",
- "lastAttemptMs": 1798288628950,
+ "generatedAt": "2026-12-26 21:07",
+ "generatedAtMs": 1798290470269,
+ "lastAttempt": "2026-12-26 21:07",
+ "lastAttemptMs": 1798290470269,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 537
+   "count": 535
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 7,
-  "neutral": 9,
+  "bear": 6,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "2026年比特币ETF：创纪录资金流出与首次亏损年",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPenE3Sk5vbWpHNGZQcUQwTnBMVGNNNmV6REY2OHQ0dlBtR29rZ0VGN0hGcTY4aThwVkQzM2k0TXBnSXQ3MVFHdldlUnFicW9ueWlPaFhHSzJxYlNpS2lnWWw4N0thZUtsMzZjNmVGaTdLQkJDOXg4UW5RWDJzdmpfem9vZHlVblY5MmUzSXZKRjd0Ym5iYUhvMk5SUGFqSjlhWDMtMlhqMDJLYS1IVW8ycUs1dkhTdw?oc=5",
+   "time": "2026-12-26 20:54",
+   "ts": 1798289674000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币社区围绕独立 secp256k1 交易限制产生争议，Adam Back 称两者无可比性",
+   "url": "https://www.chaincatcher.com/article/2315623",
+   "time": "2026-12-26 20:46",
+   "ts": 1798289180000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "用于抓捕比特币罪犯的AI模型：理论表现远胜于实际效果",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMndObDhGdWNKcTBON25WckJUX1J4c3FjaGhuZktZOVlVTENFWXdZMEZURTJ0RWtRdWZLSkdIT0cyeWYyUFBKQy1BWDBtOGVmY0RtNjh1RnVBOWhIRmI2emR4dUdPRVBVZ2pQa28zdUpNU3o1X1M4N2ZsT2lkZnlwellyZjVZbTBhNWFwbXZDODE1a3Y1UmdoSWNUMlhObDg?oc=5",
+   "time": "2026-12-26 20:42",
+   "ts": 1798288963000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "北京一官员不收现金收比特币 因受贿洗钱获刑11年",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44S2pJR216Q2hSTmMxUWFweW5ZSkZCQVJ2RURqMWZuN2RkNk04NDFQZHNHOHZOWk43eHJKWlJKZzRtWEQxZEw1aWRENFF0M1hnbThMWUx6UUhNR2RlYTZLeWUtbWhLWVpIalk4?oc=5",
+   "time": "2026-12-26 20:41",
+   "ts": 1798288860000,
+   "source": "Google News · 联合早报",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "分析师：比特币长期持有者活动强度创历史极值，或与钱包安全迁移有关",
@@ -228,42 +264,6 @@
    "ts": 1798284355000,
    "source": "Google News · 证券之星",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "2026年比特币ETF：创纪录资金流出与首次亏损年",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPenE3Sk5vbWpHNGZQcUQwTnBMVGNNNmV6REY2OHQ0dlBtR29rZ0VGN0hGcTY4aThwVkQzM2k0TXBnSXQ3MVFHdldlUnFicW9ueWlPaFhHSzJxYlNpS2lnWWw4N0thZUtsMzZjNmVGaTdLQkJDOXg4UW5RWDJzdmpfem9vZHlVblY5MmUzSXZKRjd0Ym5iYUhvMk5SUGFqSjlhWDMtMlhqMDJLYS1IVW8ycUs1dkhTdw?oc=5",
-   "time": "2026-12-26 19:19",
-   "ts": 1798283966000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 供应量中暴露公钥的比例降至 27.12%，创历史新低",
-   "url": "https://www.chaincatcher.com/article/2315614",
-   "time": "2026-12-26 19:15",
-   "ts": 1798283756000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：若 ETH 突破 1,641 美元，主流 CEX 累计空单清算强度将达 5.61 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315612",
-   "time": "2026-12-26 18:30",
-   "ts": 1798281030000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：若 BTC 突破 51,333 美元，主流 CEX 累计空单清算强度将达 11.99 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315611",
-   "time": "2026-12-26 18:30",
-   "ts": 1798281026000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
