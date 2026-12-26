@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 16:05",
- "generatedAtMs": 1798272350442,
- "lastAttempt": "2026-12-26 16:05",
- "lastAttemptMs": 1798272350442,
+ "generatedAt": "2026-12-26 16:36",
+ "generatedAtMs": 1798274218656,
+ "lastAttempt": "2026-12-26 16:36",
+ "lastAttemptMs": 1798274218656,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 554
+   "count": 549
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Hyperliquid 地址 0xdf954b...7d72 当前持有 BTC 和 ETH 空单，名义价值分别为 5,276.65 万美元和 5,970.83 万美元",
+   "url": "https://www.chaincatcher.com/article/2315591",
+   "time": "2026-12-26 16:20",
+   "ts": 1798273210000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "🚨𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚：以太坊原生Gas费降至 $0.002 现在在以太坊上交易几乎不要钱。",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGlfeDFGcXdTZVhZcGpENkNoa2hucTRTSmxUdzMtVTNWNEpXckNwUXI0a0h3LTZtODRCeFZleEZCWFBfTHR2dVNqazdNRnlTbDNjMUNKc2NJZjFqY1oxSERmeEhIalVub3NtZ3NqWjVOdWkwcTVWY0xTaTkxcmJlNG1ScnI5eTJta092U2F6RkJ6S3h2RE1SNXVvRVRueWtGcjVjZXZsbFBNelJQZE5vREQycnA?oc=5",
+   "time": "2026-12-26 15:57",
+   "ts": 1798271834000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "币安已向不丹 GMC 央行申请批准，2027 年起服务由 Binance Asia 提供",
    "url": "https://www.chaincatcher.com/article/2315589",
    "time": "2026-12-26 15:47",
@@ -155,15 +173,6 @@
    "time": "2026-12-26 15:07",
    "ts": 1798268870000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币企近5万美元关 Anthropic研探讨数字钱包如何抵御量子威胁",
-   "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNUEpQUF95VG03NThsYWF3UTZnalNBU0NvQzZ3X2lCWlR0TzBUaFZzZUxvZFdfOW1FZTRDVjJwQm5SNzJHOFpNSEF0NFZJemxIRFFtcmJ0ZV96Sk1ZT29mbkN0eDZ3ZXp4ZVpmbGZlRHhuZVJwYkxZNDNqQnJKdDdmTDloeTNkczdSUmQ4bXJ2X2V6UVQ5RE9XTE5sbDJPZHdZUWU5WmhRNVk4STR3R1dldzA1eV95WVZ3TWhWck5HaWVpZDdQRE1ySlcxQ1NkMWdicF9PUUY2LU9Db2xTcnhpblpJVG84NDJjaFpCeXdyVnVDUnlrRE1PYWx5SlN2ejhwcElsOTBFV25JejdGY0JOeU42TDJXdXJ3ZHJSdUotOVBKeWhyT1VJWXBQcy0zVW1ENHpxVGVOTnVYYk13ZXU4a2xuVVBDSldGOG94aGNxRk16a1AzVmhKQ2xtQ25SZVVBem5RTGxNdWE2OFUzdENhX0Utb1pxQ01fTXNDSzk4WkoxQ28xb29HOHZLd1BORURGYnRNaEZ5Mi16WlRqMEMzN3I0d1UwN1lq?oc=5",
-   "time": "2026-12-26 14:50",
-   "ts": 1798267800000,
-   "source": "Google News · 香港01",
    "judge": "中性",
    "kind": "news"
   },
@@ -245,15 +254,6 @@
    "time": "2026-12-26 14:09",
    "ts": 1798265380000,
    "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币看跌与看涨期权日均权利金差额收窄70%",
-   "url": "https://www.chaincatcher.com/article/2315575",
-   "time": "2026-12-26 14:05",
-   "ts": 1798265107000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
