@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 00:08",
- "generatedAtMs": 1798301296001,
- "lastAttempt": "2026-12-27 00:08",
- "lastAttemptMs": 1798301296001,
+ "generatedAt": "2026-12-27 00:43",
+ "generatedAtMs": 1798303383957,
+ "lastAttempt": "2026-12-27 00:43",
+ "lastAttemptMs": 1798303383957,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 6,
-  "neutral": 10,
+  "bear": 5,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "不收现金，收比特币，北京某原副局长套现700余万，构成受贿罪、“自洗钱”罪，最高法：利用虚拟货币洗钱的案件，数量和金额都在增长#一财情报局 （编辑：Stone）",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS3pWdXNWRFEyNlM3RktBdmZsM0taM2ZOZEJPQ3h1TGpxZWVpMGVrby1IMVZZQVFiUmtXeW83QVZMNEw1bVl5QW1sZlNXV25oRWtEU2g1VURJSlRELWJUT0sxMy0tbklIaGJFMkV1ek0zRHhvVWFPRWp1ckx3VFhOR3Q0cEVTc2pS?oc=5",
+   "time": "2026-12-27 00:14",
+   "ts": 1798301669000,
+   "source": "Google News · 搜狐网",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Curve Finance：部分旧版加密资产池存在漏洞，已部署防护措施并阻止后续攻击",
@@ -237,15 +246,6 @@
    "ts": 1798290385000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026年比特币ETF：创纪录资金流出与首次亏损年",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPenE3Sk5vbWpHNGZQcUQwTnBMVGNNNmV6REY2OHQ0dlBtR29rZ0VGN0hGcTY4aThwVkQzM2k0TXBnSXQ3MVFHdldlUnFicW9ueWlPaFhHSzJxYlNpS2lnWWw4N0thZUtsMzZjNmVGaTdLQkJDOXg4UW5RWDJzdmpfem9vZHlVblY5MmUzSXZKRjd0Ym5iYUhvMk5SUGFqSjlhWDMtMlhqMDJLYS1IVW8ycUs1dkhTdw?oc=5",
-   "time": "2026-12-26 20:54",
-   "ts": 1798289674000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
    "kind": "news"
   },
   {
