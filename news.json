@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 11:04",
- "generatedAtMs": 1798254282217,
- "lastAttempt": "2026-12-26 11:04",
- "lastAttemptMs": 1798254282217,
+ "generatedAt": "2026-12-26 11:14",
+ "generatedAtMs": 1798254886261,
+ "lastAttempt": "2026-12-26 11:14",
+ "lastAttemptMs": 1798254886261,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 2,
+  "overall": "偏空",
+  "bull": 0,
   "bear": 3,
-  "neutral": 14,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "RootData：2Z 将于一周后解锁价值约 187 万美元的代币",
+   "url": "https://www.chaincatcher.com/article/2315556",
+   "time": "2026-12-26 11:00",
+   "ts": 1798254019000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "RootData：Q 将于一周后解锁价值约 615 万美元的代币",
+   "url": "https://www.chaincatcher.com/article/2315555",
+   "time": "2026-12-26 11:00",
+   "ts": 1798254015000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "CryptoPunk #5217 时隔 5 年再易主，2021 年曾以 2250 枚 ETH 成交",
@@ -231,30 +249,12 @@
    "kind": "news"
   },
   {
-   "title": "Lido 营运商 Launchnodes 遭入侵，26.4 万 ETH 验证者预防性退出 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lam53Mmx6cUFYRkRsWEJWYmlIV1NnSUhGQk4wejgwTUtmRVNDeVc0NHhfSUpVNURDYXAzMHJNb0RJNGxnNGJvSkI2UldIdVE4QUJRQXp5d0U0aTliUmxRNEtieDlNQzFUaVk5bHRhTzQ?oc=5",
+   "title": "2.89 亿美元 ETH 验证者提前停摆 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yMjMwNWlHOUVoVlRXUnJlNnJOdHVJV2VKTnBSd3ZzS1VVZXl0T1JpeW5WaGhSYUlrUjlaQXMwYWpTN0ZpRlRKd29ZVlBuWEV5ZWF6SGQzQm1zNmxRRWtUZVd6WnlMYk1KdlhkZk5MdmM?oc=5",
    "time": "2026-12-26 09:56",
    "ts": 1798250160000,
    "source": "Google News · 英为财情 Investing.com",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析：以太坊趋势模型出现看涨信号，但仍需突破关键价位",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTZFQ1NvdVc3aE5fRlZNTVBoX0JNY1lSYjhNWE1mcDQzMzM2TTFQOFJGRFh2YTVlRGkxbE1KUUhZcm1DTEdGOG1tQUtGNnRIemxxRUItOWJCeUotU1A4VC1kdFVFd0JlSU1adml2aTJaZlkzY3lySHc0czBtSkxOejR2Nmhsck85QUk3S0lsRmoxS0NPOUFFT2RRU2V6cWl1V3JFU1pzcHhqUQ?oc=5",
-   "time": "2026-12-26 09:54",
-   "ts": 1798250098000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "10x Research ：以太坊趋势模型出现看涨信号，反转仍待关键价位",
-   "url": "https://www.chaincatcher.com/article/2315533",
-   "time": "2026-12-26 09:27",
-   "ts": 1798248420000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
