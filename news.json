@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 20:08",
- "generatedAtMs": 1798286909021,
- "lastAttempt": "2026-12-26 20:08",
- "lastAttemptMs": 1798286909021,
+ "generatedAt": "2026-12-26 20:37",
+ "generatedAtMs": 1798288628950,
+ "lastAttempt": "2026-12-26 20:37",
+ "lastAttemptMs": 1798288628950,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 536
+   "count": 537
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "分析师：比特币长期持有者活动强度创历史极值，或与钱包安全迁移有关",
+   "url": "https://www.chaincatcher.com/article/2315621",
+   "time": "2026-12-26 20:29",
+   "ts": 1798288189000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：监测到 7,739.98 万 USDT 转入 Binance",
+   "url": "https://www.chaincatcher.com/article/2315620",
+   "time": "2026-12-26 20:24",
+   "ts": 1798287844000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "分析师：比特币永续合约在美国交易时段录得 14.7 亿美元净买入",
+   "url": "https://www.chaincatcher.com/article/2315618",
+   "time": "2026-12-26 20:12",
+   "ts": 1798287175000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "欧盟 MiCA 加密登记册被指存在链接失效及记录重复问题",
+   "url": "https://www.chaincatcher.com/article/2315617",
+   "time": "2026-12-26 20:12",
+   "ts": 1798287125000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：某 Hyperliquid 交易者 30 日亏损 700 万美元，转开 25 倍 BTC 多单",
    "url": "https://www.chaincatcher.com/article/2315616",
    "time": "2026-12-26 20:01",
@@ -150,15 +186,6 @@
    "kind": "news"
   },
   {
-   "title": "以太坊1 月 7 日暂停罚没：防伪造指控致诚实节点受损_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WUl9TTTY2bEQ0VGFWU0NqZW1NdzZhSUJiM1A1UXh1R2pIUHF6QkwzVWNnVW92ZXhVR3ZfeGFqSGZ2UnRzaTlmMVBENEhleTB1Y2ZPVVY3T0R0RTlXZ3lzVw?oc=5",
-   "time": "2026-12-26 19:26",
-   "ts": 1798284419000,
-   "source": "Google News · 证券之星",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Hayes 预警 AI 泡沫破裂：BTC 反弹至9 万美元后迎2008 式崩盘_滚动新闻_财经",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zV0JILVZ2MmUxZ3hZc1oya3RTamRSNmdJbGhrcnpiR1VZMExha0lWbWhvdzhvOTU0YkJGNDFzZVJra0dvSFNyTE9Cc2hhRHhhRHVtRHJwcVJGazZBal9oaA?oc=5",
    "time": "2026-12-26 19:26",
@@ -174,6 +201,15 @@
    "ts": 1798284374000,
    "source": "Google News · 证券之星",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊 1 月 7 日暂停罚没：防伪造指控致诚实节点受损 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzb2IweV9LVE0wWXRTQldTWDdCcVk2X24wSFZYRXhpc0c0NlAtZkhfRzJFOU1SZVEya2N3VENFYzlLYjhtbzUzSTNxRXBUMzV6YTZ3cjJmd2FpNTFQZGoxQXVHZlVRZDA4U3ZLLVk2bXo?oc=5",
+   "time": "2026-12-26 19:26",
+   "ts": 1798284360000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -227,42 +263,6 @@
    "time": "2026-12-26 18:30",
    "ts": 1798281026000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Tangem 完成以太坊主网首笔混合抗量子加密交易，无需修改协议或更换硬件",
-   "url": "https://www.chaincatcher.com/article/2315609",
-   "time": "2026-12-26 18:22",
-   "ts": 1798280568000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "0G 基金会调整代币释放计划，团队及私募解锁推迟至 2027 年 10 月",
-   "url": "https://www.chaincatcher.com/article/2315606",
-   "time": "2026-12-26 18:11",
-   "ts": 1798279912000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Arthur Hayes：交易 HYPE 获利后将用于日常开支和买入比特币",
-   "url": "https://www.chaincatcher.com/article/2315603",
-   "time": "2026-12-26 17:50",
-   "ts": 1798278639000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币，重回5万美元",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FeW5Zcm45eWNHMExUcVQyeU9BSFlfd28ydEVremN1RDJCY1ZkQUtaMG5CSHVTbFVCa0R1T1lydGJOcWR4bEdFSmt0Ulk2UU03?oc=5",
-   "time": "2026-12-26 17:49",
-   "ts": 1798278582000,
-   "source": "Google News · 凤凰网财经",
    "judge": "中性",
    "kind": "news"
   },
