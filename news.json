@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 00:43",
- "generatedAtMs": 1798303383957,
- "lastAttempt": "2026-12-27 00:43",
- "lastAttemptMs": 1798303383957,
+ "generatedAt": "2026-12-27 01:12",
+ "generatedAtMs": 1798305146885,
+ "lastAttempt": "2026-12-27 01:12",
+ "lastAttemptMs": 1798305146885,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 490
+   "count": 488
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 5,
-  "neutral": 11,
+  "bear": 6,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "比特币算力跌破1 ZH/s，创深度回撤之一",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN3ZkT0JmTDQ2Y0thdmk0LXc1X3FBUG9CRmVwYmxVZWNER3IyVzFadHhGcjlkdjlTYzM4TzF2Smx5LVN5VzQ4MDJNX1V4Mi1OT0lNMnBCYzl0SlVETUtSNHFNbFFad0F6US1BTC1PRHpRbU5hOWRVNG5YaWdqMnl6MQ?oc=5",
+   "time": "2026-12-27 00:55",
+   "ts": 1798304152000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币巨鲸盈利丰厚，中型鲸鱼加速追赶",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNGp3anNOZzlXSFVaOGVjUDNkZFFwQmNTbVlZTTUtZVF3ejF1Y3ZxaERLRTN2TDZXclhwU1RQRXdUUW5vc01RajhGSGZuQmhDbmZSQlhha2RicHBYRWU2YzhISHhESWVDb1lPV0kwVnpuYzRKQ0lTeDRNZjVDMEczUWU5MA?oc=5",
+   "time": "2026-12-27 00:15",
+   "ts": 1798301722000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "不收现金，收比特币，北京某原副局长套现700余万，构成受贿罪、“自洗钱”罪，最高法：利用虚拟货币洗钱的案件，数量和金额都在增长#一财情报局 （编辑：Stone）",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS3pWdXNWRFEyNlM3RktBdmZsM0taM2ZOZEJPQ3h1TGpxZWVpMGVrby1IMVZZQVFiUmtXeW83QVZMNEw1bVl5QW1sZlNXV25oRWtEU2g1VURJSlRELWJUT0sxMy0tbklIaGJFMkV1ek0zRHhvVWFPRWp1ckx3VFhOR3Q0cEVTc2pS?oc=5",
    "time": "2026-12-27 00:14",
@@ -155,15 +173,6 @@
    "time": "2026-12-26 23:30",
    "ts": 1798299004000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026年度KOL：塑造动荡年的加密货币意见领袖",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTlY0NS1LMkFiWEdOSzZXa0IzNzBhLTA5ejZtd3NyRWhmUXE3ME9IYVBrVTNDaDJLMkdhcUdFcjJqa3FGREpsODhlcDJFNHppSUhYXzJubFNfUmhENTBsVFNBTGRXQkFjZkh0SHJZVnBIRFA1U0xBUkRVTERXWGxCZk13d0licm1lMU02NzBmYjhkeHZFaGNjMHFoeUk0N1g3VnBQUzhDTktZalByaEk0?oc=5",
-   "time": "2026-12-26 23:23",
-   "ts": 1798298581000,
-   "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
   },
@@ -244,15 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2315624",
    "time": "2026-12-26 21:06",
    "ts": 1798290385000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币社区围绕独立 secp256k1 交易限制产生争议，Adam Back 称两者无可比性",
-   "url": "https://www.chaincatcher.com/article/2315623",
-   "time": "2026-12-26 20:46",
-   "ts": 1798289180000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
