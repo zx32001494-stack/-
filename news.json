@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 23:10",
- "generatedAtMs": 1798297835478,
- "lastAttempt": "2026-12-26 23:10",
- "lastAttemptMs": 1798297835478,
+ "generatedAt": "2026-12-26 23:39",
+ "generatedAtMs": 1798299589902,
+ "lastAttempt": "2026-12-26 23:39",
+ "lastAttemptMs": 1798299589902,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Glassnode：比特币假期现货成交量约为平常的 0.8 倍",
+   "url": "https://www.chaincatcher.com/article/2315634",
+   "time": "2026-12-26 23:30",
+   "ts": 1798299004000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2026年度KOL：塑造动荡年的加密货币意见领袖",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTlY0NS1LMkFiWEdOSzZXa0IzNzBhLTA5ejZtd3NyRWhmUXE3ME9IYVBrVTNDaDJLMkdhcUdFcjJqa3FGREpsODhlcDJFNHppSUhYXzJubFNfUmhENTBsVFNBTGRXQkFjZkh0SHJZVnBIRFA1U0xBUkRVTERXWGxCZk13d0licm1lMU02NzBmYjhkeHZFaGNjMHFoeUk0N1g3VnBQUzhDTktZalByaEk0?oc=5",
+   "time": "2026-12-26 23:23",
+   "ts": 1798298581000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "彭博分析师：比特币兑黄金比率2027年或跌破10倍",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX05rV3d5eVJNM0xjOU5wYjhsN1VKZHBRbW50VkVyenJQSXlKek94ZXRVLW5lczBXNmowTjgxVWRRT3lOaE1RX2h6aWNrX3M5em9QaGcxWWUxcVVXV1pqS0xremRNR2FlYnFneVdEdk9YTGVoZ2duV011NkZKRUx2RVA2UHVkTU1CanQ5Z2duOGxuT051TkZuS1A0LTRaMHJ0?oc=5",
    "time": "2026-12-26 23:00",
@@ -236,24 +254,6 @@
    "time": "2026-12-26 20:42",
    "ts": 1798288963000,
    "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "北京一官员不收现金收比特币 因受贿洗钱获刑11年",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44S2pJR216Q2hSTmMxUWFweW5ZSkZCQVJ2RURqMWZuN2RkNk04NDFQZHNHOHZOWk43eHJKWlJKZzRtWEQxZEw1aWRENFF0M1hnbThMWUx6UUhNR2RlYTZLeWUtbWhLWVpIalk4?oc=5",
-   "time": "2026-12-26 20:41",
-   "ts": 1798288860000,
-   "source": "Google News · 联合早报",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析师：比特币长期持有者活动强度创历史极值，或与钱包安全迁移有关",
-   "url": "https://www.chaincatcher.com/article/2315621",
-   "time": "2026-12-26 20:29",
-   "ts": 1798288189000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
