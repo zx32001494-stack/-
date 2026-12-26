@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 10:54",
- "generatedAtMs": 1798253666840,
- "lastAttempt": "2026-12-26 10:54",
- "lastAttemptMs": 1798253666840,
+ "generatedAt": "2026-12-26 11:04",
+ "generatedAtMs": 1798254282217,
+ "lastAttempt": "2026-12-26 11:04",
+ "lastAttemptMs": 1798254282217,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 571
+   "count": 572
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 2,
-  "bear": 4,
+  "bear": 3,
   "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "CryptoPunk #5217 时隔 5 年再易主，2021 年曾以 2250 枚 ETH 成交",
+   "url": "https://www.chaincatcher.com/article/2315548",
+   "time": "2026-12-26 10:50",
+   "ts": 1798253444000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：USDC Treasury 在 Solana 链上铸造 2.5 亿枚 USDC",
@@ -246,15 +255,6 @@
    "ts": 1798248420000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "日本央行与三大银行测试区块链代币化央行货币",
-   "url": "https://www.chaincatcher.com/article/2315530",
-   "time": "2026-12-26 09:12",
-   "ts": 1798247565000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
