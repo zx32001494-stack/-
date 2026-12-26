@@ -186,7 +186,7 @@ canvas{display:block;width:100%}
         <canvas id="eq-steps" height="90" style="margin-top:6px"></canvas>
         <div class="mut" style="font-size:10px">已实现权益阶梯：100U 起步，按平仓时间累加每笔扣费净利</div>
       </div></div>
-      <div class="pnl btc"><h3>BTC-USDT-SWAP · 15 分钟 <small id="btc-last">OKX 公共 K 线</small></h3><div class="bd"><canvas id="btc-chart" height="190"></canvas></div></div>
+      <div class="pnl btc"><h3 id="btc-title">QQQ-USDT-SWAP · 15 分钟 <small id="btc-last">OKX 公共 K 线</small></h3><div class="bd"><canvas id="btc-chart" height="190"></canvas></div></div>
       <div class="pnl risk"><h3>持仓风险 <small>按账本止损与实时现价</small></h3><div class="bd" id="risk"><div class="nodata">读取中…</div></div></div>
       <div class="pnl lat"><h3>行情刷新 <small>浏览器实测</small></h3><div class="bd">
         <div class="stat4">
@@ -199,9 +199,9 @@ canvas{display:block;width:100%}
       </div></div>
 
       <div class="left">
-        <div class="pnl"><h3>行情输入 <small>OKX 公共 15 分钟收盘</small></h3><div class="bd" id="inputs"><div class="nodata">读取 OKX 公共 K 线…</div></div></div>
+        <div class="pnl"><h3>行情输入 <small>一号美股永续 · OKX 公共 15 分钟收盘</small></h3><div class="bd" id="inputs"><div class="nodata">读取 OKX 公共 K 线…</div></div></div>
         <div class="pnl"><h3>各合约扣费净利 <small>已平仓 + 持仓浮盈</small></h3><div class="bd bars" id="pnl-mkt"><div class="nodata">读取中…</div></div></div>
-        <div class="pnl"><h3>BTC-USDT-SWAP 盘口 <small>OKX 公共 5 档</small></h3><div class="bd book" id="book"><div class="nodata">读取 OKX 公共盘口…</div></div></div>
+        <div class="pnl"><h3 id="book-title">QQQ-USDT-SWAP 盘口 <small>OKX 公共 5 档</small></h3><div class="bd book" id="book"><div class="nodata">读取 OKX 公共盘口…</div></div></div>
       </div>
       <div class="pnl globe"><h3>挑战全景 <small>节点 = OKX 永续合约 · 连线 = 持仓 / 已平仓记录</small></h3><div class="bd">
         <canvas id="globe-cv"></canvas>
@@ -389,7 +389,7 @@ canvas{display:block;width:100%}
   }
 
   function drawCandles() {
-    var rows = candles["BTC-USDT-SWAP"]; var f = fit($("btc-chart")), g = f.g, w = f.w, h = f.h; g.clearRect(0, 0, w, h);
+    var rows = candles[BENCH]; var f = fit($("btc-chart")), g = f.g, w = f.w, h = f.h; g.clearRect(0, 0, w, h);
     if (!rows || !rows.length) { g.fillStyle = "#6b7f99"; g.font = "11px monospace"; g.fillText("OKX 公共 K 线暂时读不到", 8, 18); return; }
     var hi = Math.max.apply(null, rows.map(function (r) { return r[2]; })), lo = Math.min.apply(null, rows.map(function (r) { return r[3]; }));
     var L = 8, R = 58, T = 6, B = 16; var Y = function (p) { return T + (h - T - B) * (1 - (p - lo) / (hi - lo || 1)); };
@@ -397,9 +397,9 @@ canvas{display:block;width:100%}
     g.strokeStyle = "#14243a"; g.fillStyle = "#6b7f99"; g.font = "10px monospace";
     for (var k = 0; k <= 3; k++) { var p = lo + (hi - lo) * k / 3; g.beginPath(); g.moveTo(L, Y(p)); g.lineTo(w - R, Y(p)); g.stroke(); g.fillText(px(p), w - R + 4, Y(p) + 3); }
     rows.forEach(function (r, i) { var x = L + cw * (i + 0.5); var up = r[4] >= r[1]; g.strokeStyle = up ? "#34d399" : "#f87171"; g.fillStyle = g.strokeStyle; g.beginPath(); g.moveTo(x, Y(r[2])); g.lineTo(x, Y(r[3])); g.stroke(); var y1 = Y(Math.max(r[1], r[4])), y2 = Y(Math.min(r[1], r[4])); g.fillRect(x - cw * 0.32, y1, Math.max(1, cw * 0.64), Math.max(1, y2 - y1)); if (i % 16 === 0) { g.fillStyle = "#6b7f99"; g.fillText(bj(r[0]).slice(0, 5), x - 12, h - 4); } });
-    var lp = Number(last["BTC-USDT-SWAP"]) || rows[n - 1][4];
+    var lp = Number(last[BENCH]) || rows[n - 1][4];
     if (lp >= lo && lp <= hi) { g.strokeStyle = "#facc15"; g.setLineDash([3, 3]); g.beginPath(); g.moveTo(L, Y(lp)); g.lineTo(w - R, Y(lp)); g.stroke(); g.setLineDash([]); }
-    $("btc-last").textContent = "最新 " + px(lp) + (chg["BTC-USDT-SWAP"] != null ? " · 24h " + pctS(chg["BTC-USDT-SWAP"]) : "");
+    $("btc-last").textContent = "最新 " + px(lp) + (chg[BENCH] != null ? " · 24h " + pctS(chg[BENCH]) : "");
   }
 
   function drawSpark(cv, rows) {
@@ -411,7 +411,18 @@ canvas{display:block;width:100%}
     g.stroke();
   }
 
-  var INPUTS = ["BTC", "ETH", "SOL", "BNB", "HYPE", "SUI"];
+  // 一号只做美股永续：行情输入 = 一号实际监控/交易的美股永续（账本 arena.focus = 核心美股池 + 持仓），QQQ 为美股大盘基准
+  var BENCH = "QQQ-USDT-SWAP";
+  var US_FALLBACK = ["NVDA", "TSLA", "MSTR", "MU", "SOXL", "SOXS", "TQQQ", "SNDK", "CRCL", "AAOI", "INTC"];
+  var INPUTS = US_FALLBACK.slice();
+  function isStock(id) { var c = C(), m = c && c.arena && c.arena.assetClass; var k = m && m[id]; return !k || k === "stock"; }
+  function refreshInputs() {
+    var c = C(), a = c && c.arena, list = [];
+    if (a && Array.isArray(a.focus)) a.focus.forEach(function (id) { var s = String(id).split("-")[0]; if (s && isStock(id) && list.indexOf(s) < 0) list.push(s); });
+    if (c) (c.openPositions || []).forEach(function (p) { if (p.symbol && isStock(p.instId || (p.symbol + "-USDT-SWAP")) && list.indexOf(p.symbol) < 0) list.unshift(p.symbol); });
+    if (!list.length) list = US_FALLBACK.slice();
+    if (list.join(",") !== INPUTS.join(",")) { INPUTS = list; var box = $("inputs"); if (box) delete box.dataset.ready; nodes = []; }
+  }
   function renderInputs() {
     var box = $("inputs");
     if (!box.dataset.ready) { box.innerHTML = INPUTS.map(function (s) { return '<div class="mini"><div class="nm">' + s + '<small>USDT 永续</small></div><canvas id="sp-' + s + '"></canvas><div class="px" id="ip-' + s + '">—</div></div>'; }).join(""); box.dataset.ready = "1"; }
@@ -483,7 +494,7 @@ canvas{display:block;width:100%}
   function pullSnap() {
     return fetch(SNAP + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(function (s) {
       if (s && s.challenge100) { if (!snap || (Number(s.generatedAtMs) || 0) >= (Number(snap.generatedAtMs) || 0)) snap = s; snapErr = ""; $("st-snap").textContent = "账本 " + (s.challenge100.updatedAt || ""); $("st-snap").className = "chip on"; }
-      renderSummary(); buildNodes(); paintLive();
+      refreshInputs(); renderSummary(); buildNodes(); paintLive(); pullCandles();
     }).catch(function (e) { snapErr = e && e.message || "网络错误"; $("st-snap").textContent = "账本读取失败"; $("st-snap").className = "chip warn"; if (!snap) renderSummary(); });
   }
   function pullTick() {
@@ -492,7 +503,7 @@ canvas{display:block;width:100%}
       var rows = (b && b.data) || [], n = 0, tape = [];
       rows.forEach(function (t) { if (!/-USDT-SWAP$/.test(t.instId || "") || !(Number(t.last) > 0)) return; last[t.instId] = Number(t.last); var o = Number(t.open24h); chg[t.instId] = o > 0 ? Number(t.last) / o - 1 : null; n += 1; });
       if (n) { lastTickAt = Date.now(); tickN += 1; tickMs = Math.round(performance.now() - t0); }
-      var order = ["BTC", "ETH", "SOL", "BNB", "XRP", "DOGE", "HYPE", "SUI", "ADA", "AVAX", "LINK", "TON", "LTC", "TRX", "DOT"];
+      var order = INPUTS.concat(["QQQ"]).filter(function (s, i, arr) { return arr.indexOf(s) === i; });
       var c = C(); if (c) (c.openPositions || []).forEach(function (p) { if (order.indexOf(p.symbol) < 0) order.push(p.symbol); });
       order.forEach(function (s) { var id = s + "-USDT-SWAP"; if (last[id]) tape.push('<span><b>' + s + '</b>' + px(last[id]) + ' <span style="color:' + (chg[id] >= 0 ? "#bbf7d0" : "#fecaca") + '">' + pctS(chg[id]) + '</span></span>'); });
       if (tape.length) $("tickrun").innerHTML = tape.join("") + tape.join("");
@@ -501,10 +512,10 @@ canvas{display:block;width:100%}
     }).catch(function () { paintLive(); });
   }
   function pullCandles() {
-    return Promise.all(INPUTS.map(function (s) { var id = s + "-USDT-SWAP"; return fetch(OKX + "/api/v5/market/candles?instId=" + id + "&bar=15m&limit=96", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (b) { var d = (b && b.data) || []; candles[id] = d.map(function (r) { return [Number(r[0]), Number(r[1]), Number(r[2]), Number(r[3]), Number(r[4])]; }).reverse(); }).catch(function () {}); })).then(function () { renderInputs(); drawCandles(); });
+    return Promise.all(INPUTS.concat(["QQQ"]).filter(function (s, i, arr) { return arr.indexOf(s) === i; }).map(function (s) { var id = s + "-USDT-SWAP"; return fetch(OKX + "/api/v5/market/candles?instId=" + id + "&bar=15m&limit=96", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (b) { var d = (b && b.data) || []; candles[id] = d.map(function (r) { return [Number(r[0]), Number(r[1]), Number(r[2]), Number(r[3]), Number(r[4])]; }).reverse(); }).catch(function () {}); })).then(function () { renderInputs(); drawCandles(); });
   }
   function pullBook() {
-    return fetch(OKX + "/api/v5/market/books?instId=BTC-USDT-SWAP&sz=5", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (b) { book = b && b.data && b.data[0]; renderBook(); }).catch(function () { if (!book) $("book").innerHTML = '<div class="nodata">OKX 公共盘口暂时读不到</div>'; });
+    return fetch(OKX + "/api/v5/market/books?instId=" + BENCH + "&sz=5", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (b) { book = b && b.data && b.data[0]; renderBook(); }).catch(function () { if (!book) $("book").innerHTML = '<div class="nodata">OKX 公共盘口暂时读不到</div>'; });
   }
   setInterval(function () {
     $("clock").textContent = bj(Date.now());
