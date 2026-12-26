@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 08:12",
- "generatedAtMs": 1798243939178,
- "lastAttempt": "2026-12-26 08:12",
- "lastAttemptMs": 1798243939178,
+ "generatedAt": "2026-12-26 08:38",
+ "generatedAtMs": 1798245523638,
+ "lastAttempt": "2026-12-26 08:38",
+ "lastAttemptMs": 1798245523638,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 587
+   "count": 584
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "数据：某巨鲸将 23 天前买入的 1.1992 万枚 ETH 全部卖出，盈利 70 万美元",
+   "url": "https://www.chaincatcher.com/article/2315522",
+   "time": "2026-12-26 08:22",
+   "ts": 1798244567000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：超 16.73 万枚 BTC 仍存放于 Taproot UTXO，Hyperunit 为最大持有者",
+   "url": "https://www.chaincatcher.com/article/2315521",
+   "time": "2026-12-26 08:14",
+   "ts": 1798244088000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "BTC 近端买盘更厚，Binance 现货买盘 1,012.51 万美元，比卖盘多 156.06 万美元",
    "url": "https://www.chaincatcher.com/article/2315520",
    "time": "2026-12-26 08:01",
@@ -146,6 +164,15 @@
    "time": "2026-12-26 08:00",
    "ts": 1798243211000,
    "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Lido 遭黑客攻击后启动 20 天以太坊验证者重组",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9heVd2bzJQLV8tajlCcUM5NlJNNUcxbFdmQUdWcUd6bW0xbHdMa1d1NFV0UERsWmNCWVFHSE9aS3VWdHRyYkNpSk5tTHI3NWdiRUdBV0RGMk45cmtRMEdnVjdwWW4xZXcyQi1rMHZZbW9xU05xVlVLYjE1ZGg?oc=5",
+   "time": "2026-12-26 07:46",
+   "ts": 1798242370000,
+   "source": "Google News · Cryptopolitan",
    "judge": "偏空",
    "kind": "news"
   },
@@ -183,6 +210,15 @@
    "ts": 1798237863000,
    "source": "Google News · Traders Union",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "20:35:11【以太坊重返1600美元上方 过去24小时涨超2%】",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zTWtSYjVsRlZBYjN6Q2gwZldNVXBjVWhXU1RVWEdwdU5KV1I5X0R4Q3JpdUNqZk5XYzcxSkhoMTYyNVlsazAtZw?oc=5",
+   "time": "2026-12-26 06:15",
+   "ts": 1798236905000,
+   "source": "Google News · 财联社",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -255,42 +291,6 @@
    "ts": 1798213785000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密财库模式年度回顾：部分退出囤币战略，头部企业转向资产收益",
-   "url": "https://www.chaincatcher.com/article/2315507",
-   "time": "2026-12-25 23:17",
-   "ts": 1798211871000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2027年以太坊价格预测：ETH能否达到10,000美元？",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON05Nbmh5RHZVdHoySF9NaUwwZHJaRDdEUGxrai05MUpQWHFJMFJkRGR4ak5xRHZ1aFBrSHNQVnZ2ZldMeG95cVYwT0pkRHM0Z2xoM3YxQlIxdjJiSGIyaXFGVURYZFozenVjOVR4NHVlTHJ2VXRnM2dTemg4akdjcQ?oc=5",
-   "time": "2026-12-25 23:00",
-   "ts": 1798210800000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Lido 节点运营商 Launchnodes 发生安全事件，其负责质押的 ETH 将陆续转出",
-   "url": "https://www.chaincatcher.com/article/2315505",
-   "time": "2026-12-25 22:51",
-   "ts": 1798210308000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Blockaid：Sifi 合约遭攻击，授权钱包损失约 23.5 万美元",
-   "url": "https://www.chaincatcher.com/article/2315504",
-   "time": "2026-12-25 22:43",
-   "ts": 1798209780000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
