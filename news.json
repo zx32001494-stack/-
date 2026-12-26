@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 11:14",
- "generatedAtMs": 1798254886261,
- "lastAttempt": "2026-12-26 11:14",
- "lastAttemptMs": 1798254886261,
+ "generatedAt": "2026-12-26 11:25",
+ "generatedAtMs": 1798255526894,
+ "lastAttempt": "2026-12-26 11:25",
+ "lastAttemptMs": 1798255526894,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 572
+   "count": 567
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -231,29 +231,29 @@
    "kind": "news"
   },
   {
-   "title": "彼得·希夫再发警告：比特币破 5 万即抛，历史预测全复盘",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTE9iUWRHVG1tbVRVY3VtbWg0bE54Z3BIT25yUmhoenpTanZIMWoyWXhueUZiX3ZxZk0xQkxrQ2hvZWV1MmhqbWNlai1fcmNmNmQtbW4td2tKbVA4a2gxVlpwb0NWd010MVRIUG9iS2s1MTZaRmJpaktBSjFVZjRDcm5fcWFac1ZCbEluWF9ERURaa3Z1aTVLV0xXYUE3NzRveGZ3?oc=5",
+   "title": "Coinbase(COIN.US) 遭窃8000 万美元，BTC 回撤至4.9 万美元_全球市场_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjcU4yZVZIVE5WNFRQQW1nVGN6QlVHSFk1NDBPTjk5enR1QkZmdXlnRWVoMTlPbFlxeTl0TFUzLWlNNkptbGEtbHU4MmhhTGlORXhJUUdJSVZEcnZmQmU1Tg?oc=5",
    "time": "2026-12-26 09:57",
-   "ts": 1798250230000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase(COIN.US) 遭窃 8000 万美元，BTC 回撤至 4.9 万美元 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YXzNJeVZoblNlb183UG12OGJxUzlGXzdfZDNxaThUaFdaek9RNkwyXzFXemlhMDJ5aU5sMUMzZTdoekZvS0oyWXNDUl9zYkQyUC1yUjk1ZDZwRDFZMEFyOEJ1WmxzVlB6bjUxOWhQY3k?oc=5",
-   "time": "2026-12-26 09:57",
-   "ts": 1798250220000,
-   "source": "Google News · 英为财情 Investing.com",
+   "ts": 1798250238000,
+   "source": "Google News · 证券之星",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "2.89 亿美元 ETH 验证者提前停摆 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yMjMwNWlHOUVoVlRXUnJlNnJOdHVJV2VKTnBSd3ZzS1VVZXl0T1JpeW5WaGhSYUlrUjlaQXMwYWpTN0ZpRlRKd29ZVlBuWEV5ZWF6SGQzQm1zNmxRRWtUZVd6WnlMYk1KdlhkZk5MdmM?oc=5",
+   "title": "彼得·希夫再发警告：比特币破5 万即抛，历史预测全复盘_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjSmlyaXFFenlacS02MjhHTkw2M1BNWWxtSTVzRHFvb3lVUmpUREtEd3pGZExpcFlETzNvLUlXT25zZDh5QkZUZ0lLOUdYYUcwbjgwcThmLWpEekpOd2RkaA?oc=5",
+   "time": "2026-12-26 09:57",
+   "ts": 1798250230000,
+   "source": "Google News · 证券之星",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Lido 营运商Launchnodes 遭入侵，26.4 万 ETH 验证者预防性退出_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OSk11OHJQdENPQU0zY2tzVTF0U09hRUo3d2RMQ2Q5MS0yQ3dIOWFtZE04ZjFPeVVQNEhFYU9FSmxpYWlWcEs5bXl4UjZhZjNEWFNRd3p0b3lGNGVWOWZDYw?oc=5",
    "time": "2026-12-26 09:56",
-   "ts": 1798250160000,
-   "source": "Google News · 英为财情 Investing.com",
+   "ts": 1798250208000,
+   "source": "Google News · 证券之星",
    "judge": "中性",
    "kind": "news"
   },
