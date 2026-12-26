@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 14:10",
- "generatedAtMs": 1798265449270,
- "lastAttempt": "2026-12-26 14:10",
- "lastAttemptMs": 1798265449270,
+ "generatedAt": "2026-12-26 14:37",
+ "generatedAtMs": 1798267075203,
+ "lastAttempt": "2026-12-26 14:37",
+ "lastAttemptMs": 1798267075203,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 564
+   "count": 556
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 6,
+  "bull": 1,
+  "bear": 7,
   "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,21 +132,57 @@
    "kind": "okx"
   },
   {
+   "title": "某大户清仓近 1.2 万枚 ETH，获利约 80.8 万美元",
+   "url": "https://www.chaincatcher.com/article/2315579",
+   "time": "2026-12-26 14:31",
+   "ts": 1798266704000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Butter 被盗超 300 万美元，OKX 该负多少责任？",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Xa0NpSVBsRnl1enltQ0hCR0MwdXRZYzBpQXJ5QzVBYURmQ2ViakFLelhkdUJYamtqa0p4SFBaV21LOG5vUEhOZzZ3?oc=5",
+   "time": "2026-12-26 14:30",
+   "ts": 1798266636000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币跌破49000美元，狗狗币价格仅剩0.049美元",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcExhdkNEX09vOG1RYTJ0MHpSQVhxUnJmbGo1bGxwQkNJOEJaRGJOeWUtbXZUdS1xWGM4T1F4WlhyaGRPV0ZfTzhIWlFCQ09wVVVzME92cC1QWFJZbW1TdXJHanpVRHMwLUMwT3FfQnAyaUJvUGZYeTdyOEpGbGdFQ2JaeVE5bkNnclFxSw?oc=5",
+   "time": "2026-12-26 14:20",
+   "ts": 1798266027000,
+   "source": "Google News · 搜狐网",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Salus CMO：Coinbase 攻击者曾向 Bybit 转移约 60.4 万枚 USDC，Bybit 已冻结相关资金",
+   "url": "https://www.chaincatcher.com/article/2315578",
+   "time": "2026-12-26 14:13",
+   "ts": 1798265636000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Binance 永续 BTC 在 49,100 美元挂出约 2,395 万美元卖单",
+   "url": "https://www.chaincatcher.com/article/2315577",
+   "time": "2026-12-26 14:12",
+   "ts": 1798265550000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币看跌与看涨期权日均权利金差额收窄70%",
    "url": "https://www.chaincatcher.com/article/2315575",
    "time": "2026-12-26 14:05",
    "ts": 1798265107000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币跌破49000美元，狗狗币价格仅剩0.049美元",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmNWYTdxMWRtNnFkdG1RZERNT01KQXJma0d0NGVUXzhvVkdmM1d1RUtHSHZKaUNIUWVzLTBIaFNDbEZQVFpOcS1ZSjdhc01ibHZSaFNfN1pmUWlSVF9IQ1ZKNjZhRVZNT3k0N0dGLU0xZWtWb3pnMnkzTmg4dlVTUkYxUENZNjJvNlB6aw?oc=5",
-   "time": "2026-12-26 13:49",
-   "ts": 1798264140000,
-   "source": "Google News · 搜狐网",
-   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -219,42 +255,6 @@
    "ts": 1798257708000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "萨尔瓦多比特币储备达 7876.37 枚，30 天增持 31 枚",
-   "url": "https://www.chaincatcher.com/article/2315567",
-   "time": "2026-12-26 11:56",
-   "ts": 1798257389000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 跌破 49000 美元",
-   "url": "https://www.chaincatcher.com/article/2315566",
-   "time": "2026-12-26 11:55",
-   "ts": 1798257358000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Tether 与 Circle 同泰国央行、SEC 讨论稳定币监管，同名钱包转账限制有望放宽",
-   "url": "https://www.chaincatcher.com/article/2315561",
-   "time": "2026-12-26 11:36",
-   "ts": 1798256190000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：多个代币出现冲高回落，ARK、WLFI、POWR、DIA 等触及今日新低",
-   "url": "https://www.chaincatcher.com/article/2315558",
-   "time": "2026-12-26 11:30",
-   "ts": 1798255817000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
