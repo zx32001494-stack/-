@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 03:15",
- "generatedAtMs": 1798312554575,
- "lastAttempt": "2026-12-27 03:15",
- "lastAttemptMs": 1798312554575,
+ "generatedAt": "2026-12-27 03:37",
+ "generatedAtMs": 1798313837539,
+ "lastAttempt": "2026-12-27 03:37",
+ "lastAttemptMs": 1798313837539,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 6,
-  "neutral": 10,
+  "bear": 5,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -177,20 +177,11 @@
    "kind": "news"
   },
   {
-   "title": "比特币算力跌破1 ZH/s，创深度回撤之一",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN3ZkT0JmTDQ2Y0thdmk0LXc1X3FBUG9CRmVwYmxVZWNER3IyVzFadHhGcjlkdjlTYzM4TzF2Smx5LVN5VzQ4MDJNX1V4Mi1OT0lNMnBCYzl0SlVETUtSNHFNbFFad0F6US1BTC1PRHpRbU5hOWRVNG5YaWdqMnl6MQ?oc=5",
-   "time": "2026-12-27 00:55",
-   "ts": 1798304152000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币巨鲸盈利丰厚，中型鲸鱼加速追赶",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNGp3anNOZzlXSFVaOGVjUDNkZFFwQmNTbVlZTTUtZVF3ejF1Y3ZxaERLRTN2TDZXclhwU1RQRXdUUW5vc01RajhGSGZuQmhDbmZSQlhha2RicHBYRWU2YzhISHhESWVDb1lPV0kwVnpuYzRKQ0lTeDRNZjVDMEczUWU5MA?oc=5",
-   "time": "2026-12-27 00:15",
-   "ts": 1798301722000,
-   "source": "Google News · Cryptopolitan",
+   "title": "Strategy每股比特币下降8.7%，尽管持仓增加",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IVXVwRWNNZVNtVmwzb01fMjk1RjJDTDJnc0FGbVZHX1V0OE8tUXJNNGI4aDNoWjFjM3dOeE1wTkNJc2lqWUN3a3E0VG15QmVIUHc?oc=5",
+   "time": "2026-12-27 01:37",
+   "ts": 1798306620000,
+   "source": "Google News · 币界网",
    "judge": "中性",
    "kind": "news"
   },
@@ -246,6 +237,15 @@
    "ts": 1798295416000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币或将在2026年打破一项长期历史规律",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04LVIwU0VnZlEwbm1vWGRFLTRpNEc5cW9UZWlZMEN5NjI0MW5sSWRna0F0UThybW96akI5RlBDQ1JlS2k1dF9vajJRRFlzVXlkS2c?oc=5",
+   "time": "2026-12-26 22:24",
+   "ts": 1798295040000,
+   "source": "Google News · 币界网",
+   "judge": "中性",
    "kind": "news"
   },
   {
