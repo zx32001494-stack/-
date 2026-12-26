@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-26 17:40",
- "generatedAtMs": 1798278048979,
- "lastAttempt": "2026-12-26 17:40",
- "lastAttemptMs": 1798278048979,
- "fetchOk": true,
- "partial": false,
+ "generatedAt": "2026-12-26 17:55",
+ "generatedAtMs": 1798278916799,
+ "lastAttempt": "2026-12-26 17:55",
+ "lastAttemptMs": 1798278916799,
+ "fetchOk": false,
+ "partial": true,
  "sources": [
   {
    "name": "OKX 官方公告",
@@ -14,12 +14,12 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 546
+   "count": 545
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "name": "Cointelegraph",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
-  "bear": 9,
+  "bull": 1,
+  "bear": 8,
   "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Arthur Hayes：交易 HYPE 获利后将用于日常开支和买入比特币",
+   "url": "https://www.chaincatcher.com/article/2315603",
+   "time": "2026-12-26 17:50",
+   "ts": 1798278639000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Solana 隐私层 Umbra：已下线 V1 资金池出现异常活动被紧急关闭",
    "url": "https://www.chaincatcher.com/article/2315601",
    "time": "2026-12-26 17:31",
@@ -186,15 +195,6 @@
    "kind": "news"
   },
   {
-   "title": "🚨𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚：以太坊原生Gas费降至 $0.002 现在在以太坊上交易几乎不要钱。",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGlfeDFGcXdTZVhZcGpENkNoa2hucTRTSmxUdzMtVTNWNEpXckNwUXI0a0h3LTZtODRCeFZleEZCWFBfTHR2dVNqazdNRnlTbDNjMUNKc2NJZjFqY1oxSERmeEhIalVub3NtZ3NqWjVOdWkwcTVWY0xTaTkxcmJlNG1ScnI5eTJta092U2F6RkJ6S3h2RE1SNXVvRVRueWtGcjVjZXZsbFBNelJQZE5vREQycnA?oc=5",
-   "time": "2026-12-26 15:57",
-   "ts": 1798271834000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "币安已向不丹 GMC 央行申请批准，2027 年起服务由 Binance Asia 提供",
    "url": "https://www.chaincatcher.com/article/2315589",
    "time": "2026-12-26 15:47",
@@ -240,21 +240,21 @@
    "kind": "news"
   },
   {
-   "title": "以太坊ETF 年内净流出17.4 亿美元，贝莱德(BLK.US) ETHB 逆势吸金_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HZ3RKbXVTRXlTdEVxUUFZNlBYLTQ3UXRUV2V6SEpMc2xIRHhEU1BzeWEtRjE1WDhmMTBoam9yWlNscjlhXzVzd1NCaVIycjUyT0w2c1NCNVIxcklLTTZLUg?oc=5",
-   "time": "2026-12-26 14:31",
-   "ts": 1798266668000,
-   "source": "Google News · 证券之星",
+   "title": "Salus CMO：Coinbase 攻击者曾向 Bybit 转移约 60.4 万枚 USDC，Bybit 已冻结相关资金",
+   "url": "https://www.chaincatcher.com/article/2315578",
+   "time": "2026-12-26 14:13",
+   "ts": 1798265636000,
+   "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
   },
   {
-   "title": "以太坊在 $1,522 支撑位附近盘整，超卖信号限制进一步抛售",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN3gzX3p2bXRlS0xRT1hwaGgtZ0tKa1o0OE5PbmRYY01NSGVfYnpSQ0VSYmoxN3I0UkMxLVRFZV9SMkoxcXZuVFFtdEd0RGJhX1ZZY3p5eXVNbUpHbm9yMGc3b3Rkb2Y4VXRRZ01ZM25OUk5NZDBSTl93UTVfZ0tCemF2TDM1MDFDemZrb2pxd3hEUmlCbzA3VUlBSFcyWXppSjE0Zm82Yw?oc=5",
-   "time": "2026-12-26 14:29",
-   "ts": 1798266543000,
-   "source": "Google News · Traders Union",
-   "judge": "偏空",
+   "title": "Binance 永续 BTC 在 49,100 美元挂出约 2,395 万美元卖单",
+   "url": "https://www.chaincatcher.com/article/2315577",
+   "time": "2026-12-26 14:12",
+   "ts": 1798265550000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
