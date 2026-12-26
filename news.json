@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26 16:36",
- "generatedAtMs": 1798274218656,
- "lastAttempt": "2026-12-26 16:36",
- "lastAttemptMs": 1798274218656,
+ "generatedAt": "2026-12-26 17:07",
+ "generatedAtMs": 1798276042770,
+ "lastAttempt": "2026-12-26 17:07",
+ "lastAttemptMs": 1798276042770,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 549
+   "count": 546
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "CryptoQuant 分析师：比特币算力跌破 1 ZH/s",
+   "url": "https://www.chaincatcher.com/article/2315594",
+   "time": "2026-12-26 16:41",
+   "ts": 1798274518000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Hyperliquid 地址 0xdf954b...7d72 当前持有 BTC 和 ETH 空单，名义价值分别为 5,276.65 万美元和 5,970.83 万美元",
    "url": "https://www.chaincatcher.com/article/2315591",
    "time": "2026-12-26 16:20",
@@ -200,15 +209,6 @@
    "time": "2026-12-26 14:31",
    "ts": 1798266668000,
    "source": "Google News · 证券之星",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Butter 被盗超 300 万美元，OKX 该负多少责任？",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Xa0NpSVBsRnl1enltQ0hCR0MwdXRZYzBpQXJ5QzVBYURmQ2ViakFLelhkdUJYamtqa0p4SFBaV21LOG5vUEhOZzZ3?oc=5",
-   "time": "2026-12-26 14:30",
-   "ts": 1798266636000,
-   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "偏空",
    "kind": "news"
   },
