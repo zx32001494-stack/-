@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 14:09",
- "generatedAtMs": 1798351756168,
- "lastAttempt": "2026-12-27 14:09",
- "lastAttemptMs": 1798351756168,
+ "generatedAt": "2026-12-27 14:19",
+ "generatedAtMs": 1798352360637,
+ "lastAttempt": "2026-12-27 14:19",
+ "lastAttemptMs": 1798352360637,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "买方支撑限制下行，BTC在$49,211附近支撑位持稳",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTRiVmVlblNoNGMxWnlJUk9YV1NTeVVHemRwVm1Qd3d6ZV9KY0x5UzFUaXlUSWlRYXJONG03RjgwcmJpa1ViS0llNk1WYjFyNWlmUXB4UFhkNjB5XzlSQ001M3NxUGhETkdWTDM5VXFYNkozRjE2MGhCYkMwRGpEelBEUm8xeVQtNm5IQ0NRRzhrOUdTMlh5alRtQ0dyZ2NhLUY4c2pMdw?oc=5",
+   "time": "2026-12-27 14:08",
+   "ts": 1798351731000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "俄罗斯受监管加密市场现溢价：BTC 溢价曾达 25%，目前仍超 5%",
    "url": "https://www.chaincatcher.com/article/2315692",
    "time": "2026-12-27 13:57",
@@ -244,15 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2315666",
    "time": "2026-12-27 10:11",
    "ts": 1798337496000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Arthur Hayes 继续购买 VVV，累计购入 975 万美元多种代币",
-   "url": "https://www.chaincatcher.com/article/2315665",
-   "time": "2026-12-27 10:07",
-   "ts": 1798337270000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
