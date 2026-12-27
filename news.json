@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 00:09",
- "generatedAtMs": 1798387795567,
- "lastAttempt": "2026-12-28 00:09",
- "lastAttemptMs": 1798387795567,
+ "generatedAt": "2026-12-28 00:19",
+ "generatedAtMs": 1798388399820,
+ "lastAttempt": "2026-12-28 00:19",
+ "lastAttemptMs": 1798388399820,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 8,
-  "neutral": 8,
+  "bear": 7,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "1万美元买比特币一周赚482美元，买以太坊只赚99美元",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9VNDBydkZ0MFlwdXBMNS1lTU9vTjQ4c21tcFdBVjdTXzYzRDJYWEpHaVVGYUdiVVpsQmVBaldNMjBfcG5CN2tB?oc=5",
+   "time": "2026-12-27 23:41",
+   "ts": 1798386100000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "香港某 AI 公司创办人尖沙咀酒店坠楼身亡，据称曾因 ETF 投资亏损约 1 亿港元",
@@ -255,15 +264,6 @@
    "ts": 1798363620000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：美国现货比特币 ETF 2026 年净流出 74.5 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315717",
-   "time": "2026-12-27 17:26",
-   "ts": 1798363567000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
