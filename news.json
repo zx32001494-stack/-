@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 19:16",
- "generatedAtMs": 1798370187178,
- "lastAttempt": "2026-12-27 19:16",
- "lastAttemptMs": 1798370187178,
+ "generatedAt": "2026-12-27 19:26",
+ "generatedAtMs": 1798370791349,
+ "lastAttempt": "2026-12-27 19:26",
+ "lastAttemptMs": 1798370791349,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "2026年的比特币挖矿：生存、创新与转型之年",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbzZkUjJybHh6dUpMU3BLaHNEN2xKN1NnQjhNMUh0S0s1Y3QtSldWTWhNTlN4TnAzc3g2VTlrTlRKbDR5S3JPVUZCSm9CWWdmT0xVZjE1eVdLejdlakQyVWp5NjZrWS02R2RTME96MFdYYzh2MFhmTU90cmQ4bzhxTGhPY2hTTGRobnkwckVJTmlHV0FyRWNXU0xIWUFDbXZpaEtjdnlEdw?oc=5",
+   "time": "2026-12-27 19:23",
+   "ts": 1798370601000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某地址 10 天前在 Aster DEX 做多 11.655 枚 BTC，仓位价值 58 万美元，目前盈利 8.05 万美元",
+   "url": "https://www.chaincatcher.com/article/2315728",
+   "time": "2026-12-27 19:16",
+   "ts": 1798370207000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "截至 12 月 21 日比特币矿工 2026 年收入预估 114.3 亿美元，14 家上市矿企 1 月 1 日至 11 月 10 日售出 108247 枚 BTC",
    "url": "https://www.chaincatcher.com/article/2315727",
    "time": "2026-12-27 19:06",
@@ -237,24 +255,6 @@
    "ts": 1798357788000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "何一回应 Binance 永久封号，多涉高风险地址或行为",
-   "url": "https://www.chaincatcher.com/article/2315709",
-   "time": "2026-12-27 15:41",
-   "ts": 1798357289000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "一周热门项目动态：以太坊选定PQ-Orbit 升级方案、Aptos 已支持抗量子数字签名、Eclipse 宣布明年关停等（1220–1226）",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZU45RUhab1NhNGkyUXdmcVZqZlZZaWJ2TFpaamdsSGoySlA0cWlzLVhhZl9WcmVCUXpWSzdVNEdsMnNxNTFvSWtYalNqMnRfYmpONzZ2UjJSYUcyMDhUeWVPM0prRWs0SjhmR2tKZzJPb2tCalB1bnl5UzJMMHhkTW8yemxUWFU4Ql9sX1FzeFpGS3BvT0ZYd1hpNkVzaU9CanBBU3R1eUVuOHFoQlpPaWhLVXFHYzVBSGRDOFA0YWo0Uk0?oc=5",
-   "time": "2026-12-27 15:37",
-   "ts": 1798357020000,
-   "source": "Google News · 吴说",
-   "judge": "中性",
    "kind": "news"
   },
   {
