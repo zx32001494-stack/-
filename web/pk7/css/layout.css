@@ -1,0 +1,200 @@
+/* 七号紧凑排版，保留三号配色 */
+html,body{max-width:100%;overflow-x:hidden}
+.shell{max-width:1800px;padding:10px 14px 22px;gap:10px;width:100%;box-sizing:border-box}
+.shell>*{min-width:0;max-width:100%;box-sizing:border-box}
+.marquee{display:none}
+.topbar{padding:8px 14px;gap:10px;flex-direction:row;align-items:center}
+.brand{gap:10px}
+.emblem{width:38px;height:38px}
+.emblem .r2{inset:4px}.emblem .r3{inset:8px}.emblem .core{font-size:17px}
+.eyebrow,.sub,.clock-sub{display:none}
+h1{font-size:20px;margin:0;white-space:nowrap}
+h1 em{display:inline;font-size:12px;letter-spacing:.12em;margin:0 0 0 6px}
+.top-meta{gap:8px}
+.live{padding:4px 9px}
+.clock{font-size:14px;letter-spacing:.02em;white-space:nowrap}
+.runpill{padding:4px 9px;white-space:nowrap}
+
+.hero{display:grid;grid-template-columns:minmax(210px,1.25fr) minmax(0,5fr);gap:8px}
+.hero-eq{box-shadow:none}
+.hero .holo-in{min-height:0;padding:9px 12px;box-sizing:border-box}
+.hero .spark,.hero .eq-code{display:none}
+.hero-v{font-size:27px;line-height:1.15;margin:2px 0 0}
+.hero-v small{font-size:12px;margin-left:4px}
+.hero-s{font-size:11px;margin-top:2px;white-space:nowrap}
+.hero-tiles{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.hero-tiles .pod,.hero-tiles .gauge-pod,.hero-tiles .pod.t-purple{grid-column:auto;padding:9px 12px;display:block;box-sizing:border-box}
+.hero .pod-ico,.hero .gauge,.hero .ddbar,.hero .pod-bar{display:none}
+.hero .k{font-size:11px;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero .tile .v{font-size:22px;line-height:1.2;margin-top:3px}
+.hero .tile .s{font-size:11px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.radar{padding:7px 10px}
+.radar .sec-h{gap:8px;flex-wrap:wrap}
+.radar .sec-t,.radar-tools{font-size:12px}
+.radar-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.radar .cat-tab{padding:2px 8px;font-size:11px}
+.radar input[type=search]{padding:3px 8px;width:120px}
+.tickgrid{grid-template-columns:repeat(9,minmax(0,1fr));gap:5px;margin-top:6px}
+.tk{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:5px;padding:4px 7px;min-width:0;line-height:1.35}
+.tk .sy{grid-column:1;grid-row:1;font-size:11px}
+.tk .tb{display:none}
+.tk .pr{grid-column:1;grid-row:2;font-size:13px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tk .cg{grid-column:2;grid-row:2;font-size:11px;white-space:nowrap}
+.tk .pos{position:static;grid-column:2;grid-row:1;justify-self:end;padding:0 3px;font-size:10px}
+
+.maingrid{grid-template-columns:minmax(0,2.35fr) minmax(340px,1fr);gap:10px;align-items:stretch}
+.chart-panel{display:flex;flex-direction:column;padding:10px 12px;min-height:620px;box-sizing:border-box}
+.chart-title{margin-bottom:7px;flex-wrap:wrap}
+.chart-head{margin-bottom:7px;gap:6px}
+.symtabs{flex-wrap:nowrap;overflow-x:auto;max-width:100%;padding-bottom:2px;scrollbar-width:thin}
+.symtabs button{flex:none;padding:3px 7px;font-size:11px}
+.tftabs button{padding:3px 8px;font-size:11px}
+.tvwrap{flex:1;min-height:480px;display:flex}
+.tv{height:auto;min-height:480px;flex:1;width:100%}
+.legend{font-size:11px;overflow-wrap:anywhere}
+.legend2{font-size:11px}
+
+.side{gap:10px}
+.card{padding:10px 12px;box-sizing:border-box}
+.card-h{padding-bottom:7px;font-size:13px;flex-wrap:wrap;gap:5px 10px}
+.side .empty{padding:7px 2px}
+.poslist{max-height:300px;overflow:auto}
+.pending-list{display:flex;flex-direction:column;gap:5px;margin-top:6px;max-height:180px;overflow:auto}
+.pending-item{width:100%;box-sizing:border-box;text-align:left;cursor:pointer;color:#dceefa;background:rgba(0,229,255,.04);border:1px solid rgba(0,229,255,.16);border-radius:3px;padding:7px 9px;font:inherit;font-size:12px}
+.pending-item:hover{border-color:#00e5ff}
+.pending-item .pending-top{display:flex;justify-content:space-between;gap:8px;margin-bottom:4px}
+.pending-prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;color:#8fb3d6;font-size:11px}
+.pending-prices b{display:block;color:#e8fbff;font-family:var(--mono);font-size:12px;font-weight:600;overflow-wrap:anywhere}
+#aiLatestCard{flex:1;display:flex;flex-direction:column;min-height:0}
+#aiLatest{flex:1;max-height:390px;overflow-y:auto;margin-top:8px;gap:6px}
+.ai-summary{font-size:12px;line-height:1.6}
+#aiLatest .news-item{padding:6px 8px}
+#aiLatest .news-zh{font-size:12px}
+#aiLatestTime{font-size:11px}
+
+.comparison-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:9px}
+.compare-bot{display:block;min-width:0;padding:9px 11px;border:1px solid rgba(0,229,255,.15);background:rgba(0,229,255,.025);border-radius:3px;color:inherit;text-decoration:none;box-sizing:border-box}
+.compare-bot:hover{border-color:rgba(0,229,255,.5)}
+.compare-bot.current{border-color:rgba(0,245,160,.65);background:linear-gradient(140deg,rgba(0,245,160,.10),rgba(0,229,255,.04))}
+.compare-head{display:flex;justify-content:space-between;align-items:center;gap:5px;font-size:13px;font-weight:700;margin-bottom:6px}
+.compare-head small{font-size:10px;font-weight:400;color:#8fb3d6}
+.compare-equity{font-family:var(--mono);font-size:22px;font-weight:700;color:#e8fbff;line-height:1.2;margin-bottom:6px;white-space:nowrap}
+.compare-equity small{font-size:11px;color:#8fb3d6;margin-left:3px;font-weight:400}
+.compare-line{display:flex;justify-content:space-between;gap:5px;font-size:11px;line-height:1.8;color:#8fb3d6}
+.compare-line b{font-family:var(--mono);font-weight:600;white-space:nowrap}
+.compare-line b.up{color:var(--em,#00f5a0)}
+.compare-line b.dn{color:#ff3b7f}
+.compare-stale{color:#ffc857!important}
+.comparison-note{font-size:11px;color:#8fb3d6;margin-top:7px;line-height:1.5}
+
+.lower-info{grid-template-columns:minmax(0,2.35fr) minmax(340px,1fr);gap:10px}
+.lower-info .news-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-height:320px;align-content:start}
+.lower-info .trendlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-height:320px;align-content:start}
+.lower-info .trendlist .tr{min-width:0;font-size:11px;gap:4px}
+.lower-info .trendlist .st{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.regime{padding:8px 12px;gap:8px;font-size:12px}
+.regime .k{display:none}
+.regime-v{font-size:15px!important}
+#aiDecisionCard .card-h{justify-content:space-between}
+#aiStatus{white-space:normal;overflow-wrap:anywhere}
+.table-wrap{max-width:100%;overflow-x:auto}
+.grid2>*{min-width:0}
+.logs{overflow-wrap:anywhere}
+.foot{line-height:1.6}
+
+@media(max-width:1400px){
+ .tickgrid{grid-template-columns:repeat(9,minmax(0,1fr))}
+ .tk .cg{font-size:10px}
+ .hero-s{white-space:normal}
+}
+@media(max-width:1180px){
+ .maingrid{grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr)}
+ .lower-info{grid-template-columns:minmax(0,1fr)}
+ .comparison-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .tickgrid{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .hero{grid-template-columns:1fr}
+ .hero-tiles{grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+@media(max-width:900px){
+ .maingrid{grid-template-columns:minmax(0,1fr)}
+ .chart-panel{min-height:0}
+ .tvwrap,.tv{min-height:380px}
+ .tv{height:380px}
+ .hero-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:720px){
+ .shell{padding:7px 8px 18px;gap:8px}
+ .topbar{flex-wrap:wrap;padding:8px 10px;gap:6px}
+ .brand{width:100%}
+ .emblem{width:30px;height:30px}
+ .emblem .core{font-size:14px}
+ h1{font-size:17px}
+ h1 em{display:inline;font-size:10px;letter-spacing:0;margin-left:3px}
+ .title-row{gap:5px}
+ .badge{font-size:10px;padding:1px 5px}
+ .top-meta{width:100%;justify-content:space-between;gap:5px}
+ .live{padding:3px 7px;font-size:10px;gap:5px}
+ .live .tele{display:none}
+ .clock{font-size:11px}
+ .runpill{font-size:10px;padding:3px 6px}
+ .hero{gap:5px}
+ .hero .holo-in{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:8px;padding:7px 10px;min-height:0}
+ .hero .eq-top{grid-column:1;grid-row:1}
+ .hero-v{grid-column:1;grid-row:2;font-size:24px}
+ .hero-s{grid-column:2;grid-row:1/3;text-align:right;font-size:10px;max-width:170px;white-space:normal}
+ .hero-tiles{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
+ .hero-tiles .pod,.hero-tiles .gauge-pod,.hero-tiles .pod.t-purple{grid-column:span 2;padding:6px 7px}
+ .hero-tiles .t-blue,.hero-tiles .t-purple{grid-column:span 3}
+ .hero .k{font-size:10px;letter-spacing:0}
+ .hero .tile .v{font-size:16px;margin-top:2px}
+ .hero .tile .s{font-size:10px;margin-top:1px}
+
+ .radar{padding:6px 8px}
+ .radar .sec-t #tickSrc{display:none}
+ .radar .cat-tabs{gap:3px}
+ .radar input[type=search]{width:90px}
+ .tickgrid{display:flex;overflow-x:auto;gap:5px;padding-bottom:3px;scroll-snap-type:x proximity}
+ .tk{flex:0 0 112px;scroll-snap-align:start}
+
+ .chart-panel{padding:8px}
+ .chart-head{display:flex}
+ .symtabs{width:100%}
+ .chart-title{font-size:12px;gap:5px}
+ .chart-title #chartSym{font-size:10px;margin-left:0}
+ .trendpill{margin-left:auto;font-size:10px;padding:2px 6px;white-space:normal}
+ .tvwrap,.tv{height:320px;min-height:320px}
+ .xread{max-width:calc(100% - 36px);white-space:normal;box-sizing:border-box}
+ .side{gap:8px}
+ #aiLatest{max-height:340px}
+ .comparison-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .compare-bot{padding:8px}
+ .compare-equity{font-size:19px}
+ .compare-line{font-size:10px}
+ .lower-info{grid-template-columns:minmax(0,1fr);gap:8px}
+ .lower-info .news-list{grid-template-columns:minmax(0,1fr);max-height:300px}
+ .lower-info .trendlist{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .news-meta{flex-wrap:wrap}
+ .regime{grid-template-columns:minmax(0,1fr)}
+ .grid2{grid-template-columns:minmax(0,1fr)}
+ .ai-perspectives{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ .ai-perspective{padding:7px;font-size:11px}
+ .pos-head-r{flex-wrap:wrap}
+}
+@media(max-width:360px){
+ .hero-tiles .pod,.hero-tiles .gauge-pod,.hero-tiles .pod.t-purple{grid-column:span 3}
+ .hero-tiles .t-purple{grid-column:span 6}
+ .comparison-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* 手机端保留行情雷达选择币种，隐藏重复的图表币种栏 */
+@media(max-width:720px){
+ .chart-head .symtabs{display:none}
+ .chart-head{justify-content:flex-start}
+ .hero-s{max-width:none;white-space:normal}
+ .hero .holo-in{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+ .hero .eq-top{flex:0 0 100%}
+ .hero-v{flex:0 0 auto}
+ .hero-s{flex:1;text-align:right;margin:0}
+ .hero-tiles .t-green .s{white-space:normal}
+}

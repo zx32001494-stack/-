@@ -915,6 +915,8 @@
     $("aiPerspectives").innerHTML = Object.entries(names).map(([k,n]) => '<div class="ai-perspective"><b>' + n + '</b><div>' + esc(ps[k] || "等待 AI 分析…") + '</div></div>').join("");
     const pending = snap.pending || [];
     $("aiPending").innerHTML = pending.length ? '<div class="ai-pending"><b>AI 待入场挂单</b> ' + pending.map(o => '<button class="btn-mini" data-s="' + esc(o.symbol) + '">' + esc(o.symbol + (o.side==="long"?" 多 ":" 空 ") + px(o.entry) + " · 止损 " + px(o.sl) + " · 止盈 " + px(o.tp)) + '</button>').join(" ") + '</div>' : "";
+    $("pendingCount").textContent = pending.length;
+    $("sidePending").innerHTML = pending.map(o => '<button class="pending-item" data-s="' + esc(o.symbol) + '" title="' + esc(o.reason || "") + '"><div class="pending-top"><b class="' + (o.side==="long"?"up":"dn") + '">' + esc(o.symbol) + (o.side==="long"?" · 做多":" · 做空") + '</b><span class="muted">' + esc(o.leverage || 15) + 'x · 限价</span></div><div class="pending-prices"><span>入场<b>' + px(o.entry) + '</b></span><span>止损<b>' + px(o.sl) + '</b></span><span>止盈<b>' + px(o.tp) + '</b></span></div></button>').join("") || '<div class="empty">暂无待入场挂单</div>';
     $("aiDecisions").innerHTML = ds.map(d => '<tr><td>' + esc(d.time) + '</td><td>' + esc(d.symbol) + '</td><td class="' + (d.side==="long"?"up":d.side==="short"?"dn":"") + '">' + esc(action(d)) + '</td><td>' + price(d.fill || d.entry) + '</td><td>' + price(d.sl) + '</td><td>' + price(d.tp) + '</td><td>' + esc(statuses[d.status] || d.status) + '<div class="muted">' + esc(d.result || "") + '</div></td><td class="ai-reason">' + esc(d.reason) + '</td></tr>').join("") || '<tr><td colspan="8" class="empty">暂无 AI 决策</td></tr>';
   }
 
@@ -934,8 +936,50 @@
     });
   }
 
-  function renderLive() { renderHero(); updateTickPrices(); updateOpenLive(); renderMarquee(); }
-  function renderAll() { if (!snap) return; renderHero(); renderTicks(); renderOpen(); renderRegime(); renderTrends(); renderNews(); renderAI(); }
+  let localComparison = null;
+  function renderComparison() {
+    if (!snap || !$("comparisonGrid")) return;
+    const c = isLoopbackHost() ? (localComparison || snap.comparison) : snap.comparison;
+    const g = snap.global || {};
+    const fl = (snap.open || []).reduce((a,p) => a + uplOf(p),0);
+    const eq = num(g.base) + num(g.realized) + fl;
+    const peak = Math.max(num(g.peak) || num(g.base),eq);
+    const current = {id:7,name:"七号AI",ok:true,equity:eq,base:num(g.base),net:eq-num(g.base),
+      returnPct:g.base?(eq/num(g.base)-1)*100:0,maxDdPct:Math.max(num(g.maxDd)||0,peak?(peak-eq)/peak:0)*100,
+      currentDdPct:peak?(peak-eq)/peak*100:0,fees:g.fees,updatedAtMs:snap.generatedAtMs,openCount:(snap.open||[]).length};
+    const rows = c && Array.isArray(c.bots) ? c.bots.slice() : [[1,"一号"],[2,"二号"],[3,"三号"],[5,"五号"],[6,"六号"]].map(([id,name])=>({id,name,ok:false}));
+    rows.push(current);
+    const tm = ms => ms ? new Date(ms).toLocaleTimeString("zh-CN",{hour12:false,timeZone:"Asia/Shanghai"}) : "—";
+    $("comparisonTime").textContent = c ? "更新 " + tm(c.generatedAtMs) : "等待对比数据";
+    $("comparisonGrid").innerHTML = rows.map(b => {
+      const isCurrent=b.id===7;
+      const tag=isCurrent?'<small>当前</small>':b.ok?'<small>持仓 '+esc(b.openCount ?? 0)+'</small>':'';
+      let body;
+      if(!b.ok) body='<div class="empty">暂无数据</div>';
+      else {
+        const stale=!b.updatedAtMs || Date.now()-b.updatedAtMs>10*60*1000;
+        body='<div class="compare-equity">'+fmt(b.equity)+'<small>U</small></div>'+
+          '<div class="compare-line"><span>扣费净盈亏</span><b class="'+cls(b.net)+'">'+sg(b.net)+' U</b></div>'+
+          '<div class="compare-line"><span>收益率</span><b class="'+cls(b.returnPct)+'">'+sg(b.returnPct)+'%</b></div>'+
+          '<div class="compare-line"><span>最大回撤</span><b>'+fmt(b.maxDdPct)+'%</b></div>'+
+          '<div class="compare-line"><span>当前回撤</span><b>'+fmt(b.currentDdPct)+'%</b></div>'+
+          '<div class="compare-line '+(stale?'compare-stale':'')+'"><span>'+(stale?'数据较旧':'更新时间')+'</span><b>'+tm(b.updatedAtMs)+'</b></div>';
+      }
+      const inner='<div class="compare-head"><span>'+esc(b.name)+'</span>'+tag+'</div>'+body;
+      if(!isCurrent && b.link){
+        const href="https://zx32001494-stack.github.io/-/"+b.link.replace("../","");
+        return '<a class="compare-bot" href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+inner+'</a>';
+      }
+      return '<div class="compare-bot'+(isCurrent?' current':'')+'">'+inner+'</div>';
+    }).join("");
+  }
+  async function loadComparison(){
+    if(!isLoopbackHost())return;
+    try{localComparison=await getJSON(bust("comparison-live.json"));renderComparison();}catch(_){}
+  }
+
+  function renderLive() { renderHero(); updateTickPrices(); updateOpenLive(); renderMarquee(); renderComparison(); }
+  function renderAll() { if (!snap) return; renderHero(); renderTicks(); renderOpen(); renderRegime(); renderTrends(); renderNews(); renderAI(); renderComparison(); }
 
   async function slow() {
     const s = await loadSnap();
@@ -954,6 +998,8 @@
     }
   }
 
+  loadComparison();
+  setInterval(loadComparison,5000);
   $("tickFind").addEventListener("input", () => { buildTabs(); renderTicks(); renderTrends(); });
   setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("zh-CN", { hour12: false, timeZone: "Asia/Shanghai" }) + " 北京"; }, 500);
   buildTabs(); ensureChart();

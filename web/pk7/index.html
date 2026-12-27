@@ -7,6 +7,7 @@
 <title>七号AI · 实时量子指挥舱 · 纸面</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300e5ff'/%3E%3Cstop offset='1' stop-color='%2300f5a0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23030a18'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='url(%23g)' stroke-width='2' opacity='.6'/%3E%3Cpath d='M32 8 53 20v24L32 56 11 44V20z' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='41' font-family='monospace' font-size='24' font-weight='700' text-anchor='middle' fill='%23e8fbff'%3E7%3C/text%3E%3C/svg%3E" />
 <link rel="stylesheet" href="css/app.css?v=20261228-pk7" />
+<link rel="stylesheet" href="css/layout.css?v=20261228-layout2" />
 <script src="vendor/lightweight-charts-5.0.9.global.js"></script>
 <script src="config.js?v=20261228-pk7"></script>
 </head>
@@ -77,7 +78,7 @@
       </div>
     </article>
     <div class="hero-tiles">
-      <article class="tile hud pod t-green"><div class="pod-ico">Σ</div><div class="k">累计净利（扣费）</div><div class="v mono" id="net">—</div><div class="s">已实现 <span class="mono" id="realized">—</span> + 浮动</div><span class="pod-bar"></span></article>
+      <article class="tile hud pod t-green"><div class="pod-ico">Σ</div><div class="k">累计净利（扣费）</div><div class="v mono" id="net">—</div><div class="s">已实现 <span class="mono" id="realized">—</span></div><span class="pod-bar"></span></article>
       <article class="tile hud pod t-amber"><div class="pod-ico">≈</div><div class="k">实时浮动盈亏</div><div class="v mono" id="floating">—</div><div class="s">持仓 <span id="openN">0</span> 笔 · 上限 <span id="openCap">4</span></div><span class="pod-bar"></span></article>
       <article class="tile hud pod t-cyan"><div class="pod-ico">✓</div><div class="k">已实现净利</div><div class="v mono" id="realized2">—</div><div class="s">累计手续费 <span class="mono" id="fees">—</span> U</div><span class="pod-bar"></span></article>
       <article class="tile hud pod t-blue gauge-pod">
@@ -92,15 +93,7 @@
     </div>
   </section>
 
-  <section class="regime hud" id="regimeBoard">
-    <div class="regime-main">
-      <div class="k">当前主导行情</div>
-      <div class="regime-v" id="regimeDom">—</div>
-      <div class="s" id="regimePlayHint">六维度指标 · AI 每15分钟综合研判</div>
-    </div>
-    <div class="regime-counts" id="regimeCounts"></div>
-    <div class="regime-note" id="regimeNote">成交量、突破、动量、吸筹、相对强度、流动性；AI决定多空与点位。每笔保证金为可用余额25%，默认15倍，硬止损，不加仓。</div>
-  </section>
+  
 
   <section class="radar hud">
     <div class="sec-h">
@@ -118,14 +111,16 @@
     <div class="tickgrid" id="tickers"></div>
   </section>
 
+  
+
   <section class="maingrid">
     <div class="card hud chart-panel">
       <i class="ret tl"></i><i class="ret tr"></i><i class="ret bl"></i><i class="ret br"></i>
-      <div class="chart-title"><span class="sec-mark"></span><b>K 线终端</b><span class="muted mono" id="chartSym">BTC-USDT-SWAP</span></div>
+      <div class="chart-title"><span class="sec-mark"></span><b>K 线终端</b><span class="muted mono" id="chartSym">BTC-USDT-SWAP</span><div class="trendpill" id="trendPill">—</div></div>
       <div class="chart-head">
         <div class="symtabs" id="symtabs"></div>
         <div class="tftabs" id="tftabs"></div>
-        <div class="trendpill" id="trendPill">—</div>
+        
       </div>
       <div class="tvwrap"><div id="tv" class="tv"></div><div class="xread mono" id="xread"></div></div>
       <div class="legend mono" id="legend">—</div>
@@ -141,13 +136,28 @@
         </div>
         <div id="openList" class="poslist"></div>
       </div>
-
+      <div class="card hud" id="pendingCard">
+        <div class="card-h"><span class="sec-t"><span class="sec-mark"></span>待入场挂单 <span class="muted mono" id="pendingCount">0</span></span></div>
+        <div id="sidePending" class="pending-list"><div class="empty">暂无待入场挂单</div></div>
+      </div>
       <div class="card hud" id="aiLatestCard">
         <div class="card-h"><span class="sec-t"><span class="sec-mark"></span>最新 AI 决策</span><span class="muted mono" id="aiLatestTime">—</span></div>
         <div id="aiLatest"><div class="empty">等待首次 AI 分析…</div></div>
       </div>
+    </div>
+  </section>
 
-      <div class="card hud" id="newsCard">
+  <section class="card hud" id="comparisonCard">
+    <div class="card-h">
+      <span class="sec-t"><span class="sec-mark"></span>各机器人对比 <span class="muted">真实纸面账户 · 盈亏已扣手续费</span></span>
+      <span class="muted mono" id="comparisonTime">—</span>
+    </div>
+    <div id="comparisonGrid" class="comparison-grid"><div class="empty">正在读取各机器人数据…</div></div>
+    <div class="comparison-note">各机器人启动时间不同，显示各自账户累计数据；一号采用其 100U 永续挑战账户。</div>
+  </section>
+
+  <section class="grid2 lower-info">
+    <div class="card hud" id="newsCard">
         <div class="card-h">
           <span class="sec-t"><span class="sec-mark"></span>实时财经快讯 · 中文直译 & 多空研判</span>
           <div class="pos-head-r">
@@ -157,9 +167,7 @@
         </div>
         <div id="newsList" class="news-list"><div class="empty">正在拉取加密 / 美股 / 宏观实时快讯并自动翻译…</div></div>
       </div>
-
-      <div class="card hud"><div class="card-h"><span class="sec-t"><span class="sec-mark"></span>各币行情状态</span></div><div id="trendList" class="trendlist"></div></div>
-    </div>
+    <div class="card hud"><div class="card-h"><span class="sec-t"><span class="sec-mark"></span>各币行情状态</span></div><div id="trendList" class="trendlist"></div></div>
   </section>
 
   <section class="card hud" id="aiDecisionCard">
@@ -179,6 +187,16 @@
     <div class="table-wrap"><table class="trades"><thead><tr>
       <th>合约</th><th>方向</th><th>开仓时间</th><th>开仓点位</th><th>平仓时间</th><th>平仓点位</th><th>净利 U</th><th>平仓原因</th><th>持仓</th>
     </tr></thead><tbody id="tradesBody"></tbody></table></div>
+  </section>
+
+  <section class="regime hud" id="regimeBoard">
+    <div class="regime-main">
+      <div class="k">当前主导行情</div>
+      <div class="regime-v" id="regimeDom">—</div>
+      <div class="s" id="regimePlayHint">六维度指标 · AI 每15分钟综合研判</div>
+    </div>
+    <div class="regime-counts" id="regimeCounts"></div>
+    <div class="regime-note" id="regimeNote">成交量、突破、动量、吸筹、相对强度、流动性；AI决定多空与点位。每笔保证金为可用余额25%，默认15倍，硬止损，不加仓。</div>
   </section>
 
   <section class="grid2">
@@ -271,6 +289,6 @@
 </div>
 
 <div class="toast" id="toast"></div>
-<script src="js/app.js?v=20261228-pk7"></script>
+<script src="js/app.js?v=20261228-layout2"></script>
 </body>
 </html>
