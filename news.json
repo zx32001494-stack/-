@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 17:16",
- "generatedAtMs": 1798362969065,
- "lastAttempt": "2026-12-27 17:16",
- "lastAttemptMs": 1798362969065,
+ "generatedAt": "2026-12-27 17:26",
+ "generatedAtMs": 1798363575324,
+ "lastAttempt": "2026-12-27 17:26",
+ "lastAttemptMs": 1798363575324,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 2,
+  "bull": 3,
   "bear": 3,
-  "neutral": 13,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "比特币日线 RSI 的下降趋势已被打破。 每次出现这种情况，随后都会迎来大幅反弹。",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWk1WeTVKVkNHZ0FWODZSOEx5d3JtQXVld0lJa0pCb2ZGLTVxUm01QW10YWhGa0x5NHFFdDRCc1ZCcEU0NTBPVHp6TGFZTURKWDdNaWdpd1BEcmRhMUF3Qk0zTmFma0xWLVh0bjF6WlF1TlFDV2pjZHJUVlp5c05wRkU5a1hTVEEyUWdWbnRlQlAxdWlVN0tTNTVUYm45cnNHMUxjbW8tNFllbXhXYWtUcVB5MUUwUQ?oc=5",
+   "time": "2026-12-27 17:19",
+   "ts": 1798363162000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "ETH 近端卖盘更厚，Binance 现货卖盘 855.39 万美元，比买盘多 167.41 万美元",
+   "url": "https://www.chaincatcher.com/article/2315716",
+   "time": "2026-12-27 17:17",
+   "ts": 1798363057000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Solana 联创 toly 发布 2027 年预测",
@@ -235,24 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2315691",
    "time": "2026-12-27 13:55",
    "ts": 1798350950000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Etherscan 将于 12 月 31 日停止支持 MegaETH 区块浏览器与 API",
-   "url": "https://www.chaincatcher.com/article/2315686",
-   "time": "2026-12-27 13:21",
-   "ts": 1798348868000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "ProPublica 追踪 3.66 亿美元流向与特朗普关联的加密钱包",
-   "url": "https://www.chaincatcher.com/article/2315684",
-   "time": "2026-12-27 13:20",
-   "ts": 1798348830000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
