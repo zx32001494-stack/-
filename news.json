@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 14:19",
- "generatedAtMs": 1798352360637,
- "lastAttempt": "2026-12-27 14:19",
- "lastAttemptMs": 1798352360637,
+ "generatedAt": "2026-12-27 14:42",
+ "generatedAtMs": 1798353764199,
+ "lastAttempt": "2026-12-27 14:42",
+ "lastAttemptMs": 1798353764199,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 438
+   "count": 435
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 1,
   "bear": 4,
-  "neutral": 12,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "币安比特币期货成交量碾压现货11倍 创14个月最大差距",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBydzRTaTRXeU1QX2MzeHJLN1VBS0xETE44c2tKSVNDelZMSjB0QktLQlZZcGk1ZnlrVHE0VWVza2ZzMmxWdDNz?oc=5",
+   "time": "2026-12-27 14:30",
+   "ts": 1798353046000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币已实现价格跌至49528美元，创363天新低",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9UMXhQcFpIYWF5ay1PMnNPTVV5a1RkdGhvRi1NaVFELXJVTDdhaEF0VjVlYVRIM053eEI4RExwUWZCZlBicFZj?oc=5",
+   "time": "2026-12-27 14:29",
+   "ts": 1798352956000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Star Xu：AI 已取代 OKX 99% 人工编程，OKX 2027 年要成为 AI Native 公司",
+   "url": "https://www.chaincatcher.com/article/2315698",
+   "time": "2026-12-27 14:28",
+   "ts": 1798352903000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊价格预测：动能改善，价格上行逼近阻力位",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRGJWOXMtSFpyZ3UtU0c3YTNhN1lZVVl1amVISWp4aWhBZlp0T2ZOVVBIMi05bkJkYXJGeWVFRGdzblVOQmlZYUxDd3JxQk9zQ2tmeFNYbmhZZFVvMmtmaTdHZzJSb3gyQnNnN25YQ0ZVUzg2bFFicGhPUEdjNmQ4VFFQR1J0dEZIS2F3bWNPeGUybW9LeXJ6cng3TEo4V0htYktwTm9JWW9DbkU?oc=5",
+   "time": "2026-12-27 14:19",
+   "ts": 1798352381000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "买方支撑限制下行，BTC在$49,211附近支撑位持稳",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTRiVmVlblNoNGMxWnlJUk9YV1NTeVVHemRwVm1Qd3d6ZV9KY0x5UzFUaXlUSWlRYXJONG03RjgwcmJpa1ViS0llNk1WYjFyNWlmUXB4UFhkNjB5XzlSQ001M3NxUGhETkdWTDM5VXFYNkozRjE2MGhCYkMwRGpEelBEUm8xeVQtNm5IQ0NRRzhrOUdTMlh5alRtQ0dyZ2NhLUY4c2pMdw?oc=5",
    "time": "2026-12-27 14:08",
@@ -219,42 +255,6 @@
    "ts": 1798342214000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "多链批量盗币事件涉资超 143 万美元，800 ETH 已流入 Tornado Cash",
-   "url": "https://www.chaincatcher.com/article/2315674",
-   "time": "2026-12-27 11:26",
-   "ts": 1798341979000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Metaplanet 追踪钱包持有 2.5837 万枚 BTC，价值 12.7 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315671",
-   "time": "2026-12-27 11:18",
-   "ts": 1798341527000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Anthony Scaramucci ：比特币跌破平均生产成本为内置减震机制，矿工投降意味着熊市接近尾声",
-   "url": "https://www.chaincatcher.com/article/2315667",
-   "time": "2026-12-27 10:20",
-   "ts": 1798338004000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 永续 ETH 在 1,575.20 美元挂出约 509.36 万美元买单",
-   "url": "https://www.chaincatcher.com/article/2315666",
-   "time": "2026-12-27 10:11",
-   "ts": 1798337496000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
