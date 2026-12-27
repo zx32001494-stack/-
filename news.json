@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 00:19",
- "generatedAtMs": 1798388399820,
- "lastAttempt": "2026-12-28 00:19",
- "lastAttemptMs": 1798388399820,
+ "generatedAt": "2026-12-28 00:30",
+ "generatedAtMs": 1798389004478,
+ "lastAttempt": "2026-12-28 00:30",
+ "lastAttemptMs": 1798389004478,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 391
+   "count": 389
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "$比特币 (BTC.CC)$",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14bi1kLTEyWHBRY01lMkowZk5OUVV4dWpRQ2Myd2F1eEtZVjhaT3Y4UF8tNDVIY3BNMlk5Z3lZUTFMSkhZcTd4Si1aYVVzRHVWMElWdWpJOFAxMlo5dFlnUHQ3OVJ0ZDFzRm1sRi1RY2t0OTJqWUsxbGV0YlVudw?oc=5",
+   "time": "2026-12-28 00:12",
+   "ts": 1798387931000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "1万美元买比特币一周赚482美元，买以太坊只赚99美元",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9VNDBydkZ0MFlwdXBMNS1lTU9vTjQ4c21tcFdBVjdTXzYzRDJYWEpHaVVGYUdiVVpsQmVBaldNMjBfcG5CN2tB?oc=5",
    "time": "2026-12-27 23:41",
@@ -147,15 +156,6 @@
    "ts": 1798385264000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1c1lwRTFtQmJSSS1xZF9oQVZlNWFGdEJOdUFkNGE2aFk4UHVqd3g0eENxMVpweVl0Xzd2QjRfQXpla3VpMGRsS1RPNjVDaTdrNHBodzJmNGVOVWtzZWRSQl9FRXdOTkxyQW5PLTdLYzdWSVVmM0Vqejh6V3NTZw?oc=5",
-   "time": "2026-12-27 22:55",
-   "ts": 1798383309000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
    "kind": "news"
   },
   {
