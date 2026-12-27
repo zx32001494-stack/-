@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 19:43",
- "generatedAtMs": 1798371823743,
- "lastAttempt": "2026-12-27 19:43",
- "lastAttemptMs": 1798371823743,
+ "generatedAt": "2026-12-27 20:08",
+ "generatedAtMs": 1798373316306,
+ "lastAttempt": "2026-12-27 20:08",
+ "lastAttemptMs": 1798373316306,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 418
+   "count": 415
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
+  "overall": "偏空",
+  "bull": 2,
   "bear": 4,
-  "neutral": 11,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-27 20:00",
+   "ts": 1798372800000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 突破 50000 美元",
+   "url": "https://www.chaincatcher.com/article/2315729",
+   "time": "2026-12-27 19:54",
+   "ts": 1798372446000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "2026年的比特币挖矿：生存、创新与转型之年",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbzZkUjJybHh6dUpMU3BLaHNEN2xKN1NnQjhNMUh0S0s1Y3QtSldWTWhNTlN4TnAzc3g2VTlrTlRKbDR5S3JPVUZCSm9CWWdmT0xVZjE1eVdLejdlakQyVWp5NjZrWS02R2RTME96MFdYYzh2MFhmTU90cmQ4bzhxTGhPY2hTTGRobnkwckVJTmlHV0FyRWNXU0xIWUFDbXZpaEtjdnlEdw?oc=5",
    "time": "2026-12-27 19:23",
@@ -141,7 +159,16 @@
    "kind": "news"
   },
   {
-   "title": "数据：某地址 10 天前在 Aster DEX 做多 11.655 枚 BTC，仓位价值 58 万美元，目前盈利 8.05 万美元",
+   "title": "若比特币突破5.1万美元，主流CEX累计空单清算强度将达4.76亿",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FVl9oY1pIZmc1dTNZa29HRFlOQXhQdktNY0JvWGxDc2t2Ul92OXVoUjFxVFppX1BRdmtvNnRDdUcyUDRYUFE2dTd1cjVLVzhWRV9PZU93?oc=5",
+   "time": "2026-12-27 19:20",
+   "ts": 1798370429000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某地址 10 日前在 Aster DEX 做多 11.655 枚 BTC，现浮盈 8.05 万美元",
    "url": "https://www.chaincatcher.com/article/2315728",
    "time": "2026-12-27 19:16",
    "ts": 1798370207000,
@@ -186,7 +213,7 @@
    "kind": "news"
   },
   {
-   "title": "三个新地址从 Coinbase 提出 27.3 万枚 VVV",
+   "title": "数据：三个新地址从 Coinbase 提出 27.3 万枚 VVV",
    "url": "https://www.chaincatcher.com/article/2315718",
    "time": "2026-12-27 17:27",
    "ts": 1798363620000,
@@ -240,24 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "Michael Saylor：计划买入剩余 90 万枚比特币，将 BTC 价格推至 1000 万美元",
-   "url": "https://www.chaincatcher.com/article/2315712",
-   "time": "2026-12-27 16:03",
-   "ts": 1798358629000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币 MVRV 三周内回升至 0.99，仍低于已实现价格",
-   "url": "https://www.chaincatcher.com/article/2315710",
-   "time": "2026-12-27 15:49",
-   "ts": 1798357788000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
    "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
    "time": "2026-12-27 03:09",
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-27 02:00",
    "ts": 1798308000000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-26 20:00",
-   "ts": 1798286400000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
