@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 02:07",
- "generatedAtMs": 1798394874893,
- "lastAttempt": "2026-12-28 02:07",
- "lastAttemptMs": 1798394874893,
+ "generatedAt": "2026-12-28 02:35",
+ "generatedAtMs": 1798396507475,
+ "lastAttempt": "2026-12-28 02:35",
+ "lastAttemptMs": 1798396507475,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 386
+   "count": 385
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 8,
-  "neutral": 8,
+  "bear": 9,
+  "neutral": 7,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,20 +132,20 @@
    "kind": "okx"
   },
   {
+   "title": "数据：若 ETH 跌破 1,527 美元，主流 CEX 累计多单清算强度将达 5.5 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315745",
+   "time": "2026-12-28 02:30",
+   "ts": 1798396231000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "The $10B question: Where is crypto safe after 2026?",
    "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 02:00",
    "ts": 1798394400000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美中贸易休战延长、伊朗局势缓和，风险偏好持续支撑比特币",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjVOUGcxUUp4VmJheEpXTHVqVjMyeERJLVVQMXhrWS03cXBKRlBvcjEyVTlQUVQtcGI3SF8xRnEyTlJKaGVQcFFxbWFKQ2VtQ0VfdHVYOUZWdndRTVZ4RWhveXB1X3pJYVk3ckI1c2xsTlJSNjh4blZUYXMxZnpBWGI1YVdmakZrLUlPcGZSZzRmUDVkMTFTTzVjaVNFOW1xWmc?oc=5",
-   "time": "2026-12-28 01:14",
-   "ts": 1798391681000,
-   "source": "Google News · Traders Union",
    "judge": "中性",
    "kind": "news"
   },
