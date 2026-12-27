@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 04:11",
- "generatedAtMs": 1798402297000,
- "lastAttempt": "2026-12-28 04:11",
- "lastAttemptMs": 1798402297000,
+ "generatedAt": "2026-12-28 05:11",
+ "generatedAtMs": 1798405874013,
+ "lastAttempt": "2026-12-28 05:11",
+ "lastAttemptMs": 1798405874013,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 381
+   "count": 384
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Binance 将停止 Scroll 网络充提，用户需提前转移资产",
+   "url": "https://www.chaincatcher.com/article/2315750",
+   "time": "2026-12-28 04:55",
+   "ts": 1798404925000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "USDC 在 Solana 稳定币市场份额跌破 50%",
+   "url": "https://www.chaincatcher.com/article/2315749",
+   "time": "2026-12-28 04:51",
+   "ts": 1798404668000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "SEC 与 CFTC 在 CLARITY 法案停滞期间推进加密监管",
@@ -262,24 +280,6 @@
    "url": "https://www.chaincatcher.com/article/2315722",
    "time": "2026-12-27 17:51",
    "ts": 1798365068000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析师：比特币本轮熊市已持续 425 天，创最长纪录",
-   "url": "https://www.chaincatcher.com/article/2315719",
-   "time": "2026-12-27 17:29",
-   "ts": 1798363765000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：三个新地址从 Coinbase 提出 27.3 万枚 VVV",
-   "url": "https://www.chaincatcher.com/article/2315718",
-   "time": "2026-12-27 17:27",
-   "ts": 1798363620000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
