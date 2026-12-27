@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 00:50",
- "generatedAtMs": 1798390213011,
- "lastAttempt": "2026-12-28 00:50",
- "lastAttemptMs": 1798390213011,
+ "generatedAt": "2026-12-28 01:00",
+ "generatedAtMs": 1798390817024,
+ "lastAttempt": "2026-12-28 01:00",
+ "lastAttemptMs": 1798390817024,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 389
+   "count": 388
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "现货 ETF 持续净流出，可能加剧市场对以太坊宏观需求的担忧",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSTNHMjZuVHA0M2ZKcV9mU0g1aDI0S2FSWk1SVmZsODlCdDVzSE00akdNTHNLMzM0UU1NWUJyeXE0RG5VcVpCbXdlWEg0WEF1ZGZ4N1QwX3hwWVRySWpVcmF6QVVxVkxWRzdITnBQV215alo2OERNQldReEh5SDJVOU9pUWxoWXVMSjM5eDlvaVNhVVRE?oc=5",
+   "time": "2026-12-28 00:43",
+   "ts": 1798389822000,
+   "source": "Google News · Traders Union",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "$比特币 (BTC.CC)$",
@@ -255,15 +264,6 @@
    "ts": 1798363620000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：美国现货比特币 ETF 2026 年净流出 74.5 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315717",
-   "time": "2026-12-27 17:26",
-   "ts": 1798363567000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
