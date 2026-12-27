@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 06:12",
- "generatedAtMs": 1798409537638,
- "lastAttempt": "2026-12-28 06:12",
- "lastAttemptMs": 1798409537638,
+ "generatedAt": "2026-12-28 06:39",
+ "generatedAtMs": 1798411176206,
+ "lastAttempt": "2026-12-28 06:39",
+ "lastAttemptMs": 1798411176206,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 385
+   "count": 384
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,15 +130,6 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
-  },
-  {
-   "title": "Coinbase高管破解比特币白皮书PDF文件，未发现署名",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0lrQkpfZnd6Wmc0TjhiVHF6c2VsaXZnZU0xaHhBbWFoUlg4cTVXbHJXWXUwMlItVEVKQlc5Zy1uOVl1azV3WmJ3WVp4Uk8ybzBwMWJ5YWR6ZFYwa0Vpd0YyZ1ZnMWM0ZFZLelR5X2tSYWZPTzNKOHNhVW5qMlVxTDdzVkRYYjFQUktPNXpzY0pyQlg0T0RqRTBZYjN6WXBFUjZ0UmJWWmlXQTVxZzRv?oc=5",
-   "time": "2026-12-28 05:59",
-   "ts": 1798408791000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
   },
   {
    "title": "比特币挖矿难度下调 5.9%，2026 年或成史上首次年度下降",
@@ -289,6 +280,15 @@
    "url": "https://www.chaincatcher.com/article/2315728",
    "time": "2026-12-27 19:16",
    "ts": 1798370207000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Coinbase 比特币溢价指数已连续 95 日录得负值，现报 -0.08%",
+   "url": "https://www.chaincatcher.com/article/2315723",
+   "time": "2026-12-27 18:03",
+   "ts": 1798365780000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
