@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 09:46",
- "generatedAtMs": 1798335984466,
- "lastAttempt": "2026-12-27 09:46",
- "lastAttemptMs": 1798335984466,
+ "generatedAt": "2026-12-27 10:13",
+ "generatedAtMs": 1798337583857,
+ "lastAttempt": "2026-12-27 10:13",
+ "lastAttemptMs": 1798337583857,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 463
+   "count": 455
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,7 +132,16 @@
    "kind": "okx"
   },
   {
-   "title": "ethrex 发布 v35.0：以太坊完整主网节点仅需 170 GiB",
+   "title": "数据：Arthur Hayes 继续购买 VVV，累计购入 975 万美元多种代币",
+   "url": "https://www.chaincatcher.com/article/2315665",
+   "time": "2026-12-27 10:07",
+   "ts": 1798337270000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "ethrex 发布 v35：以太坊完整主网节点仅需 170 GiB",
    "url": "https://www.chaincatcher.com/article/2315662",
    "time": "2026-12-27 09:42",
    "ts": 1798335766000,
@@ -155,15 +164,6 @@
    "time": "2026-12-27 09:26",
    "ts": 1798334766000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "从1万美元到133万美元：2026年最离谱的比特币价格预测",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVzBZaFFmOW9Td29RWDU1MFEwdXJZZ2ItY2ZlNUdtUTk0ci03QUJUaXRiNS1iLTZrU2dScGhzNHdWRFhEMXBMaGN3QUZ3ZzZCYS10alJYbXBuUDNpb3pVcXhhSGtUV2JvcDRNZ1YwMzRNQWUtbXJIYUlGYXNYUW1mRS1WZTJGMWlnWGltOFowM011a3BJQUdXbXBPOVJIb3A1Mi10VG96ZXpqcWlGWHZLREZfTDZGRWRCVmpOaTVzQ1FfN1lKOFlQbFNNY0s?oc=5",
-   "time": "2026-12-27 09:05",
-   "ts": 1798333542000,
-   "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
   },
@@ -201,15 +201,6 @@
    "ts": 1798330800000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "北京某原副局长收比特币套现700余万 ，用来买房与还钱，最终获刑11年",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdjRsV0w2ZG1pMXpJd21ENTVSWkdFS0hUREtoZHAyZFhkNFFseHJiZUw2MGJGRk5haVJ1QnphQkRPVnlhdXIwa1BXc1hSNVFUNU80TXZkckVfY2ZJQ0VLckI1N20tZ1NSeHFIRjRmZG9BenNjS0hhajFJVTBfVmVqcW5rWFpxMjhZRWlfNg?oc=5",
-   "time": "2026-12-27 08:16",
-   "ts": 1798330569000,
-   "source": "Google News · 搜狐网",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -254,6 +245,15 @@
    "time": "2026-12-27 07:47",
    "ts": 1798328871000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美国加息猜测升温，影响风险偏好，比特币走势震荡",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNy1EZEF3dFRSVXgtY0pKSF9BZ0lHbU1pWlBEcUJRMVZ1QlFZQVNHQUNFWEdJZFdXR09vWXh3clFPSHdaRUgxdUpyZE4tLXltWF9rNDRxOTNfSkZ3OGV3QmswSXJZR3pQNTY1c0ZsWGQ5VFFDQ1lhNndyckVCVV9ETjdhY0FTcE55WU9lcS0wZUw3YkVoeTlUbUxjaVM?oc=5",
+   "time": "2026-12-27 03:21",
+   "ts": 1798312904000,
+   "source": "Google News · Traders Union",
    "judge": "中性",
    "kind": "news"
   },
