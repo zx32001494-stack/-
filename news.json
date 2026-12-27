@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 21:42",
- "generatedAtMs": 1798378938450,
- "lastAttempt": "2026-12-27 21:42",
- "lastAttemptMs": 1798378938450,
+ "generatedAt": "2026-12-27 22:12",
+ "generatedAtMs": 1798380744596,
+ "lastAttempt": "2026-12-27 22:12",
+ "lastAttemptMs": 1798380744596,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 413
+   "count": 408
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 6,
+  "bull": 2,
+  "bear": 7,
   "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "调查人员揭示 Coinbase 盗币细节：攻击者利用自动化脚本反复提取账户 99% 余额",
+   "url": "https://www.chaincatcher.com/article/2315738",
+   "time": "2026-12-27 21:57",
+   "ts": 1798379859000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ 打破它们……",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZjZ6aThPOWpPbWZ6LVk5Rk9uZVRlWTg4NWVNSTBrdmN5SDc1dTN2MDVHY3RBZ2kyUEEzY0pwdXNNWHVaMENTUUd5NlBSSzJHVGgyMVg1MHVSNzNmcjN5SXBGay00RnZQNnJGNF9aZ1c0NzFhYlN0Y1NFNWZUM09rMFFQbVZSeWJTelMwLVYxel8?oc=5",
+   "time": "2026-12-27 21:49",
+   "ts": 1798379381000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Arthur Hayes：除非 SHA-256 被攻破，否则不会因量子计算威胁抛售比特币",
    "url": "https://www.chaincatcher.com/article/2315736",
    "time": "2026-12-27 21:28",
@@ -204,15 +222,6 @@
    "kind": "news"
   },
   {
-   "title": "截至 12 月 21 日比特币矿工 2026 年收入预估 114.3 亿美元，14 家上市矿企 1 月 1 日至 11 月 10 日售出 108247 枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2315727",
-   "time": "2026-12-27 19:06",
-   "ts": 1798369610000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "数据：Coinbase 比特币溢价指数已连续 95 日录得负值，现报 -0.08%",
    "url": "https://www.chaincatcher.com/article/2315723",
    "time": "2026-12-27 18:03",
@@ -255,15 +264,6 @@
    "ts": 1798363567000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币日线 RSI 的下降趋势已被打破。 每次出现这种情况，随后都会迎来大幅反弹。",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWk1WeTVKVkNHZ0FWODZSOEx5d3JtQXVld0lJa0pCb2ZGLTVxUm01QW10YWhGa0x5NHFFdDRCc1ZCcEU0NTBPVHp6TGFZTURKWDdNaWdpd1BEcmRhMUF3Qk0zTmFma0xWLVh0bjF6WlF1TlFDV2pjZHJUVlp5c05wRkU5a1hTVEEyUWdWbnRlQlAxdWlVN0tTNTVUYm45cnNHMUxjbW8tNFllbXhXYWtUcVB5MUUwUQ?oc=5",
-   "time": "2026-12-27 17:19",
-   "ts": 1798363162000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
    "kind": "news"
   },
   {
