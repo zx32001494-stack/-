@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 15:11",
- "generatedAtMs": 1798355505002,
- "lastAttempt": "2026-12-27 15:11",
- "lastAttemptMs": 1798355505002,
+ "generatedAt": "2026-12-27 15:42",
+ "generatedAtMs": 1798357323568,
+ "lastAttempt": "2026-12-27 15:42",
+ "lastAttemptMs": 1798357323568,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 439
+   "count": 434
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 4,
-  "neutral": 13,
+  "bear": 3,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "一周热门项目动态：以太坊选定PQ-Orbit 升级方案、Aptos 已支持抗量子数字签名、Eclipse 宣布明年关停等（1220–1226）",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZU45RUhab1NhNGkyUXdmcVZqZlZZaWJ2TFpaamdsSGoySlA0cWlzLVhhZl9WcmVCUXpWSzdVNEdsMnNxNTFvSWtYalNqMnRfYmpONzZ2UjJSYUcyMDhUeWVPM0prRWs0SjhmR2tKZzJPb2tCalB1bnl5UzJMMHhkTW8yemxUWFU4Ql9sX1FzeFpGS3BvT0ZYd1hpNkVzaU9CanBBU3R1eUVuOHFoQlpPaWhLVXFHYzVBSGRDOFA0YWo0Uk0?oc=5",
+   "time": "2026-12-27 15:37",
+   "ts": 1798357020000,
+   "source": "Google News · 吴说",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "BTC 近端卖盘更厚，Binance 永续卖盘 2,980.04 万美元，比买盘多 1,027.38 万美元",
    "url": "https://www.chaincatcher.com/article/2315702",
    "time": "2026-12-27 14:47",
@@ -156,15 +165,6 @@
    "ts": 1798353046000,
    "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币已实现价格跌至49528美元，创363天新低",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9UMXhQcFpIYWF5ay1PMnNPTVV5a1RkdGhvRi1NaVFELXJVTDdhaEF0VjVlYVRIM053eEI4RExwUWZCZlBicFZj?oc=5",
-   "time": "2026-12-27 14:29",
-   "ts": 1798352956000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏空",
    "kind": "news"
   },
   {
