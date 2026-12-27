@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 01:10",
- "generatedAtMs": 1798391421966,
- "lastAttempt": "2026-12-28 01:10",
- "lastAttemptMs": 1798391421966,
+ "generatedAt": "2026-12-28 01:20",
+ "generatedAtMs": 1798392025769,
+ "lastAttempt": "2026-12-28 01:20",
+ "lastAttemptMs": 1798392025769,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 388
+   "count": 389
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "美中贸易休战延长、伊朗局势缓和，风险偏好持续支撑比特币",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjVOUGcxUUp4VmJheEpXTHVqVjMyeERJLVVQMXhrWS03cXBKRlBvcjEyVTlQUVQtcGI3SF8xRnEyTlJKaGVQcFFxbWFKQ2VtQ0VfdHVYOUZWdndRTVZ4RWhveXB1X3pJYVk3ckI1c2xsTlJSNjh4blZUYXMxZnpBWGI1YVdmakZrLUlPcGZSZzRmUDVkMTFTTzVjaVNFOW1xWmc?oc=5",
+   "time": "2026-12-28 01:14",
+   "ts": 1798391681000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "现货 ETF 持续净流出，可能加剧市场对以太坊宏观需求的担忧",
@@ -255,15 +264,6 @@
    "ts": 1798363765000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：三个新地址从 Coinbase 提出 27.3 万枚 VVV",
-   "url": "https://www.chaincatcher.com/article/2315718",
-   "time": "2026-12-27 17:27",
-   "ts": 1798363620000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
