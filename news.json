@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 08:40",
- "generatedAtMs": 1798332003484,
- "lastAttempt": "2026-12-27 08:40",
- "lastAttemptMs": 1798332003484,
+ "generatedAt": "2026-12-27 09:11",
+ "generatedAtMs": 1798333901951,
+ "lastAttempt": "2026-12-27 09:11",
+ "lastAttemptMs": 1798333901951,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 468
+   "count": 461
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 6,
-  "neutral": 11,
+  "bear": 5,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "从1万美元到133万美元：2026年最离谱的比特币价格预测",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVzBZaFFmOW9Td29RWDU1MFEwdXJZZ2ItY2ZlNUdtUTk0ci03QUJUaXRiNS1iLTZrU2dScGhzNHdWRFhEMXBMaGN3QUZ3ZzZCYS10alJYbXBuUDNpb3pVcXhhSGtUV2JvcDRNZ1YwMzRNQWUtbXJIYUlGYXNYUW1mRS1WZTJGMWlnWGltOFowM011a3BJQUdXbXBPOVJIb3A1Mi10VG96ZXpqcWlGWHZLREZfTDZGRWRCVmpOaTVzQ1FfN1lKOFlQbFNNY0s?oc=5",
+   "time": "2026-12-27 09:05",
+   "ts": 1798333542000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Ethena Pay 携手 Wirex 拓展 USDe 支付至三大区域",
+   "url": "https://www.chaincatcher.com/article/2315653",
+   "time": "2026-12-27 08:48",
+   "ts": 1798332520000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "分析师 Killa：比特币或于 2027 年反弹至 8 万美元上方",
@@ -258,29 +276,11 @@
    "kind": "news"
   },
   {
-   "title": "比特币跌破49000美元，狗狗币价格仅剩0.049美元",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1id0YyaENpQW5WQjcyRzNpaVhIQVJUckljWi1xanNSZWdTaGE0OEdPYU13NHlzVF9wZDR4RTAxNXp3eHd6bFFuYUp4NG4yY00zanNPcGVzTEdKT3hlNXFzekdjUDZ1Zw?oc=5",
-   "time": "2026-12-27 02:00",
-   "ts": 1798308000000,
-   "source": "Google News · 东方财富",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "US crypto regulation: The year in review and what’s at stake in 2027",
    "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-27 02:00",
    "ts": 1798308000000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "一项为期11年的回顾研究发现，比特币的“圣诞行情”声誉大多是个神话",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGVmS2I4STBYaTNuWXN0R0NMX25SVHJ2Q2o3SUhDV3RnVFhVR2dSY0ltNFNLRGNBXzhfa2p1enNiNHBGSGNuUVBlTHFkOEJjZUxURnFZbHJybXFZazNpZnJxcjlMTVhwZFBDZlJ1ZlRTclkxMG1DUDJQSWNnOWV3SDlYeUpBMENubzNjZmNKRTREdGpzQTlR?oc=5",
-   "time": "2026-12-27 01:39",
-   "ts": 1798306753000,
-   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   },
