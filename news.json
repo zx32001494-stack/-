@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 23:23",
- "generatedAtMs": 1798385037537,
- "lastAttempt": "2026-12-27 23:23",
- "lastAttemptMs": 1798385037537,
+ "generatedAt": "2026-12-27 23:34",
+ "generatedAtMs": 1798385641579,
+ "lastAttempt": "2026-12-27 23:34",
+ "lastAttemptMs": 1798385641579,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 392
+   "count": 394
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 7,
-  "neutral": 10,
+  "bear": 8,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "香港 AI 公司创办人尖沙咀酒店坠楼身亡，据称曾因 ETF 投资亏损约 1 亿港元",
+   "url": "https://www.chaincatcher.com/article/2315742",
+   "time": "2026-12-27 23:27",
+   "ts": 1798385264000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "$比特币 (BTC.CC)$",
@@ -255,15 +264,6 @@
    "ts": 1798363567000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "ETH 近端卖盘更厚，Binance 现货卖盘 855.39 万美元，比买盘多 167.41 万美元",
-   "url": "https://www.chaincatcher.com/article/2315716",
-   "time": "2026-12-27 17:17",
-   "ts": 1798363057000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
