@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 07:40",
- "generatedAtMs": 1798328418122,
- "lastAttempt": "2026-12-27 07:40",
- "lastAttemptMs": 1798328418122,
+ "generatedAt": "2026-12-27 08:06",
+ "generatedAtMs": 1798329964425,
+ "lastAttempt": "2026-12-27 08:06",
+ "lastAttemptMs": 1798329964425,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 470
+   "count": 469
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 1,
   "bear": 5,
-  "neutral": 11,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Hyperliquid 地址 0xecb63c...2b00 当前持有 BTC 空单 458.153 枚，名义价值 2,259.02 万美元",
+   "url": "https://www.chaincatcher.com/article/2315643",
+   "time": "2026-12-27 08:00",
+   "ts": 1798329641000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "早报｜比特币过去 24 小时下跌 1.1%；Antarctic Wallet 遭黑客攻击并承诺赔偿",
+   "url": "https://www.chaincatcher.com/article/2315642",
+   "time": "2026-12-27 08:00",
+   "ts": 1798329607000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Lido 正协助 Launchnodes 退出 1144 个验证者，涉及 25.96 万枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2315641",
+   "time": "2026-12-27 07:47",
+   "ts": 1798328871000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Casascius持有者在2026兑换了2,218 BTC",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2ZFM3NmVFFQcWd5MFhGSGpWUENmLVN6NnpObTNfMFhRYVZoZ0dmU1kySFpsYmVoUmxBa2l4VlUxM0Rwc1h6RTJTVDRyNjEyZUNnTUJvTjNUYUUyX1lMdnBxNFJRX3htaW53UlNwU3RTb2tJbm43Q3ZEVEIzbDUyTHpzWQ?oc=5",
+   "time": "2026-12-27 07:30",
+   "ts": 1798327809000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "从1万美元到133万美元：2026年最离谱的比特币价格预测",
@@ -246,42 +282,6 @@
    "ts": 1798296616000,
    "source": "Google News · 财联社",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：多个代币出现冲高回落，CATI 24 小时跌超 27%",
-   "url": "https://www.chaincatcher.com/article/2315632",
-   "time": "2026-12-26 22:30",
-   "ts": 1798295416000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Adam Back 提议比特币抗量子升级引入可选签名切换机制",
-   "url": "https://www.chaincatcher.com/article/2315630",
-   "time": "2026-12-26 22:17",
-   "ts": 1798294677000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析：BTC 突破两周收窄震荡区间上沿，持续站上 5.1 万美元或重回看涨格局",
-   "url": "https://www.chaincatcher.com/article/2315629",
-   "time": "2026-12-26 22:04",
-   "ts": 1798293888000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "彭博社策略师：比特币下行动能正在增强，流动性退潮或波及各类资产",
-   "url": "https://www.chaincatcher.com/article/2315628",
-   "time": "2026-12-26 21:58",
-   "ts": 1798293504000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
