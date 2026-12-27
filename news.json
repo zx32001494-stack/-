@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 21:12",
- "generatedAtMs": 1798377160019,
- "lastAttempt": "2026-12-27 21:12",
- "lastAttemptMs": 1798377160019,
+ "generatedAt": "2026-12-27 21:42",
+ "generatedAtMs": 1798378938450,
+ "lastAttempt": "2026-12-27 21:42",
+ "lastAttemptMs": 1798378938450,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 414
+   "count": 413
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 4,
-  "neutral": 13,
+  "bull": 3,
+  "bear": 6,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Arthur Hayes：除非 SHA-256 被攻破，否则不会因量子计算威胁抛售比特币",
+   "url": "https://www.chaincatcher.com/article/2315736",
+   "time": "2026-12-27 21:28",
+   "ts": 1798378123000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Strive CEO：或于下周披露 BTC 增持数据",
+   "url": "https://www.chaincatcher.com/article/2315735",
+   "time": "2026-12-27 21:11",
+   "ts": 1798377114000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "FBI 将逾 4 亿美元加密资产盗窃归因于 FaceStealer，调查显示朝鲜黑客曾入侵至少 5 名币安员工",
+   "url": "https://www.chaincatcher.com/article/2315734",
+   "time": "2026-12-27 21:11",
+   "ts": 1798377109000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "俄罗斯参议院支持对符合条件的 USDT 销售免征增值税",
@@ -237,33 +264,6 @@
    "ts": 1798363162000,
    "source": "Google News · Moomoo",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "ETH 近端卖盘更厚，Binance 现货卖盘 855.39 万美元，比买盘多 167.41 万美元",
-   "url": "https://www.chaincatcher.com/article/2315716",
-   "time": "2026-12-27 17:17",
-   "ts": 1798363057000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Solana 联创 toly 发布 2027 年预测",
-   "url": "https://www.chaincatcher.com/article/2315715",
-   "time": "2026-12-27 17:14",
-   "ts": 1798362861000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "某鲸鱼连亏 3 次做多 BTC 后转做多美股，浮盈 146 万美元",
-   "url": "https://www.chaincatcher.com/article/2315714",
-   "time": "2026-12-27 17:11",
-   "ts": 1798362672000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
