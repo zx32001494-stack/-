@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 13:59",
- "generatedAtMs": 1798351151166,
- "lastAttempt": "2026-12-27 13:59",
- "lastAttemptMs": 1798351151166,
+ "generatedAt": "2026-12-27 14:09",
+ "generatedAtMs": 1798351756168,
+ "lastAttempt": "2026-12-27 14:09",
+ "lastAttemptMs": 1798351756168,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 437
+   "count": 438
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "俄罗斯受监管加密市场现溢价：BTC 溢价曾达 25%，目前仍超 5%",
+   "url": "https://www.chaincatcher.com/article/2315692",
+   "time": "2026-12-27 13:57",
+   "ts": 1798351075000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "X Layer 生态 Meme 币量子猫 24 小时涨超 550%，市值一度触及 437 万美元",
+   "url": "https://www.chaincatcher.com/article/2315691",
+   "time": "2026-12-27 13:55",
+   "ts": 1798350950000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Etherscan 将于 12 月 31 日停止支持 MegaETH 区块浏览器与 API",
    "url": "https://www.chaincatcher.com/article/2315686",
    "time": "2026-12-27 13:21",
@@ -235,24 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2315665",
    "time": "2026-12-27 10:07",
    "ts": 1798337270000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "ethrex 发布 v35：以太坊完整主网节点仅需 170 GiB",
-   "url": "https://www.chaincatcher.com/article/2315662",
-   "time": "2026-12-27 09:42",
-   "ts": 1798335766000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "某巨鲸再将 803.3 枚 BTC 换为 24,991 枚 ETH，10 月至今累计换仓 3.98 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315660",
-   "time": "2026-12-27 09:34",
-   "ts": 1798335248000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
