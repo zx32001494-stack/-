@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 15:42",
- "generatedAtMs": 1798357323568,
- "lastAttempt": "2026-12-27 15:42",
- "lastAttemptMs": 1798357323568,
+ "generatedAt": "2026-12-27 16:15",
+ "generatedAtMs": 1798359359209,
+ "lastAttempt": "2026-12-27 16:15",
+ "lastAttemptMs": 1798359359209,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 434
+   "count": 432
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,8 +33,8 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 1,
+  "overall": "中性",
+  "bull": 2,
   "bear": 3,
   "neutral": 14,
   "window": "近 48 小时",
@@ -42,8 +42,17 @@
  },
  "items": [
   {
+   "title": "关于调整三星电子及部分杠杆 ETF 永续合约及 X 合约资金费率结算周期的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-adjust-funding-intervals-for-samsung-electronics-and-selected-leveraged-etf-perpetual-futures-and-x-perps",
+   "time": "2026-12-27 15:11",
+   "ts": 1798355494203,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
    "title": "关于 Butter Network 安全事件的声明",
-   "url": "https://www.okx.com/zh-hans-sg/help/statement-on-the-butter-network-security-incident",
+   "url": "https://www.okx.com/zh-hans/help/statement-on-the-butter-network-security-incident",
    "time": "2026-12-25 12:44",
    "ts": 1798173867346,
    "source": "OKX 公告 · Web3",
@@ -52,7 +61,7 @@
   },
   {
    "title": "欧易关于 ZENT、DEGEN、SCR 现货下线的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
    "time": "2026-12-24 10:58",
    "ts": 1798081103726,
    "source": "OKX 公告 · 下线",
@@ -60,8 +69,35 @@
    "kind": "okx"
   },
   {
+   "title": "關於 ETH (EigenLayer 質押) 鏈上賺幣下線公告",
+   "url": "https://www.okx.com/zh-hans/help/eth-eigenlayer-staking-delisting-from-onchain-earn",
+   "time": "2026-12-24 00:48",
+   "ts": 1798044526320,
+   "source": "OKX 公告 · 赚币借贷",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于完成 PNUT 置换的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-completed-pnut-crypto-migration",
+   "time": "2026-12-23 16:00",
+   "ts": 1798012815148,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "关于 ETH/BTC 双币赢产品下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/notice-on-the-delisting-of-eth-btc-dual-investment-products",
+   "time": "2026-12-23 14:40",
+   "ts": 1798008033524,
+   "source": "OKX 公告 · 其他",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
    "title": "OKX Wallet 关于 X Layer 浏览器支持抗量子地址识别的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-wallet-announcement-on-post-quantum-address-identification-in-x-layer-explorer",
+   "url": "https://www.okx.com/zh-hans/help/okx-wallet-announcement-on-post-quantum-address-identification-in-x-layer-explorer",
    "time": "2026-12-22 17:36",
    "ts": 1797932219071,
    "source": "OKX 公告 · Web3",
@@ -69,67 +105,58 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ZIL 置换的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-support-zil-crypto-migration",
-   "time": "2026-12-15 18:35",
-   "ts": 1797330956253,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "OKX 将于 2026年12月15日对 Nitro Spreads 进行计划维护 (1)",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-perform-scheduled-maintenance-on-nitro-spreads-on-dec-15-2026",
-   "time": "2026-12-14 21:22",
-   "ts": 1797254577398,
+   "title": "关于 三星电子 年末现金分红事件 的处理公告",
+   "url": "https://www.okx.com/zh-hans/help/notice-on-the-handling-of-samsung-electronics-year-end-cash-dividend-event",
+   "time": "2026-12-22 11:46",
+   "ts": 1797911200733,
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ACE 异常增发事件的处理公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-announces-ace-user-protection-and-repurchase-plan",
-   "time": "2026-12-09 18:20",
-   "ts": 1796811611084,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ACE 现货下线的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-delist-ace-spot-trading-pairs",
-   "time": "2026-12-09 17:50",
-   "ts": 1796809811163,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于上线 STRN/USDT (Saturn) 现货交易的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-to-list-strn-usdt-strn-for-spot-trading",
-   "time": "2026-12-09 12:00",
-   "ts": 1796788811166,
+   "title": "OKX 关于上线 xTENCENT，xJD 等统一代币化股票现货交易的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-unified-tokenized-stocks-xtencent-xjd-and-more-for-spot-trading",
+   "time": "2026-12-21 17:00",
+   "ts": 1797843611049,
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于上线 BTC、ETH 简易期权的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/okx-lists-btc-and-eth-simple-options",
-   "time": "2026-12-04 19:46",
-   "ts": 1796384770667,
-   "source": "OKX 公告 · 交易更新",
+   "title": "欧易关于上线 TradFi 永续合约 VT 以及 CAT 的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-tradfi-perpetual-futures-for-vt-and-cat",
+   "time": "2026-12-21 15:20",
+   "ts": 1797837612808,
+   "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "关于简易期权持仓参考价格展示口径调整的公告",
-   "url": "https://www.okx.com/zh-hans-sg/help/notice-on-changes-to-reference-prices-displayed-for-simple-options-positions",
-   "time": "2026-12-03 19:04",
-   "ts": 1796295867785,
-   "source": "OKX 公告 · 交易更新",
+   "title": "Michael Saylor：计划买入剩余 90 万枚比特币，将 BTC 价格推至 1000 万美元",
+   "url": "https://www.chaincatcher.com/article/2315712",
+   "time": "2026-12-27 16:03",
+   "ts": 1798358629000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币 MVRV 三周内回升至 0.99，仍低于已实现价格",
+   "url": "https://www.chaincatcher.com/article/2315710",
+   "time": "2026-12-27 15:49",
+   "ts": 1798357788000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "何一回应 Binance 永久封号，多涉高风险地址或行为",
+   "url": "https://www.chaincatcher.com/article/2315709",
+   "time": "2026-12-27 15:41",
+   "ts": 1798357289000,
+   "source": "链捕手",
    "judge": "中性",
-   "kind": "okx"
+   "kind": "news"
   },
   {
    "title": "一周热门项目动态：以太坊选定PQ-Orbit 升级方案、Aptos 已支持抗量子数字签名、Eclipse 宣布明年关停等（1220–1226）",
@@ -156,15 +183,6 @@
    "ts": 1798353880000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "币安比特币期货成交量碾压现货11倍 创14个月最大差距",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBydzRTaTRXeU1QX2MzeHJLN1VBS0xETE44c2tKSVNDelZMSjB0QktLQlZZcGk1ZnlrVHE0VWVza2ZzMmxWdDNz?oc=5",
-   "time": "2026-12-27 14:30",
-   "ts": 1798353046000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -237,24 +255,6 @@
    "ts": 1798347930000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 永续 BTC 在 49,234 美元挂出约 806.85 万美元卖单",
-   "url": "https://www.chaincatcher.com/article/2315680",
-   "time": "2026-12-27 12:45",
-   "ts": 1798346707000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "微策略(MSTR.US) 斥资 147 亿美元增持BTC，每股含金量反降8.7%_股市直播_市场",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hUURMTEQtNC0zYlkzUGhtaUMzeWF3TjBONVEwMnFqbTJBMnl3SDZKcVpzQTRad1JZMm40bjRzOVZVSTd5TlR2NDJmYVlCbXdycllQQkU0RV9hUTR0bkkzZTdLbU5mVllBSy1GcXBR?oc=5",
-   "time": "2026-12-27 11:59",
-   "ts": 1798343951000,
-   "source": "Google News · 中金在线",
-   "judge": "偏多",
    "kind": "news"
   },
   {
