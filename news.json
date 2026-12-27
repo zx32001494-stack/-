@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 11:45",
- "generatedAtMs": 1798343134323,
- "lastAttempt": "2026-12-27 11:45",
- "lastAttemptMs": 1798343134323,
+ "generatedAt": "2026-12-27 12:34",
+ "generatedAtMs": 1798346050972,
+ "lastAttempt": "2026-12-27 12:34",
+ "lastAttemptMs": 1798346050972,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 442
+   "count": 439
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 6,
+  "bull": 3,
+  "bear": 5,
   "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "微策略(MSTR.US) 斥资 147 亿美元增持BTC，每股含金量反降8.7%_股市直播_市场",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hUURMTEQtNC0zYlkzUGhtaUMzeWF3TjBONVEwMnFqbTJBMnl3SDZKcVpzQTRad1JZMm40bjRzOVZVSTd5TlR2NDJmYVlCbXdycllQQkU0RV9hUTR0bkkzZTdLbU5mVllBSy1GcXBR?oc=5",
+   "time": "2026-12-27 11:59",
+   "ts": 1798343951000,
+   "source": "Google News · 中金在线",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币徘徊于$49,000附近，利率前景与流动性担忧持续压制市场 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FbmtWdmNjNXJHNkFLSzI4VTFCRlpTZ2dPSXVpUVZuVlJiNUNvblRRZzFSaF8zUWNIZGtDcHpGbVk4UlJ3M0ppV0RqTl8yTU9WS2xBQmowa211N2lrR2xXR29QMnMtNHBFdEdEZUcxY1RlOUk?oc=5",
+   "time": "2026-12-27 11:42",
+   "ts": 1798342920000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：多个代币出现冲高回落，DYM 跌超 21%",
@@ -237,24 +255,6 @@
    "ts": 1798331427000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 圣诞期间遭攻击，估计损失约 8600 万美元",
-   "url": "https://www.chaincatcher.com/article/2315649",
-   "time": "2026-12-27 08:20",
-   "ts": 1798330800000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 主管还原中本聪白皮书指纹，未泄露用户名",
-   "url": "https://www.chaincatcher.com/article/2315646",
-   "time": "2026-12-27 08:13",
-   "ts": 1798330408000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
