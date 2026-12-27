@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 19:06",
- "generatedAtMs": 1798369582547,
- "lastAttempt": "2026-12-27 19:06",
- "lastAttemptMs": 1798369582547,
+ "generatedAt": "2026-12-27 19:16",
+ "generatedAtMs": 1798370187178,
+ "lastAttempt": "2026-12-27 19:16",
+ "lastAttemptMs": 1798370187178,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "截至 12 月 21 日比特币矿工 2026 年收入预估 114.3 亿美元，14 家上市矿企 1 月 1 日至 11 月 10 日售出 108247 枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2315727",
+   "time": "2026-12-27 19:06",
+   "ts": 1798369610000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：Coinbase 比特币溢价指数已连续 95 日录得负值，现报 -0.08%",
    "url": "https://www.chaincatcher.com/article/2315723",
    "time": "2026-12-27 18:03",
@@ -245,15 +254,6 @@
    "time": "2026-12-27 15:37",
    "ts": 1798357020000,
    "source": "Google News · 吴说",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 近端卖盘更厚，Binance 永续卖盘 2,980.04 万美元，比买盘多 1,027.38 万美元",
-   "url": "https://www.chaincatcher.com/article/2315702",
-   "time": "2026-12-27 14:47",
-   "ts": 1798354063000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
