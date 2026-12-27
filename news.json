@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 01:57",
- "generatedAtMs": 1798394270453,
- "lastAttempt": "2026-12-28 01:57",
- "lastAttemptMs": 1798394270453,
+ "generatedAt": "2026-12-28 02:07",
+ "generatedAtMs": 1798394874893,
+ "lastAttempt": "2026-12-28 02:07",
+ "lastAttemptMs": 1798394874893,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 387
+   "count": 386
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "The $10B question: Where is crypto safe after 2026?",
+   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-28 02:00",
+   "ts": 1798394400000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "美中贸易休战延长、伊朗局势缓和，风险偏好持续支撑比特币",
@@ -282,15 +291,6 @@
    "ts": 1798308759000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-   "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-27 02:00",
-   "ts": 1798308000000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
