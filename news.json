@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 22:41",
- "generatedAtMs": 1798382482243,
- "lastAttempt": "2026-12-27 22:41",
- "lastAttemptMs": 1798382482243,
+ "generatedAt": "2026-12-27 23:03",
+ "generatedAtMs": 1798383788816,
+ "lastAttempt": "2026-12-27 23:03",
+ "lastAttemptMs": 1798383788816,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 400
+   "count": 397
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,21 +132,21 @@
    "kind": "okx"
   },
   {
+   "title": "$比特币 (BTC.CC)$",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1c1lwRTFtQmJSSS1xZF9oQVZlNWFGdEJOdUFkNGE2aFk4UHVqd3g0eENxMVpweVl0Xzd2QjRfQXpla3VpMGRsS1RPNjVDaTdrNHBodzJmNGVOVWtzZWRSQl9FRXdOTkxyQW5PLTdLYzdWSVVmM0Vqejh6V3NTZw?oc=5",
+   "time": "2026-12-27 22:55",
+   "ts": 1798383309000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "调查人员揭示 Coinbase 盗币细节：攻击者利用自动化脚本反复提取账户 99% 余额",
    "url": "https://www.chaincatcher.com/article/2315738",
    "time": "2026-12-27 21:57",
    "ts": 1798379859000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$ 打破它们……",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZjZ6aThPOWpPbWZ6LVk5Rk9uZVRlWTg4NWVNSTBrdmN5SDc1dTN2MDVHY3RBZ2kyUEEzY0pwdXNNWHVaMENTUUd5NlBSSzJHVGgyMVg1MHVSNzNmcjN5SXBGay00RnZQNnJGNF9aZ1c0NzFhYlN0Y1NFNWZUM09rMFFQbVZSeWJTelMwLVYxel8?oc=5",
-   "time": "2026-12-27 21:49",
-   "ts": 1798379381000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -182,15 +182,6 @@
    "time": "2026-12-27 20:55",
    "ts": 1798376126000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$ 巨鲸动向……",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2k2MzQ1U1hDNFNaYTgydDVqdUtuUlBUd3dnajhQd2dxdEJBTkVicmhpaDBhbE4wbHNrVXdPV0xtSWFwQ0Ezc2xFclhiMnkydlpZaThzRXFhRFlPOVlMbklfX0F1SDMwMElOTnVqcXlpSGROc3hUdWhiTm9xbTZhNFBiUFozZ0xFWW0xeWF3?oc=5",
-   "time": "2026-12-27 20:11",
-   "ts": 1798373510000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -264,6 +255,15 @@
    "ts": 1798363567000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "ETH 近端卖盘更厚，Binance 现货卖盘 855.39 万美元，比买盘多 167.41 万美元",
+   "url": "https://www.chaincatcher.com/article/2315716",
+   "time": "2026-12-27 17:17",
+   "ts": 1798363057000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
