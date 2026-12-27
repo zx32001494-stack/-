@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 09:11",
- "generatedAtMs": 1798333901951,
- "lastAttempt": "2026-12-27 09:11",
- "lastAttemptMs": 1798333901951,
+ "generatedAt": "2026-12-27 09:46",
+ "generatedAtMs": 1798335984466,
+ "lastAttempt": "2026-12-27 09:46",
+ "lastAttemptMs": 1798335984466,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 461
+   "count": 463
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "ethrex 发布 v35.0：以太坊完整主网节点仅需 170 GiB",
+   "url": "https://www.chaincatcher.com/article/2315662",
+   "time": "2026-12-27 09:42",
+   "ts": 1798335766000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "某巨鲸再将 803.3 枚 BTC 换为 24,991 枚 ETH，10 月至今累计换仓 3.98 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315660",
+   "time": "2026-12-27 09:34",
+   "ts": 1798335248000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "加密投资者 Murad 2027 展望：加密货币投资者三则建议",
+   "url": "https://www.chaincatcher.com/article/2315657",
+   "time": "2026-12-27 09:26",
+   "ts": 1798334766000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "从1万美元到133万美元：2026年最离谱的比特币价格预测",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVzBZaFFmOW9Td29RWDU1MFEwdXJZZ2ItY2ZlNUdtUTk0ci03QUJUaXRiNS1iLTZrU2dScGhzNHdWRFhEMXBMaGN3QUZ3ZzZCYS10alJYbXBuUDNpb3pVcXhhSGtUV2JvcDRNZ1YwMzRNQWUtbXJIYUlGYXNYUW1mRS1WZTJGMWlnWGltOFowM011a3BJQUdXbXBPOVJIb3A1Mi10VG96ZXpqcWlGWHZLREZfTDZGRWRCVmpOaTVzQ1FfN1lKOFlQbFNNY0s?oc=5",
    "time": "2026-12-27 09:05",
@@ -231,24 +258,6 @@
    "kind": "news"
   },
   {
-   "title": "Casascius持有者在2026兑换了2,218 BTC",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2ZFM3NmVFFQcWd5MFhGSGpWUENmLVN6NnpObTNfMFhRYVZoZ0dmU1kySFpsYmVoUmxBa2l4VlUxM0Rwc1h6RTJTVDRyNjEyZUNnTUJvTjNUYUUyX1lMdnBxNFJRX3htaW53UlNwU3RTb2tJbm43Q3ZEVEIzbDUyTHpzWQ?oc=5",
-   "time": "2026-12-27 07:30",
-   "ts": 1798327809000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国加息猜测升温，影响风险偏好，比特币走势震荡",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNy1EZEF3dFRSVXgtY0pKSF9BZ0lHbU1pWlBEcUJRMVZ1QlFZQVNHQUNFWEdJZFdXR09vWXh3clFPSHdaRUgxdUpyZE4tLXltWF9rNDRxOTNfSkZ3OGV3QmswSXJZR3pQNTY1c0ZsWGQ5VFFDQ1lhNndyckVCVV9ETjdhY0FTcE55WU9lcS0wZUw3YkVoeTlUbUxjaVM?oc=5",
-   "time": "2026-12-27 03:21",
-   "ts": 1798312904000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
    "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
    "time": "2026-12-27 03:09",
@@ -264,15 +273,6 @@
    "ts": 1798308759000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊上涨，机构ETF资金流出与投资者需求变化备受关注",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZk4zRFdOb2VoMFBpeWp2MERYblluczVTTWZ3YTlJNFQ0bFdSenR4OU5tYjNrU2lOYURFVjRjSVB4T3JUNE1OMzJtd1VsNE5FMnZjbXN0R240QWhrTVpmLUF3ajIwVzBRRzlsZ1c5NV84VnZ4MmZDaVI4aFJSWlVpU29tb29HWFFNMWdUeUYwcG85MWhucmZGazU5T2JMUXRh?oc=5",
-   "time": "2026-12-27 02:05",
-   "ts": 1798308346000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
    "kind": "news"
   },
   {
