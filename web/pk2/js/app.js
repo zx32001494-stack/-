@@ -4,7 +4,9 @@
   const TF = ["1m", "5m", "15m", "1H", "4H"];
   const TFL = { "1m": "1分", "5m": "5分", "15m": "15分", "1H": "1小时", "4H": "4小时" };
   const REASON = { trail: "追踪止损", sl: "止损", time: "持仓超时" };
-  let SYM = ["BTC","ETH","SOL","BNB","XRP","DOGE","LINK","AVAX","ADA","LTC","DOT","BCH"];
+  // 看板展示币种固定，不跟账本快照里的交易币种池走（快照 symbols 目前只有 5 个）。不改引擎交易池。
+  const DISPLAY_SYMS = ["BTC","ETH","SOL","BNB","XRP","DOGE","LINK","AVAX","ADA","LTC","UNI","ENA","SUI","FIL","PEPE","WLD","AAVE","ARB"];
+  let SYM = DISPLAY_SYMS.slice();
   let snap = null, snapAt = 0, prices = {}, chg = {};
   let activeSym = "BTC", activeTf = "1H";
   let chart, series, markersApi = null, lines = [], lastCandleKey = "", lastEq = null, candleGen = 0;
@@ -14,7 +16,13 @@
   const sg = (n, d = 2) => (Number.isFinite(num(n)) ? (num(n) >= 0 ? "+" : "") + num(n).toFixed(d) : "—");
   const cls = (n) => (num(n) > 0 ? "up" : num(n) < 0 ? "dn" : "");
   const px = (n) => { n = num(n); if (!Number.isFinite(n)) return "—"; const a = Math.abs(n);
-    return a >= 1000 ? n.toFixed(1) : a >= 100 ? n.toFixed(2) : a >= 1 ? n.toFixed(4) : n.toFixed(6); };
+    if (a >= 1000) return n.toFixed(1);
+    if (a >= 100) return n.toFixed(2);
+    if (a >= 1) return n.toFixed(4);
+    if (a >= 0.0001) return n.toFixed(6);
+    if (a === 0) return "0";
+    return n.toPrecision(4);
+  };
   const bjt = (ms, full = true) => ms ? new Date(ms).toLocaleString("zh-CN", { hour12: false, timeZone: "Asia/Shanghai",
     year: full ? "numeric" : undefined, month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: full ? "2-digit" : undefined }).replace(/\//g, "-") : "—";
   const bjFromSec = (t) => new Date((typeof t === "number" ? t : 0) * 1000).toLocaleString("zh-CN", { hour12: false, timeZone: "Asia/Shanghai", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }).replace(/\//g, "-");
@@ -42,14 +50,185 @@
     return best;
   }
 
-  async function loadPrices() {
-    const j = await getJSON(OKX + "/api/v5/market/tickers?instType=SWAP");
-    for (const x of j.data || []) {
-      const s = x.instId.replace("-USDT-SWAP", "");
-      if (!SYM.includes(s) || !x.instId.endsWith("-USDT-SWAP")) continue;
-      const last = num(x.last), o = num(x.sodUtc8 || x.open24h || last);
-      prices[s] = last; chg[s] = o ? last / o - 1 : 0;
+  // ---- live market: browser connects straight to OKX public WebSocket; REST only as fallback ----
+  const WS_URLS = ["wss://ws.okx.com:8443/ws/v5/public", "wss://ws.okx.com/ws/v5/public"];
+  const REST_URL = OKX + "/api/v5/market/tickers?instType=SWAP";
+  const priceTs = {}, priceSrc = {};
+  let ws = null, wsIndex = 0, subscribed = {}, reconnectTimer = null, backoff = 1000;
+  let lastWsMsg = 0, lastWsTick = 0, lastRest = 0, pingAt = 0, openedAt = 0, lastPing = Date.now();
+  let restBusy = false, restTimer = null, restFailures = 0;
+  const startedAt = Date.now();
+  let liveRenderTimer = null, liveDirty = false;
+
+  function wantedSyms() {
+    const set = new Set(SYM);
+    if (snap) {
+      (snap.open || []).forEach((p) => { if (p && p.symbol && DISPLAY_SYMS.indexOf(p.symbol) >= 0) set.add(p.symbol); });
     }
+    if (activeSym) set.add(activeSym);
+    return [...set].filter(Boolean);
+  }
+  function wantedInsts() { return wantedSyms().map((s) => s + "-USDT-SWAP"); }
+
+  function wsHealthy() {
+    return !!ws && ws.readyState === 1 && lastWsTick > 0 && Date.now() - lastWsTick < 15000;
+  }
+  function setStatus() {
+    let label = "正在连接 OKX…", on = false;
+    if (wsHealthy()) { label = "OKX 实时直连"; on = true; }
+    else if (lastRest && Date.now() - lastRest < 10000) { label = "OKX 轮询行情 · 3 秒"; on = true; }
+    else if (!ws || ws.readyState !== 1) {
+      if (reconnectTimer || restFailures) label = "行情重连中…";
+    }
+    const ledger = snap && snap.generatedAt ? " · 账本 " + String(snap.generatedAt).slice(11) : (snap ? "" : " · 账本连接中");
+    const el = $("liveLabel");
+    if (el && el.textContent !== label + ledger) el.textContent = label + ledger;
+    const dot = $("liveDot");
+    if (dot) dot.classList.toggle("on", on);
+  }
+
+  function scheduleLiveRender() {
+    liveDirty = true;
+    if (liveRenderTimer) return;
+    liveRenderTimer = setTimeout(() => {
+      liveRenderTimer = null;
+      if (!liveDirty) return;
+      liveDirty = false;
+      applyLiveToCandle();
+      renderAll();
+    }, 120);
+  }
+
+  function ingest(x, source) {
+    if (!x || !x.instId || !String(x.instId).endsWith("-USDT-SWAP")) return false;
+    const s = String(x.instId).replace("-USDT-SWAP", "");
+    if (!wantedSyms().includes(s)) return false;
+    const last = num(x.last);
+    if (!(last > 0)) return false;
+    const ts = num(x.ts) || Date.now();
+    if (source === "ws") lastWsTick = Date.now();
+    // Never let an older quote (REST fallback, or a stale snapshot seed) roll a newer live price back.
+    if (priceTs[s] && ts < priceTs[s]) return false;
+    if (source === "rest" && priceSrc[s] === "ws" && priceTs[s] && Date.now() - priceTs[s] < 15000 && wsHealthy()) return false;
+    const o = num(x.sodUtc8 || x.open24h);
+    prices[s] = last;
+    if (o > 0) chg[s] = last / o - 1;
+    priceTs[s] = ts;
+    priceSrc[s] = source;
+    scheduleLiveRender();
+    return true;
+  }
+
+  function seedFromSnap(s) {
+    const tk = (s && s.tickers) || {};
+    Object.keys(tk).forEach((sym) => {
+      if (prices[sym] != null) return;
+      const x = tk[sym] || {};
+      const p = num(x.price);
+      if (p > 0) { prices[sym] = p; if (x.chg24h != null) chg[sym] = num(x.chg24h); priceSrc[sym] = "snap"; }
+    });
+    ((s && s.open) || []).forEach((p) => {
+      if (prices[p.symbol] == null && num(p.mark) > 0) { prices[p.symbol] = num(p.mark); priceSrc[p.symbol] = "snap"; }
+    });
+  }
+
+  function syncSubs() {
+    if (!ws || ws.readyState !== 1) return;
+    const want = wantedInsts();
+    const add = want.filter((id) => !subscribed[id]);
+    const del = Object.keys(subscribed).filter((id) => want.indexOf(id) < 0);
+    try {
+      if (add.length) {
+        ws.send(JSON.stringify({ op: "subscribe", args: add.map((id) => ({ channel: "tickers", instId: id })) }));
+        add.forEach((id) => { subscribed[id] = true; });
+      }
+      if (del.length) {
+        ws.send(JSON.stringify({ op: "unsubscribe", args: del.map((id) => ({ channel: "tickers", instId: id })) }));
+        del.forEach((id) => { delete subscribed[id]; });
+      }
+    } catch (_) { dropWS(ws); }
+  }
+
+  function dropWS(sock) {
+    if (!sock || sock !== ws) return;
+    const received = lastWsTick > 0 && lastWsTick >= openedAt;
+    ws = null; subscribed = {}; pingAt = 0; lastWsTick = 0;
+    try { sock.onopen = sock.onmessage = sock.onerror = sock.onclose = null; sock.close(); } catch (_) {}
+    if (!received) wsIndex = (wsIndex + 1) % WS_URLS.length;
+    if (!reconnectTimer) {
+      const delay = backoff;
+      backoff = Math.min(backoff * 2, 15000);
+      reconnectTimer = setTimeout(() => { reconnectTimer = null; connectWS(); }, delay);
+    }
+    startFallback();
+    setStatus();
+  }
+
+  function connectWS() {
+    if (ws) return;
+    let sock;
+    try { sock = new WebSocket(WS_URLS[wsIndex]); }
+    catch (_) {
+      wsIndex = (wsIndex + 1) % WS_URLS.length;
+      startFallback();
+      if (!reconnectTimer) reconnectTimer = setTimeout(() => { reconnectTimer = null; connectWS(); }, 2000);
+      setStatus(); return;
+    }
+    ws = sock; openedAt = Date.now(); lastWsMsg = Date.now(); lastWsTick = 0; pingAt = 0; subscribed = {};
+    sock.onopen = () => { if (sock !== ws) return; lastWsMsg = Date.now(); syncSubs(); };
+    sock.onmessage = (ev) => {
+      if (sock !== ws) return;
+      lastWsMsg = Date.now();
+      if (ev.data === "pong") { pingAt = 0; return; }
+      let m;
+      try { m = JSON.parse(ev.data); } catch (_) { return; }
+      if (!m) return;
+      if (m.event === "error") { dropWS(sock); return; }
+      if (m.arg && m.arg.channel === "tickers" && Array.isArray(m.data)) {
+        m.data.forEach((x) => ingest(x, "ws"));
+        if (wsHealthy()) { backoff = 1000; stopFallback(); }
+        setStatus();
+      }
+    };
+    sock.onerror = () => dropWS(sock);
+    sock.onclose = () => dropWS(sock);
+  }
+
+  function startFallback() {
+    if (restTimer || wsHealthy()) return;
+    pollRest();
+    restTimer = setInterval(pollRest, 3000);
+  }
+  function stopFallback() {
+    if (restTimer) { clearInterval(restTimer); restTimer = null; }
+  }
+  async function pollRest() {
+    if (wsHealthy()) { stopFallback(); return; }
+    if (restBusy) return;
+    restBusy = true;
+    try {
+      const j = await getJSON(REST_URL);
+      if (!j || String(j.code) !== "0" || !Array.isArray(j.data)) throw new Error("OKX REST error");
+      let count = 0;
+      j.data.forEach((x) => { if (ingest(x, "rest")) count++; });
+      if (!count && !Object.keys(prices).length) throw new Error("OKX REST empty");
+      lastRest = Date.now(); restFailures = 0;
+    } catch (_) { restFailures++; }
+    finally { restBusy = false; setStatus(); }
+  }
+  function heartbeat() {
+    const now = Date.now();
+    if (ws) {
+      if (ws.readyState === 0 && now - openedAt > 6000) dropWS(ws);
+      else if (ws.readyState === 1) {
+        if ((pingAt && now - pingAt > 8000) || now - lastWsMsg > 30000 || (now - openedAt > 15000 && (!lastWsTick || now - lastWsTick > 30000))) dropWS(ws);
+        else if (!pingAt && now - lastPing >= 15000) {
+          try { ws.send("ping"); pingAt = now; lastPing = now; } catch (_) { dropWS(ws); }
+        }
+      }
+    }
+    if (!wsHealthy() && now - startedAt >= 1500) startFallback();
+    setStatus();
   }
 
   function uplOf(p) { const m = prices[p.symbol] || p.mark || p.entry; const sd = p.side === "long" ? 1 : -1; return sd * (m - p.entry) / p.entry * p.notional; }
@@ -70,6 +249,23 @@
     new ResizeObserver(() => chart.applyOptions({ width: el.clientWidth, height: el.clientHeight })).observe(el);
   }
   const toBar = (c) => ({ time: Math.floor(num(c[0]) / 1000), open: num(c[1]), high: num(c[2]), low: num(c[3]), close: num(c[4]) });
+  const TFSEC = { "1m": 60, "5m": 300, "15m": 900, "1H": 3600, "4H": 14400 };
+  let lastBar = null, lastBarKey = "";
+  function legendText(sym, tf, b) {
+    return sym + "-USDT-SWAP · " + TFL[tf] + " · 开 " + px(b.open) + " 高 " + px(b.high) + " 低 " + px(b.low) + " 收 " + px(b.close) + (wsHealthy() ? " · OKX 实时直连" : " · OKX 公共行情");
+  }
+  function applyLiveToCandle() {
+    if (!series || !lastBar || lastBarKey !== activeSym + activeTf) return;
+    const p = num(prices[activeSym]);
+    if (!(p > 0)) return;
+    const sec = TFSEC[activeTf] || 3600;
+    const bucket = Math.floor(Date.now() / 1000 / sec) * sec;
+    let b;
+    if (bucket > lastBar.time) b = { time: bucket, open: lastBar.close, high: Math.max(lastBar.close, p), low: Math.min(lastBar.close, p), close: p };
+    else b = { time: lastBar.time, open: lastBar.open, high: Math.max(lastBar.high, p), low: Math.min(lastBar.low, p), close: p };
+    try { series.update(b); lastBar = b; } catch (_) { return; }
+    $("legend").textContent = legendText(activeSym, activeTf, b);
+  }
   function resetChartView() {
     // 手动拖过价格轴后 autoScale 会关掉，换币时必须重新打开，否则新币价格落在旧刻度外，图是空的
     try { series.priceScale().applyOptions({ autoScale: true }); } catch (_) {}
@@ -93,7 +289,12 @@
       resetChartView();
     } else rows.forEach((b) => { try { series.update(b); } catch (_) {} });
     const l = rows[rows.length - 1];
-    if (l) $("legend").textContent = sym + "-USDT-SWAP · " + TFL[tf] + " · 开 " + px(l.open) + " 高 " + px(l.high) + " 低 " + px(l.low) + " 收 " + px(l.close) + " · OKX 公共行情实时";
+    if (l) {
+      if (!lastBar || lastBarKey !== key || l.time >= lastBar.time) lastBar = { ...l };
+      lastBarKey = key;
+      $("legend").textContent = legendText(sym, tf, lastBar);
+      applyLiveToCandle();
+    }
   }
   function overlay() {
     if (!series || !snap) return;
@@ -133,7 +334,8 @@
     if (lastEq != null && eq !== lastEq) { el.parentElement.classList.remove("flash-up", "flash-dn"); void el.offsetWidth; el.parentElement.classList.add(eq > lastEq ? "flash-up" : "flash-dn"); }
     lastEq = eq;
     $("base").textContent = fmt(g.base, 0);
-    $("ret").innerHTML = '<span class="' + cls(eq - g.base) + '">' + sg((eq / g.base - 1) * 100) + "%</span>";
+    const liveNet = eq - g.base;
+    $("ret").innerHTML = '<span class="' + cls(eq - g.base) + '">' + sg((eq / g.base - 1) * 100) + '%</span> · 净利 <span class="' + cls(liveNet) + '">' + sg(liveNet) + ' U</span>';
     $("realized").textContent = sg(g.realized); $("realized").className = "tile-v mono " + cls(g.realized);
     $("fees").textContent = fmt(g.fees);
     $("floating").textContent = sg(fl, 3); $("floating").className = "tile-v mono " + cls(fl);
@@ -210,28 +412,50 @@
     $("symtabs").innerHTML = SYM.map((s) => '<button data-s="' + s + '" class="' + (s === activeSym ? "on" : "") + '">' + s + "</button>").join("");
     $("tftabs").innerHTML = TF.map((t) => '<button data-t="' + t + '" class="' + (t === activeTf ? "on" : "") + '">' + TFL[t] + "</button>").join("");
   }
-  function pick(s) { if (!s || s === activeSym) return; activeSym = s; buildTabs(); renderTicks(); loadCandles(true).then(overlay).catch(() => {}); }
+  function pick(s) { if (!s || s === activeSym) return; activeSym = s; buildTabs(); renderTicks(); syncSubs(); loadCandles(true).then(overlay).catch(() => {}); }
   document.addEventListener("click", (e) => {
     const b = e.target.closest("[data-s]"); if (b) return pick(b.dataset.s);
     const t = e.target.closest("[data-t]"); if (t) { activeTf = t.dataset.t; buildTabs(); loadCandles(true).then(overlay).catch(() => {}); }
   });
 
   function renderAll() { if (!snap) return; renderTiles(); renderTicks(); renderOpen(); renderTrends(); renderTrades(); }
-  async function fast() {
+  function tickClock() {
     $("clock").textContent = new Date().toLocaleTimeString("zh-CN", { hour12: false, timeZone: "Asia/Shanghai" }) + " 北京";
-    try { await loadPrices(); $("liveDot").classList.add("on"); } catch (_) { $("liveDot").classList.remove("on"); }
+  }
+  async function refreshCandles() {
     try { await loadCandles(false); } catch (_) {}
-    renderAll();
   }
   async function slow() {
     const s = await loadSnap();
-    if (s) { const changed = !snap || s.generatedAtMs !== snap.generatedAtMs; snap = s; snapAt = Date.now(); if (s.symbols) SYM = s.symbols; if (s.symbols && document.getElementById("symCount")) document.getElementById("symCount").textContent = s.symbols.length; if (changed) { renderBT(); renderLogs(); overlay(); renderAll(); } }
-    $("liveLabel").textContent = snap ? "行情实时 · 账本 " + (snap.generatedAt || "").slice(11) : "账本连接中";
+    if (s) {
+      const changed = !snap || s.generatedAtMs !== snap.generatedAtMs;
+      snap = s; snapAt = Date.now();
+      const prevSyms = SYM.join(",");
+      SYM = DISPLAY_SYMS.slice();
+      // 只展示指定币种，不把股票永续或其它持仓币加进行情栏
+      ((s.open) || []).forEach((p) => { if (p && p.symbol && DISPLAY_SYMS.indexOf(p.symbol) >= 0 && SYM.indexOf(p.symbol) < 0) SYM.push(p.symbol); });
+      if (SYM.join(",") !== prevSyms) buildTabs();
+      seedFromSnap(s);
+      syncSubs();
+      if (changed) { renderBT(); renderLogs(); overlay(); renderAll(); }
+      else renderAll();
+    }
+    setStatus();
   }
   if ($("tickFind")) $("tickFind").addEventListener("input", () => renderTicks());
   buildTabs(); ensureChart();
   loadCandles(true).catch(() => {});
-  slow(); fast();
-  setInterval(fast, cfg.pollMs || 2000);
-  setInterval(slow, cfg.snapMs || 5000);
+  tickClock();
+  setInterval(tickClock, 1000);
+  slow();
+  connectWS();
+  refreshCandles();
+  setInterval(refreshCandles, 15000);
+  setInterval(slow, cfg.snapMs || 10000);
+  setInterval(heartbeat, 1000);
+  window.addEventListener("online", () => {
+    if (!ws) { if (reconnectTimer) { clearTimeout(reconnectTimer); reconnectTimer = null; } connectWS(); }
+    slow();
+  });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) { heartbeat(); slow(); } });
 })();
