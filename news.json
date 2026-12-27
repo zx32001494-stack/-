@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 02:35",
- "generatedAtMs": 1798396507475,
- "lastAttempt": "2026-12-28 02:35",
- "lastAttemptMs": 1798396507475,
+ "generatedAt": "2026-12-28 03:09",
+ "generatedAtMs": 1798398588266,
+ "lastAttempt": "2026-12-28 03:09",
+ "lastAttemptMs": 1798398588266,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 385
+   "count": 383
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 9,
-  "neutral": 7,
+  "bull": 3,
+  "bear": 7,
+  "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "SEC 与 CFTC 在 CLARITY 法案停滞期间推进加密监管",
+   "url": "https://www.chaincatcher.com/article/2315746",
+   "time": "2026-12-28 03:03",
+   "ts": 1798398229000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+   "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+   "time": "2026-12-28 02:59",
+   "ts": 1798397959000,
+   "source": "The Block",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "数据：若 ETH 跌破 1,527 美元，主流 CEX 累计多单清算强度将达 5.5 亿美元",
    "url": "https://www.chaincatcher.com/article/2315745",
    "time": "2026-12-28 02:30",
@@ -146,24 +164,6 @@
    "time": "2026-12-28 02:00",
    "ts": 1798394400000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "现货 ETF 持续净流出，可能加剧市场对以太坊宏观需求的担忧",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSTNHMjZuVHA0M2ZKcV9mU0g1aDI0S2FSWk1SVmZsODlCdDVzSE00akdNTHNLMzM0UU1NWUJyeXE0RG5VcVpCbXdlWEg0WEF1ZGZ4N1QwX3hwWVRySWpVcmF6QVVxVkxWRzdITnBQV215alo2OERNQldReEh5SDJVOU9pUWxoWXVMSjM5eDlvaVNhVVRE?oc=5",
-   "time": "2026-12-28 00:43",
-   "ts": 1798389822000,
-   "source": "Google News · Traders Union",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14bi1kLTEyWHBRY01lMkowZk5OUVV4dWpRQ2Myd2F1eEtZVjhaT3Y4UF8tNDVIY3BNMlk5Z3lZUTFMSkhZcTd4Si1aYVVzRHVWMElWdWpJOFAxMlo5dFlnUHQ3OVJ0ZDFzRm1sRi1RY2t0OTJqWUsxbGV0YlVudw?oc=5",
-   "time": "2026-12-28 00:12",
-   "ts": 1798387931000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -276,19 +276,19 @@
    "kind": "news"
   },
   {
+   "title": "数据：三个新地址从 Coinbase 提出 27.3 万枚 VVV",
+   "url": "https://www.chaincatcher.com/article/2315718",
+   "time": "2026-12-27 17:27",
+   "ts": 1798363620000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
    "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
    "time": "2026-12-27 03:09",
    "ts": 1798312196000,
-   "source": "The Block",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
-   "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-   "time": "2026-12-27 02:12",
-   "ts": 1798308759000,
    "source": "The Block",
    "judge": "偏空",
    "kind": "news"
