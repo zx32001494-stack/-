@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 06:53",
- "generatedAtMs": 1798498431153,
- "lastAttempt": "2026-12-29 06:53",
- "lastAttemptMs": 1798498431153,
+ "generatedAt": "2026-12-29 07:10",
+ "generatedAtMs": 1798499422209,
+ "lastAttempt": "2026-12-29 07:10",
+ "lastAttemptMs": 1798499422209,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 438
+   "count": 440
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "新地址从 Coinbase 提出约 16.85 万枚 VVV，价值约 574 万美元",
+   "url": "https://www.chaincatcher.com/article/2315976",
+   "time": "2026-12-29 07:04",
+   "ts": 1798499083000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "ZachXBT追踪到与数据勒索组织有关的1亿美元比特币",
@@ -281,15 +290,6 @@
    "time": "2026-12-29 01:39",
    "ts": 1798479589000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "今日加密新闻：Nomura将出售加密业务部门，比特币ETF吸金2.82亿美元",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03SDZYMGxmMDJDc3ZoVmZQWVRPVlJHdllBOTJUUE04aFdlWTc3alJ0OHlVUmVBbG5YZE55S2l4TzhPbkYxUkp3dFZDZzRyOWFobUhid0lqRGlCVlVXYlBObHJQVXhDQWhja0t2SFhTblMzRlZFMVZWN2FfMkhHOFU?oc=5",
-   "time": "2026-12-29 00:07",
-   "ts": 1798474046000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   }
