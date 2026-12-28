@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 21:37",
- "generatedAtMs": 1798465066093,
- "lastAttempt": "2026-12-28 21:37",
- "lastAttemptMs": 1798465066093,
+ "generatedAt": "2026-12-28 22:00",
+ "generatedAtMs": 1798466419568,
+ "lastAttempt": "2026-12-28 22:00",
+ "lastAttemptMs": 1798466419568,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 7,
-  "bear": 6,
+  "overall": "偏多",
+  "bull": 8,
+  "bear": 5,
   "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "Vietnam grants first crypto exchange license to SCEX",
+   "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-28 21:48",
+   "ts": 1798465721000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Tom Lee：对2027年ETH持乐观态度，优化股东回报是优先事项",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xLWhnSHJCNWJ5aFJoeTR1WXdPV0J5cTlrVFcwY2pWUnU0ZkVDek45OUwtRTU5Q2E2Y25DaXo0NGdUZDBoTVN5R2VhM2pBQm1yUTE2NWx3?oc=5",
+   "time": "2026-12-28 21:44",
+   "ts": 1798465488000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Ethena 将 USAT 纳入 USDe 抵押与赎回资产",
+   "url": "https://www.chaincatcher.com/article/2315936",
+   "time": "2026-12-28 21:40",
+   "ts": 1798465232000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：AguilaTrades 开设价值约 485 万美元 BTC 多单",
+   "url": "https://www.chaincatcher.com/article/2315935",
+   "time": "2026-12-28 21:35",
+   "ts": 1798464945000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BitMine上周增持1106枚ETH，持仓总量至611.7万枚，已达总量5%目标",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QcThVWklOWklEX2NiYi1LcWNQX0hJd1NzQ0E0V3JDajRBUU85bk9zcDl6U3lYQVVfdzNmdmF2dFgyV3dLQndoQnJHRWItQWpEOTNZX1l3?oc=5",
+   "time": "2026-12-28 21:35",
+   "ts": 1798464942000,
+   "source": "Google News · BlockBeats",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "BitMine 上周增持 1106 枚 ETH，并斥资约 2700 万美元回购股票",
    "url": "https://www.chaincatcher.com/article/2315934",
    "time": "2026-12-28 21:34",
@@ -151,10 +196,10 @@
   },
   {
    "title": "Strive增持94枚比特币 总持仓增至4.44 万枚",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFWFhuYUREVmJWZEdZSExlZDVKNnExNndlbV9mOFVGNVFKdUdXLVpGZlBick9vSFFfcmdSVmRHQjMwa0Y5WWI0ZV9KQnFtV3pIcDJJVFNkUnFUZFJjV0VRWjNR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHVKQXNNcnhKZ08yYWVXZ19ZVkdGNE5ZdFFIdEN2MG1ORS1pM3ROUGxxQWJfdUhjZkNjSWdsZFZESmpOS2hkcE9Vdk80aUgySTAyQVhkelRuVTRWT0dsX2Z1TFA1Q2Z0ZFR3c1pZbE43U00za21ZTms5NXpidS02Z1NBZTJxeG81?oc=5",
    "time": "2026-12-28 21:21",
    "ts": 1798464104000,
-   "source": "Google News · 观点网",
+   "source": "Google News · 搜狐网",
    "judge": "偏多",
    "kind": "news"
   },
@@ -240,55 +285,10 @@
    "kind": "news"
   },
   {
-   "title": "分析师：12 月五大 CEX 比特币现货成交量较 7 月低点增长 74.1%，但卖压仍持续",
-   "url": "https://www.chaincatcher.com/article/2315928",
-   "time": "2026-12-28 20:44",
-   "ts": 1798461883000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密货币股票盘前下跌，比特币因芯片出口限制担忧而回落 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aS044RVJqLUhiNS13VTZ1dUxkM1k3Y1kxby1kWXlpTE1uSTdTWWUyeE5MMko5RmpFNGppOXVVNGVmNnBENFp2YTRTMlppWEVaSkJQa3hPY0M2VkFKalc5R19FaDFYY0s1OWRlT1U2WHE?oc=5",
-   "time": "2026-12-28 20:42",
-   "ts": 1798461720000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "2026 山寨币生存报告｜86 个币超一半腰斩，跑赢比特币全靠 HYPE",
-   "url": "https://www.chaincatcher.com/article/2315926",
-   "time": "2026-12-28 20:30",
-   "ts": 1798461040000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸从 Kraken 提出 5043 枚 ETH，约合 776 万美元",
-   "url": "https://www.chaincatcher.com/article/2315924",
-   "time": "2026-12-28 20:14",
-   "ts": 1798460074000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Can crypto self-custody survive the next decade?",
    "url": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 20:00",
    "ts": 1798459200000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-   "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-28 19:39",
-   "ts": 1798457987000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
