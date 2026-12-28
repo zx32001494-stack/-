@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 08:43",
- "generatedAtMs": 1798418631183,
- "lastAttempt": "2026-12-28 08:43",
- "lastAttemptMs": 1798418631183,
+ "generatedAt": "2026-12-28 08:53",
+ "generatedAtMs": 1798419235300,
+ "lastAttempt": "2026-12-28 08:53",
+ "lastAttemptMs": 1798419235300,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 384
+   "count": 386
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 9,
-  "neutral": 7,
+  "bear": 8,
+  "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "燕郊大病家庭配捐诈骗案开庭：被告称七成赃款用于购买比特币",
+   "url": "https://www.chaincatcher.com/article/2315768",
+   "time": "2026-12-28 08:42",
+   "ts": 1798418575000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "早报｜比特币过去 24 小时下跌 0.1%；万事达卡完成对 BVNK 最高 18 亿美元收购",
@@ -273,15 +282,6 @@
    "ts": 1798377114000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "FBI 将逾 4 亿美元加密资产盗窃归因于 FaceStealer，调查显示朝鲜黑客曾入侵至少 5 名币安员工",
-   "url": "https://www.chaincatcher.com/article/2315734",
-   "time": "2026-12-27 21:11",
-   "ts": 1798377109000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
