@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 10:47",
- "generatedAtMs": 1798426075392,
- "lastAttempt": "2026-12-28 10:47",
- "lastAttemptMs": 1798426075392,
+ "generatedAt": "2026-12-28 10:59",
+ "generatedAtMs": 1798426752890,
+ "lastAttempt": "2026-12-28 10:59",
+ "lastAttemptMs": 1798426752890,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 395
+   "count": 394
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 5,
-  "neutral": 11,
+  "bull": 1,
+  "bear": 7,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Bitget UEX 日报｜特朗普改口不签署芯片法案但允许其生效，BTC冲高回落，美股今晚复市（2026年12月28日）",
+   "url": "https://www.chaincatcher.com/article/2315807",
+   "time": "2026-12-28 10:54",
+   "ts": 1798426448000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "韩国教保生命：完成稳定币保险金支付安全测试，可自动识别并拦截异常交易",
+   "url": "https://www.chaincatcher.com/article/2315806",
+   "time": "2026-12-28 10:53",
+   "ts": 1798426380000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Fidelity 持有比特币储备公司 Strive 1224 万股，价值 1.44 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315804",
+   "time": "2026-12-28 10:47",
+   "ts": 1798426069000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：巨鲸质押近 3 年 ETH 赎回 1.53 万枚转入 Kraken，亏损 1548 万美元",
@@ -237,33 +264,6 @@
    "ts": 1798418930000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "燕郊大病家庭配捐诈骗案开庭：被告称七成赃款用于购买比特币",
-   "url": "https://www.chaincatcher.com/article/2315768",
-   "time": "2026-12-28 08:42",
-   "ts": 1798418575000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 跌势 425 天创史最长，跌幅 68% 居次深",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSE52TWdQbjVmSm9Jc1RsaEc4NGN0YV9peWhDdkJURkdpcklTbHRxWVd5VVRWckFaMk00Y1JtcWFxQmFSRmVsU2xiVElLVUM0RTJMWFhwdnB4ZkU4ajJMa0RoQkVCWGJwZFNxV3Z4QXJDanVObWlfcFI5MlFPZUV0a2oyaE9yR3JmSTNab3NDUW8?oc=5",
-   "time": "2026-12-28 08:31",
-   "ts": 1798417884000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 稳守 5 万关口，ETF 圣诞净流入 2.8 亿，美联储纪要定调 2027 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBENngwN3d6YUNkVm5ZTlVfQXBpWExHZkVHSW9KaWwtVjZzZFNVX1BNajZuYldFbmhRQmlhSTVMZW1NSEhOb1BNZjJTaUk5TW9CZGlDSktNODdscDQzaHBQMFRhekRETUR1ZkV2RnNHQVU?oc=5",
-   "time": "2026-12-28 08:31",
-   "ts": 1798417860000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏多",
    "kind": "news"
   },
   {
