@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 18:24",
- "generatedAtMs": 1798453476398,
- "lastAttempt": "2026-12-28 18:24",
- "lastAttemptMs": 1798453476398,
+ "generatedAt": "2026-12-28 18:40",
+ "generatedAtMs": 1798454439860,
+ "lastAttempt": "2026-12-28 18:40",
+ "lastAttemptMs": 1798454439860,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 414
+   "count": 418
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 其他",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "数据：若 BTC 突破 50,667 美元，主流 CEX 累计空单清算强度将达 10.06 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315907",
+   "time": "2026-12-28 18:30",
+   "ts": 1798453827000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美国恐进一步收紧芯片出口限制！比特币再次失守5万美元，加密市场拉响警报",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82TFFNY0NiY3I0XzRBdmpzS0duRVowYnJ6V1BsSU1PUWUwV29vZ1lZYkI1X1FQMDlMdzhRNlBjZF9MZUluVkFRa2IwaWJRcktjWTVFbTRsQVNHVjRDN2txNTBESVppeWJBMENCWU56LWJ6WllsbmI4MA?oc=5",
+   "time": "2026-12-28 18:28",
+   "ts": 1798453690000,
+   "source": "Google News · FX168财经",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "从美股永续合约到 AI 交易，解读 OKX 2026 年度数据背后的市场变化",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaXQ3MnF5aTVPXzgxcTNsQjRuVDl5RVpCRVdXcGxSazBLcGxFTWtNeENvWWRxQnRCNGZLRG5VcXJ6d3RIZHhNLTVWLVEyVk5fejM0Xzc1WHJVZWVDX3VVS2xZZlRXVXRLazdJRnQzcFVwLWhaWmF1Rmo1cDRpb21rS3d5bkVtWTFmcWRrb3ludnYwZ01F?oc=5",
+   "time": "2026-12-28 18:23",
+   "ts": 1798453380000,
+   "source": "Google News · 吴说",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "分析师：比特币本轮熊市累计已实现亏损达 2920 亿美元，创历史新高",
@@ -258,38 +285,11 @@
    "kind": "news"
   },
   {
-   "title": "已倒闭交易所Mt. Gox转移$16亿比特币，结束六个月的沉寂",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakdkLUVDSFNKTEt3Q2p6M2xQdkdzSEhadDhFcDZ1dmh2djZCUUNfanZCYkRuQ21MSmkxRDVva2c3VmRxSXB5LUlyOFBBUUFWTHNYWDRnV3ZxNG9fcTVsYk1sZjZ2MThjc00zSEFPNUZtb01idEZmTmVBYUhtamJOb3BFU19CRFJ4R2YyaHRVWW9KMENQN3o0?oc=5",
-   "time": "2026-12-28 16:35",
-   "ts": 1798446930000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "已倒闭的交易所Mt. Gox在沉寂六个月后转移价值16亿美元的比特币",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0MzNkZVV0NIcjYwZXZWSEdDM1FsZjRRb2RBVl96MDEtY2tqVkZ4SHR1TGcyMUt6N0dMUU1TaDltdkxjNnhjdG5vbnNVaWlTcHZ1ZGdjQ19WanBIb05aWlhjbXZmYWlpRnFVQUtTYWd1U2M1cVp4eE9LWUNpVFpETDJlTTdjcEF6TTN0cVI2WnVZWWxXUm5rR3JRS3ZScjd4RXhQcDI1eHVTVHFwVTdidVJ1MjhNMjlCSTJNUQ?oc=5",
-   "time": "2026-12-28 16:35",
-   "ts": 1798446930000,
-   "source": "Google News · CoinDesk",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "China warns of crypto mining malware targeting AI developers",
    "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 16:33",
    "ts": 1798446825000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Solana 30 日稳定币借贷规模达 218.7 亿美元，上周市占率升至 92%",
-   "url": "https://www.chaincatcher.com/article/2315883",
-   "time": "2026-12-28 16:31",
-   "ts": 1798446695000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   }
