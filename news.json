@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 16:51",
- "generatedAtMs": 1798447879831,
- "lastAttempt": "2026-12-28 16:51",
- "lastAttemptMs": 1798447879831,
+ "generatedAt": "2026-12-28 17:12",
+ "generatedAtMs": 1798449170472,
+ "lastAttempt": "2026-12-28 17:12",
+ "lastAttemptMs": 1798449170472,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 412
+   "count": 408
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 6,
-  "neutral": 12,
+  "bear": 4,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "比特币换护照试验为何失败",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc3M0OVF2VmlOT1hoT3BpdmQ3OEt6MlJfWDVCajY2TzlEajByUXZiNGdWZDFOdm9SYXI3Tm10Zzk3S0RNLUU2dlZkdE1vS05MNWI2NzBJUmhVcXl2TE44bXJtODJHWmJIM3VqTkY0RFo3a1dUY2QwUjVpNEUxNWFUUllGV2FMcmdJ?oc=5",
+   "time": "2026-12-28 16:40",
+   "ts": 1798447203000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "已倒闭交易所Mt. Gox转移$16亿比特币，结束六个月的沉寂",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakdkLUVDSFNKTEt3Q2p6M2xQdkdzSEhadDhFcDZ1dmh2djZCUUNfanZCYkRuQ21MSmkxRDVva2c3VmRxSXB5LUlyOFBBUUFWTHNYWDRnV3ZxNG9fcTVsYk1sZjZ2MThjc00zSEFPNUZtb01idEZmTmVBYUhtamJOb3BFU19CRFJ4R2YyaHRVWW9KMENQN3o0?oc=5",
+   "time": "2026-12-28 16:35",
+   "ts": 1798446930000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "已倒闭的交易所Mt. Gox在沉寂六个月后转移价值16亿美元的比特币",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0MzNkZVV0NIcjYwZXZWSEdDM1FsZjRRb2RBVl96MDEtY2tqVkZ4SHR1TGcyMUt6N0dMUU1TaDltdkxjNnhjdG5vbnNVaWlTcHZ1ZGdjQ19WanBIb05aWlhjbXZmYWlpRnFVQUtTYWd1U2M1cVp4eE9LWUNpVFpETDJlTTdjcEF6TTN0cVI2WnVZWWxXUm5rR3JRS3ZScjd4RXhQcDI1eHVTVHFwVTdidVJ1MjhNMjlCSTJNUQ?oc=5",
    "time": "2026-12-28 16:35",
@@ -222,6 +240,15 @@
    "kind": "news"
   },
   {
+   "title": "以太坊价格预测：古巴局势升级，$1.5K支撑位面临考验",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaDNKYVVzTDdPNTFHX1hSc1VIWmNyZjhzRVhnXzRRY1JXXzBUQ1FHY0gzX1RyZXg0VzMtTmRrbDBDTHN5YUY4MG55UUxZNzVyYzd0YUxtMmFESU5NUGRwYm40eG56RGM2TTJjd0hvMmxvWGlfSzMtenUwSUFGeEplakc5QmIzSXdXTHRVSnRsN1B1dWNxa0xvN193dTg0MVV1XzJuZA?oc=5",
+   "time": "2026-12-28 15:48",
+   "ts": 1798444100000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "RevShare 披露 Solana 金库 CPI 漏洞细节，涉 599 笔攻击交易，永久锁仓流动性安全",
    "url": "https://www.chaincatcher.com/article/2315871",
    "time": "2026-12-28 15:47",
@@ -237,33 +264,6 @@
    "ts": 1798443761000,
    "source": "Google News · Moomoo",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Upbit 恢复以太坊网络 XCN 充提，此前因疑似安全事件暂停服务",
-   "url": "https://www.chaincatcher.com/article/2315870",
-   "time": "2026-12-28 15:40",
-   "ts": 1798443640000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Li.Fi 提醒 Lifinity 用户 USDC 索赔截止日期为 12 月 31 日",
-   "url": "https://www.chaincatcher.com/article/2315869",
-   "time": "2026-12-28 15:30",
-   "ts": 1798443029000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 跌破 48000 美元",
-   "url": "https://www.chaincatcher.com/article/2315865",
-   "time": "2026-12-28 15:10",
-   "ts": 1798441848000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
