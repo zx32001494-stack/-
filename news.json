@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 09:24",
- "generatedAtMs": 1798421051390,
- "lastAttempt": "2026-12-28 09:24",
- "lastAttemptMs": 1798421051390,
+ "generatedAt": "2026-12-28 09:34",
+ "generatedAtMs": 1798421658634,
+ "lastAttempt": "2026-12-28 09:34",
+ "lastAttemptMs": 1798421658634,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 6,
+  "bull": 2,
+  "bear": 5,
   "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "AI 丰裕冲击债务货币，Bitcoin 或成唯一不会被稀释的财富锚",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zVjY4ZFZWZ1ZXSmFlV0h2X1ZJemdOYnNEajVwQ1dfVGFWZmVzSzFkNW5BT3JtUFpaZkI4UFNSNldTS0FTdVpDczJVUU5hcXFqRnZjR2ZuWQ?oc=5",
+   "time": "2026-12-28 09:30",
+   "ts": 1798421452000,
+   "source": "Google News · ChainCatcher",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "全球金融基建遭 AI 黑客攻击，加密共识被指更具韧性",
+   "url": "https://www.chaincatcher.com/article/2315785",
+   "time": "2026-12-28 09:21",
+   "ts": 1798420867000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "24H热门币种与要闻｜比特币熊市持续425天创历史最长记录；特朗普称不会签署出口管制法案（12月28日）",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pYmtHUFJ1c1ZvWVY2NlpuXzNZOVUwZUFDR1dkVUwtMnMyUWRqY1pnMGotMzdiV0RRQmV4QVgzWDc0RVQxdkw4bUh6dnh4RzNiYkhEZA?oc=5",
    "time": "2026-12-28 09:18",
@@ -195,11 +213,29 @@
    "kind": "news"
   },
   {
-   "title": "巨鲸 3 亿美元 BTC 换 ETH，83.5% 质押",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2VpY2xHdUVYRG9tTkNHMzJ4aGtHeGs4REdzeFBxYXgwalRQcEFRQzdtUVZ5X1R0U0R4dlZQQXJ0Tkk4OVRQYWM4Z25rSWt2a0dqdHZsMmNDUXJBWjZHQWNJbWZrb0tmQzVrbS1GbjJrYWtwbHREc0x2aTlSSnRLcDJRd1hWT1hBWVEtVWVvQmQ3QWV1OEE?oc=5",
+   "title": "BTC 稳守 5 万关口，ETF 圣诞净流入 2.8 亿，美联储纪要定调 2027 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBENngwN3d6YUNkVm5ZTlVfQXBpWExHZkVHSW9KaWwtVjZzZFNVX1BNajZuYldFbmhRQmlhSTVMZW1NSEhOb1BNZjJTaUk5TW9CZGlDSktNODdscDQzaHBQMFRhekRETUR1ZkV2RnNHQVU?oc=5",
+   "time": "2026-12-28 08:31",
+   "ts": 1798417860000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "SBI 开放 JPYSC 以太坊转账，1 月 6 日上线 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fWG9wU25XOHYxWl90eDMtS0s3dEsyUS1FQ1hsVl9jTlZxSDROQ2RjaGlFZ0lENldTZTJnSFhDRXM1a1RfVXA2TVZTSG5EUURVLVdEQTMxdVJkZGhub1VfY19wMFRLX3hvaWRuYVVjbEE?oc=5",
    "time": "2026-12-28 08:28",
-   "ts": 1798417710000,
-   "source": "Google News · 富途牛牛",
+   "ts": 1798417680000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "巨鲸 3 亿美元 BTC 换 ETH，83.5% 质押 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vRU80Z1ROcExDWGNULWtKRENkUDdFVGQ4TExPck9oeUdRU3F4Z3dXd2ZqYkRmR0tHNkVtRzQ1dVlpeWp0V19EbEZneW9LXzlTTnFnMkRFTWl0TkNobVVvWTBFWjF0Y1BOdVdfS1ZYRG0?oc=5",
+   "time": "2026-12-28 08:28",
+   "ts": 1798417680000,
+   "source": "Google News · 英为财情 Investing.com",
    "judge": "中性",
    "kind": "news"
   },
@@ -222,47 +258,11 @@
    "kind": "news"
   },
   {
-   "title": "数据：BTC 跌破 49000 美元",
-   "url": "https://www.chaincatcher.com/article/2315757",
-   "time": "2026-12-28 07:33",
-   "ts": 1798414391000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币挖矿难度下调 5.9%，2026 年或成史上首次年度下降",
-   "url": "https://www.chaincatcher.com/article/2315752",
-   "time": "2026-12-28 05:25",
-   "ts": 1798406732000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
    "time": "2026-12-28 05:20",
    "ts": 1798406435000,
    "source": "The Block",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Binance 将停止 Scroll 网络充提，用户需提前转移资产",
-   "url": "https://www.chaincatcher.com/article/2315750",
-   "time": "2026-12-28 04:55",
-   "ts": 1798404925000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "USDC 在 Solana 稳定币市场份额跌破 50%",
-   "url": "https://www.chaincatcher.com/article/2315749",
-   "time": "2026-12-28 04:51",
-   "ts": 1798404668000,
-   "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
   },
