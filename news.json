@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 14:48",
- "generatedAtMs": 1798440509029,
- "lastAttempt": "2026-12-28 14:48",
- "lastAttemptMs": 1798440509029,
+ "generatedAt": "2026-12-28 15:09",
+ "generatedAtMs": 1798441778168,
+ "lastAttempt": "2026-12-28 15:09",
+ "lastAttemptMs": 1798441778168,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+   "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+   "time": "2026-12-28 15:01",
+   "ts": 1798441302000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：ETH 跌破 1550 美元",
    "url": "https://www.chaincatcher.com/article/2315859",
    "time": "2026-12-28 14:43",
@@ -204,6 +213,15 @@
    "kind": "news"
   },
   {
+   "title": "特朗普为对华芯片限制措施铺路，比特币跌破4.85万美元",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR1luNDd2azlFOXJuTTQ1Z1FkMUtsS1FXT2ktSC1QdXBuRjRHWmxEaWtUdVlNeW8yZlpXUGNOTXAxbW5OR2VEdE5jdVZqMG1TUVcweHcxN1p2Vm5uVmFTbmFSXzdzd1JPWmRLeE9oREhzSG1kQWN4TWdtODE1NXNWbkdEd1l3cEdGWUxrR2xzRlhvTU4wV1ozd1o2T05XZ25LUS1kQzdaeVZHSzJBOVJfSVFDazVjOGNF?oc=5",
+   "time": "2026-12-28 13:53",
+   "ts": 1798437228000,
+   "source": "Google News · CoinDesk",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "比特币挖矿难度将迎来2009年推出以来的首次年度下降",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU1pkVS05RDgxYzkwSDJDaC1obTg3ZnYyVXhVREIzdHFfRjM0V1A5UUU0Sm9NLTZKakV1emoyMWtwbFMtUkVsa2hJWHY4XzkzLXpaYmxvQmVkXzU2Rnk2ajFSRmJlc09IZ1ZUZmJOOU05VE9yNGZkc1VzNHduRWRVdzdXS3BJd0NRMmxkaUFJY0pvdVNZNzJoQjNBWUplY01xSGY1YU5UN3Bmdw?oc=5",
    "time": "2026-12-28 13:24",
@@ -231,7 +249,7 @@
    "kind": "news"
   },
   {
-   "title": "比特币挖矿难度或迎来2009年比特币问世以来首次年度下降",
+   "title": "比特币挖矿难度有望录得2009年上线以来首次年度下降",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR0lESndYdmxTT1JTSW5HX2c2NzJKNURmaFZYbkNEY3Ytd2xQYkNlRU5JdkFDanJFQmJHLUFNcXpqVVplakRUU19jeVhGVld0X25HajlfdThKSHRIS0Y0ZV8zdzZyQ0JoejVGcEQtQ2s0SkZ0aEVBQ3JlRDd2N3lqZ0Zmb29aN3Bsb2xtZUhaOXNscXRUOFIxZ21EWlJDdGJuUlFBS1FHeXRpengwYVEtQ3JMajVlRVF3N1RJamVNUkMxSnByVnN2SQ?oc=5",
    "time": "2026-12-28 13:08",
    "ts": 1798434530000,
@@ -258,15 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币创下熊市最长时间纪录，市场关注年底能否稳住5万美元关口",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SeVNXY3BMaUFLckxWM3BwNW14S0Z2MDdaZDkzSlVndUV4Y012X1hLVFI5S2RPYXY1VlBEWGRKVEozek1sQ00tVHhVMFlGeUNp?oc=5",
-   "time": "2026-12-28 13:03",
-   "ts": 1798434207000,
-   "source": "Google News · 凤凰网",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
    "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 12:50",
@@ -282,15 +291,6 @@
    "ts": 1798428504000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-28 09:41",
-   "ts": 1798422083000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
