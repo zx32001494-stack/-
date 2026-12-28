@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 08:53",
- "generatedAtMs": 1798419235300,
- "lastAttempt": "2026-12-28 08:53",
- "lastAttemptMs": 1798419235300,
+ "generatedAt": "2026-12-28 09:04",
+ "generatedAtMs": 1798419841004,
+ "lastAttempt": "2026-12-28 09:04",
+ "lastAttemptMs": 1798419841004,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 386
+   "count": 390
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 8,
-  "neutral": 8,
+  "bull": 1,
+  "bear": 6,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,56 @@
    "kind": "okx"
   },
   {
+   "title": "韩国 4 家虚拟资产交易所收到 8 起黑客威胁邮件",
+   "url": "https://www.chaincatcher.com/article/2315777",
+   "time": "2026-12-28 08:59",
+   "ts": 1798419589000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "萨尔瓦多拟于 2026 年底前终止 100 万美元加密投资入籍项目",
+   "url": "https://www.chaincatcher.com/article/2315775",
+   "time": "2026-12-28 08:57",
+   "ts": 1798419422000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "贝莱德比特币 ETF 空头仓位创纪录，两周增 55%",
+   "url": "https://www.chaincatcher.com/article/2315774",
+   "time": "2026-12-28 08:56",
+   "ts": 1798419384000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "疑似 Metaplanet 关联钱包 19 天接收 6210 枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2315773",
+   "time": "2026-12-28 08:50",
+   "ts": 1798419009000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "燕郊大病家庭配捐诈骗案开庭：被告称七成赃款用于购买比特币",
    "url": "https://www.chaincatcher.com/article/2315768",
    "time": "2026-12-28 08:42",
    "ts": 1798418575000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BTC 跌势 425 天创史最长，跌幅 68% 居次深",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSE52TWdQbjVmSm9Jc1RsaEc4NGN0YV9peWhDdkJURkdpcklTbHRxWVd5VVRWckFaMk00Y1JtcWFxQmFSRmVsU2xiVElLVUM0RTJMWFhwdnB4ZkU4ajJMa0RoQkVCWGJwZFNxV3Z4QXJDanVObWlfcFI5MlFPZUV0a2oyaE9yR3JmSTNab3NDUW8?oc=5",
+   "time": "2026-12-28 08:31",
+   "ts": 1798417884000,
+   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   },
@@ -155,15 +200,6 @@
    "time": "2026-12-28 08:00",
    "ts": 1798416022000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "香港比特币ETF大盘点！ 管理费比较与5大投资注意清单｜ETF教室",
-   "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQdjNUZW5GQnprVnlPTmozNWlOdWt1T0RnZUZkWGk3c1BUM0lTSnpzZWtMeVZrN1J1cmk5Sl93Y05RREhwUWxKX1dUeWl3ZUJPVnZTUzF1Zm01T2dOV056MGJ5UTJpSkJMQlJiT0s0UlNkdjR3aUQ2aXJBMXhxckMyUDFLOWVTbC1zSGlJYmRaWVJPdG1yUzF2eFF4aGlqNFNyazhaUGhMQjRtNXQwZ3pMQVlQbmNRTk54U2xrMDZXZHNpX1FfREJPUFFFTXhqNnh5VXV5aXZNN0ZWYzREb083aWJkMmZ4RHNMdVpyYWk4NHVmRGlZbWhzS3pBaUJlaHlLTTZ4ZHdaS3kwYXFGZ1lMVkUyd3VOLXRRVTRqb212QjItY0dUTEp4VXk1Umc0TkozOVlhbWNJdXhMYkMyTGI4LTQ4VkVrN2t6NDZ3ZUl1c1dFcFlYNmJjZnB1ZDRKMmJnRkxqR001X3lZQXZUQ18zR0JjS2hOaGduT2JTNkNuX19ubUFkQk81M1lwZTFVZDhKM2h5dlVEX09NUQ?oc=5",
-   "time": "2026-12-28 08:00",
-   "ts": 1798416000000,
-   "source": "Google News · 香港01",
    "judge": "中性",
    "kind": "news"
   },
@@ -246,42 +282,6 @@
    "ts": 1798394400000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "香港某 AI 公司创办人尖沙咀酒店坠楼身亡，据称曾因 ETF 投资亏损约 1 亿港元",
-   "url": "https://www.chaincatcher.com/article/2315742",
-   "time": "2026-12-27 23:27",
-   "ts": 1798385264000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "调查人员揭示 Coinbase 盗币细节：攻击者利用自动化脚本反复提取账户 99% 余额",
-   "url": "https://www.chaincatcher.com/article/2315738",
-   "time": "2026-12-27 21:57",
-   "ts": 1798379859000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Arthur Hayes：除非 SHA-256 被攻破，否则不会因量子计算威胁抛售比特币",
-   "url": "https://www.chaincatcher.com/article/2315736",
-   "time": "2026-12-27 21:28",
-   "ts": 1798378123000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Strive CEO：或于下周披露 BTC 增持数据",
-   "url": "https://www.chaincatcher.com/article/2315735",
-   "time": "2026-12-27 21:11",
-   "ts": 1798377114000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
