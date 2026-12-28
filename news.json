@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 23:18",
- "generatedAtMs": 1798471105320,
- "lastAttempt": "2026-12-28 23:18",
- "lastAttemptMs": 1798471105320,
+ "generatedAt": "2026-12-28 23:28",
+ "generatedAtMs": 1798471711018,
+ "lastAttempt": "2026-12-28 23:28",
+ "lastAttemptMs": 1798471711018,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 425
+   "count": 426
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 6,
+  "bull": 4,
   "bear": 5,
-  "neutral": 13,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "富达ETF地址从Coinbase接收2,607.73枚BTC，价值约1.265亿美元",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UWHM3NElXN0g4cjd4ODktU2dvZzV3dFN1VERjUTZaRVZzOFpaZTcwSjRDLTZTSl9hS2hOd1dLQ1VSaTVrdGZHUzI4Vk5jNUwxQ2lneTFB?oc=5",
+   "time": "2026-12-28 23:19",
+   "ts": 1798471167000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：富达相关地址从 Coinbase 收到约 2607.73 枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2315954",
+   "time": "2026-12-28 23:18",
+   "ts": 1798471124000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Delphi Digital：加密应用收入占比已达 70%，超过底层区块链的两倍",
+   "url": "https://www.chaincatcher.com/article/2315953",
+   "time": "2026-12-28 23:16",
+   "ts": 1798470984000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币ETF平安夜吸金2.82亿美元，抵消当周资金流出",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcjhGVTF5U3lxeHpadFdhby1XNmJqVnlVVnhtMUc4LWU2WFl0WXVqdkprNk55UHZHamFjMkRiRUZ5Snpoa0NtYW1ERG02ZlQtZWJSa1UwT1ptVDdYOVF1Qms5elB2ckpHeS13dG9IaXNwMElVNWlRS1BNTW15TWNteGU2aGFXVW4xRHVsVV9jOW8?oc=5",
+   "time": "2026-12-28 23:15",
+   "ts": 1798470900000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Dragonfly 合伙人发布 2027 年加密市场预测：BTC 年末或达 8 万美元，山寨币表现有望跑赢",
@@ -249,47 +285,11 @@
    "kind": "news"
   },
   {
-   "title": "Parallel Finance 遭攻击，池内剩余约 1.07 万枚 USDT 被盗",
-   "url": "https://www.chaincatcher.com/article/2315933",
-   "time": "2026-12-28 21:19",
-   "ts": 1798463991000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Strive 上周增持 94 枚比特币，累计持仓达 44,444 枚",
-   "url": "https://www.chaincatcher.com/article/2315932",
-   "time": "2026-12-28 21:08",
-   "ts": 1798463321000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy 上周未增持比特币，出售 MSTR 募资 3 亿美元并回购 STRC",
-   "url": "https://www.chaincatcher.com/article/2315931",
-   "time": "2026-12-28 21:06",
-   "ts": 1798463207000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
    "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 21:02",
    "ts": 1798462944000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "AltLayer 推出基于 Anthropic Rattle 语言构建的以太坊执行层客户端 eth-rattle",
-   "url": "https://www.chaincatcher.com/article/2315930",
-   "time": "2026-12-28 20:47",
-   "ts": 1798462073000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   }
