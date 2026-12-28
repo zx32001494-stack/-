@@ -2,7 +2,14 @@
 html,body{max-width:100%;overflow-x:hidden}
 .shell{max-width:1800px;padding:10px 14px 22px;gap:10px;width:100%;box-sizing:border-box}
 .shell>*{min-width:0;max-width:100%;box-sizing:border-box}
-.marquee{display:none}
+.marquee{display:flex;height:38px;border-bottom:1px solid rgba(0,229,255,.45);background:
+  linear-gradient(90deg,rgba(0,229,255,.10),transparent 18%,transparent 82%,rgba(124,92,255,.12)),
+  repeating-linear-gradient(90deg,rgba(0,229,255,.035) 0 1px,transparent 1px 28px),
+  linear-gradient(180deg,rgba(3,14,32,.96),rgba(2,6,18,.92));
+  box-shadow:inset 0 -1px 0 rgba(0,245,160,.35),0 0 24px rgba(0,229,255,.12)}
+.mq-label{letter-spacing:.22em;text-shadow:0 0 10px rgba(0,229,255,.7)}
+.mq-i{border-right-color:rgba(0,229,255,.18)}
+.mq-i b{text-shadow:0 0 8px rgba(0,229,255,.35)}
 .topbar{padding:8px 14px;gap:10px;flex-direction:row;align-items:center}
 .brand{gap:10px}
 .emblem{width:38px;height:38px}
@@ -154,8 +161,7 @@ h1 em{display:inline;font-size:12px;letter-spacing:.12em;margin:0 0 0 6px}
  .radar .sec-t #tickSrc{display:none}
  .radar .cat-tabs{gap:3px}
  .radar input[type=search]{width:90px}
- .tickgrid{display:flex;overflow-x:auto;gap:5px;padding-bottom:3px;scroll-snap-type:x proximity}
- .tk{flex:0 0 112px;scroll-snap-align:start}
+ .tickgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;gap:5px;padding-bottom:0}
 
  .chart-panel{padding:8px}
  .chart-head{display:flex}
