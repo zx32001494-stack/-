@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 12:54",
- "generatedAtMs": 1798433651556,
- "lastAttempt": "2026-12-28 12:54",
- "lastAttemptMs": 1798433651556,
+ "generatedAt": "2026-12-28 13:14",
+ "generatedAtMs": 1798434890820,
+ "lastAttempt": "2026-12-28 13:14",
+ "lastAttemptMs": 1798434890820,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 4,
-  "bear": 4,
-  "neutral": 10,
+  "overall": "偏空",
+  "bull": 3,
+  "bear": 6,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,60 @@
    "kind": "okx"
   },
   {
+   "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
+   "url": "https://www.chaincatcher.com/article/2315839",
+   "time": "2026-12-28 13:07",
+   "ts": 1798434420000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "从 50 多家银企直连遇袭到 Coinbase 被盗，AI 黑客如何打穿自动放行接口？",
+   "url": "https://www.chaincatcher.com/article/2315838",
+   "time": "2026-12-28 13:04",
+   "ts": 1798434296000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Ansem：比特币或将再探 4 万美元低位区间，宏观环境不利于持续强势上涨",
+   "url": "https://www.chaincatcher.com/article/2315837",
+   "time": "2026-12-28 13:02",
+   "ts": 1798434120000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "CryptoQuant作者：比特币熊市已持续425天，创历史最长纪录",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZW9zSlVOQXN5WGlGSWtwN0tQX3dBeXhYWU5rellxY2RkTXRjTzFJNU1rMXBqVm1QaW8tNGF3Y2xHY3dLRUdRbGFURUpvM3JQcnB1NFI2dk80ZW0yRW9SQTlzN2RkSmt1VnlpUkFGcGZIcmpseFh2aTZGcFY3NzNvMDFuUERGazg5STBEYVZ2bXNJdnlNQjBBNG5qaw?oc=5",
+   "time": "2026-12-28 13:00",
+   "ts": 1798434000000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+   "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-28 12:50",
+   "ts": 1798433419000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币2027年重磅预测出炉！最低2.5万，最高超10万 历史高点遥遥无期？",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9STVdfYUJoaHk5dE53Nzcya05hMEVVQlpnNS1PZnVhNDNvTUVFcnF1d2oxRWY1cGdDYXplRzlyaGdZVHdOVTZZdnExUnk4X1JOZGRsZnk2ZmNobVpxTkpGYWtoaktXNkxacWJvYnk5Z1BybU9zVWhaQQ?oc=5",
+   "time": "2026-12-28 12:46",
+   "ts": 1798433193000,
+   "source": "Google News · FX168财经",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：当前加密恐慌贪婪指数为 12，处于极度恐慌状态",
    "url": "https://www.chaincatcher.com/article/2315834",
    "time": "2026-12-28 12:30",
@@ -222,51 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "加密量化师 Bidao：Hyperliquid 持仓约为币安一半",
-   "url": "https://www.chaincatcher.com/article/2315816",
-   "time": "2026-12-28 11:07",
-   "ts": 1798427238000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData：MMT 将于一周后解锁价值约 238 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2315814",
-   "time": "2026-12-28 11:00",
-   "ts": 1798426804000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strive CEO以“2026年最后一个点”暗示年内或将再次买入比特币",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSzZaVHhhTWtWMTg4Z2JzZG03X242SVR6MUJjeTlfRUxrNHY3UXVHUlJna2J4Y0tCb19heDl4RWJaZDNwaGs5ZkZiUW10MnlweEJTZXVhVHpyYWxha1p2SEZNZU90M2xEOWd3LTB1cjdxT21yV3pLWUhWaElUSTBIWlR3cTlJbmtEdGtlN3VSeGxOd2M4UlE?oc=5",
-   "time": "2026-12-28 11:00",
-   "ts": 1798426800000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "加密市场普遍回调，Layer2 板块领跌近 3%",
-   "url": "https://www.chaincatcher.com/article/2315810",
-   "time": "2026-12-28 10:59",
-   "ts": 1798426793000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitdeer 单周产销平衡维持零持仓，Metaplanet 接收 2,272 枚 BTC 价值逾 1.12 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315809",
-   "time": "2026-12-28 10:57",
-   "ts": 1798426666000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
    "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 09:41",
@@ -282,15 +291,6 @@
    "ts": 1798406435000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-   "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-   "time": "2026-12-28 02:59",
-   "ts": 1798397959000,
-   "source": "The Block",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
