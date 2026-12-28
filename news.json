@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 18:50",
- "generatedAtMs": 1798455045705,
- "lastAttempt": "2026-12-28 18:50",
- "lastAttemptMs": 1798455045705,
+ "generatedAt": "2026-12-28 19:04",
+ "generatedAtMs": 1798455877705,
+ "lastAttempt": "2026-12-28 19:04",
+ "lastAttemptMs": 1798455877705,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 418
+   "count": 415
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -285,11 +285,11 @@
    "kind": "news"
   },
   {
-   "title": "比特币换护照试验为何失败",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc3M0OVF2VmlOT1hoT3BpdmQ3OEt6MlJfWDVCajY2TzlEajByUXZiNGdWZDFOdm9SYXI3Tm10Zzk3S0RNLUU2dlZkdE1vS05MNWI2NzBJUmhVcXl2TE44bXJtODJHWmJIM3VqTkY0RFo3a1dUY2QwUjVpNEUxNWFUUllGV2FMcmdJ?oc=5",
-   "time": "2026-12-28 16:40",
-   "ts": 1798447203000,
-   "source": "Google News · Traders Union",
+   "title": "已倒闭交易所Mt. Gox转移$16亿比特币，结束六个月的沉寂",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakdkLUVDSFNKTEt3Q2p6M2xQdkdzSEhadDhFcDZ1dmh2djZCUUNfanZCYkRuQ21MSmkxRDVva2c3VmRxSXB5LUlyOFBBUUFWTHNYWDRnV3ZxNG9fcTVsYk1sZjZ2MThjc00zSEFPNUZtb01idEZmTmVBYUhtamJOb3BFU19CRFJ4R2YyaHRVWW9KMENQN3o0?oc=5",
+   "time": "2026-12-28 16:35",
+   "ts": 1798446930000,
+   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   }
