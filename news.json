@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 09:04",
- "generatedAtMs": 1798419841004,
- "lastAttempt": "2026-12-28 09:04",
- "lastAttemptMs": 1798419841004,
+ "generatedAt": "2026-12-28 09:14",
+ "generatedAtMs": 1798420445315,
+ "lastAttempt": "2026-12-28 09:14",
+ "lastAttemptMs": 1798420445315,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 6,
-  "neutral": 11,
+  "bear": 5,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -186,6 +186,15 @@
    "kind": "news"
   },
   {
+   "title": "巨鲸 3 亿美元 BTC 换 ETH，83.5% 质押",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2VpY2xHdUVYRG9tTkNHMzJ4aGtHeGs4REdzeFBxYXgwalRQcEFRQzdtUVZ5X1R0U0R4dlZQQXJ0Tkk4OVRQYWM4Z25rSWt2a0dqdHZsMmNDUXJBWjZHQWNJbWZrb0tmQzVrbS1GbjJrYWtwbHREc0x2aTlSSnRLcDJRd1hWT1hBWVEtVWVvQmQ3QWV1OEE?oc=5",
+   "time": "2026-12-28 08:28",
+   "ts": 1798417710000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "早报｜比特币过去 24 小时下跌 0.1%；万事达卡完成对 BVNK 最高 18 亿美元收购",
    "url": "https://www.chaincatcher.com/article/2315759",
    "time": "2026-12-28 08:00",
@@ -264,15 +273,6 @@
    "ts": 1798397959000,
    "source": "The Block",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：若 ETH 跌破 1,527 美元，主流 CEX 累计多单清算强度将达 5.5 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315745",
-   "time": "2026-12-28 02:30",
-   "ts": 1798396231000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
