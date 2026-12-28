@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 10:14",
- "generatedAtMs": 1798424078125,
- "lastAttempt": "2026-12-28 10:14",
- "lastAttemptMs": 1798424078125,
+ "generatedAt": "2026-12-28 10:24",
+ "generatedAtMs": 1798424682535,
+ "lastAttempt": "2026-12-28 10:24",
+ "lastAttemptMs": 1798424682535,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -222,6 +222,15 @@
    "kind": "news"
   },
   {
+   "title": "前白宫加密与 AI 主管 David Sacks ： Anthropic 是风险最高的超级智能公司",
+   "url": "https://www.chaincatcher.com/article/2315771",
+   "time": "2026-12-28 08:48",
+   "ts": 1798418930000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "燕郊大病家庭配捐诈骗案开庭：被告称七成赃款用于购买比特币",
    "url": "https://www.chaincatcher.com/article/2315768",
    "time": "2026-12-28 08:42",
@@ -251,15 +260,6 @@
   {
    "title": "SBI 开放 JPYSC 以太坊转账，1 月 6 日上线 提供者 智通财经",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fWG9wU25XOHYxWl90eDMtS0s3dEsyUS1FQ1hsVl9jTlZxSDROQ2RjaGlFZ0lENldTZTJnSFhDRXM1a1RfVXA2TVZTSG5EUURVLVdEQTMxdVJkZGhub1VfY19wMFRLX3hvaWRuYVVjbEE?oc=5",
-   "time": "2026-12-28 08:28",
-   "ts": 1798417680000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "巨鲸 3 亿美元 BTC 换 ETH，83.5% 质押 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vRU80Z1ROcExDWGNULWtKRENkUDdFVGQ4TExPck9oeUdRU3F4Z3dXd2ZqYkRmR0tHNkVtRzQ1dVlpeWp0V19EbEZneW9LXzlTTnFnMkRFTWl0TkNobVVvWTBFWjF0Y1BOdVdfS1ZYRG0?oc=5",
    "time": "2026-12-28 08:28",
    "ts": 1798417680000,
    "source": "Google News · 英为财情 Investing.com",
