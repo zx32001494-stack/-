@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 11:24",
- "generatedAtMs": 1798428297286,
- "lastAttempt": "2026-12-28 11:24",
- "lastAttemptMs": 1798428297286,
+ "generatedAt": "2026-12-28 11:40",
+ "generatedAtMs": 1798429240693,
+ "lastAttempt": "2026-12-28 11:40",
+ "lastAttemptMs": 1798429240693,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 398
+   "count": 400
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 2,
+  "overall": "中性",
+  "bull": 4,
   "bear": 5,
-  "neutral": 11,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+   "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-28 11:28",
+   "ts": 1798428504000,
+   "source": "Cointelegraph",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：巨鲸以 1800 万 USDC 回购 10,973 枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2315823",
+   "time": "2026-12-28 11:27",
+   "ts": 1798428462000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "疑似 Metaplanet 关联钱包两天内收到 7832 枚 BTC，价值约 3.89 亿美元",
    "url": "https://www.chaincatcher.com/article/2315817",
    "time": "2026-12-28 11:08",
@@ -222,6 +240,15 @@
    "kind": "news"
   },
   {
+   "title": "比特币创下熊市最长时间纪录，市场关注年底能否稳住5万美元关口",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWJNcjhoeS1rTUVPcUNQa3ZXU1phbHJVZENXUEdOSnVEelc4M0tNamhHY3QwRXZJT0dHU19nWDZXdkRrbEJpR2w5dUhSQ1ZXV2RVbm93MjlhSEJzTEZEanRxN29uUHVnSVcyX3gwamdsYWx5dUwtVkR1SldnT3JaWGFZc1VNZjRNTC1zbF9sWWUzWXN0cmpN?oc=5",
+   "time": "2026-12-28 10:31",
+   "ts": 1798425060000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "数据：巨鲸质押近 3 年 ETH 赎回 1.53 万枚转入 Kraken，亏损 1548 万美元",
    "url": "https://www.chaincatcher.com/article/2315801",
    "time": "2026-12-28 10:20",
@@ -235,24 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2315797",
    "time": "2026-12-28 10:00",
    "ts": 1798423258000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "UGR 开发者分仓钱包凌晨卖出约 107.5 万枚 UGR 换得 1.1 万枚 SOL，价值 67 万美元",
-   "url": "https://www.chaincatcher.com/article/2315791",
-   "time": "2026-12-28 09:49",
-   "ts": 1798422588000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "RootData 数据：过去 7 日 HashKey Exchange 链上资产净流出 2.95 亿美元，Gemini 净流入 1.36 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315789",
-   "time": "2026-12-28 09:44",
-   "ts": 1798422282000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
@@ -282,15 +291,6 @@
    "ts": 1798397959000,
    "source": "The Block",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "The $10B question: Where is crypto safe after 2026?",
-   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-28 02:00",
-   "ts": 1798394400000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
