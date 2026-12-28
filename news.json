@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 19:04",
- "generatedAtMs": 1798455877705,
- "lastAttempt": "2026-12-28 19:04",
- "lastAttemptMs": 1798455877705,
+ "generatedAt": "2026-12-28 19:15",
+ "generatedAtMs": 1798456554192,
+ "lastAttempt": "2026-12-28 19:15",
+ "lastAttemptMs": 1798456554192,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "越南首家加密资产交易所 SCEX 获财政部正式牌照",
+   "url": "https://www.chaincatcher.com/article/2315912",
+   "time": "2026-12-28 19:08",
+   "ts": 1798456125000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
    "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 18:36",
@@ -146,15 +155,6 @@
    "time": "2026-12-28 18:30",
    "ts": 1798453827000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国恐进一步收紧芯片出口限制！比特币再次失守5万美元，加密市场拉响警报",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82TFFNY0NiY3I0XzRBdmpzS0duRVowYnJ6V1BsSU1PUWUwV29vZ1lZYkI1X1FQMDlMdzhRNlBjZF9MZUluVkFRa2IwaWJRcktjWTVFbTRsQVNHVjRDN2txNTBESVppeWJBMENCWU56LWJ6WllsbmI4MA?oc=5",
-   "time": "2026-12-28 18:28",
-   "ts": 1798453690000,
-   "source": "Google News · FX168财经",
    "judge": "中性",
    "kind": "news"
   },
