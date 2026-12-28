@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 17:54",
- "generatedAtMs": 1798451686390,
- "lastAttempt": "2026-12-28 17:54",
- "lastAttemptMs": 1798451686390,
+ "generatedAt": "2026-12-28 18:07",
+ "generatedAtMs": 1798452431769,
+ "lastAttempt": "2026-12-28 18:07",
+ "lastAttemptMs": 1798452431769,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 410
+   "count": 411
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+   "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-28 18:02",
+   "ts": 1798452134000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
@@ -281,15 +290,6 @@
    "time": "2026-12-28 16:17",
    "ts": 1798445853000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
-   "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
-   "time": "2026-12-28 15:01",
-   "ts": 1798441302000,
-   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   }
