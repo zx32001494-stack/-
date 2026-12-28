@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 15:21",
- "generatedAtMs": 1798442493512,
- "lastAttempt": "2026-12-28 15:21",
- "lastAttemptMs": 1798442493512,
+ "generatedAt": "2026-12-28 15:33",
+ "generatedAtMs": 1798443204727,
+ "lastAttempt": "2026-12-28 15:33",
+ "lastAttemptMs": 1798443204727,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 409
+   "count": 410
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 4,
-  "neutral": 13,
+  "bear": 5,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -168,6 +168,15 @@
    "kind": "news"
   },
   {
+   "title": "比特币暴跌 43% 打脸 15 万预测，灰度 Bitwise 周期论失效",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd3NtVnE3S3JwOS1uMXZUUmQxNG1FeHNRZWFlMUU1R0FWcFh5ZTJpQ0UwcUMtZTJTMTRESERudUk4Y2liUFdVd1hKb1RVS2Rvc1l6QVZLZGRiSVBpYnNrdTBKb2dFb051RHZSaGRfVW5YZ2l6dXZBbFVLSkY3b24zdUlwVDV0dGRGNEZ3YWVhMThXZUlvVTU0WjY4d2c5cGVFeXF0NVJzcDhGbzV1YUpVZA?oc=5",
+   "time": "2026-12-28 14:50",
+   "ts": 1798440653000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "数据：ETH 跌破 1550 美元",
    "url": "https://www.chaincatcher.com/article/2315859",
    "time": "2026-12-28 14:43",
@@ -262,15 +271,6 @@
    "url": "https://www.chaincatcher.com/article/2315845",
    "time": "2026-12-28 13:21",
    "ts": 1798435302000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "某地址拆开 30 枚 Casascius 硬币，逐笔转出 170 枚 BTC，价值 840 万美元",
-   "url": "https://www.chaincatcher.com/article/2315840",
-   "time": "2026-12-28 13:19",
-   "ts": 1798435188000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
