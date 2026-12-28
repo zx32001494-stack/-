@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 15:09",
- "generatedAtMs": 1798441778168,
- "lastAttempt": "2026-12-28 15:09",
- "lastAttemptMs": 1798441778168,
+ "generatedAt": "2026-12-28 15:21",
+ "generatedAtMs": 1798442493512,
+ "lastAttempt": "2026-12-28 15:21",
+ "lastAttemptMs": 1798442493512,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 407
+   "count": 409
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "比特币， $比特币 (BTC.CC)$ 我现在真的在发抖。🤯",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUZoVUhNOUpLcWhNX1NFRF9sYUFKdm8yc3E1SXAzczU3S0d1dEJpdVJWcFVfOVNCOVVpOEZDMDdrUkJmaUNteVdUZVdHWVNRcV9Wc2NWcC1INktINEVZT05IZWtsbDdlUGo2d1ViX1dXZ2R4SlBNZDdYWXROcTlrMWRmbHI3VXl5NmpjVHNQNjhzME9ucEZWS1dQYkdkTTFsQ2YyekpTYTlxUl9yVkdtbzYyZw?oc=5",
+   "time": "2026-12-28 15:12",
+   "ts": 1798441957000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 跌破 48000 美元",
+   "url": "https://www.chaincatcher.com/article/2315865",
+   "time": "2026-12-28 15:10",
+   "ts": 1798441848000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "韩国拟于 2027 年下半年将抗量子安全性纳入加密货币上币审核",
+   "url": "https://www.chaincatcher.com/article/2315863",
+   "time": "2026-12-28 15:07",
+   "ts": 1798441675000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
    "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
    "time": "2026-12-28 15:01",
@@ -246,33 +273,6 @@
    "ts": 1798435188000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币挖矿难度有望录得2009年上线以来首次年度下降",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR0lESndYdmxTT1JTSW5HX2c2NzJKNURmaFZYbkNEY3Ytd2xQYkNlRU5JdkFDanJFQmJHLUFNcXpqVVplakRUU19jeVhGVld0X25HajlfdThKSHRIS0Y0ZV8zdzZyQ0JoejVGcEQtQ2s0SkZ0aEVBQ3JlRDd2N3lqZ0Zmb29aN3Bsb2xtZUhaOXNscXRUOFIxZ21EWlJDdGJuUlFBS1FHeXRpengwYVEtQ3JMajVlRVF3N1RJamVNUkMxSnByVnN2SQ?oc=5",
-   "time": "2026-12-28 13:08",
-   "ts": 1798434530000,
-   "source": "Google News · CoinDesk",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
-   "url": "https://www.chaincatcher.com/article/2315839",
-   "time": "2026-12-28 13:07",
-   "ts": 1798434420000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "从 50 多家银企直连遇袭到 Coinbase 被盗，AI 黑客如何打穿自动放行接口？",
-   "url": "https://www.chaincatcher.com/article/2315838",
-   "time": "2026-12-28 13:04",
-   "ts": 1798434296000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
