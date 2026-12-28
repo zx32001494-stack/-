@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 22:38",
- "generatedAtMs": 1798468730722,
- "lastAttempt": "2026-12-28 22:38",
- "lastAttemptMs": 1798468730722,
+ "generatedAt": "2026-12-28 22:50",
+ "generatedAtMs": 1798469431553,
+ "lastAttempt": "2026-12-28 22:50",
+ "lastAttemptMs": 1798469431553,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 421
+   "count": 424
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：ETH 全网合约持仓量 24h 减少 5.06%",
+   "url": "https://www.chaincatcher.com/article/2315948",
+   "time": "2026-12-28 22:42",
+   "ts": 1798468924000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "莱特币财库公司 Lite Strategy 股价连续低于 1 美元，收到纳斯达克不合规通知",
@@ -281,15 +290,6 @@
    "time": "2026-12-28 21:02",
    "ts": 1798462944000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "AltLayer 推出基于 Anthropic Rattle 语言构建的以太坊执行层客户端 eth-rattle",
-   "url": "https://www.chaincatcher.com/article/2315930",
-   "time": "2026-12-28 20:47",
-   "ts": 1798462073000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   }
