@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 22:50",
- "generatedAtMs": 1798469431553,
- "lastAttempt": "2026-12-28 22:50",
- "lastAttemptMs": 1798469431553,
+ "generatedAt": "2026-12-28 23:05",
+ "generatedAtMs": 1798470324395,
+ "lastAttempt": "2026-12-28 23:05",
+ "lastAttemptMs": 1798470324395,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "数据：Strategy 未购买比特币，上市公司上周净买入 507 万美元",
+   "url": "https://www.chaincatcher.com/article/2315950",
+   "time": "2026-12-28 23:01",
+   "ts": 1798470108000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "数据：ETH 全网合约持仓量 24h 减少 5.06%",
    "url": "https://www.chaincatcher.com/article/2315948",
    "time": "2026-12-28 22:42",
@@ -186,15 +195,6 @@
    "kind": "news"
   },
   {
-   "title": "BitMine持有611.7万枚ETH 占以太坊总供应量5%_公司新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95MjFURExucUswVU1ROExRenVnOFhYOHRpUzBXUERUV2xFTnNtaFNVLUdnamVsU1V5bk9RSW9nTUVqTnEydTZYUjZyejdlTnlSMjFUR1RaS0xRZmNqZG5nNg?oc=5",
-   "time": "2026-12-28 21:44",
-   "ts": 1798465440000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Ethena 将 USAT 纳入 USDe 抵押与赎回资产",
    "url": "https://www.chaincatcher.com/article/2315936",
    "time": "2026-12-28 21:40",
@@ -231,20 +231,11 @@
    "kind": "news"
   },
   {
-   "title": "Strive增持94枚比特币 总持仓增至4.44 万枚",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHVKQXNNcnhKZ08yYWVXZ19ZVkdGNE5ZdFFIdEN2MG1ORS1pM3ROUGxxQWJfdUhjZkNjSWdsZFZESmpOS2hkcE9Vdk80aUgySTAyQVhkelRuVTRWT0dsX2Z1TFA1Q2Z0ZFR3c1pZbE43U00za21ZTms5NXpidS02Z1NBZTJxeG81?oc=5",
+   "title": "Strive增持94枚比特币总持仓增至4.44 万枚_公司新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lQXZZLS1DY0lUd0dMbnA4c2lHT0YwNnFSMnU5MjVha3czT3djVGZhd3hUTnlrQ3V3cFlDTC1xRS1FSld3b0NNRWhLM3F4OV9oVDN2eE9MU1Uxb0lBem5lZg?oc=5",
    "time": "2026-12-28 21:21",
-   "ts": 1798464104000,
-   "source": "Google News · 搜狐网",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy上周未买入比特币 回购2.43亿美元STRC优先股",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Gcm5oSkVuVWtNYlJNQzhYYVllREk5Vk9SemN1OHJONWJrYkowUXkzQUwwcDltQnI5NTVvb1ZEWDNhSWtoZFNaMGNEMnc5SDZVYUcxY3kyZkhLdnR2VER5ME9saw?oc=5",
-   "time": "2026-12-28 21:21",
-   "ts": 1798464082000,
-   "source": "Google News · 东方财富",
+   "ts": 1798464060000,
+   "source": "Google News · 证券之星",
    "judge": "偏多",
    "kind": "news"
   },
@@ -290,6 +281,15 @@
    "time": "2026-12-28 21:02",
    "ts": 1798462944000,
    "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "AltLayer 推出基于 Anthropic Rattle 语言构建的以太坊执行层客户端 eth-rattle",
+   "url": "https://www.chaincatcher.com/article/2315930",
+   "time": "2026-12-28 20:47",
+   "ts": 1798462073000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   }
