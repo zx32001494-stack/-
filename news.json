@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 03:19",
- "generatedAtMs": 1798485580126,
- "lastAttempt": "2026-12-29 03:19",
- "lastAttemptMs": 1798485580126,
+ "generatedAt": "2026-12-29 03:29",
+ "generatedAtMs": 1798486184483,
+ "lastAttempt": "2026-12-29 03:29",
+ "lastAttemptMs": 1798486184483,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 8,
-  "neutral": 13,
+  "bear": 9,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+   "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-29 03:17",
+   "ts": 1798485430000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Strive买入94枚比特币，持仓增至44,444 BTC",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa01XMHRxQURZck1qNWFVSmdfaXJOTmt6dGdHbEhYcG1ra0tjUy13SVJiOGhsa3ZCZnRiMWFfcWl5TzZrU2VWRk1EYXZIc2gtQUh6Q240aWNRZjRrVThIODhKcDVXeHdKc1dhek1CeHJmdTVDdnVNVmJtS1BPSkFfYzhSVQ?oc=5",
    "time": "2026-12-29 03:15",
@@ -201,15 +210,6 @@
    "ts": 1798476209000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美国空袭声明令比特币持续受风险厌恶情绪压制，投机资产承压",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVTJtQ0lRR2ZqdlpJV2tSeVBLSlZXaXRIUkVxYUV2N1BsY3ludFpzMVVWSUFlUWZJR3NPcnpRMVhwVUszSTF6TXhQeXNrS1pOTUw1eUJ6U1JJMTNPVGlUSXFxcE14R1RlZFJXVmQzZ2pELXpKMHlSeUJLRWl5dW8yMkZTX3hLRzVsSTdqTS14YzlWbm9HMl84djI0elgxNlBMbEZpUzFQRGc?oc=5",
-   "time": "2026-12-29 00:33",
-   "ts": 1798475596000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -285,11 +285,11 @@
    "kind": "news"
   },
   {
-   "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-   "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-28 22:17",
-   "ts": 1798467423000,
-   "source": "Cointelegraph",
+   "title": "数据：富达相关地址从 Coinbase 收到约 2607.73 枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2315954",
+   "time": "2026-12-28 23:18",
+   "ts": 1798471124000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   }
