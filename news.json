@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 09:14",
- "generatedAtMs": 1798420445315,
- "lastAttempt": "2026-12-28 09:14",
- "lastAttemptMs": 1798420445315,
+ "generatedAt": "2026-12-28 09:24",
+ "generatedAtMs": 1798421051390,
+ "lastAttempt": "2026-12-28 09:24",
+ "lastAttemptMs": 1798421051390,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 390
+   "count": 392
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 5,
-  "neutral": 12,
+  "bear": 6,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "24H热门币种与要闻｜比特币熊市持续425天创历史最长记录；特朗普称不会签署出口管制法案（12月28日）",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pYmtHUFJ1c1ZvWVY2NlpuXzNZOVUwZUFDR1dkVUwtMnMyUWRqY1pnMGotMzdiV0RRQmV4QVgzWDc0RVQxdkw4bUh6dnh4RzNiYkhEZA?oc=5",
+   "time": "2026-12-28 09:18",
+   "ts": 1798420683000,
+   "source": "Google News · Odaily星球日报",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "韩国 4 家虚拟资产交易所收到 8 起黑客威胁邮件",
@@ -255,15 +264,6 @@
    "ts": 1798404668000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "SEC 与 CFTC 在 CLARITY 法案停滞期间推进加密监管",
-   "url": "https://www.chaincatcher.com/article/2315746",
-   "time": "2026-12-28 03:03",
-   "ts": 1798398229000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
