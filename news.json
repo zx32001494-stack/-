@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 00:40",
- "generatedAtMs": 1798476042175,
- "lastAttempt": "2026-12-29 00:40",
- "lastAttemptMs": 1798476042175,
+ "generatedAt": "2026-12-29 00:53",
+ "generatedAtMs": 1798476797306,
+ "lastAttempt": "2026-12-29 00:53",
+ "lastAttemptMs": 1798476797306,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,17 +33,80 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 2,
-  "bear": 3,
-  "neutral": 13,
+  "bear": 8,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
+   "title": "关于下线第三方聚合器报价的公告",
+   "url": "https://www.okx.com/zh-hans/help/notice-on-the-removal-of-third-party-aggregator-quotes",
+   "time": "2026-12-28 21:13",
+   "ts": 1798463581680,
+   "source": "OKX 公告 · Web3",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 INITUSDT 永续合约下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-perpetual-futures-for-initusdt",
+   "time": "2026-12-28 18:00",
+   "ts": 1798452010568,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 FLEXUSDT 永续合约下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-perpetual-futures-for-flexusdt",
+   "time": "2026-12-28 16:30",
+   "ts": 1798446608263,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 xFLEX 现货下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-xflex-spot-trading-pairs",
+   "time": "2026-12-28 16:30",
+   "ts": 1798446605329,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "[公告] RLUSD 收益提升活动，最高可享 8% 收益",
+   "url": "https://www.okx.com/zh-hans/help/announcement-rlusd-yield-boost-campaign-earn-up-to-8",
+   "time": "2026-12-28 10:52",
+   "ts": 1798426330135,
+   "source": "OKX 公告 · 赚币借贷",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "关于调整三星电子及部分杠杆 ETF 永续合约及 X 合约资金费率结算周期的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-adjust-funding-intervals-for-samsung-electronics-and-selected-leveraged-etf-perpetual-futures-and-x-perps",
+   "time": "2026-12-27 15:11",
+   "ts": 1798355494203,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
+   "title": "关于 Butter Network 安全事件的声明",
+   "url": "https://www.okx.com/zh-hans/help/statement-on-the-butter-network-security-incident",
+   "time": "2026-12-25 12:44",
+   "ts": 1798173867346,
+   "source": "OKX 公告 · Web3",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
    "title": "欧易关于 ZENT、DEGEN、SCR 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
    "time": "2026-12-24 10:58",
    "ts": 1798081103726,
    "source": "OKX 公告 · 下线",
@@ -51,85 +114,40 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ZIL 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
-   "time": "2026-12-15 18:35",
-   "ts": 1797330956253,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
+   "title": "關於 ETH (EigenLayer 質押) 鏈上賺幣下線公告",
+   "url": "https://www.okx.com/zh-hans/help/eth-eigenlayer-staking-delisting-from-onchain-earn",
+   "time": "2026-12-24 00:48",
+   "ts": 1798044526320,
+   "source": "OKX 公告 · 赚币借贷",
+   "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ACE 异常增发事件的处理公告",
-   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
-   "time": "2026-12-09 18:20",
-   "ts": 1796811611084,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ACE 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
-   "time": "2026-12-09 17:50",
-   "ts": 1796809811163,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
-   "time": "2026-12-02 16:00",
-   "ts": 1796198422056,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 VELODROME 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
-   "time": "2026-10-23 18:30",
-   "ts": 1792751410619,
+   "title": "欧易关于完成 PNUT 置换的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-completed-pnut-crypto-migration",
+   "time": "2026-12-23 16:00",
+   "ts": 1798012815148,
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "2026 年末礼品公告",
-   "url": "https://www.okx.com/en-us/help/2026",
-   "time": "2026-10-02 20:06",
-   "ts": 1790942784190,
-   "source": "OKX 公告 · 公告",
+   "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-29 00:43",
+   "ts": 1798476209000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "美国空袭声明令比特币持续受风险厌恶情绪压制，投机资产承压",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVTJtQ0lRR2ZqdlpJV2tSeVBLSlZXaXRIUkVxYUV2N1BsY3ludFpzMVVWSUFlUWZJR3NPcnpRMVhwVUszSTF6TXhQeXNrS1pOTUw1eUJ6U1JJMTNPVGlUSXFxcE14R1RlZFJXVmQzZ2pELXpKMHlSeUJLRWl5dW8yMkZTX3hLRzVsSTdqTS14YzlWbm9HMl84djI0elgxNlBMbEZpUzFQRGc?oc=5",
+   "time": "2026-12-29 00:33",
+   "ts": 1798475596000,
+   "source": "Google News · Traders Union",
    "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易 WebSocket 8443 端口下线公告",
-   "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
-   "time": "2026-09-30 16:53",
-   "ts": 1790758418444,
-   "source": "OKX 公告 · API",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 DORA、ICX、STORJ、ZEUS、ELF 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
-   "time": "2026-09-23 18:00",
-   "ts": 1790157613684,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 部分 USD 现货交易对下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-aeon-usd-spot-trading-pair",
-   "time": "2026-09-23 15:00",
-   "ts": 1790146816439,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
+   "kind": "news"
   },
   {
    "title": "今日加密新闻：Nomura将出售加密业务部门，比特币ETF吸金2.82亿美元",
@@ -258,15 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "莱特币财库公司 Lite Strategy 股价连续低于 1 美元，收到纳斯达克不合规通知",
-   "url": "https://www.chaincatcher.com/article/2315944",
-   "time": "2026-12-28 22:33",
-   "ts": 1798468399000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
    "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 22:17",
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 21:48",
    "ts": 1798465721000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-28 21:30",
-   "ts": 1798464605000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
