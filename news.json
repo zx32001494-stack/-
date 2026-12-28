@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 22:16",
- "generatedAtMs": 1798467394596,
- "lastAttempt": "2026-12-28 22:16",
- "lastAttemptMs": 1798467394596,
+ "generatedAt": "2026-12-28 22:38",
+ "generatedAtMs": 1798468730722,
+ "lastAttempt": "2026-12-28 22:38",
+ "lastAttemptMs": 1798468730722,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 420
+   "count": 421
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 8,
+  "bull": 7,
   "bear": 5,
-  "neutral": 11,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "莱特币财库公司 Lite Strategy 股价连续低于 1 美元，收到纳斯达克不合规通知",
+   "url": "https://www.chaincatcher.com/article/2315944",
+   "time": "2026-12-28 22:33",
+   "ts": 1798468399000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：THE 24 小时跌超 22%，多个代币探底回升",
+   "url": "https://www.chaincatcher.com/article/2315942",
+   "time": "2026-12-28 22:30",
+   "ts": 1798468215000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+   "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-28 22:17",
+   "ts": 1798467423000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Vitalik ETH 清迈演讲：以太坊的后量子迁移",
    "url": "https://www.chaincatcher.com/article/2315939",
    "time": "2026-12-28 22:09",
@@ -146,6 +173,15 @@
    "time": "2026-12-28 21:48",
    "ts": 1798465721000,
    "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BitMine持有611.7万枚ETH 占以太坊总供应量5%_公司新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95MjFURExucUswVU1ROExRenVnOFhYOHRpUzBXUERUV2xFTnNtaFNVLUdnamVsU1V5bk9RSW9nTUVqTnEydTZYUjZyejdlTnlSMjFUR1RaS0xRZmNqZG5nNg?oc=5",
+   "time": "2026-12-28 21:44",
+   "ts": 1798465440000,
+   "source": "Google News · 证券之星",
    "judge": "中性",
    "kind": "news"
   },
@@ -165,15 +201,6 @@
    "ts": 1798464945000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BitMine上周增持1106枚ETH，持仓总量至611.7万枚，已达总量5%目标",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QcThVWklOWklEX2NiYi1LcWNQX0hJd1NzQ0E0V3JDajRBUU85bk9zcDl6U3lYQVVfdzNmdmF2dFgyV3dLQndoQnJHRWItQWpEOTNZX1l3?oc=5",
-   "time": "2026-12-28 21:35",
-   "ts": 1798464942000,
-   "source": "Google News · BlockBeats",
-   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -222,15 +249,6 @@
    "kind": "news"
   },
   {
-   "title": "美股公司Strive增持94枚比特币 总持仓达44,444枚",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQanQtaG5tWEJCOWNqekJRZldKenQzNVJoakFvQmplUUk5NlBOUjgtS2ZmeHljaDM3T2hxTDlPTDNYRlZJOXFMVXIxUFp4cU5oa01CVXRKbFNlcmVndTViR2JUUUtRNjJoeWowNF8xQ0lBY214R3R1QUkyTWRoSXhrVVAxblJ3WXJrZFNkSE84SkF4TUl3aWlzTFppZzkweHFiSE9KSg?oc=5",
-   "time": "2026-12-28 21:17",
-   "ts": 1798463864000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Strategy Inc披露ATM股票销售、比特币持仓及股份回购情况 提供者 Investing.com",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuNDlERHFmWHFJalcyVFFYdjV6c1VhVnZjOHlJMVd2YkwyeTlzY1liQTN2SHAzTDFKX3ZqanFPa1N2VGhkekhuMXJaQTBwR1FtS1dNSjVzeDVEUm9VNXpJdU1oR1pwMVVWR1JyNWxBdw?oc=5",
    "time": "2026-12-28 21:17",
@@ -272,24 +290,6 @@
    "time": "2026-12-28 20:47",
    "ts": 1798462073000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BNB Chain 面向稳定币和 RWA 的代币标准 CAS20 已上线主网",
-   "url": "https://www.chaincatcher.com/article/2315929",
-   "time": "2026-12-28 20:45",
-   "ts": 1798461925000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Can crypto self-custody survive the next decade?",
-   "url": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-28 20:00",
-   "ts": 1798459200000,
-   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   }
