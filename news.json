@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 07:39",
- "generatedAtMs": 1798501149612,
- "lastAttempt": "2026-12-29 07:39",
- "lastAttemptMs": 1798501149612,
+ "generatedAt": "2026-12-29 07:52",
+ "generatedAtMs": 1798501975683,
+ "lastAttempt": "2026-12-29 07:52",
+ "lastAttemptMs": 1798501975683,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 441
+   "count": 440
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
+  "bull": 4,
   "bear": 10,
-  "neutral": 11,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "安全防护遭突破后，Lido从运营商转移价值4亿美元的以太坊",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPallmWTJnT3djLU92X1RxcGQwSGpSbnpFNGRCWWlaMVFQbzNacjZmUG04Z0w2NkVjcnR6YU5FWlgza0xOMkZFSU5vOWtHXzdXMTFXUTFhM3EtaFQzQlN3ZXhVSWpvRE14ak4tVDM4Q0hUSl9INGlOaTAzdlRMVGszMzljR3l4VXI5cmUtZ1F0T2VSbHd5SG95VA?oc=5",
+   "time": "2026-12-29 07:45",
+   "ts": 1798501500000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "数据：BTC 突破 49000 美元",
@@ -282,15 +291,6 @@
    "ts": 1798482028000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "阿塞拜疆议会通过法案，禁止境内使用加密货币支付",
-   "url": "https://www.chaincatcher.com/article/2315961",
-   "time": "2026-12-29 01:50",
-   "ts": 1798480223000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   }
  ],
