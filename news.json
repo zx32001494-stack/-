@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 19:52",
- "generatedAtMs": 1798458773496,
- "lastAttempt": "2026-12-28 19:52",
- "lastAttemptMs": 1798458773496,
+ "generatedAt": "2026-12-28 20:28",
+ "generatedAtMs": 1798460904020,
+ "lastAttempt": "2026-12-28 20:28",
+ "lastAttemptMs": 1798460904020,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 420
+   "count": 421
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,16 +132,43 @@
    "kind": "okx"
   },
   {
-   "title": "某地址新开800枚比特币20倍多单，成为Hyperliquid上BTC第四大多头持仓",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oS3RVWjlON0xqd3lPeFRqU25HWWgxVEhFelZKUnBpVklySU8wUkZ6a3l0RVBUenZlZ29lQU1rVWUyLTBUWmJwWTVGcW9RUDZySzFHQTh3?oc=5",
-   "time": "2026-12-28 19:48",
-   "ts": 1798458494000,
-   "source": "Google News · BlockBeats",
+   "title": "数据：某巨鲸从 Kraken 提出 5043 枚 ETH，约合 776 万美元",
+   "url": "https://www.chaincatcher.com/article/2315924",
+   "time": "2026-12-28 20:14",
+   "ts": 1798460074000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
   {
-   "title": "数据：某地址开启 800 枚 BTC 20 倍多单，成为 Hyperliquid BTC 第四大多头持仓",
+   "title": "菲律宾 USDT 场外交易出现异常溢价，多名交易者银行及电子钱包账户遭冻结",
+   "url": "https://www.chaincatcher.com/article/2315921",
+   "time": "2026-12-28 20:03",
+   "ts": 1798459431000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Can crypto self-custody survive the next decade?",
+   "url": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-28 20:00",
+   "ts": 1798459200000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "HMRC 明确代币化基金 0.5% 印花税储备税减免条件",
+   "url": "https://www.chaincatcher.com/article/2315920",
+   "time": "2026-12-28 19:57",
+   "ts": 1798459069000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某巨鲸开启 800 枚比特币 20 倍多单，成为 Hyperliquid 比特币第四大多头持仓",
    "url": "https://www.chaincatcher.com/article/2315918",
    "time": "2026-12-28 19:47",
    "ts": 1798458468000,
@@ -264,33 +291,6 @@
    "ts": 1798452134000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
-   "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
-   "time": "2026-12-28 17:51",
-   "ts": 1798451483000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "SHA-256 若破：比特币算力格局彻底洗牌",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb1ZIQVB2aHB3aVNDMjQwdnl1QkROa0VBd0RDeWhJby1uVS16MnVqOE52SXpqR244YU1Ubk9OazdYbFhUYmlNMU1rWUw1Mno2di1iZXZROUFNdEZBRzViMWYyMjZDT25PS1hNUTdSZ0tZQkRoX0EtdW1yaDZqSjVHSk9RNHVKS3ZUV2tMcmRGVko2M3VuM1FlLWNB?oc=5",
-   "time": "2026-12-28 17:49",
-   "ts": 1798451342000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Pares Losses After U.S. Strikes Cuba -- Update",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUNjczllQmxmb3I2eXlMZXJrWFZFeGE1b2hQLVFQYVpGUmlaUkhxY3ZQZEZYQ2ZadU5wbDBvdUZ5akxiZy1TQXlhdi1MdDRDSG84MW1UY3dOV0pnQWM0SG0wR2lENnJOSFEtdWtsamdjU0hXUkxoQmQ5RFREbXptUHYxNTJYUUxZd09iV2JBRlh2NjlpbHpRUjhTOWVaQjg?oc=5",
-   "time": "2026-12-28 17:46",
-   "ts": 1798451216000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
