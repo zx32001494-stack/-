@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 14:38",
- "generatedAtMs": 1798439904567,
- "lastAttempt": "2026-12-28 14:38",
- "lastAttemptMs": 1798439904567,
+ "generatedAt": "2026-12-28 14:48",
+ "generatedAtMs": 1798440509029,
+ "lastAttempt": "2026-12-28 14:48",
+ "lastAttemptMs": 1798440509029,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 404
+   "count": 407
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 1,
   "bear": 4,
-  "neutral": 12,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "数据：ETH 跌破 1550 美元",
+   "url": "https://www.chaincatcher.com/article/2315859",
+   "time": "2026-12-28 14:43",
+   "ts": 1798440227000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "前火币技术 VP 借助 AI 独立开发并开源交易所系统，代码量达约 37.6 万行",
+   "url": "https://www.chaincatcher.com/article/2315857",
+   "time": "2026-12-28 14:36",
+   "ts": 1798439787000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "野村确定将瑞士加密子公司 Laser Digital 出售给英国 Marex：后者将收购其 100% 股权",
@@ -245,24 +263,6 @@
    "time": "2026-12-28 13:03",
    "ts": 1798434207000,
    "source": "Google News · 凤凰网",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Ansem：比特币或将再探 4 万美元低位区间，宏观环境不利于持续强势上涨",
-   "url": "https://www.chaincatcher.com/article/2315837",
-   "time": "2026-12-28 13:02",
-   "ts": 1798434120000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "CryptoQuant作者：比特币熊市已持续425天，创历史最长纪录",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZW9zSlVOQXN5WGlGSWtwN0tQX3dBeXhYWU5rellxY2RkTXRjTzFJNU1rMXBqVm1QaW8tNGF3Y2xHY3dLRUdRbGFURUpvM3JQcnB1NFI2dk80ZW0yRW9SQTlzN2RkSmt1VnlpUkFGcGZIcmpseFh2aTZGcFY3NzNvMDFuUERGazg5STBEYVZ2bXNJdnlNQjBBNG5qaw?oc=5",
-   "time": "2026-12-28 13:00",
-   "ts": 1798434000000,
-   "source": "Google News · CoinMarketCap",
    "judge": "偏空",
    "kind": "news"
   },
