@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 02:55",
- "generatedAtMs": 1798484126700,
- "lastAttempt": "2026-12-29 02:55",
- "lastAttemptMs": 1798484126700,
+ "generatedAt": "2026-12-29 03:06",
+ "generatedAtMs": 1798484775039,
+ "lastAttempt": "2026-12-29 03:06",
+ "lastAttemptMs": 1798484775039,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 2,
   "bear": 9,
-  "neutral": 14,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Strategy自10月以来首次一周未买入比特币",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY0RIazVjcEc1Y0x2eE8za05BZmt6MTVHVzFZNm9oVGpqLVlfQ0xjck95WmlzOHBFdloxX3d0ZU5JUXFsbGljQVR5a1pjZkJ3YXpneW9SejZBY19reWUwSHBwXzh2bU9JNkdvRkFyQ2tFUTVnSE9nYXZMdlY2emNkSGVvOERHNVdaWGNHS1cyZzBDdUJrblE?oc=5",
+   "time": "2026-12-29 02:50",
+   "ts": 1798483853000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
@@ -272,15 +281,6 @@
    "time": "2026-12-28 23:21",
    "ts": 1798471298000,
    "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：富达相关地址从 Coinbase 收到约 2607.73 枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2315954",
-   "time": "2026-12-28 23:18",
-   "ts": 1798471124000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
