@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 18:40",
- "generatedAtMs": 1798454439860,
- "lastAttempt": "2026-12-28 18:40",
- "lastAttemptMs": 1798454439860,
+ "generatedAt": "2026-12-28 18:50",
+ "generatedAtMs": 1798455045705,
+ "lastAttempt": "2026-12-28 18:50",
+ "lastAttemptMs": 1798455045705,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 其他",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+   "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-28 18:36",
+   "ts": 1798454195000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：若 BTC 突破 50,667 美元，主流 CEX 累计空单清算强度将达 10.06 亿美元",
@@ -281,15 +290,6 @@
    "time": "2026-12-28 16:40",
    "ts": 1798447203000,
    "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "China warns of crypto mining malware targeting AI developers",
-   "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-28 16:33",
-   "ts": 1798446825000,
-   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   }
