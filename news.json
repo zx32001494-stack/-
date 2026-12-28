@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 06:02",
- "generatedAtMs": 1798495350339,
- "lastAttempt": "2026-12-29 06:02",
- "lastAttemptMs": 1798495350339,
+ "generatedAt": "2026-12-29 06:13",
+ "generatedAtMs": 1798495994755,
+ "lastAttempt": "2026-12-29 06:13",
+ "lastAttemptMs": 1798495994755,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-29 05:59",
+   "ts": 1798495147000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币熊市达425天创史上最长纪录，市场对触底信号现分歧",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc01JTkRRNkdYWE5FMVR2c2JRVF9RSmpKc2FhUHlXSndMX01ka1M5Y1c0WE5hMEdxY1JiWHlDVDRSemFyc1RuOXJWdVRIMXctQ05LNm1TTnRTb2dNZkxhSmNOSVpzTlVuX044dGtHLW9OWnp2TUI2ODFzbEkwNTg4VzQwdWw5TnVpU1dfZ29NYmNVeTYtY3c?oc=5",
    "time": "2026-12-29 05:21",
@@ -219,15 +228,6 @@
    "ts": 1798483853000,
    "source": "Google News · CoinMarketCap",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
-   "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
-   "time": "2026-12-29 02:45",
-   "ts": 1798483516000,
-   "source": "The Block",
-   "judge": "中性",
    "kind": "news"
   },
   {
