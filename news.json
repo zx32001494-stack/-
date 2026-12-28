@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 06:13",
- "generatedAtMs": 1798495994755,
- "lastAttempt": "2026-12-29 06:13",
- "lastAttemptMs": 1798495994755,
+ "generatedAt": "2026-12-29 06:23",
+ "generatedAtMs": 1798496598906,
+ "lastAttempt": "2026-12-29 06:23",
+ "lastAttemptMs": 1798496598906,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 11,
-  "neutral": 11,
+  "bear": 10,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Mt. Gox钱包将价值16.6亿美元的比特币转至新地址",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdUg4aTY2QlliSi1nRDlkZU8yam1BTjdINmRDZXJOTnhyMVNrNzNNci1tMFpkVjhla1ZqVjBjSkxpU1l6UmI3WEhrOFBJVktEazY0Q1BKaFkxa0lNTDNPUzNTN1F5aHRicHdFNnhtV05SNTEyMTduS3R0MVItWWZXNUlOUnh1VC1VZXVJSGdyRQ?oc=5",
+   "time": "2026-12-29 06:15",
+   "ts": 1798496100000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Here’s what happened in crypto today",
@@ -282,15 +291,6 @@
    "ts": 1798473057000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "矿企创纪录抛售后关闭矿机，比特币价格保持坚挺",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUdQUktMMTBYWllLOWtMNy1pQUxDZVYzbG14NlRMYzlpaWJ1dDAwYjFfWVlqaG5pRC1LUmw3RFd2Y1cwQW5sTWh0THBkeGJMNzhwT3R4dE1mYmlXYjFKWjdNbEs0Nl9KQ3hBZE5RSVdaN1R3azBwNnJsZzJ4SnBNcVM5V3NjaHBHSHhDZVJDXzkyZkI0TDgwUFRB?oc=5",
-   "time": "2026-12-28 23:45",
-   "ts": 1798472700000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
