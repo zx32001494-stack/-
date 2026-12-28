@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#02040b" />
 <title>七号AI · 实时量子指挥舱 · 纸面</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300e5ff'/%3E%3Cstop offset='1' stop-color='%2300f5a0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23030a18'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='url(%23g)' stroke-width='2' opacity='.6'/%3E%3Cpath d='M32 8 53 20v24L32 56 11 44V20z' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='41' font-family='monospace' font-size='24' font-weight='700' text-anchor='middle' fill='%23e8fbff'%3E7%3C/text%3E%3C/svg%3E" />
-<link rel="stylesheet" href="css/app.css?v=20261228-pk7" />
+<link rel="stylesheet" href="css/app.css?v=20261228-stocks" />
 <link rel="stylesheet" href="css/layout.css?v=20261228-layout2" />
 <script src="vendor/lightweight-charts-5.0.9.global.js"></script>
 <script src="config.js?v=20261228-pk7"></script>
@@ -35,7 +35,7 @@
           <h1>七号AI <em>量子指挥舱</em></h1>
           <span class="badge paper" id="modeBadge">纸面</span>
           <span class="badge code">六视角 AI · 自动决策</span>
-          <span class="badge code desk-only" id="deskUnivBadge">18 个高流动性币种</span>
+          <span class="badge code desk-only" id="deskUnivBadge">18 个币 + 5 个股票永续</span>
         </div>
         <p class="sub" id="stratSub">OKX USDT 永续 · 全仓 · 15x · 北京时间</p>
       </div>
@@ -100,9 +100,10 @@
       <div class="sec-t"><span class="sec-mark"></span><b>行情雷达</b><span class="muted" id="tickN"></span><span class="muted" id="tickSrc"></span></div>
       <div class="radar-tools">
         <div class="cat-tabs" id="radarCatTabs">
-          <button class="cat-tab on" data-cat="all">全部 (18)</button>
+          <button class="cat-tab on" data-cat="all">全部 (23)</button>
           <button class="cat-tab" data-cat="core">核心10币 (10)</button>
           <button class="cat-tab" data-cat="crypto_ext">扩展高流动性币 (8)</button>
+          <button class="cat-tab" data-cat="stock">股票永续 (5)</button>
           
         </div>
         <input id="tickFind" type="search" placeholder="搜索合约 / 中文名" autocomplete="off" />
@@ -289,6 +290,6 @@
 </div>
 
 <div class="toast" id="toast"></div>
-<script src="js/app.js?v=20261228-layout2"></script>
+<script src="js/app.js?v=20261228-stocks"></script>
 </body>
 </html>
