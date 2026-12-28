@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 01:42",
- "generatedAtMs": 1798479770649,
- "lastAttempt": "2026-12-29 01:42",
- "lastAttemptMs": 1798479770649,
+ "generatedAt": "2026-12-29 02:00",
+ "generatedAtMs": 1798480809593,
+ "lastAttempt": "2026-12-29 02:00",
+ "lastAttemptMs": 1798480809593,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 428
+   "count": 429
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "阿塞拜疆议会通过法案，禁止境内使用加密货币支付",
+   "url": "https://www.chaincatcher.com/article/2315961",
+   "time": "2026-12-29 01:50",
+   "ts": 1798480223000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：FalconX 客户 24 小时内向币安存入 18.86 万枚 SOL 用于出售，价值 1,136 万美元",
    "url": "https://www.chaincatcher.com/article/2315960",
    "time": "2026-12-29 01:39",
@@ -182,15 +191,6 @@
    "time": "2026-12-28 23:58",
    "ts": 1798473508000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "突发：以太坊开发者推出新测试网络，为向抗量子签名过渡做准备。 $以太坊(ETH.CC)$ 3.0 要来了！",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFpVVjE2Wnk1NEdWQVAzZ0laSl9reUp1TDMzc0l2dnBab3NqLUhRWkhscy0xakxVX3VIQk5UbmVPUFBTaE9KUHpFNlRacm5SanlxYzhZUEFXUzVQd2VpTWN2ODdteWFReEZmOVAtTkx4aHBvN0dTSlduUlpmeHNodHZzVXJzQXg5U2psVWdMY3dsMkVkZlZZeU5QbVlhRF92MGlKY1dvaDdMTGlOdVh4WXozVmk5YzV2UUVIemdtd20zd09V?oc=5",
-   "time": "2026-12-28 23:56",
-   "ts": 1798473403000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
