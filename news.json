@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 16:21",
- "generatedAtMs": 1798446068772,
- "lastAttempt": "2026-12-28 16:21",
- "lastAttemptMs": 1798446068772,
+ "generatedAt": "2026-12-28 16:41",
+ "generatedAtMs": 1798447274639,
+ "lastAttempt": "2026-12-28 16:41",
+ "lastAttemptMs": 1798447274639,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 410
+   "count": 413
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Solana 30 日稳定币借贷规模达 218.7 亿美元，上周市占率升至 92%",
+   "url": "https://www.chaincatcher.com/article/2315883",
+   "time": "2026-12-28 16:31",
+   "ts": 1798446695000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Binance 将于 1 月 3 日停止 JOE、WAXP 部分网络充提",
+   "url": "https://www.chaincatcher.com/article/2315881",
+   "time": "2026-12-28 16:21",
+   "ts": 1798446060000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Hyperliquid 永续 ETH 在 1,531.20 美元挂出约 565.84 万美元卖单",
    "url": "https://www.chaincatcher.com/article/2315879",
    "time": "2026-12-28 16:17",
@@ -186,15 +204,6 @@
    "kind": "news"
   },
   {
-   "title": "以太坊价格预测：古巴局势升级，$1.5K支撑位面临考验",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaDNKYVVzTDdPNTFHX1hSc1VIWmNyZjhzRVhnXzRRY1JXXzBUQ1FHY0gzX1RyZXg0VzMtTmRrbDBDTHN5YUY4MG55UUxZNzVyYzd0YUxtMmFESU5NUGRwYm40eG56RGM2TTJjd0hvMmxvWGlfSzMtenUwSUFGeEplakc5QmIzSXdXTHRVSnRsN1B1dWNxa0xvN193dTg0MVV1XzJuZA?oc=5",
-   "time": "2026-12-28 15:48",
-   "ts": 1798444100000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "RevShare 披露 Solana 金库 CPI 漏洞细节，涉 599 笔攻击交易，永久锁仓流动性安全",
    "url": "https://www.chaincatcher.com/article/2315871",
    "time": "2026-12-28 15:47",
@@ -246,15 +255,6 @@
    "ts": 1798441848000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "韩国拟于 2027 年下半年将抗量子安全性纳入加密货币上币审核",
-   "url": "https://www.chaincatcher.com/article/2315863",
-   "time": "2026-12-28 15:07",
-   "ts": 1798441675000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
