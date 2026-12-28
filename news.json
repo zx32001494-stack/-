@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 16:41",
- "generatedAtMs": 1798447274639,
- "lastAttempt": "2026-12-28 16:41",
- "lastAttemptMs": 1798447274639,
+ "generatedAt": "2026-12-28 16:51",
+ "generatedAtMs": 1798447879831,
+ "lastAttempt": "2026-12-28 16:51",
+ "lastAttemptMs": 1798447879831,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 413
+   "count": 412
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 0,
   "bear": 6,
-  "neutral": 11,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "已倒闭的交易所Mt. Gox在沉寂六个月后转移价值16亿美元的比特币",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0MzNkZVV0NIcjYwZXZWSEdDM1FsZjRRb2RBVl96MDEtY2tqVkZ4SHR1TGcyMUt6N0dMUU1TaDltdkxjNnhjdG5vbnNVaWlTcHZ1ZGdjQ19WanBIb05aWlhjbXZmYWlpRnFVQUtTYWd1U2M1cVp4eE9LWUNpVFpETDJlTTdjcEF6TTN0cVI2WnVZWWxXUm5rR3JRS3ZScjd4RXhQcDI1eHVTVHFwVTdidVJ1MjhNMjlCSTJNUQ?oc=5",
+   "time": "2026-12-28 16:35",
+   "ts": 1798446930000,
+   "source": "Google News · CoinDesk",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "China warns of crypto mining malware targeting AI developers",
+   "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-28 16:33",
+   "ts": 1798446825000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Solana 30 日稳定币借贷规模达 218.7 亿美元，上周市占率升至 92%",
@@ -240,15 +258,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币， $比特币 (BTC.CC)$ 我现在真的在发抖。🤯",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUZoVUhNOUpLcWhNX1NFRF9sYUFKdm8yc3E1SXAzczU3S0d1dEJpdVJWcFVfOVNCOVVpOEZDMDdrUkJmaUNteVdUZVdHWVNRcV9Wc2NWcC1INktINEVZT05IZWtsbDdlUGo2d1ViX1dXZ2R4SlBNZDdYWXROcTlrMWRmbHI3VXl5NmpjVHNQNjhzME9ucEZWS1dQYkdkTTFsQ2YyekpTYTlxUl9yVkdtbzYyZw?oc=5",
-   "time": "2026-12-28 15:12",
-   "ts": 1798441957000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "数据：BTC 跌破 48000 美元",
    "url": "https://www.chaincatcher.com/article/2315865",
    "time": "2026-12-28 15:10",
@@ -282,15 +291,6 @@
    "ts": 1798433419000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-   "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-28 11:28",
-   "ts": 1798428504000,
-   "source": "Cointelegraph",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
