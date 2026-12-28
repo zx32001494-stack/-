@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 23:05",
- "generatedAtMs": 1798470324395,
- "lastAttempt": "2026-12-28 23:05",
- "lastAttemptMs": 1798470324395,
+ "generatedAt": "2026-12-28 23:18",
+ "generatedAtMs": 1798471105320,
+ "lastAttempt": "2026-12-28 23:18",
+ "lastAttemptMs": 1798471105320,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 424
+   "count": 425
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
-  "bull": 7,
+  "overall": "中性",
+  "bull": 6,
   "bear": 5,
-  "neutral": 12,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Dragonfly 合伙人发布 2027 年加密市场预测：BTC 年末或达 8 万美元，山寨币表现有望跑赢",
+   "url": "https://www.chaincatcher.com/article/2315952",
+   "time": "2026-12-28 23:12",
+   "ts": 1798470772000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：Strategy 未购买比特币，上市公司上周净买入 507 万美元",
@@ -246,15 +255,6 @@
    "ts": 1798463991000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy Inc披露ATM股票销售、比特币持仓及股份回购情况 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuNDlERHFmWHFJalcyVFFYdjV6c1VhVnZjOHlJMVd2YkwyeTlzY1liQTN2SHAzTDFKX3ZqanFPa1N2VGhkekhuMXJaQTBwR1FtS1dNSjVzeDVEUm9VNXpJdU1oR1pwMVVWR1JyNWxBdw?oc=5",
-   "time": "2026-12-28 21:17",
-   "ts": 1798463820000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏多",
    "kind": "news"
   },
   {
