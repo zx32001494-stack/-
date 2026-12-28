@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 19:15",
- "generatedAtMs": 1798456554192,
- "lastAttempt": "2026-12-28 19:15",
- "lastAttemptMs": 1798456554192,
+ "generatedAt": "2026-12-28 19:30",
+ "generatedAtMs": 1798457441724,
+ "lastAttempt": "2026-12-28 19:30",
+ "lastAttemptMs": 1798457441724,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 415
+   "count": 416
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 其他",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "BlackRock 所持 Strategy 股份年内增加近 40%，持股达 2042 万股价值约 31.3 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315913",
+   "time": "2026-12-28 19:23",
+   "ts": 1798457027000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "越南首家加密资产交易所 SCEX 获财政部正式牌照",
@@ -282,15 +291,6 @@
    "ts": 1798449015000,
    "source": "Google News · 凤凰网",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "已倒闭交易所Mt. Gox转移$16亿比特币，结束六个月的沉寂",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakdkLUVDSFNKTEt3Q2p6M2xQdkdzSEhadDhFcDZ1dmh2djZCUUNfanZCYkRuQ21MSmkxRDVva2c3VmRxSXB5LUlyOFBBUUFWTHNYWDRnV3ZxNG9fcTVsYk1sZjZ2MThjc00zSEFPNUZtb01idEZmTmVBYUhtamJOb3BFU19CRFJ4R2YyaHRVWW9KMENQN3o0?oc=5",
-   "time": "2026-12-28 16:35",
-   "ts": 1798446930000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
    "kind": "news"
   }
  ],
