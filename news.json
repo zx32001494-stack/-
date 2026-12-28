@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 03:29",
- "generatedAtMs": 1798486184483,
- "lastAttempt": "2026-12-29 03:29",
- "lastAttemptMs": 1798486184483,
+ "generatedAt": "2026-12-29 03:41",
+ "generatedAtMs": 1798486872590,
+ "lastAttempt": "2026-12-29 03:41",
+ "lastAttemptMs": 1798486872590,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 431
+   "count": 432
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 9,
-  "neutral": 12,
+  "bear": 10,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "2026年度国家：对加密货币影响最大的地区",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTB6QjJ3elZMTzFNX3RHWjV1bkR4N0hYMENqUkNSMmgxcnpJYW9hWTN5R3daQkdvTDBrQWhjQWRvMmp5OVZ0ZTV6aXJTU0ljYUFTODRkWjNXM3g5MWg4MDZ5VVB3WVpWeEVxT0JxR0JKSW5hUHNLYm1INHRrSHhSVHJ2emVOM1g4OHhKWmpxdUJ4QU9nZnJSTnVzSlJfMWJPWkFZaHRB?oc=5",
+   "time": "2026-12-29 03:40",
+   "ts": 1798486807000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "量子威胁尚未到来，那么比特币为何出现抛售？ “这简直跟我们之前几次陷入这种绝境时一模一样，感觉还是老样子。”",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV0FhQThqbGgtbENzMU5qaVdMb01GdVItZmdFUXFCbDZTRkZlTTBtR29PNWhXdXpkaG5ickRCdUE0dzVCM1VXUVJOTUl4dlRjZVhIY3l5cWE5dHVlQnpQM0FaVjNZYWN4aHM5RUlEbXhRX0hYakRSNWdOblcyNGxGb0l1aU1hTjFCTW0xWTVnX0pGbENlaU9ZMUgtN3pySzhJQXc0cQ?oc=5",
+   "time": "2026-12-29 03:34",
+   "ts": 1798486490000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
@@ -272,24 +290,6 @@
    "time": "2026-12-28 23:23",
    "ts": 1798471380000,
    "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "年末税损抛售压力有限，比特币价格上涨8%",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXI2b0t0SlUxcDRib3hwckQxTGdyNVg5M3EwUVBkRVBqVGVmcnNjdzJfUGpJampIbkMxTm14QzM2VFBWbVZOeC0yQ1RNRzA1em5iX0hDWlg1RHJ1MGZzbjhoVklkQ3FCSlg0SjY3TVQ5MXJtdzNObC14RTJSSUhELWU0MVY0eV9YNlFOS0padDMtdw?oc=5",
-   "time": "2026-12-28 23:21",
-   "ts": 1798471298000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：富达相关地址从 Coinbase 收到约 2607.73 枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2315954",
-   "time": "2026-12-28 23:18",
-   "ts": 1798471124000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   }
