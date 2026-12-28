@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 23:28",
- "generatedAtMs": 1798471711018,
- "lastAttempt": "2026-12-28 23:28",
- "lastAttemptMs": 1798471711018,
+ "generatedAt": "2026-12-28 23:38",
+ "generatedAtMs": 1798472315710,
+ "lastAttempt": "2026-12-28 23:38",
+ "lastAttemptMs": 1798472315710,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 426
+   "count": 427
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 4,
-  "bear": 5,
-  "neutral": 15,
+  "overall": "偏空",
+  "bull": 2,
+  "bear": 6,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "美股半导体、存储芯片深夜下挫，比特币跌破4.9万美元",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTkRQSFM3cVpaZzRQeHpMWVlUZnFlQWJZTlZETmxaSTROcmZjbm1FbE9TVFpCVllodG9MT1V1eW5fNE1CVmlXLXJQY1ptaUwyTE54NWxkTFd5eTdwSFNsVDdSVzJ3bXZ2SkpzRlRWVkpWRFcwSGNXZE1aZmd4TmpzSVRld3pQMXQ1cGtIVQ?oc=5",
+   "time": "2026-12-28 23:23",
+   "ts": 1798471380000,
+   "source": "Google News · 21财经",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy Inc暂停购买比特币，回购2.43亿美元优先股 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hRlRBU0IxRWJLWXlmS0FQNjkxd1JyMzA2emxxRHBwNjNoQnhMZHlzZkpwNmRSZ2JObzlMcURISVFUM2pJMlUzZ1cxMXZ3dnRtNlprRE01ZDdqbU9OOFZIdHZGb2U1VGtOeUwxclJoU1Y?oc=5",
+   "time": "2026-12-28 23:23",
+   "ts": 1798471380000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "年末税损抛售压力有限，比特币价格上涨8%",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXI2b0t0SlUxcDRib3hwckQxTGdyNVg5M3EwUVBkRVBqVGVmcnNjdzJfUGpJampIbkMxTm14QzM2VFBWbVZOeC0yQ1RNRzA1em5iX0hDWlg1RHJ1MGZzbjhoVklkQ3FCSlg0SjY3TVQ5MXJtdzNObC14RTJSSUhELWU0MVY0eV9YNlFOS0padDMtdw?oc=5",
+   "time": "2026-12-28 23:21",
+   "ts": 1798471298000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "富达ETF地址从Coinbase接收2,607.73枚BTC，价值约1.265亿美元",
@@ -249,39 +276,12 @@
    "kind": "news"
   },
   {
-   "title": "数据：AguilaTrades 开设价值约 485 万美元 BTC 多单",
-   "url": "https://www.chaincatcher.com/article/2315935",
-   "time": "2026-12-28 21:35",
-   "ts": 1798464945000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BitMine 上周增持 1106 枚 ETH，并斥资约 2700 万美元回购股票",
-   "url": "https://www.chaincatcher.com/article/2315934",
-   "time": "2026-12-28 21:34",
-   "ts": 1798464851000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 21:30",
    "ts": 1798464605000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strive增持94枚比特币总持仓增至4.44 万枚_公司新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lQXZZLS1DY0lUd0dMbnA4c2lHT0YwNnFSMnU5MjVha3czT3djVGZhd3hUTnlrQ3V3cFlDTC1xRS1FSld3b0NNRWhLM3F4OV9oVDN2eE9MU1Uxb0lBem5lZg?oc=5",
-   "time": "2026-12-28 21:21",
-   "ts": 1798464060000,
-   "source": "Google News · 证券之星",
-   "judge": "偏多",
    "kind": "news"
   },
   {
