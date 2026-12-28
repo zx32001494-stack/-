@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 02:34",
- "generatedAtMs": 1798482848389,
- "lastAttempt": "2026-12-29 02:34",
- "lastAttemptMs": 1798482848389,
+ "generatedAt": "2026-12-29 02:55",
+ "generatedAtMs": 1798484126700,
+ "lastAttempt": "2026-12-29 02:55",
+ "lastAttemptMs": 1798484126700,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+   "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+   "time": "2026-12-29 02:45",
+   "ts": 1798483516000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 全网合约持仓量 24h 减少 5.65%",
+   "url": "https://www.chaincatcher.com/article/2315964",
+   "time": "2026-12-29 02:42",
+   "ts": 1798483323000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Todd Ault 称量子计算恐慌是针对比特币的抹黑行动",
@@ -267,28 +285,10 @@
    "kind": "news"
   },
   {
-   "title": "Delphi Digital：加密应用收入占比已达 70%，超过底层区块链的两倍",
-   "url": "https://www.chaincatcher.com/article/2315953",
-   "time": "2026-12-28 23:16",
-   "ts": 1798470984000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
    "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 22:17",
    "ts": 1798467423000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Vietnam grants first crypto exchange license to SCEX",
-   "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-28 21:48",
-   "ts": 1798465721000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
