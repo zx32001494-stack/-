@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 07:40",
- "generatedAtMs": 1798414802861,
- "lastAttempt": "2026-12-28 07:40",
- "lastAttemptMs": 1798414802861,
+ "generatedAt": "2026-12-28 08:12",
+ "generatedAtMs": 1798416726874,
+ "lastAttempt": "2026-12-28 08:12",
+ "lastAttemptMs": 1798416726874,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 387
+   "count": 388
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 8,
+  "bull": 2,
+  "bear": 9,
   "neutral": 7,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "早报｜比特币过去 24 小时下跌 0.1%；万事达卡完成对 BVNK 最高 18 亿美元收购",
+   "url": "https://www.chaincatcher.com/article/2315759",
+   "time": "2026-12-28 08:00",
+   "ts": 1798416029000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "BTC 近端买盘更厚，Coinbase 现货买盘 1,921.87 万美元，比卖盘多 192.82 万美元",
+   "url": "https://www.chaincatcher.com/article/2315758",
+   "time": "2026-12-28 08:00",
+   "ts": 1798416022000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "香港比特币ETF大盘点！ 管理费比较与5大投资注意清单｜ETF教室",
+   "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQdjNUZW5GQnprVnlPTmozNWlOdWt1T0RnZUZkWGk3c1BUM0lTSnpzZWtMeVZrN1J1cmk5Sl93Y05RREhwUWxKX1dUeWl3ZUJPVnZTUzF1Zm01T2dOV056MGJ5UTJpSkJMQlJiT0s0UlNkdjR3aUQ2aXJBMXhxckMyUDFLOWVTbC1zSGlJYmRaWVJPdG1yUzF2eFF4aGlqNFNyazhaUGhMQjRtNXQwZ3pMQVlQbmNRTk54U2xrMDZXZHNpX1FfREJPUFFFTXhqNnh5VXV5aXZNN0ZWYzREb083aWJkMmZ4RHNMdVpyYWk4NHVmRGlZbWhzS3pBaUJlaHlLTTZ4ZHdaS3kwYXFGZ1lMVkUyd3VOLXRRVTRqb212QjItY0dUTEp4VXk1Umc0TkozOVlhbWNJdXhMYkMyTGI4LTQ4VkVrN2t6NDZ3ZUl1c1dFcFlYNmJjZnB1ZDRKMmJnRkxqR001X3lZQXZUQ18zR0JjS2hOaGduT2JTNkNuX19ubUFkQk81M1lwZTFVZDhKM2h5dlVEX09NUQ?oc=5",
+   "time": "2026-12-28 08:00",
+   "ts": 1798416000000,
+   "source": "Google News · 香港01",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：BTC 跌破 49000 美元",
@@ -258,38 +285,11 @@
    "kind": "news"
   },
   {
-   "title": "俄罗斯参议院支持对符合条件的 USDT 销售免征增值税",
-   "url": "https://www.chaincatcher.com/article/2315733",
-   "time": "2026-12-27 20:55",
-   "ts": 1798376126000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
    "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-27 20:00",
    "ts": 1798372800000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 突破 50000 美元",
-   "url": "https://www.chaincatcher.com/article/2315729",
-   "time": "2026-12-27 19:54",
-   "ts": 1798372446000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某地址 10 日前在 Aster DEX 做多 11.655 枚 BTC，现浮盈 8.05 万美元",
-   "url": "https://www.chaincatcher.com/article/2315728",
-   "time": "2026-12-27 19:16",
-   "ts": 1798370207000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   }
