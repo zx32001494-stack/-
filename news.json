@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 13:14",
- "generatedAtMs": 1798434890820,
- "lastAttempt": "2026-12-28 13:14",
- "lastAttemptMs": 1798434890820,
+ "generatedAt": "2026-12-28 13:33",
+ "generatedAtMs": 1798435994778,
+ "lastAttempt": "2026-12-28 13:33",
+ "lastAttemptMs": 1798435994778,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 400
+   "count": 403
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 6,
-  "neutral": 9,
+  "bull": 2,
+  "bear": 5,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "比特币挖矿难度将迎来2009年推出以来的首次年度下降",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU1pkVS05RDgxYzkwSDJDaC1obTg3ZnYyVXhVREIzdHFfRjM0V1A5UUU0Sm9NLTZKakV1emoyMWtwbFMtUkVsa2hJWHY4XzkzLXpaYmxvQmVkXzU2Rnk2ajFSRmJlc09IZ1ZUZmJOOU05VE9yNGZkc1VzNHduRWRVdzdXS3BJd0NRMmxkaUFJY0pvdVNZNzJoQjNBWUplY01xSGY1YU5UN3Bmdw?oc=5",
+   "time": "2026-12-28 13:24",
+   "ts": 1798435464000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Mt. Gox 过去一小时累计转移约 34358 枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2315845",
+   "time": "2026-12-28 13:21",
+   "ts": 1798435302000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "某地址拆开 30 枚 Casascius 硬币，逐笔转出 170 枚 BTC，价值 840 万美元",
+   "url": "https://www.chaincatcher.com/article/2315840",
+   "time": "2026-12-28 13:19",
+   "ts": 1798435188000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币挖矿难度或迎来2009年比特币问世以来首次年度下降",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR0lESndYdmxTT1JTSW5HX2c2NzJKNURmaFZYbkNEY3Ytd2xQYkNlRU5JdkFDanJFQmJHLUFNcXpqVVplakRUU19jeVhGVld0X25HajlfdThKSHRIS0Y0ZV8zdzZyQ0JoejVGcEQtQ2s0SkZ0aEVBQ3JlRDd2N3lqZ0Zmb29aN3Bsb2xtZUhaOXNscXRUOFIxZ21EWlJDdGJuUlFBS1FHeXRpengwYVEtQ3JMajVlRVF3N1RJamVNUkMxSnByVnN2SQ?oc=5",
+   "time": "2026-12-28 13:08",
+   "ts": 1798434530000,
+   "source": "Google News · CoinDesk",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "波场TRON行业周报：圣诞行情暂缓市场跌势，量子威胁下降BTC冲击5万美元大关",
@@ -231,48 +267,12 @@
    "kind": "news"
   },
   {
-   "title": "ETH 近端买盘更厚，Binance 永续买盘 2,994.38 万美元，比卖盘多 218.24 万美元",
-   "url": "https://www.chaincatcher.com/article/2315827",
-   "time": "2026-12-28 12:02",
-   "ts": 1798430572000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
    "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 11:28",
    "ts": 1798428504000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：巨鲸以 1800 万 USDC 回购 10,973 枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2315823",
-   "time": "2026-12-28 11:27",
-   "ts": 1798428462000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币熊市破纪录，特朗普拒签法案，RWA 规模翻倍 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tM0Yzc3YycFFDbzl5QWJTMmVhVHpzeEt3R0NpUzJoV19NaUxDV0JPYkI2NU9rRWVvSXNRdTlDOUcyMXBFRGQ0MFN3TkFOc2JydFJGenRkWU8wakhPX0F5Ykd5UHQyMHpnNnFfXzU3a3A?oc=5",
-   "time": "2026-12-28 11:18",
-   "ts": 1798427880000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "疑似 Metaplanet 关联钱包两天内收到 7832 枚 BTC，价值约 3.89 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315817",
-   "time": "2026-12-28 11:08",
-   "ts": 1798427313000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
