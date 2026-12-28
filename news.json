@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 02:10",
- "generatedAtMs": 1798481414552,
- "lastAttempt": "2026-12-29 02:10",
- "lastAttemptMs": 1798481414552,
+ "generatedAt": "2026-12-29 02:34",
+ "generatedAtMs": 1798482848389,
+ "lastAttempt": "2026-12-29 02:34",
+ "lastAttemptMs": 1798482848389,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 430
+   "count": 431
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Todd Ault 称量子计算恐慌是针对比特币的抹黑行动",
+   "url": "https://www.chaincatcher.com/article/2315963",
+   "time": "2026-12-29 02:20",
+   "ts": 1798482028000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "阿塞拜疆议会通过法案，禁止境内使用加密货币支付",
@@ -264,15 +273,6 @@
    "ts": 1798470984000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币ETF平安夜吸金2.82亿美元，抵消当周资金流出",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcjhGVTF5U3lxeHpadFdhby1XNmJqVnlVVnhtMUc4LWU2WFl0WXVqdkprNk55UHZHamFjMkRiRUZ5Snpoa0NtYW1ERG02ZlQtZWJSa1UwT1ptVDdYOVF1Qms5elB2ckpHeS13dG9IaXNwMElVNWlRS1BNTW15TWNteGU2aGFXVW4xRHVsVV9jOW8?oc=5",
-   "time": "2026-12-28 23:15",
-   "ts": 1798470900000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏空",
    "kind": "news"
   },
   {
