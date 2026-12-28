@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 09:44",
- "generatedAtMs": 1798422262902,
- "lastAttempt": "2026-12-28 09:44",
- "lastAttemptMs": 1798422262902,
+ "generatedAt": "2026-12-28 09:54",
+ "generatedAtMs": 1798422868639,
+ "lastAttempt": "2026-12-28 09:54",
+ "lastAttemptMs": 1798422868639,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 394
+   "count": 393
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 5,
-  "neutral": 11,
+  "bear": 4,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "UGR 开发者分仓钱包凌晨卖出约 107.5 万枚 UGR 换得 1.1 万枚 SOL，价值 67 万美元",
+   "url": "https://www.chaincatcher.com/article/2315791",
+   "time": "2026-12-28 09:49",
+   "ts": 1798422588000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "RootData 数据：过去 7 日 HashKey Exchange 链上资产净流出 2.95 亿美元，Gemini 净流入 1.36 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315789",
+   "time": "2026-12-28 09:44",
+   "ts": 1798422282000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
    "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 09:41",
@@ -164,15 +182,6 @@
    "time": "2026-12-28 09:21",
    "ts": 1798420867000,
    "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "24H热门币种与要闻｜比特币熊市持续425天创历史最长记录；特朗普称不会签署出口管制法案（12月28日）",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pYmtHUFJ1c1ZvWVY2NlpuXzNZOVUwZUFDR1dkVUwtMnMyUWRqY1pnMGotMzdiV0RRQmV4QVgzWDc0RVQxdkw4bUh6dnh4RzNiYkhEZA?oc=5",
-   "time": "2026-12-28 09:18",
-   "ts": 1798420683000,
-   "source": "Google News · Odaily星球日报",
    "judge": "偏空",
    "kind": "news"
   },
@@ -255,15 +264,6 @@
    "ts": 1798417680000,
    "source": "Google News · 英为财情 Investing.com",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "早报｜比特币过去 24 小时下跌 0.1%；万事达卡完成对 BVNK 最高 18 亿美元收购",
-   "url": "https://www.chaincatcher.com/article/2315759",
-   "time": "2026-12-28 08:00",
-   "ts": 1798416029000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
