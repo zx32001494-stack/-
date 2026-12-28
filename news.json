@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 13:53",
- "generatedAtMs": 1798437215705,
- "lastAttempt": "2026-12-28 13:53",
- "lastAttemptMs": 1798437215705,
+ "generatedAt": "2026-12-28 14:11",
+ "generatedAtMs": 1798438260525,
+ "lastAttempt": "2026-12-28 14:11",
+ "lastAttemptMs": 1798438260525,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 402
+   "count": 403
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 5,
-  "neutral": 11,
+  "bear": 4,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,51 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Hyperliquid 地址 0x7fdafd...17d1 当前持有 BTC 空单 1,683.21 枚，名义价值 8,147.41 万美元",
+   "url": "https://www.chaincatcher.com/article/2315852",
+   "time": "2026-12-28 14:04",
+   "ts": 1798437898000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币技术分析：卖方占据主导，47,057 美元支撑位仍是关键",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYlVBcWpKdW1iaTJFNHBHa0o4YXdFemhFUUZHS1pKSTRIdkNjTHdaUFhZVW5jUFFMdndqTW0ySlozcG11TVhLaE5rVG9HM2dXOTZtUzc4dUhwVTZaVGdDcXJ3Wm42aHNic2ttUUhTS0pzWjJ0b0REcFRqTzR2TlZWM0dDRkloVmJ5T0RuZjN2YWc0RkJ1ZXpZOWxKUnFkXzlrMVplamV6TQ?oc=5",
+   "time": "2026-12-28 14:03",
+   "ts": 1798437826000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币跌破$48,500，美国芯片出口管制压制市场风险偏好 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12Z2VXSGRWT1ZMcmhRc2NKUkx0aHB0RXR5allDMFpSeU1oTU0tbWVkWEFESlBSb0M2Mmdvb0RPc2ZlUU1MQnFkZzlrVHNZWjNZbVVfNmVDdGUzWjVqZTlaa3pGQ2RuemlnRTNKRlYtR3NGZ0k?oc=5",
+   "time": "2026-12-28 14:00",
+   "ts": 1798437600000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-28 14:00",
+   "ts": 1798437600000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Real Vision 创始人：以太坊目前仍被低估，承载 DeFi 与 RWA 经济价值尚未充分反映",
+   "url": "https://www.chaincatcher.com/article/2315850",
+   "time": "2026-12-28 13:59",
+   "ts": 1798437540000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "比特币挖矿难度将迎来2009年推出以来的首次年度下降",
@@ -231,42 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "数据：当前加密恐慌贪婪指数为 12，处于极度恐慌状态",
-   "url": "https://www.chaincatcher.com/article/2315834",
-   "time": "2026-12-28 12:30",
-   "ts": 1798432246000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Variational 产品负责人：比特币见底概率约 40% 至 50%",
-   "url": "https://www.chaincatcher.com/article/2315830",
-   "time": "2026-12-28 12:17",
-   "ts": 1798431425000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "某巨鲸 20 小时内再将 407.6 枚 BTC 兑换为 ETH",
-   "url": "https://www.chaincatcher.com/article/2315829",
-   "time": "2026-12-28 12:14",
-   "ts": 1798431297000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Phill Club Collective 在 2026 年币安区块链周期间正式亮相",
-   "url": "https://www.chaincatcher.com/article/2315828",
-   "time": "2026-12-28 12:04",
-   "ts": 1798430642000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
    "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 11:28",
@@ -282,15 +291,6 @@
    "ts": 1798422083000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
-   "time": "2026-12-28 05:20",
-   "ts": 1798406435000,
-   "source": "The Block",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
