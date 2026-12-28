@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 19:30",
- "generatedAtMs": 1798457441724,
- "lastAttempt": "2026-12-28 19:30",
- "lastAttemptMs": 1798457441724,
+ "generatedAt": "2026-12-28 19:52",
+ "generatedAtMs": 1798458773496,
+ "lastAttempt": "2026-12-28 19:52",
+ "lastAttemptMs": 1798458773496,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 416
+   "count": 420
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 11,
-  "neutral": 12,
+  "bear": 6,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,7 +132,61 @@
    "kind": "okx"
   },
   {
-   "title": "BlackRock 所持 Strategy 股份年内增加近 40%，持股达 2042 万股价值约 31.3 亿美元",
+   "title": "某地址新开800枚比特币20倍多单，成为Hyperliquid上BTC第四大多头持仓",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oS3RVWjlON0xqd3lPeFRqU25HWWgxVEhFelZKUnBpVklySU8wUkZ6a3l0RVBUenZlZ29lQU1rVWUyLTBUWmJwWTVGcW9RUDZySzFHQTh3?oc=5",
+   "time": "2026-12-28 19:48",
+   "ts": 1798458494000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某地址开启 800 枚 BTC 20 倍多单，成为 Hyperliquid BTC 第四大多头持仓",
+   "url": "https://www.chaincatcher.com/article/2315918",
+   "time": "2026-12-28 19:47",
+   "ts": 1798458468000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+   "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-28 19:39",
+   "ts": 1798457987000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：监测到 2.16 亿 USDT 转入 Binance",
+   "url": "https://www.chaincatcher.com/article/2315916",
+   "time": "2026-12-28 19:36",
+   "ts": 1798457765000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某巨鲸提取 2743.34 枚 ETH，约合 428 万美元",
+   "url": "https://www.chaincatcher.com/article/2315915",
+   "time": "2026-12-28 19:35",
+   "ts": 1798457747000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊 8 个客户端已发布 Glamsterdam 升级版本",
+   "url": "https://www.chaincatcher.com/article/2315914",
+   "time": "2026-12-28 19:32",
+   "ts": 1798457567000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "贝莱德所持 Strategy 股份年内增加近 40%，持股达 2042 万股价值约 31.3 亿美元",
    "url": "https://www.chaincatcher.com/article/2315913",
    "time": "2026-12-28 19:23",
    "ts": 1798457027000,
@@ -236,60 +290,6 @@
    "time": "2026-12-28 17:46",
    "ts": 1798451216000,
    "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
-   "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
-   "time": "2026-12-28 17:45",
-   "ts": 1798451158000,
-   "source": "The Block",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "交易员连亏 19.42 万美元后开设 784 万美元 BTC 和 ETH 空单",
-   "url": "https://www.chaincatcher.com/article/2315895",
-   "time": "2026-12-28 17:31",
-   "ts": 1798450286000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：多个代币出现冲高回落，SUPER 等触及今日新低",
-   "url": "https://www.chaincatcher.com/article/2315894",
-   "time": "2026-12-28 17:30",
-   "ts": 1798450215000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "BlockSec 追踪 Coinbase 被盗资金约 8751 万美元，44 个地址暂未转出",
-   "url": "https://www.chaincatcher.com/article/2315890",
-   "time": "2026-12-28 17:12",
-   "ts": 1798449178000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美股盘前| 恐慌指数飙升15%，美股期指齐跌！黄金跌破3600美元，比特币下挫3% 提供者Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55R29GdDNCVlZCWDl1Tnd4cmNPeWZWS2RDS1MyXzFzcmV6cUdHb09OX1JlR2dhZzhSVWU2WFlTbS1hVlNGRmU4cHNieU9lelMzeFpXN3A5b01iNHhKMElmc1JJZTVrOEp1enN0bGNKU1o?oc=5",
-   "time": "2026-12-28 17:12",
-   "ts": 1798449120000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "全线跳水，两大利空突然来袭，美股、比特币集体下跌",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBheGFycmE0SWRyMXBlU1lHU3FMVm92NFp1cG9WeEdSeXF5bXhqOXRWdlpGU0pMVmIxRURMd0ZFdVRNdWc4TC1kcmdxemxmanRF?oc=5",
-   "time": "2026-12-28 17:10",
-   "ts": 1798449015000,
-   "source": "Google News · 凤凰网",
    "judge": "偏空",
    "kind": "news"
   }
