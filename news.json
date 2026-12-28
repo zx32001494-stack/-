@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 14:11",
- "generatedAtMs": 1798438260525,
- "lastAttempt": "2026-12-28 14:11",
- "lastAttemptMs": 1798438260525,
+ "generatedAt": "2026-12-28 14:38",
+ "generatedAtMs": 1798439904567,
+ "lastAttempt": "2026-12-28 14:38",
+ "lastAttemptMs": 1798439904567,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 403
+   "count": 404
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "野村确定将瑞士加密子公司 Laser Digital 出售给英国 Marex：后者将收购其 100% 股权",
+   "url": "https://www.chaincatcher.com/article/2315855",
+   "time": "2026-12-28 14:19",
+   "ts": 1798438784000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Hyperliquid 地址 0x7fdafd...17d1 当前持有 BTC 空单 1,683.21 枚，名义价值 8,147.41 万美元",
@@ -263,15 +272,6 @@
    "time": "2026-12-28 12:50",
    "ts": 1798433419000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币2027年重磅预测出炉！最低2.5万，最高超10万 历史高点遥遥无期？",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9STVdfYUJoaHk5dE53Nzcya05hMEVVQlpnNS1PZnVhNDNvTUVFcnF1d2oxRWY1cGdDYXplRzlyaGdZVHdOVTZZdnExUnk4X1JOZGRsZnk2ZmNobVpxTkpGYWtoaktXNkxacWJvYnk5Z1BybU9zVWhaQQ?oc=5",
-   "time": "2026-12-28 12:46",
-   "ts": 1798433193000,
-   "source": "Google News · FX168财经",
    "judge": "中性",
    "kind": "news"
   },
