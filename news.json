@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 00:20",
- "generatedAtMs": 1798474830488,
- "lastAttempt": "2026-12-29 00:20",
- "lastAttemptMs": 1798474830488,
+ "generatedAt": "2026-12-29 00:30",
+ "generatedAtMs": 1798475436940,
+ "lastAttempt": "2026-12-29 00:30",
+ "lastAttemptMs": 1798475436940,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 3,
+  "bull": 2,
   "bear": 3,
-  "neutral": 12,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "今日加密新闻：Nomura将出售加密业务部门，比特币ETF吸金2.82亿美元",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03SDZYMGxmMDJDc3ZoVmZQWVRPVlJHdllBOTJUUE04aFdlWTc3alJ0OHlVUmVBbG5YZE55S2l4TzhPbkYxUkp3dFZDZzRyOWFobUhid0lqRGlCVlVXYlBObHJQVXhDQWhja0t2SFhTblMzRlZFMVZWN2FfMkhHOFU?oc=5",
+   "time": "2026-12-29 00:07",
+   "ts": 1798474046000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
@@ -255,15 +264,6 @@
    "ts": 1798468399000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：THE 24 小时跌超 22%，多个代币探底回升",
-   "url": "https://www.chaincatcher.com/article/2315942",
-   "time": "2026-12-28 22:30",
-   "ts": 1798468215000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
