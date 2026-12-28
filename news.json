@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 03:41",
- "generatedAtMs": 1798486872590,
- "lastAttempt": "2026-12-29 03:41",
- "lastAttemptMs": 1798486872590,
+ "generatedAt": "2026-12-29 03:58",
+ "generatedAtMs": 1798487898388,
+ "lastAttempt": "2026-12-29 03:58",
+ "lastAttemptMs": 1798487898388,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,11 +132,11 @@
    "kind": "okx"
   },
   {
-   "title": "2026年度国家：对加密货币影响最大的地区",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTB6QjJ3elZMTzFNX3RHWjV1bkR4N0hYMENqUkNSMmgxcnpJYW9hWTN5R3daQkdvTDBrQWhjQWRvMmp5OVZ0ZTV6aXJTU0ljYUFTODRkWjNXM3g5MWg4MDZ5VVB3WVpWeEVxT0JxR0JKSW5hUHNLYm1INHRrSHhSVHJ2emVOM1g4OHhKWmpxdUJ4QU9nZnJSTnVzSlJfMWJPWkFZaHRB?oc=5",
+   "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+   "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 03:40",
-   "ts": 1798486807000,
-   "source": "Google News · Bitcoin News",
+   "ts": 1798486806000,
+   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   },
@@ -240,15 +240,6 @@
    "kind": "news"
   },
   {
-   "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
-   "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
-   "time": "2026-12-28 23:58",
-   "ts": 1798473508000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "以太坊后量子测试网 orb-devnet-1 已上线",
    "url": "https://www.chaincatcher.com/article/2315957",
    "time": "2026-12-28 23:50",
@@ -290,6 +281,15 @@
    "time": "2026-12-28 23:23",
    "ts": 1798471380000,
    "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "年末税损抛售压力有限，比特币价格上涨8%",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXI2b0t0SlUxcDRib3hwckQxTGdyNVg5M3EwUVBkRVBqVGVmcnNjdzJfUGpJampIbkMxTm14QzM2VFBWbVZOeC0yQ1RNRzA1em5iX0hDWlg1RHJ1MGZzbjhoVklkQ3FCSlg0SjY3TVQ5MXJtdzNObC14RTJSSUhELWU0MVY0eV9YNlFOS0padDMtdw?oc=5",
+   "time": "2026-12-28 23:21",
+   "ts": 1798471298000,
+   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   }
