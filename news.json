@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 07:27",
- "generatedAtMs": 1798500422751,
- "lastAttempt": "2026-12-29 07:27",
- "lastAttemptMs": 1798500422751,
+ "generatedAt": "2026-12-29 07:39",
+ "generatedAtMs": 1798501149612,
+ "lastAttempt": "2026-12-29 07:39",
+ "lastAttemptMs": 1798501149612,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 439
+   "count": 441
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 3,
   "bear": 10,
-  "neutral": 12,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：BTC 突破 49000 美元",
+   "url": "https://www.chaincatcher.com/article/2315978",
+   "time": "2026-12-29 07:30",
+   "ts": 1798500643000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "新地址从 Coinbase 提出约 16.85 万枚 VVV，价值约 574 万美元",
@@ -280,15 +289,6 @@
    "url": "https://www.chaincatcher.com/article/2315961",
    "time": "2026-12-29 01:50",
    "ts": 1798480223000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：FalconX 客户 24 小时内向币安存入 18.86 万枚 SOL 用于出售，价值 1,136 万美元",
-   "url": "https://www.chaincatcher.com/article/2315960",
-   "time": "2026-12-29 01:39",
-   "ts": 1798479589000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
