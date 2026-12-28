@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 21:25",
- "generatedAtMs": 1798464342778,
- "lastAttempt": "2026-12-28 21:25",
- "lastAttemptMs": 1798464342778,
+ "generatedAt": "2026-12-28 21:37",
+ "generatedAtMs": 1798465066093,
+ "lastAttempt": "2026-12-28 21:37",
+ "lastAttemptMs": 1798465066093,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 5,
+  "bull": 7,
   "bear": 6,
-  "neutral": 13,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,48 @@
    "kind": "okx"
   },
   {
+   "title": "BitMine 上周增持 1106 枚 ETH，并斥资约 2700 万美元回购股票",
+   "url": "https://www.chaincatcher.com/article/2315934",
+   "time": "2026-12-28 21:34",
+   "ts": 1798464851000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-28 21:30",
+   "ts": 1798464605000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Strive增持94枚比特币 总持仓增至4.44 万枚",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFWFhuYUREVmJWZEdZSExlZDVKNnExNndlbV9mOFVGNVFKdUdXLVpGZlBick9vSFFfcmdSVmRHQjMwa0Y5WWI0ZV9KQnFtV3pIcDJJVFNkUnFUZFJjV0VRWjNR?oc=5",
+   "time": "2026-12-28 21:21",
+   "ts": 1798464104000,
+   "source": "Google News · 观点网",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Strategy上周未买入比特币 回购2.43亿美元STRC优先股",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Gcm5oSkVuVWtNYlJNQzhYYVllREk5Vk9SemN1OHJONWJrYkowUXkzQUwwcDltQnI5NTVvb1ZEWDNhSWtoZFNaMGNEMnc5SDZVYUcxY3kyZkhLdnR2VER5ME9saw?oc=5",
    "time": "2026-12-28 21:21",
    "ts": 1798464082000,
    "source": "Google News · 东方财富",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Parallel Finance 遭攻击，池内剩余约 1.07 万枚 USDT 被盗",
+   "url": "https://www.chaincatcher.com/article/2315933",
+   "time": "2026-12-28 21:19",
+   "ts": 1798463991000,
+   "source": "链捕手",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -240,15 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "菲律宾 USDT 场外交易出现异常溢价，多名交易者银行及电子钱包账户遭冻结",
-   "url": "https://www.chaincatcher.com/article/2315921",
-   "time": "2026-12-28 20:03",
-   "ts": 1798459431000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Can crypto self-custody survive the next decade?",
    "url": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 20:00",
@@ -258,37 +285,10 @@
    "kind": "news"
   },
   {
-   "title": "HMRC 明确代币化基金 0.5% 印花税储备税减免条件",
-   "url": "https://www.chaincatcher.com/article/2315920",
-   "time": "2026-12-28 19:57",
-   "ts": 1798459069000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸开启 800 枚比特币 20 倍多单，成为 Hyperliquid 比特币第四大多头持仓",
-   "url": "https://www.chaincatcher.com/article/2315918",
-   "time": "2026-12-28 19:47",
-   "ts": 1798458468000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
    "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 19:39",
    "ts": 1798457987000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-   "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-28 18:36",
-   "ts": 1798454195000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
