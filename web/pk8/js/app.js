@@ -6,9 +6,13 @@
   const OKX = "https://www.okx.com";
   const TF = ["1m", "5m", "15m", "1H", "4H"];
   const TFL = { "1m": "1分", "5m": "5分", "15m": "15分", "1H": "1小时", "4H": "4小时" };
-  let SYM = ["BTC", "ETH", "SOL", "BNB", "XRP", "DOGE", "LINK", "AVAX", "ADA", "LTC", "UNI", "ENA", "SUI", "FIL", "PEPE", "WLD", "AAVE", "ARB", "SOXL", "NVDA", "ANTHROPIC", "SNDK", "SKHYNIX"];
-  const STOCKS = ["SOXL", "NVDA", "ANTHROPIC", "SNDK", "SKHYNIX"];
+  let SYM = ["BTC", "ETH", "SOL", "BNB", "XRP", "DOGE", "LINK", "AVAX", "ADA", "LTC", "UNI", "ENA", "SUI", "FIL", "PEPE", "WLD", "AAVE", "ARB", "ZEC", "HYPE", "SOXL", "NVDA", "ANTHROPIC", "SNDK", "SKHYNIX", "MU", "TSLA", "XAU", "XAG", "CL"];
+  const STOCKS = ["SOXL", "NVDA", "ANTHROPIC", "SNDK", "SKHYNIX", "MU", "TSLA"];
+  const STOCK_CN = {SOXL:"三倍做多半导体",NVDA:"英伟达",ANTHROPIC:"Anthropic",SNDK:"闪迪",SKHYNIX:"SK海力士",MU:"美光",TSLA:"特斯拉"};
   function isStock(s) { const m = metaOf(s); return m.group === "stock" || STOCKS.includes(s); }
+  const COMMODITY_CN = {XAU:"黄金",XAG:"白银",CL:"原油"};
+  function isCommodity(s) { return metaOf(s).group === "commodity" || Object.prototype.hasOwnProperty.call(COMMODITY_CN,s); }
+  function commodityLabel(s) { return "商品/期货 · " + (metaOf(s).name || COMMODITY_CN[s] || s); }
   let snap = null, prices = {}, chg = {}, prevPx = {};
   let activeSym = "BTC", activeTf = "15m", radarCat = "all";
   let chart, series, markersApi = null, lines = [], lastCandleKey = "", candleGen = 0;
@@ -129,11 +133,13 @@
     return universe().filter((s) => {
       const m = metaOf(s);
       if (radarCat === "stock") { if (!isStock(s)) return false; }
-      else if (radarCat === "core") { if (isStock(s) || SYM.indexOf(s) >= 10) return false; }
-      else if (radarCat === "crypto_ext") { if (isStock(s) || SYM.indexOf(s) < 10) return false; }
+      else if (radarCat === "commodity") { if (!isCommodity(s)) return false; }
+      else if (radarCat === "core") { if (isStock(s) || isCommodity(s) || SYM.indexOf(s) >= 10) return false; }
+      else if (radarCat === "crypto_ext") { if (isStock(s) || isCommodity(s) || SYM.indexOf(s) < 10) return false; }
       if (q) {
         const cn = String(m.cn || "").toLowerCase();
-        if (!s.toLowerCase().includes(q) && !cn.includes(q)) return false;
+        const nm = String(m.name || STOCK_CN[s] || "").toLowerCase();
+        if (!s.toLowerCase().includes(q) && !cn.includes(q) && !nm.includes(q)) return false;
       }
       return true;
     });
@@ -282,7 +288,7 @@
     } else rows.forEach((b) => { try { series.update(b); } catch (_) {} });
     const l = rows[rows.length - 1];
     const cn = metaOf(sym).cn;
-    if ($("chartSym")) $("chartSym").textContent = sym + (isStock(sym) ? " (股票)" : (cn && cn !== sym ? " (" + cn + ")" : "")) + "-USDT-SWAP · " + TFL[tf];
+    if ($("chartSym")) $("chartSym").textContent = sym + (isCommodity(sym) ? " (" + commodityLabel(sym) + ")" : isStock(sym) ? " (股票 · " + (metaOf(sym).name || STOCK_CN[sym] || "") + ")" : (cn && cn !== sym ? " (" + cn + ")" : "")) + "-USDT-SWAP · " + TFL[tf];
     if (l) $("legend").textContent = sym + "-USDT-SWAP · " + TFL[tf] + " · 开 " + px(l.open) + " 高 " + px(l.high) + " 低 " + px(l.low) + " 收 " + px(l.close) + " · 现价 " + px(prices[sym]) + " · OKX 实时";
   }
 
@@ -402,7 +408,7 @@
       const tb = tr ? (tr.trend > 0 ? '<span class="tb up">▲ 4H 多</span>' : tr.trend < 0 ? '<span class="tb dn">▼ 4H 空</span>' : '<span class="tb">◆ 4H 中性</span>') : '<span>' + (SYM.includes(s) ? "主流" : "持仓管理") + "</span>";
       const tc = tr ? (tr.trend > 0 ? " tu" : tr.trend < 0 ? " tdn" : "") : "";
       const sc = isStock(s) ? " stock-tk" : "";
-      const cnSpan = isStock(s) ? '<span class="cn stock-tag">股票</span>' : ((isDesktop && m.cn && m.cn !== s) ? '<span class="cn">' + esc(m.cn) + "</span>" : "");
+      const cnSpan = isCommodity(s) ? '<span class="cn stock-tag">' + esc(commodityLabel(s)) + '</span>' : isStock(s) ? '<span class="cn stock-tag">股票 · ' + esc(m.name || STOCK_CN[s] || "") + '</span>' : ((isDesktop && m.cn && m.cn !== s) ? '<span class="cn">' + esc(m.cn) + "</span>" : "");
       const lvSpan = (isDesktop && m.maxLev) ? '<span class="lv">' + m.maxLev + "x</span>" : "";
       return '<div class="tk' + (s === activeSym ? " on" : "") + tc + sc + '" data-s="' + esc(s) + '"><div class="sy"><b>' + esc(s) + "</b>" + cnSpan + lvSpan + tb + '</div><div class="pr" data-px="' + esc(s) + '">' + px(p) + '</div><div class="cg ' + cls(c) + '">' + (Number.isFinite(c) ? sg(c * 100) + "%" : "—") + "</div>" + (op ? '<span class="pos ' + (op.side === "long" ? "up" : "dn") + '">' + (op.side === "long" ? "多" : "空") + "</span>" : "") + "</div>";
     }).join("");
@@ -509,7 +515,7 @@
     const rows = syms.filter((s) => tr[s]).map((s) => {
       const t = tr[s];
       const d = t.trend > 0 ? '<span class="up">▲ 多</span>' : t.trend < 0 ? '<span class="dn">▼ 空</span>' : "<span>◆ 中性</span>";
-      return '<div class="tr" data-s="' + esc(s) + '"><b>' + esc(s) + (isStock(s) ? '<span class="cn stock-tag">股票</span>' : '') + '</b><span class="st">' + esc(t.regimeCn || t.label || "") + (t.compressed ? " · 压缩" : "") + (t.hasSignal ? ' · <span class="up">有信号</span>' : "") + "</span><span>" + d + "</span></div>";
+      return '<div class="tr" data-s="' + esc(s) + '"><b>' + esc(s) + (isCommodity(s) ? '<span class="cn stock-tag">' + esc(commodityLabel(s)) + '</span>' : isStock(s) ? '<span class="cn stock-tag">股票 · ' + esc(metaOf(s).name || STOCK_CN[s] || '') + '</span>' : '') + '</b><span class="st">' + esc(t.regimeCn || t.label || "") + (t.compressed ? " · 压缩" : "") + (t.hasSignal ? ' · <span class="up">有信号</span>' : "") + "</span><span>" + d + "</span></div>";
     });
     $("trendList").innerHTML = rows.join("") || '<div class="empty">暂无</div>';
   }
@@ -909,7 +915,7 @@
     $("aiLatestTime").textContent = a.lastSuccessMs ? time(a.lastSuccessMs) : "—";
     let latest = "";
     if (a.error) latest += '<div class="ai-error">决策异常：' + esc(a.error) + '</div>';
-    if (a.running) latest += '<div class="muted ai-running">Fly 正在分析 18 个币和股票永续…</div>';
+    if (a.running) latest += '<div class="muted ai-running">Fly 正在分析 20 个币、股票永续和商品永续…</div>';
     if (a.waiting && a.lastSuccessMs) latest += '<div class="muted">Fly 尚未提交新决策；以下为上次决策。</div>';
     if (a.summary) latest += '<div class="ai-summary">' + esc(a.summary) + '</div>';
     latest += ds.slice(0,4).map(d => '<div class="news-item"><div class="news-meta"><div class="news-tags"><span class="n-cat">' + esc(d.symbol) + '</span><span class="' + (d.side==="long"?"up":d.side==="short"?"dn":"") + '">' + esc(action(d)) + '</span><span>' + esc(statuses[d.status] || d.status) + '</span></div><span class="mono">' + esc((d.time||"").slice(11)) + '</span></div><div class="news-zh">' + esc(d.reason) + '</div></div>').join("");
