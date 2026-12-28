@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 12:00",
- "generatedAtMs": 1798430407404,
- "lastAttempt": "2026-12-28 12:00",
- "lastAttemptMs": 1798430407404,
+ "generatedAt": "2026-12-28 12:23",
+ "generatedAtMs": 1798431825264,
+ "lastAttempt": "2026-12-28 12:23",
+ "lastAttemptMs": 1798431825264,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 4,
-  "bear": 6,
-  "neutral": 8,
+  "bear": 3,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,48 @@
    "kind": "okx"
   },
   {
-   "title": "比特币熊市破纪录，特朗普拒签法案，RWA 规模翻倍",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQlJ3cFRFcDlrdmk5d1BqMzdRVTZfUTYwYXVwclN3eDNPMG5rTVFPSF8yZ053bVdJNHRsMTFhMFphZzFRV0xoRE1WTE01bmJma2JoNTNlWTR2OVN4TDJkWmx3aFdVcEN4TTZwQ1BBSnQzbkZfblR1ZlhHYWhjT0libXZ5b1dMV3FpeXlOellJcHlGeEszdDBXMkVRbjA5ZmM?oc=5",
-   "time": "2026-12-28 11:54",
-   "ts": 1798430054000,
-   "source": "Google News · 富途牛牛",
+   "title": "Variational 产品负责人：比特币见底概率约 40% 至 50%",
+   "url": "https://www.chaincatcher.com/article/2315830",
+   "time": "2026-12-28 12:17",
+   "ts": 1798431425000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "某巨鲸 20 小时内再将 407.6 枚 BTC 兑换为 ETH",
+   "url": "https://www.chaincatcher.com/article/2315829",
+   "time": "2026-12-28 12:14",
+   "ts": 1798431297000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Phill Club Collective 在 2026 年币安区块链周期间正式亮相",
+   "url": "https://www.chaincatcher.com/article/2315828",
+   "time": "2026-12-28 12:04",
+   "ts": 1798430642000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "特朗普为对华芯片限制措施铺路，比特币跌破4.85万美元",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR1luNDd2azlFOXJuTTQ1Z1FkMUtsS1FXT2ktSC1QdXBuRjRHWmxEaWtUdVlNeW8yZlpXUGNOTXAxbW5OR2VEdE5jdVZqMG1TUVcweHcxN1p2Vm5uVmFTbmFSXzdzd1JPWmRLeE9oREhzSG1kQWN4TWdtODE1NXNWbkdEd1l3cEdGWUxrR2xzRlhvTU4wV1ozd1o2T05XZ25LUS1kQzdaeVZHSzJBOVJfSVFDazVjOGNF?oc=5",
+   "time": "2026-12-28 12:04",
+   "ts": 1798430640000,
+   "source": "Google News · CoinDesk",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "ETH 近端买盘更厚，Binance 永续买盘 2,994.38 万美元，比卖盘多 218.24 万美元",
+   "url": "https://www.chaincatcher.com/article/2315827",
+   "time": "2026-12-28 12:02",
+   "ts": 1798430572000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -156,6 +192,15 @@
    "ts": 1798428462000,
    "source": "链捕手",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币熊市破纪录，特朗普拒签法案，RWA 规模翻倍 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tM0Yzc3YycFFDbzl5QWJTMmVhVHpzeEt3R0NpUzJoV19NaUxDV0JPYkI2NU9rRWVvSXNRdTlDOUcyMXBFRGQ0MFN3TkFOc2JydFJGenRkWU8wakhPX0F5Ykd5UHQyMHpnNnFfXzU3a3A?oc=5",
+   "time": "2026-12-28 11:18",
+   "ts": 1798427880000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -219,51 +264,6 @@
    "ts": 1798426655000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget UEX 日报｜特朗普改口不签署芯片法案但允许其生效，BTC冲高回落，美股今晚复市（2026年12月28日）",
-   "url": "https://www.chaincatcher.com/article/2315807",
-   "time": "2026-12-28 10:54",
-   "ts": 1798426448000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "韩国教保生命：完成稳定币保险金支付安全测试，可自动识别并拦截异常交易",
-   "url": "https://www.chaincatcher.com/article/2315806",
-   "time": "2026-12-28 10:53",
-   "ts": 1798426380000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Fidelity 持有比特币储备公司 Strive 1224 万股，价值 1.44 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315804",
-   "time": "2026-12-28 10:47",
-   "ts": 1798426069000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币创下熊市最长时间纪录，市场关注年底能否稳住5万美元关口",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWJNcjhoeS1rTUVPcUNQa3ZXU1phbHJVZENXUEdOSnVEelc4M0tNamhHY3QwRXZJT0dHU19nWDZXdkRrbEJpR2w5dUhSQ1ZXV2RVbm93MjlhSEJzTEZEanRxN29uUHVnSVcyX3gwamdsYWx5dUwtVkR1SldnT3JaWGFZc1VNZjRNTC1zbF9sWWUzWXN0cmpN?oc=5",
-   "time": "2026-12-28 10:31",
-   "ts": 1798425060000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：巨鲸质押近 3 年 ETH 赎回 1.53 万枚转入 Kraken，亏损 1548 万美元",
-   "url": "https://www.chaincatcher.com/article/2315801",
-   "time": "2026-12-28 10:20",
-   "ts": 1798424449000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
