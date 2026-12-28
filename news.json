@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 20:38",
- "generatedAtMs": 1798461509577,
- "lastAttempt": "2026-12-28 20:38",
- "lastAttemptMs": 1798461509577,
+ "generatedAt": "2026-12-28 20:54",
+ "generatedAtMs": 1798462495715,
+ "lastAttempt": "2026-12-28 20:54",
+ "lastAttemptMs": 1798462495715,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "AltLayer 推出基于 Anthropic Rattle 语言构建的以太坊执行层客户端 eth-rattle",
+   "url": "https://www.chaincatcher.com/article/2315930",
+   "time": "2026-12-28 20:47",
+   "ts": 1798462073000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BNB Chain 面向稳定币和 RWA 的代币标准 CAS20 已上线主网",
+   "url": "https://www.chaincatcher.com/article/2315929",
+   "time": "2026-12-28 20:45",
+   "ts": 1798461925000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "分析师：12 月五大 CEX 比特币现货成交量较 7 月低点增长 74.1%，但卖压仍持续",
+   "url": "https://www.chaincatcher.com/article/2315928",
+   "time": "2026-12-28 20:44",
+   "ts": 1798461883000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "加密货币股票盘前下跌，比特币因芯片出口限制担忧而回落 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aS044RVJqLUhiNS13VTZ1dUxkM1k3Y1kxby1kWXlpTE1uSTdTWWUyeE5MMko5RmpFNGppOXVVNGVmNnBENFp2YTRTMlppWEVaSkJQa3hPY0M2VkFKalc5R19FaDFYY0s1OWRlT1U2WHE?oc=5",
+   "time": "2026-12-28 20:42",
+   "ts": 1798461720000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "2026 山寨币生存报告｜86 个币超一半腰斩，跑赢比特币全靠 HYPE",
    "url": "https://www.chaincatcher.com/article/2315926",
    "time": "2026-12-28 20:30",
@@ -245,42 +281,6 @@
    "time": "2026-12-28 18:36",
    "ts": 1798454195000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：若 BTC 突破 50,667 美元，主流 CEX 累计空单清算强度将达 10.06 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315907",
-   "time": "2026-12-28 18:30",
-   "ts": 1798453827000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "从美股永续合约到 AI 交易，解读 OKX 2026 年度数据背后的市场变化",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaXQ3MnF5aTVPXzgxcTNsQjRuVDl5RVpCRVdXcGxSazBLcGxFTWtNeENvWWRxQnRCNGZLRG5VcXJ6d3RIZHhNLTVWLVEyVk5fejM0Xzc1WHJVZWVDX3VVS2xZZlRXVXRLazdJRnQzcFVwLWhaWmF1Rmo1cDRpb21rS3d5bkVtWTFmcWRrb3ludnYwZ01F?oc=5",
-   "time": "2026-12-28 18:23",
-   "ts": 1798453380000,
-   "source": "Google News · 吴说",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析师：比特币本轮熊市累计已实现亏损达 2920 亿美元，创历史新高",
-   "url": "https://www.chaincatcher.com/article/2315903",
-   "time": "2026-12-28 18:10",
-   "ts": 1798452646000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget 全景交易所（UEX）白皮书：行业新范式与金融科技蓝图",
-   "url": "https://www.chaincatcher.com/article/2315902",
-   "time": "2026-12-28 18:10",
-   "ts": 1798452643000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
