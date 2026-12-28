@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 05:00",
- "generatedAtMs": 1798491607679,
- "lastAttempt": "2026-12-29 05:00",
- "lastAttemptMs": 1798491607679,
+ "generatedAt": "2026-12-29 05:11",
+ "generatedAtMs": 1798492273851,
+ "lastAttempt": "2026-12-29 05:11",
+ "lastAttemptMs": 1798492273851,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 433
+   "count": 434
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -141,6 +141,15 @@
    "kind": "news"
   },
   {
+   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+   "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-29 04:56",
+   "ts": 1798491372000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
    "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 03:40",
@@ -228,15 +237,6 @@
    "ts": 1798479589000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-   "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-29 00:43",
-   "ts": 1798476209000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
    "kind": "news"
   },
   {
