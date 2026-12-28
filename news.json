@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 11:40",
- "generatedAtMs": 1798429240693,
- "lastAttempt": "2026-12-28 11:40",
- "lastAttemptMs": 1798429240693,
+ "generatedAt": "2026-12-28 12:00",
+ "generatedAtMs": 1798430407404,
+ "lastAttempt": "2026-12-28 12:00",
+ "lastAttemptMs": 1798430407404,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 400
+   "count": 399
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 4,
-  "bear": 5,
-  "neutral": 9,
+  "bear": 6,
+  "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "比特币熊市破纪录，特朗普拒签法案，RWA 规模翻倍",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQlJ3cFRFcDlrdmk5d1BqMzdRVTZfUTYwYXVwclN3eDNPMG5rTVFPSF8yZ053bVdJNHRsMTFhMFphZzFRV0xoRE1WTE01bmJma2JoNTNlWTR2OVN4TDJkWmx3aFdVcEN4TTZwQ1BBSnQzbkZfblR1ZlhHYWhjT0libXZ5b1dMV3FpeXlOellJcHlGeEszdDBXMkVRbjA5ZmM?oc=5",
+   "time": "2026-12-28 11:54",
+   "ts": 1798430054000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
@@ -255,15 +264,6 @@
    "ts": 1798424449000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Binance 现货 BTC 在 48,738 美元挂出约 731.07 万美元买单",
-   "url": "https://www.chaincatcher.com/article/2315797",
-   "time": "2026-12-28 10:00",
-   "ts": 1798423258000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
