@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 09:34",
- "generatedAtMs": 1798421658634,
- "lastAttempt": "2026-12-28 09:34",
- "lastAttemptMs": 1798421658634,
+ "generatedAt": "2026-12-28 09:44",
+ "generatedAtMs": 1798422262902,
+ "lastAttempt": "2026-12-28 09:44",
+ "lastAttemptMs": 1798422262902,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 392
+   "count": 394
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,11 +132,29 @@
    "kind": "okx"
   },
   {
+   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-28 09:41",
+   "ts": 1798422083000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "统计：Metaplanet新地址过去2天内累计接收7832枚BTC",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sRmY4VUdHTUhvYWlTMElnSlNqUWgwT05jbUNKeEdjWmlrTTdDWlNLeWY4LXpRdWlBWnk4TWE0WUsyWW5pUkV1a3hxZjhfYm41Z19oWjFR?oc=5",
+   "time": "2026-12-28 09:36",
+   "ts": 1798421788000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "AI 丰裕冲击债务货币，Bitcoin 或成唯一不会被稀释的财富锚",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zVjY4ZFZWZ1ZXSmFlV0h2X1ZJemdOYnNEajVwQ1dfVGFWZmVzSzFkNW5BT3JtUFpaZkI4UFNSNldTS0FTdVpDczJVUU5hcXFqRnZjR2ZuWQ?oc=5",
+   "url": "https://www.chaincatcher.com/article/2315786",
    "time": "2026-12-28 09:30",
    "ts": 1798421452000,
-   "source": "Google News · ChainCatcher",
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -249,15 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "BTC 近端买盘更厚，Coinbase 现货买盘 1,921.87 万美元，比卖盘多 192.82 万美元",
-   "url": "https://www.chaincatcher.com/article/2315758",
-   "time": "2026-12-28 08:00",
-   "ts": 1798416022000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
    "time": "2026-12-28 05:20",
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 02:00",
    "ts": 1798394400000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-27 20:00",
-   "ts": 1798372800000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
