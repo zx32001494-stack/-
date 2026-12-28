@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 17:35",
- "generatedAtMs": 1798450533118,
- "lastAttempt": "2026-12-28 17:35",
- "lastAttemptMs": 1798450533118,
+ "generatedAt": "2026-12-28 17:54",
+ "generatedAtMs": 1798451686390,
+ "lastAttempt": "2026-12-28 17:54",
+ "lastAttemptMs": 1798451686390,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 412
+   "count": 410
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 5,
-  "neutral": 13,
+  "bear": 6,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+   "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+   "time": "2026-12-28 17:51",
+   "ts": 1798451483000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "SHA-256 若破：比特币算力格局彻底洗牌",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb1ZIQVB2aHB3aVNDMjQwdnl1QkROa0VBd0RDeWhJby1uVS16MnVqOE52SXpqR244YU1Ubk9OazdYbFhUYmlNMU1rWUw1Mno2di1iZXZROUFNdEZBRzViMWYyMjZDT25PS1hNUTdSZ0tZQkRoX0EtdW1yaDZqSjVHSk9RNHVKS3ZUV2tMcmRGVko2M3VuM1FlLWNB?oc=5",
+   "time": "2026-12-28 17:49",
+   "ts": 1798451342000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin Pares Losses After U.S. Strikes Cuba -- Update",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUNjczllQmxmb3I2eXlMZXJrWFZFeGE1b2hQLVFQYVpGUmlaUkhxY3ZQZEZYQ2ZadU5wbDBvdUZ5akxiZy1TQXlhdi1MdDRDSG84MW1UY3dOV0pnQWM0SG0wR2lENnJOSFEtdWtsamdjU0hXUkxoQmQ5RFREbXptUHYxNTJYUUxZd09iV2JBRlh2NjlpbHpRUjhTOWVaQjg?oc=5",
+   "time": "2026-12-28 17:46",
+   "ts": 1798451216000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
+   "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+   "time": "2026-12-28 17:45",
+   "ts": 1798451158000,
+   "source": "The Block",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "当 AI 让智能趋近于免费，为什么比特币可能变得更稀缺？",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YUi0yOGxtUHhEcFNIZGdOS3dxcGdydzFrSkJ4d1ZvX3Vud1N6VGtMc0ZtbW95LTZzQVZBaHN2bjRobjN3TmtoblZhNUVOclVyWXgzWlpwMVNYbmt0X1NLUEdka05KZ2M4?oc=5",
+   "time": "2026-12-28 17:35",
+   "ts": 1798450520000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "交易员连亏 19.42 万美元后开设 784 万美元 BTC 和 ETH 空单",
    "url": "https://www.chaincatcher.com/article/2315895",
    "time": "2026-12-28 17:31",
@@ -155,6 +200,24 @@
    "time": "2026-12-28 17:12",
    "ts": 1798449178000,
    "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "美股盘前| 恐慌指数飙升15%，美股期指齐跌！黄金跌破3600美元，比特币下挫3% 提供者Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55R29GdDNCVlZCWDl1Tnd4cmNPeWZWS2RDS1MyXzFzcmV6cUdHb09OX1JlR2dhZzhSVWU2WFlTbS1hVlNGRmU4cHNieU9lelMzeFpXN3A5b01iNHhKMElmc1JJZTVrOEp1enN0bGNKU1o?oc=5",
+   "time": "2026-12-28 17:12",
+   "ts": 1798449120000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "全线跳水，两大利空突然来袭，美股、比特币集体下跌",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBheGFycmE0SWRyMXBlU1lHU3FMVm92NFp1cG9WeEdSeXF5bXhqOXRWdlpGU0pMVmIxRURMd0ZFdVRNdWc4TC1kcmdxemxmanRF?oc=5",
+   "time": "2026-12-28 17:10",
+   "ts": 1798449015000,
+   "source": "Google News · 凤凰网",
    "judge": "偏空",
    "kind": "news"
   },
@@ -222,74 +285,11 @@
    "kind": "news"
   },
   {
-   "title": "韩国加密网红 Etherfather 再因 Meme 币 KIMCHI 涉嫌操纵市场被起诉",
-   "url": "https://www.chaincatcher.com/article/2315876",
-   "time": "2026-12-28 16:12",
-   "ts": 1798445537000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：监测到 6,000 万 USDT 转出 Binance",
-   "url": "https://www.chaincatcher.com/article/2315875",
-   "time": "2026-12-28 16:00",
-   "ts": 1798444805000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：过去 1 小时 Binance 净流出 6,000 万 USDT",
-   "url": "https://www.chaincatcher.com/article/2315874",
-   "time": "2026-12-28 16:00",
-   "ts": 1798444804000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "RootData 数据：近 30 天稳定币供应规模净减少 13.3 亿美元，其中 USDT 减少 42.6 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315873",
-   "time": "2026-12-28 15:57",
-   "ts": 1798444621000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国对古巴发动军事打击，比特币与黄金价格下跌",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcDJheTdobHpsekhlQzdiZDFKSkN1eG1UUHVKemFhakE3MHRyX1BBVmhQc2dOaEsyTExPSU9WbFhaSnhMVlQwNkNkdnNGQlhIQ29KT3g0ZWN3ZDB5amdacVZiRlIwUXVMQ0ZCVnFkWXRjM3FkaUdHVDFUUlFxZGdRQlJHVzBLQklWTlZ1c3lB?oc=5",
-   "time": "2026-12-28 15:54",
-   "ts": 1798444470000,
-   "source": "Google News · CoinDesk",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
    "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
    "time": "2026-12-28 15:01",
    "ts": 1798441302000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-28 14:00",
-   "ts": 1798437600000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-   "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-28 12:50",
-   "ts": 1798433419000,
-   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   }
