@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 10:24",
- "generatedAtMs": 1798424682535,
- "lastAttempt": "2026-12-28 10:24",
- "lastAttemptMs": 1798424682535,
+ "generatedAt": "2026-12-28 10:34",
+ "generatedAtMs": 1798425295777,
+ "lastAttempt": "2026-12-28 10:34",
+ "lastAttemptMs": 1798425295777,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 397
+   "count": 398
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 4,
-  "neutral": 12,
+  "bear": 5,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "数据：巨鲸质押近 3 年 ETH 赎回 1.53 万枚转入 Kraken，亏损 1548 万美元",
+   "url": "https://www.chaincatcher.com/article/2315801",
+   "time": "2026-12-28 10:20",
+   "ts": 1798424449000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Binance 现货 BTC 在 48,738 美元挂出约 731.07 万美元买单",
@@ -255,15 +264,6 @@
    "ts": 1798417860000,
    "source": "Google News · 英为财情 Investing.com",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "SBI 开放 JPYSC 以太坊转账，1 月 6 日上线 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fWG9wU25XOHYxWl90eDMtS0s3dEsyUS1FQ1hsVl9jTlZxSDROQ2RjaGlFZ0lENldTZTJnSFhDRXM1a1RfVXA2TVZTSG5EUURVLVdEQTMxdVJkZGhub1VfY19wMFRLX3hvaWRuYVVjbEE?oc=5",
-   "time": "2026-12-28 08:28",
-   "ts": 1798417680000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
    "kind": "news"
   },
   {
