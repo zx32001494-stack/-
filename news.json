@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 01:32",
- "generatedAtMs": 1798479164581,
- "lastAttempt": "2026-12-29 01:32",
- "lastAttemptMs": 1798479164581,
+ "generatedAt": "2026-12-29 01:42",
+ "generatedAtMs": 1798479770649,
+ "lastAttempt": "2026-12-29 01:42",
+ "lastAttemptMs": 1798479770649,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 427
+   "count": 428
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 8,
+  "bull": 1,
+  "bear": 9,
   "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：FalconX 客户 24 小时内向币安存入 18.86 万枚 SOL 用于出售，价值 1,136 万美元",
+   "url": "https://www.chaincatcher.com/article/2315960",
+   "time": "2026-12-29 01:39",
+   "ts": 1798479589000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "13年前，中本聪案嫌疑人兼比特币首位公开批评者就曾警告过NIST曲线存在风险",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQVFwY0dVcldEZHlVUUJxRVRxeXp0cHoycGdFQmxUYWJNb3RUQ2szOTlqRHgzUTRQSVFtcGh0VzVyRnhXSnVjaFA2X0ZDVG1lRVNwdG5YcnVtd1oxNmtqU0d0eFI4RGtRYjVScWlVYk5rUEJHaGNZb25zZ2MyWG9Zd0Jyc2l0eFVFTnBWbFFzN1I2aEYxWXIwUGlvbDAyZXVjd3NZTnZ6TXpZM3NlZUlBR1pjWWRRelk4am42dE9vanczRmVtWGVwR0JKcjVEZnVrT2FRX1gtZlk1R0QyNmFUTzdPdHQ2TE1qb2pPTlphLWxydkdyTG9EV3pCZ01xTmpXNG1hM3piSQ?oc=5",
+   "time": "2026-12-29 01:37",
+   "ts": 1798479473000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
@@ -255,24 +273,6 @@
    "ts": 1798470900000,
    "source": "Google News · CoinMarketCap",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Dragonfly 合伙人发布 2027 年加密市场预测：BTC 年末或达 8 万美元，山寨币表现有望跑赢",
-   "url": "https://www.chaincatcher.com/article/2315952",
-   "time": "2026-12-28 23:12",
-   "ts": 1798470772000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Strategy 未购买比特币，上市公司上周净买入 507 万美元",
-   "url": "https://www.chaincatcher.com/article/2315950",
-   "time": "2026-12-28 23:01",
-   "ts": 1798470108000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
