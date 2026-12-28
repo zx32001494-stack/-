@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 15:33",
- "generatedAtMs": 1798443204727,
- "lastAttempt": "2026-12-28 15:33",
- "lastAttemptMs": 1798443204727,
+ "generatedAt": "2026-12-28 15:52",
+ "generatedAtMs": 1798444336791,
+ "lastAttempt": "2026-12-28 15:52",
+ "lastAttemptMs": 1798444336791,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 410
+   "count": 409
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 5,
-  "neutral": 12,
+  "bear": 6,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "RevShare 披露 Solana 金库 CPI 漏洞细节，涉 599 笔攻击交易，永久锁仓流动性安全",
+   "url": "https://www.chaincatcher.com/article/2315871",
+   "time": "2026-12-28 15:47",
+   "ts": 1798444075000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "AI 通縮撕裂債務體系，Bitcoin 成唯一抗稀釋錨",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1TWJkOWk2QTlRSEtxZDNjeU1lSnlodVRmdGFsRzNVcVRhVFZsM2JXLU1BOS1pVUw4dkgxYWJZeVFQc2QyOGQ1MS1xVTI1TjZ4VDE1TEZpTXZyU01H?oc=5",
+   "time": "2026-12-28 15:42",
+   "ts": 1798443761000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Upbit 恢复以太坊网络 XCN 充提，此前因疑似安全事件暂停服务",
+   "url": "https://www.chaincatcher.com/article/2315870",
+   "time": "2026-12-28 15:40",
+   "ts": 1798443640000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Li.Fi 提醒 Lifinity 用户 USDC 索赔截止日期为 12 月 31 日",
+   "url": "https://www.chaincatcher.com/article/2315869",
+   "time": "2026-12-28 15:30",
+   "ts": 1798443029000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币， $比特币 (BTC.CC)$ 我现在真的在发抖。🤯",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUZoVUhNOUpLcWhNX1NFRF9sYUFKdm8yc3E1SXAzczU3S0d1dEJpdVJWcFVfOVNCOVVpOEZDMDdrUkJmaUNteVdUZVdHWVNRcV9Wc2NWcC1INktINEVZT05IZWtsbDdlUGo2d1ViX1dXZ2R4SlBNZDdYWXROcTlrMWRmbHI3VXl5NmpjVHNQNjhzME9ucEZWS1dQYkdkTTFsQ2YyekpTYTlxUl9yVkdtbzYyZw?oc=5",
    "time": "2026-12-28 15:12",
@@ -169,7 +205,7 @@
   },
   {
    "title": "比特币暴跌 43% 打脸 15 万预测，灰度 Bitwise 周期论失效",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd3NtVnE3S3JwOS1uMXZUUmQxNG1FeHNRZWFlMUU1R0FWcFh5ZTJpQ0UwcUMtZTJTMTRESERudUk4Y2liUFdVd1hKb1RVS2Rvc1l6QVZLZGRiSVBpYnNrdTBKb2dFb051RHZSaGRfVW5YZ2l6dXZBbFVLSkY3b24zdUlwVDV0dGRGNEZ3YWVhMThXZUlvVTU0WjY4d2c5cGVFeXF0NVJzcDhGbzV1YUpVZA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNXpxaERyRmtLbndpY2tYN1FQOU0yanpEOTQtQzluLW0xT0lzT3pyYWQzajVOVTNGV1FCWm1DOVFieE1DakIyblRUTGZlR08zMUU0YVd0SjFqM3g3UWNfczlxU3JFNXhIVXZOakhRZ0xkUkFuNGh2bGxZb3BxVXMwSzkxREc1QVNhX3d5R1VsanpBTnpxcG90MVpUb2pSQWtkYml4aklmbU84azIyZ3NuUQ?oc=5",
    "time": "2026-12-28 14:50",
    "ts": 1798440653000,
    "source": "Google News · 富途牛牛",
@@ -213,15 +249,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币技术分析：卖方占据主导，47,057 美元支撑位仍是关键",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYlVBcWpKdW1iaTJFNHBHa0o4YXdFemhFUUZHS1pKSTRIdkNjTHdaUFhZVW5jUFFMdndqTW0ySlozcG11TVhLaE5rVG9HM2dXOTZtUzc4dUhwVTZaVGdDcXJ3Wm42aHNic2ttUUhTS0pzWjJ0b0REcFRqTzR2TlZWM0dDRkloVmJ5T0RuZjN2YWc0RkJ1ZXpZOWxKUnFkXzlrMVplamV6TQ?oc=5",
-   "time": "2026-12-28 14:03",
-   "ts": 1798437826000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "比特币跌破$48,500，美国芯片出口管制压制市场风险偏好 提供者 Investing.com",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12Z2VXSGRWT1ZMcmhRc2NKUkx0aHB0RXR5allDMFpSeU1oTU0tbWVkWEFESlBSb0M2Mmdvb0RPc2ZlUU1MQnFkZzlrVHNZWjNZbVVfNmVDdGUzWjVqZTlaa3pGQ2RuemlnRTNKRlYtR3NGZ0k?oc=5",
    "time": "2026-12-28 14:00",
@@ -244,33 +271,6 @@
    "url": "https://www.chaincatcher.com/article/2315850",
    "time": "2026-12-28 13:59",
    "ts": 1798437540000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "特朗普为对华芯片限制措施铺路，比特币跌破4.85万美元",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR1luNDd2azlFOXJuTTQ1Z1FkMUtsS1FXT2ktSC1QdXBuRjRHWmxEaWtUdVlNeW8yZlpXUGNOTXAxbW5OR2VEdE5jdVZqMG1TUVcweHcxN1p2Vm5uVmFTbmFSXzdzd1JPWmRLeE9oREhzSG1kQWN4TWdtODE1NXNWbkdEd1l3cEdGWUxrR2xzRlhvTU4wV1ozd1o2T05XZ25LUS1kQzdaeVZHSzJBOVJfSVFDazVjOGNF?oc=5",
-   "time": "2026-12-28 13:53",
-   "ts": 1798437228000,
-   "source": "Google News · CoinDesk",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币挖矿难度将迎来2009年推出以来的首次年度下降",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU1pkVS05RDgxYzkwSDJDaC1obTg3ZnYyVXhVREIzdHFfRjM0V1A5UUU0Sm9NLTZKakV1emoyMWtwbFMtUkVsa2hJWHY4XzkzLXpaYmxvQmVkXzU2Rnk2ajFSRmJlc09IZ1ZUZmJOOU05VE9yNGZkc1VzNHduRWRVdzdXS3BJd0NRMmxkaUFJY0pvdVNZNzJoQjNBWUplY01xSGY1YU5UN3Bmdw?oc=5",
-   "time": "2026-12-28 13:24",
-   "ts": 1798435464000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Mt. Gox 过去一小时累计转移约 34358 枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2315845",
-   "time": "2026-12-28 13:21",
-   "ts": 1798435302000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
