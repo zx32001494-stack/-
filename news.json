@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 10:59",
- "generatedAtMs": 1798426752890,
- "lastAttempt": "2026-12-28 10:59",
- "lastAttemptMs": 1798426752890,
+ "generatedAt": "2026-12-28 11:13",
+ "generatedAtMs": 1798427596311,
+ "lastAttempt": "2026-12-28 11:13",
+ "lastAttemptMs": 1798427596311,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 394
+   "count": 398
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 7,
-  "neutral": 10,
+  "bull": 2,
+  "bear": 5,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,69 @@
    "kind": "okx"
   },
   {
+   "title": "疑似 Metaplanet 关联钱包两天内收到 7832 枚 BTC，价值约 3.89 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315817",
+   "time": "2026-12-28 11:08",
+   "ts": 1798427313000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "加密量化师 Bidao：Hyperliquid 持仓约为币安一半",
+   "url": "https://www.chaincatcher.com/article/2315816",
+   "time": "2026-12-28 11:07",
+   "ts": 1798427238000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "RootData：MMT 将于一周后解锁价值约 238 万美元的代币",
+   "url": "https://www.chaincatcher.com/article/2315814",
+   "time": "2026-12-28 11:00",
+   "ts": 1798426804000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Strive CEO以“2026年最后一个点”暗示年内或将再次买入比特币",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSzZaVHhhTWtWMTg4Z2JzZG03X242SVR6MUJjeTlfRUxrNHY3UXVHUlJna2J4Y0tCb19heDl4RWJaZDNwaGs5ZkZiUW10MnlweEJTZXVhVHpyYWxha1p2SEZNZU90M2xEOWd3LTB1cjdxT21yV3pLWUhWaElUSTBIWlR3cTlJbmtEdGtlN3VSeGxOd2M4UlE?oc=5",
+   "time": "2026-12-28 11:00",
+   "ts": 1798426800000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "加密市场普遍回调，Layer2 板块领跌近 3%",
+   "url": "https://www.chaincatcher.com/article/2315810",
+   "time": "2026-12-28 10:59",
+   "ts": 1798426793000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitdeer 单周产销平衡维持零持仓，Metaplanet 接收 2,272 枚 BTC 价值逾 1.12 亿美元",
+   "url": "https://www.chaincatcher.com/article/2315809",
+   "time": "2026-12-28 10:57",
+   "ts": 1798426666000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "加密政策每日观察：俄罗斯批准违规加密挖矿入刑修正案，涉案超 1,300 万卢布最高可判 5 年监禁",
+   "url": "https://www.chaincatcher.com/article/2315808",
+   "time": "2026-12-28 10:57",
+   "ts": 1798426655000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Bitget UEX 日报｜特朗普改口不签署芯片法案但允许其生效，BTC冲高回落，美股今晚复市（2026年12月28日）",
    "url": "https://www.chaincatcher.com/article/2315807",
    "time": "2026-12-28 10:54",
@@ -200,69 +263,6 @@
    "time": "2026-12-28 09:41",
    "ts": 1798422083000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "AI 丰裕冲击债务货币，Bitcoin 或成唯一不会被稀释的财富锚",
-   "url": "https://www.chaincatcher.com/article/2315786",
-   "time": "2026-12-28 09:30",
-   "ts": 1798421452000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "全球金融基建遭 AI 黑客攻击，加密共识被指更具韧性",
-   "url": "https://www.chaincatcher.com/article/2315785",
-   "time": "2026-12-28 09:21",
-   "ts": 1798420867000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "韩国 4 家虚拟资产交易所收到 8 起黑客威胁邮件",
-   "url": "https://www.chaincatcher.com/article/2315777",
-   "time": "2026-12-28 08:59",
-   "ts": 1798419589000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "萨尔瓦多拟于 2026 年底前终止 100 万美元加密投资入籍项目",
-   "url": "https://www.chaincatcher.com/article/2315775",
-   "time": "2026-12-28 08:57",
-   "ts": 1798419422000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "贝莱德比特币 ETF 空头仓位创纪录，两周增 55%",
-   "url": "https://www.chaincatcher.com/article/2315774",
-   "time": "2026-12-28 08:56",
-   "ts": 1798419384000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "疑似 Metaplanet 关联钱包 19 天接收 6210 枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2315773",
-   "time": "2026-12-28 08:50",
-   "ts": 1798419009000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "前白宫加密与 AI 主管 David Sacks ： Anthropic 是风险最高的超级智能公司",
-   "url": "https://www.chaincatcher.com/article/2315771",
-   "time": "2026-12-28 08:48",
-   "ts": 1798418930000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
