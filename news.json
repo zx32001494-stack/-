@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 20:28",
- "generatedAtMs": 1798460904020,
- "lastAttempt": "2026-12-28 20:28",
- "lastAttemptMs": 1798460904020,
+ "generatedAt": "2026-12-28 20:38",
+ "generatedAtMs": 1798461509577,
+ "lastAttempt": "2026-12-28 20:38",
+ "lastAttemptMs": 1798461509577,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 421
+   "count": 422
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 6,
-  "neutral": 17,
+  "bear": 5,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 其他",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "2026 山寨币生存报告｜86 个币超一半腰斩，跑赢比特币全靠 HYPE",
+   "url": "https://www.chaincatcher.com/article/2315926",
+   "time": "2026-12-28 20:30",
+   "ts": 1798461040000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：某巨鲸从 Kraken 提出 5043 枚 ETH，约合 776 万美元",
@@ -273,15 +282,6 @@
    "ts": 1798452643000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "GOPAX 暂停 52 天后恢复部分加密货币存取款，重启卖单",
-   "url": "https://www.chaincatcher.com/article/2315901",
-   "time": "2026-12-28 18:10",
-   "ts": 1798452631000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
