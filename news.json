@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 13:33",
- "generatedAtMs": 1798435994778,
- "lastAttempt": "2026-12-28 13:33",
- "lastAttemptMs": 1798435994778,
+ "generatedAt": "2026-12-28 13:43",
+ "generatedAtMs": 1798436610937,
+ "lastAttempt": "2026-12-28 13:43",
+ "lastAttemptMs": 1798436610937,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 403
+   "count": 404
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -186,6 +186,15 @@
    "kind": "news"
   },
   {
+   "title": "比特币创下熊市最长时间纪录，市场关注年底能否稳住5万美元关口",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SeVNXY3BMaUFLckxWM3BwNW14S0Z2MDdaZDkzSlVndUV4Y012X1hLVFI5S2RPYXY1VlBEWGRKVEozek1sQ00tVHhVMFlGeUNp?oc=5",
+   "time": "2026-12-28 13:03",
+   "ts": 1798434207000,
+   "source": "Google News · 凤凰网",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Ansem：比特币或将再探 4 万美元低位区间，宏观环境不利于持续强势上涨",
    "url": "https://www.chaincatcher.com/article/2315837",
    "time": "2026-12-28 13:02",
@@ -255,15 +264,6 @@
    "ts": 1798430642000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "特朗普为对华芯片限制措施铺路，比特币跌破4.85万美元",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR1luNDd2azlFOXJuTTQ1Z1FkMUtsS1FXT2ktSC1QdXBuRjRHWmxEaWtUdVlNeW8yZlpXUGNOTXAxbW5OR2VEdE5jdVZqMG1TUVcweHcxN1p2Vm5uVmFTbmFSXzdzd1JPWmRLeE9oREhzSG1kQWN4TWdtODE1NXNWbkdEd1l3cEdGWUxrR2xzRlhvTU4wV1ozd1o2T05XZ25LUS1kQzdaeVZHSzJBOVJfSVFDazVjOGNF?oc=5",
-   "time": "2026-12-28 12:04",
-   "ts": 1798430640000,
-   "source": "Google News · CoinDesk",
-   "judge": "偏空",
    "kind": "news"
   },
   {
