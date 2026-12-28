@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 06:39",
- "generatedAtMs": 1798497566054,
- "lastAttempt": "2026-12-29 06:39",
- "lastAttemptMs": 1798497566054,
+ "generatedAt": "2026-12-29 06:53",
+ "generatedAtMs": 1798498431153,
+ "lastAttempt": "2026-12-29 06:53",
+ "lastAttemptMs": 1798498431153,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "ZachXBT追踪到与数据勒索组织有关的1亿美元比特币",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON0lBaTgxQTNmZEh2MjVUTEJOMkJpWUpEZ2dLSGxUTkxsY0Z2R1lEcEl4RkU3b0tMU3BjNjhiaS1oRVJnZ3lPQmZmSEJlOFpQazdaNUV2M0dwbDJkZ21RMzhrcFJTTDlCYVFSamtQUVJZUXBURHhkdmgxSXFMOEpWUTNCTEgtQmlFSTY5STE1SXFOQzg?oc=5",
+   "time": "2026-12-29 06:45",
+   "ts": 1798497900000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Mt. Gox钱包将价值16.6亿美元的比特币转至新地址",
@@ -281,15 +290,6 @@
    "time": "2026-12-29 00:07",
    "ts": 1798474046000,
    "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊后量子测试网 orb-devnet-1 已上线",
-   "url": "https://www.chaincatcher.com/article/2315957",
-   "time": "2026-12-28 23:50",
-   "ts": 1798473057000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   }
