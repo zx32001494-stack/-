@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 03:06",
- "generatedAtMs": 1798484775039,
- "lastAttempt": "2026-12-29 03:06",
- "lastAttemptMs": 1798484775039,
+ "generatedAt": "2026-12-29 03:19",
+ "generatedAtMs": 1798485580126,
+ "lastAttempt": "2026-12-29 03:19",
+ "lastAttemptMs": 1798485580126,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 9,
+  "bull": 3,
+  "bear": 8,
   "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Strive买入94枚比特币，持仓增至44,444 BTC",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa01XMHRxQURZck1qNWFVSmdfaXJOTmt6dGdHbEhYcG1ra0tjUy13SVJiOGhsa3ZCZnRiMWFfcWl5TzZrU2VWRk1EYXZIc2gtQUh6Q240aWNRZjRrVThIODhKcDVXeHdKc1dhek1CeHJmdTVDdnVNVmJtS1BPSkFfYzhSVQ?oc=5",
+   "time": "2026-12-29 03:15",
+   "ts": 1798485300000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Strategy自10月以来首次一周未买入比特币",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY0RIazVjcEc1Y0x2eE8za05BZmt6MTVHVzFZNm9oVGpqLVlfQ0xjck95WmlzOHBFdloxX3d0ZU5JUXFsbGljQVR5a1pjZkJ3YXpneW9SejZBY19reWUwSHBwXzh2bU9JNkdvRkFyQ2tFUTVnSE9nYXZMdlY2emNkSGVvOERHNVdaWGNHS1cyZzBDdUJrblE?oc=5",
    "time": "2026-12-29 02:50",
@@ -183,15 +192,6 @@
    "ts": 1798479589000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "13年前，中本聪案嫌疑人兼比特币首位公开批评者就曾警告过NIST曲线存在风险",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQVFwY0dVcldEZHlVUUJxRVRxeXp0cHoycGdFQmxUYWJNb3RUQ2szOTlqRHgzUTRQSVFtcGh0VzVyRnhXSnVjaFA2X0ZDVG1lRVNwdG5YcnVtd1oxNmtqU0d0eFI4RGtRYjVScWlVYk5rUEJHaGNZb25zZ2MyWG9Zd0Jyc2l0eFVFTnBWbFFzN1I2aEYxWXIwUGlvbDAyZXVjd3NZTnZ6TXpZM3NlZUlBR1pjWWRRelk4am42dE9vanczRmVtWGVwR0JKcjVEZnVrT2FRX1gtZlk1R0QyNmFUTzdPdHQ2TE1qb2pPTlphLWxydkdyTG9EV3pCZ01xTmpXNG1hM3piSQ?oc=5",
-   "time": "2026-12-29 01:37",
-   "ts": 1798479473000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
    "kind": "news"
   },
   {
