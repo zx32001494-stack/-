@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 01:12",
- "generatedAtMs": 1798477954960,
- "lastAttempt": "2026-12-29 01:12",
- "lastAttemptMs": 1798477954960,
+ "generatedAt": "2026-12-29 01:22",
+ "generatedAtMs": 1798478560101,
+ "lastAttempt": "2026-12-29 01:22",
+ "lastAttemptMs": 1798478560101,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 428
+   "count": 427
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -168,6 +168,15 @@
    "kind": "news"
   },
   {
+   "title": "突发：以太坊开发者推出新测试网络，为向抗量子签名过渡做准备。 $以太坊(ETH.CC)$ 3.0 要来了！",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFpVVjE2Wnk1NEdWQVAzZ0laSl9reUp1TDMzc0l2dnBab3NqLUhRWkhscy0xakxVX3VIQk5UbmVPUFBTaE9KUHpFNlRacm5SanlxYzhZUEFXUzVQd2VpTWN2ODdteWFReEZmOVAtTkx4aHBvN0dTSlduUlpmeHNodHZzVXJzQXg5U2psVWdMY3dsMkVkZlZZeU5QbVlhRF92MGlKY1dvaDdMTGlOdVh4WXozVmk5YzV2UUVIemdtd20zd09V?oc=5",
+   "time": "2026-12-28 23:56",
+   "ts": 1798473403000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "以太坊后量子测试网 orb-devnet-1 已上线",
    "url": "https://www.chaincatcher.com/article/2315957",
    "time": "2026-12-28 23:50",
@@ -264,15 +273,6 @@
    "ts": 1798470108000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 全网合约持仓量 24h 减少 5.06%",
-   "url": "https://www.chaincatcher.com/article/2315948",
-   "time": "2026-12-28 22:42",
-   "ts": 1798468924000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
