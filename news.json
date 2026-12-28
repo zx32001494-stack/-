@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 21:15",
- "generatedAtMs": 1798463736876,
- "lastAttempt": "2026-12-28 21:15",
- "lastAttemptMs": 1798463736876,
+ "generatedAt": "2026-12-28 21:25",
+ "generatedAtMs": 1798464342778,
+ "lastAttempt": "2026-12-28 21:25",
+ "lastAttemptMs": 1798464342778,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 421
+   "count": 420
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 3,
+  "overall": "中性",
+  "bull": 5,
   "bear": 6,
-  "neutral": 15,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "Strategy上周未买入比特币 回购2.43亿美元STRC优先股",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Gcm5oSkVuVWtNYlJNQzhYYVllREk5Vk9SemN1OHJONWJrYkowUXkzQUwwcDltQnI5NTVvb1ZEWDNhSWtoZFNaMGNEMnc5SDZVYUcxY3kyZkhLdnR2VER5ME9saw?oc=5",
+   "time": "2026-12-28 21:21",
+   "ts": 1798464082000,
+   "source": "Google News · 东方财富",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "美股公司Strive增持94枚比特币 总持仓达44,444枚",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQanQtaG5tWEJCOWNqekJRZldKenQzNVJoakFvQmplUUk5NlBOUjgtS2ZmeHljaDM3T2hxTDlPTDNYRlZJOXFMVXIxUFp4cU5oa01CVXRKbFNlcmVndTViR2JUUUtRNjJoeWowNF8xQ0lBY214R3R1QUkyTWRoSXhrVVAxblJ3WXJrZFNkSE84SkF4TUl3aWlzTFppZzkweHFiSE9KSg?oc=5",
+   "time": "2026-12-28 21:17",
+   "ts": 1798463864000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy Inc披露ATM股票销售、比特币持仓及股份回购情况 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuNDlERHFmWHFJalcyVFFYdjV6c1VhVnZjOHlJMVd2YkwyeTlzY1liQTN2SHAzTDFKX3ZqanFPa1N2VGhkekhuMXJaQTBwR1FtS1dNSjVzeDVEUm9VNXpJdU1oR1pwMVVWR1JyNWxBdw?oc=5",
+   "time": "2026-12-28 21:17",
+   "ts": 1798463820000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Strive 上周增持 94 枚比特币，累计持仓达 44,444 枚",
    "url": "https://www.chaincatcher.com/article/2315932",
    "time": "2026-12-28 21:08",
@@ -146,15 +173,6 @@
    "time": "2026-12-28 21:06",
    "ts": 1798463207000,
    "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy上周未增持比特币，斥资约2.43亿美元回购STRC优先股",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yNjFzLTZOVUdXSTVkUjJob2g5NGpGTHl0RzdrRTRSVVY5aHo2X0VTdkhXc2hGWlNDMThjY2RNRVFneTUwQ2hSVlF0YmlYaG1qTktSWm13?oc=5",
-   "time": "2026-12-28 21:03",
-   "ts": 1798462999000,
-   "source": "Google News · BlockBeats",
    "judge": "偏多",
    "kind": "news"
   },
@@ -263,24 +281,6 @@
    "time": "2026-12-28 19:39",
    "ts": 1798457987000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：监测到 2.16 亿 USDT 转入 Binance",
-   "url": "https://www.chaincatcher.com/article/2315916",
-   "time": "2026-12-28 19:36",
-   "ts": 1798457765000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸提取 2743.34 枚 ETH，约合 428 万美元",
-   "url": "https://www.chaincatcher.com/article/2315915",
-   "time": "2026-12-28 19:35",
-   "ts": 1798457747000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
