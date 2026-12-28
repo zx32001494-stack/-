@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 20:54",
- "generatedAtMs": 1798462495715,
- "lastAttempt": "2026-12-28 20:54",
- "lastAttemptMs": 1798462495715,
+ "generatedAt": "2026-12-28 21:15",
+ "generatedAtMs": 1798463736876,
+ "lastAttempt": "2026-12-28 21:15",
+ "lastAttemptMs": 1798463736876,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 422
+   "count": 421
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,13 +34,22 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
-  "bear": 5,
-  "neutral": 18,
+  "bull": 3,
+  "bear": 6,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
+  {
+   "title": "关于下线第三方聚合器报价的公告",
+   "url": "https://www.okx.com/zh-hans/help/notice-on-the-removal-of-third-party-aggregator-quotes",
+   "time": "2026-12-28 21:13",
+   "ts": 1798463581680,
+   "source": "OKX 公告 · Web3",
+   "judge": "偏空",
+   "kind": "okx"
+  },
   {
    "title": "欧易关于 INITUSDT 永续合约下线的公告",
    "url": "https://www.okx.com/zh-hans/help/okx-to-delist-perpetual-futures-for-initusdt",
@@ -123,13 +132,40 @@
    "kind": "okx"
   },
   {
-   "title": "关于 ETH/BTC 双币赢产品下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/notice-on-the-delisting-of-eth-btc-dual-investment-products",
-   "time": "2026-12-23 14:40",
-   "ts": 1798008033524,
-   "source": "OKX 公告 · 其他",
-   "judge": "偏空",
-   "kind": "okx"
+   "title": "Strive 上周增持 94 枚比特币，累计持仓达 44,444 枚",
+   "url": "https://www.chaincatcher.com/article/2315932",
+   "time": "2026-12-28 21:08",
+   "ts": 1798463321000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy 上周未增持比特币，出售 MSTR 募资 3 亿美元并回购 STRC",
+   "url": "https://www.chaincatcher.com/article/2315931",
+   "time": "2026-12-28 21:06",
+   "ts": 1798463207000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy上周未增持比特币，斥资约2.43亿美元回购STRC优先股",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yNjFzLTZOVUdXSTVkUjJob2g5NGpGTHl0RzdrRTRSVVY5aHo2X0VTdkhXc2hGWlNDMThjY2RNRVFneTUwQ2hSVlF0YmlYaG1qTktSWm13?oc=5",
+   "time": "2026-12-28 21:03",
+   "ts": 1798462999000,
+   "source": "Google News · BlockBeats",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+   "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-28 21:02",
+   "ts": 1798462944000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "AltLayer 推出基于 Anthropic Rattle 语言构建的以太坊执行层客户端 eth-rattle",
@@ -249,46 +285,10 @@
    "kind": "news"
   },
   {
-   "title": "以太坊 8 个客户端已发布 Glamsterdam 升级版本",
-   "url": "https://www.chaincatcher.com/article/2315914",
-   "time": "2026-12-28 19:32",
-   "ts": 1798457567000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "贝莱德所持 Strategy 股份年内增加近 40%，持股达 2042 万股价值约 31.3 亿美元",
-   "url": "https://www.chaincatcher.com/article/2315913",
-   "time": "2026-12-28 19:23",
-   "ts": 1798457027000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "越南首家加密资产交易所 SCEX 获财政部正式牌照",
-   "url": "https://www.chaincatcher.com/article/2315912",
-   "time": "2026-12-28 19:08",
-   "ts": 1798456125000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
    "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-28 18:36",
    "ts": 1798454195000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
-   "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-28 18:02",
-   "ts": 1798452134000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
