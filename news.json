@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 18:00",
- "generatedAtMs": 1798538432847,
- "lastAttempt": "2026-12-29 18:00",
- "lastAttemptMs": 1798538432847,
+ "generatedAt": "2026-12-29 18:18",
+ "generatedAtMs": 1798539486780,
+ "lastAttempt": "2026-12-29 18:18",
+ "lastAttemptMs": 1798539486780,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 472
+   "count": 471
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 3,
-  "bear": 6,
+  "overall": "中性",
+  "bull": 4,
+  "bear": 5,
   "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -141,6 +141,15 @@
    "kind": "news"
   },
   {
+   "title": "微策略(MSTR.US)放弃购买比特币，斥 2.4 亿回购优先股引争议",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrU0tHMXJkR1RsTk5rZmh1NDkzVDdFbDFYOHdBVDcwdlBGTXJtWnhFQTVLZ3k3SHY5cHpZSENnS0pXSW0zc2N2RUpHR3lxaW9VY3kwR2Y1WEREejVBbXFjNg?oc=5",
+   "time": "2026-12-29 17:52",
+   "ts": 1798537920000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "比特币财库公司持仓规模超过美国现货 ETF",
    "url": "https://www.chaincatcher.com/article/2316096",
    "time": "2026-12-29 17:50",
@@ -227,15 +236,6 @@
    "time": "2026-12-29 16:52",
    "ts": 1798534371000,
    "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币挖矿难度或迎历史首次年度下跌，矿工开始算“关机账”",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RQUYtLTZfemU5ZHVmcE15NXZOSkRGNGtsNVFVZ0g1TzF6MXJRLUVOeF93VHlLZnRpMWVUOGlxdkJxeWd6UnR5azR3?oc=5",
-   "time": "2026-12-29 16:50",
-   "ts": 1798534217000,
-   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "偏空",
    "kind": "news"
   },
