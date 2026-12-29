@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 00:44",
- "generatedAtMs": 1798562662799,
- "lastAttempt": "2026-12-30 00:44",
- "lastAttemptMs": 1798562662799,
+ "generatedAt": "2026-12-30 01:01",
+ "generatedAtMs": 1798563698349,
+ "lastAttempt": "2026-12-30 01:01",
+ "lastAttemptMs": 1798563698349,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 506
+   "count": 507
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
+  "bull": 4,
   "bear": 7,
-  "neutral": 13,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+   "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 00:52",
+   "ts": 1798563151000,
+   "source": "Cointelegraph",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "trade.xyz 在 Hyperliquid 上线 6 家未上市公司估值永续合约",
+   "url": "https://www.chaincatcher.com/article/2316171",
+   "time": "2026-12-30 00:50",
+   "ts": 1798563049000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "$比特币 (BTC.CC)$ $Strategy (MSTR.US)$ 要反弹了",
@@ -258,15 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "Aave计划加快清理4.77亿美元质押以太坊贷款",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZDNBa1BENUZ5Zm5UOERTblJMdjQ5Y00ta0NEYnk1M0treVdETFIwY3VnZ2RGc3FMSFhscUtLd202d0U3SlNNNkFyVDBVSlNvVEs5ZlVWcnVkRTM1SVh1aC1TQk9zWXZ3TGplSFFyQUFETDF3N1AzTWpIcFRCalJwckhvM2hQa1NVT0hz?oc=5",
-   "time": "2026-12-29 22:45",
-   "ts": 1798555500000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
    "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 21:46",
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 21:28",
    "ts": 1798550908000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-   "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-29 20:51",
-   "ts": 1798548706000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
