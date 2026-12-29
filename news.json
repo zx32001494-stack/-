@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 21:07",
- "generatedAtMs": 1798549659535,
- "lastAttempt": "2026-12-29 21:07",
- "lastAttemptMs": 1798549659535,
+ "generatedAt": "2026-12-29 21:17",
+ "generatedAtMs": 1798550265787,
+ "lastAttempt": "2026-12-29 21:17",
+ "lastAttemptMs": 1798550265787,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 479
+   "count": 483
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
-  "bear": 7,
-  "neutral": 16,
+  "bull": 3,
+  "bear": 8,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,60 @@
    "kind": "okx"
   },
   {
+   "title": "Starknet 计划推出抗量子结算层 L1，并将 L2 结算从以太坊迁出",
+   "url": "https://www.chaincatcher.com/article/2316131",
+   "time": "2026-12-29 21:13",
+   "ts": 1798549985000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BTIG 将 Coinbase 目标价从 240 美元下调至 170 美元，维持买入评级",
+   "url": "https://www.chaincatcher.com/article/2316130",
+   "time": "2026-12-29 21:10",
+   "ts": 1798549829000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "💥突发：比特币单日交易量首次突破 100万 笔，创历史新高！ 之前还唱衰比特币已死…… 🚀",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZDBRZ05CY1FVSnZGd1Y3SlBmNmtFdHRZU1R2OWVWU0FabXhZMGdGbTZ5MmNkVXdKMXhoakdNNnhUTDR5VEtxRDNnSXAzUkNET3hwLXF3Ukdfb2szVE52dzc3bnpsbU8zZlp3TG9oX016bWtPX0VZMGtwUXRqUDY2bTlvRGhQZWxiVENOZ3hIQmJmZHlNZWQ5TjNjNTZHd1hPZkQzUGx1OUlMUkNrcEFqVHRHSWY0N2hRN09iZEdTa3g?oc=5",
+   "time": "2026-12-29 21:06",
+   "ts": 1798549615000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "哈萨克斯坦启动比特币挖矿项目以充实国家储备",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSnNjUjY2ZGMtSmRvVnB6QUdEYjN4Z0xyN3ptMXQxalo1NXhsSW92T0NDcDdLOWtReHYxR0xwVXl5aklnNHlLZ1ljYTJXYTNLN2NpTU9hcnNHVkoxVFhWOC1Rc2NEWk5iRlV2MjFtQlV4MV9SLXNneFdHTmQzdTRTbTZDZEVlODd4WDRsay0zLXdzaVNkV3Fjd09HTERaeGQ3TEhleHFHeUkwTVo1MGo3LTVDY3dXcmNfZXFNOTZPSnVCdmxxY1EyYi1VVEM2ZWVmYkE?oc=5",
+   "time": "2026-12-29 21:06",
+   "ts": 1798549612000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Solana 生态借贷协议 Save 因疑似漏洞暂停存款与借贷",
+   "url": "https://www.chaincatcher.com/article/2316127",
+   "time": "2026-12-29 21:05",
+   "ts": 1798549526000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币动态：哈萨克斯坦开始将本土开采的比特币纳入国家加密货币储备",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbmpDWU1xNHZ5NWoxUzZVWkpSRjgwS0pGbVEzazh3TmN6cVpxWlJEb3E4LUtuLTdwNXRLUWMtUGc0SEJYSm83N1cycVh6RzhzOGZPTmhIWXpSNV94MURyRlRfdTd2ZWttMXdOMnJLTU5nV1B1UkhEZzJGQTA0Z245cWc3MXVXYzFDUVdvV0U0WklycE14MW1DWEdfTVQwbXJZUGExbjBFQWVCcFExRTI2ck9qcUxuQ0o2?oc=5",
+   "time": "2026-12-29 20:58",
+   "ts": 1798549132000,
+   "source": "Google News · CoinDesk",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "哈萨克斯坦开始将本地开采的比特币纳入国家加密货币储备",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzVLdDlhSzYwZGVpZlQtMWZjdzF3dzRCMGJXY1RaSnlfZUh4dnNrVXlWQjZ2d1hYZXVBalptV2Y2SmYtczlyV2Z4a1BONGJJUkRpU2N6T1haNTF0cUFXMjFmSEFuWjVSbldJMXVNdFUzUGp3LWJhdUpwNTNrbVBlazF3clRCME1IMmJ3ZEFYSjZVODJGNDFWZFRQTXRGLUszZEdWVGFJVDNfanZ4ZnFtXzltOEpYeTZKUnk4?oc=5",
    "time": "2026-12-29 20:58",
@@ -150,20 +204,20 @@
    "kind": "news"
   },
   {
+   "title": "Bitcoin 价格预测：收益率走高，48,000 美元支撑位受关注",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkVyN29fZlJXWjF3SkdwcTNDZ011Nkl2V2VSY3Ywdkg1N3d2SWtfOVBVRnFSZFhfOXdSSTVadkxHdDhNR2phQkpENm9MT00wbkpyeTRJMk83MlREQmx5bk9EZ1cwcXAzcVgxLXdGdWpFLTE0NHFwem4wbV92OTRTeFJmX1ZxQjBody1WeVYxY2NoZjFwUk42Tk1wQWVrQ0JiM2lPT0JpVHM?oc=5",
+   "time": "2026-12-29 20:51",
+   "ts": 1798548715000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
    "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 20:51",
    "ts": 1798548706000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "最新消息：🇰🇿哈萨克斯坦启动首个战略性比特币挖矿项目，以充实国家储备👀 政府提供电力，并抽取所挖出BTC的10...",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaG9GcEF5Zy05QXctTjYwdXNuT3lUSDdiOTdDUFVUeEVsU0VTOFdzQVk4VGlOWkdRcndmNGJMZnk3eEhHMGRjeG5PeGh3QVZkVDN5Zm1uUWZ1RUxHN0N4RzFsdnE2Uk9ET2J1U3FvRDFwaGhMZTVpRk5TSXJva3J2QTJvNTJoZm1ORFJUZXZPTDJrZC1FbGNNV3JuMWhIbk14Mm8xbmwxM2pLcDVYODg4VDBDaE1wZE5oN2dQWkdDZngtb2dqcVZpVQ?oc=5",
-   "time": "2026-12-29 20:40",
-   "ts": 1798548051000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -222,51 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "Clarity Act 参议院投票未获通过，美国加密监管转向机构规则制定",
-   "url": "https://www.chaincatcher.com/article/2316116",
-   "time": "2026-12-29 20:03",
-   "ts": 1798545832000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 初显止跌迹象； HYPE 仍具上升空间 | 特邀分析",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0UDcxS1VtanVqUnlLb3hWdW1OQkpTMlVxUzB2eW40YW5scm82T29SZUU5Yy1zUjB5S0hhcnZIYXM2SXRpMDA5eXljbW1Jdw?oc=5",
-   "time": "2026-12-29 19:59",
-   "ts": 1798545582000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Solana 基金会发布 2026 年网络健康报告：全年正常运行率达 100%，稳定币转账规模逾 6 万亿美元",
-   "url": "https://www.chaincatcher.com/article/2316113",
-   "time": "2026-12-29 19:41",
-   "ts": 1798544515000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Vitalik 要求以太坊加快升级节奏：量子抗性提速，小额质押者恐成代价",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zUUY1NDhYT3hCWTl2eEZLcVk1dWtkdVNqX2hfa1R5WVJlNmpURVFoM2I4M0FNLXExc1dpeVdsbkR6cVZ0dDdOWGhn?oc=5",
-   "time": "2026-12-29 19:23",
-   "ts": 1798543439000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "OKX Star 年终信：穿越喧嚣，构建下一代金融",
-   "url": "https://www.chaincatcher.com/article/2316108",
-   "time": "2026-12-29 19:07",
-   "ts": 1798542425000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
    "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 19:00",
@@ -281,15 +290,6 @@
    "time": "2026-12-29 19:00",
    "ts": 1798542000000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Binance 永续 BTC 在 48,300 美元挂出约 1,622.73 万美元买单",
-   "url": "https://www.chaincatcher.com/article/2316106",
-   "time": "2026-12-29 18:40",
-   "ts": 1798540853000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   }
