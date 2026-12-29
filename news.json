@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 23:30",
- "generatedAtMs": 1798558259313,
- "lastAttempt": "2026-12-29 23:30",
- "lastAttemptMs": 1798558259313,
+ "generatedAt": "2026-12-29 23:41",
+ "generatedAtMs": 1798558864377,
+ "lastAttempt": "2026-12-29 23:41",
+ "lastAttemptMs": 1798558864377,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 6,
+  "bull": 2,
+  "bear": 7,
   "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -222,15 +222,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币见底了吗？6大抄底逃顶指标：估值已到历史底部区，趋势还没确认",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYW9LZFlVNjVVX0Y5V1FNTWljdXE4U2dKaDAteThWaFJNWmU1ZHhwMThoVEpYY1VCckMtYy11WUdEZFB1TTVCM1B3S0VGZERxZEZYeGgxNTlURTg0dHl2X3BYeTdRNDF5N3NLc2lNSWMtZ0had0Q4SjFRZFhHeU14a3hVSHVHQQ?oc=5",
-   "time": "2026-12-29 22:27",
-   "ts": 1798554441000,
-   "source": "Google News · PANews",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Polygon 2026 年交易量达 24 亿笔，稳定币规模超 1 万亿美元",
    "url": "https://www.chaincatcher.com/article/2316141",
    "time": "2026-12-29 22:25",
@@ -255,6 +246,15 @@
    "ts": 1798553511000,
    "source": "Google News · Moomoo",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "12月29日更新： #比特币ETF： 1D NetFlow：+1,587$比特币(BTC.CC)$（+7650万美元...",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWmN0T3ktZXVLdDZTV3h4SFp5aGlPNUxGN2hGOWE3Y3RTcUZjSDFHbi1yNm45a2VaU2ZWV3pIckwxTTBMMDJEN0E3OUYwZzEwZXpBU2NZSlhSOFNjYmlBZkVRZFoybkdTRmM2ei1Ta2RWbGI1QkxzWE9kSWFUckZtS3FtU01mMVBTQ0hDaWVEOWQxcXBwU2ZNUFpoWGtRZnBnNEdweFNfOVVEYWQxMXRn?oc=5",
+   "time": "2026-12-29 22:01",
+   "ts": 1798552902000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
    "kind": "news"
   },
   {
