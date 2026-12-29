@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 22:17",
- "generatedAtMs": 1798553845361,
- "lastAttempt": "2026-12-29 22:17",
- "lastAttemptMs": 1798553845361,
+ "generatedAt": "2026-12-29 22:34",
+ "generatedAtMs": 1798554857783,
+ "lastAttempt": "2026-12-29 22:34",
+ "lastAttemptMs": 1798554857783,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 483
+   "count": 487
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 5,
+  "bull": 6,
   "bear": 5,
-  "neutral": 13,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "比特币见底了吗？6大抄底逃顶指标：估值已到历史底部区，趋势还没确认",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYW9LZFlVNjVVX0Y5V1FNTWljdXE4U2dKaDAteThWaFJNWmU1ZHhwMThoVEpYY1VCckMtYy11WUdEZFB1TTVCM1B3S0VGZERxZEZYeGgxNTlURTg0dHl2X3BYeTdRNDF5N3NLc2lNSWMtZ0had0Q4SjFRZFhHeU14a3hVSHVHQQ?oc=5",
+   "time": "2026-12-29 22:27",
+   "ts": 1798554441000,
+   "source": "Google News · PANews",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Polygon 2026 年交易量达 24 亿笔，稳定币规模超 1 万亿美元",
+   "url": "https://www.chaincatcher.com/article/2316141",
+   "time": "2026-12-29 22:25",
+   "ts": 1798554355000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：USDC Treasury 在 Solana 链上新增铸造 2.5 亿枚 USDC",
+   "url": "https://www.chaincatcher.com/article/2316138",
+   "time": "2026-12-29 22:20",
+   "ts": 1798554055000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "突发：🇺🇸 美国现货比特币ETF昨日买入约3,000枚BTC，价值1.478亿美元 这已经是连续三天资金净流入了",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRUZZSTEwZmMzanlwZ3hjM1o4YVowSkw2ZlY5TG54RUtWaFNneGQ4ZWd2alAxZ0FzRnl5NGV6OFJCZEdqSzN2UnZZR3VnZHF4aHh1OFdYUk9KUHhzdlpybFgyczNQVnhabHpDM2JWRkt4M192enpWMWx5Y3UzVGpkc3lnMi1VWjlGUTQ3M2ZtWW1hc1FGcGUtQTN1T0Riak1yTlBzMWh3?oc=5",
    "time": "2026-12-29 22:11",
@@ -141,11 +168,38 @@
    "kind": "news"
   },
   {
+   "title": "12月29日更新： #比特币ETF： 1D NetFlow：+1,587$比特币(BTC.CC)$（+7650万美元...",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWmN0T3ktZXVLdDZTV3h4SFp5aGlPNUxGN2hGOWE3Y3RTcUZjSDFHbi1yNm45a2VaU2ZWV3pIckwxTTBMMDJEN0E3OUYwZzEwZXpBU2NZSlhSOFNjYmlBZkVRZFoybkdTRmM2ei1Ta2RWbGI1QkxzWE9kSWFUckZtS3FtU01mMVBTQ0hDaWVEOWQxcXBwU2ZNUFpoWGtRZnBnNEdweFNfOVVEYWQxMXRn?oc=5",
+   "time": "2026-12-29 22:01",
+   "ts": 1798552902000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Lavarage 恢复 V2 链上保证金交易，将逐步开放加密资产及代币化股票市场",
    "url": "https://www.chaincatcher.com/article/2316136",
    "time": "2026-12-29 22:01",
    "ts": 1798552901000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "贝莱德与富达现货比特币ETF累计净流入双双突破100亿美元，买盘回归但12月仍净流出",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LYTVNQTdDelBBejM2X3ozajlCUnMtUlBIM3M1ZEp0a1lQdEhNcnNRNnpQdkNEeUp2eE9iTW5NZmFIc2JUZDdBZnJ3?oc=5",
+   "time": "2026-12-29 21:59",
+   "ts": 1798552789000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "哈萨克斯坦重磅启动战略比特币挖矿：矿工上缴10%净产出，直通国家数字资产储备",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BaUhMaktJY2UzT0FfZXJWNGo2UDRuMDJyRlpoM3Y3TjkwT2JyY1NTdjl3Z1N1M01lMnNhbnlfbF9qbnhnOElKcGNocWt1QQ?oc=5",
+   "time": "2026-12-29 21:58",
+   "ts": 1798552684000,
+   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
    "kind": "news"
   },
@@ -218,60 +272,6 @@
    "time": "2026-12-29 21:10",
    "ts": 1798549829000,
    "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "哈萨克斯坦启动比特币挖矿项目以充实国家储备",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSnNjUjY2ZGMtSmRvVnB6QUdEYjN4Z0xyN3ptMXQxalo1NXhsSW92T0NDcDdLOWtReHYxR0xwVXl5aklnNHlLZ1ljYTJXYTNLN2NpTU9hcnNHVkoxVFhWOC1Rc2NEWk5iRlV2MjFtQlV4MV9SLXNneFdHTmQzdTRTbTZDZEVlODd4WDRsay0zLXdzaVNkV3Fjd09HTERaeGQ3TEhleHFHeUkwTVo1MGo3LTVDY3dXcmNfZXFNOTZPSnVCdmxxY1EyYi1VVEM2ZWVmYkE?oc=5",
-   "time": "2026-12-29 21:06",
-   "ts": 1798549612000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Solana 生态借贷协议 Save 因疑似漏洞暂停存款与借贷",
-   "url": "https://www.chaincatcher.com/article/2316127",
-   "time": "2026-12-29 21:05",
-   "ts": 1798549526000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币动态：哈萨克斯坦开始将本土开采的比特币纳入国家加密货币储备",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbmpDWU1xNHZ5NWoxUzZVWkpSRjgwS0pGbVEzazh3TmN6cVpxWlJEb3E4LUtuLTdwNXRLUWMtUGc0SEJYSm83N1cycVh6RzhzOGZPTmhIWXpSNV94MURyRlRfdTd2ZWttMXdOMnJLTU5nV1B1UkhEZzJGQTA0Z245cWc3MXVXYzFDUVdvV0U0WklycE14MW1DWEdfTVQwbXJZUGExbjBFQWVCcFExRTI2ck9qcUxuQ0o2?oc=5",
-   "time": "2026-12-29 20:58",
-   "ts": 1798549132000,
-   "source": "Google News · CoinDesk",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "哈萨克斯坦开始将本地开采的比特币纳入国家加密货币储备",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzVLdDlhSzYwZGVpZlQtMWZjdzF3dzRCMGJXY1RaSnlfZUh4dnNrVXlWQjZ2d1hYZXVBalptV2Y2SmYtczlyV2Z4a1BONGJJUkRpU2N6T1haNTF0cUFXMjFmSEFuWjVSbldJMXVNdFUzUGp3LWJhdUpwNTNrbVBlazF3clRCME1IMmJ3ZEFYSjZVODJGNDFWZFRQTXRGLUszZEdWVGFJVDNfanZ4ZnFtXzltOEpYeTZKUnk4?oc=5",
-   "time": "2026-12-29 20:58",
-   "ts": 1798549132000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "印度财政部：暂无计划推出全面加密监管框架，维持 30% 所得税与 1% 源头扣税",
-   "url": "https://www.chaincatcher.com/article/2316125",
-   "time": "2026-12-29 20:56",
-   "ts": 1798549017000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin 价格预测：收益率走高，48,000 美元支撑位受关注",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkVyN29fZlJXWjF3SkdwcTNDZ011Nkl2V2VSY3Ywdkg1N3d2SWtfOVBVRnFSZFhfOXdSSTVadkxHdDhNR2phQkpENm9MT00wbkpyeTRJMk83MlREQmx5bk9EZ1cwcXAzcVgxLXdGdWpFLTE0NHFwem4wbV92OTRTeFJmX1ZxQjBody1WeVYxY2NoZjFwUk42Tk1wQWVrQ0JiM2lPT0JpVHM?oc=5",
-   "time": "2026-12-29 20:51",
-   "ts": 1798548715000,
-   "source": "Google News · Traders Union",
    "judge": "偏多",
    "kind": "news"
   },
