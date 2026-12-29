@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 09:41",
- "generatedAtMs": 1798508513875,
- "lastAttempt": "2026-12-29 09:41",
- "lastAttemptMs": 1798508513875,
+ "generatedAt": "2026-12-29 09:57",
+ "generatedAtMs": 1798509461445,
+ "lastAttempt": "2026-12-29 09:57",
+ "lastAttemptMs": 1798509461445,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 458
+   "count": 462
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 0,
   "bear": 10,
-  "neutral": 13,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,21 @@
    "kind": "okx"
   },
   {
-   "title": "比特币周涨 6% 破 5 万，链上活跃度创七年新低",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORjdaRjBZRDVQX2ZCaVg1emVjb2ZvUmhhdnFyeUljQnhnYU0wbzFkMWVfUDd5d2JlYlVNS3hiV1dranBiR1RRbDktRTkyWWNNTlNlYUI0VVM5Yk9mMUNqN1VJTzNDTHd3WDhJQXhmWGZBNk05THNhZDZMS0d0eWhPNk1aTkxnNWI2U2FVQTNXd1ZEVVRScmZn?oc=5",
-   "time": "2026-12-29 09:39",
-   "ts": 1798508397000,
+   "title": "SEC 修订资本规则：证券账户将纳入比特币与代币化股票",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUzFiY2kyX3RSbmpBR09oNVJZNWNobXlXd1JNdkVMR01kSE54RWhiRU1kUmFoT29xLWUxeGpnai1WV1h0SXBNTWxTOU5FRDNVa3FqWDZPODA0UGtjbG40MWJnMzhZUnpjNGJSX3RsTDNscDYxSTJBWHE3aVVvY3ZPdzd2UmRTcFl1dXBpVFRwME9RdzVNM1k3ZUQtZzBTQ3RLcUxQZ0Q1U2hrbWtU?oc=5",
+   "time": "2026-12-29 09:53",
+   "ts": 1798509219000,
    "source": "Google News · 富途牛牛",
-   "judge": "偏空",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "巨鲸向 FalconX 存入 1820 枚 ETH，仍持有约 3.24 万枚",
+   "url": "https://www.chaincatcher.com/article/2316018",
+   "time": "2026-12-29 09:41",
+   "ts": 1798508495000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -177,11 +186,20 @@
    "kind": "news"
   },
   {
+   "title": "比特币周涨 6% 破 5 万，链上活跃度创七年新低",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTXctem1OYUJ5Vjl2VlhaSG1Lbkg2Q3lhNjdNSU5RRzVod2trRjJjd0d1Vy1FUTdlVzc5RFRpNFJJRDlZVERXZmo3RG4tLTAyVHpmWTZXd0xYQWlzVWsyVFFtZEtnM25DenBmZW1CZ0RZOUNfSENueW5wTlF3T0dIb1ZQUGw1SjNXQ0JGQW43dFFRLWppQWpJR0xlZ1ZkS01rWHhV?oc=5",
+   "time": "2026-12-29 09:11",
+   "ts": 1798506717000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "比特币跌破 4.8 万美元，富达 FBTC 单日吸纳 2607 枚",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS1NwVGNxM1dyVkU2TE5pOG0yNTU3dXRJb1JaMDJMdHltNmp0YUtaVFN4WlJ6VUNlT3pWZDUwOGRHQUtpV2NldXdOc2tnZ1BtUmN2cjJ3VUdfUks1WnVSbWhTVm1adDhDUHpFMWpCNkd3NmZ2RVc0eTRGcm4tNEw4UFdnWFcwYXFCeGVYS09QazltcjF6Mjdma3BmbU5LY3NTMDZ2WkdIUG8yR2h0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON2tCNW9ZYjZZSk1TY05LQ3JIM2x2T3ZtYWowUE1hblphWGhEbmxTYTB6UDJxc1d2NWJiRk9VeGVlQml6dkxIYjQ2TGpyakxnTUM0VDBuYU90ZWkxZUhWOTZMWkJiN29aRVQ3Wk9qeXo2RS1kcDJSdy1jS214TmM2Y0ZhX3pRTmhDZlFzd1VSRVBFRDNWcEtiVnBFUUJJcENj?oc=5",
    "time": "2026-12-29 09:11",
    "ts": 1798506709000,
-   "source": "Google News · Moomoo",
+   "source": "Google News · 富途牛牛",
    "judge": "偏空",
    "kind": "news"
   },
@@ -246,24 +264,6 @@
    "ts": 1798503537000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：疑似孙宇晨地址时隔三个月从 Poloniex 多签地址提出 7,000 枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2315988",
-   "time": "2026-12-29 08:10",
-   "ts": 1798503055000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy(MSTR.US)结束连续八周比特币增持 持仓浮亏扩大至230亿美元 斥资2.43亿美元回购优先股",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IeEdGRHpUWTRVQzhXbWE2TWI3aDhzVUJkNkZFdlNBZUw5YmlsYVBLTzBJT0dmWHkwdEVyd2FPdnFyMHNadkI1V2VKY05mTnNobTJWdjQ4YVRfaWRBdjg3X3IyeVl1bWJlX0JaVU9B?oc=5",
-   "time": "2026-12-29 08:07",
-   "ts": 1798502832000,
-   "source": "Google News · 中金在线",
-   "judge": "偏多",
    "kind": "news"
   },
   {
