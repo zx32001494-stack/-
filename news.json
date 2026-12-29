@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 14:15",
- "generatedAtMs": 1798524929200,
- "lastAttempt": "2026-12-29 14:15",
- "lastAttemptMs": 1798524929200,
+ "generatedAt": "2026-12-29 14:29",
+ "generatedAtMs": 1798525781075,
+ "lastAttempt": "2026-12-29 14:29",
+ "lastAttemptMs": 1798525781075,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 461
+   "count": 462
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
-  "bear": 3,
-  "neutral": 12,
+  "overall": "偏多",
+  "bull": 5,
+  "bear": 2,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "以太坊走高，买方支撑价格继续上行",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlNJeW5ZUzlKRC1ZXzAzOTI2YTFxaU9fbW5CYVpXLUQ2QXhsME9zejVTQ0pKX0Vib210VEl6SGhodWVUeF90Q2VrVkFFU3pVRU1OQms5WXlBUjN0UVFzNnVZNE9qeXZJT01UaGw0R3JCd241WFhqSUxvNHZjSkFzMGt6YjJfQm1zV0Nwb2xoV0hGeEJsczI3UUxZd1RxaTRTRmx2S3BB?oc=5",
+   "time": "2026-12-29 14:19",
+   "ts": 1798525183000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：监测到 3,074.94 万 USDT 转入 Binance",
+   "url": "https://www.chaincatcher.com/article/2316061",
+   "time": "2026-12-29 14:18",
+   "ts": 1798525085000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "$比特币 (BTC.CC)$ $Strategy (MSTR.US)$ 拉盘前的 节奏、52k",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU2N1N09KSzRVT2lfTFB2eWJRU3hOM1JOUVBmWktCNWVTSFM2YTA4Q3RGWENjSmZFOEVsdUVZR2hSY3ZlTFplX3VTM1ZMV0Y4c292NWdEOS1BLTBiNktTb1dLSWIzc3ZJYUZZR1B5YVRlRnhfdXFVWXhJdlVmZWdMUDlmMnhDTzBiNHlvZHh5eDVaYk5QS3MyNzlIVUgxcjkyVnJTS3Qyejc0cDJCUmdEV2pB?oc=5",
    "time": "2026-12-29 14:09",
@@ -147,6 +165,15 @@
    "ts": 1798524511000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "买方占据主导，Bitcoin 强势上涨，或将向上突破",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOG5GNm0tNjF2dkxRdkwtT1B4TUlqYWd6UEE1MlZxQ2tJbUJCclZJWkxUR3M2ZUV2YWVEMzBMVlZoUXE1UnloTkJld2VFTEdhVnN2b05yUTFRTENYanNYWHhmZ0pkZ3BIX3RsVzBDeS1ibUtkaGdhN0UzbzFvbDY3MzQ1TTZfUUt2VHdCZW9sQmRwZkVKN0hFMHF1OVNXTVhreDNDQWQ1RQ?oc=5",
+   "time": "2026-12-29 14:03",
+   "ts": 1798524221000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -240,39 +267,12 @@
    "kind": "news"
   },
   {
-   "title": "比特币的昆腾升级需要钱包规则，如今已有草案",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTAyNmNTV1ZfNVg3eWNDeWdiMDIyV1cwZjVaekZxb0NEaE1Yb1pCT2h3SmNMMGlJNWZMbXVNTHd6V183Yll0YURveHVxQTdUUDlMdVhkTlRDRFV0czRGWExLeTRYQTB4LTZCRUdwVnhjYXR3cUwtNEZkd1kybHNIVHBJWmFDbk9KaGFjT1UtVHl2RzJQbTRIMmIydw?oc=5",
-   "time": "2026-12-29 12:52",
-   "ts": 1798519920000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
    "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
    "time": "2026-12-29 12:36",
    "ts": 1798519012000,
    "source": "The Block",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "ETH 近端卖盘更厚，Binance 现货卖盘 951.85 万美元，比买盘多 290.01 万美元",
-   "url": "https://www.chaincatcher.com/article/2316048",
-   "time": "2026-12-29 12:10",
-   "ts": 1798517420000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：若 ETH 跌破 1,504 美元，主流 CEX 累计多单清算强度将达 6.16 亿美元",
-   "url": "https://www.chaincatcher.com/article/2316047",
-   "time": "2026-12-29 12:00",
-   "ts": 1798516831000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
