@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 07:16",
- "generatedAtMs": 1798586167666,
- "lastAttempt": "2026-12-30 07:16",
- "lastAttemptMs": 1798586167666,
+ "generatedAt": "2026-12-30 07:30",
+ "generatedAtMs": 1798587047550,
+ "lastAttempt": "2026-12-30 07:30",
+ "lastAttemptMs": 1798587047550,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 11,
-  "neutral": 12,
+  "bear": 12,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -213,6 +213,24 @@
    "kind": "news"
   },
   {
+   "title": "比特币抗量子地址迎重磅草案：P2MR 交易签名格式拟统一，Bitcoin Core 兼容性测试暴露短板",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0eU4xa1ZFbERSbVFBczN5a1lyWlVCYVgxRUJCN2d1YWF0REJhcFctOE1DT1JxNUl6Nmlld2NnT1A0N01ZOFpWVWtn?oc=5",
+   "time": "2026-12-30 04:55",
+   "ts": 1798577756000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊基金会紧急预警：验证者须在1月7日前升级客户端，抗量子改造前将暂停罚没",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hM2xuYUFSYXBCZFV4bEpoTWFFUmlfekJiT2M4TVhVMGViM08xWk9JakpkbG1BZ1YyUUdyWjdyX2puMDNReVFicnFB?oc=5",
+   "time": "2026-12-30 04:53",
+   "ts": 1798577624000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Glassnode：美国现货买盘支撑比特币价格维持在区间顶部附近",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ1A3RTRrY2JuRHFwSmcyWlI5SmFkQkkxZVdnNnhXMS1KaDBRd2hFcGpzTXJsVDlIVmVJRUJIdU51MGhGalM5d0UwaHRlaUI2YVJZbEcxbUhtV0Y1TDJYMDg2SzdxcDl2RjV4R2dFQnpCWmFvSHkwVVd6dUNfeHpWWlhrRnA5UGFPTnoyUjMzVXNlUzVw?oc=5",
    "time": "2026-12-30 04:30",
@@ -271,24 +289,6 @@
    "url": "https://www.chaincatcher.com/article/2316183",
    "time": "2026-12-30 02:21",
    "ts": 1798568504000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Solana 链上卡支付月度规模达 1.508 亿美元创纪录",
-   "url": "https://www.chaincatcher.com/article/2316182",
-   "time": "2026-12-30 02:20",
-   "ts": 1798568431000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊拆分 Hegotá 升级，以加快验证者密钥切换",
-   "url": "https://www.chaincatcher.com/article/2316180",
-   "time": "2026-12-30 01:51",
-   "ts": 1798566666000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
