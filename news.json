@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 13:15",
- "generatedAtMs": 1798521302783,
- "lastAttempt": "2026-12-29 13:15",
- "lastAttemptMs": 1798521302783,
+ "generatedAt": "2026-12-29 13:37",
+ "generatedAtMs": 1798522656900,
+ "lastAttempt": "2026-12-29 13:37",
+ "lastAttemptMs": 1798522656900,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 3,
+  "bull": 0,
+  "bear": 4,
   "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Binance 关联钱包再质押 19 万枚 HYPE，累计约 47 万枚",
+   "url": "https://www.chaincatcher.com/article/2316056",
+   "time": "2026-12-29 13:29",
+   "ts": 1798522198000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊现货 ETF 昨日总净流出 970 万美元",
+   "url": "https://www.chaincatcher.com/article/2316035",
+   "time": "2026-12-29 13:15",
+   "ts": 1798521302000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "比特币后量子升级新增硬件钱包标准草案：拟规范 BIP-360 交易签名流程",
    "url": "https://www.chaincatcher.com/article/2316055",
    "time": "2026-12-29 13:01",
@@ -147,6 +165,15 @@
    "ts": 1798520250000,
    "source": "Cointelegraph",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币的昆腾升级需要钱包规则，如今已有草案",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTAyNmNTV1ZfNVg3eWNDeWdiMDIyV1cwZjVaekZxb0NEaE1Yb1pCT2h3SmNMMGlJNWZMbXVNTHd6V183Yll0YURveHVxQTdUUDlMdVhkTlRDRFV0czRGWExLeTRYQTB4LTZCRUdwVnhjYXR3cUwtNEZkd1kybHNIVHBJWmFDbk9KaGFjT1UtVHl2RzJQbTRIMmIydw?oc=5",
+   "time": "2026-12-29 12:52",
+   "ts": 1798519920000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -246,33 +273,6 @@
    "ts": 1798512800000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "此前被认为仍在被扫取地址上的 200 枚 BTC 已转移，199.7 枚进入新地址",
-   "url": "https://www.chaincatcher.com/article/2316031",
-   "time": "2026-12-29 10:46",
-   "ts": 1798512408000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国 ZEC 现货 ETF 单日总净流入 795.48 万美元",
-   "url": "https://www.chaincatcher.com/article/2316028",
-   "time": "2026-12-29 10:34",
-   "ts": 1798511654000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 地址 0xecb63c...2b00 当前持有 BTC 空单 561.755 枚，名义价值 2,745.47 万美元",
-   "url": "https://www.chaincatcher.com/article/2316024",
-   "time": "2026-12-29 10:06",
-   "ts": 1798509965000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
