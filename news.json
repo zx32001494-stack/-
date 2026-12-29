@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 10:07",
- "generatedAtMs": 1798510065813,
- "lastAttempt": "2026-12-29 10:07",
- "lastAttemptMs": 1798510065813,
+ "generatedAt": "2026-12-29 10:18",
+ "generatedAtMs": 1798510683804,
+ "lastAttempt": "2026-12-29 10:18",
+ "lastAttemptMs": 1798510683804,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 461
+   "count": 464
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 11,
-  "neutral": 13,
+  "bear": 9,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Hyperliquid 地址 0xecb63c...2b00 当前持有 BTC 空单 561.755 枚，名义价值 2,745.47 万美元",
+   "url": "https://www.chaincatcher.com/article/2316024",
+   "time": "2026-12-29 10:06",
+   "ts": 1798509965000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Bitget UEX 日报｜美军空袭古巴，黄金跌破3,600美元，Mt. Gox关联钱包转出逾3.4万枚BTC（2026年12月29日） | Bitget 资讯",
    "url": "https://www.chaincatcher.com/article/2316022",
    "time": "2026-12-29 10:04",
@@ -186,30 +195,12 @@
    "kind": "news"
   },
   {
-   "title": "量子威胁下比特币弃用 NIST 标准？13 年前警告重燃",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWFgtS0NKRUowVVRwSk4tcTNBNkVxZ0RHdWF3aWFOU3lkSDg0SmRJX2toMzV2QWNKLUxoekJXMjdUbEJZTjZ1UmFpenhpUk9EZFFCS2JwUzJhcnF2bXlsbk1PZ2xFRGhFSEdXQnNmZmVjYi1FSS0xd2dEQV9Gd1E5N1ZlRV9mUUpIRDdqTFltYWJxM2FGTzV4TGlLWDEtZ3dfYTgteUJVYlgyamh0V3E0?oc=5",
-   "time": "2026-12-29 09:12",
-   "ts": 1798506765000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "基贝拉十年实验：信任先于比特币，构建去创始人经济",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM3F3V0d2UzhJbXcwQjJ0VGtEcDVuZ1pkZXBza1NNMlcwNmgzdThmU3NFdThNWW5aSlVhLXlwRkFJMFMtUU1RaFlDdEhyVXdtcUNoa1I2NnRmeXBwcFhRWjdqRHBuU0ZTVnQ5LThBSkhxcHVoYlRwMmM1cFYzeFpQUkx4Ym5aSzd5MGpjOVI1ZW45U09CTDQ3bWxiaDBIZERzOXNSNGc5NUh4MU96ZzRv?oc=5",
    "time": "2026-12-29 09:12",
    "ts": 1798506723000,
    "source": "Google News · 富途牛牛",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币周涨 6% 破 5 万，链上活跃度创七年新低",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTXctem1OYUJ5Vjl2VlhaSG1Lbkg2Q3lhNjdNSU5RRzVod2trRjJjd0d1Vy1FUTdlVzc5RFRpNFJJRDlZVERXZmo3RG4tLTAyVHpmWTZXd0xYQWlzVWsyVFFtZEtnM25DenBmZW1CZ0RZOUNfSENueW5wTlF3T0dIb1ZQUGw1SjNXQ0JGQW43dFFRLWppQWpJR0xlZ1ZkS01rWHhV?oc=5",
-   "time": "2026-12-29 09:11",
-   "ts": 1798506717000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -253,6 +244,15 @@
    "url": "https://www.chaincatcher.com/article/2316003",
    "time": "2026-12-29 08:42",
    "ts": 1798504970000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Michael Saylor：Strategy 优先股 STRC 过去一年回报率达 11.2%",
+   "url": "https://www.chaincatcher.com/article/2315994",
+   "time": "2026-12-29 08:27",
+   "ts": 1798504052000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
