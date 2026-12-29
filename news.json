@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 01:01",
- "generatedAtMs": 1798563698349,
- "lastAttempt": "2026-12-30 01:01",
- "lastAttemptMs": 1798563698349,
+ "generatedAt": "2026-12-30 01:11",
+ "generatedAtMs": 1798564303146,
+ "lastAttempt": "2026-12-30 01:11",
+ "lastAttemptMs": 1798564303146,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 507
+   "count": 513
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 4,
-  "bear": 7,
-  "neutral": 12,
+  "bull": 3,
+  "bear": 6,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "SoFi Bank 与 Paxos 向 USOCC 提交申请：分别寻求设立稳定币发行子公司及申请支付稳定币发行人牌照",
+   "url": "https://www.chaincatcher.com/article/2316177",
+   "time": "2026-12-30 01:05",
+   "ts": 1798563952000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Aptos 发布 MonoMove 执行引擎：智能合约执行最高提速 55 倍",
+   "url": "https://www.chaincatcher.com/article/2316176",
+   "time": "2026-12-30 01:03",
+   "ts": 1798563839000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "两枚比特币转入被攻破地址后遭机器人抢夺，最终全部用于支付矿工费",
+   "url": "https://www.chaincatcher.com/article/2316173",
+   "time": "2026-12-30 01:01",
+   "ts": 1798563663000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "EigenLayer 为原生 ETH 再质押者开放永久退出通道",
+   "url": "https://www.chaincatcher.com/article/2316172",
+   "time": "2026-12-30 01:00",
+   "ts": 1798563629000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
    "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 00:52",
@@ -156,6 +192,15 @@
    "ts": 1798562223000,
    "source": "Google News · Moomoo",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "美古紧张局势加剧，比特币谨慎情绪升温，宏观风险持续",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc0VnRGF1b2g0bjYwUWgwSFZDOTNmdXFiTnVDaXBHNTdvZGpnYktxbWRjT2FRTER3ZldwSjNNb1RWcVl4RkRtREM4ZDFUNGxDanVMbl9ld1ZuOTM5cHVTTlphbGRxSWtDODFBVjVZUlI2NVBIM2RxYzgyajVKT3huOHRYQTRvM3JXdnB0MUN4WlBqNklVRHZwQ0xpSzNrbEZV?oc=5",
+   "time": "2026-12-30 00:34",
+   "ts": 1798562040000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -228,51 +273,6 @@
    "ts": 1798557743000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "巴西加密交易所 Brasil Bitcoin 确认发生钱包安全事件，已暂停平台访问",
-   "url": "https://www.chaincatcher.com/article/2316156",
-   "time": "2026-12-29 23:12",
-   "ts": 1798557142000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Kraken 联席 CEO：稳定币改变华尔街对区块链的看法",
-   "url": "https://www.chaincatcher.com/article/2316153",
-   "time": "2026-12-29 23:05",
-   "ts": 1798556735000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Initia 宣布停止 L1 网络运营：用户资产将迁移至以太坊并按 1:1 发行新 INIT",
-   "url": "https://www.chaincatcher.com/article/2316152",
-   "time": "2026-12-29 23:02",
-   "ts": 1798556525000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊二层网络 Ink 11 月录得 3.9 亿美元净流入，此前累计流出 7.9 亿美元",
-   "url": "https://www.chaincatcher.com/article/2316149",
-   "time": "2026-12-29 22:50",
-   "ts": 1798555837000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "哈萨克斯坦将首批战略项目开采的比特币转入国家储备",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeEQ2SnRkM2pOcTFlTGNEYnNiS3c1N19RdW1Yelh3MmU5d08wbVpiZXNydjFtWnRUYmhORDBsM0tmczZlZVdlS2RxOU92Qm5UU3Z3eU9NWmVMX05jeFlJbGFDdWhhVXhpbFltcHdTeXVFMG45WE9ZeVI2WnV6ajhGVEd3?oc=5",
-   "time": "2026-12-29 22:45",
-   "ts": 1798555514000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "中性",
    "kind": "news"
   },
   {
