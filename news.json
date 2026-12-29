@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 15:33",
- "generatedAtMs": 1798529629486,
- "lastAttempt": "2026-12-29 15:33",
- "lastAttemptMs": 1798529629486,
+ "generatedAt": "2026-12-29 15:47",
+ "generatedAtMs": 1798530438052,
+ "lastAttempt": "2026-12-29 15:47",
+ "lastAttemptMs": 1798530438052,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 461
+   "count": 462
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 8,
-  "bear": 2,
+  "bull": 7,
+  "bear": 3,
   "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Strategy 比特币每股持有量下降 9.6%，股本扩张快于持仓增长",
+   "url": "https://www.chaincatcher.com/article/2316071",
+   "time": "2026-12-29 15:40",
+   "ts": 1798530047000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "PALM Economy 质押合约发生安全事件，已暂停质押服务",
+   "url": "https://www.chaincatcher.com/article/2316070",
+   "time": "2026-12-29 15:36",
+   "ts": 1798529814000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "三日吸金近 450M 美元，比特币 ETF 资金流入回暖",
@@ -237,24 +255,6 @@
    "ts": 1798524001000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币突破$49,000，亚洲股市反弹，但现货需求依然疲软 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yQnA4VXZSaDRWTTZoZWdyWWZDd0hkTFRobm5WcXdoV296UXJ3RWV4MGxwM3RLNnczcHI5NlFCS1lXUmtmSC1DSFZ2a3NJTVozWlIzUXJVM3YyTGF5LURFeGxvb2dfMXBTSlE1YTRqRzR6bUE?oc=5",
-   "time": "2026-12-29 13:53",
-   "ts": 1798523580000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "周二澳大利亚ETF异动：iShares Bitcoin ETF今日涨幅最高。",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUdaSHR4NVp6VDd0YXFjcTNDLWplWGZiZ2hKQTZ6NUlYVEhOX1daRGZQbkNtS1NFejRUdThaQVhVSmRnRUdQcENvdFQwYzUxMDMtcGd1RGlhWDI4YjNackRfb3NrWDFjZW5uN05NR0llc1htUVhMYWR5Rng1WXp2ZERmeVgza05kbWJFd3UtN3lGMG1nYkQwWXZSamNGdXVWbHE0R1VzSmozTlcxbU1n?oc=5",
-   "time": "2026-12-29 13:49",
-   "ts": 1798523348000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
    "kind": "news"
   },
   {
