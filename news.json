@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 00:02",
- "generatedAtMs": 1798560169460,
- "lastAttempt": "2026-12-30 00:02",
- "lastAttemptMs": 1798560169460,
+ "generatedAt": "2026-12-30 00:16",
+ "generatedAtMs": 1798560971746,
+ "lastAttempt": "2026-12-30 00:16",
+ "lastAttemptMs": 1798560971746,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 503
+   "count": 505
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 1,
   "bear": 6,
-  "neutral": 15,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Lido DAO将就以太坊验证者量子安全密钥进行投票",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQzdNbXNGb0JqVkJQUDJaUlJnS2NaU05sUVFHZXVaRS1sUy1mRWRaNlBtbXVxWFl3OWJOS0tEeXBHdElmc0E0S2xlVVRfUW9wQkdlUkRlNlJHZHVhYkkyS1JReUVITkI3VlVDdWVMZU1YYWVSdllnOUhGSW1fUkdzTw?oc=5",
+   "time": "2026-12-30 00:11",
+   "ts": 1798560716000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin In Sturdy Spot While Waiting for Return of New Buyers -- Market Talk",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObFVNUXltSGd4Vm1zVDAzTF9HYVpXeDdEUDNSZXJGVGZ0R19aLVA0YzdFN3NpRV9HQTVnQmxIdDRMUHZYRGVHU2xHTXRKaC1ueG1Nal9TRVVPaF9zZkpteWp4b1dNcUswT0JNWDBVd1hCb0p0a0xmVFNYWXB2OEZVWGR4NHVwN0U4YlpLTjl3NjdWZk4yZ29SM3JkblU3YmkyV2N3U2R3?oc=5",
+   "time": "2026-12-30 00:01",
+   "ts": 1798560060000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Starknet 社区以 94.08% 支持率赞成 L1 采用 PoW 及比特币合并挖矿设计",
@@ -237,24 +255,6 @@
    "ts": 1798554355000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：USDC Treasury 在 Solana 链上新增铸造 2.5 亿枚 USDC",
-   "url": "https://www.chaincatcher.com/article/2316138",
-   "time": "2026-12-29 22:20",
-   "ts": 1798554055000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "突发：🇺🇸 美国现货比特币ETF昨日买入约3,000枚BTC，价值1.478亿美元 这已经是连续三天资金净流入了",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRUZZSTEwZmMzanlwZ3hjM1o4YVowSkw2ZlY5TG54RUtWaFNneGQ4ZWd2alAxZ0FzRnl5NGV6OFJCZEdqSzN2UnZZR3VnZHF4aHh1OFdYUk9KUHhzdlpybFgyczNQVnhabHpDM2JWRkt4M192enpWMWx5Y3UzVGpkc3lnMi1VWjlGUTQ3M2ZtWW1hc1FGcGUtQTN1T0Riak1yTlBzMWh3?oc=5",
-   "time": "2026-12-29 22:11",
-   "ts": 1798553511000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
    "kind": "news"
   },
   {
