@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 01:41",
- "generatedAtMs": 1798566117564,
- "lastAttempt": "2026-12-30 01:41",
- "lastAttemptMs": 1798566117564,
+ "generatedAt": "2026-12-30 01:52",
+ "generatedAtMs": 1798566723398,
+ "lastAttempt": "2026-12-30 01:52",
+ "lastAttemptMs": 1798566723398,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 6,
-  "neutral": 14,
+  "bear": 7,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+   "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 01:41",
+   "ts": 1798566109000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "中国拟全面封堵比特币挖矿设备：制造、销售乃至存放都将被禁- CHINA 中国",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qV0VxbUtJcUExamNocEhoYkttUEtxanA5YlZncWdWRm9fWW1MbndIYkJ5bm1YdFdyeGFxTks2cTlkSFZXdFg2WUVrYU1NZC1qOTFuRDVrYVhqMlFsUXpTbA?oc=5",
+   "time": "2026-12-30 01:37",
+   "ts": 1798565820000,
+   "source": "Google News · cnBeta.COM",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "2026加密市场回顾：代币化资产增长89%，而Bitcoin下跌45%",
@@ -267,28 +285,10 @@
    "kind": "news"
   },
   {
-   "title": "比特币矿企 Soluna Holdings 获 4000 万美元融资额度，首笔到账 1500 万美元",
-   "url": "https://www.chaincatcher.com/article/2316160",
-   "time": "2026-12-29 23:24",
-   "ts": 1798557859000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
    "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 21:46",
    "ts": 1798552005000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-29 21:28",
-   "ts": 1798550908000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
