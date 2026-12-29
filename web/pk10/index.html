@@ -96,6 +96,12 @@ tr:hover td{background:rgba(56,189,248,.04)}
 .bt-box .lbl{font-size:11px;color:var(--muted)}
 .bt-box .val{font-size:15px;font-weight:700;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;margin-top:2px}
 .bt-box .sub{font-size:10.5px;color:var(--muted);margin-top:2px}
+.tv-box{position:relative;width:100%;height:300px}
+.tv-box.eq{height:190px}
+.tv-tip{position:absolute;z-index:3;pointer-events:none;display:none;top:8px;left:8px;background:rgba(9,13,22,.92);border:1px solid var(--border2);padding:5px 8px;border-radius:6px;font-size:11px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;white-space:nowrap;color:var(--text)}
+.tv-msg{position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:#64748b;font-size:12px;z-index:2;pointer-events:none}
+.tf-tabs{display:flex;gap:4px}
+.tf-tabs .tab{padding:3px 8px}
 @media(max-width:1100px){
   .kpi-grid,.ticker-bar{grid-template-columns:repeat(3,minmax(0,1fr))}
   .obs-kpis,.vis-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -109,6 +115,78 @@ tr:hover td{background:rgba(56,189,248,.04)}
   .heatmap{grid-template-columns:repeat(2,minmax(0,1fr))}
   .kpi-val{font-size:17px}
 }
+
+/* ===== 科技风主题 (2026-12-30) ===== */
+:root{
+  --bg:#03060d;--panel:rgba(10,18,34,.72);--panel2:rgba(14,28,50,.82);
+  --border:rgba(56,189,248,.18);--border2:rgba(56,189,248,.38);
+  --text:#e8f4ff;--muted:#8aa4c4;--pos:#00f5a0;--pos-bg:rgba(0,245,160,.12);
+  --neg:#ff3b7f;--neg-bg:rgba(255,59,127,.12);--warn:#ffc857;--accent:#00e5ff;--purple:#b69cff;
+}
+html{background:#03060d}
+body{
+  background:
+    radial-gradient(1100px 520px at 12% -8%, rgba(0,229,255,.13), transparent 60%),
+    radial-gradient(900px 480px at 95% 4%, rgba(124,92,255,.12), transparent 62%),
+    radial-gradient(1000px 600px at 50% 110%, rgba(0,245,160,.06), transparent 65%),
+    linear-gradient(rgba(0,229,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,229,255,.035) 1px, transparent 1px),
+    #03060d;
+  background-size:auto,auto,auto,44px 44px,44px 44px,auto;
+  background-attachment:fixed;
+  color:var(--text);
+}
+.hdr,.card,.chart-card,.obs-card,.comp-card,.tk{
+  background:linear-gradient(160deg, rgba(13,24,44,.78), rgba(6,12,24,.70));
+  border:1px solid rgba(56,189,248,.20);
+  box-shadow:0 0 0 1px rgba(0,229,255,.03) inset, 0 8px 28px rgba(0,0,0,.45), 0 0 18px rgba(0,229,255,.05);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.hdr{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg, rgba(8,20,40,.88), rgba(10,16,36,.82) 55%, rgba(20,14,46,.80));
+  border-color:rgba(0,229,255,.32);
+  box-shadow:0 0 24px rgba(0,229,255,.10), 0 8px 28px rgba(0,0,0,.5);
+}
+.hdr::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(0,229,255,.9),rgba(124,92,255,.7),transparent)}
+.hdr h1{letter-spacing:1px;background:linear-gradient(90deg,#e8fbff,#00e5ff 60%,#7c5cff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 18px rgba(0,229,255,.25)}
+.badge{background:rgba(10,26,48,.8);border-color:rgba(56,189,248,.28);color:#cfe6f7}
+.badge.green{background:rgba(0,245,160,.10);border-color:rgba(0,245,160,.40);color:var(--pos)}
+.badge.blue{background:rgba(0,229,255,.10);border-color:rgba(0,229,255,.40);color:var(--accent)}
+.pulse{background:var(--pos);box-shadow:0 0 10px var(--pos),0 0 20px rgba(0,245,160,.5)}
+.tk{transition:border-color .15s, box-shadow .15s, transform .15s}
+.tk:hover,.tk.active{border-color:rgba(0,229,255,.75);background:linear-gradient(160deg, rgba(0,60,90,.55), rgba(6,16,32,.8));box-shadow:0 0 14px rgba(0,229,255,.28), inset 0 0 12px rgba(0,229,255,.08)}
+.kpi-val,.tk-px,.comp-eq,.bt-box .val,.hm-val{font-variant-numeric:tabular-nums;letter-spacing:.2px}
+.card .kpi-val{text-shadow:0 0 12px rgba(0,229,255,.18)}
+.pos{color:var(--pos);text-shadow:0 0 8px rgba(0,245,160,.35)}
+.neg{color:var(--neg);text-shadow:0 0 8px rgba(255,59,127,.30)}
+.accent{color:var(--accent)}
+.sec-hdr{border-bottom:1px solid rgba(0,229,255,.22);position:relative}
+.sec-hdr::after{content:"";position:absolute;left:0;bottom:-1px;width:140px;height:2px;background:linear-gradient(90deg,#00e5ff,transparent);box-shadow:0 0 8px rgba(0,229,255,.7)}
+.sec-hdr h2{letter-spacing:.6px;color:#e6f7ff}
+.chart-head h3{color:#d6f1ff;letter-spacing:.3px}
+.obs-pill{background:rgba(0,229,255,.10);color:var(--accent);border:1px solid rgba(0,229,255,.25)}
+.obs-pill.live{background:rgba(0,245,160,.10);color:var(--pos);border-color:rgba(0,245,160,.3)}
+.obs-pill.ctx{background:rgba(182,156,255,.10);color:var(--purple);border-color:rgba(182,156,255,.3)}
+.split-bar{background:rgba(20,32,54,.9)}
+.tab{background:rgba(8,18,34,.85);color:#93aecd;border:1px solid rgba(56,189,248,.20);transition:all .15s}
+.tab:hover{color:#e8fbff;border-color:rgba(0,229,255,.55)}
+.tab.active{color:#031018;background:linear-gradient(135deg,#00e5ff,#00f5c8);border-color:#7df9ff;box-shadow:0 0 12px rgba(0,229,255,.55),0 0 24px rgba(0,229,255,.25);text-shadow:none}
+th{background:rgba(4,12,26,.92);color:#8fb6d6;letter-spacing:.4px;border-bottom:1px solid rgba(0,229,255,.22)}
+th,td{border-bottom:1px solid rgba(56,189,248,.10)}
+td{font-variant-numeric:tabular-nums}
+tr:hover td{background:rgba(0,229,255,.05)}
+.hm-tile{border-color:rgba(255,255,255,.10);box-shadow:inset 0 0 14px rgba(0,0,0,.25)}
+.poly-chip{background:rgba(8,20,38,.85);border-color:rgba(56,189,248,.28)}
+.log-item{border-bottom:1px solid rgba(56,189,248,.10)}
+.comp-card.self{border-color:rgba(0,229,255,.8);background:linear-gradient(135deg,rgba(0,60,90,.55),rgba(10,20,44,.85));box-shadow:0 0 16px rgba(0,229,255,.30)}
+.bt-box{background:rgba(4,12,26,.75);border:1px solid rgba(56,189,248,.20)}
+.tv-box{border-radius:8px;background:radial-gradient(600px 240px at 50% 0%, rgba(0,229,255,.05), transparent 70%)}
+.tv-tip{background:rgba(3,10,22,.94);border-color:rgba(0,229,255,.45);box-shadow:0 0 12px rgba(0,229,255,.18)}
+a{color:var(--accent)}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-thumb{background:rgba(0,229,255,.25);border-radius:4px}
+::-webkit-scrollbar-track{background:rgba(4,10,20,.6)}
 </style>
 </head>
 <body>
@@ -231,13 +309,20 @@ tr:hover td{background:rgba(56,189,248,.04)}
     <div class="chart-card">
       <div class="chart-head">
         <div class="tabs" id="klineTabs"></div>
-        <span class="chart-sub" id="klineInfo">1H K线 · EMA21</span>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <div class="tf-tabs" id="tfTabs">
+            <button class="tab" type="button" data-tf="15m">15m</button>
+            <button class="tab active" type="button" data-tf="1H">1H</button>
+            <button class="tab" type="button" data-tf="4H">4H</button>
+          </div>
+          <span class="chart-sub" id="klineInfo">1H K线 · EMA21</span>
+        </div>
       </div>
-      <div class="canvas-box tall"><canvas id="cKline"></canvas></div>
+      <div class="tv-box" id="tvKline"><div class="tv-tip" id="kTip"></div><div class="tv-msg" id="kMsg"></div></div>
     </div>
     <div class="chart-card">
       <div class="chart-head"><h3>十号账户净值曲线 (U)</h3><span class="chart-sub" id="eqSub">初始 100U</span></div>
-      <div class="canvas-box" style="height:150px"><canvas id="cEquity"></canvas></div>
+      <div class="tv-box eq" id="tvEquity"><div class="tv-tip" id="eqTip"></div><div class="tv-msg" id="eqMsg"></div></div>
       <div style="margin-top:10px">
         <div style="font-size:12px;font-weight:700;color:#cbd5e1">严格样本外 (OOS) 回测验证（25%滑点 · 0.10% / 0.12%费率 · 0强平）</div>
         <div class="bt-grid" id="btGrid"></div>
@@ -274,6 +359,7 @@ tr:hover td{background:rgba(56,189,248,.04)}
 </div>
 
 <script src="./config.js"></script>
+<script src="./vendor/lightweight-charts-5.0.9.global.js"></script>
 <script>
 const $=id=>document.getElementById(id);
 const ok=v=>v!==null&&v!==undefined&&Number.isFinite(Number(v));
@@ -444,91 +530,190 @@ function drawGammaAndDvol(deribitBtc, dvolSeries){
   $("gammaSub").textContent="Max Pain "+(ok(mp)?"$"+Number(mp).toLocaleString():"—");
 }
 
-function drawKline(sym, rows, pos){
-  if(!rows||rows.length<5){drawEmpty("cKline","暂无 "+sym+" K线");return;}
-  const g=setupCanvas("cKline"); if(!g)return;
-  const {ctx,w,h}=g, pad={l:10,r:62,t:14,b:22};
-  const pw=w-pad.l-pad.r, ph=h-pad.t-pad.b;
-  let hi=Math.max(...rows.map(r=>r[2])), lo=Math.min(...rows.map(r=>r[3]));
-  if(pos){
-    [pos.entry,pos.sl,pos.tp1,pos.tp2].filter(ok).forEach(v=>{hi=Math.max(hi,v);lo=Math.min(lo,v);});
-  }
-  const span=Math.max(1e-9, hi-lo); hi+=span*0.06; lo-=span*0.06;
-  const Y=v=>pad.t+(1-(v-lo)/(hi-lo))*ph;
-  const step=pw/rows.length, cw=Math.max(2, step*0.64);
-  // Grid
-  ctx.strokeStyle="#1b263b"; ctx.lineWidth=1;
-  for(let k=0;k<=4;k++){
-    const v=lo+(hi-lo)*k/4, y=Y(v);
-    ctx.beginPath(); ctx.moveTo(pad.l,y); ctx.lineTo(w-pad.r,y); ctx.stroke();
-    ctx.fillStyle="#64748b"; ctx.font="10px ui-monospace,monospace"; ctx.textAlign="left";
-    ctx.fillText(px(v), w-pad.r+5, y+3);
-  }
-  // Candles
-  rows.forEach((r,i)=>{
-    const [t,o,ch,cl,c]=r, x=pad.l+i*step+step/2;
-    const up=c>=o;
-    ctx.strokeStyle=up?"#10b981":"#ef4444"; ctx.fillStyle=up?"#10b981":"#ef4444";
-    ctx.lineWidth=1;
-    ctx.beginPath(); ctx.moveTo(x,Y(ch)); ctx.lineTo(x,Y(cl)); ctx.stroke();
-    const y1=Y(Math.max(o,c)), y2=Y(Math.min(o,c));
-    ctx.fillRect(x-cw/2, y1, cw, Math.max(1.5,y2-y1));
-    if(i===0||i===Math.floor(rows.length/2)||i===rows.length-1){
-      const lbl=new Date(t+8*3600000).toISOString().slice(5,16).replace("T"," ");
-      ctx.fillStyle="#64748b"; ctx.textAlign="center"; ctx.fillText(lbl,x,h-6);
-    }
-  });
-  // EMA21
-  ctx.strokeStyle="#38bdf8"; ctx.lineWidth=1.5; ctx.beginPath();
-  rows.forEach((r,i)=>{
-    const x=pad.l+i*step+step/2, y=Y(r[5]);
-    i?ctx.lineTo(x,y):ctx.moveTo(x,y);
-  });
-  ctx.stroke();
-  // Position overlays
-  if(pos){
-    const lines=[
-      {v:pos.entry,c:"#38bdf8",lbl:"开仓 "+px(pos.entry)},
-      {v:pos.sl,c:"#ef4444",lbl:"止损 "+px(pos.sl)},
-      {v:pos.tp1,c:"#10b981",lbl:"TP1 "+px(pos.tp1)},
-      {v:pos.tp2,c:"#a78bfa",lbl:"TP2 "+px(pos.tp2)},
-    ];
-    lines.forEach(ln=>{
-      if(!ok(ln.v))return;
-      const y=Y(ln.v);
-      ctx.save(); ctx.setLineDash([4,3]); ctx.strokeStyle=ln.c; ctx.lineWidth=1.2;
-      ctx.beginPath(); ctx.moveTo(pad.l,y); ctx.lineTo(w-pad.r,y); ctx.stroke();
-      ctx.restore();
-      ctx.fillStyle=ln.c; ctx.font="10px ui-monospace,monospace"; ctx.textAlign="left";
-      ctx.fillText(ln.lbl, pad.l+4, y-3);
-    });
-  }
-  const last=rows[rows.length-1];
-  $("klineInfo").textContent=sym+" 1H · 现价 "+px(last[4])+" · EMA21 "+px(last[5]);
-}
+const TV_UNIVERSE=["BTC","ETH","ZEC","SOL","XRP","DOGE","HYPE","PEPE","UNI","WLD","FIL","SUI","ENA","LINK","AAVE","LTC","BNB","ADA","ARB","AVAX"];
+let curTf="1H", kChart=null, kSeries=null, emaSeries=null, kLines=[], kKey="", kReq=0;
+let eqChart=null, eqSeries=null, eqBaseLine=null, eqFitted=false;
+const tvCandleCache={};
 
+function bjFromSec(t){
+  if(typeof t!=="number"||!Number.isFinite(t))return"—";
+  return new Date(t*1000).toLocaleString("zh-CN",{hour12:false,timeZone:"Asia/Shanghai",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}).replace(/\//g,"-");
+}
+function universeSyms(){
+  const w=((SNAP&&SNAP.watchlist)||[]).map(x=>x&&x.symbol).filter(Boolean);
+  const out=[...w];
+  for(const x of TV_UNIVERSE) if(!out.includes(x)) out.push(x);
+  for(const x of ((SNAP&&SNAP.open)||[]).map(p=>p.symbol)) if(x&&!out.includes(x)) out.push(x);
+  return out;
+}
+function priceFmt(v){
+  const a=Math.abs(Number(v)||0);
+  if(a>=1000)return{type:"price",precision:1,minMove:0.1};
+  if(a>=100)return{type:"price",precision:2,minMove:0.01};
+  if(a>=1)return{type:"price",precision:3,minMove:0.001};
+  if(a>=0.01)return{type:"price",precision:5,minMove:0.00001};
+  return{type:"price",precision:7,minMove:0.0000001};
+}
+function ema21(closes){
+  const n=21,k=2/(n+1),out=new Array(closes.length).fill(null);
+  if(closes.length<n)return out;
+  let e=0; for(let i=0;i<n;i++) e+=closes[i]; e/=n; out[n-1]=e;
+  for(let i=n;i<closes.length;i++){e=closes[i]*k+e*(1-k);out[i]=e;}
+  return out;
+}
+function tvOpts(el){
+  return {
+    width:el.clientWidth||300, height:el.clientHeight||270,
+    layout:{background:{type:"solid",color:"rgba(0,0,0,0)"},textColor:"#8fb3d6",fontSize:11,attributionLogo:true},
+    grid:{vertLines:{color:"rgba(0,229,255,.055)"},horzLines:{color:"rgba(0,229,255,.055)"}},
+    rightPriceScale:{borderColor:"rgba(62,224,255,.2)"},
+    timeScale:{borderColor:"rgba(62,224,255,.2)",timeVisible:true,secondsVisible:false,rightOffset:3,tickMarkFormatter:(t,type)=>{const s=bjFromSec(t);return type>=3?s.slice(-5):s.slice(5,10);}},
+    localization:{timeFormatter:t=>bjFromSec(t)},
+    crosshair:{mode:0,vertLine:{color:"rgba(0,229,255,.55)",width:1,style:3,labelBackgroundColor:"#0a2a44"},horzLine:{color:"rgba(0,229,255,.55)",width:1,style:3,labelBackgroundColor:"#0a2a44"}},
+    handleScroll:true, handleScale:true
+  };
+}
+function showMsg(id,msg){
+  const el=$(id); if(!el)return;
+  el.style.display=msg?"flex":"none"; el.textContent=msg||"";
+}
+function ensureKChart(){
+  if(kChart)return;
+  const el=$("tvKline");
+  if(!el)return;
+  if(typeof LightweightCharts==="undefined"){showMsg("kMsg","图表库未加载");return;}
+  kChart=LightweightCharts.createChart(el,tvOpts(el));
+  kSeries=kChart.addSeries(LightweightCharts.CandlestickSeries,{upColor:"#00f5a0",downColor:"#ff3b7f",borderUpColor:"#00f5a0",borderDownColor:"#ff3b7f",wickUpColor:"#00f5a0",wickDownColor:"#ff3b7f"});
+  emaSeries=kChart.addSeries(LightweightCharts.LineSeries,{color:"#00e5ff",lineWidth:2,priceLineVisible:false,lastValueVisible:false,crosshairMarkerVisible:false});
+  new ResizeObserver(()=>{if(kChart)kChart.applyOptions({width:el.clientWidth,height:el.clientHeight});}).observe(el);
+  kChart.subscribeCrosshairMove(param=>{
+    const tip=$("kTip"); if(!tip)return;
+    const d=param&&param.seriesData?param.seriesData.get(kSeries):null;
+    if(!param||!param.time||!param.point||!d){tip.style.display="none";return;}
+    const em=param.seriesData.get(emaSeries);
+    const ch=d.open?(d.close/d.open-1)*100:null;
+    tip.innerHTML=esc(bjFromSec(param.time))+" 北京 · 开 <b>"+px(d.open)+"</b> 高 <b>"+px(d.high)+"</b> 低 <b>"+px(d.low)+"</b> 收 <b>"+px(d.close)+"</b>"+(ok(ch)?' <span class="'+cls(ch)+'">'+sfmt(ch,2,"%")+"</span>":"")+(em&&ok(em.value)?" · EMA21 "+px(em.value):"");
+    tip.style.display="block";
+  });
+}
+function clearKLines(){
+  kLines.forEach(x=>{try{kSeries.removePriceLine(x);}catch(_){}});
+  kLines=[];
+}
+function overlayPosition(sym){
+  if(!kSeries)return;
+  clearKLines();
+  const pos=SNAP&&(SNAP.open||[]).find(p=>p.symbol===sym);
+  if(!pos)return;
+  const add=(v,color,title,style)=>{
+    if(!ok(v)||Number(v)<=0)return;
+    kLines.push(kSeries.createPriceLine({price:Number(v),color,lineWidth:2,lineStyle:style,axisLabelVisible:true,title}));
+  };
+  const side=pos.side==="long"?"多":pos.side==="short"?"空":"";
+  add(pos.entry,"#00e5ff","开仓"+(side?" "+side:""),0);
+  add(pos.sl,"#ff3b7f",pos.stage>=1?"止损(锁盈)":"止损",2);
+  add(pos.tp1,"#00f5a0","TP1",2);
+  add(pos.tp2,"#b69cff","TP2",2);
+}
+function dedupeRows(rows){
+  const m=new Map();
+  rows.forEach(r=>{if(Number.isFinite(r.t)&&[r.o,r.h,r.l,r.c].every(Number.isFinite))m.set(r.t,r);});
+  return [...m.values()].sort((a,b)=>a.t-b.t);
+}
+async function fetchOkxCandles(sym,tf){
+  const u="https://www.okx.com/api/v5/market/candles?instId="+encodeURIComponent(sym)+"-USDT-SWAP&bar="+encodeURIComponent(tf)+"&limit=300";
+  const j=await fetch(u,{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();});
+  if(!j||j.code!=="0"||!Array.isArray(j.data))throw new Error("okx");
+  return dedupeRows(j.data.map(r=>({t:Number(r[0]),o:Number(r[1]),h:Number(r[2]),l:Number(r[3]),c:Number(r[4])})));
+}
+async function fallbackCandles(sym,tf){
+  if(tf!=="1H")return[];
+  if(window.PK10&&window.PK10.local){
+    try{
+      const r=await fetch("/api/candles?symbol="+encodeURIComponent(sym)).then(x=>x.json());
+      if(r&&r.candles&&r.candles.length)return dedupeRows(r.candles.map(x=>({t:Number(x[0]),o:Number(x[1]),h:Number(x[2]),l:Number(x[3]),c:Number(x[4])})));
+    }catch(_){}
+  }
+  if(SNAP&&SNAP.candles&&SNAP.candles[sym])return dedupeRows(SNAP.candles[sym].map(x=>({t:Number(x[0]),o:Number(x[1]),h:Number(x[2]),l:Number(x[3]),c:Number(x[4])})));
+  return[];
+}
+function paintKline(sym,tf,rows,fit,src){
+  ensureKChart();
+  if(!kSeries)return;
+  if(!rows||rows.length<2){
+    if(fit){kSeries.setData([]);emaSeries.setData([]);clearKLines();}
+    showMsg("kMsg","暂无 "+sym+" "+tf+" K线");
+    $("klineInfo").textContent=sym+" "+tf+" · —";
+    return;
+  }
+  showMsg("kMsg","");
+  const emas=ema21(rows.map(r=>r.c));
+  const bars=rows.map(r=>({time:Math.floor(r.t/1000),open:r.o,high:r.h,low:r.l,close:r.c}));
+  const emaBars=[];
+  rows.forEach((r,i)=>{if(ok(emas[i]))emaBars.push({time:Math.floor(r.t/1000),value:emas[i]});});
+  const pf=priceFmt(rows[rows.length-1].c);
+  kSeries.applyOptions({priceFormat:pf});
+  emaSeries.applyOptions({priceFormat:pf});
+  kSeries.setData(bars);
+  emaSeries.setData(emaBars);
+  overlayPosition(sym);
+  if(fit){try{kChart.timeScale().fitContent();}catch(_){}}
+  const last=rows[rows.length-1];
+  const lastEma=emaBars.length?emaBars[emaBars.length-1].value:null;
+  const pos=SNAP&&(SNAP.open||[]).find(p=>p.symbol===sym);
+  $("klineInfo").textContent=sym+" "+tf+" · 现价 "+px(last.c)+" · EMA21 "+px(lastEma)+(pos?" · 持仓"+(pos.side==="long"?"多":"空"):"")+(src==="fallback"?" · 快照数据":" · OKX 实时");
+}
+async function loadKline(fit){
+  const sym=curSym, tf=curTf, key=sym+"|"+tf, gen=++kReq;
+  const switched=fit||key!==kKey;
+  let rows=[], src="okx";
+  try{ rows=await fetchOkxCandles(sym,tf); }
+  catch(_){ rows=await fallbackCandles(sym,tf); src="fallback"; }
+  if(gen!==kReq||sym!==curSym||tf!==curTf)return;
+  if(!rows.length&&!switched&&tvCandleCache[key])return;
+  if(rows.length)tvCandleCache[key]=rows;
+  paintKline(sym,tf,rows,switched,src);
+  kKey=key;
+}
+function ensureEqChart(){
+  if(eqChart)return;
+  const el=$("tvEquity");
+  if(!el)return;
+  if(typeof LightweightCharts==="undefined"){showMsg("eqMsg","图表库未加载");return;}
+  eqChart=LightweightCharts.createChart(el,tvOpts(el));
+  eqSeries=eqChart.addSeries(LightweightCharts.AreaSeries,{lineColor:"#00f5a0",topColor:"rgba(0,245,160,.30)",bottomColor:"rgba(0,245,160,.02)",lineWidth:2,priceFormat:{type:"price",precision:2,minMove:0.01}});
+  new ResizeObserver(()=>{if(eqChart)eqChart.applyOptions({width:el.clientWidth,height:el.clientHeight});}).observe(el);
+  eqChart.subscribeCrosshairMove(param=>{
+    const tip=$("eqTip"); if(!tip)return;
+    const d=param&&param.seriesData?param.seriesData.get(eqSeries):null;
+    if(!param||!param.time||!param.point||!d||!ok(d.value)){tip.style.display="none";return;}
+    tip.textContent=bjFromSec(param.time)+" 北京 · 净值 "+Number(d.value).toFixed(2)+"U";
+    tip.style.display="block";
+  });
+}
 function drawEquity(hist){
-  if(!hist||!hist.length){drawEmpty("cEquity","等待净值记录");return;}
-  const g=setupCanvas("cEquity"); if(!g)return;
-  const {ctx,w,h}=g, pad={l:42,r:10,t:12,b:20};
-  const vals=hist.map(x=>Number(x[1]));
-  const mn=Math.min(99,...vals)-0.5, mx=Math.max(101,...vals)+0.5;
-  const pw=w-pad.l-pad.r, ph=h-pad.t-pad.b;
-  const X=i=>pad.l+(hist.length>1?i/(hist.length-1)*pw:pw/2);
-  const Y=v=>pad.t+(1-(v-mn)/Math.max(1e-6,mx-mn))*ph;
-  // Base 100 line
-  const y100=Y(100);
-  ctx.strokeStyle="#26354d"; ctx.setLineDash([3,3]); ctx.beginPath(); ctx.moveTo(pad.l,y100); ctx.lineTo(w-pad.r,y100); ctx.stroke(); ctx.setLineDash([]);
-  ctx.fillStyle="#64748b"; ctx.font="10px ui-monospace,monospace"; ctx.textAlign="right";
-  ctx.fillText(mx.toFixed(1),pad.l-4,pad.t+8);
-  ctx.fillText("100",pad.l-4,y100+3);
-  ctx.fillText(mn.toFixed(1),pad.l-4,h-pad.b);
-  const lastEq=vals[vals.length-1];
-  const color=lastEq>=100?"#10b981":"#ef4444";
-  ctx.strokeStyle=color; ctx.lineWidth=2; ctx.beginPath();
-  hist.forEach((p,i)=>i?ctx.lineTo(X(i),Y(p[1])):ctx.moveTo(X(i),Y(p[1])));
-  ctx.stroke();
-  $("eqSub").textContent="当前 "+fmt(lastEq,2)+"U · 采样 "+hist.length+" 点";
+  ensureEqChart();
+  if(!eqSeries)return;
+  const seen=new Map();
+  (hist||[]).forEach(x=>{
+    if(!x||!ok(x[0])||!ok(x[1]))return;
+    seen.set(Math.floor(Number(x[0])/1000),Number(x[1]));
+  });
+  const pts=[...seen.keys()].sort((a,b)=>a-b).map(t=>({time:t,value:seen.get(t)}));
+  if(!pts.length){
+    eqSeries.setData([]);
+    showMsg("eqMsg","等待净值记录");
+    $("eqSub").textContent="初始 100U";
+    return;
+  }
+  showMsg("eqMsg","");
+  const last=pts[pts.length-1].value, up=last>=100;
+  eqSeries.applyOptions({lineColor:up?"#00f5a0":"#ff3b7f",topColor:up?"rgba(0,245,160,.30)":"rgba(255,59,127,.28)",bottomColor:up?"rgba(0,245,160,.02)":"rgba(255,59,127,.02)"});
+  eqSeries.setData(pts);
+  if(eqBaseLine){try{eqSeries.removePriceLine(eqBaseLine);}catch(_){}}
+  eqBaseLine=eqSeries.createPriceLine({price:100,color:"#94a3b8",lineWidth:1,lineStyle:2,axisLabelVisible:true,title:"100U"});
+  if(!eqFitted){try{eqChart.timeScale().fitContent();}catch(_){} eqFitted=true;}
+  $("eqSub").textContent="当前 "+fmt(last,2)+"U · 采样 "+pts.length+" 点 · 基准 100U";
 }
 
 function renderSectors(obs){
@@ -553,27 +738,23 @@ function renderSectors(obs){
 }
 
 async function selectSym(sym){
+  if(!sym)return;
   curSym=sym;
-  if(!SNAP)return;
-  const pos=(SNAP.open||[]).find(p=>p.symbol===sym);
-  if(SNAP.candles&&SNAP.candles[sym]){
-    drawKline(sym, SNAP.candles[sym], pos);
-  } else if(window.PK10&&window.PK10.local){
-    try{
-      const r=await fetch("/api/candles?symbol="+encodeURIComponent(sym)).then(x=>x.json());
-      if(r&&r.candles){localCandlesCache[sym]=r.candles; drawKline(sym,r.candles,pos);}
-    }catch(_){}
-  } else if(localCandlesCache[sym]){
-    drawKline(sym,localCandlesCache[sym],pos);
-  }
   renderTabs();
+  await loadKline(true);
 }
-
+function setTf(tf){
+  if(!tf||tf===curTf)return;
+  curTf=tf;
+  renderTabs();
+  loadKline(true);
+}
 function renderTabs(){
   if(!SNAP)return;
-  const syms=Object.keys(SNAP.candles||{});
-  $("klineTabs").innerHTML=syms.map(s=>`<button class="tab ${s===curSym?'active':''}" onclick="selectSym('${s}')">${s}</button>`).join("");
+  const syms=universeSyms();
+  $("klineTabs").innerHTML=syms.map(x=>`<button class="tab ${x===curSym?'active':''}" onclick="selectSym('${esc(x)}')">${esc(x)}</button>`).join("");
   document.querySelectorAll(".tk").forEach(el=>el.classList.toggle("active",el.dataset.sym===curSym));
+  document.querySelectorAll("#tfTabs .tab").forEach(b=>b.classList.toggle("active",b.dataset.tf===curTf));
 }
 
 function render(d){
@@ -692,10 +873,8 @@ function render(d){
   drawGammaAndDvol(db, d.charts?d.charts.dvol24h:[]);
 
   // K-line & Equity
-  if(!d.candles||!d.candles[curSym]) curSym=Object.keys(d.candles||{})[0]||"BTC";
   renderTabs();
-  const curPos=(d.open||[]).find(p=>p.symbol===curSym);
-  drawKline(curSym, (d.candles||{})[curSym], curPos);
+  loadKline(false);
   drawEquity(d.equityHistory||[]);
 
   // Backtest summary
@@ -797,6 +976,7 @@ async function load(){
   }
 }
 
+document.querySelectorAll("#tfTabs .tab").forEach(b=>b.addEventListener("click",()=>setTf(b.dataset.tf)));
 window.addEventListener("resize",()=>{if(SNAP)render(SNAP);});
 load();
 setInterval(load, window.PK10&&window.PK10.local ? 10000 : 30000);
