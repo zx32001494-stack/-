@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 10:49",
- "generatedAtMs": 1798512558554,
- "lastAttempt": "2026-12-29 10:49",
- "lastAttemptMs": 1798512558554,
+ "generatedAt": "2026-12-29 10:59",
+ "generatedAtMs": 1798513164721,
+ "lastAttempt": "2026-12-29 10:59",
+ "lastAttemptMs": 1798513164721,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 463
+   "count": 464
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "华尔街日报：朝鲜黑客利用 ChatGPT、Claude 等 AI 工具盗取超 4 亿美元加密资产",
+   "url": "https://www.chaincatcher.com/article/2316032",
+   "time": "2026-12-29 10:53",
+   "ts": 1798512800000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "此前被认为仍在被扫取地址上的 200 枚 BTC 已转移，199.7 枚进入新地址",
+   "url": "https://www.chaincatcher.com/article/2316031",
+   "time": "2026-12-29 10:46",
+   "ts": 1798512408000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "美国 ZEC 现货 ETF 单日总净流入 795.48 万美元",
    "url": "https://www.chaincatcher.com/article/2316028",
    "time": "2026-12-29 10:34",
@@ -236,24 +254,6 @@
    "time": "2026-12-29 09:06",
    "ts": 1798506405000,
    "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode 周报：比特币反弹至 5 万美元附近，链上活跃度却创近七年新低",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBT3pfdkhRT3AybkJkRlAxWGpFdVdpbzlUbXRJeFJjWWNqR29KQWYwaUkydy1pa3M3RV84ZkJjdHlabkhISXk3TV8yQ0tKakx6V3JyRWNHWjNBclpFUkpwSTBFUngxUWtxanFjNUFubEZtdw?oc=5",
-   "time": "2026-12-29 09:03",
-   "ts": 1798506223000,
-   "source": "Google News · 深潮TechFlow",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币熊市达425天创史上最长纪录 周期模式未改",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jUG4xY3VXTWdzVVdwdFdyVHFqc05fRS1GRnV5bWxnR2U5UUpsZURoS29Ra2cxZkdjQUpuWURZa2dncnRkd2pidkdKRTNtUFNXTmFZd3liRGVZd0c3YjZPdUVEdDc2TDM5YkJPdEhPeWM?oc=5",
-   "time": "2026-12-29 08:53",
-   "ts": 1798505586000,
-   "source": "Google News · 中华网新闻",
    "judge": "偏空",
    "kind": "news"
   },
