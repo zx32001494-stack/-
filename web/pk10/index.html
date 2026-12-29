@@ -606,6 +606,13 @@ function clearKLines(){
   kLines.forEach(x=>{try{kSeries.removePriceLine(x);}catch(_){}});
   kLines=[];
 }
+function resetKlineScale(){
+  if(!kChart)return;
+  try{kChart.priceScale("right").applyOptions({autoScale:true});}catch(_){}
+  try{const ps=kSeries&&kSeries.priceScale();if(ps){if(typeof ps.setAutoScale==="function")ps.setAutoScale(true);ps.applyOptions({autoScale:true});}}catch(_){}
+  try{const pe=emaSeries&&emaSeries.priceScale();if(pe)pe.applyOptions({autoScale:true});}catch(_){}
+  try{kChart.timeScale().fitContent();}catch(_){}
+}
 function overlayPosition(sym){
   if(!kSeries)return;
   clearKLines();
@@ -660,11 +667,17 @@ function paintKline(sym,tf,rows,fit,src){
   const pf=priceFmt(rows[rows.length-1].c);
   kSeries.applyOptions({priceFormat:pf});
   emaSeries.applyOptions({priceFormat:pf});
+  // Drop the previous symbol's position lines before loading new data, so they can't stretch the price scale.
+  if(fit)clearKLines();
   kSeries.setData(bars);
   emaSeries.setData(emaBars);
   kLive={sym:sym,tf:tf,bars:rows.map(r=>({t:Math.floor(r.t/1000),o:r.o,h:r.h,l:r.l,c:r.c}))};
   overlayPosition(sym);
-  if(fit){try{kChart.timeScale().fitContent();}catch(_){}}
+  if(fit){
+    // Symbol/timeframe switched: re-enable right price-scale autoScale (a manual drag/zoom on the axis turns it off
+    // and it otherwise stays locked to the previous coin's range), then frame all candles.
+    resetKlineScale();
+  }
   const last=rows[rows.length-1];
   const lastEma=emaBars.length?emaBars[emaBars.length-1].value:null;
   const pos=SNAP&&(SNAP.open||[]).find(p=>p.symbol===sym);
