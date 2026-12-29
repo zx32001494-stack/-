@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 15:02",
- "generatedAtMs": 1798527745181,
- "lastAttempt": "2026-12-29 15:02",
- "lastAttemptMs": 1798527745181,
+ "generatedAt": "2026-12-29 15:12",
+ "generatedAtMs": 1798528349844,
+ "lastAttempt": "2026-12-29 15:12",
+ "lastAttemptMs": 1798528349844,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 464
+   "count": 462
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 6,
-  "bear": 3,
+  "bull": 7,
+  "bear": 2,
   "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "曾骗过 ChatGPT 的加密货币挖矿行动，如今盯上 Claude Code 和 Cursor 的登录凭据",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUW5iclpsSGhQMUptMl96QTNDcGN5ejYxMDhPTzRsbVFmMVNvOVdMbnNtVjVCX0Vzc0N3cHoyS3ZHWExSWHk0dlhSMHdYT2VjTU5Jcm4tM25PTTFMODY3VGhEQlpmaEtCQUVWNE5UOG4zNVFfUGc3YWtLV3hDaVo1STRpN3pYZ19ObE92RlZ6SWtpS3B3eVprSTY4SUt2SkJJV1llMmVSX1gxRk5NcTlpTXI5WjlWQXAxem5MNmRrTVF6VmJpZ1RB?oc=5",
+   "time": "2026-12-29 15:05",
+   "ts": 1798527923000,
+   "source": "Google News · CoinDesk",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BTC 现货量增74% 却难掩卖压，交易所流入创两年新高_期市动态",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAycDBnWmdSWnpCSjZUOE1zdVZsSDB2eFMwc1BXRVVUMkJCbVlhaWw2YVVVcGd0eTBCM0JQOGxRdW5wMW0yMkUwSnhQa3JYbTBxQUN4S2ZXci1BaFlZSjRZclptMzFqZDZCdzRVcVRB?oc=5",
+   "time": "2026-12-29 15:02",
+   "ts": 1798527728000,
+   "source": "Google News · 中金在线",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "UPBIT 上线 Magma Finance (MAGMA) 和 Frax (FRAX) 并支持 BTC、USDT 交易",
@@ -237,24 +255,6 @@
    "ts": 1798523348000,
    "source": "Google News · Moomoo",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Binance 关联钱包再质押 19 万枚 HYPE，累计约 47 万枚",
-   "url": "https://www.chaincatcher.com/article/2316056",
-   "time": "2026-12-29 13:29",
-   "ts": 1798522198000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊现货 ETF 昨日总净流出 970 万美元",
-   "url": "https://www.chaincatcher.com/article/2316035",
-   "time": "2026-12-29 13:15",
-   "ts": 1798521302000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
