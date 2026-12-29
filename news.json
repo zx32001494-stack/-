@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 01:21",
- "generatedAtMs": 1798564908324,
- "lastAttempt": "2026-12-30 01:21",
- "lastAttemptMs": 1798564908324,
+ "generatedAt": "2026-12-30 01:31",
+ "generatedAtMs": 1798565513011,
+ "lastAttempt": "2026-12-30 01:31",
+ "lastAttemptMs": 1798565513011,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "2026加密市场回顾：代币化资产增长89%，而Bitcoin下跌45%",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wOHhYOW9qUHQ3d1FUbEdDNzExc2Vkcy12WFN4Y1NRZHcwNF9SM1B2a1ZtTnVRSWQ0Nnp6YkRXUU1leXNnZTd5YXBuUHNxNFlJY19lUEEycXFvcmVRWXlNa1RWeXBuVU41eU9JLUgtY0ExYUxR?oc=5",
+   "time": "2026-12-30 01:23",
+   "ts": 1798565026000,
+   "source": "Google News · CryptoRank",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "SoFi Bank 与 Paxos 向 USOCC 提交申请：分别寻求设立稳定币发行子公司及申请支付稳定币发行人牌照",
@@ -264,15 +273,6 @@
    "ts": 1798557859000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 跌破 48000 美元",
-   "url": "https://www.chaincatcher.com/article/2316159",
-   "time": "2026-12-29 23:22",
-   "ts": 1798557743000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
