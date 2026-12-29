@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 21:48",
- "generatedAtMs": 1798552080089,
- "lastAttempt": "2026-12-29 21:48",
- "lastAttemptMs": 1798552080089,
+ "generatedAt": "2026-12-29 22:04",
+ "generatedAtMs": 1798553056633,
+ "lastAttempt": "2026-12-29 22:04",
+ "lastAttemptMs": 1798553056633,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 483
+   "count": 484
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 8,
-  "neutral": 12,
+  "bull": 4,
+  "bear": 6,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：某新建地址五天累计买入约 280 枚 WBTC，约合 1369 万美元",
+   "url": "https://www.chaincatcher.com/article/2316135",
+   "time": "2026-12-29 21:56",
+   "ts": 1798552610000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Metaplanet 投资金融科技公司 Nudge，布局比特币奖励信用卡",
+   "url": "https://www.chaincatcher.com/article/2316134",
+   "time": "2026-12-29 21:55",
+   "ts": 1798552526000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "吴说每日精选加密新闻 - USDT 市值占比连续 27 天高于 9%，创历史最长纪录",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONHh4UnFxcjJOYWNnVUktelpNMThvQWdCbHpiNTlvWkVSZXlzTUpHZzNZNG5lTU1SN25lTXY4bWlmTFZURWRGMFJsbnh1SHVFbFRVcHRFUC1VS3poVjgyVDdtNGxhV3pjOEVfUlJNemV4dm9nRzNhd0xsTnlmdFpvVDFITFRPeDJVc0RjRjFoMkpDWlU?oc=5",
+   "time": "2026-12-29 21:48",
+   "ts": 1798552080000,
+   "source": "Google News · 吴说",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+   "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-29 21:46",
+   "ts": 1798552005000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Here’s what happened in crypto today",
@@ -249,48 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "阿根廷政府明确投资入籍不接受比特币及稳定币支付",
-   "url": "https://www.chaincatcher.com/article/2316120",
-   "time": "2026-12-29 20:17",
-   "ts": 1798546676000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币安钱包将 Ultron 跨链桥及 Velo Finance 涉事合约列入黑名单，提醒用户撤销旧授权",
-   "url": "https://www.chaincatcher.com/article/2316119",
-   "time": "2026-12-29 20:15",
-   "ts": 1798546548000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
    "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 20:11",
    "ts": 1798546314000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Solv 回应用户约 50 枚 BTC 无法赎回：已报案并调查内部信息泄露及内外协同可能性",
-   "url": "https://www.chaincatcher.com/article/2316117",
-   "time": "2026-12-29 20:09",
-   "ts": 1798546146000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
-   "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-29 19:00",
-   "ts": 1798542020000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
