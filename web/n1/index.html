@@ -413,7 +413,7 @@ canvas{display:block;width:100%}
 
   // 一号只做美股永续：行情输入 = 一号实际监控/交易的美股永续（账本 arena.focus = 核心美股池 + 持仓），QQQ 为美股大盘基准
   var BENCH = "QQQ-USDT-SWAP";
-  var US_FALLBACK = ["NVDA", "TSLA", "MSTR", "MU", "SOXL", "SOXS", "TQQQ", "SNDK", "CRCL", "AAOI", "INTC"];
+  var US_FALLBACK = ["SOXL", "ANTHROPIC", "SNDK", "NVDA", "MU", "SOXS", "KORU", "SKHYNIX", "SPCX", "ZHONGJI", "USAR", "SKHY", "MSTR", "SAMSUNG", "MINIMAX", "ZHIPU", "SNXX", "CRML", "UNITREE", "GOOGL", "GPRO", "CRCL", "INTC", "CRWV", "TQQQ", "CXMT", "TSLA", "DRAM", "AMD", "EWY", "MUU", "AVGO", "AAOI", "NVD", "CYPH", "SKDD", "UVXY", "SPY", "MRNA"];
   var INPUTS = US_FALLBACK.slice();
   function isStock(id) { var c = C(), m = c && c.arena && c.arena.assetClass; var k = m && m[id]; return !k || k === "stock"; }
   function refreshInputs() {
