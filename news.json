@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 07:30",
- "generatedAtMs": 1798587047550,
- "lastAttempt": "2026-12-30 07:30",
- "lastAttemptMs": 1798587047550,
+ "generatedAt": "2026-12-30 07:47",
+ "generatedAtMs": 1798588037648,
+ "lastAttempt": "2026-12-30 07:47",
+ "lastAttemptMs": 1798588037648,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Scaramucci 反驳 Taleb：比特币非庞氏骗局，固定供应上限 2100 万",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9EVERvX2NIazdtMmxodnNsZk03RmU5NlRWU0lwR1lhRlJkeVFlLTA4QkFiR21XQnZick0zVm1iMDJ1cGNiQktSWkNB?oc=5",
+   "time": "2026-12-30 07:21",
+   "ts": 1798586479000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "21Shares 将于 1 月关闭 9 只美国加密 ETF，含以太坊与 Solana 质押产品",
@@ -282,15 +291,6 @@
    "ts": 1798569300000,
    "source": "Google News · cnBeta.COM",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：LINK 巨鲸向 Coinbase Prime 转入约 59.8 万枚 LINK",
-   "url": "https://www.chaincatcher.com/article/2316183",
-   "time": "2026-12-30 02:21",
-   "ts": 1798568504000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   }
  ],
