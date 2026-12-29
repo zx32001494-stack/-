@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 02:22",
- "generatedAtMs": 1798568539552,
- "lastAttempt": "2026-12-30 02:22",
- "lastAttemptMs": 1798568539552,
+ "generatedAt": "2026-12-30 02:32",
+ "generatedAtMs": 1798569143880,
+ "lastAttempt": "2026-12-30 02:32",
+ "lastAttemptMs": 1798569143880,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 517
+   "count": 520
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：LINK 巨鲸向 Coinbase Prime 转入约 59.8 万枚 LINK",
+   "url": "https://www.chaincatcher.com/article/2316183",
+   "time": "2026-12-30 02:21",
+   "ts": 1798568504000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Solana 链上卡支付月度规模达 1.508 亿美元创纪录",
+   "url": "https://www.chaincatcher.com/article/2316182",
+   "time": "2026-12-30 02:20",
+   "ts": 1798568431000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "以太坊拆分 Hegotá 升级，以加快验证者密钥切换",
@@ -258,30 +276,12 @@
    "kind": "news"
   },
   {
-   "title": "Glassnode：比特币需站稳 5.1 万美元才算转强，美国现货买盘正承接回调",
-   "url": "https://www.chaincatcher.com/article/2316168",
-   "time": "2026-12-30 00:18",
-   "ts": 1798561123000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
    "time": "2026-12-30 00:17",
    "ts": 1798561078000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Starknet 社区以 94.08% 支持率赞成 L1 采用 PoW 及比特币合并挖矿设计",
-   "url": "https://www.chaincatcher.com/article/2316163",
-   "time": "2026-12-29 23:48",
-   "ts": 1798559303000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
