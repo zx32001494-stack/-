@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 21:27",
- "generatedAtMs": 1798550869837,
- "lastAttempt": "2026-12-29 21:27",
- "lastAttemptMs": 1798550869837,
+ "generatedAt": "2026-12-29 21:37",
+ "generatedAtMs": 1798551474992,
+ "lastAttempt": "2026-12-29 21:37",
+ "lastAttemptMs": 1798551474992,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 482
+   "count": 483
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-29 21:28",
+   "ts": 1798550908000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Starknet 计划推出抗量子结算层 L1，并将 L2 结算从以太坊迁出",
@@ -282,15 +291,6 @@
    "ts": 1798542020000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Crypto’s biggest market winners and losers of 2026",
-   "url": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-29 19:00",
-   "ts": 1798542000000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
