@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 04:00",
- "generatedAtMs": 1798574417441,
- "lastAttempt": "2026-12-30 04:00",
- "lastAttemptMs": 1798574417441,
+ "generatedAt": "2026-12-30 04:10",
+ "generatedAtMs": 1798575022257,
+ "lastAttempt": "2026-12-30 04:10",
+ "lastAttemptMs": 1798575022257,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -141,6 +141,15 @@
    "kind": "news"
   },
   {
+   "title": "Starknet将退出以太坊结算层，与其他Layer 2网络同台竞技",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT3N2ZnVCQ3prazYtOVpxTnhYSXkzOWhrc1A5MkJXaUZsbE14cjNlejdLejlBeFJHNFYwZFR3Rkt5eGVSREozR1pXZEVzTWwyaEkxaHNXWnNCQ2NSZkJwVy1tQkd0dTZhaERoaXRWeFhRN01nRmdjSU1oUnNsQktvazljZUE?oc=5",
+   "time": "2026-12-30 03:31",
+   "ts": 1798572707000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Argentina rules out crypto payments for citizenship amid economic recession",
    "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 03:07",
@@ -273,15 +282,6 @@
    "ts": 1798563151000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "trade.xyz 在 Hyperliquid 上线 6 家未上市公司估值永续合约",
-   "url": "https://www.chaincatcher.com/article/2316171",
-   "time": "2026-12-30 00:50",
-   "ts": 1798563049000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
