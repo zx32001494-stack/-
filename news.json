@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 18:18",
- "generatedAtMs": 1798539486780,
- "lastAttempt": "2026-12-29 18:18",
- "lastAttemptMs": 1798539486780,
+ "generatedAt": "2026-12-29 18:34",
+ "generatedAtMs": 1798540444628,
+ "lastAttempt": "2026-12-29 18:34",
+ "lastAttemptMs": 1798540444628,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 471
+   "count": 470
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "全球 79 国承诺共享加密税务数据，首批 46 国 2027 年启动自动交换",
+   "url": "https://www.chaincatcher.com/article/2316103",
+   "time": "2026-12-29 18:26",
+   "ts": 1798539961000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Vitalik 支持提前推进以太坊共识层后量子迁移",
@@ -264,15 +273,6 @@
    "ts": 1798532949000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "哈萨克斯坦启动首个战略比特币挖矿项目：部分产出将纳入国家加密储备",
-   "url": "https://www.chaincatcher.com/article/2316078",
-   "time": "2026-12-29 16:28",
-   "ts": 1798532935000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
