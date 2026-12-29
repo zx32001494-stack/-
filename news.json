@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 23:12",
- "generatedAtMs": 1798557123440,
- "lastAttempt": "2026-12-29 23:12",
- "lastAttemptMs": 1798557123440,
+ "generatedAt": "2026-12-29 23:30",
+ "generatedAtMs": 1798558259313,
+ "lastAttempt": "2026-12-29 23:30",
+ "lastAttemptMs": 1798558259313,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 498
+   "count": 501
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 5,
-  "bear": 5,
-  "neutral": 13,
+  "overall": "偏空",
+  "bull": 3,
+  "bear": 6,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "比特币矿企 Soluna Holdings 获 4000 万美元融资额度，首笔到账 1500 万美元",
+   "url": "https://www.chaincatcher.com/article/2316160",
+   "time": "2026-12-29 23:24",
+   "ts": 1798557859000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 跌破 48000 美元",
+   "url": "https://www.chaincatcher.com/article/2316159",
+   "time": "2026-12-29 23:22",
+   "ts": 1798557743000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "巴西加密交易所 Brasil Bitcoin 确认发生钱包安全事件，已暂停平台访问",
+   "url": "https://www.chaincatcher.com/article/2316156",
+   "time": "2026-12-29 23:12",
+   "ts": 1798557142000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Kraken 联席 CEO：稳定币改变华尔街对区块链的看法",
    "url": "https://www.chaincatcher.com/article/2316153",
    "time": "2026-12-29 23:05",
@@ -159,11 +186,29 @@
    "kind": "news"
   },
   {
+   "title": "哈萨克斯坦将首批战略项目开采的比特币转入国家储备",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeEQ2SnRkM2pOcTFlTGNEYnNiS3c1N19RdW1Yelh3MmU5d08wbVpiZXNydjFtWnRUYmhORDBsM0tmczZlZVdlS2RxOU92Qm5UU3Z3eU9NWmVMX05jeFlJbGFDdWhhVXhpbFltcHdTeXVFMG45WE9ZeVI2WnV6ajhGVEd3?oc=5",
+   "time": "2026-12-29 22:45",
+   "ts": 1798555514000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Aave计划加快清理4.77亿美元质押以太坊贷款",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZDNBa1BENUZ5Zm5UOERTblJMdjQ5Y00ta0NEYnk1M0treVdETFIwY3VnZ2RGc3FMSFhscUtLd202d0U3SlNNNkFyVDBVSlNvVEs5ZlVWcnVkRTM1SVh1aC1TQk9zWXZ3TGplSFFyQUFETDF3N1AzTWpIcFRCalJwckhvM2hQa1NVT0hz?oc=5",
    "time": "2026-12-29 22:45",
    "ts": 1798555500000,
    "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Metaplanet在日本开放比特币奖励信用卡注册",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOakVscEU2cWtJRGZSQ2hMUUJSSDgwZWhyclBzcm5LY29vRFN2cmtHQU5ZZno0RE1IM0VKM0ZtT19zeG9iMTJGLUV4ZzBZREx6OWhGZVpPUDIxRnJPVUxFR3RDLUJaUVBXRkpsM0w0ZFZCU0ZNSWZZMWRreWtRaDljbnlRUTZpWHpU?oc=5",
+   "time": "2026-12-29 22:40",
+   "ts": 1798555231000,
+   "source": "Google News · Cryptopolitan",
    "judge": "中性",
    "kind": "news"
   },
@@ -209,51 +254,6 @@
    "time": "2026-12-29 22:11",
    "ts": 1798553511000,
    "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "12月29日更新： #比特币ETF： 1D NetFlow：+1,587$比特币(BTC.CC)$（+7650万美元...",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWmN0T3ktZXVLdDZTV3h4SFp5aGlPNUxGN2hGOWE3Y3RTcUZjSDFHbi1yNm45a2VaU2ZWV3pIckwxTTBMMDJEN0E3OUYwZzEwZXpBU2NZSlhSOFNjYmlBZkVRZFoybkdTRmM2ei1Ta2RWbGI1QkxzWE9kSWFUckZtS3FtU01mMVBTQ0hDaWVEOWQxcXBwU2ZNUFpoWGtRZnBnNEdweFNfOVVEYWQxMXRn?oc=5",
-   "time": "2026-12-29 22:01",
-   "ts": 1798552902000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Lavarage 恢复 V2 链上保证金交易，将逐步开放加密资产及代币化股票市场",
-   "url": "https://www.chaincatcher.com/article/2316136",
-   "time": "2026-12-29 22:01",
-   "ts": 1798552901000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "贝莱德与富达现货比特币ETF累计净流入双双突破100亿美元，买盘回归但12月仍净流出",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LYTVNQTdDelBBejM2X3ozajlCUnMtUlBIM3M1ZEp0a1lQdEhNcnNRNnpQdkNEeUp2eE9iTW5NZmFIc2JUZDdBZnJ3?oc=5",
-   "time": "2026-12-29 21:59",
-   "ts": 1798552789000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "哈萨克斯坦重磅启动战略比特币挖矿：矿工上缴10%净产出，直通国家数字资产储备",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BaUhMaktJY2UzT0FfZXJWNGo2UDRuMDJyRlpoM3Y3TjkwT2JyY1NTdjl3Z1N1M01lMnNhbnlfbF9qbnhnOElKcGNocWt1QQ?oc=5",
-   "time": "2026-12-29 21:58",
-   "ts": 1798552684000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某新建地址五天累计买入约 280 枚 WBTC，约合 1369 万美元",
-   "url": "https://www.chaincatcher.com/article/2316135",
-   "time": "2026-12-29 21:56",
-   "ts": 1798552610000,
-   "source": "链捕手",
    "judge": "偏多",
    "kind": "news"
   },
