@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 05:31",
- "generatedAtMs": 1798579866743,
- "lastAttempt": "2026-12-30 05:31",
- "lastAttemptMs": 1798579866743,
+ "generatedAt": "2026-12-30 05:46",
+ "generatedAtMs": 1798580776261,
+ "lastAttempt": "2026-12-30 05:46",
+ "lastAttemptMs": 1798580776261,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -249,15 +249,6 @@
    "kind": "news"
   },
   {
-   "title": "今日加密货币新闻：Mt. Gox转移16.6亿美元，Strategy暂停买入比特币",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QVnl0T1BoeHhBVEw2LXZkTDNzS3dBNVlJM0J3a3FnQ09ldWtQQUdLdldDWmhqbFZBUWxreEZoSTFGZUxSXzZpWFVSLWthb05mcy00aHhTUnA5alJUVTcyLTNyZGRFVUswUUVXclRZWklpSVRpM2NCRnc0aHdheXM?oc=5",
-   "time": "2026-12-30 02:56",
-   "ts": 1798570613000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "法官暂停 CFTC 对单一股票永续合约的批准",
    "url": "https://www.chaincatcher.com/article/2316185",
    "time": "2026-12-30 02:35",
@@ -280,6 +271,15 @@
    "url": "https://www.chaincatcher.com/article/2316183",
    "time": "2026-12-30 02:21",
    "ts": 1798568504000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Solana 链上卡支付月度规模达 1.508 亿美元创纪录",
+   "url": "https://www.chaincatcher.com/article/2316182",
+   "time": "2026-12-30 02:20",
+   "ts": 1798568431000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
