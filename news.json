@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 22:04",
- "generatedAtMs": 1798553056633,
- "lastAttempt": "2026-12-29 22:04",
- "lastAttemptMs": 1798553056633,
+ "generatedAt": "2026-12-29 22:17",
+ "generatedAtMs": 1798553845361,
+ "lastAttempt": "2026-12-29 22:17",
+ "lastAttemptMs": 1798553845361,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 484
+   "count": 483
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 4,
-  "bear": 6,
+  "overall": "中性",
+  "bull": 5,
+  "bear": 5,
   "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "突发：🇺🇸 美国现货比特币ETF昨日买入约3,000枚BTC，价值1.478亿美元 这已经是连续三天资金净流入了",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRUZZSTEwZmMzanlwZ3hjM1o4YVowSkw2ZlY5TG54RUtWaFNneGQ4ZWd2alAxZ0FzRnl5NGV6OFJCZEdqSzN2UnZZR3VnZHF4aHh1OFdYUk9KUHhzdlpybFgyczNQVnhabHpDM2JWRkt4M192enpWMWx5Y3UzVGpkc3lnMi1VWjlGUTQ3M2ZtWW1hc1FGcGUtQTN1T0Riak1yTlBzMWh3?oc=5",
+   "time": "2026-12-29 22:11",
+   "ts": 1798553511000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Lavarage 恢复 V2 链上保证金交易，将逐步开放加密资产及代币化股票市场",
+   "url": "https://www.chaincatcher.com/article/2316136",
+   "time": "2026-12-29 22:01",
+   "ts": 1798552901000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：某新建地址五天累计买入约 280 枚 WBTC，约合 1369 万美元",
    "url": "https://www.chaincatcher.com/article/2316135",
    "time": "2026-12-29 21:56",
@@ -168,6 +186,15 @@
    "kind": "news"
   },
   {
+   "title": "比特币价格反弹，期货买方在23天中主导17天交易",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMW4wS0FJdEVZQ203VU1wUTQ5NTdaRXJMTVhfQjR6dzlIS0MwWnFabGY1cVVaRkU0bE5ZbDhTSjhibmU5cTZLSUg5YmhFUGlKRm4yYVpJdEw3MFREanV6bEpfeTRqd2g4QmhZRUE5UExtWFg3d3VRRDFsWlRhMG14STFUQXNMUkV0UU15WV9oaFE?oc=5",
+   "time": "2026-12-29 21:45",
+   "ts": 1798551926000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 21:28",
@@ -191,15 +218,6 @@
    "time": "2026-12-29 21:10",
    "ts": 1798549829000,
    "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "💥突发：比特币单日交易量首次突破 100万 笔，创历史新高！ 之前还唱衰比特币已死…… 🚀",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZDBRZ05CY1FVSnZGd1Y3SlBmNmtFdHRZU1R2OWVWU0FabXhZMGdGbTZ5MmNkVXdKMXhoakdNNnhUTDR5VEtxRDNnSXAzUkNET3hwLXF3Ukdfb2szVE52dzc3bnpsbU8zZlp3TG9oX016bWtPX0VZMGtwUXRqUDY2bTlvRGhQZWxiVENOZ3hIQmJmZHlNZWQ5TjNjNTZHd1hPZkQzUGx1OUlMUkNrcEFqVHRHSWY0N2hRN09iZEdTa3g?oc=5",
-   "time": "2026-12-29 21:06",
-   "ts": 1798549615000,
-   "source": "Google News · Moomoo",
    "judge": "偏多",
    "kind": "news"
   },
@@ -264,24 +282,6 @@
    "ts": 1798548706000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "越南首家持牌加密交易所 SCEX 将于 2027 年 1 月 5 日启动服务",
-   "url": "https://www.chaincatcher.com/article/2316123",
-   "time": "2026-12-29 20:27",
-   "ts": 1798547241000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 向 Crypto-ISAC 共享圣诞节充值漏洞细节",
-   "url": "https://www.chaincatcher.com/article/2316122",
-   "time": "2026-12-29 20:24",
-   "ts": 1798547096000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
