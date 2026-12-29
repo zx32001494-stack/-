@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 06:13",
- "generatedAtMs": 1798582433700,
- "lastAttempt": "2026-12-30 06:13",
- "lastAttemptMs": 1798582433700,
+ "generatedAt": "2026-12-30 06:26",
+ "generatedAtMs": 1798583212563,
+ "lastAttempt": "2026-12-30 06:26",
+ "lastAttemptMs": 1798583212563,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 523
+   "count": 524
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 11,
-  "neutral": 12,
+  "bear": 12,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 06:19",
+   "ts": 1798582786000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+   "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 06:12",
+   "ts": 1798582363000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Solana lender Save to shut down after exploit, citing AI security risks",
    "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 05:59",
@@ -195,15 +213,6 @@
    "kind": "news"
   },
   {
-   "title": "Ethereum to pause attester slashing amid AI security concerns",
-   "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 04:35",
-   "ts": 1798576554000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Glassnode：美国现货买盘支撑比特币价格维持在区间顶部附近",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ1A3RTRrY2JuRHFwSmcyWlI5SmFkQkkxZVdnNnhXMS1KaDBRd2hFcGpzTXJsVDlIVmVJRUJIdU51MGhGalM5d0UwaHRlaUI2YVJZbEcxbUhtV0Y1TDJYMDg2SzdxcDl2RjV4R2dFQnpCWmFvSHkwVVd6dUNfeHpWWlhrRnA5UGFPTnoyUjMzVXNlUzVw?oc=5",
    "time": "2026-12-30 04:30",
@@ -245,15 +254,6 @@
    "time": "2026-12-30 03:31",
    "ts": 1798572707000,
    "source": "Google News · Cryptopolitan",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-   "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 03:07",
-   "ts": 1798571230000,
-   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   },
