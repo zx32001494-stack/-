@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 10:18",
- "generatedAtMs": 1798510683804,
- "lastAttempt": "2026-12-29 10:18",
- "lastAttemptMs": 1798510683804,
+ "generatedAt": "2026-12-29 10:29",
+ "generatedAtMs": 1798511348467,
+ "lastAttempt": "2026-12-29 10:29",
+ "lastAttemptMs": 1798511348467,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 464
+   "count": 463
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Starknet 不再等待以太坊：计划自建抗量子 L1，引入比特币矿工保障安全",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xZzA3WkktYTF1c1ZDVTFuTHVSbWFyeEVWQW9nR1NiRnZoMlFBY2QxakNqR2tZZXV1NHZPWE9FTUw5ZTVJOUFsUzZjWDhaTDVWeEVKeVJlUnJRd1NwUkd2MVBzQXNyRXZYOXdCU1g1TWZFS0o2Mm1FMnNLTkg?oc=5",
+   "time": "2026-12-29 10:18",
+   "ts": 1798510730000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Hyperliquid 地址 0xecb63c...2b00 当前持有 BTC 空单 561.755 枚，名义价值 2,745.47 万美元",
    "url": "https://www.chaincatcher.com/article/2316024",
    "time": "2026-12-29 10:06",
@@ -244,15 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2316003",
    "time": "2026-12-29 08:42",
    "ts": 1798504970000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Michael Saylor：Strategy 优先股 STRC 过去一年回报率达 11.2%",
-   "url": "https://www.chaincatcher.com/article/2315994",
-   "time": "2026-12-29 08:27",
-   "ts": 1798504052000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
