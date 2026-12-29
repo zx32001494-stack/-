@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 23:41",
- "generatedAtMs": 1798558864377,
- "lastAttempt": "2026-12-29 23:41",
- "lastAttemptMs": 1798558864377,
+ "generatedAt": "2026-12-29 23:51",
+ "generatedAtMs": 1798559518014,
+ "lastAttempt": "2026-12-29 23:51",
+ "lastAttemptMs": 1798559518014,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 501
+   "count": 502
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 7,
-  "neutral": 14,
+  "bear": 6,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Starknet 社区以 94.08% 支持率赞成 L1 采用 PoW 及比特币合并挖矿设计",
+   "url": "https://www.chaincatcher.com/article/2316163",
+   "time": "2026-12-29 23:48",
+   "ts": 1798559303000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "比特币矿企 Soluna Holdings 获 4000 万美元融资额度，首笔到账 1500 万美元",
@@ -246,15 +255,6 @@
    "ts": 1798553511000,
    "source": "Google News · Moomoo",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "12月29日更新： #比特币ETF： 1D NetFlow：+1,587$比特币(BTC.CC)$（+7650万美元...",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWmN0T3ktZXVLdDZTV3h4SFp5aGlPNUxGN2hGOWE3Y3RTcUZjSDFHbi1yNm45a2VaU2ZWV3pIckwxTTBMMDJEN0E3OUYwZzEwZXpBU2NZSlhSOFNjYmlBZkVRZFoybkdTRmM2ei1Ta2RWbGI1QkxzWE9kSWFUckZtS3FtU01mMVBTQ0hDaWVEOWQxcXBwU2ZNUFpoWGtRZnBnNEdweFNfOVVEYWQxMXRn?oc=5",
-   "time": "2026-12-29 22:01",
-   "ts": 1798552902000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
    "kind": "news"
   },
   {
