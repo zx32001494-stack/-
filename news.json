@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 15:12",
- "generatedAtMs": 1798528349844,
- "lastAttempt": "2026-12-29 15:12",
- "lastAttemptMs": 1798528349844,
+ "generatedAt": "2026-12-29 15:33",
+ "generatedAtMs": 1798529629486,
+ "lastAttempt": "2026-12-29 15:33",
+ "lastAttemptMs": 1798529629486,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 462
+   "count": 461
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 7,
+  "bull": 8,
   "bear": 2,
-  "neutral": 9,
+  "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,12 @@
    "kind": "okx"
   },
   {
-   "title": "曾骗过 ChatGPT 的加密货币挖矿行动，如今盯上 Claude Code 和 Cursor 的登录凭据",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUW5iclpsSGhQMUptMl96QTNDcGN5ejYxMDhPTzRsbVFmMVNvOVdMbnNtVjVCX0Vzc0N3cHoyS3ZHWExSWHk0dlhSMHdYT2VjTU5Jcm4tM25PTTFMODY3VGhEQlpmaEtCQUVWNE5UOG4zNVFfUGc3YWtLV3hDaVo1STRpN3pYZ19ObE92RlZ6SWtpS3B3eVprSTY4SUt2SkJJV1llMmVSX1gxRk5NcTlpTXI5WjlWQXAxem5MNmRrTVF6VmJpZ1RB?oc=5",
-   "time": "2026-12-29 15:05",
-   "ts": 1798527923000,
-   "source": "Google News · CoinDesk",
-   "judge": "中性",
+   "title": "三日吸金近 450M 美元，比特币 ETF 资金流入回暖",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSy1IZHB2blpSbTQwQ1hWOWVLc1ZHVE1kSUc1NnVUNnducUREdXBGSE1iOGNfUTdGenh6MF80UWhYMzEzMVFsclhyVHV3UlJHaUZ6emtqMVRtR2pRYmVVMWVUdEJEUFFhWXJuQUs5MEVNRnB4eG4yMDkwQzRoSWtES3FkUGwyZGZXRURsZ09UYw?oc=5",
+   "time": "2026-12-29 15:08",
+   "ts": 1798528087000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
    "kind": "news"
   },
   {
