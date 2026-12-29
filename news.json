@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 08:09",
- "generatedAtMs": 1798502989559,
- "lastAttempt": "2026-12-29 08:09",
- "lastAttemptMs": 1798502989559,
+ "generatedAt": "2026-12-29 08:19",
+ "generatedAtMs": 1798503595864,
+ "lastAttempt": "2026-12-29 08:19",
+ "lastAttemptMs": 1798503595864,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 443
+   "count": 446
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 11,
-  "neutral": 10,
+  "bear": 9,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：疑似孙宇晨地址时隔三个月从 Poloniex 多签地址提出 7,000 枚 ETH",
+   "url": "https://www.chaincatcher.com/article/2315988",
+   "time": "2026-12-29 08:10",
+   "ts": 1798503055000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy(MSTR.US)结束连续八周比特币增持 持仓浮亏扩大至230亿美元 斥资2.43亿美元回购优先股",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IeEdGRHpUWTRVQzhXbWE2TWI3aDhzVUJkNkZFdlNBZUw5YmlsYVBLTzBJT0dmWHkwdEVyd2FPdnFyMHNadkI1V2VKY05mTnNobTJWdjQ4YVRfaWRBdjg3X3IyeVl1bWJlX0JaVU9B?oc=5",
+   "time": "2026-12-29 08:07",
+   "ts": 1798502832000,
+   "source": "Google News · 中金在线",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Artemis 关闭加密数据平台，业务移交 Token Terminal",
+   "url": "https://www.chaincatcher.com/article/2315985",
+   "time": "2026-12-29 08:05",
+   "ts": 1798502731000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "BTC 近端卖盘更厚，Binance 永续卖盘 2,685.52 万美元，比买盘多 375.6 万美元",
@@ -240,15 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "Aave DAO 批准最高 39,639 枚 ETH 出资，用于弥补 Kelp DAO 攻击遗留坏账",
-   "url": "https://www.chaincatcher.com/article/2315968",
-   "time": "2026-12-29 04:58",
-   "ts": 1798491530000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
    "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 04:56",
@@ -267,30 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "量子威胁尚未到来，那么比特币为何出现抛售？ “这简直跟我们之前几次陷入这种绝境时一模一样，感觉还是老样子。”",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV0FhQThqbGgtbENzMU5qaVdMb01GdVItZmdFUXFCbDZTRkZlTTBtR29PNWhXdXpkaG5ickRCdUE0dzVCM1VXUVJOTUl4dlRjZVhIY3l5cWE5dHVlQnpQM0FaVjNZYWN4aHM5RUlEbXhRX0hYakRSNWdOblcyNGxGb0l1aU1hTjFCTW0xWTVnX0pGbENlaU9ZMUgtN3pySzhJQXc0cQ?oc=5",
-   "time": "2026-12-29 03:34",
-   "ts": 1798486490000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
    "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 03:17",
    "ts": 1798485430000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Strive买入94枚比特币，持仓增至44,444 BTC",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa01XMHRxQURZck1qNWFVSmdfaXJOTmt6dGdHbEhYcG1ra0tjUy13SVJiOGhsa3ZCZnRiMWFfcWl5TzZrU2VWRk1EYXZIc2gtQUh6Q240aWNRZjRrVThIODhKcDVXeHdKc1dhek1CeHJmdTVDdnVNVmJtS1BPSkFfYzhSVQ?oc=5",
-   "time": "2026-12-29 03:15",
-   "ts": 1798485300000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
