@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 19:35",
- "generatedAtMs": 1798544111376,
- "lastAttempt": "2026-12-29 19:35",
- "lastAttemptMs": 1798544111376,
+ "generatedAt": "2026-12-29 19:47",
+ "generatedAtMs": 1798544836970,
+ "lastAttempt": "2026-12-29 19:47",
+ "lastAttemptMs": 1798544836970,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 472
+   "count": 475
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 3,
-  "bear": 5,
-  "neutral": 10,
+  "bear": 4,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Solana 基金会发布 2026 年网络健康报告：全年正常运行率达 100%，稳定币转账规模超 6 万亿美元",
+   "url": "https://www.chaincatcher.com/article/2316113",
+   "time": "2026-12-29 19:41",
+   "ts": 1798544515000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "OKX Star 年终信：穿越喧嚣，构建下一代金融",
    "url": "https://www.chaincatcher.com/article/2316108",
    "time": "2026-12-29 19:07",
@@ -177,7 +186,7 @@
    "kind": "news"
   },
   {
-   "title": "全球 79 国承诺共享加密税务数据，首批 46 国 2027 年启动自动交换",
+   "title": "全球 79 个司法管辖区承诺共享加密税务数据，首批 2027 年启动自动交换",
    "url": "https://www.chaincatcher.com/article/2316103",
    "time": "2026-12-29 18:26",
    "ts": 1798539961000,
@@ -280,15 +289,6 @@
    "url": "https://www.chaincatcher.com/article/2316082",
    "time": "2026-12-29 16:52",
    "ts": 1798534371000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：韩国加密企业反洗钱罚款达 6309 万美元，占百起执法案例罚款总额的 85.4%",
-   "url": "https://www.chaincatcher.com/article/2316081",
-   "time": "2026-12-29 16:49",
-   "ts": 1798534149000,
    "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
