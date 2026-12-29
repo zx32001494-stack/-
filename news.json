@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 16:27",
- "generatedAtMs": 1798532873146,
- "lastAttempt": "2026-12-29 16:27",
- "lastAttemptMs": 1798532873146,
+ "generatedAt": "2026-12-29 16:40",
+ "generatedAtMs": 1798533605464,
+ "lastAttempt": "2026-12-29 16:40",
+ "lastAttemptMs": 1798533605464,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 463
+   "count": 464
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏多",
   "bull": 5,
-  "bear": 2,
-  "neutral": 11,
+  "bear": 3,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+   "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-29 16:29",
+   "ts": 1798532949000,
+   "source": "Cointelegraph",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "哈萨克斯坦启动首个战略比特币挖矿项目：部分产出将纳入国家加密储备",
+   "url": "https://www.chaincatcher.com/article/2316078",
+   "time": "2026-12-29 16:28",
+   "ts": 1798532935000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币 💀 死亡交叉。 上次出现这种情况时，比特币暴涨了近500%。🤯",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS3BTQndrV0NMdGJHandOOFFXalV1aE5lOG96cFlOMnRfVUczaTlZa1Vlem5rOWVHZmlCUFphOTI1YUQ4MkFxVjVJWXNKTDQ5MzRGeDF2M05QNFdjbzA3Tm5vNHk3aWlHdGx4d18xVlFNMkN3WGpEUDAyX0tHOEJJTjg1akNreFRkWnVsNXRqb0RLRk00MkpyU1RXOWZFT2ZFRnVXOUtrNkFqbF9BNFRXclN4WHZ2NmxrNG9zdXJyNWI3QQ?oc=5",
    "time": "2026-12-29 16:21",
@@ -204,6 +222,15 @@
    "kind": "news"
   },
   {
+   "title": "美国比特币 ETF 首现年度净流出，13.35 万 BTC 流出 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzUXdjU2k4ZjRwQndsMm9CVW10U1Fnend2b3N1ek9mNmRVT0ZxX2tYRlhOTE96Y3lZSnR1UE80cDM1LTBnSWtBanlqZTlJdDdpOXBWQVlxbG1XR29yOGlVWEpXRzJMTUNFb0pJN0xwMzU?oc=5",
+   "time": "2026-12-29 15:45",
+   "ts": 1798530300000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Strategy 比特币每股持有量下降 9.6%，股本扩张快于持仓增长",
    "url": "https://www.chaincatcher.com/article/2316071",
    "time": "2026-12-29 15:40",
@@ -240,24 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "UPBIT 上线 Magma Finance (MAGMA) 和 Frax (FRAX) 并支持 BTC、USDT 交易",
-   "url": "https://www.chaincatcher.com/article/2316065",
-   "time": "2026-12-29 14:52",
-   "ts": 1798527157000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026 比特币财库大洗牌：Strategy 放缓增持，Strive 下半年反超",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRmRwQ2pCSGlSTi1LZGhYYW9nTWpOTzJPWWR0c29nUC1YOUJnZ0kzeUpURWQ2cU1rVzVvMFNoM3o0UFplMWxxTEpBOTh6amVnLUtJWk5xZUdUS0llUUdadDl6RDlCbFU2bUNuUTNTNUNORnlOMk5tODJiY1FkOTZSNjBZSDlNeFFkTkJDanlYSUxqX3pCbWp6RE5GUUdOUmc?oc=5",
-   "time": "2026-12-29 14:52",
-   "ts": 1798527120000,
-   "source": "Google News · 吴说",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
    "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 12:57",
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 08:20",
    "ts": 1798503645000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-29 05:59",
-   "ts": 1798495147000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
