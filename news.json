@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 05:14",
- "generatedAtMs": 1798578884933,
- "lastAttempt": "2026-12-30 05:14",
- "lastAttemptMs": 1798578884933,
+ "generatedAt": "2026-12-30 05:31",
+ "generatedAtMs": 1798579866743,
+ "lastAttempt": "2026-12-30 05:31",
+ "lastAttemptMs": 1798579866743,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 521
+   "count": 522
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 10,
+  "bull": 0,
+  "bear": 11,
   "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+   "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 05:25",
+   "ts": 1798579513000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2026 年加密行业记录 479 起重大事件，黑客攻击损失 90.2 亿美元",
+   "url": "https://www.chaincatcher.com/article/2316189",
+   "time": "2026-12-30 05:21",
+   "ts": 1798579311000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币：Metaplanet推出可累积BTC的卡片",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTXR3R1Jvc1hMMFFrYUhtS0Jxem91VFg2d0ZKNUYzY25CcUhEdDkyU21Pd2R4dGRzSThUc1hrNG8xMm5obnplRkwxeE5XWmhhNjFKTGVTTnp3c0lpLWxDSkpoSXJuZlZLdkl4cjN0R3NZaTVaQ0dyRU56M29oVEtKYUlRMHp6NWtHa090UC1YRVJRVWhlSDRpcjV3MVhDMVVxYnFNRHVTVlNIZERDWGdJdjNsUDZOZGlrN0V5NzFreGdxUUdpRXdCTA?oc=5",
+   "time": "2026-12-30 05:15",
+   "ts": 1798578903000,
+   "source": "Google News · WEEX",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币2027年走势面临华尔街一个意想不到角落带来的风险",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVTBvdl9IbV94M2M5MUs1LWZjTEZwbTlaaUdzM0xMVmtjcEtiUWFacU5oRHM2NjZtOExhVTM2UlZoYnB3ekt4OXVfNTFPSlV2T3BHeGstMk9hOXNJYjZQZm5INWVNM3NRSGdQXzhvaFBoWFgwckpGNFRISFhwZWxBb0wyRXZDWlEwZ1BKSXBsZktWcXE0X3VmVGIwVjd1enpMb29YbElNZGZ3WnVxUjM3YW1ueENUTUU2UXNIclhRWEdaNllSdk8zd19VeXdlNDFLWEhpWDcwcw?oc=5",
+   "time": "2026-12-30 05:15",
+   "ts": 1798578902000,
+   "source": "Google News · WEEX",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "以太坊 Glamsterdam 升级拟于2027年1月26日上线，引入提议者—构建者分离",
@@ -249,48 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "Solana 链上卡支付月度规模达 1.508 亿美元创纪录",
-   "url": "https://www.chaincatcher.com/article/2316182",
-   "time": "2026-12-30 02:20",
-   "ts": 1798568431000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊拆分 Hegotá 升级，以加快验证者密钥切换",
-   "url": "https://www.chaincatcher.com/article/2316180",
-   "time": "2026-12-30 01:51",
-   "ts": 1798566666000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Metaplanet计划推出比特币奖励信用卡，并投资Nudge",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEdXVEUzYzlxRm43U0dqSld4VVp1Z3BEQ1c4ZWdJX0FLbFJiZUpDR3lNUlpjVU4xOUNtN2xMZkh5YUR1b2xWd1hWYm1vT0VhUWVrVjZQTklTWFdwMGRhMkZTVFdrM3plMXE3SkhWd2lOanlGT3JOSWpqclFhTmx0QVF2QV9FQ0pLQzFfWnktbWpWWG8?oc=5",
-   "time": "2026-12-30 01:45",
-   "ts": 1798566300000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
    "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 01:41",
    "ts": 1798566109000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-   "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 00:52",
-   "ts": 1798563151000,
-   "source": "Cointelegraph",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
