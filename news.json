@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 19:09",
- "generatedAtMs": 1798542580602,
- "lastAttempt": "2026-12-29 19:09",
- "lastAttemptMs": 1798542580602,
+ "generatedAt": "2026-12-29 19:19",
+ "generatedAtMs": 1798543185829,
+ "lastAttempt": "2026-12-29 19:19",
+ "lastAttemptMs": 1798543185829,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 470
+   "count": 472
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "OKX Star 年终信：穿越喧嚣，构建下一代金融",
+   "url": "https://www.chaincatcher.com/article/2316108",
+   "time": "2026-12-29 19:07",
+   "ts": 1798542425000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
@@ -282,15 +291,6 @@
    "ts": 1798534149000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Metaplanet投资日本信用卡发行商Nudge，拟推出比特币返现信用卡",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb3JyMW9VbjhlQ291RFY2U0xfNEpEWmlmUWp6QXZIeE9Gam5FOHRvNWI0VHZHNVpWOUxNc0p6cjVSUXJfa2xmWWhrbUFxX3NLaG9pbzlLVW5SaXJKUEEzYUFoZXZFNGRLUG56SURUNU12RU8zR0t6dFZZQlh0R3pOZnVJWjVUNWNBdXNZNWtycTZaeV95bXZvaGtoS3E2aUNNdEt2ZTE3WWJrbG9G?oc=5",
-   "time": "2026-12-29 16:48",
-   "ts": 1798534094000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
    "kind": "news"
   }
  ],
