@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 07:52",
- "generatedAtMs": 1798501975683,
- "lastAttempt": "2026-12-29 07:52",
- "lastAttemptMs": 1798501975683,
+ "generatedAt": "2026-12-29 08:09",
+ "generatedAtMs": 1798502989559,
+ "lastAttempt": "2026-12-29 08:09",
+ "lastAttemptMs": 1798502989559,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 440
+   "count": 443
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 4,
-  "bear": 10,
+  "bull": 3,
+  "bear": 11,
   "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "BTC 近端卖盘更厚，Binance 永续卖盘 2,685.52 万美元，比买盘多 375.6 万美元",
+   "url": "https://www.chaincatcher.com/article/2315982",
+   "time": "2026-12-29 08:01",
+   "ts": 1798502487000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "早报｜比特币过去 24 小时下跌 0.5%；ZachXBT 指出 Chase Senecal 与多个勒索团伙有关",
+   "url": "https://www.chaincatcher.com/article/2315979",
+   "time": "2026-12-29 08:00",
+   "ts": 1798502408000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "早报｜比特币过去 24 小时下跌 0.5%；ZachXBT 指出 Chase Seneca...",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QZ1ZnRV9zZlBUamRrMWFkVHdfb25oWFZZRDQ4ZGNYd0c0X1Bxbzd6NVZHT2w4SjNHRlk0bUYwcW9FTVdJYk93UVRUODFKYXNaTXRfTTRPWQ?oc=5",
+   "time": "2026-12-29 08:00",
+   "ts": 1798502408000,
+   "source": "Google News · ChainCatcher",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "安全防护遭突破后，Lido从运营商转移价值4亿美元的以太坊",
@@ -264,33 +291,6 @@
    "ts": 1798485300000,
    "source": "Google News · CoinMarketCap",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy自10月以来首次一周未买入比特币",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY0RIazVjcEc1Y0x2eE8za05BZmt6MTVHVzFZNm9oVGpqLVlfQ0xjck95WmlzOHBFdloxX3d0ZU5JUXFsbGljQVR5a1pjZkJ3YXpneW9SejZBY19reWUwSHBwXzh2bU9JNkdvRkFyQ2tFUTVnSE9nYXZMdlY2emNkSGVvOERHNVdaWGNHS1cyZzBDdUJrblE?oc=5",
-   "time": "2026-12-29 02:50",
-   "ts": 1798483853000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 全网合约持仓量 24h 减少 5.65%",
-   "url": "https://www.chaincatcher.com/article/2315964",
-   "time": "2026-12-29 02:42",
-   "ts": 1798483323000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Todd Ault 称量子计算恐慌是针对比特币的抹黑行动",
-   "url": "https://www.chaincatcher.com/article/2315963",
-   "time": "2026-12-29 02:20",
-   "ts": 1798482028000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
