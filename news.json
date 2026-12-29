@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 10:29",
- "generatedAtMs": 1798511348467,
- "lastAttempt": "2026-12-29 10:29",
- "lastAttemptMs": 1798511348467,
+ "generatedAt": "2026-12-29 10:39",
+ "generatedAtMs": 1798511952798,
+ "lastAttempt": "2026-12-29 10:39",
+ "lastAttemptMs": 1798511952798,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 463
+   "count": 462
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
+  "bull": 1,
   "bear": 9,
-  "neutral": 15,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "美国 ZEC 现货 ETF 单日总净流入 795.48 万美元",
+   "url": "https://www.chaincatcher.com/article/2316028",
+   "time": "2026-12-29 10:34",
+   "ts": 1798511654000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "Starknet 不再等待以太坊：计划自建抗量子 L1，引入比特币矿工保障安全",
@@ -246,15 +255,6 @@
    "ts": 1798505586000,
    "source": "Google News · 中华网新闻",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美股盘后多只个股普涨，微策略涨 1%，Coinbase 涨 0.6%",
-   "url": "https://www.chaincatcher.com/article/2316003",
-   "time": "2026-12-29 08:42",
-   "ts": 1798504970000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
