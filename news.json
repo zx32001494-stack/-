@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 18:34",
- "generatedAtMs": 1798540444628,
- "lastAttempt": "2026-12-29 18:34",
- "lastAttemptMs": 1798540444628,
+ "generatedAt": "2026-12-29 18:53",
+ "generatedAtMs": 1798541594254,
+ "lastAttempt": "2026-12-29 18:53",
+ "lastAttemptMs": 1798541594254,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 470
+   "count": 471
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Binance 永续 BTC 在 48,300 美元挂出约 1,622.73 万美元买单",
+   "url": "https://www.chaincatcher.com/article/2316106",
+   "time": "2026-12-29 18:40",
+   "ts": 1798540853000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+   "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-29 18:35",
+   "ts": 1798540556000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "全球 79 国承诺共享加密税务数据，首批 46 国 2027 年启动自动交换",
    "url": "https://www.chaincatcher.com/article/2316103",
    "time": "2026-12-29 18:26",
@@ -222,15 +240,6 @@
    "kind": "news"
   },
   {
-   "title": "巴西加密交易所Brasil Bitcoin疑似遭盗，超400万美元资产从热钱包转出",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTGZzcnVLNmt4SW9lRFdaRU5reTY2ZC0zYnpIZl90Y0Y1emNPd1dNZHZsSWpWaFMwUjlJbE9XYXIzT2JaVUxiNDk1SXZFOWZvT3gtSHFKWUlnLTcyR2lTcktab0tEUklERkxYWUdfbHZSQ3pRb1FhOFhIdFVySEhNaFFIdw?oc=5",
-   "time": "2026-12-29 17:09",
-   "ts": 1798535363000,
-   "source": "Google News · CryptoRank",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "数据：孙宇晨 12 月以来累计转出 1300 枚 WBTC，价值约 6290 万美元",
    "url": "https://www.chaincatcher.com/article/2316084",
    "time": "2026-12-29 16:57",
@@ -282,15 +291,6 @@
    "ts": 1798520250000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
-   "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
-   "time": "2026-12-29 12:36",
-   "ts": 1798519012000,
-   "source": "The Block",
-   "judge": "中性",
    "kind": "news"
   }
  ],
