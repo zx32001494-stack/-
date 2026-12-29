@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 13:57",
- "generatedAtMs": 1798523866083,
- "lastAttempt": "2026-12-29 13:57",
- "lastAttemptMs": 1798523866083,
+ "generatedAt": "2026-12-29 14:15",
+ "generatedAtMs": 1798524929200,
+ "lastAttempt": "2026-12-29 14:15",
+ "lastAttemptMs": 1798524929200,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 463
+   "count": 461
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 0,
+  "overall": "中性",
+  "bull": 3,
   "bear": 3,
-  "neutral": 15,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,65 @@
    "kind": "okx"
   },
   {
+   "title": "$比特币 (BTC.CC)$ $Strategy (MSTR.US)$ 拉盘前的 节奏、52k",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU2N1N09KSzRVT2lfTFB2eWJRU3hOM1JOUVBmWktCNWVTSFM2YTA4Q3RGWENjSmZFOEVsdUVZR2hSY3ZlTFplX3VTM1ZMV0Y4c292NWdEOS1BLTBiNktTb1dLSWIzc3ZJYUZZR1B5YVRlRnhfdXFVWXhJdlVmZWdMUDlmMnhDTzBiNHlvZHh5eDVaYk5QS3MyNzlIVUgxcjkyVnJTS3Qyejc0cDJCUmdEV2pB?oc=5",
+   "time": "2026-12-29 14:09",
+   "ts": 1798524546000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "币安将调整多币种 U 本位永续合约杠杆与保证金",
+   "url": "https://www.chaincatcher.com/article/2316060",
+   "time": "2026-12-29 14:08",
+   "ts": 1798524511000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币现货 ETF 昨日总净流入 1.478 亿美元，贝莱德 IBIT 净流入 7810 万美元居首",
+   "url": "https://www.chaincatcher.com/article/2316034",
+   "time": "2026-12-29 14:00",
+   "ts": 1798524001000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币突破$49,000，亚洲股市反弹，但现货需求依然疲软 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yQnA4VXZSaDRWTTZoZWdyWWZDd0hkTFRobm5WcXdoV296UXJ3RWV4MGxwM3RLNnczcHI5NlFCS1lXUmtmSC1DSFZ2a3NJTVozWlIzUXJVM3YyTGF5LURFeGxvb2dfMXBTSlE1YTRqRzR6bUE?oc=5",
+   "time": "2026-12-29 13:53",
+   "ts": 1798523580000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "周二澳大利亚ETF异动：iShares Bitcoin ETF今日涨幅最高。",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUdaSHR4NVp6VDd0YXFjcTNDLWplWGZiZ2hKQTZ6NUlYVEhOX1daRGZQbkNtS1NFejRUdThaQVhVSmRnRUdQcENvdFQwYzUxMDMtcGd1RGlhWDI4YjNackRfb3NrWDFjZW5uN05NR0llc1htUVhMYWR5Rng1WXp2ZERmeVgza05kbWJFd3UtN3lGMG1nYkQwWXZSamNGdXVWbHE0R1VzSmozTlcxbU1n?oc=5",
    "time": "2026-12-29 13:49",
    "ts": 1798523348000,
    "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2026 比特币财库大洗牌：Strategy 放缓增持，Strive 下半年反超",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5va19UZGstdXVnNzc1dHQ5dEN6T1lnemRtakU2ZlBham14YzRvWllWWjN3WUtZNWdUa3VacGNBdTNkUVRWV09Wb1NIaw?oc=5",
+   "time": "2026-12-29 13:48",
+   "ts": 1798523304000,
+   "source": "Google News · www.me.news",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Glassnode 周报：比特币反弹至 5 万美元附近，链上活跃度却创近七年新低",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yU0M4d0lPd28xRTNJczhHRUhuQU1oUndTQ1dOUDZtTzZJZ2JWdDVnUDh2T056ZVZIVHlXemgxMlE5OTRTUWlEeDhn?oc=5",
+   "time": "2026-12-29 13:47",
+   "ts": 1798523232000,
+   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
    "kind": "news"
   },
@@ -219,60 +273,6 @@
    "ts": 1798516831000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Starknet 弃等以太坊：2027 自建抗量子L1，引比特币矿工护航_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CQ1A4aFB0STN6MGs0eHdwN0FDQWJRX2ROOEQ2Zk1rck9WaDM1SEViSDhCalg0YmRhRS1TZndUcTdBc1c3TlVWMUg1YzdIMlZXMnduNUVfcFZEc1hZVXVabw?oc=5",
-   "time": "2026-12-29 11:44",
-   "ts": 1798515854000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "火币 HTX 成为业内首家实现美股代币跨系列统一交易的交易所",
-   "url": "https://www.chaincatcher.com/article/2316044",
-   "time": "2026-12-29 11:42",
-   "ts": 1798515741000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$ $Strategy (MSTR.US)$ 大行情的要来了；和57k 时候一样",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFY2ZlRHdEhiUkxtZjhhbzdoQlBlWXluWDhrdkQwTGNONVlUQWk2SXZ4TUtVdmxRZWM5ejJodVVoVHZwQk1XOURraS12R0xUbGRmVGgtQldveVhQQk1LTjFzQlhXSllmUW9oLUZGTHpOMUdwQU14d1R2VVRuQWZEMnRWMkV6NDRnVFFfdFp4TlpWWTJQQlZSeEhYcER2dVNuMHc0YlhjUVBVU0VDLWVyaQ?oc=5",
-   "time": "2026-12-29 11:23",
-   "ts": 1798514590000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode ：比特币重返 5 万，链上活跃度却跌至冰点",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40Y25JUGJ6elVsUUVNWUpzZjVTYkZ6NmFZanVJdWpiNUtIS1VSMVFWcFZ3V0FCdGUzVFdJNHNudlllcTVmSmxHWXpUX1p2ek53eDg3Xw?oc=5",
-   "time": "2026-12-29 11:16",
-   "ts": 1798514187000,
-   "source": "Google News · Odaily星球日报",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "8 个新钱包近 3 日从 Coinbase Prime 提取 2733 万美元 VVV",
-   "url": "https://www.chaincatcher.com/article/2316039",
-   "time": "2026-12-29 11:11",
-   "ts": 1798513892000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "疑似同一持有人 16 天赎回 103 枚 Casascius 实体比特币",
-   "url": "https://www.chaincatcher.com/article/2316038",
-   "time": "2026-12-29 11:11",
-   "ts": 1798513881000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
