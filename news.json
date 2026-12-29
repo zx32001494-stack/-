@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 05:02",
- "generatedAtMs": 1798578139926,
- "lastAttempt": "2026-12-30 05:02",
- "lastAttemptMs": 1798578139926,
+ "generatedAt": "2026-12-30 05:14",
+ "generatedAtMs": 1798578884933,
+ "lastAttempt": "2026-12-30 05:14",
+ "lastAttemptMs": 1798578884933,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "以太坊 Glamsterdam 升级拟于2027年1月26日上线，引入提议者—构建者分离",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORU9KdER3eXRtR0JVMTZWbkQwbU14QzhFdW0xMVhQRG40UTVqOGNpaFdleHpXcGtfcW4taHRXSk5ZcmNZQUV4WGMxbEkza1NaX1pVQ24teTdtY1h5bXRNdFdKNm1rR3ExdlhaMGJBN0dicHJpM185Z3M2U1FCN0tqd3ZMUXNGenNDQVRlSVl5Z1RGLVBjay0zVGNNckZtOXVNUTJzY1FxRHIyRF9kS2ZKemw5VnkyZ0hscVJ2N2FkUmRjUjNlR1NHT3VfVjMzZGRiNy15QnFFaVNsbnF0Z0lSVGNn?oc=5",
+   "time": "2026-12-30 05:12",
+   "ts": 1798578774000,
+   "source": "Google News · WEEX",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Bitcoin Drops Back Below $48,000 After U.S. Stocks Slide -- 2nd Update",
@@ -273,15 +282,6 @@
    "ts": 1798566109000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "中国拟全面封堵比特币挖矿设备：制造、销售乃至存放都将被禁- CHINA 中国",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qV0VxbUtJcUExamNocEhoYkttUEtxanA5YlZncWdWRm9fWW1MbndIYkJ5bm1YdFdyeGFxTks2cTlkSFZXdFg2WUVrYU1NZC1qOTFuRDVrYVhqMlFsUXpTbA?oc=5",
-   "time": "2026-12-30 01:37",
-   "ts": 1798565820000,
-   "source": "Google News · cnBeta.COM",
-   "judge": "中性",
    "kind": "news"
   },
   {
