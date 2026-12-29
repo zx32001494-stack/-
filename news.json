@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 01:52",
- "generatedAtMs": 1798566723398,
- "lastAttempt": "2026-12-30 01:52",
- "lastAttemptMs": 1798566723398,
+ "generatedAt": "2026-12-30 02:02",
+ "generatedAtMs": 1798567328534,
+ "lastAttempt": "2026-12-30 02:02",
+ "lastAttemptMs": 1798567328534,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 514
+   "count": 517
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "以太坊拆分 Hegotá 升级，以加快验证者密钥切换",
+   "url": "https://www.chaincatcher.com/article/2316180",
+   "time": "2026-12-30 01:51",
+   "ts": 1798566666000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Metaplanet计划推出比特币奖励信用卡，并投资Nudge",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEdXVEUzYzlxRm43U0dqSld4VVp1Z3BEQ1c4ZWdJX0FLbFJiZUpDR3lNUlpjVU4xOUNtN2xMZkh5YUR1b2xWd1hWYm1vT0VhUWVrVjZQTklTWFdwMGRhMkZTVFdrM3plMXE3SkhWd2lOanlGT3JOSWpqclFhTmx0QVF2QV9FQ0pLQzFfWnktbWpWWG8?oc=5",
+   "time": "2026-12-30 01:45",
+   "ts": 1798566300000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
@@ -263,24 +281,6 @@
    "time": "2026-12-30 00:11",
    "ts": 1798560716000,
    "source": "Google News · Cryptopolitan",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin In Sturdy Spot While Waiting for Return of New Buyers -- Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObFVNUXltSGd4Vm1zVDAzTF9HYVpXeDdEUDNSZXJGVGZ0R19aLVA0YzdFN3NpRV9HQTVnQmxIdDRMUHZYRGVHU2xHTXRKaC1ueG1Nal9TRVVPaF9zZkpteWp4b1dNcUswT0JNWDBVd1hCb0p0a0xmVFNYWXB2OEZVWGR4NHVwN0U4YlpLTjl3NjdWZk4yZ29SM3JkblU3YmkyV2N3U2R3?oc=5",
-   "time": "2026-12-30 00:01",
-   "ts": 1798560060000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Starknet 社区以 94.08% 支持率赞成 L1 采用 PoW 及比特币合并挖矿设计",
-   "url": "https://www.chaincatcher.com/article/2316163",
-   "time": "2026-12-29 23:48",
-   "ts": 1798559303000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
