@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 02:58",
- "generatedAtMs": 1798570693171,
- "lastAttempt": "2026-12-30 02:58",
- "lastAttemptMs": 1798570693171,
+ "generatedAt": "2026-12-30 03:17",
+ "generatedAtMs": 1798571843756,
+ "lastAttempt": "2026-12-30 03:17",
+ "lastAttemptMs": 1798571843756,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 521
+   "count": 520
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+   "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 03:07",
+   "ts": 1798571230000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "今日加密货币新闻：Mt. Gox转移16.6亿美元，Strategy暂停买入比特币",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QVnl0T1BoeHhBVEw2LXZkTDNzS3dBNVlJM0J3a3FnQ09ldWtQQUdLdldDWmhqbFZBUWxreEZoSTFGZUxSXzZpWFVSLWthb05mcy00aHhTUnA5alJUVTcyLTNyZGRFVUswUUVXclRZWklpSVRpM2NCRnc0aHdheXM?oc=5",
+   "time": "2026-12-30 02:56",
+   "ts": 1798570613000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "法官暂停 CFTC 对单一股票永续合约的批准",
@@ -267,30 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "美古紧张局势加剧，比特币谨慎情绪升温，宏观风险持续",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc0VnRGF1b2g0bjYwUWgwSFZDOTNmdXFiTnVDaXBHNTdvZGpnYktxbWRjT2FRTER3ZldwSjNNb1RWcVl4RkRtREM4ZDFUNGxDanVMbl9ld1ZuOTM5cHVTTlphbGRxSWtDODFBVjVZUlI2NVBIM2RxYzgyajVKT3huOHRYQTRvM3JXdnB0MUN4WlBqNklVRHZwQ0xpSzNrbEZV?oc=5",
-   "time": "2026-12-30 00:34",
-   "ts": 1798562040000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
    "time": "2026-12-30 00:17",
    "ts": 1798561078000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-   "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-29 21:46",
-   "ts": 1798552005000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
