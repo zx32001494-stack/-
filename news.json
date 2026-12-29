@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 09:26",
- "generatedAtMs": 1798507594162,
- "lastAttempt": "2026-12-29 09:26",
- "lastAttemptMs": 1798507594162,
+ "generatedAt": "2026-12-29 09:41",
+ "generatedAtMs": 1798508513875,
+ "lastAttempt": "2026-12-29 09:41",
+ "lastAttemptMs": 1798508513875,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 460
+   "count": 458
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 9,
-  "neutral": 14,
+  "bear": 10,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "比特币周涨 6% 破 5 万，链上活跃度创七年新低",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORjdaRjBZRDVQX2ZCaVg1emVjb2ZvUmhhdnFyeUljQnhnYU0wbzFkMWVfUDd5d2JlYlVNS3hiV1dranBiR1RRbDktRTkyWWNNTlNlYUI0VVM5Yk9mMUNqN1VJTzNDTHd3WDhJQXhmWGZBNk05THNhZDZMS0d0eWhPNk1aTkxnNWI2U2FVQTNXd1ZEVVRScmZn?oc=5",
+   "time": "2026-12-29 09:39",
+   "ts": 1798508397000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "某巨鲸近两日将 690.1 枚 BTC 换成 2.14 万枚 ETH",
    "url": "https://www.chaincatcher.com/article/2316012",
    "time": "2026-12-29 09:20",
@@ -147,6 +156,33 @@
    "ts": 1798506868000,
    "source": "Google News · Moomoo",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "量子威胁下比特币弃用 NIST 标准？13 年前警告重燃",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWFgtS0NKRUowVVRwSk4tcTNBNkVxZ0RHdWF3aWFOU3lkSDg0SmRJX2toMzV2QWNKLUxoekJXMjdUbEJZTjZ1UmFpenhpUk9EZFFCS2JwUzJhcnF2bXlsbk1PZ2xFRGhFSEdXQnNmZmVjYi1FSS0xd2dEQV9Gd1E5N1ZlRV9mUUpIRDdqTFltYWJxM2FGTzV4TGlLWDEtZ3dfYTgteUJVYlgyamh0V3E0?oc=5",
+   "time": "2026-12-29 09:12",
+   "ts": 1798506765000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "基贝拉十年实验：信任先于比特币，构建去创始人经济",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM3F3V0d2UzhJbXcwQjJ0VGtEcDVuZ1pkZXBza1NNMlcwNmgzdThmU3NFdThNWW5aSlVhLXlwRkFJMFMtUU1RaFlDdEhyVXdtcUNoa1I2NnRmeXBwcFhRWjdqRHBuU0ZTVnQ5LThBSkhxcHVoYlRwMmM1cFYzeFpQUkx4Ym5aSzd5MGpjOVI1ZW45U09CTDQ3bWxiaDBIZERzOXNSNGc5NUh4MU96ZzRv?oc=5",
+   "time": "2026-12-29 09:12",
+   "ts": 1798506723000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币跌破 4.8 万美元，富达 FBTC 单日吸纳 2607 枚",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS1NwVGNxM1dyVkU2TE5pOG0yNTU3dXRJb1JaMDJMdHltNmp0YUtaVFN4WlJ6VUNlT3pWZDUwOGRHQUtpV2NldXdOc2tnZ1BtUmN2cjJ3VUdfUks1WnVSbWhTVm1adDhDUHpFMWpCNkd3NmZ2RVc0eTRGcm4tNEw4UFdnWFcwYXFCeGVYS09QazltcjF6Mjdma3BmbU5LY3NTMDZ2WkdIUG8yR2h0?oc=5",
+   "time": "2026-12-29 09:11",
+   "ts": 1798506709000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -228,42 +264,6 @@
    "ts": 1798502832000,
    "source": "Google News · 中金在线",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Artemis 关闭加密数据平台，业务移交 Token Terminal",
-   "url": "https://www.chaincatcher.com/article/2315985",
-   "time": "2026-12-29 08:05",
-   "ts": 1798502731000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 近端卖盘更厚，Binance 永续卖盘 2,685.52 万美元，比买盘多 375.6 万美元",
-   "url": "https://www.chaincatcher.com/article/2315982",
-   "time": "2026-12-29 08:01",
-   "ts": 1798502487000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "早报｜比特币过去 24 小时下跌 0.5%；ZachXBT 指出 Chase Senecal 与多个勒索团伙有关",
-   "url": "https://www.chaincatcher.com/article/2315979",
-   "time": "2026-12-29 08:00",
-   "ts": 1798502408000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "早报｜比特币过去 24 小时下跌 0.5%；ZachXBT 指出 Chase Seneca...",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QZ1ZnRV9zZlBUamRrMWFkVHdfb25oWFZZRDQ4ZGNYd0c0X1Bxbzd6NVZHT2w4SjNHRlk0bUYwcW9FTVdJYk93UVRUODFKYXNaTXRfTTRPWQ?oc=5",
-   "time": "2026-12-29 08:00",
-   "ts": 1798502408000,
-   "source": "Google News · ChainCatcher",
-   "judge": "偏空",
    "kind": "news"
   },
   {
