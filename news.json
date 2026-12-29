@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 16:12",
- "generatedAtMs": 1798531968892,
- "lastAttempt": "2026-12-29 16:12",
- "lastAttemptMs": 1798531968892,
+ "generatedAt": "2026-12-29 16:27",
+ "generatedAtMs": 1798532873146,
+ "lastAttempt": "2026-12-29 16:27",
+ "lastAttemptMs": 1798532873146,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏多",
   "bull": 5,
-  "bear": 3,
-  "neutral": 10,
+  "bear": 2,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "比特币 💀 死亡交叉。 上次出现这种情况时，比特币暴涨了近500%。🤯",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS3BTQndrV0NMdGJHandOOFFXalV1aE5lOG96cFlOMnRfVUczaTlZa1Vlem5rOWVHZmlCUFphOTI1YUQ4MkFxVjVJWXNKTDQ5MzRGeDF2M05QNFdjbzA3Tm5vNHk3aWlHdGx4d18xVlFNMkN3WGpEUDAyX0tHOEJJTjg1akNreFRkWnVsNXRqb0RLRk00MkpyU1RXOWZFT2ZFRnVXOUtrNkFqbF9BNFRXclN4WHZ2NmxrNG9zdXJyNWI3QQ?oc=5",
+   "time": "2026-12-29 16:21",
+   "ts": 1798532501000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "韩国国家情报院：朝鲜 2026 年窃取约 70 亿美元加密资产",
    "url": "https://www.chaincatcher.com/article/2316075",
    "time": "2026-12-29 16:08",
@@ -159,11 +168,29 @@
    "kind": "news"
   },
   {
+   "title": "以太坊价格预测：质押余额持续萎缩，ETH能否突破$1.63K？",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUFFBdHJDbzZZVkk5bXVad1R4LXJxMjRDSzV2cXQyUGs3NEExcDVTd0Zaa01nY3BlWFdJeWpROU1EUzlIZnFYbEN0bjhUc3pYN3pSRlJSTXB3M05TbFdESlYwSGNKZkdRc2RzV2VaU1hjS3BBeUFDZlJyZWtMc2xhSzVuR3N4RFRJN1J1V1FtSF9JNzlvNlJwdUlhSnZabUlDZXc?oc=5",
+   "time": "2026-12-29 15:59",
+   "ts": 1798531190000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "OKX 永续 ETH 在 1,551.00 美元挂出约 523.86 万美元买单，距现价约 0.18%",
    "url": "https://www.chaincatcher.com/article/2316073",
    "time": "2026-12-29 15:57",
    "ts": 1798531062000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "微策略(MSTR.US)棄購比特幣斥 2.4 億回購優先股引爭議",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNW02djhtMy1pMDRsZHo0aUxDN3A4UENyWGVlb2M5N2dNMzB6UU16MFJ2bkNtYW1UNHBqb09fTmEzYTJYay1LVVJSNjgxQWNveVNYaUI1Sk44WC1HVnN6WjItbk5PdE4yOGtpODhBVUJRUVdRRXAtWjM1b3JLU2Q2RFRtS003TlJhWVk4czM3aUNlem1RWGJWQVFrRnRxNXRIOTlWTngwMjZnR3IyVnZUa005bXdpamx0Y0hwMDRSUjZra0NTOE1ZeU9n?oc=5",
+   "time": "2026-12-29 15:52",
+   "ts": 1798530776000,
+   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -227,33 +254,6 @@
    "time": "2026-12-29 14:52",
    "ts": 1798527120000,
    "source": "Google News · 吴说",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Sky 生态借贷协议 Spark 永久销毁 2.038 亿枚 SPK，七成回购代币将用于质押",
-   "url": "https://www.chaincatcher.com/article/2316063",
-   "time": "2026-12-29 14:32",
-   "ts": 1798525932000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "稳定币协议 Noon：ZKsync Era 上 USN 与 sUSN 将于 1 月 1 日 下线",
-   "url": "https://www.chaincatcher.com/article/2316062",
-   "time": "2026-12-29 14:26",
-   "ts": 1798525586000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊走高，买方支撑价格继续上行",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlNJeW5ZUzlKRC1ZXzAzOTI2YTFxaU9fbW5CYVpXLUQ2QXhsME9zejVTQ0pKX0Vib210VEl6SGhodWVUeF90Q2VrVkFFU3pVRU1OQms5WXlBUjN0UVFzNnVZNE9qeXZJT01UaGw0R3JCd241WFhqSUxvNHZjSkFzMGt6YjJfQm1zV0Nwb2xoV0hGeEJsczI3UUxZd1RxaTRTRmx2S3BB?oc=5",
-   "time": "2026-12-29 14:19",
-   "ts": 1798525183000,
-   "source": "Google News · Traders Union",
    "judge": "偏多",
    "kind": "news"
   },
