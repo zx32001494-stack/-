@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 08:19",
- "generatedAtMs": 1798503595864,
- "lastAttempt": "2026-12-29 08:19",
- "lastAttemptMs": 1798503595864,
+ "generatedAt": "2026-12-29 08:30",
+ "generatedAtMs": 1798504200271,
+ "lastAttempt": "2026-12-29 08:30",
+ "lastAttemptMs": 1798504200271,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 446
+   "count": 452
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 9,
-  "neutral": 12,
+  "bear": 7,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Michael Saylor：Strategy 优先股 STRC 过去一年回报率达 11.2%",
+   "url": "https://www.chaincatcher.com/article/2315994",
+   "time": "2026-12-29 08:27",
+   "ts": 1798504052000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+   "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-29 08:20",
+   "ts": 1798503645000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "俄罗斯总统普京签署加密挖矿刑事处罚法案：明年 1 月 8 日起生效",
+   "url": "https://www.chaincatcher.com/article/2315991",
+   "time": "2026-12-29 08:18",
+   "ts": 1798503537000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ 5万是个超级强的阻力位",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLXZCazR6NzBfLXV1MFpzVUxCaEZ2SWUtT1lZMzRGOWwtTUJleWRCMVlqeEVVdTNoQWNXc3BKYnN2UmlLYzVac0NXZkNSeHpvTnFZMFh3cElOdktqcjdhVEhHYlpqTlZVb3dVOTFCVVI2emxabmVjc0xOYmJYcThESXlCTGJ1bFRVUC1DYkd3Z1FyNFpYMkZIRHRYNVZ0b0N5eWNFUnJBOU8?oc=5",
+   "time": "2026-12-29 08:16",
+   "ts": 1798503372000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：疑似孙宇晨地址时隔三个月从 Poloniex 多签地址提出 7,000 枚 ETH",
@@ -240,33 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币熊市达425天创史上最长纪录，市场对触底信号现分歧",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc01JTkRRNkdYWE5FMVR2c2JRVF9RSmpKc2FhUHlXSndMX01ka1M5Y1c0WE5hMEdxY1JiWHlDVDRSemFyc1RuOXJWdVRIMXctQ05LNm1TTnRTb2dNZkxhSmNOSVpzTlVuX044dGtHLW9OWnp2TUI2ODFzbEkwNTg4VzQwdWw5TnVpU1dfZ29NYmNVeTYtY3c?oc=5",
-   "time": "2026-12-29 05:21",
-   "ts": 1798492919000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "11 个地址转出 119.5 枚 BTC 至新地址，休眠超 15 年，价值约 580 万美元",
-   "url": "https://www.chaincatcher.com/article/2315970",
-   "time": "2026-12-29 05:15",
-   "ts": 1798492552000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Haseeb Qureshi：比特币2027年底将达8万美元，表现落后于山寨币",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQamRUOV9iQkNKdGdHQ2kzN0Z5MkNOR0p2SGhsbjZJb3VZSmRSeE9XS3VpMGJmeHJtcDBrRFdnNlFZMGNqZEFoZHdMbmlDSUtkTWZKUkZHRmN4VzZvQThZSU9IbjROaVNCUnN1dkRNVXdvcHZNdFJRaEhoSXRYNHhGdXZBY1dCZFM0XzMyak4wZGpWZDRrTnZRcTllbmNUTUNfMTNGQVRn?oc=5",
-   "time": "2026-12-29 05:03",
-   "ts": 1798491839000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
    "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 04:56",
@@ -282,15 +291,6 @@
    "ts": 1798486806000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-   "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-29 03:17",
-   "ts": 1798485430000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
