@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 19:47",
- "generatedAtMs": 1798544836970,
- "lastAttempt": "2026-12-29 19:47",
- "lastAttemptMs": 1798544836970,
+ "generatedAt": "2026-12-29 19:57",
+ "generatedAtMs": 1798545443046,
+ "lastAttempt": "2026-12-29 19:57",
+ "lastAttemptMs": 1798545443046,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 3,
-  "bear": 4,
-  "neutral": 11,
+  "bear": 3,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -137,6 +137,15 @@
    "time": "2026-12-29 19:41",
    "ts": 1798544515000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Vitalik 要求以太坊加快升级节奏：量子抗性提速，小额质押者恐成代价",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zUUY1NDhYT3hCWTl2eEZLcVk1dWtkdVNqX2hfa1R5WVJlNmpURVFoM2I4M0FNLXExc1dpeVdsbkR6cVZ0dDdOWGhn?oc=5",
+   "time": "2026-12-29 19:23",
+   "ts": 1798543439000,
+   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
    "kind": "news"
   },
@@ -282,15 +291,6 @@
    "ts": 1798534665000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "慢雾：巴西加密交易平台 Brasil Bitcoin 热钱包出现约 183 万美元可疑资金流出",
-   "url": "https://www.chaincatcher.com/article/2316082",
-   "time": "2026-12-29 16:52",
-   "ts": 1798534371000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
