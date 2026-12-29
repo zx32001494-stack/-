@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 11:51",
- "generatedAtMs": 1798516314680,
- "lastAttempt": "2026-12-29 11:51",
- "lastAttemptMs": 1798516314680,
+ "generatedAt": "2026-12-29 12:05",
+ "generatedAtMs": 1798517120555,
+ "lastAttempt": "2026-12-29 12:05",
+ "lastAttemptMs": 1798517120555,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 459
+   "count": 456
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 7,
-  "neutral": 16,
+  "bear": 8,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "数据：若 ETH 跌破 1,504 美元，主流 CEX 累计多单清算强度将达 6.16 亿美元",
+   "url": "https://www.chaincatcher.com/article/2316047",
+   "time": "2026-12-29 12:00",
+   "ts": 1798516831000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "火币 HTX 成为业内首家实现美股代币跨系列统一交易的交易所",
    "url": "https://www.chaincatcher.com/article/2316044",
    "time": "2026-12-29 11:42",
@@ -164,15 +173,6 @@
    "time": "2026-12-29 11:11",
    "ts": 1798513881000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "疑似同一持有人16天内赎回103枚Casascius实体币，涉及1012枚比特币",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VbWthS2ZDbWNLTmt5cjNLa1dERFBOVmRvLU1wSWhnMGQ5MkpIc2xyZEtEQXUtWHEyQVhFUHFmbDdybUNXazhyeWlzcnNWQlcxc2ZBSTNR?oc=5",
-   "time": "2026-12-29 11:06",
-   "ts": 1798513576000,
-   "source": "Google News · BlockBeats",
    "judge": "中性",
    "kind": "news"
   },
@@ -222,15 +222,6 @@
    "kind": "news"
   },
   {
-   "title": "Starknet 不再等待以太坊：计划自建抗量子 L1，引入比特币矿工保障安全",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xZzA3WkktYTF1c1ZDVTFuTHVSbWFyeEVWQW9nR1NiRnZoMlFBY2QxakNqR2tZZXV1NHZPWE9FTUw5ZTVJOUFsUzZjWDhaTDVWeEVKeVJlUnJRd1NwUkd2MVBzQXNyRXZYOXdCU1g1TWZFS0o2Mm1FMnNLTkg?oc=5",
-   "time": "2026-12-29 10:18",
-   "ts": 1798510730000,
-   "source": "Google News · 深潮TechFlow",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Hyperliquid 地址 0xecb63c...2b00 当前持有 BTC 空单 561.755 枚，名义价值 2,745.47 万美元",
    "url": "https://www.chaincatcher.com/article/2316024",
    "time": "2026-12-29 10:06",
@@ -254,6 +245,15 @@
    "time": "2026-12-29 09:53",
    "ts": 1798509219000,
    "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "巨鲸向 FalconX 存入 1820 枚 ETH，仍持有约 3.24 万枚",
+   "url": "https://www.chaincatcher.com/article/2316018",
+   "time": "2026-12-29 09:41",
+   "ts": 1798508495000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
