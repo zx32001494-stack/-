@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 11:09",
- "generatedAtMs": 1798513770671,
- "lastAttempt": "2026-12-29 11:09",
- "lastAttemptMs": 1798513770671,
+ "generatedAt": "2026-12-29 11:20",
+ "generatedAtMs": 1798514433981,
+ "lastAttempt": "2026-12-29 11:20",
+ "lastAttemptMs": 1798514433981,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 459
+   "count": 461
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 8,
-  "neutral": 15,
+  "bear": 7,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "RootData 现货交易所榜单：Bitget、Binance、Gate 位列前三，合计成交额占比达 51.16%",
+   "url": "https://www.chaincatcher.com/article/2316040",
+   "time": "2026-12-29 11:13",
+   "ts": 1798513994000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "8 个新钱包近 3 日从 Coinbase Prime 提取 2733 万美元 VVV",
+   "url": "https://www.chaincatcher.com/article/2316039",
+   "time": "2026-12-29 11:11",
+   "ts": 1798513892000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "疑似同一持有人 16 天赎回 103 枚 Casascius 实体比特币",
+   "url": "https://www.chaincatcher.com/article/2316038",
+   "time": "2026-12-29 11:11",
+   "ts": 1798513881000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "疑似同一持有人16天内赎回103枚Casascius实体币，涉及1012枚比特币",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VbWthS2ZDbWNLTmt5cjNLa1dERFBOVmRvLU1wSWhnMGQ5MkpIc2xyZEtEQXUtWHEyQVhFUHFmbDdybUNXazhyeWlzcnNWQlcxc2ZBSTNR?oc=5",
+   "time": "2026-12-29 11:06",
+   "ts": 1798513576000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "RootData：ENA 将于一周后解锁价值约 1170 万美元的代币",
    "url": "https://www.chaincatcher.com/article/2316037",
    "time": "2026-12-29 11:00",
@@ -219,42 +255,6 @@
    "ts": 1798508495000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "某巨鲸近两日将 690.1 枚 BTC 换成 2.14 万枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2316012",
-   "time": "2026-12-29 09:20",
-   "ts": 1798507216000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币(BTC.CC)$$Strategy (MSTR.US)$ 如果你相信btc会涨、就不要为了贪小苍蝇肉去频繁操...",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMFpSaEZWOWNHXzNFSzZLSmNwaGw3RTk2R3A0aTJ6TUFWbm9ud2ZvUC1OV19uOGczdTVwWVNQYkNRSi1yRGtEczkwSURhTmtmeXZGVXVRYUgwaE4xb0xxSEk0N3hodU1JUEpqakFyM0s3NWRJX3JmbFFjcGs0cG9jQlpTUE1hVDdNZThITmZCaldSejVpQzVBblRBQW8yampUUC1qd1ItQXBka1VfcVE?oc=5",
-   "time": "2026-12-29 09:14",
-   "ts": 1798506868000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "基贝拉十年实验：信任先于比特币，构建去创始人经济",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM3F3V0d2UzhJbXcwQjJ0VGtEcDVuZ1pkZXBza1NNMlcwNmgzdThmU3NFdThNWW5aSlVhLXlwRkFJMFMtUU1RaFlDdEhyVXdtcUNoa1I2NnRmeXBwcFhRWjdqRHBuU0ZTVnQ5LThBSkhxcHVoYlRwMmM1cFYzeFpQUkx4Ym5aSzd5MGpjOVI1ZW45U09CTDQ3bWxiaDBIZERzOXNSNGc5NUh4MU96ZzRv?oc=5",
-   "time": "2026-12-29 09:12",
-   "ts": 1798506723000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币跌破 4.8 万美元，富达 FBTC 单日吸纳 2607 枚",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON2tCNW9ZYjZZSk1TY05LQ3JIM2x2T3ZtYWowUE1hblphWGhEbmxTYTB6UDJxc1d2NWJiRk9VeGVlQml6dkxIYjQ2TGpyakxnTUM0VDBuYU90ZWkxZUhWOTZMWkJiN29aRVQ3Wk9qeXo2RS1kcDJSdy1jS214TmM2Y0ZhX3pRTmhDZlFzd1VSRVBFRDNWcEtiVnBFUUJJcENj?oc=5",
-   "time": "2026-12-29 09:11",
-   "ts": 1798506709000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
    "kind": "news"
   },
   {
