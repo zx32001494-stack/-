@@ -124,7 +124,7 @@
   function gammaChart(st, db) {
     var rows = st && Array.isArray(st.strikes) ? st.strikes : [];
     if (!rows.length) return empty("暂无 Deribit 行权价数据 -");
-    var W = 560, H = 236, L = 50, Rr = 10, T = 30, B = 34;
+    var W = 560, H = 220, L = 50, Rr = 10, T = 10, B = 34;
     var mx = 0; rows.forEach(function (r) { mx = Math.max(mx, n(r.callGammaUsdPer1Pct) || 0, n(r.putGammaUsdPer1Pct) || 0); }); if (!mx) mx = 1;
     var iw = W - L - Rr, ih = H - T - B, bw = iw / rows.length;
     var Y = function (v) { return T + ih - v / mx * ih; };
@@ -148,16 +148,6 @@
     });
     var marks = [[n(st.indexUsd), "#e8f6ff", "指数"], [n(get(db, "weekly.maxPain")), "#ffc857", "周痛点"], [n(get(db, "monthly.maxPain")), "#8b6cff", "月痛点"]].filter(function (m) { return m[0] !== null; });
     marks.forEach(function (m) { var x = xOfStrike(m[0]); if (x === null) return; s += '<line x1="' + x.toFixed(1) + '" x2="' + x.toFixed(1) + '" y1="' + T + '" y2="' + (T + ih) + '" stroke="' + m[1] + '" stroke-width="1.4" stroke-dasharray="4 3"/>'; });
-    var placed = [];
-    marks.slice().sort(function (a, b) { return a[0] - b[0]; }).forEach(function (m) {
-      var x = xOfStrike(m[0]); if (x === null) return;
-      var txt = m[2] + " " + fx(m[0], 0), w = txt.length * 6.2;
-      var lx = Math.max(L + w / 2, Math.min(W - Rr - w / 2, x));
-      var lane = 0;
-      while (placed.some(function (p) { return p.lane === lane && Math.abs(p.x - lx) < (p.w + w) / 2 + 4; })) lane++;
-      placed.push({ x: lx, w: w, lane: lane });
-      s += '<text x="' + lx.toFixed(1) + '" y="' + (T - 4 - lane * 10) + '" text-anchor="middle" class="mo-mk" fill="' + m[1] + '">' + esc(txt) + '</text>';
-    });
     return s + "</svg>";
   }
 
@@ -259,7 +249,7 @@
       chartBox("恐慌贪婪指数", fg.timeBj ? hhmm(fg.timeBj) : "-", "moGauge") +
       chartBox("Coinbase BTC 溢价 · 24h 小时线", ch.coinbasePremium24h ? esc((ch.coinbasePremium24h.referenceSource || "").replace(" 1H", "")) : "-", "moPrem", '<i class="g"></i>正溢价 <i class="r"></i>负溢价 <span>USDT 修正后 %</span>') +
       chartBox("BTC 大户 vs 散户多空比 · 24h", "Binance 1h", "moLS", '<i class="c"></i>大户持仓多空比 <i class="a"></i>全市场账户多空比（散户代理）') +
-      chartBox("Deribit BTC 关键行权价 Gamma", db.indexUsd ? "指数 " + fx(db.indexUsd, 0) : "-", "moGamma", '<i class="g"></i>Call Gamma <i class="r"></i>Put Gamma <i class="y"></i>周度最大痛点 <i class="v"></i>月度最大痛点') +
+      chartBox("Deribit BTC 关键行权价 Gamma", "", "moGamma", '<i class="g"></i>Call Gamma <i class="r"></i>Put Gamma <i class="w"></i>指数 ' + fx(get(ch, "deribitBTCStrikes.indexUsd") !== null ? get(ch, "deribitBTCStrikes.indexUsd") : db.indexUsd, 0) + ' <i class="y"></i>周度最大痛点 ' + fx(get(db, "weekly.maxPain"), 0) + ' <i class="v"></i>月度最大痛点 ' + fx(get(db, "monthly.maxPain"), 0)) +
       '</div>';
 
     // 1 爆仓与情绪

@@ -31,7 +31,7 @@
 .mo-gauge-l{font-size:11px;fill:#9fbad6}
 .mo-legend{display:flex;gap:6px 10px;flex-wrap:wrap;font-size:10.5px;color:var(--mut);margin-bottom:4px;align-items:center}
 .mo-legend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:-3px}
-.mo-legend i.g{background:#00f5a0}.mo-legend i.r{background:#ff3b7f}.mo-legend i.c{background:#00e5ff}.mo-legend i.a{background:#ffc857}.mo-legend i.y{background:#ffc857}.mo-legend i.v{background:#8b6cff}
+.mo-legend i.g{background:#00f5a0}.mo-legend i.r{background:#ff3b7f}.mo-legend i.c{background:#00e5ff}.mo-legend i.a{background:#ffc857}.mo-legend i.y{background:#ffc857}.mo-legend i.v{background:#8b6cff}.mo-legend i.w{background:#e8f6ff}
 .mo-legend span{opacity:.8}
 .mo-empty{padding:18px 8px;text-align:center;color:var(--mut);font-size:12px}
 .mo-big{font-size:22px;font-weight:700}
