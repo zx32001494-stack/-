@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 03:41",
- "generatedAtMs": 1798573293483,
- "lastAttempt": "2026-12-30 03:41",
- "lastAttemptMs": 1798573293483,
+ "generatedAt": "2026-12-30 04:00",
+ "generatedAtMs": 1798574417441,
+ "lastAttempt": "2026-12-30 04:00",
+ "lastAttemptMs": 1798574417441,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 520
+   "count": 521
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "阿联酋瞄准 1 月 1 日启动加密税务数据收集",
+   "url": "https://www.chaincatcher.com/article/2316187",
+   "time": "2026-12-30 03:50",
+   "ts": 1798573849000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Argentina rules out crypto payments for citizenship amid economic recession",
@@ -272,15 +281,6 @@
    "time": "2026-12-30 00:50",
    "ts": 1798563049000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美古紧张局势加剧，比特币谨慎情绪升温，宏观风险持续",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc0VnRGF1b2g0bjYwUWgwSFZDOTNmdXFiTnVDaXBHNTdvZGpnYktxbWRjT2FRTER3ZldwSjNNb1RWcVl4RkRtREM4ZDFUNGxDanVMbl9ld1ZuOTM5cHVTTlphbGRxSWtDODFBVjVZUlI2NVBIM2RxYzgyajVKT3huOHRYQTRvM3JXdnB0MUN4WlBqNklVRHZwQ0xpSzNrbEZV?oc=5",
-   "time": "2026-12-30 00:34",
-   "ts": 1798562040000,
-   "source": "Google News · Traders Union",
    "judge": "中性",
    "kind": "news"
   },
