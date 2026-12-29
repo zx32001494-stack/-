@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 22:34",
- "generatedAtMs": 1798554857783,
- "lastAttempt": "2026-12-29 22:34",
- "lastAttemptMs": 1798554857783,
+ "generatedAt": "2026-12-29 22:45",
+ "generatedAtMs": 1798555503499,
+ "lastAttempt": "2026-12-29 22:45",
+ "lastAttemptMs": 1798555503499,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 487
+   "count": 491
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "欧盟加密平台须于 1 月 8 日前清退不合规稳定币存量敞口",
+   "url": "https://www.chaincatcher.com/article/2316144",
+   "time": "2026-12-29 22:31",
+   "ts": 1798554717000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币见底了吗？6大抄底逃顶指标：估值已到历史底部区，趋势还没确认",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYW9LZFlVNjVVX0Y5V1FNTWljdXE4U2dKaDAteThWaFJNWmU1ZHhwMThoVEpYY1VCckMtYy11WUdEZFB1TTVCM1B3S0VGZERxZEZYeGgxNTlURTg0dHl2X3BYeTdRNDF5N3NLc2lNSWMtZ0had0Q4SjFRZFhHeU14a3hVSHVHQQ?oc=5",
    "time": "2026-12-29 22:27",
@@ -218,15 +227,6 @@
    "time": "2026-12-29 21:55",
    "ts": 1798552526000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "吴说每日精选加密新闻 - USDT 市值占比连续 27 天高于 9%，创历史最长纪录",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONHh4UnFxcjJOYWNnVUktelpNMThvQWdCbHpiNTlvWkVSZXlzTUpHZzNZNG5lTU1SN25lTXY4bWlmTFZURWRGMFJsbnh1SHVFbFRVcHRFUC1VS3poVjgyVDdtNGxhV3pjOEVfUlJNemV4dm9nRzNhd0xsTnlmdFpvVDFITFRPeDJVc0RjRjFoMkpDWlU?oc=5",
-   "time": "2026-12-29 21:48",
-   "ts": 1798552080000,
-   "source": "Google News · 吴说",
    "judge": "中性",
    "kind": "news"
   },
