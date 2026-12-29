@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 08:50",
- "generatedAtMs": 1798505441521,
- "lastAttempt": "2026-12-29 08:50",
- "lastAttemptMs": 1798505441521,
+ "generatedAt": "2026-12-29 09:03",
+ "generatedAtMs": 1798506197596,
+ "lastAttempt": "2026-12-29 09:03",
+ "lastAttemptMs": 1798506197596,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 458
+   "count": 456
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 6,
-  "neutral": 15,
+  "bear": 7,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Glassnode 周报：比特币反弹至 5 万美元附近，链上活跃度却创近七年新低",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBT3pfdkhRT3AybkJkRlAxWGpFdVdpbzlUbXRJeFJjWWNqR29KQWYwaUkydy1pa3M3RV84ZkJjdHlabkhISXk3TV8yQ0tKakx6V3JyRWNHWjNBclpFUkpwSTBFUngxUWtxanFjNUFubEZtdw?oc=5",
+   "time": "2026-12-29 08:59",
+   "ts": 1798505958000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币熊市达425天创史上最长纪录 周期模式未改",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jUG4xY3VXTWdzVVdwdFdyVHFqc05fRS1GRnV5bWxnR2U5UUpsZURoS29Ra2cxZkdjQUpuWURZa2dncnRkd2pidkdKRTNtUFNXTmFZd3liRGVZd0c3YjZPdUVEdDc2TDM5YkJPdEhPeWM?oc=5",
+   "time": "2026-12-29 08:53",
+   "ts": 1798505586000,
+   "source": "Google News · 中华网新闻",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "美股盘后多只个股普涨，微策略涨 1%，Coinbase 涨 0.6%",
@@ -245,24 +263,6 @@
    "time": "2026-12-29 07:04",
    "ts": 1798499083000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "ZachXBT追踪到与数据勒索组织有关的1亿美元比特币",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON0lBaTgxQTNmZEh2MjVUTEJOMkJpWUpEZ2dLSGxUTkxsY0Z2R1lEcEl4RkU3b0tMU3BjNjhiaS1oRVJnZ3lPQmZmSEJlOFpQazdaNUV2M0dwbDJkZ21RMzhrcFJTTDlCYVFSamtQUVJZUXBURHhkdmgxSXFMOEpWUTNCTEgtQmlFSTY5STE1SXFOQzg?oc=5",
-   "time": "2026-12-29 06:45",
-   "ts": 1798497900000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Mt. Gox钱包将价值16.6亿美元的比特币转至新地址",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdUg4aTY2QlliSi1nRDlkZU8yam1BTjdINmRDZXJOTnhyMVNrNzNNci1tMFpkVjhla1ZqVjBjSkxpU1l6UmI3WEhrOFBJVktEazY0Q1BKaFkxa0lNTDNPUzNTN1F5aHRicHdFNnhtV05SNTEyMTduS3R0MVItWWZXNUlOUnh1VC1VZXVJSGdyRQ?oc=5",
-   "time": "2026-12-29 06:15",
-   "ts": 1798496100000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
