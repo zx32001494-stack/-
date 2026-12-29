@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 20:17",
- "generatedAtMs": 1798546653459,
- "lastAttempt": "2026-12-29 20:17",
- "lastAttemptMs": 1798546653459,
+ "generatedAt": "2026-12-29 20:29",
+ "generatedAtMs": 1798547364107,
+ "lastAttempt": "2026-12-29 20:29",
+ "lastAttemptMs": 1798547364107,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 475
+   "count": 478
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
+  "overall": "偏空",
+  "bull": 1,
   "bear": 3,
-  "neutral": 12,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "Coinbase 向 Crypto-ISAC 共享圣诞节充值漏洞细节",
+   "url": "https://www.chaincatcher.com/article/2316122",
+   "time": "2026-12-29 20:24",
+   "ts": 1798547096000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "阿根廷政府明确投资入籍不接受比特币及稳定币支付",
+   "url": "https://www.chaincatcher.com/article/2316120",
+   "time": "2026-12-29 20:17",
+   "ts": 1798546676000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "币安钱包将 Ultron 跨链桥及 Velo Finance 涉事合约列入黑名单，提醒用户撤销旧授权",
+   "url": "https://www.chaincatcher.com/article/2316119",
+   "time": "2026-12-29 20:15",
+   "ts": 1798546548000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
    "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 20:11",
@@ -155,6 +182,15 @@
    "time": "2026-12-29 20:03",
    "ts": 1798545832000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BTC 初显止跌迹象； HYPE 仍具上升空间 | 特邀分析",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0UDcxS1VtanVqUnlLb3hWdW1OQkpTMlVxUzB2eW40YW5scm82T29SZUU5Yy1zUjB5S0hhcnZIYXM2SXRpMDA5eXljbW1Jdw?oc=5",
+   "time": "2026-12-29 19:59",
+   "ts": 1798545582000,
+   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
    "kind": "news"
   },
@@ -254,42 +290,6 @@
    "time": "2026-12-29 17:50",
    "ts": 1798537826000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊拟于 1 月 7 日暂停验证者投票罚没",
-   "url": "https://www.chaincatcher.com/article/2316092",
-   "time": "2026-12-29 17:37",
-   "ts": 1798537051000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币网络单日交易笔数首次突破 100 万笔",
-   "url": "https://www.chaincatcher.com/article/2316091",
-   "time": "2026-12-29 17:35",
-   "ts": 1798536934000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "美股盘前| 纳指期货反弹，黄金收复3600美元，白银升逾2%，比特币一度突破4.9万美元提供者Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sUks3Z21BdldsLVJkTmlyU1AzRExPempVTmUxdkFSZS1rMXVHMzg5QmVpUG9ZUkkzWlVXMzdsT3JqQnhyRV9GazgtbDlWc2dBei1oU3RpejQxMnY1bWN0ZmV6VlJIYUstOWhXOFhlR3c?oc=5",
-   "time": "2026-12-29 17:30",
-   "ts": 1798536600000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "AI数学革命动摇币圈信仰，华尔街多头却押注“抗量子升级”点燃加密货币涨势_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4waVVUSDFESGFDcmhvQ3BoZTJLUVlrZTE4NnBkZjl3eG5GamtocUlId2x6bWtSd3pQcXRTLW9GOGRwNUZobWZCY0dsdTBPVERYYlJsQXJhUlMyeDlWNHdiag?oc=5",
-   "time": "2026-12-29 17:16",
-   "ts": 1798535773000,
-   "source": "Google News · 证券之星",
    "judge": "中性",
    "kind": "news"
   }
