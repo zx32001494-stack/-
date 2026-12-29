@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 13:47",
- "generatedAtMs": 1798523261047,
- "lastAttempt": "2026-12-29 13:47",
- "lastAttemptMs": 1798523261047,
+ "generatedAt": "2026-12-29 13:57",
+ "generatedAtMs": 1798523866083,
+ "lastAttempt": "2026-12-29 13:57",
+ "lastAttemptMs": 1798523866083,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 462
+   "count": 463
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "周二澳大利亚ETF异动：iShares Bitcoin ETF今日涨幅最高。",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUdaSHR4NVp6VDd0YXFjcTNDLWplWGZiZ2hKQTZ6NUlYVEhOX1daRGZQbkNtS1NFejRUdThaQVhVSmRnRUdQcENvdFQwYzUxMDMtcGd1RGlhWDI4YjNackRfb3NrWDFjZW5uN05NR0llc1htUVhMYWR5Rng1WXp2ZERmeVgza05kbWJFd3UtN3lGMG1nYkQwWXZSamNGdXVWbHE0R1VzSmozTlcxbU1n?oc=5",
+   "time": "2026-12-29 13:49",
+   "ts": 1798523348000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Binance 关联钱包再质押 19 万枚 HYPE，累计约 47 万枚",
@@ -262,15 +271,6 @@
    "url": "https://www.chaincatcher.com/article/2316038",
    "time": "2026-12-29 11:11",
    "ts": 1798513881000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData 股票现货交易所榜单：Bitget、Binance、Gate 位列前三",
-   "url": "https://www.chaincatcher.com/article/2316040",
-   "time": "2026-12-29 11:00",
-   "ts": 1798513214000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
