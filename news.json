@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 13:37",
- "generatedAtMs": 1798522656900,
- "lastAttempt": "2026-12-29 13:37",
- "lastAttemptMs": 1798522656900,
+ "generatedAt": "2026-12-29 13:47",
+ "generatedAtMs": 1798523261047,
+ "lastAttempt": "2026-12-29 13:47",
+ "lastAttemptMs": 1798523261047,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 4,
-  "neutral": 14,
+  "bear": 3,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -150,6 +150,15 @@
    "kind": "news"
   },
   {
+   "title": "以太坊现货 ETF 昨日总净流出 967.52 万美元，十支 ETF 无一净流入",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BTHB4d0FQQ2RwM3kzZy1lVy00QVVxLW1VZ0k1c1hPLUxlSjVJNFpMU0tWLWpvbGprV1Q0ZmVPajdBU3Y0Yk9GNTFkdzRnM1FBX29pcUZPYU1vdw?oc=5",
+   "time": "2026-12-29 13:11",
+   "ts": 1798521105000,
+   "source": "Google News · Odaily星球日报",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币后量子升级新增硬件钱包标准草案：拟规范 BIP-360 交易签名流程",
    "url": "https://www.chaincatcher.com/article/2316055",
    "time": "2026-12-29 13:01",
@@ -231,6 +240,15 @@
    "kind": "news"
   },
   {
+   "title": "Glassnode ：比特币重返 5 万，链上活跃度却跌至冰点",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40Y25JUGJ6elVsUUVNWUpzZjVTYkZ6NmFZanVJdWpiNUtIS1VSMVFWcFZ3V0FCdGUzVFdJNHNudlllcTVmSmxHWXpUX1p2ek53eDg3Xw?oc=5",
+   "time": "2026-12-29 11:16",
+   "ts": 1798514187000,
+   "source": "Google News · Odaily星球日报",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "8 个新钱包近 3 日从 Coinbase Prime 提取 2733 万美元 VVV",
    "url": "https://www.chaincatcher.com/article/2316039",
    "time": "2026-12-29 11:11",
@@ -255,24 +273,6 @@
    "ts": 1798513214000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData：ENA 将于一周后解锁价值约 1170 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2316037",
-   "time": "2026-12-29 11:00",
-   "ts": 1798513204000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "华尔街日报：朝鲜黑客利用 ChatGPT、Claude 等 AI 工具盗取超 4 亿美元加密资产",
-   "url": "https://www.chaincatcher.com/article/2316032",
-   "time": "2026-12-29 10:53",
-   "ts": 1798512800000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
