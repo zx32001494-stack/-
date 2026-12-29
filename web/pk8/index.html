@@ -8,6 +8,7 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300e5ff'/%3E%3Cstop offset='1' stop-color='%2300f5a0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23030a18'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='url(%23g)' stroke-width='2' opacity='.6'/%3E%3Cpath d='M32 8 53 20v24L32 56 11 44V20z' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='41' font-family='monospace' font-size='24' font-weight='700' text-anchor='middle' fill='%23e8fbff'%3E8%3C/text%3E%3C/svg%3E" />
 <link rel="stylesheet" href="css/app.css?v=20261228-stocks" />
 <link rel="stylesheet" href="css/layout.css?v=20261228-marquee" />
+<link rel="stylesheet" href="css/observation.css?v=20261229-obs" />
 <script src="vendor/lightweight-charts-5.0.9.global.js"></script>
 <script src="config.js?v=20261228-pk8"></script>
 </head>
@@ -158,6 +159,14 @@
     <div class="comparison-note">各机器人启动时间不同，显示各自账户累计数据；一号采用其 100U 永续挑战账户。</div>
   </section>
 
+  <section class="card hud mo" id="marketObs" aria-label="市场观察台实时因子">
+    <div class="card-h mo-head">
+      <span class="sec-t"><span class="sec-mark"></span><b>市场观察台实时因子</b><span class="muted">爆仓情绪 · 市场宽度 · 期权宏观 · 仅作决策参考</span></span>
+      <span class="mo-live"><span class="mo-live-dot"></span><span>BTC <b class="mono mo-btc" id="moBtcPx">-</b></span><span>北京 <b class="mono" id="moClock">--:--:--</b></span><span>数据时间 <b class="mono" id="moGen">-</b></span><span class="mono" id="moAge">-</span><span class="mono" id="moSrc">-</span></span>
+    </div>
+    <div id="moBody"><div class="mo-empty">观察台数据读取中…</div></div>
+  </section>
+
   <section class="grid2 lower-info">
     <div class="card hud" id="newsCard">
         <div class="card-h">
@@ -292,5 +301,6 @@
 
 <div class="toast" id="toast"></div>
 <script src="js/app.js?v=20261228-tsla"></script>
+<script src="js/observation.js?v=20261229-obs"></script>
 </body>
 </html>
