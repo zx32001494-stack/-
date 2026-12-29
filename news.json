@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 15:47",
- "generatedAtMs": 1798530438052,
- "lastAttempt": "2026-12-29 15:47",
- "lastAttemptMs": 1798530438052,
+ "generatedAt": "2026-12-29 16:01",
+ "generatedAtMs": 1798531264745,
+ "lastAttempt": "2026-12-29 16:01",
+ "lastAttemptMs": 1798531264745,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 462
+   "count": 461
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 7,
+  "bull": 5,
   "bear": 3,
-  "neutral": 8,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "OKX 永续 ETH 在 1,551.00 美元挂出约 523.86 万美元买单，距现价约 0.18%",
+   "url": "https://www.chaincatcher.com/article/2316073",
+   "time": "2026-12-29 15:57",
+   "ts": 1798531062000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin RGB发射平台DarkHorse首个项目BADGER预售结束：总认购达1226万美元，现已开放超额退款",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VbHJaZmdZbFdpd1pBYzRNdTJiY0d2ZEZXZFZyZkM4OU9LM0l4NlNYX2F5WnBJQ1FTSDA0cFFYNkdvRU9sWC1FaWY4TDgxRjQyZnJpWHJ4V2gxUQ?oc=5",
+   "time": "2026-12-29 15:49",
+   "ts": 1798530548000,
+   "source": "Google News · Odaily星球日报",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Strategy 比特币每股持有量下降 9.6%，股本扩张快于持仓增长",
@@ -237,24 +255,6 @@
    "ts": 1798524511000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "买方占据主导，Bitcoin 强势上涨，或将向上突破",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOG5GNm0tNjF2dkxRdkwtT1B4TUlqYWd6UEE1MlZxQ2tJbUJCclZJWkxUR3M2ZUV2YWVEMzBMVlZoUXE1UnloTkJld2VFTEdhVnN2b05yUTFRTENYanNYWHhmZ0pkZ3BIX3RsVzBDeS1ibUtkaGdhN0UzbzFvbDY3MzQ1TTZfUUt2VHdCZW9sQmRwZkVKN0hFMHF1OVNXTVhreDNDQWQ1RQ?oc=5",
-   "time": "2026-12-29 14:03",
-   "ts": 1798524221000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币现货 ETF 昨日总净流入 1.478 亿美元，贝莱德 IBIT 净流入 7810 万美元居首",
-   "url": "https://www.chaincatcher.com/article/2316034",
-   "time": "2026-12-29 14:00",
-   "ts": 1798524001000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
