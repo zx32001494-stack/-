@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 17:11",
- "generatedAtMs": 1798535508071,
- "lastAttempt": "2026-12-29 17:11",
- "lastAttemptMs": 1798535508071,
+ "generatedAt": "2026-12-29 17:30",
+ "generatedAtMs": 1798536609090,
+ "lastAttempt": "2026-12-29 17:30",
+ "lastAttemptMs": 1798536609090,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 469
+   "count": 468
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 3,
-  "bear": 4,
-  "neutral": 11,
+  "bear": 5,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
+   "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+   "time": "2026-12-29 17:17",
+   "ts": 1798535877000,
+   "source": "The Block",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "TRON 第四季度以来稳定币结算量估计达 2.19 万亿美元",
+   "url": "https://www.chaincatcher.com/article/2316088",
+   "time": "2026-12-29 17:11",
+   "ts": 1798535507000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "巴西加密交易所Brasil Bitcoin疑似遭盗，超400万美元资产从热钱包转出",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTGZzcnVLNmt4SW9lRFdaRU5reTY2ZC0zYnpIZl90Y0Y1emNPd1dNZHZsSWpWaFMwUjlJbE9XYXIzT2JaVUxiNDk1SXZFOWZvT3gtSHFKWUlnLTcyR2lTcktab0tEUklERkxYWUdfbHZSQ3pRb1FhOFhIdFVySEhNaFFIdw?oc=5",
    "time": "2026-12-29 17:09",
@@ -174,6 +192,15 @@
    "ts": 1798534149000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Metaplanet投资日本信用卡发行商Nudge，拟推出比特币返现信用卡",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb3JyMW9VbjhlQ291RFY2U0xfNEpEWmlmUWp6QXZIeE9Gam5FOHRvNWI0VHZHNVpWOUxNc0p6cjVSUXJfa2xmWWhrbUFxX3NLaG9pbzlLVW5SaXJKUEEzYUFoZXZFNGRLUG56SURUNU12RU8zR0t6dFZZQlh0R3pOZnVJWjVUNWNBdXNZNWtycTZaeV95bXZvaGtoS3E2aUNNdEt2ZTE3WWJrbG9G?oc=5",
+   "time": "2026-12-29 16:48",
+   "ts": 1798534094000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -249,24 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "微策略(MSTR.US)棄購比特幣斥 2.4 億回購優先股引爭議",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNW02djhtMy1pMDRsZHo0aUxDN3A4UENyWGVlb2M5N2dNMzB6UU16MFJ2bkNtYW1UNHBqb09fTmEzYTJYay1LVVJSNjgxQWNveVNYaUI1Sk44WC1HVnN6WjItbk5PdE4yOGtpODhBVUJRUVdRRXAtWjM1b3JLU2Q2RFRtS003TlJhWVk4czM3aUNlem1RWGJWQVFrRnRxNXRIOTlWTngwMjZnR3IyVnZUa005bXdpamx0Y0hwMDRSUjZra0NTOE1ZeU9n?oc=5",
-   "time": "2026-12-29 15:52",
-   "ts": 1798530776000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin RGB发射平台DarkHorse首个项目BADGER预售结束：总认购达1226万美元，现已开放超额退款",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VbHJaZmdZbFdpd1pBYzRNdTJiY0d2ZEZXZFZyZkM4OU9LM0l4NlNYX2F5WnBJQ1FTSDA0cFFYNkdvRU9sWC1FaWY4TDgxRjQyZnJpWHJ4V2gxUQ?oc=5",
-   "time": "2026-12-29 15:49",
-   "ts": 1798530548000,
-   "source": "Google News · Odaily星球日报",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
    "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 12:57",
@@ -281,15 +290,6 @@
    "time": "2026-12-29 12:36",
    "ts": 1798519012000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-   "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-29 08:20",
-   "ts": 1798503645000,
-   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   }
