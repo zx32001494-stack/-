@@ -216,6 +216,34 @@
 
   var FG_CN = { "Extreme Fear": "极度恐惧", "Fear": "恐惧", "Neutral": "中性", "Greed": "贪婪", "Extreme Greed": "极度贪婪" };
 
+  function hlCard(hl) {
+    hl = hl || {};
+    var coins = hl.coins || {};
+    var order = ["BTC", "ETH", "SOL", "HYPE", "ZEC", "XRP", "DOGE", "BNB", "LINK", "AVAX", "ADA", "LTC", "UNI", "ENA", "SUI", "FIL", "PEPE", "WLD", "AAVE", "ARB", "TSLA", "MU", "SKHYNIX", "NVDA", "SOXL", "SNDK", "XAU", "XAG", "CL"];
+    var keys = order.filter(function (k) { return coins[k]; }).concat(Object.keys(coins).filter(function (k) { return order.indexOf(k) < 0; }));
+    function cl(c) { if (!c) return "-"; return fx(c.price, n(c.price) !== null && Math.abs(n(c.price)) < 1 ? 6 : 2) + ' <span class="mo-dim">' + pctS(c.distancePct, 1) + '</span><br><span class="mo-dim">' + usd(c.notionalUsd) + '</span>'; }
+    var rows = keys.map(function (k) {
+      var c = coins[k] || {}, sm = c.smartMoney || {}, lm = c.liquidationMap || {};
+      var net = n(sm.netNotionalUsd), chg = n(sm.netNotionalChangeUsd);
+      return '<tr><td>' + esc(k) + (c.dex && c.dex !== "main" ? ' <span class="mo-dim">' + esc(c.dex) + '</span>' : '') + '</td>' +
+        '<td class="mono ' + cls(c.fundingRatePct) + '">' + pctS(c.fundingRatePct, 4) + '</td>' +
+        '<td class="mono">' + usd(c.openInterestUsd) + '</td>' +
+        '<td class="mono ' + cls(c.premiumPct) + '">' + pctS(c.premiumPct, 3) + '</td>' +
+        '<td class="mono ' + cls(net) + '">' + usd(net) + '</td>' +
+        '<td class="mono">' + (n(sm.longPct) === null ? "-" : fx(sm.longPct, 1) + " / " + fx(sm.shortPct, 1)) + '</td>' +
+        '<td class="mono">' + (n(sm.walletCount) === null ? "-" : sm.walletCount) + '</td>' +
+        '<td class="mono ' + cls(chg) + '">' + usd(chg) + '</td>' +
+        '<td class="mono">' + cl(lm.nearestLongLiqCluster) + '</td>' +
+        '<td class="mono">' + cl(lm.nearestShortLiqCluster) + '</td></tr>';
+    }).join("");
+    var smm = hl.smartMoney || {};
+    var status = hl.available === true ? (hl.stale === true ? '数据过期' : '实时') : '暂无数据';
+    var body = '<div class="mo-s">聪明钱钱包 ' + (n(smm.walletCount) === null ? "-" : smm.walletCount) + ' 个（成功读取 ' + (n(smm.walletsFetched) === null ? "-" : smm.walletsFetched) + '）· 采集 ' + esc(hl.generatedAt || "-") + ' · ' + status + '</div>' +
+      (rows ? '<div class="mo-tblwrap"><table class="mo-tbl"><thead><tr><th>币种</th><th>资金费率/时</th><th>持仓量</th><th>溢价</th><th>聪明钱净多空</th><th>多% / 空%</th><th>钱包数</th><th>净变化</th><th>最近多单爆仓簇</th><th>最近空单爆仓簇</th></tr></thead><tbody>' + rows + '</tbody></table></div>' : empty("Hyperliquid 数据暂无 -"));
+    body += '<div class="mo-note">聪明钱 = Hyperliquid 排行榜持续盈利钱包（账户≥10万U、历史与近30天盈利）；净多空 = 多单名义价值 − 空单名义价值；爆仓簇为这些钱包爆仓价按 0.5% 聚类，仅统计距现价 50% 以内。xyz 为 Hyperliquid 股票/商品市场。仅观察，缺失显示 “-”。</div>';
+    return '<div class="mo-group-t"><span class="sec-mark"></span>Hyperliquid 链上数据</div><div class="mo-grid mo-grid-hl">' + card("Hyperliquid 聪明钱持仓 · 资金费率 · 爆仓价地图", body, hl.generatedAt ? esc(hhmm(hl.generatedAt)) : "-") + '</div>';
+  }
+
   function render() {
     var body = document.getElementById("moBody");
     if (!obs) { body.innerHTML = '<div class="mo-empty">观察台数据读取中… ' + (loadErr ? "（" + esc(loadErr) + "）" : "") + '</div>'; return; }
@@ -301,6 +329,8 @@
         row("缺口区间", n(gap.lower) === null ? "-" : fx(gap.lower, 0) + " – " + fx(gap.upper, 0)) + row("未回补缺口", unf === null ? "-" : unf + " 个") + row("报价时间", cme.quoteTimeBj ? esc(hhmm(cme.quoteTimeBj)) : "-") + '<div class="mo-note">Yahoo 期货报价通常有延迟</div>') +
       card("Polymarket 宏观赔率", pmBlock(o.polymarket)) +
       '</div>';
+
+    html += hlCard(o.hyperliquid);
 
     var errs = Array.isArray(o.errors) ? o.errors : [];
     html += '<div class="mo-foot">数据来自公开接口实时采集，缺失项显示 “-”，不做填充。' + (errs.length ? ' 当前 ' + errs.length + ' 项来源异常：' + esc(errs.slice(0, 3).map(function (e) { return e.factor || e.source; }).join("、")) : " 所有来源正常。") + ' 时间为北京时间 (UTC+8)。</div>';
