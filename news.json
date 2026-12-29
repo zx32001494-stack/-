@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 16:55",
- "generatedAtMs": 1798534514308,
- "lastAttempt": "2026-12-29 16:55",
- "lastAttemptMs": 1798534514308,
+ "generatedAt": "2026-12-29 17:11",
+ "generatedAtMs": 1798535508071,
+ "lastAttempt": "2026-12-29 17:11",
+ "lastAttemptMs": 1798535508071,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 465
+   "count": 469
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 3,
-  "bear": 5,
-  "neutral": 10,
+  "bear": 4,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "巴西加密交易所Brasil Bitcoin疑似遭盗，超400万美元资产从热钱包转出",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTGZzcnVLNmt4SW9lRFdaRU5reTY2ZC0zYnpIZl90Y0Y1emNPd1dNZHZsSWpWaFMwUjlJbE9XYXIzT2JaVUxiNDk1SXZFOWZvT3gtSHFKWUlnLTcyR2lTcktab0tEUklERkxYWUdfbHZSQ3pRb1FhOFhIdFVySEhNaFFIdw?oc=5",
+   "time": "2026-12-29 17:09",
+   "ts": 1798535363000,
+   "source": "Google News · CryptoRank",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：孙宇晨 12 月以来累计转出 1300 枚 WBTC，价值约 6290 万美元",
+   "url": "https://www.chaincatcher.com/article/2316084",
+   "time": "2026-12-29 16:57",
+   "ts": 1798534665000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "慢雾：巴西加密交易平台 Brasil Bitcoin 热钱包出现约 183 万美元可疑资金流出",
@@ -245,24 +263,6 @@
    "time": "2026-12-29 15:49",
    "ts": 1798530548000,
    "source": "Google News · Odaily星球日报",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国比特币 ETF 首现年度净流出，13.35 万 BTC 流出 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzUXdjU2k4ZjRwQndsMm9CVW10U1Fnend2b3N1ek9mNmRVT0ZxX2tYRlhOTE96Y3lZSnR1UE80cDM1LTBnSWtBanlqZTlJdDdpOXBWQVlxbG1XR29yOGlVWEpXRzJMTUNFb0pJN0xwMzU?oc=5",
-   "time": "2026-12-29 15:45",
-   "ts": 1798530300000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy 比特币每股持有量下降 9.6%，股本扩张快于持仓增长",
-   "url": "https://www.chaincatcher.com/article/2316071",
-   "time": "2026-12-29 15:40",
-   "ts": 1798530047000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
