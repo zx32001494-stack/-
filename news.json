@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 02:42",
- "generatedAtMs": 1798569751311,
- "lastAttempt": "2026-12-30 02:42",
- "lastAttemptMs": 1798569751311,
+ "generatedAt": "2026-12-30 02:58",
+ "generatedAtMs": 1798570693171,
+ "lastAttempt": "2026-12-30 02:58",
+ "lastAttemptMs": 1798570693171,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -29,7 +29,7 @@
   {
    "name": "The Block",
    "ok": true,
-   "count": 19
+   "count": 20
   }
  ],
  "summary": {
@@ -141,6 +141,15 @@
    "kind": "news"
   },
   {
+   "title": "USDT市场份额连续高位运行创纪录释放比特币看跌信号- 数字货币/ 区块链",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Eal9qQnlBTGpwVkNjbEhzWVQ5TlkxREJUN0RhTmt3NVJobGdPVnFhelRIMmZ4LWlqYVBJQXE3eWp6QkhHcTVUa0NJWWRMVzI0bF9VdldrWW1FSndHeEV4VA?oc=5",
+   "time": "2026-12-30 02:35",
+   "ts": 1798569300000,
+   "source": "Google News · cnBeta.COM",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "数据：LINK 巨鲸向 Coinbase Prime 转入约 59.8 万枚 LINK",
    "url": "https://www.chaincatcher.com/article/2316183",
    "time": "2026-12-30 02:21",
@@ -192,15 +201,6 @@
    "ts": 1798565820000,
    "source": "Google News · cnBeta.COM",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026加密市场回顾：代币化资产增长89%，而Bitcoin下跌45%",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wOHhYOW9qUHQ3d1FUbEdDNzExc2Vkcy12WFN4Y1NRZHcwNF9SM1B2a1ZtTnVRSWQ0Nnp6YkRXUU1leXNnZTd5YXBuUHNxNFlJY19lUEEycXFvcmVRWXlNa1RWeXBuVU41eU9JLUgtY0ExYUxR?oc=5",
-   "time": "2026-12-30 01:23",
-   "ts": 1798565026000,
-   "source": "Google News · CryptoRank",
-   "judge": "偏空",
    "kind": "news"
   },
   {
