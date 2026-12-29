@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 12:42",
- "generatedAtMs": 1798519322275,
- "lastAttempt": "2026-12-29 12:42",
- "lastAttemptMs": 1798519322275,
+ "generatedAt": "2026-12-29 13:03",
+ "generatedAtMs": 1798520610369,
+ "lastAttempt": "2026-12-29 13:03",
+ "lastAttemptMs": 1798520610369,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 459
+   "count": 461
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,80 +33,17 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 1,
-  "bear": 8,
-  "neutral": 15,
+  "overall": "中性",
+  "bull": 2,
+  "bear": 3,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
-   "title": "关于下线第三方聚合器报价的公告",
-   "url": "https://www.okx.com/zh-hans/help/notice-on-the-removal-of-third-party-aggregator-quotes",
-   "time": "2026-12-28 21:13",
-   "ts": 1798463581680,
-   "source": "OKX 公告 · Web3",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 INITUSDT 永续合约下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-perpetual-futures-for-initusdt",
-   "time": "2026-12-28 18:00",
-   "ts": 1798452010568,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 FLEXUSDT 永续合约下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-perpetual-futures-for-flexusdt",
-   "time": "2026-12-28 16:30",
-   "ts": 1798446608263,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 xFLEX 现货下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-xflex-spot-trading-pairs",
-   "time": "2026-12-28 16:30",
-   "ts": 1798446605329,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "[公告] RLUSD 收益提升活动，最高可享 8% 收益",
-   "url": "https://www.okx.com/zh-hans/help/announcement-rlusd-yield-boost-campaign-earn-up-to-8",
-   "time": "2026-12-28 10:52",
-   "ts": 1798426330135,
-   "source": "OKX 公告 · 赚币借贷",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "关于调整三星电子及部分杠杆 ETF 永续合约及 X 合约资金费率结算周期的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-adjust-funding-intervals-for-samsung-electronics-and-selected-leveraged-etf-perpetual-futures-and-x-perps",
-   "time": "2026-12-27 15:11",
-   "ts": 1798355494203,
-   "source": "OKX 公告 · 交易更新",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
-   "title": "关于 Butter Network 安全事件的声明",
-   "url": "https://www.okx.com/zh-hans/help/statement-on-the-butter-network-security-incident",
-   "time": "2026-12-25 12:44",
-   "ts": 1798173867346,
-   "source": "OKX 公告 · Web3",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
    "title": "欧易关于 ZENT、DEGEN、SCR 现货下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
    "time": "2026-12-24 10:58",
    "ts": 1798081103726,
    "source": "OKX 公告 · 下线",
@@ -114,22 +51,94 @@
    "kind": "okx"
   },
   {
-   "title": "關於 ETH (EigenLayer 質押) 鏈上賺幣下線公告",
-   "url": "https://www.okx.com/zh-hans/help/eth-eigenlayer-staking-delisting-from-onchain-earn",
-   "time": "2026-12-24 00:48",
-   "ts": 1798044526320,
-   "source": "OKX 公告 · 赚币借贷",
+   "title": "欧易关于 ZIL 置换的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
+   "time": "2026-12-15 18:35",
+   "ts": 1797330956253,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 ACE 异常增发事件的处理公告",
+   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
+   "time": "2026-12-09 18:20",
+   "ts": 1796811611084,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 ACE 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
+   "time": "2026-12-09 17:50",
+   "ts": 1796809811163,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
+   "time": "2026-12-02 16:00",
+   "ts": 1796198422056,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 VELODROME 置换的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
+   "time": "2026-10-23 18:30",
+   "ts": 1792751410619,
+   "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于完成 PNUT 置换的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-completed-pnut-crypto-migration",
-   "time": "2026-12-23 16:00",
-   "ts": 1798012815148,
-   "source": "OKX 公告 · 上新",
+   "title": "2026 年末礼品公告",
+   "url": "https://www.okx.com/en-us/help/2026",
+   "time": "2026-10-02 20:06",
+   "ts": 1790942784190,
+   "source": "OKX 公告 · 公告",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "欧易 WebSocket 8443 端口下线公告",
+   "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
+   "time": "2026-09-30 16:53",
+   "ts": 1790758418444,
+   "source": "OKX 公告 · API",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 DORA、ICX、STORJ、ZEUS、ELF 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
+   "time": "2026-09-23 18:00",
+   "ts": 1790157613684,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 部分 USD 现货交易对下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-aeon-usd-spot-trading-pair",
+   "time": "2026-09-23 15:00",
+   "ts": 1790146816439,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+   "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-29 12:57",
+   "ts": 1798520250000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
@@ -156,6 +165,24 @@
    "ts": 1798516831000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Starknet 弃等以太坊：2027 自建抗量子L1，引比特币矿工护航_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CQ1A4aFB0STN6MGs0eHdwN0FDQWJRX2ROOEQ2Zk1rck9WaDM1SEViSDhCalg0YmRhRS1TZndUcTdBc1c3TlVWMUg1YzdIMlZXMnduNUVfcFZEc1hZVXVabw?oc=5",
+   "time": "2026-12-29 11:44",
+   "ts": 1798515854000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BTC 现货量增74% 却难掩卖压，交易所流入创两年新高_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IVF9nQkZuOTFDWGFXdjRiQ25uLUYwRG1vYVlTb0p5Q3BWMXlOWl9mRVVieGZJc25VNDM4b3F0TFk0TXVNYnBFVFJLcHRkQ3lkcE95VHhOSE9vTE9HMWQyWA?oc=5",
+   "time": "2026-12-29 11:44",
+   "ts": 1798515845000,
+   "source": "Google News · 证券之星",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -249,24 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "Bitget UEX 日报｜美军空袭古巴，黄金跌破3,600美元，Mt. Gox关联钱包转出逾3.4万枚BTC（2026年12月29日） | Bitget 资讯",
-   "url": "https://www.chaincatcher.com/article/2316022",
-   "time": "2026-12-29 10:04",
-   "ts": 1798509899000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "SEC 修订资本规则：证券账户将纳入比特币与代币化股票",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUzFiY2kyX3RSbmpBR09oNVJZNWNobXlXd1JNdkVMR01kSE54RWhiRU1kUmFoT29xLWUxeGpnai1WV1h0SXBNTWxTOU5FRDNVa3FqWDZPODA0UGtjbG40MWJnMzhZUnpjNGJSX3RsTDNscDYxSTJBWHE3aVVvY3ZPdzd2UmRTcFl1dXBpVFRwME9RdzVNM1k3ZUQtZzBTQ3RLcUxQZ0Q1U2hrbWtU?oc=5",
-   "time": "2026-12-29 09:53",
-   "ts": 1798509219000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
    "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 08:20",
@@ -282,15 +291,6 @@
    "ts": 1798495147000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-   "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-29 04:56",
-   "ts": 1798491372000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
