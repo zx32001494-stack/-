@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 04:41",
- "generatedAtMs": 1798576861062,
- "lastAttempt": "2026-12-30 04:41",
- "lastAttemptMs": 1798576861062,
+ "generatedAt": "2026-12-30 05:02",
+ "generatedAtMs": 1798578139926,
+ "lastAttempt": "2026-12-30 05:02",
+ "lastAttemptMs": 1798578139926,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 520
+   "count": 521
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 9,
-  "neutral": 13,
+  "bear": 10,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -141,12 +141,39 @@
    "kind": "news"
   },
   {
+   "title": "Ethereum to pause attester slashing amid AI security concerns",
+   "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 04:35",
+   "ts": 1798576554000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Glassnode：美国现货买盘支撑比特币价格维持在区间顶部附近",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ1A3RTRrY2JuRHFwSmcyWlI5SmFkQkkxZVdnNnhXMS1KaDBRd2hFcGpzTXJsVDlIVmVJRUJIdU51MGhGalM5d0UwaHRlaUI2YVJZbEcxbUhtV0Y1TDJYMDg2SzdxcDl2RjV4R2dFQnpCWmFvSHkwVVd6dUNfeHpWWlhrRnA5UGFPTnoyUjMzVXNlUzVw?oc=5",
    "time": "2026-12-30 04:30",
    "ts": 1798576200000,
    "source": "Google News · CoinMarketCap",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "币安3次大额BTC充值预警涉资2.39亿美元，事后比特币全线反弹：砸盘信号变追跌信号？",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OQ0ZtMFdLMmhNLWVfbzZ2OHVLUk5vbThrcDN3VHlWMWR2ekp5Qm1kUk1rUS1hZm93YnVuX1BFajk5dnRzUXkteTZKRXZBQQ?oc=5",
+   "time": "2026-12-30 04:26",
+   "ts": 1798575978000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币6至12个月“中龄”供应锐减58.5万枚，究竟是被抛售了吗？",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZTVFvOHByemtRTXpoN0FtLTRwcTdyS05seE5XVy14WllEVmZoZElvblo0N21QaDlTeHFObGhLeVg4aGlNY2JN?oc=5",
+   "time": "2026-12-30 04:24",
+   "ts": 1798575869000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -258,39 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "SoFi Bank 与 Paxos 向 USOCC 提交申请：分别寻求设立稳定币发行子公司及申请支付稳定币发行人牌照",
-   "url": "https://www.chaincatcher.com/article/2316177",
-   "time": "2026-12-30 01:05",
-   "ts": 1798563952000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Aptos 发布 MonoMove 执行引擎：智能合约执行最高提速 55 倍",
-   "url": "https://www.chaincatcher.com/article/2316176",
-   "time": "2026-12-30 01:03",
-   "ts": 1798563839000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
    "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 00:52",
    "ts": 1798563151000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-   "time": "2026-12-30 00:17",
-   "ts": 1798561078000,
-   "source": "The Block",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
