@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 05:58",
- "generatedAtMs": 1798581531277,
- "lastAttempt": "2026-12-30 05:58",
- "lastAttemptMs": 1798581531277,
+ "generatedAt": "2026-12-30 06:13",
+ "generatedAtMs": 1798582433700,
+ "lastAttempt": "2026-12-30 06:13",
+ "lastAttemptMs": 1798582433700,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+   "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 05:59",
+   "ts": 1798581585000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
@@ -282,15 +291,6 @@
    "ts": 1798568431000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-   "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 01:41",
-   "ts": 1798566109000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
