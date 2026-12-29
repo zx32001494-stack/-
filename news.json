@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 11:41",
- "generatedAtMs": 1798515708736,
- "lastAttempt": "2026-12-29 11:41",
- "lastAttemptMs": 1798515708736,
+ "generatedAt": "2026-12-29 11:51",
+ "generatedAtMs": 1798516314680,
+ "lastAttempt": "2026-12-29 11:51",
+ "lastAttemptMs": 1798516314680,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 458
+   "count": 459
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "火币 HTX 成为业内首家实现美股代币跨系列统一交易的交易所",
+   "url": "https://www.chaincatcher.com/article/2316044",
+   "time": "2026-12-29 11:42",
+   "ts": 1798515741000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "$比特币 (BTC.CC)$ $Strategy (MSTR.US)$ 大行情的要来了；和57k 时候一样",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFY2ZlRHdEhiUkxtZjhhbzdoQlBlWXluWDhrdkQwTGNONVlUQWk2SXZ4TUtVdmxRZWM5ejJodVVoVHZwQk1XOURraS12R0xUbGRmVGgtQldveVhQQk1LTjFzQlhXSllmUW9oLUZGTHpOMUdwQU14d1R2VVRuQWZEMnRWMkV6NDRnVFFfdFp4TlpWWTJQQlZSeEhYcER2dVNuMHc0YlhjUVBVU0VDLWVyaQ?oc=5",
    "time": "2026-12-29 11:23",
@@ -245,15 +254,6 @@
    "time": "2026-12-29 09:53",
    "ts": 1798509219000,
    "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "巨鲸向 FalconX 存入 1820 枚 ETH，仍持有约 3.24 万枚",
-   "url": "https://www.chaincatcher.com/article/2316018",
-   "time": "2026-12-29 09:41",
-   "ts": 1798508495000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
