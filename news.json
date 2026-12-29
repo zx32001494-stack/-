@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 00:16",
- "generatedAtMs": 1798560971746,
- "lastAttempt": "2026-12-30 00:16",
- "lastAttemptMs": 1798560971746,
+ "generatedAt": "2026-12-30 00:31",
+ "generatedAtMs": 1798561893407,
+ "lastAttempt": "2026-12-30 00:31",
+ "lastAttemptMs": 1798561893407,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 505
+   "count": 507
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 6,
-  "neutral": 16,
+  "bear": 7,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Glassnode：比特币需站稳 5.1 万美元才算转强，美国现货买盘正承接回调",
+   "url": "https://www.chaincatcher.com/article/2316168",
+   "time": "2026-12-30 00:18",
+   "ts": 1798561123000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+   "time": "2026-12-30 00:17",
+   "ts": 1798561078000,
+   "source": "The Block",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Lido DAO将就以太坊验证者量子安全密钥进行投票",
@@ -249,15 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "Polygon 2026 年交易量达 24 亿笔，稳定币规模超 1 万亿美元",
-   "url": "https://www.chaincatcher.com/article/2316141",
-   "time": "2026-12-29 22:25",
-   "ts": 1798554355000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
    "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 21:46",
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 20:51",
    "ts": 1798548706000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-   "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-29 20:11",
-   "ts": 1798546314000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
