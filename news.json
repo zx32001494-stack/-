@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 02:12",
- "generatedAtMs": 1798567933522,
- "lastAttempt": "2026-12-30 02:12",
- "lastAttemptMs": 1798567933522,
+ "generatedAt": "2026-12-30 02:22",
+ "generatedAtMs": 1798568539552,
+ "lastAttempt": "2026-12-30 02:22",
+ "lastAttemptMs": 1798568539552,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -276,11 +276,11 @@
    "kind": "news"
   },
   {
-   "title": "Lido DAO将就以太坊验证者量子安全密钥进行投票",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQzdNbXNGb0JqVkJQUDJaUlJnS2NaU05sUVFHZXVaRS1sUy1mRWRaNlBtbXVxWFl3OWJOS0tEeXBHdElmc0E0S2xlVVRfUW9wQkdlUkRlNlJHZHVhYkkyS1JReUVITkI3VlVDdWVMZU1YYWVSdllnOUhGSW1fUkdzTw?oc=5",
-   "time": "2026-12-30 00:11",
-   "ts": 1798560716000,
-   "source": "Google News · Cryptopolitan",
+   "title": "Starknet 社区以 94.08% 支持率赞成 L1 采用 PoW 及比特币合并挖矿设计",
+   "url": "https://www.chaincatcher.com/article/2316163",
+   "time": "2026-12-29 23:48",
+   "ts": 1798559303000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
