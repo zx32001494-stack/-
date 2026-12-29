@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 14:39",
- "generatedAtMs": 1798526386802,
- "lastAttempt": "2026-12-29 14:39",
- "lastAttemptMs": 1798526386802,
+ "generatedAt": "2026-12-29 15:02",
+ "generatedAtMs": 1798527745181,
+ "lastAttempt": "2026-12-29 15:02",
+ "lastAttemptMs": 1798527745181,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 463
+   "count": 464
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "UPBIT 上线 Magma Finance (MAGMA) 和 Frax (FRAX) 并支持 BTC、USDT 交易",
+   "url": "https://www.chaincatcher.com/article/2316065",
+   "time": "2026-12-29 14:52",
+   "ts": 1798527157000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2026 比特币财库大洗牌：Strategy 放缓增持，Strive 下半年反超",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRmRwQ2pCSGlSTi1LZGhYYW9nTWpOTzJPWWR0c29nUC1YOUJnZ0kzeUpURWQ2cU1rVzVvMFNoM3o0UFplMWxxTEpBOTh6amVnLUtJWk5xZUdUS0llUUdadDl6RDlCbFU2bUNuUTNTNUNORnlOMk5tODJiY1FkOTZSNjBZSDlNeFFkTkJDanlYSUxqX3pCbWp6RE5GUUdOUmc?oc=5",
+   "time": "2026-12-29 14:52",
+   "ts": 1798527120000,
+   "source": "Google News · 吴说",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Sky 生态借贷协议 Spark 永久销毁 2.038 亿枚 SPK，七成回购代币将用于质押",
    "url": "https://www.chaincatcher.com/article/2316063",
    "time": "2026-12-29 14:32",
@@ -222,15 +240,6 @@
    "kind": "news"
   },
   {
-   "title": "2026 比特币财库大洗牌：Strategy 放缓增持，Strive 下半年反超",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5va19UZGstdXVnNzc1dHQ5dEN6T1lnemRtakU2ZlBham14YzRvWllWWjN3WUtZNWdUa3VacGNBdTNkUVRWV09Wb1NIaw?oc=5",
-   "time": "2026-12-29 13:48",
-   "ts": 1798523304000,
-   "source": "Google News · www.me.news",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Binance 关联钱包再质押 19 万枚 HYPE，累计约 47 万枚",
    "url": "https://www.chaincatcher.com/article/2316056",
    "time": "2026-12-29 13:29",
@@ -249,16 +258,7 @@
    "kind": "news"
   },
   {
-   "title": "以太坊现货 ETF 昨日总净流出 967.52 万美元，十支 ETF 无一净流入",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BTHB4d0FQQ2RwM3kzZy1lVy00QVVxLW1VZ0k1c1hPLUxlSjVJNFpMU0tWLWpvbGprV1Q0ZmVPajdBU3Y0Yk9GNTFkdzRnM1FBX29pcUZPYU1vdw?oc=5",
-   "time": "2026-12-29 13:11",
-   "ts": 1798521105000,
-   "source": "Google News · Odaily星球日报",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+   "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
    "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 12:57",
    "ts": 1798520250000,
