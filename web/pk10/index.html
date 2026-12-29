@@ -186,6 +186,12 @@ tr:hover td{background:rgba(56,189,248,.04)}
     </div>
   </div>
 
+  <div class="chart-card" id="hlCard" style="margin-bottom:12px">
+    <div class="chart-head"><h3>Hyperliquid 链上数据 · 聪明钱持仓 / 资金费率 / 爆仓价地图</h3><span class="chart-sub" id="hlMeta">仅观察记录 · 不参与开仓 · 缺失显示 —</span></div>
+    <div style="overflow-x:auto"><table id="hlTable" style="width:100%;font-size:12px"><tbody><tr><td class="empty">Hyperliquid 数据读取中…</td></tr></tbody></table></div>
+    <div class="muted" style="font-size:11px;margin-top:6px">聪明钱 = Hyperliquid 排行榜持续盈利钱包（账户≥10万U、历史与近30天盈利，最多80个）；净多空 = 多单名义价值 − 空单名义价值；爆仓簇为这些钱包爆仓价按 0.5% 聚类，仅统计距现价 50% 以内。</div>
+  </div>
+
   <div class="vis-grid">
     <div class="chart-card">
       <div class="chart-head"><h3>恐慌与贪婪指数 (Fear & Greed)</h3><span class="chart-sub" id="fngSub">—</span></div>
@@ -659,6 +665,24 @@ function render(d){
       <div class="poly-m">${(ev.markets||[]).slice(0,3).map(m=>`<span class="poly-chip">${esc(m.label||m.outcome)} <b>${fmt(m.probabilityPct,1)}%</b></span>`).join("")}</div>
     </div>`).join("")||'<div class="muted">暂无 Polymarket 数据</div>';
   }
+
+  // Hyperliquid 链上数据（仅观察）
+  (function(){
+    const hl=ob.hyperliquid||null;
+    const coins=hl&&hl.coins?hl.coins:null;
+    const tb=$("hlTable");
+    if(!tb) return;
+    if(!coins){ tb.innerHTML='<tbody><tr><td class="empty">Hyperliquid 数据暂无 —</td></tr></tbody>'; $("hlMeta").textContent="仅观察记录 · 不参与开仓 · 缺失显示 —"; return; }
+    const smm=hl.smartMoney||{};
+    $("hlMeta").textContent=`采集 ${hl.generatedAt||"—"} · ${hl.stale===true?"数据过期":hl.available===true?"实时":"—"} · 聪明钱钱包 ${ok(smm.walletCount)?smm.walletCount:"—"} 个 · 仅观察记录，不参与开仓`;
+    const cl=c=>c?`${px(c.price)} <span class="${cls(c.distancePct)}">(${sfmt(c.distancePct,1,"%")})</span> ${usd(c.notionalUsd)}`:"—";
+    const order=["BTC","ETH","SOL","HYPE","ZEC"];
+    const keys=Object.keys(coins).sort((a,b)=>{const ia=order.indexOf(a),ib=order.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib)||a.localeCompare(b)});
+    tb.innerHTML="<thead><tr><th>币种</th><th class='num'>资金费率/时</th><th class='num'>持仓量</th><th class='num'>溢价</th><th class='num'>聪明钱净多空</th><th class='num'>多% / 空%</th><th class='num'>钱包数</th><th class='num'>净变化</th><th>最近多单爆仓簇</th><th>最近空单爆仓簇</th></tr></thead><tbody>"+
+      keys.map(k=>{const c=coins[k]||{},sm=c.smartMoney||{},lm=c.liquidationMap||{};
+        return `<tr><td>${esc(k)}</td><td class="num ${cls(c.fundingRatePct)}">${sfmt(c.fundingRatePct,4,"%")}</td><td class="num">${usd(c.openInterestUsd)}</td><td class="num ${cls(c.premiumPct)}">${sfmt(c.premiumPct,3,"%")}</td><td class="num ${cls(sm.netNotionalUsd)}">${ok(sm.netNotionalUsd)?(Number(sm.netNotionalUsd)>0?"+":"-")+usd(Math.abs(Number(sm.netNotionalUsd))):"—"}</td><td class="num">${ok(sm.longPct)?fmt(sm.longPct,1)+" / "+fmt(sm.shortPct,1):"—"}</td><td class="num">${ok(sm.walletCount)?sm.walletCount:"—"}</td><td class="num ${cls(sm.netNotionalChangeUsd)}">${ok(sm.netNotionalChangeUsd)?(Number(sm.netNotionalChangeUsd)>0?"+":"-")+usd(Math.abs(Number(sm.netNotionalChangeUsd))):"—"}</td><td>${cl(lm.nearestLongLiqCluster)}</td><td>${cl(lm.nearestShortLiqCluster)}</td></tr>`;
+      }).join("")+"</tbody>";
+  })();
 
   // Visual charts
   renderFngGauge(ob.fearGreed);
