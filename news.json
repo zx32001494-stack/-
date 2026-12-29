@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-30 07:01",
- "generatedAtMs": 1798585290520,
- "lastAttempt": "2026-12-30 07:01",
- "lastAttemptMs": 1798585290520,
- "fetchOk": false,
- "partial": true,
+ "generatedAt": "2026-12-30 07:16",
+ "generatedAtMs": 1798586167666,
+ "lastAttempt": "2026-12-30 07:16",
+ "lastAttemptMs": 1798586167666,
+ "fetchOk": true,
+ "partial": false,
  "sources": [
   {
    "name": "OKX 官方公告",
@@ -14,12 +14,12 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 524
+   "count": 525
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "count": 100
   },
   {
    "name": "Cointelegraph",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 8,
-  "neutral": 15,
+  "bear": 11,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "21Shares 将于 1 月关闭 9 只美国加密 ETF，含以太坊与 Solana 质押产品",
+   "url": "https://www.chaincatcher.com/article/2316192",
+   "time": "2026-12-30 07:10",
+   "ts": 1798585830000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "21Shares to shutter 9 US crypto ETFs in January",
+   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 07:02",
+   "ts": 1798585360000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 06:19",
@@ -159,20 +177,65 @@
    "kind": "news"
   },
   {
-   "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-   "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 05:25",
-   "ts": 1798579513000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "2026 年加密行业记录 479 起重大事件，黑客攻击损失 90.2 亿美元",
    "url": "https://www.chaincatcher.com/article/2316189",
    "time": "2026-12-30 05:21",
    "ts": 1798579311000,
    "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币：Metaplanet推出可累积BTC的卡片",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTXR3R1Jvc1hMMFFrYUhtS0Jxem91VFg2d0ZKNUYzY25CcUhEdDkyU21Pd2R4dGRzSThUc1hrNG8xMm5obnplRkwxeE5XWmhhNjFKTGVTTnp3c0lpLWxDSkpoSXJuZlZLdkl4cjN0R3NZaTVaQ0dyRU56M29oVEtKYUlRMHp6NWtHa090UC1YRVJRVWhlSDRpcjV3MVhDMVVxYnFNRHVTVlNIZERDWGdJdjNsUDZOZGlrN0V5NzFreGdxUUdpRXdCTA?oc=5",
+   "time": "2026-12-30 05:15",
+   "ts": 1798578903000,
+   "source": "Google News · WEEX",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币2027年走势面临华尔街一个意想不到角落带来的风险",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVTBvdl9IbV94M2M5MUs1LWZjTEZwbTlaaUdzM0xMVmtjcEtiUWFacU5oRHM2NjZtOExhVTM2UlZoYnB3ekt4OXVfNTFPSlV2T3BHeGstMk9hOXNJYjZQZm5INWVNM3NRSGdQXzhvaFBoWFgwckpGNFRISFhwZWxBb0wyRXZDWlEwZ1BKSXBsZktWcXE0X3VmVGIwVjd1enpMb29YbElNZGZ3WnVxUjM3YW1ueENUTUU2UXNIclhRWEdaNllSdk8zd19VeXdlNDFLWEhpWDcwcw?oc=5",
+   "time": "2026-12-30 05:15",
+   "ts": 1798578902000,
+   "source": "Google News · WEEX",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊 Glamsterdam 升级拟于2027年1月26日上线，引入提议者—构建者分离",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORU9KdER3eXRtR0JVMTZWbkQwbU14QzhFdW0xMVhQRG40UTVqOGNpaFdleHpXcGtfcW4taHRXSk5ZcmNZQUV4WGMxbEkza1NaX1pVQ24teTdtY1h5bXRNdFdKNm1rR3ExdlhaMGJBN0dicHJpM185Z3M2U1FCN0tqd3ZMUXNGenNDQVRlSVl5Z1RGLVBjay0zVGNNckZtOXVNUTJzY1FxRHIyRF9kS2ZKemw5VnkyZ0hscVJ2N2FkUmRjUjNlR1NHT3VfVjMzZGRiNy15QnFFaVNsbnF0Z0lSVGNn?oc=5",
+   "time": "2026-12-30 05:12",
+   "ts": 1798578774000,
+   "source": "Google News · WEEX",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Glassnode：美国现货买盘支撑比特币价格维持在区间顶部附近",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ1A3RTRrY2JuRHFwSmcyWlI5SmFkQkkxZVdnNnhXMS1KaDBRd2hFcGpzTXJsVDlIVmVJRUJIdU51MGhGalM5d0UwaHRlaUI2YVJZbEcxbUhtV0Y1TDJYMDg2SzdxcDl2RjV4R2dFQnpCWmFvSHkwVVd6dUNfeHpWWlhrRnA5UGFPTnoyUjMzVXNlUzVw?oc=5",
+   "time": "2026-12-30 04:30",
+   "ts": 1798576200000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "币安3次大额BTC充值预警涉资2.39亿美元，事后比特币全线反弹：砸盘信号变追跌信号？",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OQ0ZtMFdLMmhNLWVfbzZ2OHVLUk5vbThrcDN3VHlWMWR2ekp5Qm1kUk1rUS1hZm93YnVuX1BFajk5dnRzUXkteTZKRXZBQQ?oc=5",
+   "time": "2026-12-30 04:26",
+   "ts": 1798575978000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币6至12个月“中龄”供应锐减58.5万枚，究竟是被抛售了吗？",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZTVFvOHByemtRTXpoN0FtLTRwcTdyS05seE5XVy14WllEVmZoZElvblo0N21QaDlTeHFObGhLeVg4aGlNY2JN?oc=5",
+   "time": "2026-12-30 04:24",
+   "ts": 1798575869000,
+   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "偏空",
    "kind": "news"
   },
@@ -191,6 +254,15 @@
    "time": "2026-12-30 02:35",
    "ts": 1798569349000,
    "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "USDT市场份额连续高位运行创纪录释放比特币看跌信号- 数字货币/ 区块链",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Eal9qQnlBTGpwVkNjbEhzWVQ5TlkxREJUN0RhTmt3NVJobGdPVnFhelRIMmZ4LWlqYVBJQXE3eWp6QkhHcTVUa0NJWWRMVzI0bF9VdldrWW1FSndHeEV4VA?oc=5",
+   "time": "2026-12-30 02:35",
+   "ts": 1798569300000,
+   "source": "Google News · cnBeta.COM",
    "judge": "偏空",
    "kind": "news"
   },
@@ -217,78 +289,6 @@
    "url": "https://www.chaincatcher.com/article/2316180",
    "time": "2026-12-30 01:51",
    "ts": 1798566666000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "SoFi Bank 与 Paxos 向 USOCC 提交申请：分别寻求设立稳定币发行子公司及申请支付稳定币发行人牌照",
-   "url": "https://www.chaincatcher.com/article/2316177",
-   "time": "2026-12-30 01:05",
-   "ts": 1798563952000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Aptos 发布 MonoMove 执行引擎：智能合约执行最高提速 55 倍",
-   "url": "https://www.chaincatcher.com/article/2316176",
-   "time": "2026-12-30 01:03",
-   "ts": 1798563839000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "两枚比特币转入被攻破地址后遭机器人抢夺，最终全部用于支付矿工费",
-   "url": "https://www.chaincatcher.com/article/2316173",
-   "time": "2026-12-30 01:01",
-   "ts": 1798563663000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "EigenLayer 为原生 ETH 再质押者开放永久退出通道",
-   "url": "https://www.chaincatcher.com/article/2316172",
-   "time": "2026-12-30 01:00",
-   "ts": 1798563629000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "trade.xyz 在 Hyperliquid 上线 6 家未上市公司估值永续合约",
-   "url": "https://www.chaincatcher.com/article/2316171",
-   "time": "2026-12-30 00:50",
-   "ts": 1798563049000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode：比特币需站稳 5.1 万美元才算转强，美国现货买盘正承接回调",
-   "url": "https://www.chaincatcher.com/article/2316168",
-   "time": "2026-12-30 00:18",
-   "ts": 1798561123000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Starknet 社区以 94.08% 支持率赞成 L1 采用 PoW 及比特币合并挖矿设计",
-   "url": "https://www.chaincatcher.com/article/2316163",
-   "time": "2026-12-29 23:48",
-   "ts": 1798559303000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币矿企 Soluna Holdings 获 4000 万美元融资额度，首笔到账 1500 万美元",
-   "url": "https://www.chaincatcher.com/article/2316160",
-   "time": "2026-12-29 23:24",
-   "ts": 1798557859000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
