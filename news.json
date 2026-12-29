@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 11:20",
- "generatedAtMs": 1798514433981,
- "lastAttempt": "2026-12-29 11:20",
- "lastAttemptMs": 1798514433981,
+ "generatedAt": "2026-12-29 11:41",
+ "generatedAtMs": 1798515708736,
+ "lastAttempt": "2026-12-29 11:41",
+ "lastAttemptMs": 1798515708736,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 461
+   "count": 458
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,11 +132,11 @@
    "kind": "okx"
   },
   {
-   "title": "RootData 现货交易所榜单：Bitget、Binance、Gate 位列前三，合计成交额占比达 51.16%",
-   "url": "https://www.chaincatcher.com/article/2316040",
-   "time": "2026-12-29 11:13",
-   "ts": 1798513994000,
-   "source": "链捕手",
+   "title": "$比特币 (BTC.CC)$ $Strategy (MSTR.US)$ 大行情的要来了；和57k 时候一样",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFY2ZlRHdEhiUkxtZjhhbzdoQlBlWXluWDhrdkQwTGNONVlUQWk2SXZ4TUtVdmxRZWM5ejJodVVoVHZwQk1XOURraS12R0xUbGRmVGgtQldveVhQQk1LTjFzQlhXSllmUW9oLUZGTHpOMUdwQU14d1R2VVRuQWZEMnRWMkV6NDRnVFFfdFp4TlpWWTJQQlZSeEhYcER2dVNuMHc0YlhjUVBVU0VDLWVyaQ?oc=5",
+   "time": "2026-12-29 11:23",
+   "ts": 1798514590000,
+   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -164,6 +164,15 @@
    "time": "2026-12-29 11:06",
    "ts": 1798513576000,
    "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "RootData 股票现货交易所榜单：Bitget、Binance、Gate 位列前三",
+   "url": "https://www.chaincatcher.com/article/2316040",
+   "time": "2026-12-29 11:00",
+   "ts": 1798513214000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -228,15 +237,6 @@
    "ts": 1798509899000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币量子暴露余额单周净降17万枚，仍有545.34万枚BTC公钥已上链",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OOTBfVWJFb0ZlMnlkMUlsWUFrOU1GOC1veHlXQ2c5SWdBMEtBazdkN0pSeWtuTm9Za1VfdUwzYjBmT0M3VWlRRmtSTTZNYk9ZTlFMdkZn?oc=5",
-   "time": "2026-12-29 09:54",
-   "ts": 1798509240000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
    "kind": "news"
   },
   {
