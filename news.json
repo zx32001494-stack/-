@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 04:26",
- "generatedAtMs": 1798575970366,
- "lastAttempt": "2026-12-30 04:26",
- "lastAttemptMs": 1798575970366,
+ "generatedAt": "2026-12-30 04:41",
+ "generatedAtMs": 1798576861062,
+ "lastAttempt": "2026-12-30 04:41",
+ "lastAttemptMs": 1798576861062,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 521
+   "count": 520
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 8,
-  "neutral": 14,
+  "bear": 9,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Bitcoin Drops Back Below $48,000 After U.S. Stocks Slide -- 2nd Update",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcnRDWWtmaGlsWlJSR2R4NFdibTNDeWhUODhuRmRBTExyUkhOaXlDdUhpVGl3NzFZeW1VV1h3SEVTT2JpclNodmE1aVloRDVOOGo1TWxxaTVaMDROa0NtNVZRdFpxRnJjRVpuRkZqRWpVUXVqZHJ0NEo3VDRrZGk2OFVHSnlnQTZ5UmRxU0hBUlYzVFNTaVBzLWNnQjhGRk1WaFVQdTgxcm0?oc=5",
+   "time": "2026-12-30 04:36",
+   "ts": 1798576616000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Glassnode：美国现货买盘支撑比特币价格维持在区间顶部附近",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ1A3RTRrY2JuRHFwSmcyWlI5SmFkQkkxZVdnNnhXMS1KaDBRd2hFcGpzTXJsVDlIVmVJRUJIdU51MGhGalM5d0UwaHRlaUI2YVJZbEcxbUhtV0Y1TDJYMDg2SzdxcDl2RjV4R2dFQnpCWmFvSHkwVVd6dUNfeHpWWlhrRnA5UGFPTnoyUjMzVXNlUzVw?oc=5",
+   "time": "2026-12-30 04:30",
+   "ts": 1798576200000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "阿联酋瞄准 1 月 1 日启动加密税务数据收集",
@@ -253,24 +271,6 @@
    "url": "https://www.chaincatcher.com/article/2316176",
    "time": "2026-12-30 01:03",
    "ts": 1798563839000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "两枚比特币转入被攻破地址后遭机器人抢夺，最终全部用于支付矿工费",
-   "url": "https://www.chaincatcher.com/article/2316173",
-   "time": "2026-12-30 01:01",
-   "ts": 1798563663000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "EigenLayer 为原生 ETH 再质押者开放永久退出通道",
-   "url": "https://www.chaincatcher.com/article/2316172",
-   "time": "2026-12-30 01:00",
-   "ts": 1798563629000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
