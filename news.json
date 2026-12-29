@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 17:41",
- "generatedAtMs": 1798537303015,
- "lastAttempt": "2026-12-29 17:41",
- "lastAttemptMs": 1798537303015,
+ "generatedAt": "2026-12-29 18:00",
+ "generatedAtMs": 1798538432847,
+ "lastAttempt": "2026-12-29 18:00",
+ "lastAttemptMs": 1798538432847,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 469
+   "count": 472
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Vitalik 支持提前推进以太坊共识层后量子迁移",
+   "url": "https://www.chaincatcher.com/article/2316097",
+   "time": "2026-12-29 17:53",
+   "ts": 1798538038000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币财库公司持仓规模超过美国现货 ETF",
+   "url": "https://www.chaincatcher.com/article/2316096",
+   "time": "2026-12-29 17:50",
+   "ts": 1798537826000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "以太坊拟于 1 月 7 日暂停验证者投票罚没",
    "url": "https://www.chaincatcher.com/article/2316092",
    "time": "2026-12-29 17:37",
@@ -146,6 +164,15 @@
    "time": "2026-12-29 17:35",
    "ts": 1798536934000,
    "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "美股盘前| 纳指期货反弹，黄金收复3600美元，白银升逾2%，比特币一度突破4.9万美元提供者Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sUks3Z21BdldsLVJkTmlyU1AzRExPempVTmUxdkFSZS1rMXVHMzg5QmVpUG9ZUkkzWlVXMzdsT3JqQnhyRV9GazgtbDlWc2dBei1oU3RpejQxMnY1bWN0ZmV6VlJIYUstOWhXOFhlR3c?oc=5",
+   "time": "2026-12-29 17:30",
+   "ts": 1798536600000,
+   "source": "Google News · 英为财情 Investing.com",
    "judge": "偏多",
    "kind": "news"
   },
@@ -245,33 +272,6 @@
    "time": "2026-12-29 16:28",
    "ts": 1798532935000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币 💀 死亡交叉。 上次出现这种情况时，比特币暴涨了近500%。🤯",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS3BTQndrV0NMdGJHandOOFFXalV1aE5lOG96cFlOMnRfVUczaTlZa1Vlem5rOWVHZmlCUFphOTI1YUQ4MkFxVjVJWXNKTDQ5MzRGeDF2M05QNFdjbzA3Tm5vNHk3aWlHdGx4d18xVlFNMkN3WGpEUDAyX0tHOEJJTjg1akNreFRkWnVsNXRqb0RLRk00MkpyU1RXOWZFT2ZFRnVXOUtrNkFqbF9BNFRXclN4WHZ2NmxrNG9zdXJyNWI3QQ?oc=5",
-   "time": "2026-12-29 16:21",
-   "ts": 1798532501000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "韩国国家情报院：朝鲜 2026 年窃取约 70 亿美元加密资产",
-   "url": "https://www.chaincatcher.com/article/2316075",
-   "time": "2026-12-29 16:08",
-   "ts": 1798531698000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "对话美股交易传奇索斯诺夫：预测明年 BTC 到7万、Coinbase 涨 50%，留足现金静待机会",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX3loNUJ6X2N1TGU0RU5HNHA5SHZ1MmdJdENTMXcta1VmamRicldxTDhOT25kR2l6S1JPcmtlOFhETGVSVUtWaWhoS3RWdlhYUDdGOUx4d2RTeXVqbjRvaEJxTXZuZ2xQcko3SjdMZ2hoSWxza0VfbVlJNFFrTjFxLUlEN0lyQ296QVhhMjBYTUdFUlE?oc=5",
-   "time": "2026-12-29 16:04",
-   "ts": 1798531475000,
-   "source": "Google News · 深潮TechFlow",
    "judge": "中性",
    "kind": "news"
   },
