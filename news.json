@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 00:31",
- "generatedAtMs": 1798561893407,
- "lastAttempt": "2026-12-30 00:31",
- "lastAttemptMs": 1798561893407,
+ "generatedAt": "2026-12-30 00:44",
+ "generatedAtMs": 1798562662799,
+ "lastAttempt": "2026-12-30 00:44",
+ "lastAttemptMs": 1798562662799,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 507
+   "count": 506
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 3,
   "bear": 7,
-  "neutral": 15,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ $Strategy (MSTR.US)$ 要反弹了",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPci1CUGd4RXZac2FQZTJBYks4cHp6dmxpZzRocnJZUGxvdXlvak1UbTVsS1c2QmoxR3Q5NHBaYzZCaXRLazgwamROV2ZoOE4tZHYySzVtMjItMEZuYnA1dmpBazFER084d0pxVDZmWXZaUUNBTG1TN3VoZ3REcjVxckxCYXMyaGJRRlFyc1BVeGhtV3JWNmhsVjBfRmlVcmVzQW9hT1o4OA?oc=5",
+   "time": "2026-12-30 00:37",
+   "ts": 1798562223000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "史诗级里程碑！比特币单日交易量首次突破100万笔，平均手续费仅约10美分",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBVallHOFFubkYtWGxkbEQtcW9QUDVIYTJ1QjlNS2JVcEF3V0FQNjBlRFMyVTNRSHNHLXlGX0V2YnQ5OVM4WEplUTln?oc=5",
+   "time": "2026-12-30 00:27",
+   "ts": 1798561677000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "Glassnode：比特币需站稳 5.1 万美元才算转强，美国现货买盘正承接回调",
@@ -245,24 +263,6 @@
    "time": "2026-12-29 22:45",
    "ts": 1798555500000,
    "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Metaplanet在日本开放比特币奖励信用卡注册",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOakVscEU2cWtJRGZSQ2hMUUJSSDgwZWhyclBzcm5LY29vRFN2cmtHQU5ZZno0RE1IM0VKM0ZtT19zeG9iMTJGLUV4ZzBZREx6OWhGZVpPUDIxRnJPVUxFR3RDLUJaUVBXRkpsM0w0ZFZCU0ZNSWZZMWRreWtRaDljbnlRUTZpWHpU?oc=5",
-   "time": "2026-12-29 22:40",
-   "ts": 1798555231000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "欧盟加密平台须于 1 月 8 日前清退不合规稳定币存量敞口",
-   "url": "https://www.chaincatcher.com/article/2316144",
-   "time": "2026-12-29 22:31",
-   "ts": 1798554717000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
