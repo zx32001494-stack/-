@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 16:40",
- "generatedAtMs": 1798533605464,
- "lastAttempt": "2026-12-29 16:40",
- "lastAttemptMs": 1798533605464,
+ "generatedAt": "2026-12-29 16:55",
+ "generatedAtMs": 1798534514308,
+ "lastAttempt": "2026-12-29 16:55",
+ "lastAttemptMs": 1798534514308,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 464
+   "count": 465
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
-  "bull": 5,
-  "bear": 3,
+  "overall": "偏空",
+  "bull": 3,
+  "bear": 5,
   "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "慢雾：巴西加密交易平台 Brasil Bitcoin 热钱包出现约 183 万美元可疑资金流出",
+   "url": "https://www.chaincatcher.com/article/2316082",
+   "time": "2026-12-29 16:52",
+   "ts": 1798534371000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币挖矿难度或迎历史首次年度下跌，矿工开始算“关机账”",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RQUYtLTZfemU5ZHVmcE15NXZOSkRGNGtsNVFVZ0g1TzF6MXJRLUVOeF93VHlLZnRpMWVUOGlxdkJxeWd6UnR5azR3?oc=5",
+   "time": "2026-12-29 16:50",
+   "ts": 1798534217000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：韩国加密企业反洗钱罚款达 6309 万美元，占百起执法案例罚款总额的 85.4%",
+   "url": "https://www.chaincatcher.com/article/2316081",
+   "time": "2026-12-29 16:49",
+   "ts": 1798534149000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
@@ -237,33 +264,6 @@
    "ts": 1798530047000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "PALM Economy 质押合约发生安全事件，已暂停质押服务",
-   "url": "https://www.chaincatcher.com/article/2316070",
-   "time": "2026-12-29 15:36",
-   "ts": 1798529814000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "三日吸金近 450M 美元，比特币 ETF 资金流入回暖",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSy1IZHB2blpSbTQwQ1hWOWVLc1ZHVE1kSUc1NnVUNnducUREdXBGSE1iOGNfUTdGenh6MF80UWhYMzEzMVFsclhyVHV3UlJHaUZ6emtqMVRtR2pRYmVVMWVUdEJEUFFhWXJuQUs5MEVNRnB4eG4yMDkwQzRoSWtES3FkUGwyZGZXRURsZ09UYw?oc=5",
-   "time": "2026-12-29 15:08",
-   "ts": 1798528087000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 现货量增74% 却难掩卖压，交易所流入创两年新高_期市动态",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAycDBnWmdSWnpCSjZUOE1zdVZsSDB2eFMwc1BXRVVUMkJCbVlhaWw2YVVVcGd0eTBCM0JQOGxRdW5wMW0yMkUwSnhQa3JYbTBxQUN4S2ZXci1BaFlZSjRZclptMzFqZDZCdzRVcVRB?oc=5",
-   "time": "2026-12-29 15:02",
-   "ts": 1798527728000,
-   "source": "Google News · 中金在线",
-   "judge": "偏多",
    "kind": "news"
   },
   {
