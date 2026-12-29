@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 17:30",
- "generatedAtMs": 1798536609090,
- "lastAttempt": "2026-12-29 17:30",
- "lastAttemptMs": 1798536609090,
+ "generatedAt": "2026-12-29 17:41",
+ "generatedAtMs": 1798537303015,
+ "lastAttempt": "2026-12-29 17:41",
+ "lastAttemptMs": 1798537303015,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 468
+   "count": 469
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 5,
-  "neutral": 10,
+  "bear": 6,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,39 @@
    "kind": "okx"
   },
   {
+   "title": "以太坊拟于 1 月 7 日暂停验证者投票罚没",
+   "url": "https://www.chaincatcher.com/article/2316092",
+   "time": "2026-12-29 17:37",
+   "ts": 1798537051000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币网络单日交易笔数首次突破 100 万笔",
+   "url": "https://www.chaincatcher.com/article/2316091",
+   "time": "2026-12-29 17:35",
+   "ts": 1798536934000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
    "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
    "time": "2026-12-29 17:17",
    "ts": 1798535877000,
    "source": "The Block",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "AI数学革命动摇币圈信仰，华尔街多头却押注“抗量子升级”点燃加密货币涨势_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4waVVUSDFESGFDcmhvQ3BoZTJLUVlrZTE4NnBkZjl3eG5GamtocUlId2x6bWtSd3pQcXRTLW9GOGRwNUZobWZCY0dsdTBPVERYYlJsQXJhUlMyeDlWNHdiag?oc=5",
+   "time": "2026-12-29 17:16",
+   "ts": 1798535773000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -245,33 +272,6 @@
    "time": "2026-12-29 16:04",
    "ts": 1798531475000,
    "source": "Google News · 深潮TechFlow",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Gala Games：以太坊上 GALA 转账已恢复，服务将分阶段重启",
-   "url": "https://www.chaincatcher.com/article/2316074",
-   "time": "2026-12-29 16:03",
-   "ts": 1798531418000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊价格预测：质押余额持续萎缩，ETH能否突破$1.63K？",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUFFBdHJDbzZZVkk5bXVad1R4LXJxMjRDSzV2cXQyUGs3NEExcDVTd0Zaa01nY3BlWFdJeWpROU1EUzlIZnFYbEN0bjhUc3pYN3pSRlJSTXB3M05TbFdESlYwSGNKZkdRc2RzV2VaU1hjS3BBeUFDZlJyZWtMc2xhSzVuR3N4RFRJN1J1V1FtSF9JNzlvNlJwdUlhSnZabUlDZXc?oc=5",
-   "time": "2026-12-29 15:59",
-   "ts": 1798531190000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "OKX 永续 ETH 在 1,551.00 美元挂出约 523.86 万美元买单，距现价约 0.18%",
-   "url": "https://www.chaincatcher.com/article/2316073",
-   "time": "2026-12-29 15:57",
-   "ts": 1798531062000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
