@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 02:32",
- "generatedAtMs": 1798569143880,
- "lastAttempt": "2026-12-30 02:32",
- "lastAttemptMs": 1798569143880,
+ "generatedAt": "2026-12-30 02:42",
+ "generatedAtMs": 1798569751311,
+ "lastAttempt": "2026-12-30 02:42",
+ "lastAttemptMs": 1798569751311,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 520
+   "count": 521
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 7,
+  "bull": 2,
+  "bear": 8,
   "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "法官暂停 CFTC 对单一股票永续合约的批准",
+   "url": "https://www.chaincatcher.com/article/2316185",
+   "time": "2026-12-30 02:35",
+   "ts": 1798569349000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "数据：LINK 巨鲸向 Coinbase Prime 转入约 59.8 万枚 LINK",
@@ -264,15 +273,6 @@
    "ts": 1798562040000,
    "source": "Google News · Traders Union",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "史诗级里程碑！比特币单日交易量首次突破100万笔，平均手续费仅约10美分",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBVallHOFFubkYtWGxkbEQtcW9QUDVIYTJ1QjlNS2JVcEF3V0FQNjBlRFMyVTNRSHNHLXlGX0V2YnQ5OVM4WEplUTln?oc=5",
-   "time": "2026-12-30 00:27",
-   "ts": 1798561677000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏多",
    "kind": "news"
   },
   {
