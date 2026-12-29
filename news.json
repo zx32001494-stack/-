@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 16:01",
- "generatedAtMs": 1798531264745,
- "lastAttempt": "2026-12-29 16:01",
- "lastAttemptMs": 1798531264745,
+ "generatedAt": "2026-12-29 16:12",
+ "generatedAtMs": 1798531968892,
+ "lastAttempt": "2026-12-29 16:12",
+ "lastAttemptMs": 1798531968892,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 461
+   "count": 463
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "韩国国家情报院：朝鲜 2026 年窃取约 70 亿美元加密资产",
+   "url": "https://www.chaincatcher.com/article/2316075",
+   "time": "2026-12-29 16:08",
+   "ts": 1798531698000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "对话美股交易传奇索斯诺夫：预测明年 BTC 到7万、Coinbase 涨 50%，留足现金静待机会",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX3loNUJ6X2N1TGU0RU5HNHA5SHZ1MmdJdENTMXcta1VmamRicldxTDhOT25kR2l6S1JPcmtlOFhETGVSVUtWaWhoS3RWdlhYUDdGOUx4d2RTeXVqbjRvaEJxTXZuZ2xQcko3SjdMZ2hoSWxza0VfbVlJNFFrTjFxLUlEN0lyQ296QVhhMjBYTUdFUlE?oc=5",
+   "time": "2026-12-29 16:04",
+   "ts": 1798531475000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Gala Games：以太坊上 GALA 转账已恢复，服务将分阶段重启",
+   "url": "https://www.chaincatcher.com/article/2316074",
+   "time": "2026-12-29 16:03",
+   "ts": 1798531418000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "OKX 永续 ETH 在 1,551.00 美元挂出约 523.86 万美元买单，距现价约 0.18%",
    "url": "https://www.chaincatcher.com/article/2316073",
    "time": "2026-12-29 15:57",
@@ -228,33 +255,6 @@
    "ts": 1798525183000,
    "source": "Google News · Traders Union",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：监测到 3,074.94 万 USDT 转入 Binance",
-   "url": "https://www.chaincatcher.com/article/2316061",
-   "time": "2026-12-29 14:18",
-   "ts": 1798525085000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$ $Strategy (MSTR.US)$ 拉盘前的 节奏、52k",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU2N1N09KSzRVT2lfTFB2eWJRU3hOM1JOUVBmWktCNWVTSFM2YTA4Q3RGWENjSmZFOEVsdUVZR2hSY3ZlTFplX3VTM1ZMV0Y4c292NWdEOS1BLTBiNktTb1dLSWIzc3ZJYUZZR1B5YVRlRnhfdXFVWXhJdlVmZWdMUDlmMnhDTzBiNHlvZHh5eDVaYk5QS3MyNzlIVUgxcjkyVnJTS3Qyejc0cDJCUmdEV2pB?oc=5",
-   "time": "2026-12-29 14:09",
-   "ts": 1798524546000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币安将调整多币种 U 本位永续合约杠杆与保证金",
-   "url": "https://www.chaincatcher.com/article/2316060",
-   "time": "2026-12-29 14:08",
-   "ts": 1798524511000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
