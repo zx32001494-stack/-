@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 12:30",
- "generatedAtMs": 1798518607371,
- "lastAttempt": "2026-12-29 12:30",
- "lastAttemptMs": 1798518607371,
+ "generatedAt": "2026-12-29 12:42",
+ "generatedAtMs": 1798519322275,
+ "lastAttempt": "2026-12-29 12:42",
+ "lastAttemptMs": 1798519322275,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+   "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+   "time": "2026-12-29 12:36",
+   "ts": 1798519012000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "ETH 近端卖盘更厚，Binance 现货卖盘 951.85 万美元，比买盘多 290.01 万美元",
@@ -282,15 +291,6 @@
    "ts": 1798491372000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-   "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-29 03:40",
-   "ts": 1798486806000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
