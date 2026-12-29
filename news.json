@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 08:40",
- "generatedAtMs": 1798504837029,
- "lastAttempt": "2026-12-29 08:40",
- "lastAttemptMs": 1798504837029,
+ "generatedAt": "2026-12-29 08:50",
+ "generatedAtMs": 1798505441521,
+ "lastAttempt": "2026-12-29 08:50",
+ "lastAttemptMs": 1798505441521,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 454
+   "count": 458
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 7,
-  "neutral": 14,
+  "bear": 6,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "美股盘后多只个股普涨，微策略涨 1%，Coinbase 涨 0.6%",
+   "url": "https://www.chaincatcher.com/article/2316003",
+   "time": "2026-12-29 08:42",
+   "ts": 1798504970000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Michael Saylor：Strategy 优先股 STRC 过去一年回报率达 11.2%",
@@ -264,15 +273,6 @@
    "ts": 1798495147000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币熊市达425天创史上最长纪录，市场对触底信号现分歧",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc01JTkRRNkdYWE5FMVR2c2JRVF9RSmpKc2FhUHlXSndMX01ka1M5Y1c0WE5hMEdxY1JiWHlDVDRSemFyc1RuOXJWdVRIMXctQ05LNm1TTnRTb2dNZkxhSmNOSVpzTlVuX044dGtHLW9OWnp2TUI2ODFzbEkwNTg4VzQwdWw5TnVpU1dfZ29NYmNVeTYtY3c?oc=5",
-   "time": "2026-12-29 05:21",
-   "ts": 1798492919000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
    "kind": "news"
   },
   {
