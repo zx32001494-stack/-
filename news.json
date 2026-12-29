@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29 09:57",
- "generatedAtMs": 1798509461445,
- "lastAttempt": "2026-12-29 09:57",
- "lastAttemptMs": 1798509461445,
+ "generatedAt": "2026-12-29 10:07",
+ "generatedAtMs": 1798510065813,
+ "lastAttempt": "2026-12-29 10:07",
+ "lastAttemptMs": 1798510065813,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 462
+   "count": 461
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 10,
-  "neutral": 14,
+  "bear": 11,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Bitget UEX 日报｜美军空袭古巴，黄金跌破3,600美元，Mt. Gox关联钱包转出逾3.4万枚BTC（2026年12月29日） | Bitget 资讯",
+   "url": "https://www.chaincatcher.com/article/2316022",
+   "time": "2026-12-29 10:04",
+   "ts": 1798509899000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币量子暴露余额单周净降17万枚，仍有545.34万枚BTC公钥已上链",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OOTBfVWJFb0ZlMnlkMUlsWUFrOU1GOC1veHlXQ2c5SWdBMEtBazdkN0pSeWtuTm9Za1VfdUwzYjBmT0M3VWlRRmtSTTZNYk9ZTlFMdkZn?oc=5",
+   "time": "2026-12-29 09:54",
+   "ts": 1798509240000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "SEC 修订资本规则：证券账户将纳入比特币与代币化股票",
@@ -240,29 +258,11 @@
    "kind": "news"
   },
   {
-   "title": "Michael Saylor：Strategy 优先股 STRC 过去一年回报率达 11.2%",
-   "url": "https://www.chaincatcher.com/article/2315994",
-   "time": "2026-12-29 08:27",
-   "ts": 1798504052000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
    "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-29 08:20",
    "ts": 1798503645000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "俄罗斯总统普京签署加密挖矿刑事处罚法案：明年 1 月 8 日起生效",
-   "url": "https://www.chaincatcher.com/article/2315991",
-   "time": "2026-12-29 08:18",
-   "ts": 1798503537000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
