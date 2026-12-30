@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 03:38",
- "generatedAtMs": 1798659495028,
- "lastAttempt": "2026-12-31 03:38",
- "lastAttemptMs": 1798659495028,
+ "generatedAt": "2026-12-31 03:48",
+ "generatedAtMs": 1798660099432,
+ "lastAttempt": "2026-12-31 03:48",
+ "lastAttemptMs": 1798660099432,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 4,
-  "neutral": 16,
+  "bear": 5,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -168,6 +168,15 @@
    "kind": "news"
   },
   {
+   "title": "CME法律挑战或迫使Coinbase为美国比特币永续合约业务寻找新清算机构",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03aGF1NnZ4WFRtRUpTUS15TzRELTdTQ19UOWo3R1ZSUW9weVo2LVNQSzdaMGFrS2JiX25Bc3c2WE9vRV9yX2hvTXc0ZGN6bGNU?oc=5",
+   "time": "2026-12-31 02:52",
+   "ts": 1798656735000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "联邦法官叫停CFTC个股永续合约批准",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFprZ1ZqWXpBYUM5ZE16bFdDN3BUWWJ3Z3ZTX2FPSTl6eGRETTFQZTE5UFg1RWRHbW53X1lSaXRYVnVMMUR2MFJtSlhEQ0V2S3hoejk3M1A5cEJzZXBQeFVHM3Axd21IbTZoWDR6LUpSODdBNXpYa2xNSUNKcFZBdzlYTUpnNmpOZl9nV3hiRnNybmxUbHdfUGQ3WjEydW9wcEozcG9sd25IZDM5NjYtUw?oc=5",
    "time": "2026-12-31 02:48",
@@ -263,15 +272,6 @@
    "time": "2026-12-31 00:20",
    "ts": 1798647651000,
    "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Vitalik：以太坊执行层升级原生 PQAI 安全账户提案大幅更新，基于 EIP-8141",
-   "url": "https://www.chaincatcher.com/article/2316373",
-   "time": "2026-12-31 00:02",
-   "ts": 1798646570000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
