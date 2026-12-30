@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 17:59",
- "generatedAtMs": 1798624777347,
- "lastAttempt": "2026-12-30 17:59",
- "lastAttemptMs": 1798624777347,
+ "generatedAt": "2026-12-30 18:09",
+ "generatedAtMs": 1798625381710,
+ "lastAttempt": "2026-12-30 18:09",
+ "lastAttemptMs": 1798625381710,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 562
+   "count": 565
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,14 +33,23 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 5,
-  "bear": 6,
-  "neutral": 11,
+  "overall": "偏空",
+  "bull": 3,
+  "bear": 5,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
+  {
+   "title": "欧易关于 SOPH、LRC 现货下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-soph-and-lrc-spot-trading-pairs",
+   "time": "2026-12-30 18:01",
+   "ts": 1798624901372,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
   {
    "title": "欧易关于现货及合约交易吃单费率调整的公告",
    "url": "https://www.okx.com/zh-hans/help/advance-notice-spot-and-futures-trading-taker-fee",
@@ -123,13 +132,40 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ZENT、DEGEN、SCR 现货下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
-   "time": "2026-12-24 10:58",
-   "ts": 1798081103726,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
+   "title": "2026 年波场 TRON 生态“三级跳”：稳定币逆势扩容，DeFi 收入集体反哺通缩，AI 新引擎破圈增长",
+   "url": "https://www.chaincatcher.com/article/2316321",
+   "time": "2026-12-30 18:01",
+   "ts": 1798624889000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+   "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 18:01",
+   "ts": 1798624866000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Capital Group 2026 年以来增持 Strategy 股票 77%，持股价值约 23.3 亿美元",
+   "url": "https://www.chaincatcher.com/article/2316320",
+   "time": "2026-12-30 17:58",
+   "ts": 1798624691000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "币安将此前受影响的热钱包资产转移至新钱包，涉及 ETH、Base、Arbitrum 等网络",
+   "url": "https://www.chaincatcher.com/article/2316319",
+   "time": "2026-12-30 17:55",
+   "ts": 1798624557000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Coinbase 暂停 TAO 交易及质押服务，相关充提功能出现延迟",
@@ -249,48 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "数据：过去 24h Binance 净流入 1.59 亿 USDT",
-   "url": "https://www.chaincatcher.com/article/2316292",
-   "time": "2026-12-30 15:38",
-   "ts": 1798616284000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "2026 比特币财库大洗牌：Strategy 放缓增持，Strive 下半年反超",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU1hHUmljcFNITW5YdTBCeEp1NDk3V3htX0k2enNHaXJtMXhWXzFKZUlKTHVGUzVLOGVoaml3NFJXVHFydDNMbWZFdHFzSkN3bmVib25wTF9lQUg4MkJ6TVBvMUxKcFZkUWZKOGNtMl9FSmlZakZkZnpCRDZFcjMwM1BiVQ?oc=5",
-   "time": "2026-12-30 15:28",
-   "ts": 1798615735000,
-   "source": "Google News · 新浪网",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "MARA 基金会：近期中型巨鲸增持约 11.7 万枚 BTC，可能主要源于量子安全钱包迁移",
-   "url": "https://www.chaincatcher.com/article/2316291",
-   "time": "2026-12-30 15:23",
-   "ts": 1798615433000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 14:00",
    "ts": 1798610400000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 11:58",
-   "ts": 1798603096000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
