@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 06:11",
- "generatedAtMs": 1798668662587,
- "lastAttempt": "2026-12-31 06:11",
- "lastAttemptMs": 1798668662587,
+ "generatedAt": "2026-12-31 06:29",
+ "generatedAtMs": 1798669760194,
+ "lastAttempt": "2026-12-31 06:29",
+ "lastAttemptMs": 1798669760194,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 618
+   "count": 619
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 5,
-  "neutral": 14,
+  "bear": 4,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,38 @@
    "kind": "okx"
   },
   {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-31 06:19",
+   "ts": 1798669194000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "研究者公布 Patoshi 区块清单，估算未花费奖励超 112 万枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2316405",
+   "time": "2026-12-31 06:13",
+   "ts": 1798668826000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
    "time": "2026-12-31 06:00",
    "ts": 1798668042000,
    "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美联储会议纪要显示可能进一步加息，比特币变动不大",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlVKenZyemFTZzY5UERkVThqV01paXdQVGFJRjF6QUhPVEo2Mjc1MmQyajNsaVNuU1RFNmh5WDI4bVdTQ2o4X3VXaGVUX1ZYU2licUo0NVNrQ3Q3cWRHQ01sLXp3QzdiaXE5Z3htWDhFM3lsbHpqU3ppQ2kxakVYLXhjLTl3ejVVcjRKdXEwekg0eVkzc1RKalBn?oc=5",
+   "time": "2026-12-31 06:00",
+   "ts": 1798668023000,
+   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
@@ -156,6 +183,15 @@
    "ts": 1798667392000,
    "source": "Google News · 富途牛牛",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "CryptoQuant分析师：比特币市场陷入净未实现亏损",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT3hYd0k1OWQzTWR2RDdCT3FhNk9HcWdQRk15Y3BZQnBiVEV6VTFVbGJfRHdXNjZfV3JlNzN3RmRfZHJWSVV2MzVXc2pKSTRQYWRfR0dVN2c3dW44bVhROGZiSUZJLVVtY282QzEwYzREREJ6a3pCNEwtMUh0SnJYRkNn?oc=5",
+   "time": "2026-12-31 05:48",
+   "ts": 1798667297000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -249,46 +285,10 @@
    "kind": "news"
   },
   {
-   "title": "数据：累计获 5916 万美元 USDC 利息，Hyperliquid 在 AQAv2 下再获 1375 万美元",
-   "url": "https://www.chaincatcher.com/article/2316397",
-   "time": "2026-12-31 03:18",
-   "ts": 1798658328000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
    "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 03:09",
    "ts": 1798657785000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CME法律挑战或迫使Coinbase为美国比特币永续合约业务寻找新清算机构",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03aGF1NnZ4WFRtRUpTUS15TzRELTdTQ19UOWo3R1ZSUW9weVo2LVNQSzdaMGFrS2JiX25Bc3c2WE9vRV9yX2hvTXc0ZGN6bGNU?oc=5",
-   "time": "2026-12-31 02:52",
-   "ts": 1798656735000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币挺过“归零”恐慌，策略师称已触底",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObzU2ZVdqU1MySllMVFRsQU96MUp2ZXVEVS0xcHdlY2NfN1k2di1vREVYdmRjMGVtMXFwUkVzcFBfVmVzSG5XSkRlalg1US12S1NobVc3SVF0VGZhTGtjbXdXUVlYYTd3OUZFWElhRVdBSE1PV2w3LW9tRFdJRXpXd09uTnhLbmxRdVRIY3BaYkU3aHVzQklXU0pEYW50VktzY1paR1diWU91N2dH?oc=5",
-   "time": "2026-12-31 02:16",
-   "ts": 1798654595000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-   "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-31 00:21",
-   "ts": 1798647692000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
