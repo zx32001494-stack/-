@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 09:00",
- "generatedAtMs": 1798592435330,
- "lastAttempt": "2026-12-30 09:00",
- "lastAttemptMs": 1798592435330,
+ "generatedAt": "2026-12-30 09:10",
+ "generatedAtMs": 1798593054037,
+ "lastAttempt": "2026-12-30 09:10",
+ "lastAttemptMs": 1798593054037,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 538
+   "count": 541
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 5,
-  "neutral": 13,
+  "bear": 4,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Glassnode 周报：比特币跌至历史深度折价区间，5.1 万美元成市场反转关键",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW5QRmdBajhJYWJSUGhZV203bVhEaWtOeTNMdzVtV3ZKNDlpMkY3VVZhc3NoOXJDcTJpdnU1Z0R2UUZ6QmVWdzBsNC1FX2g5R3M2NWhDbFNpbHNRVWZxb0NQTkVXUEZCS2VGWFlYUWhGMWl6akdENV9FM0J4WTRJNDE2UWRFdkI2VnhoaW9lVUZFcm5saFM5cjFzZGJnVEtzRlE?oc=5",
+   "time": "2026-12-30 09:07",
+   "ts": 1798592836000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "委内瑞拉取消大额财富税：要求部分纳税人申报比特币和稳定币",
+   "url": "https://www.chaincatcher.com/article/2316222",
+   "time": "2026-12-30 09:05",
+   "ts": 1798592748000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Glassnode：贝莱德 IBIT 期权交易量已接近整个加密期权市场",
    "url": "https://www.chaincatcher.com/article/2316218",
    "time": "2026-12-30 08:52",
@@ -173,6 +191,15 @@
    "time": "2026-12-30 08:25",
    "ts": 1798590331000,
    "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "巴西比特币被盗案损失达670万美元，首次警报后存款仍持续流入",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOU9iNGlDZ0ViR08xZTNyMWFOQ3ZZTUpVdjhPTGdSVTVkdEU4RHVTYnR1VDZWNi1ocUFRZzFTZFcwVjJDUmlHajhlOHpVcldRZk1WVHc5bHViTWZwNk16OE5lSXNWNFp4T1pwajZLM3pfYjFkeGxtdkJCZllWekVWSg?oc=5",
+   "time": "2026-12-30 08:15",
+   "ts": 1798589725000,
+   "source": "Google News · Cryptopolitan",
    "judge": "中性",
    "kind": "news"
   },
@@ -227,33 +254,6 @@
    "time": "2026-12-30 07:54",
    "ts": 1798588440000,
    "source": "Google News · 吴说",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 高管：中本聪真实持币量或被低估",
-   "url": "https://www.chaincatcher.com/article/2316193",
-   "time": "2026-12-30 07:53",
-   "ts": 1798588434000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币暴跌后最大威胁或刚开始！量子安全疑虑恐令机构却步，加密复苏添变数_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82OERRZjlZZlZPQjZ4ekpWNV82RGppd0c0WmFKeDJYT3dlS2FjTVliR1NPZGdZTU5NTVZHNEVJTVRFRmYwLTVDNEV0X1dQQjctZTVYWFNubWM1ek4wa2lUOQ?oc=5",
-   "time": "2026-12-30 07:34",
-   "ts": 1798587274000,
-   "source": "Google News · 证券之星",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Scaramucci 反驳 Taleb：比特币非庞氏骗局，固定供应上限 2100 万",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9EVERvX2NIazdtMmxodnNsZk03RmU5NlRWU0lwR1lhRlJkeVFlLTA4QkFiR21XQnZick0zVm1iMDJ1cGNiQktSWkNB?oc=5",
-   "time": "2026-12-30 07:21",
-   "ts": 1798586479000,
-   "source": "Google News · 区块周刊BlockWeeks",
    "judge": "中性",
    "kind": "news"
   },
