@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 11:14",
- "generatedAtMs": 1798600473318,
- "lastAttempt": "2026-12-30 11:14",
- "lastAttemptMs": 1798600473318,
+ "generatedAt": "2026-12-30 11:29",
+ "generatedAtMs": 1798601365534,
+ "lastAttempt": "2026-12-30 11:29",
+ "lastAttemptMs": 1798601365534,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 3,
   "bear": 8,
-  "neutral": 13,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Coinbase 公布圣诞被盗调查，Solana 充值漏洞致损失 8750 万美元",
+   "url": "https://www.chaincatcher.com/article/2316251",
+   "time": "2026-12-30 11:19",
+   "ts": 1798600762000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin Holds Above $48,000 as Market Awaits Breakout -- Market Talk",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2UxSkVXdTJJdWNIRFBwOHEwWGdUc2thWjg5TmV5TTM1ZXdDZVlsSVlHTks4a0pXaEgyWHN0UzFybENJdEMyNjhsRVVwRE5hX0dKV25UT2ZaSVBfYVVsMkNLcUF6WWN0UjlwNmpSUF9YX2czVmZ5RVVHSWtKcGdxUGppZ0FQRzl2WjRneUREenQ3X3ZrcmltNGkzYnpSSmRaZFNLcFpB?oc=5",
+   "time": "2026-12-30 11:18",
+   "ts": 1798600680000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "RootData 股票衍生品交易所榜单：Binance、OKX、Gate 位列前三",
+   "url": "https://www.chaincatcher.com/article/2316242",
+   "time": "2026-12-30 11:11",
+   "ts": 1798600309000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "RootData：FOLKS 将于一周后解锁价值约 250 万美元的代币",
@@ -226,33 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2316222",
    "time": "2026-12-30 09:05",
    "ts": 1798592748000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Curve 从 2023 年遭攻击的旧版 CRV/ETH 池中取回 33 ETH 并转入 DAO 金库",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5JTTY2TVlUWkpCYXVvWDRpa2hEN05Ubk50UUVhQy1PcnpxUjl0T0E3LU9OaTZSSmJaUldn?oc=5",
-   "time": "2026-12-30 08:53",
-   "ts": 1798591980000,
-   "source": "Google News · Howl.Link",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode：贝莱德 IBIT 期权交易量已接近整个加密期权市场",
-   "url": "https://www.chaincatcher.com/article/2316218",
-   "time": "2026-12-30 08:52",
-   "ts": 1798591965000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "巴西央行：将于 2027 年 1 月 1 日起实施加密资产转账 24 小时延迟机制",
-   "url": "https://www.chaincatcher.com/article/2316213",
-   "time": "2026-12-30 08:36",
-   "ts": 1798591008000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
