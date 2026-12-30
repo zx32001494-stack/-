@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 07:27",
- "generatedAtMs": 1798673227092,
- "lastAttempt": "2026-12-31 07:27",
- "lastAttemptMs": 1798673227092,
+ "generatedAt": "2026-12-31 07:42",
+ "generatedAtMs": 1798674147074,
+ "lastAttempt": "2026-12-31 07:42",
+ "lastAttemptMs": 1798674147074,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 1,
-  "bear": 5,
-  "neutral": 15,
+  "overall": "中性",
+  "bull": 2,
+  "bear": 3,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "Coinbase 2026年要点：股票交易、裁员700人以及7.19亿美元利润反弹",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU004ekNMUGFYa1RCVVR0YjFDbXh5Y0lxZXJYVU9LNkU2X19KMHZPZ0ozbWJoQldjMnI4UFdVQkZ2Y2d3aHFvLWZJTEJnWlY1LUI2QmxNRGVybTJOUFMxYnZFczJLZ0gwVG0zZkFfQjBqcnY0S0dDYkMzVl95cHhsM2hsVVlMdWd4ZDhKY2hDRko2bW1yZG40VUxPeVVhNWZjb2pQbTVTQk82cWdNZ3lfWGx2ZVhJQlJNQVZCc2REcHcwZVVFdGRVR3F2V0dJTkMwb0Jr?oc=5",
+   "time": "2026-12-31 07:38",
+   "ts": 1798673890000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 突破 50000 美元",
+   "url": "https://www.chaincatcher.com/article/2316410",
+   "time": "2026-12-31 07:37",
+   "ts": 1798673858000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "美股、黄金、比特币在组合里各扮演什么角色？",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVWU1TzNJc2NzZERWUDNTV0RzalBZc3J3eVNFYlVNek5IMVY1N1dCc21yXzlFWmdoUWQxbTlzUEVJRElzb055MGM3bmZsSi1TWUM1RV94SEM4Q3V1SDN3ZVRHSFhoVVlGb1ltc3VkZ1VRQzhJT0xCWi05dzhFOE9TV3BnQXI?oc=5",
+   "time": "2026-12-31 07:32",
+   "ts": 1798673527000,
+   "source": "Google News · 新浪网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "CryptoQuant：2027 年比特币高点或在 7.4 万至 9.9 万美元",
+   "url": "https://www.chaincatcher.com/article/2316408",
+   "time": "2026-12-31 07:28",
+   "ts": 1798673329000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "US agencies name cryptographic algorithms at risk from AI advances",
+   "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-31 07:26",
+   "ts": 1798673218000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币今年以来跌幅超过四成 有专家料明年或低见2.5万美元",
    "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQU0xpLTk4UG1LUXVya2lYSGxSekpoZnFUTmVRVUNqMXA0V3RMZmJ5VnVZZURfVmplN1VWc0RuOW15V1M3N21EWXprN3dUUHVtdjd3ZVNURmdfQ2JpTFBEMGdxVTBwNDZNTV9nWUNwc2htdHZjbzc2Rks5ZTM3QUhBbVI2a3NBYmsxdS1qeXpUMEM3TXBTNmpPTDJCdnVnU1hzbFVreU4zRW9GY25wS2dyQ1dRV2JmSVBFcXN2ekp6em1zNHdnTTZ0YzhxdlRhS0d1UjJRREZ4NjA5cXZMUWN2WkNfZi1oRDR1YmctRzB3dzV3eGxJQTE2NlV0MjEzREVKR3BDSTRfZzRKVnJYakpQUlJqamhzb0NUWE9YbUlFVWlaZ1lYWE40cTFGLWJHSFlranA5RzZ2MkxQNUpNaUZXcG1pQ2JQT09ISTg2NFVDbHo3SXlnaUlIcF9VdDN4QVlyWnhMMktYNXVlaERRRjgzMmhkaGg3Zw?oc=5",
    "time": "2026-12-31 07:05",
@@ -213,15 +258,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币开发者更新初始Waystone昆腾升级提案，“粗略共识”在望",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdWVhTklUajBLRmVlVkwwNUlsOG9vdjU5NjlmUkRtX1VuektPUThhQklUejB4SkJJc2JDcUxjdDBBaUJWUENRMk1TbWhISktXb3dIS285dnAtdkNPQUR5QWxrX2FyVk01TXRMRzd2MEN4WUZZTm04TjRLTC1KcDVHWDlYVnh3SC10RzIzSkZkeEQ1cTJlbjdKbUh0VTdmaUlBWXdUNHdoZFF6UEhTWmQw?oc=5",
-   "time": "2026-12-31 05:49",
-   "ts": 1798667392000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "CryptoQuant分析师：比特币市场陷入净未实现亏损",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT3hYd0k1OWQzTWR2RDdCT3FhNk9HcWdQRk15Y3BZQnBiVEV6VTFVbGJfRHdXNjZfV3JlNzN3RmRfZHJWSVV2MzVXc2pKSTRQYWRfR0dVN2c3dW44bVhROGZiSUZJLVVtY282QzEwYzREREJ6a3pCNEwtMUh0SnJYRkNn?oc=5",
    "time": "2026-12-31 05:48",
@@ -240,57 +276,21 @@
    "kind": "news"
   },
   {
+   "title": "比特币开发者更新初始Waystone昆腾升级提案，“粗略共识”在望",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1ptUWhsTWRaeTYtS251WU9WNmtUQkZPbk90eEtxRm05Z0RvMmxOOVAwRF93WUVhMUFRVzRGc1ZreGpZYlVKU3g5U2NGY1Q4WGUtS0xlaTJrLXIya1VxS0FvZHU4TExobXB2Z2tvc2EyTV9BZGl2d1BHMlN6dElGa0UxLUJ3X0drelFDam9taGV4SWJuN2U0eFRvWWZzUHdER29ucjQ1dXJDbUNLWl8xSkhpeFQtb043Snlz?oc=5",
+   "time": "2026-12-31 05:43",
+   "ts": 1798666983000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币开发者更新 Waystone 抗量子升级初版提案，“大致共识”有望达成",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZUQ5NzU3RE1OQVV5bkZKLS1kSTJYS3ZjTzVMRnhZLWRxaEpIdXNpRTZyOGRVOENEcUZ5U0JMeUdOcFRVa29Zb0J0RGRlRnFqMEJjZmhEUFZyUDlFQ2JCTmRUQ2kyRkJhRzN5dmRIMWc5R1ZZdFhTTm02MGRfSGpQTExVMXloWmx2d1RQRkFaOTZ3T2d5SmNSVW9SZk9aaEdVcU5MWWg4T0RlSEFqNjJqZzFSWkNLaXVER3lXNC1zZ3FsRXpESzBVZE94dU9VX2ptMkhzUE5mOUh2QQ?oc=5",
    "time": "2026-12-31 05:43",
    "ts": 1798666983000,
    "source": "Google News · CoinDesk",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Asiastrategy：与Salt Blockchain签署谅解备忘录，开展比特币抵押借",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTkdabXZkcGJEbzBUdFlmemVPVnJSM09lNGhrR2pCZC1PSTRkMm9va1Q5OEFRNTFZRXZZQVpBV0NleFJad3hnd1FfVWpkYzZmMEcybkN0TmpmNGVUa2VjcmxQRDFaT1N3anFPU0pqTHZERjMxZm4tZGxJR2tKSWxkOV9BQTd6WWJLbWFQZ0ZzRkMxX1FkNXdJYlJENGNBOXhaRkZFUnVzR1lMNkF3SDRTMW4wUDhHX0xSRzJ4YUR6RXJqWFcxUFFSYg?oc=5",
-   "time": "2026-12-31 05:02",
-   "ts": 1798664544000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Waystone 草案保留比特币现有 Schnorr 签名方案",
-   "url": "https://www.chaincatcher.com/article/2316399",
-   "time": "2026-12-31 05:00",
-   "ts": 1798664436000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：多个代币出现冲高回落，BANANA 24 小时跌超 38%",
-   "url": "https://www.chaincatcher.com/article/2316398",
-   "time": "2026-12-31 04:30",
-   "ts": 1798662616000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-   "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-31 04:04",
-   "ts": 1798661065000,
-   "source": "Cointelegraph",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "加密货币清算金额达2.41亿美元，比特币和以太坊居首",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY2N5OGUyaWI2UThmd2pjbG9tWUdtWmFOVlUyODdlcXUtZ204cTRpRVBUYThaM09TV1hvdVhydzVRRG5UWW1WMlRJd0Z1WVZVbTQ5d1dKLWphTzFsTEVrVlNMcXVpU3J1ZkpjeFp0TmxZSm1PQ2ZXRjQxSjRrSmRjSGZSZ2lLYU5WTndTcmYxcHROMkY4MG5yVg?oc=5",
-   "time": "2026-12-31 04:00",
-   "ts": 1798660800000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
