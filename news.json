@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 05:05",
- "generatedAtMs": 1798664711740,
- "lastAttempt": "2026-12-31 05:05",
- "lastAttemptMs": 1798664711740,
+ "generatedAt": "2026-12-31 05:15",
+ "generatedAtMs": 1798665316242,
+ "lastAttempt": "2026-12-31 05:15",
+ "lastAttemptMs": 1798665316242,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 6,
-  "neutral": 13,
+  "bear": 5,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Asiastrategy：与Salt Blockchain签署谅解备忘录，开展比特币抵押借",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTkdabXZkcGJEbzBUdFlmemVPVnJSM09lNGhrR2pCZC1PSTRkMm9va1Q5OEFRNTFZRXZZQVpBV0NleFJad3hnd1FfVWpkYzZmMEcybkN0TmpmNGVUa2VjcmxQRDFaT1N3anFPU0pqTHZERjMxZm4tZGxJR2tKSWxkOV9BQTd6WWJLbWFQZ0ZzRkMxX1FkNXdJYlJENGNBOXhaRkZFUnVzR1lMNkF3SDRTMW4wUDhHX0xSRzJ4YUR6RXJqWFcxUFFSYg?oc=5",
+   "time": "2026-12-31 05:02",
+   "ts": 1798664544000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Waystone 草案保留比特币现有 Schnorr 签名方案",
@@ -264,15 +273,6 @@
    "ts": 1798652854000,
    "source": "Google News · Moomoo",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Frankencoin 警告 72 个以太坊地址对 ZCHF 存在无限额度授权",
-   "url": "https://www.chaincatcher.com/article/2316378",
-   "time": "2026-12-31 01:15",
-   "ts": 1798650939000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
