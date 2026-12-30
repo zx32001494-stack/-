@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 18:09",
- "generatedAtMs": 1798625381710,
- "lastAttempt": "2026-12-30 18:09",
- "lastAttemptMs": 1798625381710,
+ "generatedAt": "2026-12-30 18:25",
+ "generatedAtMs": 1798626304947,
+ "lastAttempt": "2026-12-30 18:25",
+ "lastAttemptMs": 1798626304947,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 565
+   "count": 564
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "自1月7日起，以太坊验证者即使保持在线，也可能错失区块奖励",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcGs5QkpBYVBtTVpsMDJTb1lGUlBsY2luUzlkR3kxZlhnQUhUOTF1Rm00ZHhzaGhBRDFQdDlVMWNycDlPLVNjZ1UzZ3lJTmQ1aGUxS2R6aEZQX09WeGd6WE4wLTF2S2ppZWdqYkM3cUxtVHBBYTByT05qUV9tWkhzQ2JhT1IwSFVFd3VsVDN0N05lU2tUWmphb2ZwRG9kSWZfSTlROTQtMmtWUURFbUlGMW83X3gwWnN0N1ZLdVVEcURyUmlNVDktZGVDTUltM1FpNXdvbUxNM1FPQTNf?oc=5",
+   "time": "2026-12-30 18:19",
+   "ts": 1798625967000,
+   "source": "Google News · WEEX",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "2026 年波场 TRON 生态“三级跳”：稳定币逆势扩容，DeFi 收入集体反哺通缩，AI 新引擎破圈增长",
@@ -273,15 +282,6 @@
    "ts": 1798616784000,
    "source": "Google News · Moomoo",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "越南三部委签署加密市场协调条例，拟于 2027 年初开展交易及托管业务",
-   "url": "https://www.chaincatcher.com/article/2316294",
-   "time": "2026-12-30 15:42",
-   "ts": 1798616554000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
