@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 22:47",
- "generatedAtMs": 1798642051240,
- "lastAttempt": "2026-12-30 22:47",
- "lastAttemptMs": 1798642051240,
+ "generatedAt": "2026-12-30 23:03",
+ "generatedAtMs": 1798643038191,
+ "lastAttempt": "2026-12-30 23:03",
+ "lastAttemptMs": 1798643038191,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 590
+   "count": 591
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "纽约州采纳稳定币新规，与联邦 GENIUS 法案对齐",
+   "url": "https://www.chaincatcher.com/article/2316364",
+   "time": "2026-12-30 22:55",
+   "ts": 1798642542000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "SOL Strategies 再度出售逾 2.04 万枚 SOL，筹资约 117 万美元",
+   "url": "https://www.chaincatcher.com/article/2316363",
+   "time": "2026-12-30 22:50",
+   "ts": 1798642246000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
@@ -272,24 +290,6 @@
    "time": "2026-12-30 21:03",
    "ts": 1798635780000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "越南将于1月5日起开放加密货币市场和比特币交易",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tLVBBS0pHRTlnWml4TmN4VV9TQV9TYm81MF9NMXNFbnJlWlRWdHRYZTd2OEFQWk9kdndENE5WRVVUVkt1S01lZlhhTDRfVUo2Wi1ERm8yb0Q2dFJObnRSNi1MZw?oc=5",
-   "time": "2026-12-30 20:55",
-   "ts": 1798635300000,
-   "source": "Google News · 新浪网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hashdex仍看好比特币，但尚未将其视为避险资产",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjU4UTNzdm0zZTRma3k5N1dLd2Q3SDF0SzRsSU9aVzV5eGswd2JzdzdrdkVQQlRQb1FCSGtXeVVZRmxaMV8zcWVpS3FFd0lPNUNfT3VIXzdOWEpmRDFqLTJoTUhpdmt3ZXg2cWtwQlhLNlFmVDhqQ2h2bW5EeHB0c1VZdXFmYjhyTHFlcDU2QlN4RTlGNWpYNXlFaHlDRkNYUG9CWS1xRnFjTUZ5Q3d5WWszbnJnc3VGSl9Gd2RONmlSNEpaZ1RzRVlQNA?oc=5",
-   "time": "2026-12-30 20:54",
-   "ts": 1798635241000,
-   "source": "Google News · WEEX",
    "judge": "中性",
    "kind": "news"
   }
