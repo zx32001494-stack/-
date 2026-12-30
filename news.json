@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 03:58",
- "generatedAtMs": 1798660705150,
- "lastAttempt": "2026-12-31 03:58",
- "lastAttemptMs": 1798660705150,
+ "generatedAt": "2026-12-31 04:10",
+ "generatedAtMs": 1798661430063,
+ "lastAttempt": "2026-12-31 04:10",
+ "lastAttemptMs": 1798661430063,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 5,
-  "neutral": 15,
+  "bear": 6,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "加密货币清算金额达2.41亿美元，比特币和以太坊居首",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY2N5OGUyaWI2UThmd2pjbG9tWUdtWmFOVlUyODdlcXUtZ204cTRpRVBUYThaM09TV1hvdVhydzVRRG5UWW1WMlRJd0Z1WVZVbTQ5d1dKLWphTzFsTEVrVlNMcXVpU3J1ZkpjeFp0TmxZSm1PQ2ZXRjQxSjRrSmRjSGZSZ2lLYU5WTndTcmYxcHROMkY4MG5yVg?oc=5",
+   "time": "2026-12-31 04:00",
+   "ts": 1798660800000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "2026年的以太坊：残酷市场、量子考验与主网回归",
@@ -263,15 +272,6 @@
    "time": "2026-12-31 00:21",
    "ts": 1798647692000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊执行层升级为原生支持PQAI 安全账户的提案主要基于EIP-8141（Frames）。在过去一个月收到反馈后，...",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcDhIVXNVSUpKTnM4RTZfN1VGdElGR2JpaFFORmJmczEzdC1lWXJaWlhBa0FBYzhnb2VrWnd5eklocEtmaFlvVUFmaUExVWxHUUpQUENvRW1MSWpIamxWOElpdnpYRkp0ZkxJZUZDTUg5QS1iQlkzMWxQREYyYTlvdEJBYWdwNFpCeDZLYmdMR2ZzQ1A0SlNkM3ZINjlSSmRWTnJkS2JmUnhKSFpYVkVYSkRWVmZ5UDVsaC1vdm1nbw?oc=5",
-   "time": "2026-12-31 00:20",
-   "ts": 1798647651000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
