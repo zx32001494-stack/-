@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 14:56",
- "generatedAtMs": 1798613801767,
- "lastAttempt": "2026-12-30 14:56",
- "lastAttemptMs": 1798613801767,
+ "generatedAt": "2026-12-30 15:06",
+ "generatedAtMs": 1798614406823,
+ "lastAttempt": "2026-12-30 15:06",
+ "lastAttemptMs": 1798614406823,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 552
+   "count": 550
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 10,
-  "neutral": 11,
+  "bear": 9,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -159,6 +159,15 @@
    "kind": "news"
   },
   {
+   "title": "越南将于1月5日起开放加密货币市场和比特币交易",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUloyS0ZNeW5YUG5MS29INmZmTnltS2NsY2VLdGx5WHVxaVpuamNFcXhlbjZKRFdHNXBJZ3RKSU1Pc1dPeFpDMmY3Z0pDODdfaUtnNEJScWtYWjRjc0ZXYVptQ2p6VkdmVTc5cURUVjhDZG1DWHhGN1N6UGRqR1ZWVmppUTFXRHVOM09PS3VZM290SmhDUVV4QThZMzN0OUlNNFlOYnc1SmNVY3FqTEE2anBn?oc=5",
+   "time": "2026-12-30 14:39",
+   "ts": 1798612745000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Bithumb 将于 1 月 6 日恢复 USDT 免手续费交易",
    "url": "https://www.chaincatcher.com/article/2316282",
    "time": "2026-12-30 14:30",
@@ -232,10 +241,10 @@
   },
   {
    "title": "美股期指、国际油价、国际金银、比特币，集体直线拉升",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUHp5WXQ3XzNXYTJoTjNteVVsX1FSQWFBOG8tMi0wUHg3bHc5YmdDdEJlTHVGdl9PUUc1azlTSm8wZGR2XzNBbDhQR1FFNE8ta25hWW5tWEFCamhGS1VhTmNUQm9kRXQ1S0NGelp1ZWJYcDMtNkNEeXlWbVNZbW1kTy1TWWw2THJUSVBWaw?oc=5",
-   "time": "2026-12-30 13:48",
-   "ts": 1798609680000,
-   "source": "Google News · 21财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qWFNQWFFKQk56VHRtS1JWQTZZWmg3T1ZKeVIzcmZuMGlyemJtemhLb09vNEc3b1dBWmkzYmlKeDFhTU1RajRjZzFucFQ2MGlnSXZodGtVS0k3WnRsZjloWA?oc=5",
+   "time": "2026-12-30 13:52",
+   "ts": 1798609962000,
+   "source": "Google News · 东方财富",
    "judge": "偏多",
    "kind": "news"
   },
@@ -254,15 +263,6 @@
    "time": "2026-12-30 13:47",
    "ts": 1798609636000,
    "source": "Google News · 富途牛牛",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "疑似黑客地址过去 1 小时卖出 5.5734 万枚 TAO，换得 5067 枚 ETH，价值 790 万美元",
-   "url": "https://www.chaincatcher.com/article/2316267",
-   "time": "2026-12-30 13:34",
-   "ts": 1798608888000,
-   "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
   },
