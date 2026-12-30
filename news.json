@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 23:03",
- "generatedAtMs": 1798643038191,
- "lastAttempt": "2026-12-30 23:03",
- "lastAttemptMs": 1798643038191,
+ "generatedAt": "2026-12-30 23:15",
+ "generatedAtMs": 1798643723495,
+ "lastAttempt": "2026-12-30 23:15",
+ "lastAttemptMs": 1798643723495,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 591
+   "count": 592
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "美国财政部 GENIUS 法案新规生效，稳定币州级监管门槛定为 100 亿美元",
+   "url": "https://www.chaincatcher.com/article/2316365",
+   "time": "2026-12-30 23:11",
+   "ts": 1798643476000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "纽约州采纳稳定币新规，与联邦 GENIUS 法案对齐",
@@ -263,15 +272,6 @@
    "time": "2026-12-30 21:20",
    "ts": 1798636830000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Abraxas Capital 从 Kraken 和币安提取 2919.8 枚 BTC，约合 1.42 亿美元",
-   "url": "https://www.chaincatcher.com/article/2316344",
-   "time": "2026-12-30 21:12",
-   "ts": 1798636337000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
