@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 00:18",
- "generatedAtMs": 1798647512985,
- "lastAttempt": "2026-12-31 00:18",
- "lastAttemptMs": 1798647512985,
+ "generatedAt": "2026-12-31 00:28",
+ "generatedAtMs": 1798648117875,
+ "lastAttempt": "2026-12-31 00:28",
+ "lastAttemptMs": 1798648117875,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+   "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-31 00:21",
+   "ts": 1798647692000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "最新消息：31.5% 的比特币总供应量已超过5年未发生转移 👀 长期信仰正在积累。拿住别卖 ✊",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN05pYVFzRUJIaTdxeG1lbnl2dExmdXN1OUtJa0NLRjg3aXpMR3NWZXVCTlJhUkxfTnZuaUF3Z0tmY2I5aEtBS1BQeHM0a2ZNZ3hUaXdyUl9QejU0cVBpRDFzRFptYnNubWZOTGxwZHFsME1PYUE2T2p1U3NYeEZNVlhlSlZPMTBCdjRQd214eTRLNkdUaXZEVWJ2RkdRbXF1V1lQdnJsdHlPNzA?oc=5",
+   "time": "2026-12-31 00:20",
+   "ts": 1798647642000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Vitalik：以太坊执行层升级原生 PQAI 安全账户提案大幅更新，基于 EIP-8141",
@@ -272,24 +290,6 @@
    "time": "2026-12-30 22:23",
    "ts": 1798640580000,
    "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$以太坊 (ETH.CC)$ 真有意思",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZEF2aTVXSUxDQ1BpeGlyaDd4XzBwTEJTazE3djJheGVvX2dOcmx2MVhSOXBFX0gyZzFxc011d0VqdFRsbjJodnJoTEpHUmdHRm1JVnl4ZW1TZExpZ2tIeUpxUWgwOXl6clRsZlpONUUwSmVqX0VUanQ5bVdDTXRUZnpVZk5DRTRGaU5vWExURFc?oc=5",
-   "time": "2026-12-30 22:22",
-   "ts": 1798640561000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 21:20",
-   "ts": 1798636830000,
-   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   }
