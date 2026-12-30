@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 16:50",
- "generatedAtMs": 1798620639805,
- "lastAttempt": "2026-12-30 16:50",
- "lastAttemptMs": 1798620639805,
+ "generatedAt": "2026-12-30 17:12",
+ "generatedAtMs": 1798621947135,
+ "lastAttempt": "2026-12-30 17:12",
+ "lastAttemptMs": 1798621947135,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 561
+   "count": 566
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 4,
-  "bear": 4,
+  "overall": "偏空",
+  "bull": 3,
+  "bear": 5,
   "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "PT-sUSDD/USDT 市场登陆 Morpho，支持抵押借出 USDT 和循环借贷",
+   "url": "https://www.chaincatcher.com/article/2316311",
+   "time": "2026-12-30 17:03",
+   "ts": 1798621432000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+   "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+   "time": "2026-12-30 17:01",
+   "ts": 1798621262000,
+   "source": "The Block",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Strategy出售MSTR股票筹资3亿美元，未用于购买比特币",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUZhaC1FVnZnTFBiN29kTlhLNGRhTEZCOTVCT3V0NlBCMjgwZGZtaFpzZElpaGl5cG0yUVhzUC1TakFaaEZKV05hWno1YU1XU3gtRjVDdGZudlRqTW1SVFhSQ3VNRkNGbjFiTUJRalY4enhUT3o1Z2VsWnVpWm9RbTVpU0JRdnRPMnZ5Mm9mWnd6NmY4NGdLQ2k5TUQ4Y2RaSW5RSnFscGhNR1pTYUtYb29UcWNEbll2TU91bjg0S1Qwa01CaHk2RzJob0NBRnNHUGRsYzRtSV9yZw?oc=5",
+   "time": "2026-12-30 16:57",
+   "ts": 1798621035000,
+   "source": "Google News · WEEX",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "印度德里警方捣毁跨邦诈骗洗钱网络，涉约 8.5 亿美元 USDT",
+   "url": "https://www.chaincatcher.com/article/2316308",
+   "time": "2026-12-30 16:51",
+   "ts": 1798620661000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "卡巴斯基报告：安卓恶意软件威胁可窃取加密钱包私钥并转移资金",
@@ -240,33 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币下滑，美国国债收益率突破5%，ETF资金再现外流 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rbXNtbEo5S3pGRXdmYUVheDR4dnhrVGpNUFd5OFY2dVo3c2JId1YwQkxOM3RLT29aMTlzUmlndTl4cndmMjY2dEdtcEI1QU41SEVJc1hOM3JER3VRRXJsLVFSTGU2WC1hNV80STE3OGxINkU?oc=5",
-   "time": "2026-12-30 14:43",
-   "ts": 1798612980000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Hyperliquid TAO 合约持仓近 1 小时增长 20.65%，现全网持仓价值约 2.60 亿美元",
-   "url": "https://www.chaincatcher.com/article/2316284",
-   "time": "2026-12-30 14:42",
-   "ts": 1798612921000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "越南将于1月5日起开放加密货币市场和比特币交易",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUloyS0ZNeW5YUG5MS29INmZmTnltS2NsY2VLdGx5WHVxaVpuamNFcXhlbjZKRFdHNXBJZ3RKSU1Pc1dPeFpDMmY3Z0pDODdfaUtnNEJScWtYWjRjc0ZXYVptQ2p6VkdmVTc5cURUVjhDZG1DWHhGN1N6UGRqR1ZWVmppUTFXRHVOM09PS3VZM290SmhDUVV4QThZMzN0OUlNNFlOYnc1SmNVY3FqTEE2anBn?oc=5",
-   "time": "2026-12-30 14:39",
-   "ts": 1798612745000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 14:00",
@@ -282,15 +291,6 @@
    "ts": 1798603096000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "21Shares to shutter 9 US crypto ETFs in January",
-   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 07:02",
-   "ts": 1798585360000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
