@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 10:35",
- "generatedAtMs": 1798598143787,
- "lastAttempt": "2026-12-30 10:35",
- "lastAttemptMs": 1798598143787,
+ "generatedAt": "2026-12-30 10:45",
+ "generatedAtMs": 1798598748964,
+ "lastAttempt": "2026-12-30 10:45",
+ "lastAttemptMs": 1798598748964,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 542
+   "count": 544
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -177,15 +177,6 @@
    "kind": "news"
   },
   {
-   "title": "中心化交易所ETH 余额降至总供应量约13%，质押、ETF 与 DeFi 持续分流- 吴说区块链",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FVVBBU29VS3hONWRXX2Y3aTU2amktWnpFWjF5YWx1ZXhKX2FrOUg0M2JBOXJOcE8ybTln?oc=5",
-   "time": "2026-12-30 09:39",
-   "ts": 1798594740000,
-   "source": "Google News · Howl.Link",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "以太坊交易所持仓占比降至约 13%，接近上月纪录低点",
    "url": "https://www.chaincatcher.com/article/2316226",
    "time": "2026-12-30 09:28",
@@ -255,6 +246,15 @@
    "ts": 1798590370000,
    "source": "链捕手",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "分析：比特币5.1-5.2万美元区间空头集中，交易员关注4.5-4.7万美元流动性扫荡机会",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWmF4U3BnVnR4OHd1UGFTR2NsRHgxV3pnUFpxUjE5b2R2bC1MRmRicnhrdWVLaTIyRDU5ZkNQdi1qaEUzcndvQ3p6UWdtaVVPYnVNeG5tU2Rnd1JfaUp3ZENjcGh5WFp1eTVkM0xXdnYxN2NUUW4yZ1dyN3g0UmpWYjhQQU5xWFNlNlZIenlCbzRYalZoeUFISk5wVXQ5ZGM5Rk0yRUZxY3lMQzg?oc=5",
+   "time": "2026-12-30 08:25",
+   "ts": 1798590331000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
    "kind": "news"
   },
   {
