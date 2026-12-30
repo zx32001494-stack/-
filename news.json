@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 15:30",
- "generatedAtMs": 1798615803401,
- "lastAttempt": "2026-12-30 15:30",
- "lastAttemptMs": 1798615803401,
+ "generatedAt": "2026-12-30 15:41",
+ "generatedAtMs": 1798616516642,
+ "lastAttempt": "2026-12-30 15:41",
+ "lastAttemptMs": 1798616516642,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 555
+   "count": 554
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
+  "bull": 4,
   "bear": 6,
-  "neutral": 14,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "数据：过去 24h Binance 净流入 1.59 亿 USDT",
+   "url": "https://www.chaincatcher.com/article/2316292",
+   "time": "2026-12-30 15:38",
+   "ts": 1798616284000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "2026 比特币财库大洗牌：Strategy 放缓增持，Strive 下半年反超",
@@ -244,15 +253,6 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORl92MDFPS1I4ZmlLdDNySDA2WmY0MDhIaFVSc2dnaXFwUTVPdS1WZVkzUmE5cTM4Y3lZRkRPZlRxdWR1aHpUUUYzR2ZVY1VNZG1jLU5pbTh0NzVORlg2MWNtSmcyUFZvZ2F6cGlsWDB0NGhwMXVobnQ4MWRtTkNOMWNHcE10RXpLXzdtQ2NPbDdyVmcwUFlwUk9BakJPdw?oc=5",
    "time": "2026-12-30 14:13",
    "ts": 1798611222000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币技术分析：波动收窄，价格在 $48,507 支撑位附近盘整",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmNEWnprWmtuc3E3bjNPN3hUbDgwRmFsZ2hvY043TkNwN0FDZUp0cEFHN1pFRTlWcXVyZUQ4MEtfcnRLSjQzNER2Vzk1bEVSbTg4VXlSSlFZYlJkZWZxMm5UTWpxXzl4N2ktRG9FTzhHeUhNVWxmYV9pRXNQcTcwVERxaUFkcE03ZmF1VlhmVXJ4ckJ3LTlBMXBaSlBqalpKNjhrWncyOA?oc=5",
-   "time": "2026-12-30 14:03",
-   "ts": 1798610625000,
    "source": "Google News · Traders Union",
    "judge": "中性",
    "kind": "news"
