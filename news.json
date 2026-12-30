@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 13:21",
- "generatedAtMs": 1798608118607,
- "lastAttempt": "2026-12-30 13:21",
- "lastAttemptMs": 1798608118607,
+ "generatedAt": "2026-12-30 13:36",
+ "generatedAtMs": 1798608990225,
+ "lastAttempt": "2026-12-30 13:36",
+ "lastAttemptMs": 1798608990225,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 552
+   "count": 549
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 10,
-  "neutral": 10,
+  "bear": 11,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "疑似黑客地址过去 1 小时卖出 5.5734 万枚 TAO，换得 5067 枚 ETH，价值 790 万美元",
+   "url": "https://www.chaincatcher.com/article/2316267",
+   "time": "2026-12-30 13:34",
+   "ts": 1798608888000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "以太坊现货 ETF 昨日总净流出 2000 万美元，贝莱德 ETHA 净流出 2490 万美元居首",
@@ -255,15 +264,6 @@
    "ts": 1798600680000,
    "source": "Google News · 富途牛牛",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "RootData 股票衍生品交易所榜单：Binance、OKX、Gate 位列前三",
-   "url": "https://www.chaincatcher.com/article/2316242",
-   "time": "2026-12-30 11:11",
-   "ts": 1798600309000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
