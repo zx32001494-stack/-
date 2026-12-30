@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 14:26",
- "generatedAtMs": 1798611980915,
- "lastAttempt": "2026-12-30 14:26",
- "lastAttemptMs": 1798611980915,
+ "generatedAt": "2026-12-30 14:36",
+ "generatedAtMs": 1798612586439,
+ "lastAttempt": "2026-12-30 14:36",
+ "lastAttemptMs": 1798612586439,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 551
+   "count": 553
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 13,
-  "neutral": 7,
+  "bear": 12,
+  "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Bithumb 将于 1 月 6 日恢复 USDT 免手续费交易",
+   "url": "https://www.chaincatcher.com/article/2316282",
+   "time": "2026-12-30 14:30",
+   "ts": 1798612227000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BTC 近端卖盘更厚，Binance 现货卖盘 1,152.14 万美元，比买盘多 265.14 万美元",
+   "url": "https://www.chaincatcher.com/article/2316281",
+   "time": "2026-12-30 14:29",
+   "ts": 1798612175000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "比特币技术分析：波动收窄，价格在 $48,507 支撑位附近盘整",
@@ -244,24 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2316266",
    "time": "2026-12-30 12:35",
    "ts": 1798605301000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：当前加密恐慌贪婪指数为 11，处于极度恐慌状态",
-   "url": "https://www.chaincatcher.com/article/2316264",
-   "time": "2026-12-30 12:30",
-   "ts": 1798605046000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "RootData 股票衍生品细分榜单：Binance 在 AI、半导体、加密概念股板块成交额占比均居首位",
-   "url": "https://www.chaincatcher.com/article/2316262",
-   "time": "2026-12-30 12:27",
-   "ts": 1798604866000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
