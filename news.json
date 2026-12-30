@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 09:10",
- "generatedAtMs": 1798593054037,
- "lastAttempt": "2026-12-30 09:10",
- "lastAttemptMs": 1798593054037,
+ "generatedAt": "2026-12-30 09:23",
+ "generatedAtMs": 1798593808645,
+ "lastAttempt": "2026-12-30 09:23",
+ "lastAttemptMs": 1798593808645,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 541
+   "count": 540
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 4,
-  "neutral": 14,
+  "bear": 5,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -150,6 +150,15 @@
    "kind": "news"
   },
   {
+   "title": "Curve 从 2023 年遭攻击的旧版 CRV/ETH 池中取回 33 ETH 并转入 DAO 金库",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5JTTY2TVlUWkpCYXVvWDRpa2hEN05Ubk50UUVhQy1PcnpxUjl0T0E3LU9OaTZSSmJaUldn?oc=5",
+   "time": "2026-12-30 08:53",
+   "ts": 1798591980000,
+   "source": "Google News · Howl.Link",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Glassnode：贝莱德 IBIT 期权交易量已接近整个加密期权市场",
    "url": "https://www.chaincatcher.com/article/2316218",
    "time": "2026-12-30 08:52",
@@ -246,15 +255,6 @@
    "ts": 1798588811000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "2026 以太坊回顾：以更精简的“忒修斯之船”应对量子计算与 AI 威胁",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcXV6LWxhS0VRUHhhazVRTmlLUkg1bEpTY3lUOTk5V3ZVcUVRdHZiOXFiTVBwLThPRGttUmFua1hGTnZ0bmpBM016ZVJmTzAyaTRCWGZRak80S3hqUzEzR1JHVTlkVUNCVWdqLUFpc1Z4aTZlNVh6RGlCYkt4d25tSkxLc3lKVENCamQ5cGxlVjRNNWs?oc=5",
-   "time": "2026-12-30 07:54",
-   "ts": 1798588440000,
-   "source": "Google News · 吴说",
-   "judge": "中性",
    "kind": "news"
   },
   {
