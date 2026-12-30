@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 14:36",
- "generatedAtMs": 1798612586439,
- "lastAttempt": "2026-12-30 14:36",
- "lastAttemptMs": 1798612586439,
+ "generatedAt": "2026-12-30 14:46",
+ "generatedAtMs": 1798613194465,
+ "lastAttempt": "2026-12-30 14:46",
+ "lastAttemptMs": 1798613194465,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 553
+   "count": 552
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 12,
-  "neutral": 8,
+  "bear": 11,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "数据：Hyperliquid TAO 合约持仓近 1 小时增长 20.65%，现全网持仓价值约 2.60 亿美元",
+   "url": "https://www.chaincatcher.com/article/2316284",
+   "time": "2026-12-30 14:42",
+   "ts": 1798612921000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Bithumb 将于 1 月 6 日恢复 USDT 免手续费交易",
    "url": "https://www.chaincatcher.com/article/2316282",
    "time": "2026-12-30 14:30",
@@ -156,15 +165,6 @@
    "ts": 1798610625000,
    "source": "Google News · Traders Union",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "印度在涉50亿美元的加密货币外汇调查中点名CoinSwitch",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRzJYZkdySFd5c3IxcTUwZVZFTWNtVVdtdnlobXhVYmJ0dzJlOGpwZWJ2NS1LSjl2TU1TQTZuNWMtMU53dWFqRGRYVUkwdFZkSHZHS05KNERQWGYyR2pkclQ3dS1oVHRKakEySU1Zc1VXWDlFckJBdG95Yzk4azIxMm8zVmY3TjhYa3FWdXJxbHNfb3VpbHhiaUs5SWJ1bVFsQ1RkbEVJQ0lkcWptVUJCTExuQ25HOFVDMVlJMFgtMA?oc=5",
-   "time": "2026-12-30 14:01",
-   "ts": 1798610460000,
-   "source": "Google News · CoinDesk",
-   "judge": "偏空",
    "kind": "news"
   },
   {
