@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 18:53",
- "generatedAtMs": 1798628037880,
- "lastAttempt": "2026-12-30 18:53",
- "lastAttemptMs": 1798628037880,
+ "generatedAt": "2026-12-30 19:11",
+ "generatedAtMs": 1798629063609,
+ "lastAttempt": "2026-12-30 19:11",
+ "lastAttemptMs": 1798629063609,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏多",
   "bull": 7,
-  "bear": 5,
-  "neutral": 7,
+  "bear": 4,
+  "neutral": 8,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,38 @@
    "kind": "okx"
   },
   {
+   "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+   "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 19:00",
+   "ts": 1798628400000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币(BTC.CC)$在形态进一步确立、显现内部结构后，我们又回到了之前的状态。这是识别公允价值缺口的进阶方法，有...",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVpLaFhTSHlJVUpHUG9aODBGYkY2LUJienByellSejdNTzBYc052aC01UjN6bXNBMl9uTzdpcWtpWGNnVzdvREFKZmpvNDB6amFidjBCNHRSQzluMjZkZ2NRcGZYVnlhQ0ZFQnQtbWF6TlVsZVNzZXJtSmRhUWg2UE1OTkJjaUxRdHlMYWI1d1Z0aDVnSHkyZlJjS2ZndXktVnlybXh6U255VTNLdlE?oc=5",
+   "time": "2026-12-30 18:55",
+   "ts": 1798628149000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：稳定币总市值自 2026 年 4 月以来减少约 300 亿美元，Binance 本月稳定币净流入创近 9 个月新高",
    "url": "https://www.chaincatcher.com/article/2316329",
    "time": "2026-12-30 18:47",
    "ts": 1798627622000,
    "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "加密市场今日：比特币在49K附近遇阻，Starknet与Zcash大涨",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTjdFS3ZIaXBzS3VhNU1EdVI3emlMcTEyRWk5THFRclFTTVhSRHh3MVVPZC1iZGVKa094dmNHUTMxeHJnWXpIZ0g3eGJLMlBaUzRoaDNsS0EzYmM4dTEzOWRRWlRmV1p2NndBZEQ2NVh0Yi05eWNEbnFuSmUtVEZDYjg3SHU5QlR5dGJqZWttNzBiR3JK?oc=5",
+   "time": "2026-12-30 18:46",
+   "ts": 1798627579000,
+   "source": "Google News · Traders Union",
    "judge": "偏多",
    "kind": "news"
   },
@@ -213,6 +240,15 @@
    "kind": "news"
   },
   {
+   "title": "古巴局势引发担忧，收益率走高拖累比特币和黄金，ZEC大涨7%",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeWh5WVNNcGM1SFgzT2E4ZmMtZGtYc3pLZFhIN1k2UlhNQ2lqLXVxdGU3WUhWUVIyQlhrcU1uajlnSl9CMFdYTkFMVmwxb3FJdHlCMDNPVWZ4VlIyMGNFZElZNHJZYkJkUExaUnpRb1BGM200UzhZNndYbEhIeDZybmN4SjN1dHdsNTBaYkZ0M3M3NkVyZ2NLSV9zVk5ORnl0M2NiQ3QzbFZlU0N3Yk9GcjZrRXpIajlGTkRWWWVGWXpXUQ?oc=5",
+   "time": "2026-12-30 18:15",
+   "ts": 1798625733000,
+   "source": "Google News · CoinDesk",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "2026 年波场 TRON 生态“三级跳”：稳定币逆势扩容，DeFi 收入集体反哺通缩，AI 新引擎破圈增长",
    "url": "https://www.chaincatcher.com/article/2316321",
    "time": "2026-12-30 18:01",
@@ -249,48 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "Coinbase 暂停 TAO 交易及质押服务，相关充提功能出现延迟",
-   "url": "https://www.chaincatcher.com/article/2316318",
-   "time": "2026-12-30 17:46",
-   "ts": 1798623987000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Dragonfly合伙人2027预测：BTC年底至8万且山寨币起飞，DeFi迎来合并潮，预测市场再创新高",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lTHRRWXhRdWlfR0hyR2pVWnNXSHJOZ09qMERWd0ttRGNneUR5cXFDT2ozREJHY0g0Y0xUalhnZnJTc3AyWVZRYm1yUFQzSEkwazdCN0FOOGh6c0J0Nkk0Q2pXcjVzNm9JMU1haHBEenVrYkFDWnZfQm8tVlVVWVk?oc=5",
-   "time": "2026-12-30 17:30",
-   "ts": 1798623026000,
-   "source": "Google News · PANews",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BARD 涨超 13%，多代币触及今日新高",
-   "url": "https://www.chaincatcher.com/article/2316316",
-   "time": "2026-12-30 17:30",
-   "ts": 1798623017000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
    "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
    "time": "2026-12-30 17:01",
    "ts": 1798621262000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
-   "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 16:09",
-   "ts": 1798618175000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
