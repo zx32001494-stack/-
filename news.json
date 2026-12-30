@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 00:52",
- "generatedAtMs": 1798649549937,
- "lastAttempt": "2026-12-31 00:52",
- "lastAttemptMs": 1798649549937,
+ "generatedAt": "2026-12-31 01:09",
+ "generatedAtMs": 1798650594874,
+ "lastAttempt": "2026-12-31 01:09",
+ "lastAttemptMs": 1798650594874,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 600
+   "count": 602
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 5,
+  "bull": 4,
   "bear": 2,
-  "neutral": 14,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "比特币税务平台 Bitcoin Tax 披露客户数据备份泄露",
+   "url": "https://www.chaincatcher.com/article/2316377",
+   "time": "2026-12-31 01:00",
+   "ts": 1798650027000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "加美财经解释：加密货币18年，除了投机，还剩下什么？",
@@ -273,15 +282,6 @@
    "ts": 1798643386000,
    "source": "Google News · CoinMarketCap",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美联储会议纪要公布前，比特币反弹在49K美元附近受阻",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbHVhdGh3cDZtbWtseW1HQkxnNTAtOGFhaTFfRUJLMFpoSF9waEpCbmJkRmNMaExWaWl1WGQxTmptWGRCWmRPN2JCSzdRWS1hdlNLQnZWN21lcVRZbWdYYURYMzZ0MkJBLXFTcUVURndhRzZkNXJmclpqYjZRbU9Rd0dleEROZ3NURm5fLU5FeWQyY0oyV0JSOTdSd2s4ZnBpV0tZWXdNNA?oc=5",
-   "time": "2026-12-30 23:05",
-   "ts": 1798643104000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
    "kind": "news"
   },
   {
