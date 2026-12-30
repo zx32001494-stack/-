@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 06:39",
- "generatedAtMs": 1798670364296,
- "lastAttempt": "2026-12-31 06:39",
- "lastAttemptMs": 1798670364296,
+ "generatedAt": "2026-12-31 07:03",
+ "generatedAtMs": 1798671837013,
+ "lastAttempt": "2026-12-31 07:03",
+ "lastAttemptMs": 1798671837013,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 619
+   "count": 620
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 4,
-  "neutral": 15,
+  "bear": 5,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：某巨鲸疑似清仓 2913 枚 ETH，20 分钟前向币安充值价值 462 万美元的 ETH",
+   "url": "https://www.chaincatcher.com/article/2316406",
+   "time": "2026-12-31 06:53",
+   "ts": 1798671228000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "HashKey因量子计算风险将8,000枚比特币转移至新钱包",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTXFaOFJLSXIxVEJObmgyck81Vk96TjhZVVJPV0pDaFFXYmtWaGNLbkF6TGdMeFo3NWZFQlZ1NmhWOXcxSFdmVXJGZGEtSXplU1ZsRDYzZGJ1VGhKTXpRSDZ4VUZIcmFFZ2RIRG00M1RSVkxGMkZlOXdsbzdrRGRaalhGUUJZeGl2UG5GMHVIT0M0ZDJNTUE?oc=5",
+   "time": "2026-12-31 06:45",
+   "ts": 1798670700000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
@@ -273,24 +291,6 @@
    "ts": 1798659639000,
    "source": "Google News · Cryptopolitan",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "2026年的以太坊：残酷市场、量子考验与主网回归",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeE5kM1E2TzVlOW5QTWdqWUdvLXNIM18tYzQxUXpiaGJaYlVUaWU0a2dyLUotN3YybXJTOXRpc1RUb3cwc04waGpkQnlpWktoamp5d2FnbC1iaFA1WjdPMmxSZlFmOHloaUg5TnJ1Sk1RQXYwLVJucGVHS0NjdjJEUktaQjdCQVNVV0FVYUtrUmVTaVFFQW5VWUhQTlpOeUZpcFhoY3E1YUVWQ25tcjlWMlhCaW40SEk?oc=5",
-   "time": "2026-12-31 03:37",
-   "ts": 1798659444000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Grayscale：2026年四分之一代币跑赢比特币，比例创五年来最高",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUGtRRFVMVUhLOTJrN1JScm5YeUJiRmhTc1ItbVNqUFdLdDAxVW4xS1dBS3VtamlwcEZxNEFoQzVFTnJHVDhWSGJLWTNpN2dfRmZndFAwNDNFeUQxQkswZ3dWeWpyRTZJTTBOdmFYRmhoRFM5Y2NPT29fc05Yd0psRWJJR2RlcFFjcEt0TF9jOA?oc=5",
-   "time": "2026-12-31 03:30",
-   "ts": 1798659000000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
    "kind": "news"
   }
  ],
