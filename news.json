@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 03:18",
- "generatedAtMs": 1798658282900,
- "lastAttempt": "2026-12-31 03:18",
- "lastAttemptMs": 1798658282900,
+ "generatedAt": "2026-12-31 03:28",
+ "generatedAtMs": 1798658888823,
+ "lastAttempt": "2026-12-31 03:28",
+ "lastAttemptMs": 1798658888823,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 617
+   "count": 618
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：累计获 5916 万美元 USDC 利息，Hyperliquid 在 AQAv2 下再获 1375 万美元",
+   "url": "https://www.chaincatcher.com/article/2316397",
+   "time": "2026-12-31 03:18",
+   "ts": 1798658328000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
@@ -273,15 +282,6 @@
    "ts": 1798646292000,
    "source": "Google News · CoinMarketCap",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊基金会研究员称 AI 辅助方法在 P-521 与 P-384 曲线上超越 Pollard's rho",
-   "url": "https://www.chaincatcher.com/article/2316371",
-   "time": "2026-12-30 23:45",
-   "ts": 1798645534000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
