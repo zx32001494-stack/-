@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 23:40",
- "generatedAtMs": 1798645229261,
- "lastAttempt": "2026-12-30 23:40",
- "lastAttemptMs": 1798645229261,
+ "generatedAt": "2026-12-30 23:50",
+ "generatedAtMs": 1798645834913,
+ "lastAttempt": "2026-12-30 23:50",
+ "lastAttemptMs": 1798645834913,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 595
+   "count": 597
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "以太坊基金会研究员称 AI 辅助方法在 P-521 与 P-384 曲线上超越 Pollard's rho",
+   "url": "https://www.chaincatcher.com/article/2316371",
+   "time": "2026-12-30 23:45",
+   "ts": 1798645534000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
+   "time": "2026-12-30 23:40",
+   "ts": 1798645248000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Coinbase主管称另外20,800枚比特币属于Satoshi",
@@ -258,15 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "James Talarico 获任参议院银行委员会成员，曾支持得州比特币储备",
-   "url": "https://www.chaincatcher.com/article/2316354",
-   "time": "2026-12-30 22:04",
-   "ts": 1798639489000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 21:20",
@@ -282,15 +291,6 @@
    "ts": 1798636072000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-   "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 21:03",
-   "ts": 1798635780000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
