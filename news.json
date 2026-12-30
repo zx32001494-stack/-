@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 03:07",
- "generatedAtMs": 1798657678979,
- "lastAttempt": "2026-12-31 03:07",
- "lastAttemptMs": 1798657678979,
+ "generatedAt": "2026-12-31 03:18",
+ "generatedAtMs": 1798658282900,
+ "lastAttempt": "2026-12-31 03:18",
+ "lastAttemptMs": 1798658282900,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 614
+   "count": 617
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+   "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-31 03:09",
+   "ts": 1798657785000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "联邦法官叫停CFTC个股永续合约批准",
@@ -280,15 +289,6 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
    "time": "2026-12-30 23:40",
    "ts": 1798645248000,
-   "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
-   "time": "2026-12-30 22:46",
-   "ts": 1798641971000,
    "source": "The Block",
    "judge": "中性",
    "kind": "news"
