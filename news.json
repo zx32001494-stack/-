@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 16:40",
- "generatedAtMs": 1798620034020,
- "lastAttempt": "2026-12-30 16:40",
- "lastAttemptMs": 1798620034020,
+ "generatedAt": "2026-12-30 16:50",
+ "generatedAtMs": 1798620639805,
+ "lastAttempt": "2026-12-30 16:50",
+ "lastAttemptMs": 1798620639805,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 558
+   "count": 561
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -36,11 +36,20 @@
   "overall": "中性",
   "bull": 4,
   "bear": 4,
-  "neutral": 13,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
+  {
+   "title": "欧易关于现货及合约交易吃单费率调整的公告",
+   "url": "https://www.okx.com/zh-hans/help/advance-notice-spot-and-futures-trading-taker-fee",
+   "time": "2026-12-30 16:47",
+   "ts": 1798620442079,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
+   "kind": "okx"
+  },
   {
    "title": "欧易关于 NGUSD X-合约（X-Perp）正式上线的公告",
    "url": "https://www.okx.com/zh-hans/help/okx-to-list-ngusd-commodity-x-perps",
@@ -123,13 +132,13 @@
    "kind": "okx"
   },
   {
-   "title": "关于 ETH (EigenLayer 质押) 链上赚币下线公告",
-   "url": "https://www.okx.com/zh-hans/help/eth-eigenlayer-staking-delisting-from-onchain-earn",
-   "time": "2026-12-24 00:48",
-   "ts": 1798044526320,
-   "source": "OKX 公告 · 赚币借贷",
-   "judge": "偏空",
-   "kind": "okx"
+   "title": "卡巴斯基报告：安卓恶意软件威胁可窃取加密钱包私钥并转移资金",
+   "url": "https://www.chaincatcher.com/article/2316305",
+   "time": "2026-12-30 16:35",
+   "ts": 1798619749000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：Hyperliquid 地址 0xecb63c...2b00 当前持有 BTC 空单 662.846 枚，名义价值 3,226.6 万美元",
@@ -254,15 +263,6 @@
    "time": "2026-12-30 14:39",
    "ts": 1798612745000,
    "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bithumb 将于 1 月 6 日恢复 USDT 免手续费交易",
-   "url": "https://www.chaincatcher.com/article/2316282",
-   "time": "2026-12-30 14:30",
-   "ts": 1798612227000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
