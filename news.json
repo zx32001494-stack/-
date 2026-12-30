@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 17:43",
- "generatedAtMs": 1798623783284,
- "lastAttempt": "2026-12-30 17:43",
- "lastAttemptMs": 1798623783284,
+ "generatedAt": "2026-12-30 17:59",
+ "generatedAtMs": 1798624777347,
+ "lastAttempt": "2026-12-30 17:59",
+ "lastAttemptMs": 1798624777347,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 5,
-  "bear": 5,
-  "neutral": 12,
+  "bear": 6,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Coinbase 暂停 TAO 交易及质押服务，相关充提功能出现延迟",
+   "url": "https://www.chaincatcher.com/article/2316318",
+   "time": "2026-12-30 17:46",
+   "ts": 1798623987000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Dragonfly合伙人2027预测：BTC年底至8万且山寨币起飞，DeFi迎来合并潮，预测市场再创新高",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lTHRRWXhRdWlfR0hyR2pVWnNXSHJOZ09qMERWd0ttRGNneUR5cXFDT2ozREJHY0g0Y0xUalhnZnJTc3AyWVZRYm1yUFQzSEkwazdCN0FOOGh6c0J0Nkk0Q2pXcjVzNm9JMU1haHBEenVrYkFDWnZfQm8tVlVVWVk?oc=5",
    "time": "2026-12-30 17:30",
@@ -183,15 +192,6 @@
    "ts": 1798621262000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy出售MSTR股票筹资3亿美元，未用于购买比特币",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUZhaC1FVnZnTFBiN29kTlhLNGRhTEZCOTVCT3V0NlBCMjgwZGZtaFpzZElpaGl5cG0yUVhzUC1TakFaaEZKV05hWno1YU1XU3gtRjVDdGZudlRqTW1SVFhSQ3VNRkNGbjFiTUJRalY4enhUT3o1Z2VsWnVpWm9RbTVpU0JRdnRPMnZ5Mm9mWnd6NmY4NGdLQ2k5TUQ4Y2RaSW5RSnFscGhNR1pTYUtYb29UcWNEbll2TU91bjg0S1Qwa01CaHk2RzJob0NBRnNHUGRsYzRtSV9yZw?oc=5",
-   "time": "2026-12-30 16:57",
-   "ts": 1798621035000,
-   "source": "Google News · WEEX",
-   "judge": "中性",
    "kind": "news"
   },
   {
