@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 23:15",
- "generatedAtMs": 1798643723495,
- "lastAttempt": "2026-12-30 23:15",
- "lastAttemptMs": 1798643723495,
+ "generatedAt": "2026-12-30 23:28",
+ "generatedAtMs": 1798644489455,
+ "lastAttempt": "2026-12-30 23:28",
+ "lastAttemptMs": 1798644489455,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 592
+   "count": 591
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -195,6 +195,15 @@
    "kind": "news"
   },
   {
+   "title": "$以太坊 (ETH.CC)$ 真有意思",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZEF2aTVXSUxDQ1BpeGlyaDd4XzBwTEJTazE3djJheGVvX2dOcmx2MVhSOXBFX0gyZzFxc011d0VqdFRsbjJodnJoTEpHUmdHRm1JVnl4ZW1TZExpZ2tIeUpxUWgwOXl6clRsZlpONUUwSmVqX0VUanQ5bVdDTXRUZnpVZk5DRTRGaU5vWExURFc?oc=5",
+   "time": "2026-12-30 22:22",
+   "ts": 1798640561000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币和瑞波币的熊市为何越跌越深",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xbWxMVDI2c3hpSmg5Rkd6d3dUeXF4TFpHRUk4OTdZbzFVbVJTZS0wcGhQem4zNDZETmNTNEZjUm9FekdyNklqcTVVMEZFQ0dH?oc=5",
    "time": "2026-12-30 22:20",
@@ -255,15 +264,6 @@
    "ts": 1798637970000,
    "source": "Google News · Bitcoin News",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "稳定币 USA₮ 流通量自 1 月以来增长近 900%",
-   "url": "https://www.chaincatcher.com/article/2316347",
-   "time": "2026-12-30 21:32",
-   "ts": 1798637565000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
