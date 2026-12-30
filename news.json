@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 10:59",
- "generatedAtMs": 1798599585880,
- "lastAttempt": "2026-12-30 10:59",
- "lastAttemptMs": 1798599585880,
+ "generatedAt": "2026-12-30 11:14",
+ "generatedAtMs": 1798600473318,
+ "lastAttempt": "2026-12-30 11:14",
+ "lastAttemptMs": 1798600473318,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 545
+   "count": 547
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,13 +34,22 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
+  "bull": 2,
   "bear": 8,
-  "neutral": 11,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
+  {
+   "title": "欧易关于 NGUSD X-合约（X-Perp）正式上线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-ngusd-commodity-x-perps",
+   "time": "2026-12-30 11:00",
+   "ts": 1798599610349,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
   {
    "title": "关于下线第三方聚合器报价的公告",
    "url": "https://www.okx.com/zh-hans/help/notice-on-the-removal-of-third-party-aggregator-quotes",
@@ -123,13 +132,22 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于完成 PNUT 置换的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-completed-pnut-crypto-migration",
-   "time": "2026-12-23 16:00",
-   "ts": 1798012815148,
-   "source": "OKX 公告 · 上新",
+   "title": "RootData：FOLKS 将于一周后解锁价值约 250 万美元的代币",
+   "url": "https://www.chaincatcher.com/article/2316248",
+   "time": "2026-12-30 11:00",
+   "ts": 1798599604000,
+   "source": "链捕手",
    "judge": "中性",
-   "kind": "okx"
+   "kind": "news"
+  },
+  {
+   "title": "某鲸鱼再将 334.88 枚 BTC 换为 10,387 枚 ETH，累计换入约 3.48 亿美元 ETH",
+   "url": "https://www.chaincatcher.com/article/2316243",
+   "time": "2026-12-30 10:57",
+   "ts": 1798599436000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Glassnode：贝莱德比特币现货ETF期权交易量已接近整个加密期权市场",
@@ -237,24 +255,6 @@
    "ts": 1798591008000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：若 BTC 突破 50,435 美元，主流 CEX 累计空单清算强度将达 11.73 亿美元",
-   "url": "https://www.chaincatcher.com/article/2316212",
-   "time": "2026-12-30 08:30",
-   "ts": 1798590627000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国 ZEC 现货 ETF 单日总净流入 1793.02 万美元",
-   "url": "https://www.chaincatcher.com/article/2316211",
-   "time": "2026-12-30 08:26",
-   "ts": 1798590370000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
