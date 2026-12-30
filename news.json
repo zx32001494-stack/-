@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 14:01",
- "generatedAtMs": 1798610470230,
- "lastAttempt": "2026-12-30 14:01",
- "lastAttemptMs": 1798610470230,
+ "generatedAt": "2026-12-30 14:16",
+ "generatedAtMs": 1798611376008,
+ "lastAttempt": "2026-12-30 14:16",
+ "lastAttemptMs": 1798611376008,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 547
+   "count": 550
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 10,
-  "neutral": 10,
+  "bear": 13,
+  "neutral": 7,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -123,13 +123,49 @@
    "kind": "okx"
   },
   {
-   "title": "關於 ETH (EigenLayer 質押) 鏈上賺幣下線公告",
+   "title": "关于 ETH (EigenLayer 质押) 链上赚币下线公告",
    "url": "https://www.okx.com/zh-hans/help/eth-eigenlayer-staking-delisting-from-onchain-earn",
    "time": "2026-12-24 00:48",
    "ts": 1798044526320,
    "source": "OKX 公告 · 赚币借贷",
-   "judge": "中性",
+   "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "比特币技术分析：波动收窄，价格在 $48,507 支撑位附近盘整",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmNEWnprWmtuc3E3bjNPN3hUbDgwRmFsZ2hvY043TkNwN0FDZUp0cEFHN1pFRTlWcXVyZUQ4MEtfcnRLSjQzNER2Vzk1bEVSbTg4VXlSSlFZYlJkZWZxMm5UTWpxXzl4N2ktRG9FTzhHeUhNVWxmYV9pRXNQcTcwVERxaUFkcE03ZmF1VlhmVXJ4ckJ3LTlBMXBaSlBqalpKNjhrWncyOA?oc=5",
+   "time": "2026-12-30 14:03",
+   "ts": 1798610625000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "印度在涉50亿美元的加密货币外汇调查中点名CoinSwitch",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRzJYZkdySFd5c3IxcTUwZVZFTWNtVVdtdnlobXhVYmJ0dzJlOGpwZWJ2NS1LSjl2TU1TQTZuNWMtMU53dWFqRGRYVUkwdFZkSHZHS05KNERQWGYyR2pkclQ3dS1oVHRKakEySU1Zc1VXWDlFckJBdG95Yzk4azIxMm8zVmY3TjhYa3FWdXJxbHNfb3VpbHhiaUs5SWJ1bVFsQ1RkbEVJQ0lkcWptVUJCTExuQ25HOFVDMVlJMFgtMA?oc=5",
+   "time": "2026-12-30 14:01",
+   "ts": 1798610460000,
+   "source": "Google News · CoinDesk",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币现货 ETF 昨日总净流出 1270 万美元，贝莱德 IBIT 净流出 1410 万美元居首",
+   "url": "https://www.chaincatcher.com/article/2316245",
+   "time": "2026-12-30 14:00",
+   "ts": 1798610401000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 14:00",
+   "ts": 1798610400000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "俄罗斯联邦储蓄银行在以太坊上发行卢布稳定币 RUBS",
@@ -142,11 +178,29 @@
   },
   {
    "title": "美股期指、国际油价、国际金银、比特币，集体直线拉升",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qWFNQWFFKQk56VHRtS1JWQTZZWmg3T1ZKeVIzcmZuMGlyemJtemhLb09vNEc3b1dBWmkzYmlKeDFhTU1RajRjZzFucFQ2MGlnSXZodGtVS0k3WnRsZjloWA?oc=5",
-   "time": "2026-12-30 13:52",
-   "ts": 1798609962000,
-   "source": "Google News · 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUHp5WXQ3XzNXYTJoTjNteVVsX1FSQWFBOG8tMi0wUHg3bHc5YmdDdEJlTHVGdl9PUUc1azlTSm8wZGR2XzNBbDhQR1FFNE8ta25hWW5tWEFCamhGS1VhTmNUQm9kRXQ1S0NGelp1ZWJYcDMtNkNEeXlWbVNZbW1kTy1TWWw2THJUSVBWaw?oc=5",
+   "time": "2026-12-30 13:48",
+   "ts": 1798609680000,
+   "source": "Google News · 21财经",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币和XRP持续深陷熊市，后市何去何从？",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQWxKcEt3d3IxWDFGNVVfTlRNSW9JcTVwdUdKMm5MYlhXZGlwdU8yUWlNcUN6R0VNRlRkTkE5X3lyUlBTQlE3Z0U2YVBHd1VHano5VTJNSFkyYXBWbmpYZW0xMTRzbGhYbm1pSEZiRGhKT3BhRDAyMjlVWkhPdXRPUzdvb2dsRUpKN1YwbnU4RWJaaldxOHN4bHNuRWkzNURxLVlpM0xiY0x5aWJYdDJaVkE0ZUExYktoaEE?oc=5",
+   "time": "2026-12-30 13:47",
+   "ts": 1798609636000,
+   "source": "Google News · CoinDesk",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币和XRP的熊市为何不断加深",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNjFTcnMwY3JfWFVHS3Q4endFbUhkYlJybG5iVml0aXdQS1hlZUo3V2tRTEl3b2RWc2tMTTI1RnZGR1pwUnR5b0RvM3plVjJvNzFhMmY2ZnRHOTF4WGRyNGo3LW5oRlhjMU1YVmxLM2M2VDgyOTN3MGVNSHBkMzdsM3ctenVlRHNqdm92U1I4dVJNd1pmUnlj?oc=5",
+   "time": "2026-12-30 13:47",
+   "ts": 1798609636000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -213,57 +267,12 @@
    "kind": "news"
   },
   {
-   "title": "Hyperliquid 永续 ETH 在 1,540.80 美元挂出约 631.68 万美元买单",
-   "url": "https://www.chaincatcher.com/article/2316263",
-   "time": "2026-12-30 12:26",
-   "ts": 1798604793000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
    "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 11:58",
    "ts": 1798603096000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：代币化黄金规模较 2024 年末增长近两倍，Tether Gold 持有量占比达 66%",
-   "url": "https://www.chaincatcher.com/article/2316259",
-   "time": "2026-12-30 11:56",
-   "ts": 1798603008000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "某巨鲸通过THORChain将价值528万美元BTC换仓为3411枚ETH",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDNhaW9ncVl4TGZGdFNHdDNKVE1RQ0RDWExEdnlUNUtqelVEUjVMUGxKcVp6UXo4dmIwaEFRN25jMFJJcFpXdEJ1RlZTTUxmOWV0RmpjVVp5c0JIVXdRYm9MaEpjQlQzR2pJU3NlQmltOHJuMGZEUVZiTmZPZEc2Q1laandGT1k5dFRJVFdFdmNjNE5KVVo0?oc=5",
-   "time": "2026-12-30 11:49",
-   "ts": 1798602550000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "火币 HTX 首席分析师：2027 年或成比特币吸筹年，V 型反转可能性较低",
-   "url": "https://www.chaincatcher.com/article/2316256",
-   "time": "2026-12-30 11:43",
-   "ts": 1798602185000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BiyaPay 上线“2026 年度交易人格”活动，8 种画像揭秘加密用户众生相",
-   "url": "https://www.chaincatcher.com/article/2316253",
-   "time": "2026-12-30 11:26",
-   "ts": 1798601197000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 06:12",
    "ts": 1798582363000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-   "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 05:59",
-   "ts": 1798581585000,
    "source": "Cointelegraph",
    "judge": "偏空",
    "kind": "news"
