@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 16:01",
- "generatedAtMs": 1798617677659,
- "lastAttempt": "2026-12-30 16:01",
- "lastAttemptMs": 1798617677659,
+ "generatedAt": "2026-12-30 16:13",
+ "generatedAtMs": 1798618397427,
+ "lastAttempt": "2026-12-30 16:13",
+ "lastAttemptMs": 1798618397427,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 4,
-  "bear": 7,
-  "neutral": 12,
+  "bear": 6,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+   "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 16:09",
+   "ts": 1798618175000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "🚨𝗝𝗨𝗦𝗧 𝗜𝗡:🇺🇸 比特币现货 ETF 在 12 月 29 日录得 $1,270万 的净流出。",
@@ -282,15 +291,6 @@
    "ts": 1798585360000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-   "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 06:12",
-   "ts": 1798582363000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
