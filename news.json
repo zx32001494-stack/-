@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 15:19",
- "generatedAtMs": 1798615195267,
- "lastAttempt": "2026-12-30 15:19",
- "lastAttemptMs": 1798615195267,
+ "generatedAt": "2026-12-30 15:30",
+ "generatedAtMs": 1798615803401,
+ "lastAttempt": "2026-12-30 15:30",
+ "lastAttemptMs": 1798615803401,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 551
+   "count": 555
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 8,
-  "neutral": 13,
+  "bull": 3,
+  "bear": 6,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "2026 比特币财库大洗牌：Strategy 放缓增持，Strive 下半年反超",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU1hHUmljcFNITW5YdTBCeEp1NDk3V3htX0k2enNHaXJtMXhWXzFKZUlKTHVGUzVLOGVoaml3NFJXVHFydDNMbWZFdHFzSkN3bmVib25wTF9lQUg4MkJ6TVBvMUxKcFZkUWZKOGNtMl9FSmlZakZkZnpCRDZFcjMwM1BiVQ?oc=5",
+   "time": "2026-12-30 15:28",
+   "ts": 1798615735000,
+   "source": "Google News · 新浪网",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "MARA 基金会：近期中型巨鲸增持约 11.7 万枚 BTC，可能主要源于量子安全钱包迁移",
+   "url": "https://www.chaincatcher.com/article/2316291",
+   "time": "2026-12-30 15:23",
+   "ts": 1798615433000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "悉尼大学据悉今年底开始新增比特币及USDT、USDC支付学费方式",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jUW9KWi1iaGlwMW9TV0xwQ21OTkptSUF6bVZBZ1E4S21FR1FXY18zSmE4WHNfdkRtY1Y2NG5EOEc0OGdPRFRjQ3NuaTNxZ2E1dm01ZVNsZGtvUTF1UnktSll1QWtrbmd3Q2ZhQ09tUFpsZ1BGd1c1QUFZWWI4S1U?oc=5",
+   "time": "2026-12-30 15:22",
+   "ts": 1798615338000,
+   "source": "Google News · PANews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Web3 投资与收购交易中，每三笔就有一笔为并购，64% 的投资资金集中于前三大企业",
+   "url": "https://www.chaincatcher.com/article/2316289",
+   "time": "2026-12-30 15:20",
+   "ts": 1798615234000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Bittensor 网络已超 30 分钟未产生新区块，链上出块疑似停滞",
    "url": "https://www.chaincatcher.com/article/2316288",
    "time": "2026-12-30 15:06",
@@ -222,48 +258,12 @@
    "kind": "news"
   },
   {
-   "title": "比特币现货 ETF 昨日总净流出 1270 万美元，贝莱德 IBIT 净流出 1410 万美元居首",
-   "url": "https://www.chaincatcher.com/article/2316245",
-   "time": "2026-12-30 14:00",
-   "ts": 1798610401000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 14:00",
    "ts": 1798610400000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "俄罗斯联邦储蓄银行在以太坊上发行卢布稳定币 RUBS",
-   "url": "https://www.chaincatcher.com/article/2316270",
-   "time": "2026-12-30 13:57",
-   "ts": 1798610275000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美股期指、国际油价、国际金银、比特币，集体直线拉升",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUHp5WXQ3XzNXYTJoTjNteVVsX1FSQWFBOG8tMi0wUHg3bHc5YmdDdEJlTHVGdl9PUUc1azlTSm8wZGR2XzNBbDhQR1FFNE8ta25hWW5tWEFCamhGS1VhTmNUQm9kRXQ1S0NGelp1ZWJYcDMtNkNEeXlWbVNZbW1kTy1TWWw2THJUSVBWaw?oc=5",
-   "time": "2026-12-30 13:48",
-   "ts": 1798609680000,
-   "source": "Google News · 21财经",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币和XRP持续深陷熊市，后市何去何从？",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQWxKcEt3d3IxWDFGNVVfTlRNSW9JcTVwdUdKMm5MYlhXZGlwdU8yUWlNcUN6R0VNRlRkTkE5X3lyUlBTQlE3Z0U2YVBHd1VHano5VTJNSFkyYXBWbmpYZW0xMTRzbGhYbm1pSEZiRGhKT3BhRDAyMjlVWkhPdXRPUzdvb2dsRUpKN1YwbnU4RWJaaldxOHN4bHNuRWkzNURxLVlpM0xiY0x5aWJYdDJaVkE0ZUExYktoaEE?oc=5",
-   "time": "2026-12-30 13:47",
-   "ts": 1798609636000,
-   "source": "Google News · CoinDesk",
-   "judge": "偏空",
    "kind": "news"
   },
   {
