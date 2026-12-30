@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 10:45",
- "generatedAtMs": 1798598748964,
- "lastAttempt": "2026-12-30 10:45",
- "lastAttemptMs": 1798598748964,
+ "generatedAt": "2026-12-30 10:59",
+ "generatedAtMs": 1798599585880,
+ "lastAttempt": "2026-12-30 10:59",
+ "lastAttemptMs": 1798599585880,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 544
+   "count": 545
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -36,7 +36,7 @@
   "overall": "偏空",
   "bull": 3,
   "bear": 8,
-  "neutral": 12,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Glassnode：贝莱德比特币现货ETF期权交易量已接近整个加密期权市场",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcU9GOFNxbVVVbEFCNDFrNmF5ZkFzNU9sSTk1ZDlEMkJXaGY0elBIVncxS0wwVzJzd3RIVVVrWHMtR2FLcnlqZy1HVE51MURRaF9pN3FKRUl4UTd5NWpqZE5OVWdhMkZzN2VGVXdPRFNYQktic1owUVFVcWVIb1E4eV9RQTkyejk5VnhlOWpTTS1QeWZ2eTJ3R0Z2QnlHYWZyU1hFQ25xV2E?oc=5",
+   "time": "2026-12-30 10:53",
+   "ts": 1798599213000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：某巨鲸过去 3 天累计花费 1800 枚 ETH 买入 UNI",
@@ -246,15 +255,6 @@
    "ts": 1798590370000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "分析：比特币5.1-5.2万美元区间空头集中，交易员关注4.5-4.7万美元流动性扫荡机会",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWmF4U3BnVnR4OHd1UGFTR2NsRHgxV3pnUFpxUjE5b2R2bC1MRmRicnhrdWVLaTIyRDU5ZkNQdi1qaEUzcndvQ3p6UWdtaVVPYnVNeG5tU2Rnd1JfaUp3ZENjcGh5WFp1eTVkM0xXdnYxN2NUUW4yZ1dyN3g0UmpWYjhQQU5xWFNlNlZIenlCbzRYalZoeUFISk5wVXQ5ZGM5Rk0yRUZxY3lMQzg?oc=5",
-   "time": "2026-12-30 08:25",
-   "ts": 1798590331000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
    "kind": "news"
   },
   {
