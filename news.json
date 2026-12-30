@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 00:08",
- "generatedAtMs": 1798646906798,
- "lastAttempt": "2026-12-31 00:08",
- "lastAttemptMs": 1798646906798,
+ "generatedAt": "2026-12-31 00:18",
+ "generatedAtMs": 1798647512985,
+ "lastAttempt": "2026-12-31 00:18",
+ "lastAttemptMs": 1798647512985,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
-  "bear": 2,
+  "overall": "偏多",
+  "bull": 4,
+  "bear": 1,
   "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -138,6 +138,15 @@
    "ts": 1798646570000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "三场美债拍卖收益率全线走高，比特币随黄金走弱",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRXJ6am5TYWRqenJ0ZXhiZjlka0NtcV95Z2lmZm93amZrXzUxdXFTbm43R3pRSFdvUHE4enRDVFpiQWt6MHo1ckprUnZ0MWZjNlVpbTZOYUdlSldhOGFMLVc2R1Vab0lwSko3b1FfTHIyakg2SjdmTi1FQTlGT0J2TklabUFwZw?oc=5",
+   "time": "2026-12-31 00:00",
+   "ts": 1798646421000,
+   "source": "Google News · PANews",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -273,15 +282,6 @@
    "ts": 1798640561000,
    "source": "Google News · Moomoo",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币和瑞波币的熊市为何越跌越深",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kVXJTbVh0cmFLY1FCMVl4cmYtQlZTc3ZFUEwxaExGUDdBeE1vSmJYbEdibkdpRVpodkllVDA1SVBnRm5uUzBJTE1MQmVhZUxKNEI0RzJpNWwyWUVP?oc=5",
-   "time": "2026-12-30 22:22",
-   "ts": 1798640558000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
    "kind": "news"
   },
   {
