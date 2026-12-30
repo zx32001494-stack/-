@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 01:09",
- "generatedAtMs": 1798650594874,
- "lastAttempt": "2026-12-31 01:09",
- "lastAttemptMs": 1798650594874,
+ "generatedAt": "2026-12-31 01:27",
+ "generatedAtMs": 1798651648127,
+ "lastAttempt": "2026-12-31 01:27",
+ "lastAttemptMs": 1798651648127,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 602
+   "count": 603
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
+  "overall": "中性",
   "bull": 4,
-  "bear": 2,
-  "neutral": 15,
+  "bear": 3,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Frankencoin 警告 72 个以太坊地址对 ZCHF 存在无限额度授权",
+   "url": "https://www.chaincatcher.com/article/2316378",
+   "time": "2026-12-31 01:15",
+   "ts": 1798650939000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "比特币税务平台 Bitcoin Tax 披露客户数据备份泄露",
    "url": "https://www.chaincatcher.com/article/2316377",
    "time": "2026-12-31 01:00",
@@ -181,15 +190,6 @@
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcDhIVXNVSUpKTnM4RTZfN1VGdElGR2JpaFFORmJmczEzdC1lWXJaWlhBa0FBYzhnb2VrWnd5eklocEtmaFlvVUFmaUExVWxHUUpQUENvRW1MSWpIamxWOElpdnpYRkp0ZkxJZUZDTUg5QS1iQlkzMWxQREYyYTlvdEJBYWdwNFpCeDZLYmdMR2ZzQ1A0SlNkM3ZINjlSSmRWTnJkS2JmUnhKSFpYVkVYSkRWVmZ5UDVsaC1vdm1nbw?oc=5",
    "time": "2026-12-31 00:20",
    "ts": 1798647651000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "最新消息：31.5% 的比特币总供应量已超过5年未发生转移 👀 长期信仰正在积累。拿住别卖 ✊",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN05pYVFzRUJIaTdxeG1lbnl2dExmdXN1OUtJa0NLRjg3aXpMR3NWZXVCTlJhUkxfTnZuaUF3Z0tmY2I5aEtBS1BQeHM0a2ZNZ3hUaXdyUl9QejU0cVBpRDFzRFptYnNubWZOTGxwZHFsME1PYUE2T2p1U3NYeEZNVlhlSlZPMTBCdjRQd214eTRLNkdUaXZEVWJ2RkdRbXF1V1lQdnJsdHlPNzA?oc=5",
-   "time": "2026-12-31 00:20",
-   "ts": 1798647642000,
    "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
