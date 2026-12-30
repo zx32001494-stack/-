@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 07:47",
- "generatedAtMs": 1798588037648,
- "lastAttempt": "2026-12-30 07:47",
- "lastAttemptMs": 1798588037648,
+ "generatedAt": "2026-12-30 08:07",
+ "generatedAtMs": 1798589273738,
+ "lastAttempt": "2026-12-30 08:07",
+ "lastAttemptMs": 1798589273738,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 525
+   "count": 533
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 12,
-  "neutral": 11,
+  "bear": 10,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,51 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "BTC 近端买盘更厚，Coinbase 现货买盘 2,148.63 万美元，比卖盘多 308.5 万美元",
+   "url": "https://www.chaincatcher.com/article/2316198",
+   "time": "2026-12-30 08:00",
+   "ts": 1798588820000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "早报｜以太坊过去 24 小时下跌 2.3%；Swerve Finance swUSD 流动性池因极值计算漏洞遭攻击，损失约 30.12 万美元",
+   "url": "https://www.chaincatcher.com/article/2316197",
+   "time": "2026-12-30 08:00",
+   "ts": 1798588811000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "2026 以太坊回顾：以更精简的“忒修斯之船”应对量子计算与 AI 威胁",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcXV6LWxhS0VRUHhhazVRTmlLUkg1bEpTY3lUOTk5V3ZVcUVRdHZiOXFiTVBwLThPRGttUmFua1hGTnZ0bmpBM016ZVJmTzAyaTRCWGZRak80S3hqUzEzR1JHVTlkVUNCVWdqLUFpc1Z4aTZlNVh6RGlCYkt4d25tSkxLc3lKVENCamQ5cGxlVjRNNWs?oc=5",
+   "time": "2026-12-30 07:54",
+   "ts": 1798588440000,
+   "source": "Google News · 吴说",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase 高管：中本聪真实持币量或被低估",
+   "url": "https://www.chaincatcher.com/article/2316193",
+   "time": "2026-12-30 07:53",
+   "ts": 1798588434000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币暴跌后最大威胁或刚开始！量子安全疑虑恐令机构却步，加密复苏添变数_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82OERRZjlZZlZPQjZ4ekpWNV82RGppd0c0WmFKeDJYT3dlS2FjTVliR1NPZGdZTU5NTVZHNEVJTVRFRmYwLTVDNEV0X1dQQjctZTVYWFNubWM1ek4wa2lUOQ?oc=5",
+   "time": "2026-12-30 07:34",
+   "ts": 1798587274000,
+   "source": "Google News · 证券之星",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Scaramucci 反驳 Taleb：比特币非庞氏骗局，固定供应上限 2100 万",
@@ -246,51 +291,6 @@
    "ts": 1798576200000,
    "source": "Google News · CoinMarketCap",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币安3次大额BTC充值预警涉资2.39亿美元，事后比特币全线反弹：砸盘信号变追跌信号？",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OQ0ZtMFdLMmhNLWVfbzZ2OHVLUk5vbThrcDN3VHlWMWR2ekp5Qm1kUk1rUS1hZm93YnVuX1BFajk5dnRzUXkteTZKRXZBQQ?oc=5",
-   "time": "2026-12-30 04:26",
-   "ts": 1798575978000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币6至12个月“中龄”供应锐减58.5万枚，究竟是被抛售了吗？",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZTVFvOHByemtRTXpoN0FtLTRwcTdyS05seE5XVy14WllEVmZoZElvblo0N21QaDlTeHFObGhLeVg4aGlNY2JN?oc=5",
-   "time": "2026-12-30 04:24",
-   "ts": 1798575869000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "阿联酋瞄准 1 月 1 日启动加密税务数据收集",
-   "url": "https://www.chaincatcher.com/article/2316187",
-   "time": "2026-12-30 03:50",
-   "ts": 1798573849000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "法官暂停 CFTC 对单一股票永续合约的批准",
-   "url": "https://www.chaincatcher.com/article/2316185",
-   "time": "2026-12-30 02:35",
-   "ts": 1798569349000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "USDT市场份额连续高位运行创纪录释放比特币看跌信号- 数字货币/ 区块链",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Eal9qQnlBTGpwVkNjbEhzWVQ5TlkxREJUN0RhTmt3NVJobGdPVnFhelRIMmZ4LWlqYVBJQXE3eWp6QkhHcTVUa0NJWWRMVzI0bF9VdldrWW1FSndHeEV4VA?oc=5",
-   "time": "2026-12-30 02:35",
-   "ts": 1798569300000,
-   "source": "Google News · cnBeta.COM",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
