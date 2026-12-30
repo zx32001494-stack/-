@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 19:11",
- "generatedAtMs": 1798629063609,
- "lastAttempt": "2026-12-30 19:11",
- "lastAttemptMs": 1798629063609,
+ "generatedAt": "2026-12-30 20:00",
+ "generatedAtMs": 1798632016769,
+ "lastAttempt": "2026-12-30 20:00",
+ "lastAttemptMs": 1798632016769,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 569
+   "count": 572
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
-  "bull": 7,
-  "bear": 4,
-  "neutral": 8,
+  "overall": "中性",
+  "bull": 4,
+  "bear": 5,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,69 @@
    "kind": "okx"
   },
   {
+   "title": "比特币从高点回撤68%，高盛：已现熊市后期特征",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeFBtWU82R3hVXzFyQVItWUR4SS1wZEdyamsxYzlBblI5SHJPbWpUekdiaTdqWXN3YmE5OVJUWllQUGFOQllaVjMtRGtlUmszald0LXBuYUoxMGE0NVowMUxjbkdlR2ttNldVYklMWXg1aVdmMjVCY1EySUZLWm5WaVYwckhpTmhtMGlKMTh4ZTNZS24xdGVkbmI1bw?oc=5",
+   "time": "2026-12-30 19:56",
+   "ts": 1798631805000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Hyperliquid 地址 0xf51763...c032 平掉 BTC 多单 493.721 枚，名义价值 2,409.1 万美元",
+   "url": "https://www.chaincatcher.com/article/2316332",
+   "time": "2026-12-30 19:47",
+   "ts": 1798631248000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+   "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 19:44",
+   "ts": 1798631063000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2026 TradFi 上链：近半年 5 万亿美元股票永续成交背后，谁是赢家？",
+   "url": "https://www.chaincatcher.com/article/2316330",
+   "time": "2026-12-30 19:37",
+   "ts": 1798630675000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "今年地产债发行超4300亿，比特币熊市创最长纪录丨财经日日评",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVFaNWtFRjh3TUpvOEZoMGJEek9Uc2RnR2VvY0NoNXhxWWJfbjVSRGdhQ0E4QUlSV0c5aDFvaUszVlFuLWV6UmtYUGkwcmRrNjdGR0VnVk12OWc0MENSM25kbnlmOEVSU19PU2M1ZWJUNGJyQWw3NFdrLWtTclZTd0s5WQ?oc=5",
+   "time": "2026-12-30 19:37",
+   "ts": 1798630659000,
+   "source": "Google News · 新浪网",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$[鼓掌][鼓掌][鼓掌][坏笑]",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kMHVuYi1lWW8ycFd2U1FGckd1Vm1OSnNlNEdkRi1MbElZb1llb1otT3RxSmdETVU2YmV5LUpFSVhBOUZJMWpyWXF6S25jam9GZXpVQXR4T1pLRHF4WHhkMEd3MFJNWHNublJ0Y0JBUGFRbHlZRFZRUElXWDh1dw?oc=5",
+   "time": "2026-12-30 19:18",
+   "ts": 1798629522000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Htx：也将逐步减少其比特币热钱包的地址复用",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmFrdl9hMG1xcHU0TWpNS3VRSkRKekw2ZUZGTTZ1MmowZkRvMlYwUEY0MkRTWGp1Y0dLMlNLZVNpMU5iUEdBQ1c4OUloQnNCWFhsOERSeGV0ejcza01pVHNzVTNSQnVNOTlrRkNRZkNsMXhVbTNtVzBDTkNoQ0dvaTlqb0VVbnFPdUdCTUtNT0s4aUJhSkMxQXNnQm9zOEF3VV9BMHRMSWVUNGc2OW1YZnN2NA?oc=5",
+   "time": "2026-12-30 19:12",
+   "ts": 1798629165000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
    "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 19:00",
@@ -141,29 +204,11 @@
    "kind": "news"
   },
   {
-   "title": "$比特币(BTC.CC)$在形态进一步确立、显现内部结构后，我们又回到了之前的状态。这是识别公允价值缺口的进阶方法，有...",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVpLaFhTSHlJVUpHUG9aODBGYkY2LUJienByellSejdNTzBYc052aC01UjN6bXNBMl9uTzdpcWtpWGNnVzdvREFKZmpvNDB6amFidjBCNHRSQzluMjZkZ2NRcGZYVnlhQ0ZFQnQtbWF6TlVsZVNzZXJtSmRhUWg2UE1OTkJjaUxRdHlMYWI1d1Z0aDVnSHkyZlJjS2ZndXktVnlybXh6U255VTNLdlE?oc=5",
-   "time": "2026-12-30 18:55",
-   "ts": 1798628149000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "数据：稳定币总市值自 2026 年 4 月以来减少约 300 亿美元，Binance 本月稳定币净流入创近 9 个月新高",
    "url": "https://www.chaincatcher.com/article/2316329",
    "time": "2026-12-30 18:47",
    "ts": 1798627622000,
    "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "加密市场今日：比特币在49K附近遇阻，Starknet与Zcash大涨",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTjdFS3ZIaXBzS3VhNU1EdVI3emlMcTEyRWk5THFRclFTTVhSRHh3MVVPZC1iZGVKa094dmNHUTMxeHJnWXpIZ0g3eGJLMlBaUzRoaDNsS0EzYmM4dTEzOWRRWlRmV1p2NndBZEQ2NVh0Yi05eWNEbnFuSmUtVEZDYjg3SHU5QlR5dGJqZWttNzBiR3JK?oc=5",
-   "time": "2026-12-30 18:46",
-   "ts": 1798627579000,
-   "source": "Google News · Traders Union",
    "judge": "偏多",
    "kind": "news"
   },
@@ -240,57 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "古巴局势引发担忧，收益率走高拖累比特币和黄金，ZEC大涨7%",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeWh5WVNNcGM1SFgzT2E4ZmMtZGtYc3pLZFhIN1k2UlhNQ2lqLXVxdGU3WUhWUVIyQlhrcU1uajlnSl9CMFdYTkFMVmwxb3FJdHlCMDNPVWZ4VlIyMGNFZElZNHJZYkJkUExaUnpRb1BGM200UzhZNndYbEhIeDZybmN4SjN1dHdsNTBaYkZ0M3M3NkVyZ2NLSV9zVk5ORnl0M2NiQ3QzbFZlU0N3Yk9GcjZrRXpIajlGTkRWWWVGWXpXUQ?oc=5",
-   "time": "2026-12-30 18:15",
-   "ts": 1798625733000,
-   "source": "Google News · CoinDesk",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "2026 年波场 TRON 生态“三级跳”：稳定币逆势扩容，DeFi 收入集体反哺通缩，AI 新引擎破圈增长",
-   "url": "https://www.chaincatcher.com/article/2316321",
-   "time": "2026-12-30 18:01",
-   "ts": 1798624889000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bittensor stops producing blocks amid suspected crypto exploit",
    "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 18:01",
    "ts": 1798624866000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Capital Group 2026 年以来增持 Strategy 股票 77%，持股价值约 23.3 亿美元",
-   "url": "https://www.chaincatcher.com/article/2316320",
-   "time": "2026-12-30 17:58",
-   "ts": 1798624691000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "币安将此前受影响的热钱包资产转移至新钱包，涉及 ETH、Base、Arbitrum 等网络",
-   "url": "https://www.chaincatcher.com/article/2316319",
-   "time": "2026-12-30 17:55",
-   "ts": 1798624557000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-   "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
-   "time": "2026-12-30 17:01",
-   "ts": 1798621262000,
-   "source": "The Block",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
