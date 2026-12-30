@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 11:44",
- "generatedAtMs": 1798602265086,
- "lastAttempt": "2026-12-30 11:44",
- "lastAttemptMs": 1798602265086,
+ "generatedAt": "2026-12-30 12:01",
+ "generatedAtMs": 1798603312075,
+ "lastAttempt": "2026-12-30 12:01",
+ "lastAttemptMs": 1798603312075,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 548
+   "count": 550
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
+  "bull": 2,
   "bear": 8,
-  "neutral": 12,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,42 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 11:58",
+   "ts": 1798603096000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：代币化黄金规模较 2024 年末增长近两倍，Tether Gold 持有量占比达 66%",
+   "url": "https://www.chaincatcher.com/article/2316259",
+   "time": "2026-12-30 11:56",
+   "ts": 1798603008000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "某巨鲸通过THORChain将价值528万美元BTC换仓为3411枚ETH",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDNhaW9ncVl4TGZGdFNHdDNKVE1RQ0RDWExEdnlUNUtqelVEUjVMUGxKcVp6UXo4dmIwaEFRN25jMFJJcFpXdEJ1RlZTTUxmOWV0RmpjVVp5c0JIVXdRYm9MaEpjQlQzR2pJU3NlQmltOHJuMGZEUVZiTmZPZEc2Q1laandGT1k5dFRJVFdFdmNjNE5KVVo0?oc=5",
+   "time": "2026-12-30 11:49",
+   "ts": 1798602550000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "火币 HTX 首席分析师：2027 年或成比特币吸筹年，V 型反转可能性较低",
+   "url": "https://www.chaincatcher.com/article/2316256",
+   "time": "2026-12-30 11:43",
+   "ts": 1798602185000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "BiyaPay 上线“2026 年度交易人格”活动，8 种画像揭秘加密用户众生相",
@@ -231,33 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "Syncracy Capital 联创：已大幅增持 ZEC，合理配置约为 BTC 持仓的 5%",
-   "url": "https://www.chaincatcher.com/article/2316228",
-   "time": "2026-12-30 09:46",
-   "ts": 1798595215000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊交易所持仓占比降至约 13%，接近上月纪录低点",
-   "url": "https://www.chaincatcher.com/article/2316226",
-   "time": "2026-12-30 09:28",
-   "ts": 1798594136000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode 周报：比特币跌至历史深度折价区间，5.1 万美元成市场反转关键",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW5QRmdBajhJYWJSUGhZV203bVhEaWtOeTNMdzVtV3ZKNDlpMkY3VVZhc3NoOXJDcTJpdnU1Z0R2UUZ6QmVWdzBsNC1FX2g5R3M2NWhDbFNpbHNRVWZxb0NQTkVXUEZCS2VGWFlYUWhGMWl6akdENV9FM0J4WTRJNDE2UWRFdkI2VnhoaW9lVUZFcm5saFM5cjFzZGJnVEtzRlE?oc=5",
-   "time": "2026-12-30 09:07",
-   "ts": 1798592836000,
-   "source": "Google News · 深潮TechFlow",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "21Shares to shutter 9 US crypto ETFs in January",
    "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 07:02",
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 06:12",
    "ts": 1798582363000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-   "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 05:59",
-   "ts": 1798581585000,
    "source": "Cointelegraph",
    "judge": "偏空",
    "kind": "news"
