@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 11:29",
- "generatedAtMs": 1798601365534,
- "lastAttempt": "2026-12-30 11:29",
- "lastAttemptMs": 1798601365534,
+ "generatedAt": "2026-12-30 11:44",
+ "generatedAtMs": 1798602265086,
+ "lastAttempt": "2026-12-30 11:44",
+ "lastAttemptMs": 1798602265086,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 547
+   "count": 548
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "BiyaPay 上线“2026 年度交易人格”活动，8 种画像揭秘加密用户众生相",
+   "url": "https://www.chaincatcher.com/article/2316253",
+   "time": "2026-12-30 11:26",
+   "ts": 1798601197000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Coinbase 公布圣诞被盗调查，Solana 充值漏洞致损失 8750 万美元",
    "url": "https://www.chaincatcher.com/article/2316251",
    "time": "2026-12-30 11:19",
@@ -245,15 +254,6 @@
    "time": "2026-12-30 09:07",
    "ts": 1798592836000,
    "source": "Google News · 深潮TechFlow",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "委内瑞拉取消大额财富税：要求部分纳税人申报比特币和稳定币",
-   "url": "https://www.chaincatcher.com/article/2316222",
-   "time": "2026-12-30 09:05",
-   "ts": 1798592748000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
