@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 12:33",
- "generatedAtMs": 1798605238896,
- "lastAttempt": "2026-12-30 12:33",
- "lastAttemptMs": 1798605238896,
+ "generatedAt": "2026-12-30 12:44",
+ "generatedAtMs": 1798605883762,
+ "lastAttempt": "2026-12-30 12:44",
+ "lastAttemptMs": 1798605883762,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 552
+   "count": 555
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 1,
   "bear": 8,
-  "neutral": 13,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "比特币 Ahr999 指标连续第 42 日低于关键阈值 0.3，现报 0.1788",
+   "url": "https://www.chaincatcher.com/article/2316266",
+   "time": "2026-12-30 12:35",
+   "ts": 1798605301000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：当前加密恐慌贪婪指数为 11，处于极度恐慌状态",
+   "url": "https://www.chaincatcher.com/article/2316264",
+   "time": "2026-12-30 12:30",
+   "ts": 1798605046000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "RootData 股票衍生品细分榜单：Binance 在 AI、半导体、加密概念股板块成交额占比均居首位",
    "url": "https://www.chaincatcher.com/article/2316262",
    "time": "2026-12-30 12:27",
@@ -205,10 +223,10 @@
   },
   {
    "title": "Bitcoin Holds Above $48,000 as Market Awaits Breakout -- Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXVyM1hUWjBoUkh4dE5qeFBfOVFEV2pYRnVaWWlaSUdZVkllUGFpdGpKbm5oZklRcFlqanQ4SnA4dTNjQjZpR3hObDNWQWIxOXJFenBReUJzbWZYMFhKRVVNZjhwLXI1SFRrZnU3d3ZSRVZqRnBvOHpUeEVvMGItUjRFd2tnVkZiUTVoX1RhejlHWGY1ZTlPcTRPMGtKSlMxTE5scGdRNjVRaXBrcGpYT1VB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2UxSkVXdTJJdWNIRFBwOHEwWGdUc2thWjg5TmV5TTM1ZXdDZVlsSVlHTks4a0pXaEgyWHN0UzFybENJdEMyNjhsRVVwRE5hX0dKV25UT2ZaSVBfYVVsMkNLcUF6WWN0UjlwNmpSUF9YX2czVmZ5RVVHSWtKcGdxUGppZ0FQRzl2WjRneUREenQ3X3ZrcmltNGkzYnpSSmRaZFNLcFpB?oc=5",
    "time": "2026-12-30 11:18",
    "ts": 1798600680000,
-   "source": "Google News · Moomoo",
+   "source": "Google News · 富途牛牛",
    "judge": "偏多",
    "kind": "news"
   },
@@ -246,24 +264,6 @@
    "ts": 1798599213000,
    "source": "Google News · 富途牛牛",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸过去 3 天累计花费 1800 枚 ETH 买入 UNI",
-   "url": "https://www.chaincatcher.com/article/2316238",
-   "time": "2026-12-30 10:28",
-   "ts": 1798597724000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget UEX 日报｜科技七巨头全线收跌，美国法院暂时叫停部分个股永续合约交易，BTC回落至4.8万附近（2026年12月30日） | Bitget 资讯",
-   "url": "https://www.chaincatcher.com/article/2316236",
-   "time": "2026-12-30 10:23",
-   "ts": 1798597430000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
