@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 21:03",
- "generatedAtMs": 1798635809135,
- "lastAttempt": "2026-12-30 21:03",
- "lastAttemptMs": 1798635809135,
+ "generatedAt": "2026-12-30 21:14",
+ "generatedAtMs": 1798636458885,
+ "lastAttempt": "2026-12-30 21:14",
+ "lastAttemptMs": 1798636458885,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 576
+   "count": 577
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
+  "overall": "偏空",
+  "bull": 2,
   "bear": 4,
-  "neutral": 12,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+   "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 21:03",
+   "ts": 1798635780000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "越南将于1月5日起开放加密货币市场和比特币交易",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tLVBBS0pHRTlnWml4TmN4VV9TQV9TYm81MF9NMXNFbnJlWlRWdHRYZTd2OEFQWk9kdndENE5WRVVUVkt1S01lZlhhTDRfVUo2Wi1ERm8yb0Q2dFJObnRSNi1MZw?oc=5",
+   "time": "2026-12-30 20:55",
+   "ts": 1798635300000,
+   "source": "Google News · 新浪网",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Hashdex仍看好比特币，但尚未将其视为避险资产",
@@ -258,15 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "加密市场今日：比特币在49K附近遇阻，Starknet与Zcash大涨",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTjdFS3ZIaXBzS3VhNU1EdVI3emlMcTEyRWk5THFRclFTTVhSRHh3MVVPZC1iZGVKa094dmNHUTMxeHJnWXpIZ0g3eGJLMlBaUzRoaDNsS0EzYmM4dTEzOWRRWlRmV1p2NndBZEQ2NVh0Yi05eWNEbnFuSmUtVEZDYjg3SHU5QlR5dGJqZWttNzBiR3JK?oc=5",
-   "time": "2026-12-30 18:46",
-   "ts": 1798627579000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "数据：Abraxas Capital 从 Kraken 提取 2000 枚 BTC，价值约 9730 万美元",
    "url": "https://www.chaincatcher.com/article/2316328",
    "time": "2026-12-30 18:40",
@@ -282,15 +291,6 @@
    "ts": 1798626356000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-   "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 18:01",
-   "ts": 1798624866000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
