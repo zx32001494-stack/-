@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 22:09",
- "generatedAtMs": 1798639770345,
- "lastAttempt": "2026-12-30 22:09",
- "lastAttemptMs": 1798639770345,
+ "generatedAt": "2026-12-30 22:22",
+ "generatedAtMs": 1798640555832,
+ "lastAttempt": "2026-12-30 22:22",
+ "lastAttemptMs": 1798640555832,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 584
+   "count": 587
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 2,
   "bear": 5,
-  "neutral": 13,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,7 +132,25 @@
    "kind": "okx"
   },
   {
-   "title": "James Talarico 获任参议院银行委员会成员：曾支持得州比特币储备",
+   "title": "比特币和瑞波币的熊市为何越跌越深",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xbWxMVDI2c3hpSmg5Rkd6d3dUeXF4TFpHRUk4OTdZbzFVbVJTZS0wcGhQem4zNDZETmNTNEZjUm9FekdyNklqcTVVMEZFQ0dH?oc=5",
+   "time": "2026-12-30 22:20",
+   "ts": 1798640431000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 突破 49000 美元",
+   "url": "https://www.chaincatcher.com/article/2316357",
+   "time": "2026-12-30 22:16",
+   "ts": 1798640186000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "James Talarico 获任参议院银行委员会成员，曾支持得州比特币储备",
    "url": "https://www.chaincatcher.com/article/2316354",
    "time": "2026-12-30 22:04",
    "ts": 1798639489000,
@@ -273,24 +291,6 @@
    "ts": 1798631063000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026 TradFi 上链：近半年 5 万亿美元股票永续成交背后，谁是赢家？",
-   "url": "https://www.chaincatcher.com/article/2316330",
-   "time": "2026-12-30 19:37",
-   "ts": 1798630675000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "今年地产债发行超4300亿，比特币熊市创最长纪录丨财经日日评",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVFaNWtFRjh3TUpvOEZoMGJEek9Uc2RnR2VvY0NoNXhxWWJfbjVSRGdhQ0E4QUlSV0c5aDFvaUszVlFuLWV6UmtYUGkwcmRrNjdGR0VnVk12OWc0MENSM25kbnlmOEVSU19PU2M1ZWJUNGJyQWw3NFdrLWtTclZTd0s5WQ?oc=5",
-   "time": "2026-12-30 19:37",
-   "ts": 1798630659000,
-   "source": "Google News · 新浪网",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
