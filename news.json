@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 04:10",
- "generatedAtMs": 1798661430063,
- "lastAttempt": "2026-12-31 04:10",
- "lastAttemptMs": 1798661430063,
+ "generatedAt": "2026-12-31 04:29",
+ "generatedAtMs": 1798662576709,
+ "lastAttempt": "2026-12-31 04:29",
+ "lastAttemptMs": 1798662576709,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 6,
-  "neutral": 14,
+  "bull": 3,
+  "bear": 5,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,30 @@
    "kind": "okx"
   },
   {
+   "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+   "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-31 04:04",
+   "ts": 1798661065000,
+   "source": "Cointelegraph",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "加密货币清算金额达2.41亿美元，比特币和以太坊居首",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY2N5OGUyaWI2UThmd2pjbG9tWUdtWmFOVlUyODdlcXUtZ204cTRpRVBUYThaM09TV1hvdVhydzVRRG5UWW1WMlRJd0Z1WVZVbTQ5d1dKLWphTzFsTEVrVlNMcXVpU3J1ZkpjeFp0TmxZSm1PQ2ZXRjQxSjRrSmRjSGZSZ2lLYU5WTndTcmYxcHROMkY4MG5yVg?oc=5",
    "time": "2026-12-31 04:00",
    "ts": 1798660800000,
    "source": "Google News · CoinMarketCap",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Grayscale：2026年跑赢比特币的代币数量创五年新高，HYPE与Zcash领跑",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY3RzbHkyT2xoU3hyNU5LQ3F1NVB0ODhqUFpmN09ZUG9nc0FqYTViZ205NHRuWFlZMXdyX0g4ZEkzR1JNTkRRZHQ1SHlPMmJOMmVkdW82ZGZMT2cxdDlBUVdEekRLSm1mVHRETEU4TGVuNnB2aUI4NVphbml2NF9FcFRLQUM?oc=5",
+   "time": "2026-12-31 03:40",
+   "ts": 1798659639000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -258,15 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "Coinbase 或需设立新清算所，以应对比特币永续合约需求",
-   "url": "https://www.chaincatcher.com/article/2316374",
-   "time": "2026-12-31 00:30",
-   "ts": 1798648233000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
    "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 00:21",
@@ -281,15 +290,6 @@
    "time": "2026-12-30 23:59",
    "ts": 1798646341000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
-   "time": "2026-12-30 23:40",
-   "ts": 1798645248000,
-   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   }
