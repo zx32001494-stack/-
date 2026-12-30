@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 20:16",
- "generatedAtMs": 1798632976398,
- "lastAttempt": "2026-12-30 20:16",
- "lastAttemptMs": 1798632976398,
+ "generatedAt": "2026-12-30 20:40",
+ "generatedAtMs": 1798634403882,
+ "lastAttempt": "2026-12-30 20:40",
+ "lastAttemptMs": 1798634403882,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 575
+   "count": 577
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 6,
-  "neutral": 10,
+  "bear": 5,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,30 @@
    "kind": "okx"
   },
   {
+   "title": "Glassnode：虽然跑输美股，但比特币的“底部”特征越来越明显",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56SUhVUFJITjF3YXR4Y3ZoRUlyWndsektvOWJxODhnbDM5Xzlrb0t6aHg2OU5NbDRmaUpRNW01SnNKMS1leXdzLS1UYTFwaGpkZHlWSjA0azNyWjg2SS1Bc1V0VzBZMU1uRjVoX0gtYXM4VmNueUZuT09RMFAyamc?oc=5",
+   "time": "2026-12-30 20:26",
+   "ts": 1798633562000,
+   "source": "Google News · PANews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "巴西加密货币交易所遭黑客攻击，暴露储备证明的局限",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSDRJVlNJYkdLejBmRDZadldqUjJibU9FYVBWcWgwRmRwdnFFVTFJX2FMYVowclM3akFIYzNfR0FkZ0h2N3pueDVMb2kzS014VUR1RUhDX3VCb2J2aHJlT3ZTU0lWZ2lhMGxTbGFjR1c4ZkNhUVg2aTNQNkFWSkZScjlLWmlPcHVIVnBSTDFiSTNfbGVENnpiOExVSnFXTFBtWVF5amNINl90bHNSVmVHNXNDS05PeHRCcFNpNXloQ2xEb0drVUtGZEpaR3YzbEE?oc=5",
    "time": "2026-12-30 20:15",
    "ts": 1798632951000,
    "source": "Google News · WEEX",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Aave 销毁逾 5.29 万枚 aEthWETH，填平价值 8372 万美元 WETH 坏账",
+   "url": "https://www.chaincatcher.com/article/2316339",
+   "time": "2026-12-30 20:15",
+   "ts": 1798632918000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -255,24 +273,6 @@
    "ts": 1798626801000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：若 ETH 跌破 1,496 美元，主流 CEX 累计多单清算强度将达 6.77 亿美元",
-   "url": "https://www.chaincatcher.com/article/2316325",
-   "time": "2026-12-30 18:30",
-   "ts": 1798626633000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊第二个 Hegotá 开发网启动，重点测试后量子密钥注册",
-   "url": "https://www.chaincatcher.com/article/2316324",
-   "time": "2026-12-30 18:26",
-   "ts": 1798626367000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
