@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 12:12",
- "generatedAtMs": 1798603977037,
- "lastAttempt": "2026-12-30 12:12",
- "lastAttemptMs": 1798603977037,
+ "generatedAt": "2026-12-30 12:33",
+ "generatedAtMs": 1798605238896,
+ "lastAttempt": "2026-12-30 12:33",
+ "lastAttemptMs": 1798605238896,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 549
+   "count": 552
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "RootData 股票衍生品细分榜单：Binance 在 AI、半导体、加密概念股板块成交额占比均居首位",
+   "url": "https://www.chaincatcher.com/article/2316262",
+   "time": "2026-12-30 12:27",
+   "ts": 1798604866000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Hyperliquid 永续 ETH 在 1,540.80 美元挂出约 631.68 万美元买单",
+   "url": "https://www.chaincatcher.com/article/2316263",
+   "time": "2026-12-30 12:26",
+   "ts": 1798604793000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
    "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 11:58",
@@ -187,10 +205,10 @@
   },
   {
    "title": "Bitcoin Holds Above $48,000 as Market Awaits Breakout -- Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2UxSkVXdTJJdWNIRFBwOHEwWGdUc2thWjg5TmV5TTM1ZXdDZVlsSVlHTks4a0pXaEgyWHN0UzFybENJdEMyNjhsRVVwRE5hX0dKV25UT2ZaSVBfYVVsMkNLcUF6WWN0UjlwNmpSUF9YX2czVmZ5RVVHSWtKcGdxUGppZ0FQRzl2WjRneUREenQ3X3ZrcmltNGkzYnpSSmRaZFNLcFpB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXVyM1hUWjBoUkh4dE5qeFBfOVFEV2pYRnVaWWlaSUdZVkllUGFpdGpKbm5oZklRcFlqanQ4SnA4dTNjQjZpR3hObDNWQWIxOXJFenBReUJzbWZYMFhKRVVNZjhwLXI1SFRrZnU3d3ZSRVZqRnBvOHpUeEVvMGItUjRFd2tnVkZiUTVoX1RhejlHWGY1ZTlPcTRPMGtKSlMxTE5scGdRNjVRaXBrcGpYT1VB?oc=5",
    "time": "2026-12-30 11:18",
    "ts": 1798600680000,
-   "source": "Google News · 富途牛牛",
+   "source": "Google News · Moomoo",
    "judge": "偏多",
    "kind": "news"
   },
@@ -246,24 +264,6 @@
    "ts": 1798597430000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Binance 永续 ETH 在 1,544.00 美元挂出约 549.07 万美元卖单",
-   "url": "https://www.chaincatcher.com/article/2316234",
-   "time": "2026-12-30 10:01",
-   "ts": 1798596094000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "某巨鲸从币安提取 2,838 枚 ETH 并存入 Aave，约合 436 万美元",
-   "url": "https://www.chaincatcher.com/article/2316230",
-   "time": "2026-12-30 09:50",
-   "ts": 1798595409000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
