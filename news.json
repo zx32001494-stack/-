@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 15:06",
- "generatedAtMs": 1798614406823,
- "lastAttempt": "2026-12-30 15:06",
- "lastAttemptMs": 1798614406823,
+ "generatedAt": "2026-12-30 15:19",
+ "generatedAtMs": 1798615195267,
+ "lastAttempt": "2026-12-30 15:19",
+ "lastAttemptMs": 1798615195267,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 550
+   "count": 551
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 9,
-  "neutral": 12,
+  "bear": 8,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Bittensor 网络已超 30 分钟未产生新区块，链上出块疑似停滞",
+   "url": "https://www.chaincatcher.com/article/2316288",
+   "time": "2026-12-30 15:06",
+   "ts": 1798614373000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "美国法院叫停个股永续合约交易，Hyperliquid 进军华尔街计划面临不确定性",
@@ -241,10 +250,10 @@
   },
   {
    "title": "美股期指、国际油价、国际金银、比特币，集体直线拉升",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qWFNQWFFKQk56VHRtS1JWQTZZWmg3T1ZKeVIzcmZuMGlyemJtemhLb09vNEc3b1dBWmkzYmlKeDFhTU1RajRjZzFucFQ2MGlnSXZodGtVS0k3WnRsZjloWA?oc=5",
-   "time": "2026-12-30 13:52",
-   "ts": 1798609962000,
-   "source": "Google News · 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUHp5WXQ3XzNXYTJoTjNteVVsX1FSQWFBOG8tMi0wUHg3bHc5YmdDdEJlTHVGdl9PUUc1azlTSm8wZGR2XzNBbDhQR1FFNE8ta25hWW5tWEFCamhGS1VhTmNUQm9kRXQ1S0NGelp1ZWJYcDMtNkNEeXlWbVNZbW1kTy1TWWw2THJUSVBWaw?oc=5",
+   "time": "2026-12-30 13:48",
+   "ts": 1798609680000,
+   "source": "Google News · 21财经",
    "judge": "偏多",
    "kind": "news"
   },
@@ -254,15 +263,6 @@
    "time": "2026-12-30 13:47",
    "ts": 1798609636000,
    "source": "Google News · CoinDesk",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币和XRP的熊市为何不断加深",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNjFTcnMwY3JfWFVHS3Q4endFbUhkYlJybG5iVml0aXdQS1hlZUo3V2tRTEl3b2RWc2tMTTI1RnZGR1pwUnR5b0RvM3plVjJvNzFhMmY2ZnRHOTF4WGRyNGo3LW5oRlhjMU1YVmxLM2M2VDgyOTN3MGVNSHBkMzdsM3ctenVlRHNqdm92U1I4dVJNd1pmUnlj?oc=5",
-   "time": "2026-12-30 13:47",
-   "ts": 1798609636000,
-   "source": "Google News · 富途牛牛",
    "judge": "偏空",
    "kind": "news"
   },
