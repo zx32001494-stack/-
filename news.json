@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 16:13",
- "generatedAtMs": 1798618397427,
- "lastAttempt": "2026-12-30 16:13",
- "lastAttemptMs": 1798618397427,
+ "generatedAt": "2026-12-30 16:30",
+ "generatedAtMs": 1798619428370,
+ "lastAttempt": "2026-12-30 16:30",
+ "lastAttemptMs": 1798619428370,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 554
+   "count": 557
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 4,
-  "bear": 6,
+  "bear": 4,
   "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Hyperliquid 地址 0xecb63c...2b00 当前持有 BTC 空单 662.846 枚，名义价值 3,226.6 万美元",
+   "url": "https://www.chaincatcher.com/article/2316303",
+   "time": "2026-12-30 16:29",
+   "ts": 1798619396000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
    "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 16:09",
@@ -186,15 +195,6 @@
    "kind": "news"
   },
   {
-   "title": "悉尼大学据悉今年底开始新增比特币及USDT、USDC支付学费方式",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jUW9KWi1iaGlwMW9TV0xwQ21OTkptSUF6bVZBZ1E4S21FR1FXY18zSmE4WHNfdkRtY1Y2NG5EOEc0OGdPRFRjQ3NuaTNxZ2E1dm01ZVNsZGtvUTF1UnktSll1QWtrbmd3Q2ZhQ09tUFpsZ1BGd1c1QUFZWWI4S1U?oc=5",
-   "time": "2026-12-30 15:22",
-   "ts": 1798615338000,
-   "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Web3 投资与收购交易中，每三笔就有一笔为并购，64% 的投资资金集中于前三大企业",
    "url": "https://www.chaincatcher.com/article/2316289",
    "time": "2026-12-30 15:20",
@@ -209,6 +209,15 @@
    "time": "2026-12-30 15:06",
    "ts": 1798614373000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "CoinShares 预测 2027 年 BTC 价格区间及 RWA 代币化前景 提供者 智通财经",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BcjUyamY5WTRvTmpHVnFyX3BfWXk2RExwUk9ieDNCQldzd3p4U000Ql9FU2ZQMXI4VUg1QVpBQU1TV3VOelJVM0RwcjV0TEVIN0FMYlB6dWFFek5MaU9vcmd4RUE1R2pwRVRuZU1VRUM?oc=5",
+   "time": "2026-12-30 15:05",
+   "ts": 1798614300000,
+   "source": "Google News · 英为财情 Investing.com",
    "judge": "中性",
    "kind": "news"
   },
@@ -253,15 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2316282",
    "time": "2026-12-30 14:30",
    "ts": 1798612227000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 近端卖盘更厚，Binance 现货卖盘 1,152.14 万美元，比买盘多 265.14 万美元",
-   "url": "https://www.chaincatcher.com/article/2316281",
-   "time": "2026-12-30 14:29",
-   "ts": 1798612175000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
