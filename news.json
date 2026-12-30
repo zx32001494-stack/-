@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 10:12",
- "generatedAtMs": 1798596757044,
- "lastAttempt": "2026-12-30 10:12",
- "lastAttemptMs": 1798596757044,
+ "generatedAt": "2026-12-30 10:35",
+ "generatedAtMs": 1798598143787,
+ "lastAttempt": "2026-12-30 10:35",
+ "lastAttemptMs": 1798598143787,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 543
+   "count": 542
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 7,
-  "neutral": 14,
+  "bull": 3,
+  "bear": 8,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "数据：某巨鲸过去 3 天累计花费 1800 枚 ETH 买入 UNI",
+   "url": "https://www.chaincatcher.com/article/2316238",
+   "time": "2026-12-30 10:28",
+   "ts": 1798597724000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Bitget UEX 日报｜科技七巨头全线收跌，美国法院暂时叫停部分个股永续合约交易，BTC回落至4.8万附近（2026年12月30日） | Bitget 资讯",
+   "url": "https://www.chaincatcher.com/article/2316236",
+   "time": "2026-12-30 10:23",
+   "ts": 1798597430000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Binance 永续 ETH 在 1,544.00 美元挂出约 549.07 万美元卖单",
    "url": "https://www.chaincatcher.com/article/2316234",
    "time": "2026-12-30 10:01",
@@ -156,6 +174,15 @@
    "ts": 1798595215000,
    "source": "链捕手",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "中心化交易所ETH 余额降至总供应量约13%，质押、ETF 与 DeFi 持续分流- 吴说区块链",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FVVBBU29VS3hONWRXX2Y3aTU2amktWnpFWjF5YWx1ZXhKX2FrOUg0M2JBOXJOcE8ybTln?oc=5",
+   "time": "2026-12-30 09:39",
+   "ts": 1798594740000,
+   "source": "Google News · Howl.Link",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -228,33 +255,6 @@
    "ts": 1798590370000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "分析：比特币5.1-5.2万美元区间空头集中，交易员关注4.5-4.7万美元流动性扫荡机会",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWmF4U3BnVnR4OHd1UGFTR2NsRHgxV3pnUFpxUjE5b2R2bC1MRmRicnhrdWVLaTIyRDU5ZkNQdi1qaEUzcndvQ3p6UWdtaVVPYnVNeG5tU2Rnd1JfaUp3ZENjcGh5WFp1eTVkM0xXdnYxN2NUUW4yZ1dyN3g0UmpWYjhQQU5xWFNlNlZIenlCbzRYalZoeUFISk5wVXQ5ZGM5Rk0yRUZxY3lMQzg?oc=5",
-   "time": "2026-12-30 08:25",
-   "ts": 1798590331000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "巴西比特币被盗案损失达670万美元，首次警报后存款仍持续流入",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOU9iNGlDZ0ViR08xZTNyMWFOQ3ZZTUpVdjhPTGdSVTVkdEU4RHVTYnR1VDZWNi1ocUFRZzFTZFcwVjJDUmlHajhlOHpVcldRZk1WVHc5bHViTWZwNk16OE5lSXNWNFp4T1pwajZLM3pfYjFkeGxtdkJCZllWekVWSg?oc=5",
-   "time": "2026-12-30 08:15",
-   "ts": 1798589725000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国 CFTC 计划就单只股票永续合约监管裁决提起上诉",
-   "url": "https://www.chaincatcher.com/article/2316208",
-   "time": "2026-12-30 08:14",
-   "ts": 1798589698000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
