@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 08:50",
- "generatedAtMs": 1798591822152,
- "lastAttempt": "2026-12-30 08:50",
- "lastAttemptMs": 1798591822152,
+ "generatedAt": "2026-12-30 09:00",
+ "generatedAtMs": 1798592435330,
+ "lastAttempt": "2026-12-30 09:00",
+ "lastAttemptMs": 1798592435330,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 537
+   "count": 538
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Glassnode：贝莱德 IBIT 期权交易量已接近整个加密期权市场",
+   "url": "https://www.chaincatcher.com/article/2316218",
+   "time": "2026-12-30 08:52",
+   "ts": 1798591965000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "巴西央行：将于 2027 年 1 月 1 日起实施加密资产转账 24 小时延迟机制",
    "url": "https://www.chaincatcher.com/article/2316213",
    "time": "2026-12-30 08:36",
@@ -245,15 +254,6 @@
    "time": "2026-12-30 07:21",
    "ts": 1798586479000,
    "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "21Shares 将于 1 月关闭 9 只美国加密 ETF，含以太坊与 Solana 质押产品",
-   "url": "https://www.chaincatcher.com/article/2316192",
-   "time": "2026-12-30 07:10",
-   "ts": 1798585830000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
