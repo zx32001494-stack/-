@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 17:12",
- "generatedAtMs": 1798621947135,
- "lastAttempt": "2026-12-30 17:12",
- "lastAttemptMs": 1798621947135,
+ "generatedAt": "2026-12-30 17:30",
+ "generatedAtMs": 1798623052019,
+ "lastAttempt": "2026-12-30 17:30",
+ "lastAttemptMs": 1798623052019,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 566
+   "count": 562
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 下线",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "Glassnode 周报：比特币跌至历史深度折价区间，5.1 万美元成市场反转关键",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLS1URjlzLXBvQUZEU0Y1N0RQQWZaV1RPZUZ6aEZLTGJHS284M2ZwYlE4WU5TNThGS2Z3UzNpTkVkMV9nalVna1dDRXdBMGdzNTJ0YVRPbFlhdmhnMVR0bE5hdS1xcm1NX0c2MTlwbEhoaTVoVGdxZ2puRXptRno3OGI2ZGcyeGIyaFpQV1Zpbl9jNEF6Z2lsRklUdFlxQzNYU3VkS09oRnFLd2c?oc=5",
+   "time": "2026-12-30 17:17",
+   "ts": 1798622243000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coin98 钱包旗下加密支付卡将于 2027 年 1 月 27 日停止服务",
+   "url": "https://www.chaincatcher.com/article/2316313",
+   "time": "2026-12-30 17:15",
+   "ts": 1798622135000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "PT-sUSDD/USDT 市场登陆 Morpho，支持抵押借出 USDT 和循环借贷",
@@ -253,24 +271,6 @@
    "url": "https://www.chaincatcher.com/article/2316288",
    "time": "2026-12-30 15:06",
    "ts": 1798614373000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CoinShares 预测 2027 年 BTC 价格区间及 RWA 代币化前景 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BcjUyamY5WTRvTmpHVnFyX3BfWXk2RExwUk9ieDNCQldzd3p4U000Ql9FU2ZQMXI4VUg1QVpBQU1TV3VOelJVM0RwcjV0TEVIN0FMYlB6dWFFek5MaU9vcmd4RUE1R2pwRVRuZU1VRUM?oc=5",
-   "time": "2026-12-30 15:05",
-   "ts": 1798614300000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国法院叫停个股永续合约交易，Hyperliquid 进军华尔街计划面临不确定性",
-   "url": "https://www.chaincatcher.com/article/2316286",
-   "time": "2026-12-30 14:53",
-   "ts": 1798613586000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
