@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 06:29",
- "generatedAtMs": 1798669760194,
- "lastAttempt": "2026-12-31 06:29",
- "lastAttemptMs": 1798669760194,
+ "generatedAt": "2026-12-31 06:39",
+ "generatedAtMs": 1798670364296,
+ "lastAttempt": "2026-12-31 06:39",
+ "lastAttemptMs": 1798670364296,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+   "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+   "time": "2026-12-31 06:31",
+   "ts": 1798669862000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Here’s what happened in crypto today",
@@ -281,15 +290,6 @@
    "time": "2026-12-31 03:30",
    "ts": 1798659000000,
    "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-   "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-31 03:09",
-   "ts": 1798657785000,
-   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   }
