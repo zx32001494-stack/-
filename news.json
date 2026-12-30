@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 20:00",
- "generatedAtMs": 1798632016769,
- "lastAttempt": "2026-12-30 20:00",
- "lastAttemptMs": 1798632016769,
+ "generatedAt": "2026-12-30 20:16",
+ "generatedAtMs": 1798632976398,
+ "lastAttempt": "2026-12-30 20:16",
+ "lastAttemptMs": 1798632976398,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 572
+   "count": 575
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 4,
-  "bear": 5,
+  "overall": "偏空",
+  "bull": 3,
+  "bear": 6,
   "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "巴西加密货币交易所遭黑客攻击，暴露储备证明的局限",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSDRJVlNJYkdLejBmRDZadldqUjJibU9FYVBWcWgwRmRwdnFFVTFJX2FMYVowclM3akFIYzNfR0FkZ0h2N3pueDVMb2kzS014VUR1RUhDX3VCb2J2aHJlT3ZTU0lWZ2lhMGxTbGFjR1c4ZkNhUVg2aTNQNkFWSkZScjlLWmlPcHVIVnBSTDFiSTNfbGVENnpiOExVSnFXTFBtWVF5amNINl90bHNSVmVHNXNDS05PeHRCcFNpNXloQ2xEb0drVUtGZEpaR3YzbEE?oc=5",
+   "time": "2026-12-30 20:15",
+   "ts": 1798632951000,
+   "source": "Google News · WEEX",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "1604 枚 BTC 背后，ZachXBT 串起勒索资金与匿名账户",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8ycGhMRmFnckowaHk5TnVqTFJESy1rQVRtVXZiY0IyZkxrdjZZTi1qS2ZNUnc5NVNpRHc0Wnl1a0ZJMlNfYTN4WDJ4bXlQZHRCWHVuSXplQUVLZkU?oc=5",
+   "time": "2026-12-30 20:03",
+   "ts": 1798632180000,
+   "source": "Google News · ForesightNews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币从高点回撤68%，高盛：已现熊市后期特征",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeFBtWU82R3hVXzFyQVItWUR4SS1wZEdyamsxYzlBblI5SHJPbWpUekdiaTdqWXN3YmE5OVJUWllQUGFOQllaVjMtRGtlUmszald0LXBuYUoxMGE0NVowMUxjbkdlR2ttNldVYklMWXg1aVdmMjVCY1EySUZLWm5WaVYwckhpTmhtMGlKMTh4ZTNZS24xdGVkbmI1bw?oc=5",
    "time": "2026-12-30 19:56",
@@ -213,6 +231,15 @@
    "kind": "news"
   },
   {
+   "title": "加密市场今日：比特币在49K附近遇阻，Starknet与Zcash大涨",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTjdFS3ZIaXBzS3VhNU1EdVI3emlMcTEyRWk5THFRclFTTVhSRHh3MVVPZC1iZGVKa094dmNHUTMxeHJnWXpIZ0g3eGJLMlBaUzRoaDNsS0EzYmM4dTEzOWRRWlRmV1p2NndBZEQ2NVh0Yi05eWNEbnFuSmUtVEZDYjg3SHU5QlR5dGJqZWttNzBiR3JK?oc=5",
+   "time": "2026-12-30 18:46",
+   "ts": 1798627579000,
+   "source": "Google News · Traders Union",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "数据：Abraxas Capital 从 Kraken 提取 2000 枚 BTC，价值约 9730 万美元",
    "url": "https://www.chaincatcher.com/article/2316328",
    "time": "2026-12-30 18:40",
@@ -255,33 +282,6 @@
    "ts": 1798626356000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "交易时刻：美国现货买盘回暖，BTC年末争夺五万关口，日韩股市全年大涨超20%",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4TnZyLWxmWVZabEFuenVpamtiNkZZb3NEeXJzOFJPazg5QWg5ZFVVUXNwUDE2eXdRWVhDdzN5WW1DNlJQMFM0SzdFbWV2cjNfZ0hnMi05d3NVYjBjYmc2Rk1nQ0JyWDBZWVgzVlVKVWFxdC1QRW01Y2ZQVVFhc2c?oc=5",
-   "time": "2026-12-30 18:24",
-   "ts": 1798626245000,
-   "source": "Google News · PANews",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "三场美债拍卖收益率全线走高，比特币随黄金走弱",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14azdpVjRuQS1ubWRFNVlReWhsN1h2blE1WnI5ZURXWVZFSlQ5TzJCNERWQVJJeDNfNE1rc1VXa1g5LVJPQ0JlczVpaXpBR2VSUnRWNlNqZFRnTG9SeFZvMjJyMTgxTWZiRzZseVhmS2tTaHZYb3ZZcGZJNmZDVTQ?oc=5",
-   "time": "2026-12-30 18:24",
-   "ts": 1798626245000,
-   "source": "Google News · PANews",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "自1月7日起，以太坊验证者即使保持在线，也可能错失区块奖励",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcGs5QkpBYVBtTVpsMDJTb1lGUlBsY2luUzlkR3kxZlhnQUhUOTF1Rm00ZHhzaGhBRDFQdDlVMWNycDlPLVNjZ1UzZ3lJTmQ1aGUxS2R6aEZQX09WeGd6WE4wLTF2S2ppZWdqYkM3cUxtVHBBYTByT05qUV9tWkhzQ2JhT1IwSFVFd3VsVDN0N05lU2tUWmphb2ZwRG9kSWZfSTlROTQtMmtWUURFbUlGMW83X3gwWnN0N1ZLdVVEcURyUmlNVDktZGVDTUltM1FpNXdvbUxNM1FPQTNf?oc=5",
-   "time": "2026-12-30 18:19",
-   "ts": 1798625967000,
-   "source": "Google News · WEEX",
-   "judge": "中性",
    "kind": "news"
   },
   {
