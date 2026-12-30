@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 14:46",
- "generatedAtMs": 1798613194465,
- "lastAttempt": "2026-12-30 14:46",
- "lastAttemptMs": 1798613194465,
+ "generatedAt": "2026-12-30 14:56",
+ "generatedAtMs": 1798613801767,
+ "lastAttempt": "2026-12-30 14:56",
+ "lastAttemptMs": 1798613801767,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 11,
-  "neutral": 9,
+  "bull": 2,
+  "bear": 10,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "美国法院叫停个股永续合约交易，Hyperliquid 进军华尔街计划面临不确定性",
+   "url": "https://www.chaincatcher.com/article/2316286",
+   "time": "2026-12-30 14:53",
+   "ts": 1798613586000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币下滑，美国国债收益率突破5%，ETF资金再现外流 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rbXNtbEo5S3pGRXdmYUVheDR4dnhrVGpNUFd5OFY2dVo3c2JId1YwQkxOM3RLT29aMTlzUmlndTl4cndmMjY2dEdtcEI1QU41SEVJc1hOM3JER3VRRXJsLVFSTGU2WC1hNV80STE3OGxINkU?oc=5",
+   "time": "2026-12-30 14:43",
+   "ts": 1798612980000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "数据：Hyperliquid TAO 合约持仓近 1 小时增长 20.65%，现全网持仓价值约 2.60 亿美元",
    "url": "https://www.chaincatcher.com/article/2316284",
    "time": "2026-12-30 14:42",
@@ -155,6 +173,24 @@
    "time": "2026-12-30 14:29",
    "ts": 1798612175000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase董事：中本聪持有的比特币或比预期多出10亿美元",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVXBiVFZoZUJidnEzMkFxWVpfR2M5cFktZ0RJekZ4LTkwMnhsbEFiWTIxSEU5QWVEOEtaRXNLdzg0cldlWF9BWk53VDZzX3VjcVk3R1UwR0YyTWVSNGVkTWxnN1VCalJUUUVwMHV0Yy1vbjI3VTBYcGo0bUtNaGxOdURDRW9Fdw?oc=5",
+   "time": "2026-12-30 14:26",
+   "ts": 1798611985000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊技术分析：在 $1,556 支撑位上方区间震荡，信号中性",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORl92MDFPS1I4ZmlLdDNySDA2WmY0MDhIaFVSc2dnaXFwUTVPdS1WZVkzUmE5cTM4Y3lZRkRPZlRxdWR1aHpUUUYzR2ZVY1VNZG1jLU5pbTh0NzVORlg2MWNtSmcyUFZvZ2F6cGlsWDB0NGhwMXVobnQ4MWRtTkNOMWNHcE10RXpLXzdtQ2NPbDdyVmcwUFlwUk9BakJPdw?oc=5",
+   "time": "2026-12-30 14:13",
+   "ts": 1798611222000,
+   "source": "Google News · Traders Union",
    "judge": "中性",
    "kind": "news"
   },
@@ -228,42 +264,6 @@
    "ts": 1798608888000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊现货 ETF 昨日总净流出 2000 万美元，贝莱德 ETHA 净流出 2490 万美元居首",
-   "url": "https://www.chaincatcher.com/article/2316246",
-   "time": "2026-12-30 13:15",
-   "ts": 1798607702000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币 (BTC.CC)$ 预测正确。反弹了。我觉得今天就能看到49k。",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNGJkemlvRzEzeGw1WVlTRkFvYzZOZHFOb3B6bURiVklQd3prNUVvNUFwbzl5aGY3WWYzbkRicEVkNEgwY1BDdVlaZi12QzJ4VXRueDdBcm5QOVc0Y08zeW56WHRTWmdrSmlpenpwX2JyREdKbjdGSkZ4U0gwem51YVB1RmVOZDg4XzR4Zm9zcXFLYVZBbTZJY0E5dFZzSFVhM25LUmVEMVRXOXp5SGFfOTRzSGNuNXJB?oc=5",
-   "time": "2026-12-30 13:09",
-   "ts": 1798607397000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "某以太坊大户疑似增持436.5万美元ETH，相关资金已存入Aave",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSHVmOU5Hc1dsVkVFWElKaVlULUtydVBmeFRmWEJiQlMzMWFtLVBhTjdmdjV4MzBEa1hVY0U3YVE1OUtOeFlIemtRdjdLa2lKOVRkcHVWYThmZkNFRG51RFJSVDhFNkNDbHZYM19BcWFnTVVZYkZkTl9iMVRtS3FNRVlhdHVhYklBTURXaDRfZks4LVdGWV80X1gyM1B1Y2duT0tr?oc=5",
-   "time": "2026-12-30 12:54",
-   "ts": 1798606495000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币 Ahr999 指标连续第 42 日低于关键阈值 0.3，现报 0.1788",
-   "url": "https://www.chaincatcher.com/article/2316266",
-   "time": "2026-12-30 12:35",
-   "ts": 1798605301000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
