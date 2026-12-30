@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 13:04",
- "generatedAtMs": 1798607067561,
- "lastAttempt": "2026-12-30 13:04",
- "lastAttemptMs": 1798607067561,
+ "generatedAt": "2026-12-30 13:21",
+ "generatedAtMs": 1798608118607,
+ "lastAttempt": "2026-12-30 13:21",
+ "lastAttemptMs": 1798608118607,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 554
+   "count": 552
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 9,
-  "neutral": 12,
+  "bull": 3,
+  "bear": 10,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "以太坊现货 ETF 昨日总净流出 2000 万美元，贝莱德 ETHA 净流出 2490 万美元居首",
+   "url": "https://www.chaincatcher.com/article/2316246",
+   "time": "2026-12-30 13:15",
+   "ts": 1798607702000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ 预测正确。反弹了。我觉得今天就能看到49k。",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNGJkemlvRzEzeGw1WVlTRkFvYzZOZHFOb3B6bURiVklQd3prNUVvNUFwbzl5aGY3WWYzbkRicEVkNEgwY1BDdVlaZi12QzJ4VXRueDdBcm5QOVc0Y08zeW56WHRTWmdrSmlpenpwX2JyREdKbjdGSkZ4U0gwem51YVB1RmVOZDg4XzR4Zm9zcXFLYVZBbTZJY0E5dFZzSFVhM25LUmVEMVRXOXp5SGFfOTRzSGNuNXJB?oc=5",
+   "time": "2026-12-30 13:09",
+   "ts": 1798607397000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "某以太坊大户疑似增持436.5万美元ETH，相关资金已存入Aave",
@@ -244,24 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2316242",
    "time": "2026-12-30 11:11",
    "ts": 1798600309000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData：FOLKS 将于一周后解锁价值约 250 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2316248",
-   "time": "2026-12-30 11:00",
-   "ts": 1798599604000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "某鲸鱼再将 334.88 枚 BTC 换为 10,387 枚 ETH，累计换入约 3.48 亿美元 ETH",
-   "url": "https://www.chaincatcher.com/article/2316243",
-   "time": "2026-12-30 10:57",
-   "ts": 1798599436000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
