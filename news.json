@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 18:25",
- "generatedAtMs": 1798626304947,
- "lastAttempt": "2026-12-30 18:25",
- "lastAttemptMs": 1798626304947,
+ "generatedAt": "2026-12-30 18:37",
+ "generatedAtMs": 1798627057493,
+ "lastAttempt": "2026-12-30 18:37",
+ "lastAttemptMs": 1798627057493,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 564
+   "count": 567
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 3,
-  "bear": 5,
-  "neutral": 14,
+  "overall": "中性",
+  "bull": 5,
+  "bear": 6,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,51 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "链上分析师 Naeven：Bittensor 攻击者疑似和另外 19 起攻击关联",
+   "url": "https://www.chaincatcher.com/article/2316326",
+   "time": "2026-12-30 18:33",
+   "ts": 1798626801000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：若 ETH 跌破 1,496 美元，主流 CEX 累计多单清算强度将达 6.77 亿美元",
+   "url": "https://www.chaincatcher.com/article/2316325",
+   "time": "2026-12-30 18:30",
+   "ts": 1798626633000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊第二个 Hegotá 开发网启动，重点测试后量子密钥注册",
+   "url": "https://www.chaincatcher.com/article/2316324",
+   "time": "2026-12-30 18:26",
+   "ts": 1798626367000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+   "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-30 18:25",
+   "ts": 1798626356000,
+   "source": "Cointelegraph",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "交易时刻：美国现货买盘回暖，BTC年末争夺五万关口，日韩股市全年大涨超20%",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4TnZyLWxmWVZabEFuenVpamtiNkZZb3NEeXJzOFJPazg5QWg5ZFVVUXNwUDE2eXdRWVhDdzN5WW1DNlJQMFM0SzdFbWV2cjNfZ0hnMi05d3NVYjBjYmc2Rk1nQ0JyWDBZWVgzVlVKVWFxdC1QRW01Y2ZQVVFhc2c?oc=5",
+   "time": "2026-12-30 18:24",
+   "ts": 1798626245000,
+   "source": "Google News · PANews",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "自1月7日起，以太坊验证者即使保持在线，也可能错失区块奖励",
@@ -240,55 +285,10 @@
    "kind": "news"
   },
   {
-   "title": "印度德里警方捣毁跨邦诈骗洗钱网络，涉约 8.5 亿美元 USDT",
-   "url": "https://www.chaincatcher.com/article/2316308",
-   "time": "2026-12-30 16:51",
-   "ts": 1798620661000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "卡巴斯基报告：安卓恶意软件威胁可窃取加密钱包私钥并转移资金",
-   "url": "https://www.chaincatcher.com/article/2316305",
-   "time": "2026-12-30 16:35",
-   "ts": 1798619749000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Hyperliquid 地址 0xecb63c...2b00 当前持有 BTC 空单 662.846 枚，名义价值 3,226.6 万美元",
-   "url": "https://www.chaincatcher.com/article/2316303",
-   "time": "2026-12-30 16:29",
-   "ts": 1798619396000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
    "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-30 16:09",
    "ts": 1798618175000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "🚨𝗝𝗨𝗦𝗧 𝗜𝗡:🇺🇸 比特币现货 ETF 在 12 月 29 日录得 $1,270万 的净流出。",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLTlOVEtaUlFpTXNBOHBLaVpFTVJUUUZ1bWxEdXlQaFZxUXMyd3RIYWhsNFVrYnlLeGt6ekF1TmhBRWpwRlNUUDE3b0l5MVl6c01RQk9HdS11eGF6MDJqMlhlRDM1bkh2OE1yYmlEQm9qOWM1X2lHOWgzdWtHLUNXUTdPZEdEMUlJN0lraVQydFpDdGszaEl3Y19PcktjMWUzdVR0SDVzV3NMMmRH?oc=5",
-   "time": "2026-12-30 15:46",
-   "ts": 1798616784000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 14:00",
-   "ts": 1798610400000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
