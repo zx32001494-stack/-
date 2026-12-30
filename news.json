@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 01:27",
- "generatedAtMs": 1798651648127,
- "lastAttempt": "2026-12-31 01:27",
- "lastAttemptMs": 1798651648127,
+ "generatedAt": "2026-12-31 01:37",
+ "generatedAtMs": 1798652252591,
+ "lastAttempt": "2026-12-31 01:37",
+ "lastAttemptMs": 1798652252591,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 4,
+  "bull": 3,
   "bear": 3,
-  "neutral": 14,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "联邦法官叫停CFTC个股永续合约批准",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFprZ1ZqWXpBYUM5ZE16bFdDN3BUWWJ3Z3ZTX2FPSTl6eGRETTFQZTE5UFg1RWRHbW53X1lSaXRYVnVMMUR2MFJtSlhEQ0V2S3hoejk3M1A5cEJzZXBQeFVHM3Axd21IbTZoWDR6LUpSODdBNXpYa2xNSUNKcFZBdzlYTUpnNmpOZl9nV3hiRnNybmxUbHdfUGQ3WjEydW9wcEozcG9sd25IZDM5NjYtUw?oc=5",
+   "time": "2026-12-31 01:33",
+   "ts": 1798652016000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Frankencoin 警告 72 个以太坊地址对 ZCHF 存在无限额度授权",
    "url": "https://www.chaincatcher.com/article/2316378",
    "time": "2026-12-31 01:15",
@@ -204,12 +213,12 @@
    "kind": "news"
   },
   {
-   "title": "三场美债拍卖收益率全线走高，比特币随黄金走弱",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRXJ6am5TYWRqenJ0ZXhiZjlka0NtcV95Z2lmZm93amZrXzUxdXFTbm43R3pRSFdvUHE4enRDVFpiQWt6MHo1ckprUnZ0MWZjNlVpbTZOYUdlSldhOGFMLVc2R1Vab0lwSko3b1FfTHIyakg2SjdmTi1FQTlGT0J2TklabUFwZw?oc=5",
+   "title": "Glassnode：虽然跑输美股，但比特币的“底部”特征越来越明显",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56SUhVUFJITjF3YXR4Y3ZoRUlyWndsektvOWJxODhnbDM5Xzlrb0t6aHg2OU5NbDRmaUpRNW01SnNKMS1leXdzLS1UYTFwaGpkZHlWSjA0azNyWjg2SS1Bc1V0VzBZMU1uRjVoX0gtYXM4VmNueUZuT09RMFAyamc?oc=5",
    "time": "2026-12-31 00:00",
    "ts": 1798646421000,
    "source": "Google News · PANews",
-   "judge": "偏多",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -272,15 +281,6 @@
    "time": "2026-12-30 23:11",
    "ts": 1798643476000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Zcash兑比特币价格接近2018年以来最高水平",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTS1BWGVCOTR3U1RfR3NheXp4bjlva0lKeVhVS2x5N1pxd29uOEdOTHktbjNDb0VFWGJFLXpZQ1pMWHVZQWhHRTRTbHlWeWFsZ3hxa2xfRUxFQzFNd09RNFdoamJGYnpfV0FwWnh3aTQyc3RYdUZxZkpuOE1XeWZLRmRwaXBCTW1rOGJQVUV6U2VUcGktTmc?oc=5",
-   "time": "2026-12-30 23:09",
-   "ts": 1798643386000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
