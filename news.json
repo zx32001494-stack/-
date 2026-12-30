@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 13:47",
- "generatedAtMs": 1798609645355,
- "lastAttempt": "2026-12-30 13:47",
- "lastAttemptMs": 1798609645355,
+ "generatedAt": "2026-12-30 14:01",
+ "generatedAtMs": 1798610470230,
+ "lastAttempt": "2026-12-30 14:01",
+ "lastAttemptMs": 1798610470230,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 11,
-  "neutral": 9,
+  "bear": 10,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "俄罗斯联邦储蓄银行在以太坊上发行卢布稳定币 RUBS",
+   "url": "https://www.chaincatcher.com/article/2316270",
+   "time": "2026-12-30 13:57",
+   "ts": 1798610275000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美股期指、国际油价、国际金银、比特币，集体直线拉升",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qWFNQWFFKQk56VHRtS1JWQTZZWmg3T1ZKeVIzcmZuMGlyemJtemhLb09vNEc3b1dBWmkzYmlKeDFhTU1RajRjZzFucFQ2MGlnSXZodGtVS0k3WnRsZjloWA?oc=5",
+   "time": "2026-12-30 13:52",
+   "ts": 1798609962000,
+   "source": "Google News · 东方财富",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "疑似黑客地址过去 1 小时卖出 5.5734 万枚 TAO，换得 5067 枚 ETH，价值 790 万美元",
@@ -246,24 +264,6 @@
    "ts": 1798601197000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 公布圣诞被盗调查，Solana 充值漏洞致损失 8750 万美元",
-   "url": "https://www.chaincatcher.com/article/2316251",
-   "time": "2026-12-30 11:19",
-   "ts": 1798600762000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Holds Above $48,000 as Market Awaits Breakout -- Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2UxSkVXdTJJdWNIRFBwOHEwWGdUc2thWjg5TmV5TTM1ZXdDZVlsSVlHTks4a0pXaEgyWHN0UzFybENJdEMyNjhsRVVwRE5hX0dKV25UT2ZaSVBfYVVsMkNLcUF6WWN0UjlwNmpSUF9YX2czVmZ5RVVHSWtKcGdxUGppZ0FQRzl2WjRneUREenQ3X3ZrcmltNGkzYnpSSmRaZFNLcFpB?oc=5",
-   "time": "2026-12-30 11:18",
-   "ts": 1798600680000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏多",
    "kind": "news"
   },
   {
