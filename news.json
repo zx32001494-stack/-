@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 04:39",
- "generatedAtMs": 1798663181503,
- "lastAttempt": "2026-12-31 04:39",
- "lastAttemptMs": 1798663181503,
+ "generatedAt": "2026-12-31 05:05",
+ "generatedAtMs": 1798664711740,
+ "lastAttempt": "2026-12-31 05:05",
+ "lastAttemptMs": 1798664711740,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 618
+   "count": 616
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Waystone 草案保留比特币现有 Schnorr 签名方案",
+   "url": "https://www.chaincatcher.com/article/2316399",
+   "time": "2026-12-31 05:00",
+   "ts": 1798664436000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：多个代币出现冲高回落，BANANA 24 小时跌超 38%",
@@ -264,15 +273,6 @@
    "ts": 1798650939000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币税务平台 Bitcoin Tax 披露客户数据备份泄露",
-   "url": "https://www.chaincatcher.com/article/2316377",
-   "time": "2026-12-31 01:00",
-   "ts": 1798650027000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
