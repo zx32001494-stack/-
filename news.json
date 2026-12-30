@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 07:03",
- "generatedAtMs": 1798671837013,
- "lastAttempt": "2026-12-31 07:03",
- "lastAttemptMs": 1798671837013,
+ "generatedAt": "2026-12-31 07:17",
+ "generatedAtMs": 1798672622415,
+ "lastAttempt": "2026-12-31 07:17",
+ "lastAttemptMs": 1798672622415,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 620
+   "count": 619
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 1,
   "bear": 5,
-  "neutral": 14,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "比特币今年以来跌幅超过四成 有专家料明年或低见2.5万美元",
+   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQU0xpLTk4UG1LUXVya2lYSGxSekpoZnFUTmVRVUNqMXA0V3RMZmJ5VnVZZURfVmplN1VWc0RuOW15V1M3N21EWXprN3dUUHVtdjd3ZVNURmdfQ2JpTFBEMGdxVTBwNDZNTV9nWUNwc2htdHZjbzc2Rks5ZTM3QUhBbVI2a3NBYmsxdS1qeXpUMEM3TXBTNmpPTDJCdnVnU1hzbFVreU4zRW9GY25wS2dyQ1dRV2JmSVBFcXN2ekp6em1zNHdnTTZ0YzhxdlRhS0d1UjJRREZ4NjA5cXZMUWN2WkNfZi1oRDR1YmctRzB3dzV3eGxJQTE2NlV0MjEzREVKR3BDSTRfZzRKVnJYakpQUlJqamhzb0NUWE9YbUlFVWlaZ1lYWE40cTFGLWJHSFlranA5RzZ2MkxQNUpNaUZXcG1pQ2JQT09ISTg2NFVDbHo3SXlnaUlIcF9VdDN4QVlyWnhMMktYNXVlaERRRjgzMmhkaGg3Zw?oc=5",
+   "time": "2026-12-31 07:05",
+   "ts": 1798671900000,
+   "source": "Google News · TVB",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：某巨鲸疑似清仓 2913 枚 ETH，20 分钟前向币安充值价值 462 万美元的 ETH",
@@ -282,15 +291,6 @@
    "ts": 1798660800000,
    "source": "Google News · CoinMarketCap",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Grayscale：2026年跑赢比特币的代币数量创五年新高，HYPE与Zcash领跑",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY3RzbHkyT2xoU3hyNU5LQ3F1NVB0ODhqUFpmN09ZUG9nc0FqYTViZ205NHRuWFlZMXdyX0g4ZEkzR1JNTkRRZHQ1SHlPMmJOMmVkdW82ZGZMT2cxdDlBUVdEekRLSm1mVHRETEU4TGVuNnB2aUI4NVphbml2NF9FcFRLQUM?oc=5",
-   "time": "2026-12-31 03:40",
-   "ts": 1798659639000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
