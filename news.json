@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 05:33",
- "generatedAtMs": 1798666420700,
- "lastAttempt": "2026-12-31 05:33",
- "lastAttemptMs": 1798666420700,
+ "generatedAt": "2026-12-31 06:00",
+ "generatedAtMs": 1798668056575,
+ "lastAttempt": "2026-12-31 06:00",
+ "lastAttemptMs": 1798668056575,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 616
+   "count": 618
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+   "time": "2026-12-31 06:00",
+   "ts": 1798668042000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币开发者更新初始Waystone昆腾升级提案，“粗略共识”在望",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdWVhTklUajBLRmVlVkwwNUlsOG9vdjU5NjlmUkRtX1VuektPUThhQklUejB4SkJJc2JDcUxjdDBBaUJWUENRMk1TbWhISktXb3dIS285dnAtdkNPQUR5QWxrX2FyVk01TXRMRzd2MEN4WUZZTm04TjRLTC1KcDVHWDlYVnh3SC10RzIzSkZkeEQ1cTJlbjdKbUh0VTdmaUlBWXdUNHdoZFF6UEhTWmQw?oc=5",
+   "time": "2026-12-31 05:49",
+   "ts": 1798667392000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "修订后的以太坊 EIP-8141 方案详述后量子账户",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1RQOG5xU1lReDk2TlcwQ1JXT185ZGd6Z2ZKUEMyakdQVFFTZTFYY2kzZDR3SGFUb1lFb25FTGVLUlNkY2tkQnB6NS1mcmJqWlQyNDdzRWktQld4bXY3eUtTN21kVmFvcncwd2pJbWxmYi1KalVxWEpfemdyaGw0dklLazQ4bzJxTkdpTVBsUmw0SzJ1LUR2bDFJMGFVelE?oc=5",
+   "time": "2026-12-31 05:45",
+   "ts": 1798667100000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币开发者更新 Waystone 抗量子升级初版提案，“大致共识”有望达成",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZUQ5NzU3RE1OQVV5bkZKLS1kSTJYS3ZjTzVMRnhZLWRxaEpIdXNpRTZyOGRVOENEcUZ5U0JMeUdOcFRVa29Zb0J0RGRlRnFqMEJjZmhEUFZyUDlFQ2JCTmRUQ2kyRkJhRzN5dmRIMWc5R1ZZdFhTTm02MGRfSGpQTExVMXloWmx2d1RQRkFaOTZ3T2d5SmNSVW9SZk9aaEdVcU5MWWg4T0RlSEFqNjJqZzFSWkNLaXVER3lXNC1zZ3FsRXpESzBVZE94dU9VX2ptMkhzUE5mOUh2QQ?oc=5",
+   "time": "2026-12-31 05:43",
+   "ts": 1798666983000,
+   "source": "Google News · CoinDesk",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Asiastrategy：与Salt Blockchain签署谅解备忘录，开展比特币抵押借",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTkdabXZkcGJEbzBUdFlmemVPVnJSM09lNGhrR2pCZC1PSTRkMm9va1Q5OEFRNTFZRXZZQVpBV0NleFJad3hnd1FfVWpkYzZmMEcybkN0TmpmNGVUa2VjcmxQRDFaT1N3anFPU0pqTHZERjMxZm4tZGxJR2tKSWxkOV9BQTd6WWJLbWFQZ0ZzRkMxX1FkNXdJYlJENGNBOXhaRkZFUnVzR1lMNkF3SDRTMW4wUDhHX0xSRzJ4YUR6RXJqWFcxUFFSYg?oc=5",
    "time": "2026-12-31 05:02",
@@ -231,15 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "联邦法官叫停CFTC个股永续合约批准",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFprZ1ZqWXpBYUM5ZE16bFdDN3BUWWJ3Z3ZTX2FPSTl6eGRETTFQZTE5UFg1RWRHbW53X1lSaXRYVnVMMUR2MFJtSlhEQ0V2S3hoejk3M1A5cEJzZXBQeFVHM3Axd21IbTZoWDR6LUpSODdBNXpYa2xNSUNKcFZBdzlYTUpnNmpOZl9nV3hiRnNybmxUbHdfUGQ3WjEydW9wcEozcG9sd25IZDM5NjYtUw?oc=5",
-   "time": "2026-12-31 02:48",
-   "ts": 1798656507000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "比特币挺过“归零”恐慌，策略师称已触底",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObzU2ZVdqU1MySllMVFRsQU96MUp2ZXVEVS0xcHdlY2NfN1k2di1vREVYdmRjMGVtMXFwUkVzcFBfVmVzSG5XSkRlalg1US12S1NobVc3SVF0VGZhTGtjbXdXUVlYYTd3OUZFWElhRVdBSE1PV2w3LW9tRFdJRXpXd09uTnhLbmxRdVRIY3BaYkU3aHVzQklXU0pEYW50VktzY1paR1diWU91N2dH?oc=5",
    "time": "2026-12-31 02:16",
@@ -258,37 +285,10 @@
    "kind": "news"
   },
   {
-   "title": "Vitalik：以太坊执行层原生PQAI安全账户方案围绕EIP-8141大幅更新",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbXVmLVpNamswa1pMZWEzR2tiNnJ1TnlueUJ2QkJWR05OajhnVWgwcjM3dlBOdFZDMmJ2ek1vdUdjaDItTExFRlMzVTcxbWdDcHg1eW1EMUVQOGZicVZsN3NpSFh3bVh4eU83NEdjQ2cyVUdDOHFaRTE4ZFVkcDg1MGg5ckJnYTFyZF91VWxaRFlFQXlNX2U1Rm5Od2I5VkxGbTlzQkFWYlU?oc=5",
-   "time": "2026-12-31 01:49",
-   "ts": 1798652962000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Arthur Hayes表示，比特币“归根结底在于流动性”，而加密货币市场的种种动态“无关紧要”。 “比特币诞生于20...",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbDNIOF9SMWpXRlFYajZ6OFVQV3lpTEhpYjR5eXQzXzVEbTFPazN6VmNtZUVrNkdFdHhkOHpVZUI5NGtXYmdILXFfaHpheHdIWHMzcE85dVJEZUh4ZkJaU0c4a3dvRnR0WC1WOWN4aFVieVgtQTUwbjBHTnQyUWRIbFdwUVdFMHFHVUp1MG55QXF5aEhVYXpUUGFpZ25CQS1wUkIxUzNHQ3RBMlNzRDNRU0syaGxfZU0?oc=5",
-   "time": "2026-12-31 01:47",
-   "ts": 1798652854000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
    "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 00:21",
    "ts": 1798647692000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-   "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-30 23:59",
-   "ts": 1798646341000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
