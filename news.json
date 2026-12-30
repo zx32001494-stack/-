@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 15:41",
- "generatedAtMs": 1798616516642,
- "lastAttempt": "2026-12-30 15:41",
- "lastAttemptMs": 1798616516642,
+ "generatedAt": "2026-12-30 16:01",
+ "generatedAtMs": 1798617677659,
+ "lastAttempt": "2026-12-30 16:01",
+ "lastAttemptMs": 1798617677659,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 4,
-  "bear": 6,
-  "neutral": 13,
+  "bear": 7,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "偏空",
    "kind": "okx"
+  },
+  {
+   "title": "🚨𝗝𝗨𝗦𝗧 𝗜𝗡:🇺🇸 比特币现货 ETF 在 12 月 29 日录得 $1,270万 的净流出。",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLTlOVEtaUlFpTXNBOHBLaVpFTVJUUUZ1bWxEdXlQaFZxUXMyd3RIYWhsNFVrYnlLeGt6ekF1TmhBRWpwRlNUUDE3b0l5MVl6c01RQk9HdS11eGF6MDJqMlhlRDM1bkh2OE1yYmlEQm9qOWM1X2lHOWgzdWtHLUNXUTdPZEdEMUlJN0lraVQydFpDdGszaEl3Y19PcktjMWUzdVR0SDVzV3NMMmRH?oc=5",
+   "time": "2026-12-30 15:46",
+   "ts": 1798616784000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "越南三部委签署加密市场协调条例，拟于 2027 年初开展交易及托管业务",
+   "url": "https://www.chaincatcher.com/article/2316294",
+   "time": "2026-12-30 15:42",
+   "ts": 1798616554000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：过去 24h Binance 净流入 1.59 亿 USDT",
@@ -236,24 +254,6 @@
    "time": "2026-12-30 14:29",
    "ts": 1798612175000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase董事：中本聪持有的比特币或比预期多出10亿美元",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVXBiVFZoZUJidnEzMkFxWVpfR2M5cFktZ0RJekZ4LTkwMnhsbEFiWTIxSEU5QWVEOEtaRXNLdzg0cldlWF9BWk53VDZzX3VjcVk3R1UwR0YyTWVSNGVkTWxnN1VCalJUUUVwMHV0Yy1vbjI3VTBYcGo0bUtNaGxOdURDRW9Fdw?oc=5",
-   "time": "2026-12-30 14:26",
-   "ts": 1798611985000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊技术分析：在 $1,556 支撑位上方区间震荡，信号中性",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORl92MDFPS1I4ZmlLdDNySDA2WmY0MDhIaFVSc2dnaXFwUTVPdS1WZVkzUmE5cTM4Y3lZRkRPZlRxdWR1aHpUUUYzR2ZVY1VNZG1jLU5pbTh0NzVORlg2MWNtSmcyUFZvZ2F6cGlsWDB0NGhwMXVobnQ4MWRtTkNOMWNHcE10RXpLXzdtQ2NPbDdyVmcwUFlwUk9BakJPdw?oc=5",
-   "time": "2026-12-30 14:13",
-   "ts": 1798611222000,
-   "source": "Google News · Traders Union",
    "judge": "中性",
    "kind": "news"
   },
