@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 02:47",
- "generatedAtMs": 1798656469929,
- "lastAttempt": "2026-12-31 02:47",
- "lastAttemptMs": 1798656469929,
+ "generatedAt": "2026-12-31 02:57",
+ "generatedAtMs": 1798657074591,
+ "lastAttempt": "2026-12-31 02:57",
+ "lastAttemptMs": 1798657074591,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏空",
   "bull": 2,
-  "bear": 3,
-  "neutral": 16,
+  "bear": 4,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "联邦法官叫停CFTC个股永续合约批准",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFprZ1ZqWXpBYUM5ZE16bFdDN3BUWWJ3Z3ZTX2FPSTl6eGRETTFQZTE5UFg1RWRHbW53X1lSaXRYVnVMMUR2MFJtSlhEQ0V2S3hoejk3M1A5cEJzZXBQeFVHM3Axd21IbTZoWDR6LUpSODdBNXpYa2xNSUNKcFZBdzlYTUpnNmpOZl9nV3hiRnNybmxUbHdfUGQ3WjEydW9wcEozcG9sd25IZDM5NjYtUw?oc=5",
+   "time": "2026-12-31 02:48",
+   "ts": 1798656507000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币挺过“归零”恐慌，策略师称已触底",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObzU2ZVdqU1MySllMVFRsQU96MUp2ZXVEVS0xcHdlY2NfN1k2di1vREVYdmRjMGVtMXFwUkVzcFBfVmVzSG5XSkRlalg1US12S1NobVc3SVF0VGZhTGtjbXdXUVlYYTd3OUZFWElhRVdBSE1PV2w3LW9tRFdJRXpXd09uTnhLbmxRdVRIY3BaYkU3aHVzQklXU0pEYW50VktzY1paR1diWU91N2dH?oc=5",
+   "time": "2026-12-31 02:16",
+   "ts": 1798654595000,
+   "source": "Google News · Bitcoin News",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "数据：BlackRock 相关钱包 5 小时内向 Coinbase Prime 转入 16,293 枚 ETH，价值 2570 万美元",
    "url": "https://www.chaincatcher.com/article/2316382",
    "time": "2026-12-31 01:59",
@@ -159,15 +177,6 @@
    "kind": "news"
   },
   {
-   "title": "联邦法官叫停CFTC个股永续合约批准",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFprZ1ZqWXpBYUM5ZE16bFdDN3BUWWJ3Z3ZTX2FPSTl6eGRETTFQZTE5UFg1RWRHbW53X1lSaXRYVnVMMUR2MFJtSlhEQ0V2S3hoejk3M1A5cEJzZXBQeFVHM3Axd21IbTZoWDR6LUpSODdBNXpYa2xNSUNKcFZBdzlYTUpnNmpOZl9nV3hiRnNybmxUbHdfUGQ3WjEydW9wcEozcG9sd25IZDM5NjYtUw?oc=5",
-   "time": "2026-12-31 01:33",
-   "ts": 1798652016000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Frankencoin 警告 72 个以太坊地址对 ZCHF 存在无限额度授权",
    "url": "https://www.chaincatcher.com/article/2316378",
    "time": "2026-12-31 01:15",
@@ -182,15 +191,6 @@
    "time": "2026-12-31 01:00",
    "ts": 1798650027000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加美财经解释：加密货币18年，除了投机，还剩下什么？",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5ZXRMMEMwMVVOR1N3OHNwSFZfY1B3WVplUlJmVkFhTkFpSlA4M1ZfSUV3bkQ2NWlfbUhKUVhQbFZhZDIyZTZuYldnM0NvYmtuWFJmRlJJaUMwVmt2QVE?oc=5",
-   "time": "2026-12-31 00:36",
-   "ts": 1798648583000,
-   "source": "Google News · 加美财经",
    "judge": "中性",
    "kind": "news"
   },
