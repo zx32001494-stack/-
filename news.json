@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 20:40",
- "generatedAtMs": 1798634403882,
- "lastAttempt": "2026-12-30 20:40",
- "lastAttemptMs": 1798634403882,
+ "generatedAt": "2026-12-30 21:03",
+ "generatedAtMs": 1798635809135,
+ "lastAttempt": "2026-12-30 21:03",
+ "lastAttemptMs": 1798635809135,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 577
+   "count": 576
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
+  "overall": "中性",
   "bull": 3,
-  "bear": 5,
-  "neutral": 11,
+  "bear": 4,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Hashdex仍看好比特币，但尚未将其视为避险资产",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjU4UTNzdm0zZTRma3k5N1dLd2Q3SDF0SzRsSU9aVzV5eGswd2JzdzdrdkVQQlRQb1FCSGtXeVVZRmxaMV8zcWVpS3FFd0lPNUNfT3VIXzdOWEpmRDFqLTJoTUhpdmt3ZXg2cWtwQlhLNlFmVDhqQ2h2bW5EeHB0c1VZdXFmYjhyTHFlcDU2QlN4RTlGNWpYNXlFaHlDRkNYUG9CWS1xRnFjTUZ5Q3d5WWszbnJnc3VGSl9Gd2RONmlSNEpaZ1RzRVlQNA?oc=5",
+   "time": "2026-12-30 20:54",
+   "ts": 1798635241000,
+   "source": "Google News · WEEX",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Glassnode：虽然跑输美股，但比特币的“底部”特征越来越明显",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56SUhVUFJITjF3YXR4Y3ZoRUlyWndsektvOWJxODhnbDM5Xzlrb0t6aHg2OU5NbDRmaUpRNW01SnNKMS1leXdzLS1UYTFwaGpkZHlWSjA0azNyWjg2SS1Bc1V0VzBZMU1uRjVoX0gtYXM4VmNueUZuT09RMFAyamc?oc=5",
    "time": "2026-12-30 20:26",
@@ -168,15 +177,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币从高点回撤68%，高盛：已现熊市后期特征",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeFBtWU82R3hVXzFyQVItWUR4SS1wZEdyamsxYzlBblI5SHJPbWpUekdiaTdqWXN3YmE5OVJUWllQUGFOQllaVjMtRGtlUmszald0LXBuYUoxMGE0NVowMUxjbkdlR2ttNldVYklMWXg1aVdmMjVCY1EySUZLWm5WaVYwckhpTmhtMGlKMTh4ZTNZS24xdGVkbmI1bw?oc=5",
-   "time": "2026-12-30 19:56",
-   "ts": 1798631805000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Hyperliquid 地址 0xf51763...c032 平掉 BTC 多单 493.721 枚，名义价值 2,409.1 万美元",
    "url": "https://www.chaincatcher.com/article/2316332",
    "time": "2026-12-30 19:47",
@@ -209,6 +209,15 @@
    "time": "2026-12-30 19:37",
    "ts": 1798630659000,
    "source": "Google News · 新浪网",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "海外研选 | 比特币从高点回撤68%，高盛：已现熊市后期特征",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYcWg2ZU4xSWVvS3daWWVya3FWSU9GZjBTM2htY3R2M1VKcnNURU5xQmMzMl9HcE4tS0swRkgwQ2FrbVV4WHZPNkpVWHU?oc=5",
+   "time": "2026-12-30 19:25",
+   "ts": 1798629920000,
+   "source": "Google News · 凤凰网",
    "judge": "偏空",
    "kind": "news"
   },
@@ -264,15 +273,6 @@
    "ts": 1798627253000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "链上分析师 Naeven：Bittensor 攻击者疑似和另外 19 起攻击相关联",
-   "url": "https://www.chaincatcher.com/article/2316326",
-   "time": "2026-12-30 18:33",
-   "ts": 1798626801000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
