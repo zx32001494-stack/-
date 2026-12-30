@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 04:29",
- "generatedAtMs": 1798662576709,
- "lastAttempt": "2026-12-31 04:29",
- "lastAttemptMs": 1798662576709,
+ "generatedAt": "2026-12-31 04:39",
+ "generatedAtMs": 1798663181503,
+ "lastAttempt": "2026-12-31 04:39",
+ "lastAttemptMs": 1798663181503,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 5,
+  "bull": 2,
+  "bear": 6,
   "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：多个代币出现冲高回落，BANANA 24 小时跌超 38%",
+   "url": "https://www.chaincatcher.com/article/2316398",
+   "time": "2026-12-31 04:30",
+   "ts": 1798662616000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
@@ -264,15 +273,6 @@
    "ts": 1798650027000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国空袭古巴加剧全球避险情绪，比特币走高",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNekEtNDdNZFdWZWdMamNBTlh0MWxWc0I3QTg3VkZZNTRtR0NRZ3ctWUZIWGpqSEdLTUUyUzA3LWE5ZGJVSzRBRFB2cHhNMko0SGVKQjJxY09YZ0pDRWlIdUxsYXA4UllmNXE4WGNVVFNkZmF4ZV80S1oza0dCa1FFQ2VRSk51LWp1Z0Itc000XzEtSW9xc0k5SGNFQ3EyUW9INGo3R053?oc=5",
-   "time": "2026-12-31 00:33",
-   "ts": 1798648433000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
    "kind": "news"
   },
   {
