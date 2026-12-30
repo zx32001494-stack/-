@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 08:07",
- "generatedAtMs": 1798589273738,
- "lastAttempt": "2026-12-30 08:07",
- "lastAttemptMs": 1798589273738,
+ "generatedAt": "2026-12-30 08:22",
+ "generatedAtMs": 1798590177701,
+ "lastAttempt": "2026-12-30 08:22",
+ "lastAttemptMs": 1798590177701,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 533
+   "count": 534
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 10,
-  "neutral": 13,
+  "bear": 9,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "美国 CFTC 计划就单只股票永续合约监管裁决提起上诉",
+   "url": "https://www.chaincatcher.com/article/2316208",
+   "time": "2026-12-30 08:14",
+   "ts": 1798589698000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Coinbase 比特币溢价指数连续 98 日录得负值，创历史最长负溢价区间",
+   "url": "https://www.chaincatcher.com/article/2316207",
+   "time": "2026-12-30 08:12",
+   "ts": 1798589568000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美国政府的30万枚比特币，成了市场最怕的那笔卖单",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjcnVPRTJZTjNqc0JKUllVX0puTG91NXFncW9femhHYlR5bDh4ZDRWS19KcmxYX2t5LUMtclFHcmxpOVlPekZaTWtn?oc=5",
+   "time": "2026-12-30 08:09",
+   "ts": 1798589381000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "BTC 近端买盘更厚，Coinbase 现货买盘 2,148.63 万美元，比卖盘多 308.5 万美元",
@@ -263,33 +290,6 @@
    "time": "2026-12-30 05:12",
    "ts": 1798578774000,
    "source": "Google News · WEEX",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币抗量子地址迎重磅草案：P2MR 交易签名格式拟统一，Bitcoin Core 兼容性测试暴露短板",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0eU4xa1ZFbERSbVFBczN5a1lyWlVCYVgxRUJCN2d1YWF0REJhcFctOE1DT1JxNUl6Nmlld2NnT1A0N01ZOFpWVWtn?oc=5",
-   "time": "2026-12-30 04:55",
-   "ts": 1798577756000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊基金会紧急预警：验证者须在1月7日前升级客户端，抗量子改造前将暂停罚没",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hM2xuYUFSYXBCZFV4bEpoTWFFUmlfekJiT2M4TVhVMGViM08xWk9JakpkbG1BZ1YyUUdyWjdyX2puMDNReVFicnFB?oc=5",
-   "time": "2026-12-30 04:53",
-   "ts": 1798577624000,
-   "source": "Google News · 区块周刊BlockWeeks",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Glassnode：美国现货买盘支撑比特币价格维持在区间顶部附近",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ1A3RTRrY2JuRHFwSmcyWlI5SmFkQkkxZVdnNnhXMS1KaDBRd2hFcGpzTXJsVDlIVmVJRUJIdU51MGhGalM5d0UwaHRlaUI2YVJZbEcxbUhtV0Y1TDJYMDg2SzdxcDl2RjV4R2dFQnpCWmFvSHkwVVd6dUNfeHpWWlhrRnA5UGFPTnoyUjMzVXNlUzVw?oc=5",
-   "time": "2026-12-30 04:30",
-   "ts": 1798576200000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   }
