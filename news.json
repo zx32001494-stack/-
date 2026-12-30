@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30 09:48",
- "generatedAtMs": 1798595312795,
- "lastAttempt": "2026-12-30 09:48",
- "lastAttemptMs": 1798595312795,
+ "generatedAt": "2026-12-30 09:58",
+ "generatedAtMs": 1798595916826,
+ "lastAttempt": "2026-12-30 09:58",
+ "lastAttemptMs": 1798595916826,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 535
+   "count": 539
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 2,
   "bear": 4,
-  "neutral": 14,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 交易更新",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "某巨鲸从币安提取 2,838 枚 ETH 并存入 Aave，约合 436 万美元",
+   "url": "https://www.chaincatcher.com/article/2316230",
+   "time": "2026-12-30 09:50",
+   "ts": 1798595409000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Syncracy Capital 联创：已大幅增持 ZEC，合理配置约为 BTC 持仓的 5%",
+   "url": "https://www.chaincatcher.com/article/2316228",
+   "time": "2026-12-30 09:46",
+   "ts": 1798595215000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "以太坊交易所持仓占比降至约 13%，接近上月纪录低点",
@@ -235,24 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2316207",
    "time": "2026-12-30 08:12",
    "ts": 1798589568000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国政府的30万枚比特币，成了市场最怕的那笔卖单",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBMi1CMTdUaDQxd3RwYlBraDZ1NThhZVI1ZUFkSGd3QXVBVTVXdG96ZXJZbmtFcGlZUDVhNGlCQnJnWjgwajlFMFN5TGxOMzdtUE5hamdCb0tVY2FQSDJhQ1AwTlhQMVRmTnQ2UTB5YXJ6c2NOYTJFUklfb0hoNmM?oc=5",
-   "time": "2026-12-30 08:04",
-   "ts": 1798589056000,
-   "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 近端买盘更厚，Coinbase 现货买盘 2,148.63 万美元，比卖盘多 308.5 万美元",
-   "url": "https://www.chaincatcher.com/article/2316198",
-   "time": "2026-12-30 08:00",
-   "ts": 1798588820000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
