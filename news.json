@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 06:00",
- "generatedAtMs": 1798668056575,
- "lastAttempt": "2026-12-31 06:00",
- "lastAttemptMs": 1798668056575,
+ "generatedAt": "2026-12-31 06:11",
+ "generatedAtMs": 1798668662587,
+ "lastAttempt": "2026-12-31 06:11",
+ "lastAttemptMs": 1798668662587,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -141,6 +141,15 @@
    "kind": "news"
   },
   {
+   "title": "AI冲击之年 比特币腰斩 Crypto反而长大了？｜邓进一",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNbTFVNTZzQ3E1LVNQY1BseEFSckVGRlRKUE1GSW1qcFBZTkI4c243Z2U3eEFZV3ZyTXdObXp4eWZsejRyeXBUNmJJcU1KcW5hQ05MM0xzNjE0OHZ5aF9BcENoQ0llYXFfVWozWlpLNENIc2JCaHVmV1JZWjVLMlY3MWtJNTJPY2x1WDlWNFNWY2EzSnM4LWQycDV6cUZCaWx5X3pkdTZkUVEyY3ZPOUdOWGxFSlo3UHZ5cFM1VGRYMGVNTHRtaFRhT0NsS3dNemstOHViNUdJd0dKX09mUlVlZTV1TFR1VXhZYkQyZi1TdkhxOXBDSVRWVWh2cXlpQWo0UVJPLXdYWGdVLW50SWV4Y25QNy1aQjN2dFBneDNFZzY5MzhXUEdCZHFQTGpuSllfVVdkVWNnOW13eXc3dVE?oc=5",
+   "time": "2026-12-31 06:00",
+   "ts": 1798668000000,
+   "source": "Google News · 星島頭條",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币开发者更新初始Waystone昆腾升级提案，“粗略共识”在望",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdWVhTklUajBLRmVlVkwwNUlsOG9vdjU5NjlmUkRtX1VuektPUThhQklUejB4SkJJc2JDcUxjdDBBaUJWUENRMk1TbWhISktXb3dIS285dnAtdkNPQUR5QWxrX2FyVk01TXRMRzd2MEN4WUZZTm04TjRLTC1KcDVHWDlYVnh3SC10RzIzSkZkeEQ1cTJlbjdKbUh0VTdmaUlBWXdUNHdoZFF6UEhTWmQw?oc=5",
    "time": "2026-12-31 05:49",
@@ -273,15 +282,6 @@
    "ts": 1798654595000,
    "source": "Google News · Bitcoin News",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BlackRock 相关钱包 5 小时内向 Coinbase Prime 转入 16,293 枚 ETH，价值 2570 万美元",
-   "url": "https://www.chaincatcher.com/article/2316382",
-   "time": "2026-12-31 01:59",
-   "ts": 1798653589000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
