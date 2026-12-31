@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 12:29",
- "generatedAtMs": 1798691398665,
- "lastAttempt": "2026-12-31 12:29",
- "lastAttemptMs": 1798691398665,
+ "generatedAt": "2026-12-31 12:43",
+ "generatedAtMs": 1798692181057,
+ "lastAttempt": "2026-12-31 12:43",
+ "lastAttemptMs": 1798692181057,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 619
+   "count": 618
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -267,7 +267,7 @@
    "kind": "news"
   },
   {
-   "title": "US agencies name cryptographic algorithms at risk from AI advances",
+   "title": "NSA names cryptographic algorithms at risk from AI advances",
    "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 07:26",
    "ts": 1798673218000,
