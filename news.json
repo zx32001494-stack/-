@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 23:04",
- "generatedAtMs": 1798729454195,
- "lastAttempt": "2026-12-31 23:04",
- "lastAttemptMs": 1798729454195,
+ "generatedAt": "2026-12-31 23:15",
+ "generatedAtMs": 1798730132755,
+ "lastAttempt": "2026-12-31 23:15",
+ "lastAttemptMs": 1798730132755,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 594
+   "count": 593
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -159,6 +159,15 @@
    "kind": "news"
   },
   {
+   "title": "NEAR 联创：2027 年将加速整合 AI 与加密业务，打造统一用户体验",
+   "url": "https://www.chaincatcher.com/article/2316585",
+   "time": "2026-12-31 22:44",
+   "ts": 1798728260000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "以太坊测试技术，以保护钱包免受量子计算机威胁",
    "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOTTNzNVdSQ0M5c1hRV3BaSTNFYTdvb1VYV1VxN1NrRGJDMEpOYTV5UTM5ejdQbFItckdaNFpadkhka0hfN0lhUTh3Qm8zM2FzQmpuVTQ5MV9DQmJBTGxDcDUwWFZ2M2dqZENiejlDUmhrZVRPekJJMlRRcW9wUGNHVUxQREVvTDA4d01Ld0poMjM1YlQ3U25ZSS1LOXo0Y190UlZnNjF3b0RrVEpaS2xfeVpaX2FqelJVa09pX294c0hjVUp5UlZoQ0ZQV25KekRqQ1U1T0dhSzk0UFVBRGtBaVlTdWh2ck9kWkZCLTRvejBBS1JiR2IybDR1bFBHYklhLWNOaWU5TlZJUmhzZzZ0eVhJUHd4LUZ5TnF0QTAwUUoxQlgwZHlQM29CNWhkaUlqbU5sWkZVYzNWbTZrMDJMd2Nrb2FDYjdLUVRfeVNLeDU3OW9YLV9LYzdSYmNqS1E?oc=5",
    "time": "2026-12-31 22:30",
@@ -262,15 +271,6 @@
    "url": "https://www.chaincatcher.com/article/2316573",
    "time": "2026-12-31 21:33",
    "ts": 1798724028000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2027 年比特币价格预测汇总：渣打下调目标价至 10 万美元，CoinShares 预计为 6 万至 9 万美元",
-   "url": "https://www.chaincatcher.com/article/2316569",
-   "time": "2026-12-31 21:28",
-   "ts": 1798723688000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
