@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 16:09",
- "generatedAtMs": 1798704566727,
- "lastAttempt": "2026-12-31 16:09",
- "lastAttemptMs": 1798704566727,
+ "generatedAt": "2026-12-31 16:27",
+ "generatedAtMs": 1798705642994,
+ "lastAttempt": "2026-12-31 16:27",
+ "lastAttemptMs": 1798705642994,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 611
+   "count": 605
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 1,
-  "bear": 3,
+  "overall": "中性",
+  "bull": 2,
+  "bear": 2,
   "neutral": 19,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,7 +132,34 @@
    "kind": "okx"
   },
   {
-   "title": "币安借币将下架 REQ、TUSD 抵押物",
+   "title": "近12万人爆仓！比特币大涨重返5万美元 抗量子升级取得关键进展",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wMTB5bHBTY2g1eWZJOUsxS2JQcW1wR0RENnIxTEVObVF3REc4eUltaUNIRExrZXNaNkJuV3J1VmJTeENHZ0tmcDNwR2x1WHVyQ0c1Vm9QY3dlYm5GSnZYOXdmbw?oc=5",
+   "time": "2026-12-31 16:18",
+   "ts": 1798705109000,
+   "source": "Google News · 东方财富",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "开发者积极提高安全性 比特币价格应声突破5万美元",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBR2lLYkUxN0dQM1NoNTM3RWRmZm5uY3hSRzFHVE5jYTdxWWRBeXB4clg3QTgtenpNX0lFZ0xDa0VscnFMSmZQcVk3U19sQkNDWHppVFFkSGFJRFVDbVZkZWNNVm8wenJXZEN0Z3NBVQ?oc=5",
+   "time": "2026-12-31 16:17",
+   "ts": 1798705072000,
+   "source": "Google News · 联合早报",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "ETH 近端买盘更厚，Hyperliquid 永续买盘 1,372.84 万美元，比卖盘多 719.91 万美元",
+   "url": "https://www.chaincatcher.com/article/2316526",
+   "time": "2026-12-31 16:07",
+   "ts": 1798704451000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Binance Loans 将下架 REQ、TUSD 抵押物",
    "url": "https://www.chaincatcher.com/article/2316525",
    "time": "2026-12-31 16:03",
    "ts": 1798704180000,
@@ -151,10 +178,10 @@
   },
   {
    "title": "全线大涨，近12万人爆仓！比特币，升破51000美元",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zeGJSUzZKQndPbjRiUkhPMFRRdHNDOFh3VGNCZHF4dktKWHd6N2xuWnRXSkdYTk1UakVhUDdQR3ZjbDdBTDNwSUIySloxbTJ3al9NZGlpa0c2NWZfeU4xQ2d5WnhVUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yTnNNY0dHeDFWNjJtN2d5RHVRVU92cE90VEJtTWtmb3lseWF5eFh0czA4QkZaS0RuSEVTWHI3WHJYTDcxS1NxNThUVUZjbUZQZTdxM1AySXp3YVF6TC1rNmc2TXJydw?oc=5",
    "time": "2026-12-31 15:54",
    "ts": 1798703640000,
-   "source": "Google News · www.mrjjxw.com",
+   "source": "Google News · 每日经济新闻",
    "judge": "中性",
    "kind": "news"
   },
@@ -227,33 +254,6 @@
    "time": "2026-12-31 14:53",
    "ts": 1798700022000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "乌克兰调查数字化转型部前副部长：其涉嫌收到约 746 万美元加密捐款未申报",
-   "url": "https://www.chaincatcher.com/article/2316509",
-   "time": "2026-12-31 14:41",
-   "ts": 1798699308000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "接连遭遇四重击 比特币至暗一年",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tZnpYbkFhUUFVUENySlExSG9OMzNmQzdwaXBrUmpRYjJhNU91ZXQzZXA3R3lGQWlwSlplYUZWN05FbzIxUmdmZjZfSzZpdTltSHJibXBRWmM2R0xzZDRjWnRJZ1Ztb1d2WFJiYWE1UHc1dw?oc=5",
-   "time": "2026-12-31 14:37",
-   "ts": 1798699020000,
-   "source": "Google News · 马来西亚东方日报",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "分析师：空头挤压推动比特币升破5.1万美元，5万美元成下一考验",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xN3V2N3RhdURyN0Fjc2tiMWdHdDBqbG1oRXJOQTcwS0ZVSW1oaXpObC02aThoeUJOYm5TQXJXcWEzb3JKdklpTzVYQ3lZMUR4YWpINGczd055NVFtazlQWkVnOEY3dw?oc=5",
-   "time": "2026-12-31 14:33",
-   "ts": 1798698817000,
-   "source": "Google News · TradingView",
    "judge": "中性",
    "kind": "news"
   },
