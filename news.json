@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 18:03",
- "generatedAtMs": 1798711398196,
- "lastAttempt": "2026-12-31 18:03",
- "lastAttemptMs": 1798711398196,
+ "generatedAt": "2026-12-31 18:16",
+ "generatedAtMs": 1798712165241,
+ "lastAttempt": "2026-12-31 18:16",
+ "lastAttemptMs": 1798712165241,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 597
+   "count": 598
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 5,
+  "bull": 7,
   "bear": 2,
-  "neutral": 16,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：总空头仓位超 1.03 亿美元，盈利 4740 万美元交易员加仓 ETH 与 BTC 空单",
+   "url": "https://www.chaincatcher.com/article/2316540",
+   "time": "2026-12-31 17:43",
+   "ts": 1798710229000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "美股盘前| 美指期货齐跌！美元突破107大关，原油劲升5%，比特币站上5.1万美元提供者Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iZ1FETXVuY3RadHhGSDdVR0JZQlNudGJSTG51RUJaYlUyUjdmS3gweHVqOUYxVmt3aHdsWmpZaE9SZXhDZTdhbm1VQklRTWkxVEhKV2lCWVNJbmNaS0V5WFBJaW1TQnRuLTh3dTh1Mjc?oc=5",
+   "time": "2026-12-31 17:43",
+   "ts": 1798710180000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "柬埔寨羁押一名朝鲜籍网络诈骗嫌疑人，涉 1.29 万枚 BTC 交易",
+   "url": "https://www.chaincatcher.com/article/2316537",
+   "time": "2026-12-31 17:37",
+   "ts": 1798709844000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "加密交易所 Flipster International 将逐步停止运营",
@@ -245,33 +272,6 @@
    "time": "2026-12-31 16:07",
    "ts": 1798704451000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Binance Loans 将下架 REQ、TUSD 抵押物",
-   "url": "https://www.chaincatcher.com/article/2316525",
-   "time": "2026-12-31 16:03",
-   "ts": 1798704180000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026回顾｜比特币重返5万美元 开发者距离安全升级达共识近一步",
-   "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxORmo1ajFObmdwUnlOVHhzc3h0WnFZcTNoSWVPM1c5S05EczlmM1ZUYWpPSXE1QVMtdnFKY0ZXbVU1anFIdXFFek1pNVRFWHZHTUZHTnpwdk1XM3J5TEdvRFN1OGJBWS0xaTZFTURKNmpLb201R0tsZndVb1BseWxFbWxqdFYyMldBQkhra1d1YkFrSVY1bHlrQ0E4QktKRGdIZzl6b2NUcTlwaTN6bHM5bGIzSGR6SnZGSW9Fa2sxdVpDVExUUmlzYlZIZjhTcnZCbWFLdFRoNmMyenQ4eUZwY0J2WmRneF9KZmFFbHlIdG9Ud0VNV1hna3RQX3Uwdm5pNkNhcllTcndWbDRSOE81SERsV2hYcndyRmxYb3F0dm1RakpqUWFicXNPcVNzNFBfTVpQMDg2VU8tQnpVdU9kYVFwWXE5WW0zY3dIWE1HSnhpb2hxWjBTbXZFbjJSMDdocTRucUtBdDdnd2dlRFR0cHI1NDc3WHRlUGF5Q3JhcHdwVmdpeURhdzA0M0YyaVItRGZucUtGN05Oc0kzNEtUV09EVDh3WUdwazQyNGk5cw?oc=5",
-   "time": "2026-12-31 16:00",
-   "ts": 1798704000000,
-   "source": "Google News · 香港01",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "中国拟禁止矿机制造和销售……比特币这次也会受益？",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1UUdsVmlORl8zRjhnTmNqdzVFYlNuN2M0cW0tZDdKWm1xajJyY0xzaTFYWlM2aFVINUw3R1VBc1lZZEhUY3Rrcl91MWNkNkk?oc=5",
-   "time": "2026-12-31 15:54",
-   "ts": 1798703666000,
-   "source": "Google News · 매일경제",
    "judge": "中性",
    "kind": "news"
   },
