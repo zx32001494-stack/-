@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 22:03",
- "generatedAtMs": 1798725787229,
- "lastAttempt": "2026-12-31 22:03",
- "lastAttemptMs": 1798725787229,
+ "generatedAt": "2026-12-31 22:13",
+ "generatedAtMs": 1798726391485,
+ "lastAttempt": "2026-12-31 22:13",
+ "lastAttemptMs": 1798726391485,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 590
+   "count": 593
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 4,
-  "bear": 5,
-  "neutral": 14,
+  "bull": 3,
+  "bear": 4,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,47 @@
    "kind": "okx"
   },
   {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-31 22:10",
+   "ts": 1798726218000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "在以太坊上进行一笔代币转账的网络费用，足以支付Polygon 上的37 笔转账。 2026 年，Polygon 上...",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTDZGRjgyay1LV0g2TkdoaXJpU1RtVm9zSy1IZFJJQlo1TjhyVmptb2pCakxWVFd0dk9pbzNMS0FBN05LaVZVT0drYVRydzFqRmIwQjNsS09JUWNTNVBBc2t4T3M0YlJGVnRxVWlLU0RMWTcxLUFxSmh1aG8tMGw5LXE4ZW5ZbzVDNU1JOVptZzd6YVhTOWF6U1ZkSC1zVVhZZ3A1RjFVblYzSWdOZnI2eHRSdEloUQ?oc=5",
+   "time": "2026-12-31 22:01",
+   "ts": 1798725694000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "12月31日更新： #比特币ETF： 1日净流入：+987 $比特币(BTC.CC)$(+$5,019万)🟢 7日...",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmRGYXB5Q3B1eXBxNEJ6cm5TMTBsSDVOT0pyVW8xQWFfQmM3SDNHMmdPWHB1N1gzUjF4VUYwTmRZNHNIM0JYcXhHMzJvTmZSLWhuc29TMEdhVkRoekxPNVhZLWZUME9feDNRa1lXMVNrUWRqZGZ2X1ZKSkxFcm5LVG9nOExXcmZ0RUNURzJrWEtJM2hQUWJhTUJVMDZpUjFLTHJSYVJZb2phbjluTE1LOUFR?oc=5",
+   "time": "2026-12-31 22:01",
+   "ts": 1798725692000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "塞勒2140比特币预测：中本聪储备完好，最后比特币挖出，网络更强",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUXBZdW1ZRURZZm0wMnhMRzNnN1BXYnVSd24wN2hqRVBFUDNYelp6OUhUQjlmcWpkajBURGpCTFNXNWdWc1FtMXhjRW52RzMtblpvRjN1TXRKNE9EdnZoblRJXzhpcjhTNHhJbjhzdkpBNHlyQ1ZpbHVmS0N0eXRScDJtMTNqcEdGbE9FZG9RQ2ZKVDcySjhGb0kzMk5yQkRjaE9JOFhqR1dzRkc4Z0RKN1NLNldBWHE2dnJ1QXJBVmRNSHlnbkhyTWxqUlJTak9LWHFlVTRn?oc=5",
    "time": "2026-12-31 21:39",
    "ts": 1798724370000,
    "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Miller Value Partners 董事长：量子计算机破解 Bitcoin 还为时尚早",
+   "url": "https://www.chaincatcher.com/article/2316573",
+   "time": "2026-12-31 21:33",
+   "ts": 1798724028000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -204,15 +240,6 @@
    "kind": "news"
   },
   {
-   "title": "比特币应对量子风险根本不需要CEO。它的开发者们公开辩论、达成妥协，并提前一个月发布了草案提案。 阅读今日狼窝： [...",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSjRKaU9UMkFRYXJCWGg5MTZsNkt1Zi1Da3lKaGQ1Q0Rtc2pPVkxXMnM0a184Y19qRWFCOUhDcHMycVl2VEFIX19XNXF3NDZZOGNGbVU5ZjNuTXY5SGFNYjlFb0J5ZVNLTy00RlZwRGRDbVNETF9hZHNQRllTOGZTZFZrR0ZMWFJRcTRwOW02dWl5VXdZeG9pYjktYWN2enR3R3hpeUVpZDI3YkxBeEE?oc=5",
-   "time": "2026-12-31 20:31",
-   "ts": 1798720272000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
    "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 20:30",
@@ -249,24 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "Bitcoin Rises on Signs of Progress to Bolster Security -- WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbDZoLTNocGtXS0JJdFNLVEtJajNfVDJrTzBtaTkzYXI5amJwUEVyYUtmMGxPLV82aU1SZlpzanVLM2Z3N2k4dGtkeXNjVHhReFZqUzJTMWNlTUgtV2JCT1hBUDhzeGdvamM1QU1hNVl3ZTg0Tkc5QmpFVEhfRGRBcjB5bTNqX1lhdU1LZXRKLVFEeHJJbUczQVN4VmhhaXhUX3h0Q1NUcmxud00?oc=5",
-   "time": "2026-12-31 19:15",
-   "ts": 1798715700000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "慢雾：Coinbase 黑客仅用 40.9 万美元循环资金在 66 分钟内通过虚假充值盗走 8756 万美元",
-   "url": "https://www.chaincatcher.com/article/2316551",
-   "time": "2026-12-31 19:01",
-   "ts": 1798714864000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
    "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 18:25",
@@ -282,15 +291,6 @@
    "ts": 1798708415000,
    "source": "The Block",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-   "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-31 16:38",
-   "ts": 1798706309000,
-   "source": "Cointelegraph",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
