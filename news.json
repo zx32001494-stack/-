@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 13:42",
- "generatedAtMs": 1798695757641,
- "lastAttempt": "2026-12-31 13:42",
- "lastAttemptMs": 1798695757641,
+ "generatedAt": "2026-12-31 14:05",
+ "generatedAtMs": 1798697111875,
+ "lastAttempt": "2026-12-31 14:05",
+ "lastAttemptMs": 1798697111875,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 610
+   "count": 609
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
-  "bear": 3,
+  "overall": "偏多",
+  "bull": 4,
+  "bear": 2,
   "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,10 +132,28 @@
    "kind": "okx"
   },
   {
-   "title": "2027 加密世界三大预测",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRUNUZ0RPNHhkYWFTY3RYSVRWTmp1WVJ6NjBLZUVGZVdTZ09XWVRzbFY4NEJQUXNrbWZnQklIdkFwRkRZY2RjTVFTV0M4bU83MXpJMjlEeFp3eE9OSmYzSjdKQmtXc0xpTWVuTUQ4STl0Z1YtdXVPZkxLUDAtUm9SLU9MSUtZZHdacGdr?oc=5",
-   "time": "2026-12-31 13:33",
-   "ts": 1798695188000,
+   "title": "Hyperliquid 地址 0x469e9a...58a5 开出 BTC 多单 596.173 枚，名义价值 3,063.27 万美元",
+   "url": "https://www.chaincatcher.com/article/2316499",
+   "time": "2026-12-31 14:02",
+   "ts": 1798696974000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币现货 ETF 昨日总净流入 5320 万美元，富达 FBTC 净流入 5670 万美元居首",
+   "url": "https://www.chaincatcher.com/article/2316472",
+   "time": "2026-12-31 14:00",
+   "ts": 1798696801000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币抗量子升级迎来关键进展：两大提案分歧收窄，三重密码学防护有望落地",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN3RJQUo1bHpnTmlTMzZiMnRlMDluNEE5U0xBWVl6Rk5UcUpiVWpOREZXX1JGTThDc1k4b0twSE4xcEgzemgzT2lqb1Y5NXI4b19kTEViNXhiZFZfdUE2d0JmS3l5bExhdmZrTGpQUGVETWZOcWRteHVGeTQ5WXBwNmNkZ2s0NlFhbGMwTTI2NWRRNU1Od2NfTHBfd2lXallQeVJnSV9VSFEteFEx?oc=5",
+   "time": "2026-12-31 13:48",
+   "ts": 1798696090000,
    "source": "Google News · 深潮TechFlow",
    "judge": "中性",
    "kind": "news"
@@ -245,24 +263,6 @@
    "time": "2026-12-31 12:07",
    "ts": 1798690037000,
    "source": "Google News · Cryptopolitan",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "SlowMist：攻击者利用闪电贷操纵池储备，耗尽 WhaleBitCES 合约约 10.3 万美元余额",
-   "url": "https://www.chaincatcher.com/article/2316489",
-   "time": "2026-12-31 12:03",
-   "ts": 1798689831000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "BTC 近端买盘更厚，Binance 现货买盘 983.44 万美元，比卖盘多 159.28 万美元",
-   "url": "https://www.chaincatcher.com/article/2316488",
-   "time": "2026-12-31 12:02",
-   "ts": 1798689765000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
