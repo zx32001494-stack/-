@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 15:03",
- "generatedAtMs": 1798700620224,
- "lastAttempt": "2026-12-31 15:03",
- "lastAttemptMs": 1798700620224,
+ "generatedAt": "2026-12-31 15:21",
+ "generatedAtMs": 1798701662205,
+ "lastAttempt": "2026-12-31 15:21",
+ "lastAttemptMs": 1798701662205,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 614
+   "count": 612
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
+  "overall": "中性",
   "bull": 4,
-  "bear": 2,
-  "neutral": 17,
+  "bear": 3,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "FlashMall 交易合约遭漏洞利用，损失约 14.37 万美元",
+   "url": "https://www.chaincatcher.com/article/2316516",
+   "time": "2026-12-31 15:11",
+   "ts": 1798701097000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bithumb 将终止 FLUX、PUMPBTC 交易支持",
+   "url": "https://www.chaincatcher.com/article/2316515",
+   "time": "2026-12-31 15:05",
+   "ts": 1798700758000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "链上 MT4/MT5 交易平台 XStable 正式上线跟随交易功能，支持交易信号及 EA 自动化策略",
@@ -236,24 +254,6 @@
    "time": "2026-12-31 14:13",
    "ts": 1798697593000,
    "source": "Google News · 深潮TechFlow",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Gate 创始人 Dr. Han：未来五年希望服务全球数亿用户，让从未接触过加密资产的人也能受益",
-   "url": "https://www.chaincatcher.com/article/2316500",
-   "time": "2026-12-31 14:09",
-   "ts": 1798697397000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "空单爆仓超 6 亿美元，BTC 低位反弹能走多远？",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55RlVING9BZllWNF9FNzJvSl9tc1ZuRjVfcjdtYktmcVBZRnl6ZU4yLXEwZG10VmtGMzluQXVSUmhLY1N1TnJ0ejlkcEF3RWZTUGxhSDVDUXkzR2M?oc=5",
-   "time": "2026-12-31 14:05",
-   "ts": 1798697100000,
-   "source": "Google News · ForesightNews",
    "judge": "中性",
    "kind": "news"
   },
