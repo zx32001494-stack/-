@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 01:58",
- "generatedAtMs": 1798739926273,
- "lastAttempt": "2027-01-01 01:58",
- "lastAttemptMs": 1798739926273,
+ "generatedAt": "2027-01-01 02:10",
+ "generatedAtMs": 1798740644249,
+ "lastAttempt": "2027-01-01 02:10",
+ "lastAttemptMs": 1798740644249,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 607
+   "count": 608
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
-  "bear": 8,
-  "neutral": 15,
+  "bull": 1,
+  "bear": 6,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,11 @@
    "kind": "okx"
   },
   {
-   "title": "比特币重回5万，“抗量子联盟”主导26年最后一天的加密行情",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5EWDJfYTRKS25va2NuNFFGVmt1YUZvM1ZUNkIyRURMZ3pXak1CTHZWZ24tZExHWXVJbERQVEk2N2V1eHlxazdiWml3?oc=5",
-   "time": "2027-01-01 01:54",
-   "ts": 1798739693000,
-   "source": "Google News · 区块周刊BlockWeeks",
+   "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+   "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2027-01-01 02:00",
+   "ts": 1798740000000,
+   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   },
@@ -150,11 +150,29 @@
    "kind": "news"
   },
   {
+   "title": "阿瑟·海耶斯表示$以太坊(ETH.CC)$和$Solana (SOL.CC)$也会走高，但更倾向于追逐那些涨势更快的标...",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmttdXhXX2d2cFZTZlRtdk1uaF9zb1I1RUhaQ1IwQ2V0bHVfVlFDbFFYZUROMlhtTVRrWnhEWUlyUGdmUWhfU2JhM0cxNUo0TjhGRkZVSzNQSmhrajdYN0g3UHpiTjBkOEo1OWVrakhpMnNQbzJMcjJNTllyUEczY2V0TDhLcFo3bFRVbUZCSlpidkswYXZRRnd0WGt4TTlLQjlSbEtIRlpxdVU1bU1V?oc=5",
+   "time": "2027-01-01 01:51",
+   "ts": 1798739513000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "抗量子安全方案初现共识，比特币2026年收官日短暂重返5万美元关口",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93dzRIckVscF9jbndBcDdFOVJjenVEamNwcTl2bExPRGR5dHF2dURuUVVDWUZXbHlqRkktNHFWUFlMVDZBaktMTm5OSFN6cEt5?oc=5",
    "time": "2027-01-01 01:33",
    "ts": 1798738426000,
    "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Vladimir Putin 已签署法律：自 2028 年起俄罗斯数字资产交易所及经纪商将代扣投资者交易利润所得税",
+   "url": "https://www.chaincatcher.com/article/2316611",
+   "time": "2027-01-01 01:32",
+   "ts": 1798738370000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -273,24 +291,6 @@
    "ts": 1798733158000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "“新年大屠杀”：债市崩盘拖累比特币，因特朗普批准铜关税并考虑打击伊朗",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSzYtMUtTNF9zcWpMb3NTQjR1ZkZQMnBMdTVFNVlRVHZiQzZubEJ3M3dWaHV1N2FMY3hUMHA5bFFuU0YwR3o3Mk1TdzloMVpJVjlRWjZlMWE0RVI3MVgtR1FxN3F2aXl5MGVJRHp0cF81WE15aGN3ODJZWk9HamRjYy1zYUVfT1ctM2xZaDBxWjNJSjhsNEtLUWszTHMwZDBOQVJyVV9RZHZLQTg?oc=5",
-   "time": "2027-01-01 00:02",
-   "ts": 1798732966000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
-   "time": "2026-12-31 22:54",
-   "ts": 1798728885000,
-   "source": "The Block",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
