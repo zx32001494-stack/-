@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 12:43",
- "generatedAtMs": 1798692181057,
- "lastAttempt": "2026-12-31 12:43",
- "lastAttemptMs": 1798692181057,
+ "generatedAt": "2026-12-31 12:59",
+ "generatedAtMs": 1798693140613,
+ "lastAttempt": "2026-12-31 12:59",
+ "lastAttemptMs": 1798693140613,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 618
+   "count": 617
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 6,
-  "neutral": 14,
+  "bear": 7,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：某地址 1 小时前抛售 2000 枚 ETH，价值 328 万美元，实质性亏损 80.4 万美元",
+   "url": "https://www.chaincatcher.com/article/2316493",
+   "time": "2026-12-31 12:46",
+   "ts": 1798692411000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "比特币重越5.1万关口 开发者更新Waystone量子升级方案",
@@ -245,15 +254,6 @@
    "time": "2026-12-31 11:03",
    "ts": 1798686206000,
    "source": "Google News · BT财经",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Lido 发布 stVaults 关停提案，为以太坊后量子升级 Izar 做准备",
-   "url": "https://www.chaincatcher.com/article/2316473",
-   "time": "2026-12-31 11:00",
-   "ts": 1798686000000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
