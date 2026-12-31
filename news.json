@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 23:32",
- "generatedAtMs": 1798731162180,
- "lastAttempt": "2026-12-31 23:32",
- "lastAttemptMs": 1798731162180,
+ "generatedAt": "2026-12-31 23:43",
+ "generatedAtMs": 1798731807704,
+ "lastAttempt": "2026-12-31 23:43",
+ "lastAttemptMs": 1798731807704,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
-  "bear": 5,
-  "neutral": 15,
+  "bull": 1,
+  "bear": 6,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "2026年最大加密货币盗窃案，币安创纪录63亿美元损失居首",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTkgyLVNJTFRqX0xnTk5nZjUwVFREQzkxQklUS0YxQ0k3LUVYSE5FbjA4VllJRDZyWWU2ellzSVc0YUFoc19tTXUxMDBjU1BDZlIxS0ZMeXp2M3R1YkJ2Si1NU3BfUHlPV2xaNkdDekNzM293NzNxOTl5VXM3YzYxTW4yU2d5a0s5OGhmRHB3dmFPRElGb2Q3LXBsdnBnVHhMdXRJTFNYcWI2ZUM1TmJjbVlrMkJEOVVQYmpURTBlZnNaQW1oMVdidA?oc=5",
+   "time": "2026-12-31 23:39",
+   "ts": 1798731559000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "💥突发： 在2026年期间，比特币已完全跌破彩虹图。 模型崩了。",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONDc2akUyX3FZUFk3al9Jd0hhVklrX1BxSUwtc1VPekpJeVQyR3RaenVFb0d6dENOd3RaVHF6ZFZpRFZYUWVLN2ZaSW9KQ0pRV3g0ODhyNUxiRGNPeDBLUURzdzlMWC1IV2l5UlB5eEtRVlR1LXJrT2JUNjBkelZGZkNCX0hRSXlyUGdVM3FZcDBjVmdfMzF1M0lYTm40VW1MNkphdHAteFkxazdSaFN6YlFGZ1NWZl9VdFFnTUlyVzRsVmpnamZv?oc=5",
    "time": "2026-12-31 23:22",
@@ -146,6 +155,15 @@
    "time": "2026-12-31 23:15",
    "ts": 1798730100000,
    "source": "Google News · CoinMarketCap",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "卡巴斯基：黑客利用安卓漏洞通过虚假 VPN 应用窃取加密钱包私钥",
+   "url": "https://www.chaincatcher.com/article/2316591",
+   "time": "2026-12-31 23:08",
+   "ts": 1798729684000,
+   "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
   },
@@ -255,24 +273,6 @@
    "ts": 1798725891000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "12月31日更新： #比特币ETF： 1日净流入：+987 $比特币(BTC.CC)$(+$5,019万)🟢 7日...",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmRGYXB5Q3B1eXBxNEJ6cm5TMTBsSDVOT0pyVW8xQWFfQmM3SDNHMmdPWHB1N1gzUjF4VUYwTmRZNHNIM0JYcXhHMzJvTmZSLWhuc29TMEdhVkRoekxPNVhZLWZUME9feDNRa1lXMVNrUWRqZGZ2X1ZKSkxFcm5LVG9nOExXcmZ0RUNURzJrWEtJM2hQUWJhTUJVMDZpUjFLTHJSYVJZb2phbjluTE1LOUFR?oc=5",
-   "time": "2026-12-31 22:01",
-   "ts": 1798725692000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "TON Strategy 将于 2027 年 1 月 22 日至 5 月 15 日期间进行股票回购",
-   "url": "https://www.chaincatcher.com/article/2316576",
-   "time": "2026-12-31 21:57",
-   "ts": 1798725450000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
