@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 08:50",
- "generatedAtMs": 1798678205296,
- "lastAttempt": "2026-12-31 08:50",
- "lastAttemptMs": 1798678205296,
+ "generatedAt": "2026-12-31 09:03",
+ "generatedAtMs": 1798679002197,
+ "lastAttempt": "2026-12-31 09:03",
+ "lastAttemptMs": 1798679002197,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
-  "bear": 3,
-  "neutral": 15,
+  "overall": "偏空",
+  "bull": 2,
+  "bear": 5,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "Minswap 流动性挖矿钱包遭攻击：平台暂停交易以防止攻击者抛售代币",
+   "url": "https://www.chaincatcher.com/article/2316432",
+   "time": "2026-12-31 08:58",
+   "ts": 1798678733000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "链上投资平台 Foco 宣布停运，用户须两周内提取资金",
+   "url": "https://www.chaincatcher.com/article/2316431",
+   "time": "2026-12-31 08:57",
+   "ts": 1798678624000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币核心开发者宣布 Waystone 提案将新增独立 secp256k1 选项",
+   "url": "https://www.chaincatcher.com/article/2316428",
+   "time": "2026-12-31 08:50",
+   "ts": 1798678201000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：ETH 全网合约持仓量 24h 增长 5.61%",
    "url": "https://www.chaincatcher.com/article/2316426",
    "time": "2026-12-31 08:42",
@@ -159,20 +186,20 @@
    "kind": "news"
   },
   {
+   "title": "Coinbase美国比特币永续合约或面临更换清算机构的要求",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ORjZ4WUdQZkhZMEgxTVlWZnJaa1pCTDRpRG4wOWZ2cDhieUhnc1laVWJ5OTkxNVZCTDN2d3EwU3pncGgyTmVDZ0xmbjc5ZzJxeHFOREltak56WjRMcFlkX2E3cWNfdw?oc=5",
+   "time": "2026-12-31 08:34",
+   "ts": 1798677277000,
+   "source": "Google News · TradingView",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "2026年的以太坊：残酷市场、量子考验与主网回归",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeE5kM1E2TzVlOW5QTWdqWUdvLXNIM18tYzQxUXpiaGJaYlVUaWU0a2dyLUotN3YybXJTOXRpc1RUb3cwc04waGpkQnlpWktoamp5d2FnbC1iaFA1WjdPMmxSZlFmOHloaUg5TnJ1Sk1RQXYwLVJucGVHS0NjdjJEUktaQjdCQVNVV0FVYUtrUmVTaVFFQW5VWUhQTlpOeUZpcFhoY3E1YUVWQ25tcjlWMlhCaW40SEk?oc=5",
    "time": "2026-12-31 08:16",
    "ts": 1798676195000,
    "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Vitalik披露以太坊执行层原生后量子及AI安全账户升级提案最新进展",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jV2NJSGpMbXlyN3RDZ3ZpeldCWERiMi1zZUJSUGxDeTczbnlJUURaNjA3akttRnVrZS1lOHctbTJpbkpnVUJacGZvaDRwM0cxa1d2X1YxWGRIT0VlODFBcU9GV2lSdw?oc=5",
-   "time": "2026-12-31 08:10",
-   "ts": 1798675810000,
-   "source": "Google News · TradingView",
    "judge": "中性",
    "kind": "news"
   },
@@ -228,33 +255,6 @@
    "ts": 1798674991000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币升破50000美元，日内涨4.01%。",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PMHowZElCSEZoanI4emE4bU53VjhLc3hiekg1UTVTRjJRdi1NSjR5MVVFazd5aVlMUi11N2xhU3hxUlI5TWNsa0psYw?oc=5",
-   "time": "2026-12-31 07:49",
-   "ts": 1798674564000,
-   "source": "Google News · 新浪网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 突破 50000 美元",
-   "url": "https://www.chaincatcher.com/article/2316410",
-   "time": "2026-12-31 07:37",
-   "ts": 1798673858000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "美股、黄金、比特币在组合里各扮演什么角色？",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVWU1TzNJc2NzZERWUDNTV0RzalBZc3J3eVNFYlVNek5IMVY1N1dCc21yXzlFWmdoUWQxbTlzUEVJRElzb055MGM3bmZsSi1TWUM1RV94SEM4Q3V1SDN3ZVRHSFhoVVlGb1ltc3VkZ1VRQzhJT0xCWi05dzhFOE9TV3BnQXI?oc=5",
-   "time": "2026-12-31 07:32",
-   "ts": 1798673527000,
-   "source": "Google News · 新浪网",
-   "judge": "中性",
    "kind": "news"
   },
   {
