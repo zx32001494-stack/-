@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 09:24",
- "generatedAtMs": 1798680255546,
- "lastAttempt": "2026-12-31 09:24",
- "lastAttemptMs": 1798680255546,
+ "generatedAt": "2026-12-31 09:40",
+ "generatedAtMs": 1798681248086,
+ "lastAttempt": "2026-12-31 09:40",
+ "lastAttemptMs": 1798681248086,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 618
+   "count": 619
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 5,
-  "bear": 3,
-  "neutral": 13,
+  "bull": 4,
+  "bear": 2,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,60 @@
    "kind": "okx"
   },
   {
+   "title": "Ethena 早期投资人地址向 OKX 转入 4518.6 万枚 ENA",
+   "url": "https://www.chaincatcher.com/article/2316446",
+   "time": "2026-12-31 09:37",
+   "ts": 1798681022000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Adam Back 提议将比特币抗量子备用签名额外开销降至 1 字节",
+   "url": "https://www.chaincatcher.com/article/2316445",
+   "time": "2026-12-31 09:35",
+   "ts": 1798680953000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Robinhood 第四季度加密货币交易量达 482 亿美元",
+   "url": "https://www.chaincatcher.com/article/2316444",
+   "time": "2026-12-31 09:33",
+   "ts": 1798680819000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "从跌破4.1万美元到重回5万：比特币反弹押注抗量子升级共识松动_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oRGowZFUtZVhuYVpzRVJJdHR2QVU2TXVydVg3ckxPSlhsc0tvV2pOR21kZHlFYjQxbFAyU3AwQm9tTWNCdmpLa2VONkZhYTNzNGRfRHNNM3RqcTkyelJtVw?oc=5",
+   "time": "2026-12-31 09:27",
+   "ts": 1798680428000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "SOL Strategies 再售逾 2 万枚 SOL 支付收购尾款，Tony G Corp 斥资 437 万美元扫货 ZEC 及加密概念股",
+   "url": "https://www.chaincatcher.com/article/2316442",
+   "time": "2026-12-31 09:25",
+   "ts": 1798680345000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "新安全方案现共识迹象，比特币重返5万美元关口",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTENwd3NvbUxRTlpsLTFMSW01LTIwVEF5RE43d0l0eFhCd1dVcTRhV1B2NlBIV05ITUxmbXZQZUZHdEtTNWlmNWNtTzZhWk9JbXJvRjJrejNwNG42OWNJUk15LTYtM0c0MmZQcHBNWEhqUlpCTE95VlNQSDRlRWowQjNNMEpfQ3JfTXNDYi1fUG1HNUhINzFZYXVWZ2J0QnlvWkp0Qw?oc=5",
+   "time": "2026-12-31 09:23",
+   "ts": 1798680217000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "美国 HYPE、NEAR 现货 ETF 单日合计净流入 163.50 万美元",
    "url": "https://www.chaincatcher.com/article/2316440",
    "time": "2026-12-31 09:14",
@@ -177,6 +231,15 @@
    "kind": "news"
   },
   {
+   "title": "柬埔寨拘押一名朝鲜籍男子，涉嫌洗钱期间比特币交易额达12.1 亿美元- 吴说区块链",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pbHYxd3dtX1pqeUJoVkJDZXVPUXNRX0ZRTGdWbGZHOFAyWjRKSmtUaEJNVkVnUDRvNEpN?oc=5",
+   "time": "2026-12-31 09:05",
+   "ts": 1798679100000,
+   "source": "Google News · Howl.Link",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "以太坊未经审计的后量子签名功能已上线主网，单次使用消耗超 57 万 Gas",
    "url": "https://www.chaincatcher.com/article/2316435",
    "time": "2026-12-31 09:02",
@@ -190,69 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2316434",
    "time": "2026-12-31 09:00",
    "ts": 1798678828000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Minswap 流动性挖矿钱包遭攻击：平台暂停交易以防止攻击者抛售代币",
-   "url": "https://www.chaincatcher.com/article/2316432",
-   "time": "2026-12-31 08:58",
-   "ts": 1798678733000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美联储鹰派施压 2027，比特币守 4.8 万关口抗跌",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZm5tRkprelpFTjhQN25Ld2lUanUyNGwtYW1TY29JNmRNQmtWajU0UmFFSS1jX1cxbHFKY29uOUJ3dXFGc1EzNFNEOF92eGJFSUdfOEpubjFTZE1KSXdpVEtDcUtDbFRudHItYkk3VEpremRHUG1vQ2s4QmFPM1R4cm5kMFZOanR1M0EyOWE3X1prX0tETFZQMkQ5clJETVBNNUo0V0VCSXFqQQ?oc=5",
-   "time": "2026-12-31 08:58",
-   "ts": 1798678706000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "链上投资平台 Foco 宣布停运，用户须两周内提取资金",
-   "url": "https://www.chaincatcher.com/article/2316431",
-   "time": "2026-12-31 08:57",
-   "ts": 1798678624000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币核心开发者宣布 Waystone 提案将新增独立 secp256k1 选项",
-   "url": "https://www.chaincatcher.com/article/2316428",
-   "time": "2026-12-31 08:50",
-   "ts": 1798678201000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 全网合约持仓量 24h 增长 5.61%",
-   "url": "https://www.chaincatcher.com/article/2316426",
-   "time": "2026-12-31 08:42",
-   "ts": 1798677725000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币升破51000美元，日内涨2.02%。",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OODdXaFRzLWwydERYTFRHOUI2bFhySmZmZDFDa191NjlUeURNMVNEUWZocVI4Z3dQQ2ZNVHJ3eDdLTlBycnQ4alE1VQ?oc=5",
-   "time": "2026-12-31 08:37",
-   "ts": 1798677434000,
-   "source": "Google News · 新浪网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 突破 51000 美元",
-   "url": "https://www.chaincatcher.com/article/2316425",
-   "time": "2026-12-31 08:36",
-   "ts": 1798677418000,
    "source": "链捕手",
    "judge": "偏多",
    "kind": "news"
