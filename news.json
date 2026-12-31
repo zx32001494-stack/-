@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 11:28",
- "generatedAtMs": 1798687698190,
- "lastAttempt": "2026-12-31 11:28",
- "lastAttemptMs": 1798687698190,
+ "generatedAt": "2026-12-31 11:39",
+ "generatedAtMs": 1798688356492,
+ "lastAttempt": "2026-12-31 11:39",
+ "lastAttemptMs": 1798688356492,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 616
+   "count": 615
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,11 +132,20 @@
    "kind": "okx"
   },
   {
-   "title": "BTC 晚盘急涨近5 万，Waystone 消息与空头清算共振_期市动态",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wc0J1OS11c2RJM0JrdnlCX2hCQTdvYUlZQVlGSWE5ZnhLMjRJaFJDYUl4c0FCQ1VmMUlBNzRwSGljRVB2cml6ZkJMTTN6Q2Q2cEVwQVk3S3R2eFR3aGpOZEpxUDV2bU9TbjBXbDZR?oc=5",
-   "time": "2026-12-31 11:07",
-   "ts": 1798686422000,
-   "source": "Google News · 中金在线",
+   "title": "Vitalik披露以太坊执行层原生后量子及AI安全账户升级提案最新进展",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOE1id0trR3pNWUpfV0lRdE1EQW9rZzRfYzFEM0JxakwwRVE5RjhCcFNzZXhqa2FvUWhfVEQ0ZFFIRmM1c3E0c255MlhHYlIyaEhwNzlpVEJRQlg0LXdIQjdkbUk2eWJ6Rmx2NWo2YU85b2VFMW5ZVkFMeVVwd280RGxqdw?oc=5",
+   "time": "2026-12-31 11:35",
+   "ts": 1798688108000,
+   "source": "Google News · CryptoRank",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "超12万人爆仓！比特币，升破51000美元",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeGhSY0VJZnVLVk82enRTNHlsUFZJYlVJamp3M29sYjJNMFlzWWxFZEpDal92N1BWMkdpNE14R0tEbnFBbDdicmRSSjl4eHp4bFktUkxCZWJKS0pvZ01wVzlnVVRTMDZaSzZhR2JYTVo1a3l0cl9XMkZRbmR5M0ZOeFdZM2JSMmFB?oc=5",
+   "time": "2026-12-31 11:21",
+   "ts": 1798687266000,
+   "source": "Google News · 搜狐网",
    "judge": "偏空",
    "kind": "news"
   },
@@ -147,6 +156,15 @@
    "ts": 1798686314000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "对冲基金撤离92％，加密市场旧引擎熄火了- 科技商业",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5idnkxTUI1RG1LR1lSajF1WEszNjlJM0tORXQ2MTJUMW5WLXQ0dmJ4RHpqdWxnT19XdGc1Ql9ELXRMejdoaHFEclRicm5mTWZ1OFZseWNCQzRkQ3hu?oc=5",
+   "time": "2026-12-31 11:03",
+   "ts": 1798686206000,
+   "source": "Google News · BT财经",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -245,24 +263,6 @@
    "time": "2026-12-31 10:00",
    "ts": 1798682432000,
    "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币重返5万美元 开发者距离就安全升级达成共识又近一步",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00a1FUZWI3ekZkYWRiOVhsUUdJRUIyMENLc3FxR0pfX2ZtaTFpLVhjc1NTNXc4ZVpmUFVfNXpxTG9ib2VjNmJxNHVQQTlkRlphOVA3RUtNR2ZOMjF2?oc=5",
-   "time": "2026-12-31 09:58",
-   "ts": 1798682301000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "韩国信贷金融协会会长：稳定币与 AI 代理支付是新机遇",
-   "url": "https://www.chaincatcher.com/article/2316451",
-   "time": "2026-12-31 09:54",
-   "ts": 1798682054000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
