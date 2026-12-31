@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 11:08",
- "generatedAtMs": 1798686520108,
- "lastAttempt": "2026-12-31 11:08",
- "lastAttemptMs": 1798686520108,
+ "generatedAt": "2026-12-31 11:28",
+ "generatedAtMs": 1798687698190,
+ "lastAttempt": "2026-12-31 11:28",
+ "lastAttemptMs": 1798687698190,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 620
+   "count": 616
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 3,
-  "neutral": 17,
+  "bear": 5,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "BTC 晚盘急涨近5 万，Waystone 消息与空头清算共振_期市动态",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wc0J1OS11c2RJM0JrdnlCX2hCQTdvYUlZQVlGSWE5ZnhLMjRJaFJDYUl4c0FCQ1VmMUlBNzRwSGljRVB2cml6ZkJMTTN6Q2Q2cEVwQVk3S3R2eFR3aGpOZEpxUDV2bU9TbjBXbDZR?oc=5",
+   "time": "2026-12-31 11:07",
+   "ts": 1798686422000,
+   "source": "Google News · 中金在线",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "美国机构警告 AI 或削弱互联网加密，呼吁加快迁移",
+   "url": "https://www.chaincatcher.com/article/2316477",
+   "time": "2026-12-31 11:05",
+   "ts": 1798686314000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Lido 发布 stVaults 关停提案，为以太坊后量子升级 Izar 做准备",
    "url": "https://www.chaincatcher.com/article/2316473",
    "time": "2026-12-31 11:00",
@@ -201,24 +219,6 @@
    "ts": 1798683245000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币开发者拟更新量子升级方案比特币重上5万美元｜即时新闻｜产经｜on.cc东网",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObHVxdVIzcXhCaU5keFQ5cjFVcDJyc1ZpdVdWNHNYaVhieVNIT0x4V0x1bDJtcndPbFZmTXA4cXdZUTh1eE9jZVg4M2FwMUxSZFVLN0FNSVFtTmU2NmNNV3dFX0I5M0hPWmJnYWVSTUV1dmtUbTNXUnh0T1BOdkFMNHhwSEk4M0pDOEJRM18tR0lydnc?oc=5",
-   "time": "2026-12-31 10:12",
-   "ts": 1798683170000,
-   "source": "Google News · on.cc東網",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2027 加密世界三大预测",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wMEsxU1k5UWVVa0NVV0txZXV0OUgxOTI4bjlsU0hFVXNTUDhmNm9weDFRTllFN0VndUN4a2xVZ08zT1kyQlRmcGU3Z2pGaThuMTAxTllfZFJEaHM?oc=5",
-   "time": "2026-12-31 10:10",
-   "ts": 1798683000000,
-   "source": "Google News · ForesightNews",
-   "judge": "中性",
    "kind": "news"
   },
   {
