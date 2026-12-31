@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 05:16",
- "generatedAtMs": 1798751818983,
- "lastAttempt": "2027-01-01 05:16",
- "lastAttemptMs": 1798751818983,
+ "generatedAt": "2027-01-01 05:37",
+ "generatedAtMs": 1798753068121,
+ "lastAttempt": "2027-01-01 05:37",
+ "lastAttemptMs": 1798753068121,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 5,
+  "bull": 0,
+  "bear": 6,
   "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Bill Miller IV：利用量子计算攻击比特币“还很遥远”",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFRSbllaSFdycmdKRmRQLWRaWXJNR0M0cWF2VGlWbENadFZSWGMtUGlPTEdES0dTZnRObElxOUtKblVkeW14Q0R4Nk53LXFvb2J0bXFKY3RzVlJscFlpU0dMUDlMamlvaWsxMEU3eWN6NW1fZjByWkstVk9Td0ZBZmo1S3BfSmlrQlNVSjh4RW9KaXpDaVZGZQ?oc=5",
+   "time": "2027-01-01 05:15",
+   "ts": 1798751700000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin News：自 2027 年起美国加密货币交易所将对未提供有效税号的比特币销售预扣 24% 税款",
+   "url": "https://www.chaincatcher.com/article/2316619",
+   "time": "2027-01-01 04:47",
+   "ts": 1798750071000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "比特币年内重挫42%，2027年恐难翻身？美联储加息、量子计算威胁挥之不去，渣打将目标价砍半",
@@ -258,30 +276,12 @@
    "kind": "news"
   },
   {
-   "title": "CleanCore 出售几乎全部 4.63 亿枚 DOGE 套现 3340 万美元，转向 AI 数据中心",
-   "url": "https://www.chaincatcher.com/article/2316612",
-   "time": "2027-01-01 02:02",
-   "ts": 1798740172000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
    "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2027-01-01 02:00",
    "ts": 1798740000000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "阿瑟·海耶斯表示$以太坊(ETH.CC)$和$Solana (SOL.CC)$也会走高，但更倾向于追逐那些涨势更快的标...",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmttdXhXX2d2cFZTZlRtdk1uaF9zb1I1RUhaQ1IwQ2V0bHVfVlFDbFFYZUROMlhtTVRrWnhEWUlyUGdmUWhfU2JhM0cxNUo0TjhGRkZVSzNQSmhrajdYN0g3UHpiTjBkOEo1OWVrakhpMnNQbzJMcjJNTllyUEczY2V0TDhLcFo3bFRVbUZCSlpidkswYXZRRnd0WGt4TTlLQjlSbEtIRlpxdVU1bU1V?oc=5",
-   "time": "2027-01-01 01:51",
-   "ts": 1798739513000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
    "kind": "news"
   },
   {
