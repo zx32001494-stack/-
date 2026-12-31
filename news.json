@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 09:40",
- "generatedAtMs": 1798681248086,
- "lastAttempt": "2026-12-31 09:40",
- "lastAttemptMs": 1798681248086,
+ "generatedAt": "2026-12-31 09:53",
+ "generatedAtMs": 1798681997707,
+ "lastAttempt": "2026-12-31 09:53",
+ "lastAttemptMs": 1798681997707,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 619
+   "count": 617
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "$比特币(BTC.CC)$正在寻找反弹。我可以现在就告诉你，价格不会再跌了。如果真的跌，那也只是小幅下探而已。",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLTd5Rm5SZzFZdUxSOWxzdDFCb2JFUW9nQS02R0UxMldNb3BrQUpnVE9oU1dlNFRRQS05TG1XenRhS2szdHA5dDA0TGFaYjY0SzNSTnQ0dUVzdHduLW5aYWtMN184VUhyaG5MbWZGckZiU0xjWjc5andIcklKVXZoN2ZleXgwdUhPSUV2bUNlSm1vU2xhdW9qWGo1TVRHOWNNdnl3elVWNDM2aVk?oc=5",
+   "time": "2026-12-31 09:39",
+   "ts": 1798681172000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Ethena 早期投资人地址向 OKX 转入 4518.6 万枚 ENA",
    "url": "https://www.chaincatcher.com/article/2316446",
    "time": "2026-12-31 09:37",
@@ -186,6 +195,15 @@
    "kind": "news"
   },
   {
+   "title": "灰度：2026年约26%的代币跑赢比特币，2027年代币选择将更看重基本面",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIX1BuZEpORGVGMk5ENUhpcV9xTUlIWGdTTUctVmg5TmtpWGhmT2U3TjNqRE5LazFremlvbWVJMXVHRWhCT0otSDlyNTdlNlFVT3dEbUNKbGVKaF83OUhUUmhwWjhmdw?oc=5",
+   "time": "2026-12-31 09:21",
+   "ts": 1798680110000,
+   "source": "Google News · TradingView",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "美国 HYPE、NEAR 现货 ETF 单日合计净流入 163.50 万美元",
    "url": "https://www.chaincatcher.com/article/2316440",
    "time": "2026-12-31 09:14",
@@ -214,9 +232,9 @@
   },
   {
    "title": "美股夜盘：比特币回升至51000美元 加密货币概念股Strategy、BMNR升7%",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNblM0MUNNN1c5NWF1YVNzTm1LSkU5VHpOQlBnTDBwaUNRbWFzdEZ1dlpzQlNzNDMyVFY5TXk1NDdIdHExYTZETDlOSVM0V0t1UkF0QWR6VzlUZ3UycFQyS2tOQzQtWEJXaXI5MGVodzhXaDBUR1pka1NxMkpkUzVKM0tCTTNMME1zQzM4R0VKVmhUMWpkQUNwU1NYMDlCVnY5TXRWM3NwdVRuMWJMaUpj?oc=5",
-   "time": "2026-12-31 09:07",
-   "ts": 1798679255000,
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcEd3S1FoUHpsYW5WT2h3ZExXcWp1WmY3UTJtSEdTZUUtbXFSUi1VaE13dEN6ZDFndTRjbG1EbU1WSFJIdzFVdlpHTzNCS3FZNDB5MlBuaGdDeGpCd2h3TW5XUHJSdmNxbnM0dWVwQ1A4V2JJSzk5TXdhcENTRURWVVI0SDh1c21kRjQ4TGRZRDUzT0lKZ1RSV19sRUJ3SlZjUkFzQWpNZTlJQmxRV1E?oc=5",
+   "time": "2026-12-31 09:10",
+   "ts": 1798679455000,
    "source": "Google News · 富途牛牛",
    "judge": "偏多",
    "kind": "news"
@@ -237,24 +255,6 @@
    "ts": 1798679100000,
    "source": "Google News · Howl.Link",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊未经审计的后量子签名功能已上线主网，单次使用消耗超 57 万 Gas",
-   "url": "https://www.chaincatcher.com/article/2316435",
-   "time": "2026-12-31 09:02",
-   "ts": 1798678976000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 突破 1650 美元",
-   "url": "https://www.chaincatcher.com/article/2316434",
-   "time": "2026-12-31 09:00",
-   "ts": 1798678828000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
