@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 17:33",
- "generatedAtMs": 1798709606705,
- "lastAttempt": "2026-12-31 17:33",
- "lastAttemptMs": 1798709606705,
+ "generatedAt": "2026-12-31 17:47",
+ "generatedAtMs": 1798710453397,
+ "lastAttempt": "2026-12-31 17:47",
+ "lastAttemptMs": 1798710453397,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 599
+   "count": 596
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 4,
+  "bull": 5,
   "bear": 2,
-  "neutral": 17,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：The Smarter Web Company 增持 9.28 枚比特币，总持仓达 2130 枚",
+   "url": "https://www.chaincatcher.com/article/2316533",
+   "time": "2026-12-31 17:13",
+   "ts": 1798708428000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
@@ -263,15 +272,6 @@
    "time": "2026-12-31 15:54",
    "ts": 1798703640000,
    "source": "Google News · 每日经济新闻",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "一周关掉 11 支基金，加密货币 ETF 结束野蛮生长时代",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HTlNHVy1YRldGNE03OVlJTERsSndDWjluNWZrRU5KZHp5T0U4VjlOcjNGWjVLM29vSmduRldRLU9YcGVBbHc5Y2QwV0x1UVYtaENUdHZUV3Vzck0?oc=5",
-   "time": "2026-12-31 15:31",
-   "ts": 1798702260000,
-   "source": "Google News · ForesightNews",
    "judge": "中性",
    "kind": "news"
   },
