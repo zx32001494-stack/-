@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 04:15",
- "generatedAtMs": 1798748148001,
- "lastAttempt": "2027-01-01 04:15",
- "lastAttemptMs": 1798748148001,
+ "generatedAt": "2027-01-01 04:36",
+ "generatedAtMs": 1798749411376,
+ "lastAttempt": "2027-01-01 04:36",
+ "lastAttemptMs": 1798749411376,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 610
+   "count": 608
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Want to Invest in 2026's Losers? Consider Gold, Bitcoin, Bonds, Natural Gas. -- Barrons.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTg1LWtlM1hwTnduVmYtV1FSc2hWODFKdXFOM01oN0tlY0toUEMtT3E5SnJUV1R6ZnhaY0pFS2NXXzFodGxtNlNYMVhDWF9Fc3ltY2FVMTI3Z2dBU0d1cllKWDFOQUNpREt3LXRTUUVyMHFOZTEtcmp6LS1Rdk1LbG1vOVB0ZkdTV3NMd3lkVjhpcld2RHNZSw?oc=5",
+   "time": "2027-01-01 04:34",
+   "ts": 1798749267000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Bitcoin 钱包 Bither 将于1月1日停止运营，原因涉及 SPV 局限性",
@@ -281,15 +290,6 @@
    "time": "2027-01-01 01:16",
    "ts": 1798737402000,
    "source": "Google News · WEEX",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币在60分13秒挖出20个区块，创2022年以来单小时最高出块纪录",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHFVWk40UkUyZ3l0ZU5YMmE3UzY5VXhRejdFNHlnUFI3M0N1LVRJZnQzcnF0cWRvS2k5OUNmdFUtWmVkWGJWR1FhOG91aURTTWh1cUNRVVctRDVueGZJNVhOM0xNT1JnRnJhNENyV21Nb0JuVEowWXdlMmozU1lFTUVZSWs2ZDZUa0drUWI0YzdLbkNpNFJ6bg?oc=5",
-   "time": "2027-01-01 01:05",
-   "ts": 1798736742000,
-   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   }
