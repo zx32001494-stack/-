@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 20:10",
- "generatedAtMs": 1798719031208,
- "lastAttempt": "2026-12-31 20:10",
- "lastAttemptMs": 1798719031208,
+ "generatedAt": "2026-12-31 20:25",
+ "generatedAtMs": 1798719930070,
+ "lastAttempt": "2026-12-31 20:25",
+ "lastAttemptMs": 1798719930070,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 591
+   "count": 592
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
-  "bull": 7,
+  "overall": "中性",
+  "bull": 6,
   "bear": 5,
-  "neutral": 11,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "哈尔·芬尼16年前提出比特币银行构想：可发行兑换BTC的数字货币",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLUtCMjU4RXc1NWV2d3Z5RzNwdG1McVhVc2FuODZ4U01WalNwT1dPRVZmVXhndVFmUlNQRGRBdVV6WkZ3UkhPWmZfT0pXcGoxNlM3UU10Nm4ycDBkbVVhcUE1ejl2VHIxcl9XSkdVN3Ywblk2VjBCaDM0NDduWHJDU0hDMUJhN2tkQ0lTRVJzcEhjSGxxSzhRdQ?oc=5",
+   "time": "2026-12-31 20:03",
+   "ts": 1798718588000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Bitcoin Rises on Signs of Progress to Bolster Security -- WSJ",
@@ -254,15 +263,6 @@
    "time": "2026-12-31 17:43",
    "ts": 1798710229000,
    "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "美股盘前| 美指期货齐跌！美元突破107大关，原油劲升5%，比特币站上5.1万美元提供者Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iZ1FETXVuY3RadHhGSDdVR0JZQlNudGJSTG51RUJaYlUyUjdmS3gweHVqOUYxVmt3aHdsWmpZaE9SZXhDZTdhbm1VQklRTWkxVEhKV2lCWVNJbmNaS0V5WFBJaW1TQnRuLTh3dTh1Mjc?oc=5",
-   "time": "2026-12-31 17:43",
-   "ts": 1798710180000,
-   "source": "Google News · 英为财情 Investing.com",
    "judge": "偏多",
    "kind": "news"
   },
