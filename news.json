@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 18:34",
- "generatedAtMs": 1798713253025,
- "lastAttempt": "2026-12-31 18:34",
- "lastAttemptMs": 1798713253025,
+ "generatedAt": "2026-12-31 18:45",
+ "generatedAtMs": 1798713906826,
+ "lastAttempt": "2026-12-31 18:45",
+ "lastAttemptMs": 1798713906826,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 596
+   "count": 594
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 8,
-  "bear": 3,
+  "bull": 7,
+  "bear": 4,
   "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,11 +132,38 @@
    "kind": "okx"
   },
   {
+   "title": "Bitcoin Has Flunked Every Test - Heard on the Street -- WSJ",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3RoTGRNalRUcFV1djFhdGpaal9CdFJSR0k4YTJ5X1hQMnNtcGN6M1hBbTNNdWx4TVZ0S0dFUzJ5LXR2M0k0REYyWklPSlhDWXF0OUtiUE4wWWgtVlRIMFNwQ0lMLWpYRm1qR0RXSzlzcVF4Y1pacnRxRjhGT01OLW42bTFYbVd6ODRPYWdJdE1aT3AzNFpMNjZn?oc=5",
+   "time": "2026-12-31 18:30",
+   "ts": 1798713000000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
    "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 18:25",
    "ts": 1798712750000,
    "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "🚨𝗝𝗨𝗦𝗧 𝗜𝗡: 🇺🇸 以太坊现货 ETF 在 12 月 30 日录得 $2,190万 的净流入。",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWHdaLVFPcFJGNVVnX0JRVGlTWWh2QkRXVEpoX25xVzRhMUpiMFBSdmVqbmxESnJWczFWaDItMjM4ZUs0LUxaMVduU3pocDJMVVNac1A0aFoycG5lcWZUQklUTUlxd2RWNUFWSmxfMWNSVGdrWTdvUU83ekV4UkdfazNuZkVyaGYxYTBuVml6VEQ2UGVjaHc0RGluR2NaNFU3eUZ6OUdMQktfU0tq?oc=5",
+   "time": "2026-12-31 18:16",
+   "ts": 1798712193000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊基金会研究员再警告 BN254 风险，建议 Tornado Cash 等隐私协议用户尽快撤资",
+   "url": "https://www.chaincatcher.com/article/2316543",
+   "time": "2026-12-31 18:04",
+   "ts": 1798711471000,
+   "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
   },
@@ -204,15 +231,6 @@
    "kind": "news"
   },
   {
-   "title": "欢迎来到比特币的“昆腾暴涨”。 2027年还会有更多这样的行情接踵而至。",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa05NbnBsbEstd0c0dFB1YkFlWFFwMGRrRDQ2LTJPUlhLaGd4RkJsTWlGRlc3RGpQRVFBMWpiazNEVkZRd2hUdVh4eHpXS2Y5am8ydU43UVFRU3NHMzdCbVZVb0EzeWhQTUtDMWxVN2JWRnFNdjdsYlZ5dzBxU1JiOGN4U1Z0VW9Cal9RRjlHMFA3VGpFR29Cd1NVbkF3emJsY3lVN1dUTjVqUzY2TVRZUw?oc=5",
-   "time": "2026-12-31 17:01",
-   "ts": 1798707691000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "国际油价涨超5%，美油涨破80美元，黄金站上3565美元，比特币冲上5.1万美元，加密货币市场近12万人爆仓",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JUmFGLURaQTZuZEp5WlZnSlJYTkhmenRvUG9JdG8zNzByYVBhbWFSS1VmMWo4RGx6REZnRTNQUUZYWENDX0VtMVd2TVVIazAxeTFiU0JfeFNFdExQRVdDSTRn?oc=5",
    "time": "2026-12-31 16:45",
@@ -263,24 +281,6 @@
    "time": "2026-12-31 16:17",
    "ts": 1798705072000,
    "source": "Google News · 联合早报",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币大涨，近12万人爆仓",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41d2FQTFJocU5BM29GT1FBOWw5TUJQNDJ1STMwVUJDMGNuZmVOeUJxSG9UdFF5ckE5RDIxOVo2OE1CZDlwVmRmZWNFRW91bWtn?oc=5",
-   "time": "2026-12-31 16:16",
-   "ts": 1798705010000,
-   "source": "Google News · 凤凰网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "为什么比特币价格今日上涨 5.2%？",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONUVSWFhNYlMwUzZtT050djg3Tk00aUhOSmdLcmZGRHl1YTVQUHRDQ1Y1ZWhTMVk3TkM1aHBMLTU4aVlZaW9pQTRMT3VMWERaSFBWTU9VVGcwcHM4elFpRVJ2TEk5aW9KelRRZDc4TzB0Y2ZBQkNKRVpLODdLb0VmVm9XcnhZVFVGb0Yzck9WX1k2ZzZGMG5OUVlZSzVOdDd1SXZqMA?oc=5",
-   "time": "2026-12-31 16:08",
-   "ts": 1798704533000,
-   "source": "Google News · Traders Union",
    "judge": "偏多",
    "kind": "news"
   },
