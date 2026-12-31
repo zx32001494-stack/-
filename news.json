@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 15:21",
- "generatedAtMs": 1798701662205,
- "lastAttempt": "2026-12-31 15:21",
- "lastAttemptMs": 1798701662205,
+ "generatedAt": "2026-12-31 15:33",
+ "generatedAtMs": 1798702427537,
+ "lastAttempt": "2026-12-31 15:33",
+ "lastAttemptMs": 1798702427537,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 612
+   "count": 613
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 4,
+  "bull": 3,
   "bear": 3,
-  "neutral": 16,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "老牌比特币钱包比太宣布 2027 年 1 月 1 日起停止运营及安全维护",
+   "url": "https://www.chaincatcher.com/article/2316520",
+   "time": "2026-12-31 15:26",
+   "ts": 1798701972000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Crypto.com 披露第三方服务商发生安全事件：部分交易数据或受影响",
+   "url": "https://www.chaincatcher.com/article/2316519",
+   "time": "2026-12-31 15:21",
+   "ts": 1798701716000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "FlashMall 交易合约遭漏洞利用，损失约 14.37 万美元",
@@ -237,24 +255,6 @@
    "ts": 1798697701000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊价格预测：看涨格局，关注上探 1,682 美元阻力位",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQV9qRlN2cUJEU3dfTGo2dE1xTXhkZUtGRG1McXgzcXphX2M0ZkxTZE9qRDBYNlRkSFp5TGlHWmRMV2V0S2FhQlNhNGo1b2ZDU3k1MGs4UERJV1NBaU8xdnBwTjhtZDZLSklFRVk2RmJ5SlA3TXMtSWZKTW9IZGhWV00tekR1Qy1ZQk11ZFRhUWZtNWg2VnRXX0YyZGpVUlp1bkpGNQ?oc=5",
-   "time": "2026-12-31 14:13",
-   "ts": 1798697626000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币跌满 425 天后，机构把 2027 年的目标价从 1 万写到了 20 万",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSHhQVGFBTUpfSWhIeXpQeHRZUTI2djlLYXVMR29MOXNkRWhtVlQwa0xpcTd1QjI1TEt4WHNDeUs0MWttdXE5X3kyVFZvNlRFbVFneFVCcE9GQjIydkowSjRveTFYc2FJaUdnQ21zQzh1OGZOWEFpXzFtYVE0UUREMkRmUG5LbklBYjBES2RUY0o2bmZEZzd3?oc=5",
-   "time": "2026-12-31 14:13",
-   "ts": 1798697593000,
-   "source": "Google News · 深潮TechFlow",
-   "judge": "中性",
    "kind": "news"
   },
   {
