@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 17:04",
- "generatedAtMs": 1798707894598,
- "lastAttempt": "2026-12-31 17:04",
- "lastAttemptMs": 1798707894598,
+ "generatedAt": "2026-12-31 17:16",
+ "generatedAtMs": 1798708584678,
+ "lastAttempt": "2026-12-31 17:16",
+ "lastAttemptMs": 1798708584678,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 600
+   "count": 601
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+   "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+   "time": "2026-12-31 17:13",
+   "ts": 1798708415000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "欢迎来到比特币的“昆腾暴涨”。 2027年还会有更多这样的行情接踵而至。",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa05NbnBsbEstd0c0dFB1YkFlWFFwMGRrRDQ2LTJPUlhLaGd4RkJsTWlGRlc3RGpQRVFBMWpiazNEVkZRd2hUdVh4eHpXS2Y5am8ydU43UVFRU3NHMzdCbVZVb0EzeWhQTUtDMWxVN2JWRnFNdjdsYlZ5dzBxU1JiOGN4U1Z0VW9Cal9RRjlHMFA3VGpFR29Cd1NVbkF3emJsY3lVN1dUTjVqUzY2TVRZUw?oc=5",
+   "time": "2026-12-31 17:01",
+   "ts": 1798707691000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "国际油价涨超5%，美油涨破80美元，黄金站上3565美元，比特币冲上5.1万美元，加密货币市场近12万人爆仓",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JUmFGLURaQTZuZEp5WlZnSlJYTkhmenRvUG9JdG8zNzByYVBhbWFSS1VmMWo4RGx6REZnRTNQUUZYWENDX0VtMVd2TVVIazAxeTFiU0JfeFNFdExQRVdDSTRn?oc=5",
    "time": "2026-12-31 16:45",
@@ -141,11 +159,11 @@
    "kind": "news"
   },
   {
-   "title": "从挖比特币到出租AI算力，IREN(IREN.US)何时能为股东“挖出”自由现金流？_全球市场_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZVWRNUXUyOHJ0RDZLaEw2Ny1BWEhsUUNHY09FR2MzS3lXMGRSN1E4YUVUUXhoYk9raExOOEYxVzl1eF9EQUlMbEhQUldkWHJvUlFKdm51T1JyUmdZUm5FUA?oc=5",
+   "title": "从挖比特币到出租AI算力，IREN(IREN.US)何时能为股东“挖出”自由现金流？",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3ItLU9Bamt6WTh1OVl1QnNmOV9JQjA1SmMxbVpSWXVWRlNSOEh6a2diREcwdHFMMnczVDkxOXdWaWRQZUtZeDZPOUJwZHNhQXpTQ2NWTmRua0E4c3FtNkF2OEJQbjhaOHJ0Z05TY3k5Z3FwN1ZoNlgxYnBpUjgwWWFTZzcwVDVSc0RSMVdZWl95Q01GX2pZd1cxNjJrVmFsV3Bya2lmUzRQbl9Z?oc=5",
    "time": "2026-12-31 16:41",
    "ts": 1798706466000,
-   "source": "Google News · 证券之星",
+   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -156,6 +174,15 @@
    "ts": 1798706309000,
    "source": "Cointelegraph",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "谢家印：穿越行业周期，坚持做一家有温度的交易所",
+   "url": "https://www.chaincatcher.com/article/2316529",
+   "time": "2026-12-31 16:34",
+   "ts": 1798706055000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -249,24 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "研究者推测中本聪早期或曾用一台PS3挖比特币链上记录无法证实- 数字货币/ 区块链",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MLXl1VnJHazYwblg4YkhtYXlqTEtidHVTQ01scFpiOTZOTm5TQmFYdmdvSHJQRTQ3X1RmTlFDTzdHUUlISlY1TmJQVGRfSXNNUFJSck9rbm42WDhfUU1DTw?oc=5",
-   "time": "2026-12-31 15:26",
-   "ts": 1798701960000,
-   "source": "Google News · cnBeta.COM",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Crypto.com 披露第三方服务商发生安全事件：部分交易数据或受影响",
-   "url": "https://www.chaincatcher.com/article/2316519",
-   "time": "2026-12-31 15:21",
-   "ts": 1798701716000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 14:00",
@@ -282,15 +291,6 @@
    "ts": 1798693747000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-   "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-31 10:14",
-   "ts": 1798683245000,
-   "source": "Cointelegraph",
-   "judge": "偏多",
    "kind": "news"
   }
  ],
