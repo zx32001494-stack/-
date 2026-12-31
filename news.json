@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 04:36",
- "generatedAtMs": 1798749411376,
- "lastAttempt": "2027-01-01 04:36",
- "lastAttemptMs": 1798749411376,
+ "generatedAt": "2027-01-01 04:46",
+ "generatedAtMs": 1798750015668,
+ "lastAttempt": "2027-01-01 04:46",
+ "lastAttemptMs": 1798750015668,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -150,6 +150,15 @@
    "kind": "news"
   },
   {
+   "title": "美联储会议纪要暗示将加息，比特币需求走弱",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNi1PSm1WY3FwMDJieGlOOTViOFdvYWxEdmdRYzJuTHdEdElVVzZyLVlRSGVTWHpjamZjYS1sRVBZUThuNko2bUdvcnMzSERyeFp3Tlg5UU5EenNkdkZCZDJYYzBqeTRGN3NXOEp1amI5bWNZaFc2c1A0UTZGbnlmTWV0UQ?oc=5",
+   "time": "2027-01-01 03:46",
+   "ts": 1798746405000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "2026年的Bitmine：610万ETH、63亿美元亏损以及向质押业务的转型",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb3dLMnVsSTh6YTk2bmRZOVVZa2dyM3pMY24wR1BsMXM0REdBR2lvbDU0a1UyUzlDTkEwb2JpZWQwYlAyVXM0b2tqcmtIcnF4bDcxQ0lMV2g3RE9rQXZWeXBpRkNWUVhzSlhlU0RCZWtGaUQ2eGNrVFVZUXBRLUlJanVBWHFpd1JFU2xvYTZhUlpvd3FlUERqbTVfaGRidEFyaklrQ29qRHdVOGM1VTJuTmtSMWo2Z3R0UC10MENLcGx5eGZ6RGtLOXZsb3Y?oc=5",
    "time": "2027-01-01 03:38",
@@ -281,15 +290,6 @@
    "time": "2027-01-01 01:21",
    "ts": 1798737663000,
    "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊计划在赫戈塔升级后禁止新增0x00验证者",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT3pxWmlBb01nam5aT0VISVYyTzFueGZWUmVlcmdEUWRXc0pJS1B3WDdHSHN6b2JQYWExajZlZTB4TV9kWDBEUThqUURkOXlJZ1dFRVVGMlNHcXhhZlYxRnFYSTNxX3ZmLVdjRUNId2FjMGFIXzVFbE1md1ZFeVNSTE5Udk5pdWhtVUlDbDdPc1MzY0RMekJrYWhES28zNTFtZkhVaUxhdEJoSWN6MVUxTGx1SENYdGN4Y2VPdWNlNzFtZTVW?oc=5",
-   "time": "2027-01-01 01:16",
-   "ts": 1798737402000,
-   "source": "Google News · WEEX",
    "judge": "中性",
    "kind": "news"
   }
