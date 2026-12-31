@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 21:31",
- "generatedAtMs": 1798723888434,
- "lastAttempt": "2026-12-31 21:31",
- "lastAttemptMs": 1798723888434,
+ "generatedAt": "2026-12-31 21:41",
+ "generatedAtMs": 1798724492458,
+ "lastAttempt": "2026-12-31 21:41",
+ "lastAttemptMs": 1798724492458,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 4,
-  "bear": 5,
-  "neutral": 14,
+  "bear": 4,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,30 @@
    "kind": "okx"
   },
   {
+   "title": "塞勒2140比特币预测：中本聪储备完好，最后比特币挖出，网络更强",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUXBZdW1ZRURZZm0wMnhMRzNnN1BXYnVSd24wN2hqRVBFUDNYelp6OUhUQjlmcWpkajBURGpCTFNXNWdWc1FtMXhjRW52RzMtblpvRjN1TXRKNE9EdnZoblRJXzhpcjhTNHhJbjhzdkpBNHlyQ1ZpbHVmS0N0eXRScDJtMTNqcEdGbE9FZG9RQ2ZKVDcySjhGb0kzMk5yQkRjaE9JOFhqR1dzRkc4Z0RKN1NLNldBWHE2dnJ1QXJBVmRNSHlnbkhyTWxqUlJTak9LWHFlVTRn?oc=5",
+   "time": "2026-12-31 21:39",
+   "ts": 1798724370000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Bitcoin Could Struggle to Sustain Rally -- Market Talk",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3lMUmNNVFl2YWFUV2FCR0FzMVV5MXVsQ3Q1b3ZWMlBBOHQwRFZKbWNTN2RhT1lHbTg5Q19EbVJBd0E1RTVaZTZYczRHVFhvVTkxYUZvQ2E2VHF2LVlYZzBGckdnVjMtLUtWa00wdEpzY2hfc0U2TURIYTBab1FrUU4wSVdDNHUtODVqd0x5b0xYT3lEZkhHbVFycUwwM3BjQ2c?oc=5",
    "time": "2026-12-31 21:19",
    "ts": 1798723140000,
    "source": "Google News · Moomoo",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Binance Asia 获不丹 Gelephu 正式运营牌照",
+   "url": "https://www.chaincatcher.com/article/2316565",
+   "time": "2026-12-31 21:05",
+   "ts": 1798722317000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -245,24 +263,6 @@
    "time": "2026-12-31 18:33",
    "ts": 1798713225000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：若 BTC 跌破 48,261 美元，主流 CEX 累计多单清算强度将达 15.95 亿美元",
-   "url": "https://www.chaincatcher.com/article/2316548",
-   "time": "2026-12-31 18:30",
-   "ts": 1798713028000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Has Flunked Every Test - Heard on the Street -- WSJ",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3RoTGRNalRUcFV1djFhdGpaal9CdFJSR0k4YTJ5X1hQMnNtcGN6M1hBbTNNdWx4TVZ0S0dFUzJ5LXR2M0k0REYyWklPSlhDWXF0OUtiUE4wWWgtVlRIMFNwQ0lMLWpYRm1qR0RXSzlzcVF4Y1pacnRxRjhGT01OLW42bTFYbVd6ODRPYWdJdE1aT3AzNFpMNjZn?oc=5",
-   "time": "2026-12-31 18:30",
-   "ts": 1798713000000,
-   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   },
