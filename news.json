@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 22:42",
- "generatedAtMs": 1798728151692,
- "lastAttempt": "2026-12-31 22:42",
- "lastAttemptMs": 1798728151692,
+ "generatedAt": "2026-12-31 23:04",
+ "generatedAtMs": 1798729454195,
+ "lastAttempt": "2026-12-31 23:04",
+ "lastAttemptMs": 1798729454195,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 592
+   "count": 594
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "偏多",
-  "bull": 5,
+  "overall": "中性",
+  "bull": 4,
   "bear": 3,
-  "neutral": 15,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,47 @@
    "kind": "okx"
   },
   {
+   "title": "Bitcoin Market Cap Pushes Back Over $1T -- Market Talk",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM052cVJzQmpOa01yN190eUloTVJtYzhEOXEwa0RBMmZkTC1uOUJweGFTblVoSGdyLW5nUVc2bVV3NkNYMXZDTnNQZDZyZEtiMFBRcjJXdF85RW5OeUloeWdjbFVNUVN0T0pzRXlxcFk3cWJqX2tYSWdlOEljU1AyLUc4eG5sa25SZ1BfX1JaVEpwS2lTYzJUSUFpU2hiSU5J?oc=5",
+   "time": "2026-12-31 22:59",
+   "ts": 1798729160000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+   "time": "2026-12-31 22:54",
+   "ts": 1798728885000,
+   "source": "The Block",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币这次真的死了吗？英国知名媒体对这种加密货币未来的发问",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOT18wWWJtT1V1aV9relVlWVFmOG1rTkdRcUczVHpxUzRLak1fM1IyZXhoWFNLck5vWmFCd05OLTdkVzRwMTgtakJ4MHUtNHExYjBYMV81WV9sOGRlS0tKYWhldk81LWw4S0tNWlM0ZUNBQ3dsWmFNQ0xJN2Q1MmN1bXNaMTM4YnNjcllScHU5RDhhTXktRkVtelo3eXRwX1A0b1VodTVaSXFqV1VFVWtVQmNhXzVuejd5Ti1pazVpYllLMVNEdlRnb182NlVHS1ZodnVpa1lncE1fRUpoTmtwZFZqR3A4Y0ZFeVU2aXdkdjV2S1E0RmdmdE9nNkRBM2tkdU9JZ3RYZw?oc=5",
+   "time": "2026-12-31 22:46",
+   "ts": 1798728375000,
+   "source": "Google News · WEEX",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "以太坊测试技术，以保护钱包免受量子计算机威胁",
    "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOTTNzNVdSQ0M5c1hRV3BaSTNFYTdvb1VYV1VxN1NrRGJDMEpOYTV5UTM5ejdQbFItckdaNFpadkhka0hfN0lhUTh3Qm8zM2FzQmpuVTQ5MV9DQmJBTGxDcDUwWFZ2M2dqZENiejlDUmhrZVRPekJJMlRRcW9wUGNHVUxQREVvTDA4d01Ld0poMjM1YlQ3U25ZSS1LOXo0Y190UlZnNjF3b0RrVEpaS2xfeVpaX2FqelJVa09pX294c0hjVUp5UlZoQ0ZQV25KekRqQ1U1T0dhSzk0UFVBRGtBaVlTdWh2ck9kWkZCLTRvejBBS1JiR2IybDR1bFBHYklhLWNOaWU5TlZJUmhzZzZ0eVhJUHd4LUZ5TnF0QTAwUUoxQlgwZHlQM29CNWhkaUlqbU5sWkZVYzNWbTZrMDJMd2Nrb2FDYjdLUVRfeVNLeDU3OW9YLV9LYzdSYmNqS1E?oc=5",
    "time": "2026-12-31 22:30",
    "ts": 1798727400000,
    "source": "Google News · IDNFinancials",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Anthropic 在 AI 代币市场领先 OpenAI 的优势收窄",
+   "url": "https://www.chaincatcher.com/article/2316580",
+   "time": "2026-12-31 22:15",
+   "ts": 1798726528000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -240,33 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "Bitcoin Could Struggle to Sustain Rally -- Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3lMUmNNVFl2YWFUV2FCR0FzMVV5MXVsQ3Q1b3ZWMlBBOHQwRFZKbWNTN2RhT1lHbTg5Q19EbVJBd0E1RTVaZTZYczRHVFhvVTkxYUZvQ2E2VHF2LVlYZzBGckdnVjMtLUtWa00wdEpzY2hfc0U2TURIYTBab1FrUU4wSVdDNHUtODVqd0x5b0xYT3lEZkhHbVFycUwwM3BjQ2c?oc=5",
-   "time": "2026-12-31 21:19",
-   "ts": 1798723140000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "CertiK：12 月 Web3 行业因黑客攻击造成近 1.8 亿美元损失，环比下降约 34%",
-   "url": "https://www.chaincatcher.com/article/2316567",
-   "time": "2026-12-31 21:12",
-   "ts": 1798722751000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Binance Asia 获不丹 Gelephu 正式运营牌照",
-   "url": "https://www.chaincatcher.com/article/2316565",
-   "time": "2026-12-31 21:05",
-   "ts": 1798722317000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
    "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 20:30",
@@ -282,15 +291,6 @@
    "ts": 1798712750000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
-   "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
-   "time": "2026-12-31 17:13",
-   "ts": 1798708415000,
-   "source": "The Block",
-   "judge": "中性",
    "kind": "news"
   }
  ],
