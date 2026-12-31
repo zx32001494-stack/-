@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 13:14",
- "generatedAtMs": 1798694040328,
- "lastAttempt": "2026-12-31 13:14",
- "lastAttemptMs": 1798694040328,
+ "generatedAt": "2026-12-31 13:30",
+ "generatedAtMs": 1798695048537,
+ "lastAttempt": "2026-12-31 13:30",
+ "lastAttemptMs": 1798695048537,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 616
+   "count": 612
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 5,
+  "bull": 2,
+  "bear": 4,
   "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,11 +132,47 @@
    "kind": "okx"
   },
   {
-   "title": "比特币重返5万美元 2026年仍猛挫逾40% - 财经 - 即时财经",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSRm5Bdk9LSDJrdHczMzlBbGZSRlR4TENwekY3aXg3UlNSZlEzVTAxdjlhSW05bkRMOTJDR0RWTk52SUYxa0ZKbkE2N3RQTmlYS3IxRGVHa25wclQxbzg1emNoMTlTS3c?oc=5",
+   "title": "Aave V3 以太坊链上 USDC 追踪债务下降 29%",
+   "url": "https://www.chaincatcher.com/article/2316496",
+   "time": "2026-12-31 13:25",
+   "ts": 1798694730000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "$以太坊 (ETH.CC)$$比特币 (BTC.CC)$$Strategy (MSTR.US)$ 以太币回归趋势线内、大环境逐渐修复",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNWhqMmRwRGc4cFN0TmpJOUFuNTMxZENvNTNTY3ctanFuZ0Z6UEhEalB2RWpwTnhKbUc3SkJkTk5Wc1hNZEFESmdDdmlyQzNmQVZaTHRDWXZ3YktBUjlZZUJLNUR4ZnRuZkNXaGVNTk13OU56UnAxa2ZkeXViMDYwVFd0MGZBTVQ4ZXNHTUl6V182THBFbnJVM3RWVlMwYVNKMkJWa0VwNkFsMkFUSXpoX1lwRVU?oc=5",
+   "time": "2026-12-31 13:16",
+   "ts": 1798694166000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊现货 ETF 昨日总净流入 2190 万美元，贝莱德 ETHA 净流入 5640 万美元居首",
+   "url": "https://www.chaincatcher.com/article/2316474",
+   "time": "2026-12-31 13:15",
+   "ts": 1798694102000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币重返5万美元 2026年仍猛挫逾40%",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVGpONExReW9GUi1DSXBrY2Y2X09BaklMRmdWRE5mSGhEMDBBcjdMRUpPbVh2VTFybUlRb2d5OHhoMUM0dEpwb3pQdFFKRUxBTHRrZlNfc2Z3U0pGa3c5aDdabGhHMEpGRk5WLVMxSVByYk1iYV9XVW5QeThSdHNmMFhBX1hWNlR4YldGSUtBWFNfZlZmeXNDeXA5amx2VUtsNExPZVViSnpUU3l5WjZNXzdQejFoVEpIS3didkQxSDI3Y05raWFFMTVWejd1Wl9zS0E1THpwcXQtREJLS2JJVm9ObG4yYmVtSkViT25ENWpsVW52WF80SHNOeG1kLW0zQTFiemVn?oc=5",
    "time": "2026-12-31 13:10",
-   "ts": 1798693840000,
-   "source": "Google News · Sin Chew Daily",
+   "ts": 1798693800000,
+   "source": "Google News · KLSE Screener",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+   "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-31 13:09",
+   "ts": 1798693747000,
+   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   },
@@ -146,6 +182,15 @@
    "time": "2026-12-31 13:05",
    "ts": 1798693545000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美联储鹰派转向：AI 推高通胀，2027 比特币多空激烈博弈_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XUk5feXNmN0J4b2V1NW9sT2ZKT3BkeWNZMDVDd04tOEhJSUYzeldGTmlIakdzRS05b2RLeEdzcHNOUmNEZDJiVkhMMUgzVVlCQ3dwaE83VVhoRDhGOFZwcQ?oc=5",
+   "time": "2026-12-31 13:05",
+   "ts": 1798693525000,
+   "source": "Google News · 证券之星",
    "judge": "中性",
    "kind": "news"
   },
@@ -222,42 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "RootData 数据：SOXL、SOXS、KORU 位列热门股票 ETF 成交额前三，Binance、Bitget、OKX 包揽各标的前三",
-   "url": "https://www.chaincatcher.com/article/2316478",
-   "time": "2026-12-31 11:43",
-   "ts": 1798688629000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：2026 年加密货币黑客攻击总损失超 100 亿美元，创历史新高",
-   "url": "https://www.chaincatcher.com/article/2316484",
-   "time": "2026-12-31 11:39",
-   "ts": 1798688397000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "ABRAXAS CAPITAL 提取价值$2.0865亿的比特币和以太坊在过去16 小时内，Abraxas C...",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdXZRM3RFUHdPXzdwLVctdlBybmlvVmlLNFcwRWgtcHRZbk9zSGMzQlpqY0YxREgzZ3BsWGNieDJaTktESzQ1S2pkWm5JYTNSXzI2dTAzcU5LQmpsaTRGOHdncEhlV19aSUphRzdHVWRBLU9pWGhQY0h3MWlBSGV1ZGZRRjZNX1NnQVV3LVhVZ0g5LTloUFFZYV9BclVhLWdKdUVRT1pWOWVpdEhMdC05NmpB?oc=5",
-   "time": "2026-12-31 11:37",
-   "ts": 1798688224000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Vitalik披露以太坊执行层原生后量子及AI安全账户升级提案最新进展",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOE1id0trR3pNWUpfV0lRdE1EQW9rZzRfYzFEM0JxakwwRVE5RjhCcFNzZXhqa2FvUWhfVEQ0ZFFIRmM1c3E0c255MlhHYlIyaEhwNzlpVEJRQlg0LXdIQjdkbUk2eWJ6Rmx2NWo2YU85b2VFMW5ZVkFMeVVwd280RGxqdw?oc=5",
-   "time": "2026-12-31 11:35",
-   "ts": 1798688108000,
-   "source": "Google News · CryptoRank",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
    "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 10:14",
@@ -281,15 +290,6 @@
    "time": "2026-12-31 06:31",
    "ts": 1798669862000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-31 06:19",
-   "ts": 1798669194000,
-   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   }
