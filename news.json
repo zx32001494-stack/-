@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 01:01",
- "generatedAtMs": 1798736487140,
- "lastAttempt": "2027-01-01 01:01",
- "lastAttemptMs": 1798736487140,
+ "generatedAt": "2027-01-01 01:12",
+ "generatedAtMs": 1798737172112,
+ "lastAttempt": "2027-01-01 01:12",
+ "lastAttemptMs": 1798737172112,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 0,
   "bear": 9,
-  "neutral": 13,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "比特币在60分13秒挖出20个区块，创2022年以来单小时最高出块纪录",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHFVWk40UkUyZ3l0ZU5YMmE3UzY5VXhRejdFNHlnUFI3M0N1LVRJZnQzcnF0cWRvS2k5OUNmdFUtWmVkWGJWR1FhOG91aURTTWh1cUNRVVctRDVueGZJNVhOM0xNT1JnRnJhNENyV21Nb0JuVEowWXdlMmozU1lFTUVZSWs2ZDZUa0drUWI0YzdLbkNpNFJ6bg?oc=5",
+   "time": "2027-01-01 01:05",
+   "ts": 1798736742000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
    "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
    "time": "2027-01-01 01:00",
@@ -141,8 +150,17 @@
    "kind": "news"
   },
   {
+   "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+   "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2027-01-01 00:59",
+   "ts": 1798736369000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币跌破49000美元，日内跌2.10%。",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56YU1xeThqbWNvNWh5ZnUyMmp2RmFWek1PY1BHcGpaaGFQcThFMEpIelkwWENFdE1HRi1fYU1WQm9NdGVyUG5MdzJESERnc2s?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sN09fdVpmTndveXFRMDJMeFM1azJPbndQS09sMjNyUEx6cnNLYXRPOVBkelY4UkdkcVo5M0E1VWpfUkIwd2JrdUN5UQ?oc=5",
    "time": "2027-01-01 00:51",
    "ts": 1798735915000,
    "source": "Google News · 新浪网",
@@ -213,15 +231,6 @@
    "kind": "news"
   },
   {
-   "title": "以太坊现货 ETF 昨日总净流入 2198.71 万美元，贝莱德 ETHA 净流入 5644.94 万美元居首",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRlRvRm1OMnEwUlRKcnctRHJsX0UxVXFoQ3ByOTZ2bXE4WE5reWFYV053THZlSUlHRVNLWUNwWWdpMWYtNHRnaU5SckkxeXZLQkpXOW92WTllYUVmeWZNVmlkUkxCRlJqbUxxOEVkbzgtZDdscGNQNV9selVSTG5wY3h5WQ?oc=5",
-   "time": "2026-12-31 23:36",
-   "ts": 1798731373000,
-   "source": "Google News · CryptoRank",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "美国中央司令部：2026 年已扣押近 4.75 亿美元伊朗相关加密资产，将分配给恐袭受害者",
    "url": "https://www.chaincatcher.com/article/2316597",
    "time": "2026-12-31 23:33",
@@ -280,15 +289,6 @@
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 22:10",
    "ts": 1798726218000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-   "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-31 20:30",
-   "ts": 1798720200000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
