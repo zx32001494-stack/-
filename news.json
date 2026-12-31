@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 21:41",
- "generatedAtMs": 1798724492458,
- "lastAttempt": "2026-12-31 21:41",
- "lastAttemptMs": 1798724492458,
+ "generatedAt": "2026-12-31 22:03",
+ "generatedAtMs": 1798725787229,
+ "lastAttempt": "2026-12-31 22:03",
+ "lastAttemptMs": 1798725787229,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 589
+   "count": 590
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "中性",
   "bull": 4,
-  "bear": 4,
-  "neutral": 15,
+  "bear": 5,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -141,12 +141,30 @@
    "kind": "news"
   },
   {
+   "title": "2027 年比特币价格预测汇总：渣打下调目标价至 10 万美元，CoinShares 预计为 6 万至 9 万美元",
+   "url": "https://www.chaincatcher.com/article/2316569",
+   "time": "2026-12-31 21:28",
+   "ts": 1798723688000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Bitcoin Could Struggle to Sustain Rally -- Market Talk",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3lMUmNNVFl2YWFUV2FCR0FzMVV5MXVsQ3Q1b3ZWMlBBOHQwRFZKbWNTN2RhT1lHbTg5Q19EbVJBd0E1RTVaZTZYczRHVFhvVTkxYUZvQ2E2VHF2LVlYZzBGckdnVjMtLUtWa00wdEpzY2hfc0U2TURIYTBab1FrUU4wSVdDNHUtODVqd0x5b0xYT3lEZkhHbVFycUwwM3BjQ2c?oc=5",
    "time": "2026-12-31 21:19",
    "ts": 1798723140000,
    "source": "Google News · Moomoo",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "CertiK：12 月 Web3 行业因黑客攻击造成近 1.8 亿美元损失，环比下降约 34%",
+   "url": "https://www.chaincatcher.com/article/2316567",
+   "time": "2026-12-31 21:12",
+   "ts": 1798722751000,
+   "source": "链捕手",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -246,24 +264,6 @@
    "ts": 1798714864000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "SOLAI 拟以 80 万美元出售埃塞俄比亚 55 兆瓦加密矿场 95% 股权",
-   "url": "https://www.chaincatcher.com/article/2316550",
-   "time": "2026-12-31 18:54",
-   "ts": 1798714442000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：比特币活跃地址七日均值降至 2019 年以来低位",
-   "url": "https://www.chaincatcher.com/article/2316549",
-   "time": "2026-12-31 18:33",
-   "ts": 1798713225000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
