@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 07:30",
- "generatedAtMs": 1798759845876,
- "lastAttempt": "2027-01-01 07:30",
- "lastAttemptMs": 1798759845876,
+ "generatedAt": "2027-01-01 07:40",
+ "generatedAtMs": 1798760451537,
+ "lastAttempt": "2027-01-01 07:40",
+ "lastAttemptMs": 1798760451537,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 612
+   "count": 611
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,11 +132,11 @@
    "kind": "okx"
   },
   {
-   "title": "比特币年内重挫42%，2027年恐难翻身？美联储加息、量子计算威胁挥之不去，渣打将目标价砍半",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Qc1hkcmU0WGVZZk1ienMtN3NzdkFfMC1acjZuQ3A2WXkwQ2hvb3A2SVlvQWRXWEthVnhFa0FvYmVZbHJVQmloa1RfMUhoTFl6dEQtaQ?oc=5",
-   "time": "2027-01-01 07:02",
-   "ts": 1798758143000,
-   "source": "Google News · yeeyi",
+   "title": "瑞波丰收年：银行牌照、Robinhood合作与30亿美元稳定币",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUHdsZS1XTUR3dUdNTWNVU2tJTW9ZcmpKNGNscnZUOXZZTzdzTERHOV9ZbGtWajRXUF9ONXRxSFBmTk1uRUNNSXg1bkVKR2NQTXNIUi1McjFMa0liMDJoWTFtcXRSSmtucDdfTVhHQXJUZ2Y2X0FiMmozdkFQXzg0MTRsb1BmNHZzUUw1VkJZN3czVHo0bV9tMTJfSlBKWHhtcXJpc2FWT1ZFWkNBQVRTZm1leC0wd3ZqR0hHRlVyTmpJZw?oc=5",
+   "time": "2027-01-01 07:35",
+   "ts": 1798760110000,
+   "source": "Google News · Bitcoin News",
    "judge": "中性",
    "kind": "news"
   },
@@ -186,6 +186,15 @@
    "kind": "news"
   },
   {
+   "title": "比特币年内重挫42%，2027年恐难翻身？美联储加息、量子计算威胁挥之不去，渣打将目标价砍半",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclpRODN3NW5NS2xEMi0zc1FRZEV2aExlWENlUThPRmtMdklJcDRTOVhMUFQ4ei1FcWdEYkxLSldTekE4NnB1WHBRTWl0UjZJOHNIYmZLVkttNlQyZXBNT3hWNU92aFUwaE51QzVzM0RZRldUZURJc2J5azlGaTVNV2lkOHRndGE1Mko3QTdyV0txQXNUNHhWRDdB?oc=5",
+   "time": "2027-01-01 04:45",
+   "ts": 1798749900000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Adam Back：比特币持有者应使用P-521和SHRINCS",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa0tDN0F3enB6SEs0LW9ma2NXSDFWX0taeThITjdvVHk1RENmLTBqQkJwTGZOdnZIeTVUd3pEbzZESG8yR0NhR2tDVG42Q0hfaVJWN0dZLVdrTVZOcnhMNk00OXZlVzQ2V05qSnItd1RwRGtHLWtYcEFpSWdRcXRoWXpHbDJyeUY4UTZKZTFGR1pVNTg?oc=5",
    "time": "2027-01-01 04:45",
@@ -219,15 +228,6 @@
    "ts": 1798749017000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin 钱包 Bither 将于1月1日停止运营，原因涉及 SPV 局限性",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaWltRkNKaUd0T3BPUHhDMlN5X2drX1kxVXVLVjlTbVNFdnJtZ09DSjlDdThEUzBpN0lXTjFVaEdpb0h1MXYzZ1VvTGhGakhkSTZnVGFSaUpnWERXVGtrWE5Vay1TU0JmaXBZUXpLRGw5SGQycE5UWW53UXcxQzZKYXZzT2lINUt2RU9fNUVLbGliZDU4?oc=5",
-   "time": "2027-01-01 04:00",
-   "ts": 1798747200000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
    "kind": "news"
   },
   {
