@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 16:47",
- "generatedAtMs": 1798706875563,
- "lastAttempt": "2026-12-31 16:47",
- "lastAttemptMs": 1798706875563,
+ "generatedAt": "2026-12-31 17:04",
+ "generatedAtMs": 1798707894598,
+ "lastAttempt": "2026-12-31 17:04",
+ "lastAttemptMs": 1798707894598,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 601
+   "count": 600
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
+  "overall": "偏多",
   "bull": 4,
-  "bear": 3,
-  "neutral": 16,
+  "bear": 2,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -138,6 +138,15 @@
    "ts": 1798706742000,
    "source": "Google News · 同花顺财经",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "从挖比特币到出租AI算力，IREN(IREN.US)何时能为股东“挖出”自由现金流？_全球市场_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZVWRNUXUyOHJ0RDZLaEw2Ny1BWEhsUUNHY09FR2MzS3lXMGRSN1E4YUVUUXhoYk9raExOOEYxVzl1eF9EQUlMbEhQUldkWHJvUlFKdm51T1JyUmdZUm5FUA?oc=5",
+   "time": "2026-12-31 16:41",
+   "ts": 1798706466000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -255,15 +264,6 @@
    "ts": 1798701716000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "FlashMall 交易合约遭漏洞利用，损失约 14.37 万美元",
-   "url": "https://www.chaincatcher.com/article/2316516",
-   "time": "2026-12-31 15:11",
-   "ts": 1798701097000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
