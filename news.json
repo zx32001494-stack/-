@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 00:32",
- "generatedAtMs": 1798734735959,
- "lastAttempt": "2027-01-01 00:32",
- "lastAttemptMs": 1798734735959,
+ "generatedAt": "2027-01-01 00:42",
+ "generatedAtMs": 1798735340169,
+ "lastAttempt": "2027-01-01 00:42",
+ "lastAttemptMs": 1798735340169,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 601
+   "count": 604
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 9,
+  "bull": 0,
+  "bear": 10,
   "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,12 +132,39 @@
    "kind": "okx"
   },
   {
+   "title": "数据：ETH 跌破 1600 美元",
+   "url": "https://www.chaincatcher.com/article/2316603",
+   "time": "2027-01-01 00:07",
+   "ts": 1798733275000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：比特币矿工约 60 分钟内挖出 20 个区块，远超 10 分钟出块均值",
+   "url": "https://www.chaincatcher.com/article/2316602",
+   "time": "2027-01-01 00:05",
+   "ts": 1798733158000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "“新年大屠杀”：债市崩盘拖累比特币，因特朗普批准铜关税并考虑打击伊朗",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSzYtMUtTNF9zcWpMb3NTQjR1ZkZQMnBMdTVFNVlRVHZiQzZubEJ3M3dWaHV1N2FMY3hUMHA5bFFuU0YwR3o3Mk1TdzloMVpJVjlRWjZlMWE0RVI3MVgtR1FxN3F2aXl5MGVJRHp0cF81WE15aGN3ODJZWk9HamRjYy1zYUVfT1ctM2xZaDBxWjNJSjhsNEtLUWszTHMwZDBOQVJyVV9RZHZLQTg?oc=5",
    "time": "2027-01-01 00:02",
    "ts": 1798732966000,
    "source": "Google News · Moomoo",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Eleanor Terrett：CFTC 就股票永续合约争议提出上诉",
+   "url": "https://www.chaincatcher.com/article/2316601",
+   "time": "2027-01-01 00:00",
+   "ts": 1798732846000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -156,24 +183,6 @@
    "ts": 1798731809000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026年最大加密货币盗窃案，币安创纪录63亿美元损失居首",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTkgyLVNJTFRqX0xnTk5nZjUwVFREQzkxQklUS0YxQ0k3LUVYSE5FbjA4VllJRDZyWWU2ellzSVc0YUFoc19tTXUxMDBjU1BDZlIxS0ZMeXp2M3R1YkJ2Si1NU3BfUHlPV2xaNkdDekNzM293NzNxOTl5VXM3YzYxTW4yU2d5a0s5OGhmRHB3dmFPRElGb2Q3LXBsdnBnVHhMdXRJTFNYcWI2ZUM1TmJjbVlrMkJEOVVQYmpURTBlZnNaQW1oMVdidA?oc=5",
-   "time": "2026-12-31 23:39",
-   "ts": 1798731559000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊现货 ETF 昨日总净流入 2198.71 万美元，贝莱德 ETHA 净流入 5644.94 万美元居首",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRlRvRm1OMnEwUlRKcnctRHJsX0UxVXFoQ3ByOTZ2bXE4WE5reWFYV053THZlSUlHRVNLWUNwWWdpMWYtNHRnaU5SckkxeXZLQkpXOW92WTllYUVmeWZNVmlkUkxCRlJqbUxxOEVkbzgtZDdscGNQNV9selVSTG5wY3h5WQ?oc=5",
-   "time": "2026-12-31 23:36",
-   "ts": 1798731373000,
-   "source": "Google News · CryptoRank",
-   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -245,15 +254,6 @@
    "time": "2026-12-31 22:59",
    "ts": 1798729160000,
    "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Lido 发布以太坊后量子验证者密钥生成工具 pqkeygen 早期版本",
-   "url": "https://www.chaincatcher.com/article/2316589",
-   "time": "2026-12-31 22:56",
-   "ts": 1798728981000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
