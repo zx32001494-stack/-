@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 01:26",
- "generatedAtMs": 1798737965426,
- "lastAttempt": "2027-01-01 01:26",
- "lastAttemptMs": 1798737965426,
+ "generatedAt": "2027-01-01 01:44",
+ "generatedAtMs": 1798739081963,
+ "lastAttempt": "2027-01-01 01:44",
+ "lastAttemptMs": 1798739081963,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 606
+   "count": 607
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 8,
-  "neutral": 15,
+  "bear": 9,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "抗量子安全方案初现共识，比特币2026年收官日短暂重返5万美元关口",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93dzRIckVscF9jbndBcDdFOVJjenVEamNwcTl2bExPRGR5dHF2dURuUVVDWUZXbHlqRkktNHFWUFlMVDZBaktMTm5OSFN6cEt5?oc=5",
+   "time": "2027-01-01 01:33",
+   "ts": 1798738426000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+   "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2027-01-01 01:32",
+   "ts": 1798738321000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin in 2027 Could Rise to Potential High of $99k, CryptoQuant Says -- Market Talk",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONW15VTI3OVNIQzdza0xVZUtrU2xJYnJLVXB2SFcwQ0RhTjNSYTdGa2RPY19zNmcxTjk2S2NFbG5qYjJBQzFtNk81eDBtWDdfVXhFcUFRQURiWWdFRzlDcHF3cDc4MjY1WnRHdDlzWHBNWGI3cWhGVnZZMFp6TUtDS2hraG85eXFld2dZaXVqX3VCaGwwM29HYnRJWDhpRzN5NXc?oc=5",
+   "time": "2027-01-01 01:24",
+   "ts": 1798737840000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "塞勒2140比特币预测：中本聪储备完好，最后比特币挖出，网络更强",
@@ -258,39 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "数据：贝莱德再度向 Coinbase Prime 转移逾 3.24 万枚 ETH，约合 5317 万美元",
-   "url": "https://www.chaincatcher.com/article/2316599",
-   "time": "2026-12-31 23:43",
-   "ts": 1798731809000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国中央司令部：2026 年已扣押近 4.75 亿美元伊朗相关加密资产，将分配给恐袭受害者",
-   "url": "https://www.chaincatcher.com/article/2316597",
-   "time": "2026-12-31 23:33",
-   "ts": 1798731230000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
    "time": "2026-12-31 22:54",
    "ts": 1798728885000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-31 22:10",
-   "ts": 1798726218000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
