@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 04:59",
- "generatedAtMs": 1798750746940,
- "lastAttempt": "2027-01-01 04:59",
- "lastAttemptMs": 1798750746940,
+ "generatedAt": "2027-01-01 05:16",
+ "generatedAtMs": 1798751818983,
+ "lastAttempt": "2027-01-01 05:16",
+ "lastAttemptMs": 1798751818983,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 4,
-  "neutral": 18,
+  "bear": 5,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -134,8 +134,8 @@
   {
    "title": "比特币年内重挫42%，2027年恐难翻身？美联储加息、量子计算威胁挥之不去，渣打将目标价砍半",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclpRODN3NW5NS2xEMi0zc1FRZEV2aExlWENlUThPRmtMdklJcDRTOVhMUFQ4ei1FcWdEYkxLSldTekE4NnB1WHBRTWl0UjZJOHNIYmZLVkttNlQyZXBNT3hWNU92aFUwaE51QzVzM0RZRldUZURJc2J5azlGaTVNV2lkOHRndGE1Mko3QTdyV0txQXNUNHhWRDdB?oc=5",
-   "time": "2027-01-01 04:48",
-   "ts": 1798750081000,
+   "time": "2027-01-01 04:45",
+   "ts": 1798749900000,
    "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
@@ -150,12 +150,30 @@
    "kind": "news"
   },
   {
+   "title": "美国立法草案拟将链上 DNS 导入直接路由至 ENSv2",
+   "url": "https://www.chaincatcher.com/article/2316618",
+   "time": "2027-01-01 04:35",
+   "ts": 1798749325000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Want to Invest in 2026's Losers? Consider Gold, Bitcoin, Bonds, Natural Gas. -- Barrons.com",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTg1LWtlM1hwTnduVmYtV1FSc2hWODFKdXFOM01oN0tlY0toUEMtT3E5SnJUV1R6ZnhaY0pFS2NXXzFodGxtNlNYMVhDWF9Fc3ltY2FVMTI3Z2dBU0d1cllKWDFOQUNpREt3LXRTUUVyMHFOZTEtcmp6LS1Rdk1LbG1vOVB0ZkdTV3NMd3lkVjhpcld2RHNZSw?oc=5",
    "time": "2027-01-01 04:34",
    "ts": 1798749267000,
    "source": "Google News · 富途牛牛",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：多个代币出现冲高回落，REQ 等触及今日新低",
+   "url": "https://www.chaincatcher.com/article/2316617",
+   "time": "2027-01-01 04:30",
+   "ts": 1798749017000,
+   "source": "链捕手",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -264,24 +282,6 @@
    "ts": 1798739513000,
    "source": "Google News · Moomoo",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin in 2027 Could Rise to Potential High of $99k, CryptoQuant Says -- Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTFlTT21WZ0tmM1pFb0dRNjFsazdtSTdXX1plTUNWR1V1OXVwUU10dlluR21EeDFUY1JsekxDVlZvXzQ3X3JxczBENUNlM2N0eG1HbHZqV2lGRnRqMHlONWZIVDlTRnQzUzFTUkxCcVhqT0NUWFYtbGJnLVd4Y1dSTjRwbW5wMTYtcll0UXNNazhwVXp0T1E?oc=5",
-   "time": "2027-01-01 01:33",
-   "ts": 1798738428000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "抗量子安全方案初现共识，比特币2026年收官日短暂重返5万美元关口",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93dzRIckVscF9jbndBcDdFOVJjenVEamNwcTl2bExPRGR5dHF2dURuUVVDWUZXbHlqRkktNHFWUFlMVDZBaktMTm5OSFN6cEt5?oc=5",
-   "time": "2027-01-01 01:33",
-   "ts": 1798738426000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
    "kind": "news"
   },
   {
