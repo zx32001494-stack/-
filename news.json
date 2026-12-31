@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 05:57",
- "generatedAtMs": 1798754278659,
- "lastAttempt": "2027-01-01 05:57",
- "lastAttemptMs": 1798754278659,
+ "generatedAt": "2027-01-01 06:11",
+ "generatedAtMs": 1798755094194,
+ "lastAttempt": "2027-01-01 06:11",
+ "lastAttemptMs": 1798755094194,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -204,11 +204,11 @@
    "kind": "news"
   },
   {
-   "title": "Bitcoin 钱包 Bither 将于1月1日停止运营，原因涉及 SPV 局限性",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaWltRkNKaUd0T3BPUHhDMlN5X2drX1kxVXVLVjlTbVNFdnJtZ09DSjlDdThEUzBpN0lXTjFVaEdpb0h1MXYzZ1VvTGhGakhkSTZnVGFSaUpnWERXVGtrWE5Vay1TU0JmaXBZUXpLRGw5SGQycE5UWW53UXcxQzZKYXZzT2lINUt2RU9fNUVLbGliZDU4?oc=5",
-   "time": "2027-01-01 04:00",
-   "ts": 1798747200000,
-   "source": "Google News · CoinMarketCap",
+   "title": "美联储会议纪要暗示将加息，比特币需求走弱",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNi1PSm1WY3FwMDJieGlOOTViOFdvYWxEdmdRYzJuTHdEdElVVzZyLVlRSGVTWHpjamZjYS1sRVBZUThuNko2bUdvcnMzSERyeFp3Tlg5UU5EenNkdkZCZDJYYzBqeTRGN3NXOEp1amI5bWNZaFc2c1A0UTZGbnlmTWV0UQ?oc=5",
+   "time": "2027-01-01 03:46",
+   "ts": 1798746405000,
+   "source": "Google News · Cryptopolitan",
    "judge": "中性",
    "kind": "news"
   },
