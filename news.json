@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 09:03",
- "generatedAtMs": 1798679002197,
- "lastAttempt": "2026-12-31 09:03",
- "lastAttemptMs": 1798679002197,
+ "generatedAt": "2026-12-31 09:13",
+ "generatedAtMs": 1798679616952,
+ "lastAttempt": "2026-12-31 09:13",
+ "lastAttemptMs": 1798679616952,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 619
+   "count": 618
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 2,
-  "bear": 5,
+  "overall": "中性",
+  "bull": 3,
+  "bear": 4,
   "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "美股夜盘：比特币回升至51000美元 加密货币概念股Strategy、BMNR升7%",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNblM0MUNNN1c5NWF1YVNzTm1LSkU5VHpOQlBnTDBwaUNRbWFzdEZ1dlpzQlNzNDMyVFY5TXk1NDdIdHExYTZETDlOSVM0V0t1UkF0QWR6VzlUZ3UycFQyS2tOQzQtWEJXaXI5MGVodzhXaDBUR1pka1NxMkpkUzVKM0tCTTNMME1zQzM4R0VKVmhUMWpkQUNwU1NYMDlCVnY5TXRWM3NwdVRuMWJMaUpj?oc=5",
+   "time": "2026-12-31 09:07",
+   "ts": 1798679255000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "伊朗将加密货币交易监管权集中至央行：交易所须取得央行牌照",
+   "url": "https://www.chaincatcher.com/article/2316437",
+   "time": "2026-12-31 09:05",
+   "ts": 1798679157000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊未经审计的后量子签名功能已上线主网，单次使用消耗超 57 万 Gas",
+   "url": "https://www.chaincatcher.com/article/2316435",
+   "time": "2026-12-31 09:02",
+   "ts": 1798678976000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：ETH 突破 1650 美元",
+   "url": "https://www.chaincatcher.com/article/2316434",
+   "time": "2026-12-31 09:00",
+   "ts": 1798678828000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Minswap 流动性挖矿钱包遭攻击：平台暂停交易以防止攻击者抛售代币",
    "url": "https://www.chaincatcher.com/article/2316432",
    "time": "2026-12-31 08:58",
@@ -147,6 +183,15 @@
    "ts": 1798678624000,
    "source": "链捕手",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "黄金白银直线跳水，国际油价走势分化，比特币升破50000美元",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnlxdVI5M0VUS1cwc2xrRUlPYnVaTHdHdWN1a3NSRDRkY0ctR0JHcU1VVWZVR2xRWk9Yc3VQZkY2Q0R3UTdyLVBpUGZSaGJub0QwQTF6aWpubUdHV0JFWDZDU1ZQTXNQcmlxTVhmR0J4MXFSdGk5N21WSXdiRkFxbk1GQS1JN1MzYUVRMg?oc=5",
+   "time": "2026-12-31 08:53",
+   "ts": 1798678380000,
+   "source": "Google News · 21财经",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -210,51 +255,6 @@
    "ts": 1798675601000,
    "source": "Google News · 证券之星",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "研究人员称：AI辅助攻击削弱比特币拟采用的P-521曲线",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JeDFxVGxJcXlVYU9fUkd2ZTJsbE9OXzdmdDlBNDgyWWUzLTEtNUZkOWpQMlN1R3o4WTl0V3B3SHoxa3pVTTZCbVlvVFVqVW45NGNBQW1GMnJYNW5qM24wbG9PUEdqUkx4blluY3YteUhyYktWbGhRS3IwZ1U?oc=5",
-   "time": "2026-12-31 08:03",
-   "ts": 1798675404000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币为何早早陷入“中年危机”？",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa3gzZ01DYmRBeGxGNGI1QktqRVdMQ21ZMkV3OUlfNVZJVGM4NnR2ZGd0eHRfbEU0Y2lJUXNaMkcwaXNDaHlJWU9qek5CWl8zcVU1LUNsRWVoV2VpVVpQSk1nOGV1UGozR1d0UDZVQ19nX1VDc3did3BTdXFwbm43X1pHN3VKdXZsUkJ3NTZOVmk5VnZQakVKOWdOcFdVc3BxczQyNnVya3ZMeEl6ZHhhaWkzX2tyN2h4OHNteG5FUW1nVEdnYWp0OHBMdTkyR25kdFp6X1d6S3hCNXlvMzhUbmVwT1Uxa25aXzRV?oc=5",
-   "time": "2026-12-31 08:03",
-   "ts": 1798675380000,
-   "source": "Google News · 华尔街日报中文网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Binance 现货 BTC 在 49,888 美元挂出约 748.32 万美元买单，距现价约 0.30%",
-   "url": "https://www.chaincatcher.com/article/2316416",
-   "time": "2026-12-31 08:00",
-   "ts": 1798675235000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "早报｜比特币过去 24 小时上涨 4%；CEX.IO 检测到异常活动后暂停提现",
-   "url": "https://www.chaincatcher.com/article/2316415",
-   "time": "2026-12-31 08:00",
-   "ts": 1798675210000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 突破 1600 美元",
-   "url": "https://www.chaincatcher.com/article/2316413",
-   "time": "2026-12-31 07:56",
-   "ts": 1798674991000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
