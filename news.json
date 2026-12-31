@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 01:12",
- "generatedAtMs": 1798737172112,
- "lastAttempt": "2027-01-01 01:12",
- "lastAttemptMs": 1798737172112,
+ "generatedAt": "2027-01-01 01:26",
+ "generatedAtMs": 1798737965426,
+ "lastAttempt": "2027-01-01 01:26",
+ "lastAttemptMs": 1798737965426,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 604
+   "count": 606
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 9,
-  "neutral": 14,
+  "bear": 8,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "塞勒2140比特币预测：中本聪储备完好，最后比特币挖出，网络更强",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUXBZdW1ZRURZZm0wMnhMRzNnN1BXYnVSd24wN2hqRVBFUDNYelp6OUhUQjlmcWpkajBURGpCTFNXNWdWc1FtMXhjRW52RzMtblpvRjN1TXRKNE9EdnZoblRJXzhpcjhTNHhJbjhzdkpBNHlyQ1ZpbHVmS0N0eXRScDJtMTNqcEdGbE9FZG9RQ2ZKVDcySjhGb0kzMk5yQkRjaE9JOFhqR1dzRkc4Z0RKN1NLNldBWHE2dnJ1QXJBVmRNSHlnbkhyTWxqUlJTak9LWHFlVTRn?oc=5",
+   "time": "2027-01-01 01:21",
+   "ts": 1798737663000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊计划在赫戈塔升级后禁止新增0x00验证者",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT3pxWmlBb01nam5aT0VISVYyTzFueGZWUmVlcmdEUWRXc0pJS1B3WDdHSHN6b2JQYWExajZlZTB4TV9kWDBEUThqUURkOXlJZ1dFRVVGMlNHcXhhZlYxRnFYSTNxX3ZmLVdjRUNId2FjMGFIXzVFbE1md1ZFeVNSTE5Udk5pdWhtVUlDbDdPc1MzY0RMekJrYWhES28zNTFtZkhVaUxhdEJoSWN6MVUxTGx1SENYdGN4Y2VPdWNlNzFtZTVW?oc=5",
+   "time": "2027-01-01 01:16",
+   "ts": 1798737402000,
+   "source": "Google News · WEEX",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币在60分13秒挖出20个区块，创2022年以来单小时最高出块纪录",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHFVWk40UkUyZ3l0ZU5YMmE3UzY5VXhRejdFNHlnUFI3M0N1LVRJZnQzcnF0cWRvS2k5OUNmdFUtWmVkWGJWR1FhOG91aURTTWh1cUNRVVctRDVueGZJNVhOM0xNT1JnRnJhNENyV21Nb0JuVEowWXdlMmozU1lFTUVZSWs2ZDZUa0drUWI0YzdLbkNpNFJ6bg?oc=5",
    "time": "2027-01-01 01:05",
@@ -165,6 +183,24 @@
    "ts": 1798735915000,
    "source": "Google News · 新浪网",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 跌破 49000 美元",
+   "url": "https://www.chaincatcher.com/article/2316606",
+   "time": "2027-01-01 00:51",
+   "ts": 1798735888000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "2026年美国加密货币监管十大进展",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmFZakdEVU1jd3JwUmR5eVlNYmZPMklsak0wamhPaHh0OWl4V2hzWXN5em9OUnpyXzZGbkFEYW5UdWk4bmxmMGdJelotejR0d2tmNzJBT20wa2oxUU94b2wzUzJOUWVoR2pSMnU3cGV0MHVtQmxPcV9Hc3RtZW5wOS1uY19PSVI3MWRWMnRGVU9BZC1mNWNtWTZlOVMzaW9yNWhuMXV4eTFTdTg?oc=5",
+   "time": "2027-01-01 00:16",
+   "ts": 1798733805000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -237,42 +273,6 @@
    "ts": 1798731230000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "白宫高级顾问哈塞特：正建议转向后量子加密，网络安全风险已低于 Mythos 初现时",
-   "url": "https://www.chaincatcher.com/article/2316595",
-   "time": "2026-12-31 23:26",
-   "ts": 1798730814000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "慢雾：ARESHIELD 因合约缺乏访问控制遭攻击，用户授权资金面临风险",
-   "url": "https://www.chaincatcher.com/article/2316594",
-   "time": "2026-12-31 23:26",
-   "ts": 1798730810000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Adam Back：建议比特币采用 P-521 及 SHRINCS 抗量子后备方案，以保障长期资产安全",
-   "url": "https://www.chaincatcher.com/article/2316593",
-   "time": "2026-12-31 23:18",
-   "ts": 1798730316000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币ETF净流出73亿美元，料将迎来首个年度净流出",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVlA3b2hrQWRvN1FrWDdXbjVOemJWelZHSk1fZjQyVTRwTFNUZDdkX1daM0VRWTBBbXBkQl9icUxfUUJzaVg5X0RvMml2VEs4MFlIaG5Ma0dmRUU2RzJQSWhfdDExSGFrYU43NnRoRENhcDVhSjBrWVFXQmRseGJnM1JCLUhPdDhSbTFWREVKMA?oc=5",
-   "time": "2026-12-31 23:15",
-   "ts": 1798730100000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏空",
    "kind": "news"
   },
   {
