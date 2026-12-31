@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 22:24",
- "generatedAtMs": 1798727051482,
- "lastAttempt": "2026-12-31 22:24",
- "lastAttemptMs": 1798727051482,
+ "generatedAt": "2026-12-31 22:42",
+ "generatedAtMs": 1798728151692,
+ "lastAttempt": "2026-12-31 22:42",
+ "lastAttemptMs": 1798728151692,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 591
+   "count": 592
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
-  "bear": 4,
-  "neutral": 16,
+  "overall": "偏多",
+  "bull": 5,
+  "bear": 3,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,47 @@
    "kind": "okx"
   },
   {
+   "title": "以太坊测试技术，以保护钱包免受量子计算机威胁",
+   "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOTTNzNVdSQ0M5c1hRV3BaSTNFYTdvb1VYV1VxN1NrRGJDMEpOYTV5UTM5ejdQbFItckdaNFpadkhka0hfN0lhUTh3Qm8zM2FzQmpuVTQ5MV9DQmJBTGxDcDUwWFZ2M2dqZENiejlDUmhrZVRPekJJMlRRcW9wUGNHVUxQREVvTDA4d01Ld0poMjM1YlQ3U25ZSS1LOXo0Y190UlZnNjF3b0RrVEpaS2xfeVpaX2FqelJVa09pX294c0hjVUp5UlZoQ0ZQV25KekRqQ1U1T0dhSzk0UFVBRGtBaVlTdWh2ck9kWkZCLTRvejBBS1JiR2IybDR1bFBHYklhLWNOaWU5TlZJUmhzZzZ0eVhJUHd4LUZ5TnF0QTAwUUoxQlgwZHlQM29CNWhkaUlqbU5sWkZVYzNWbTZrMDJMd2Nrb2FDYjdLUVRfeVNLeDU3OW9YLV9LYzdSYmNqS1E?oc=5",
+   "time": "2026-12-31 22:30",
+   "ts": 1798727400000,
+   "source": "Google News · IDNFinancials",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币价格突破51,000美元，Zcash重返1,000美元上方",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUU3RWNWc25iUWtpdHIwdmJ3TWJOR29uaU5WME1Ic3lMbXBwbXM5TE9VcVlQbHA4WTBFTExEUUY2OFlGQTNncUg3OUxHUm1KbXZVOTZTWkYxdWx4R3RPWHA3WmVTTnVPUnRXUmlldmxVTEVnOEk0ajZkWl9BckphdVlVMjlWWVRCYmROa1NXUQ?oc=5",
+   "time": "2026-12-31 22:15",
+   "ts": 1798726500000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 22:10",
    "ts": 1798726218000,
    "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "MegaETH 宣布收购由前 HRT 成员等创立的 DeFi 团队",
+   "url": "https://www.chaincatcher.com/article/2316579",
+   "time": "2026-12-31 22:09",
+   "ts": 1798726196000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin News：哈萨克斯坦战略挖矿项目矿工获受监管电力",
+   "url": "https://www.chaincatcher.com/article/2316578",
+   "time": "2026-12-31 22:04",
+   "ts": 1798725891000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -155,6 +191,24 @@
    "time": "2026-12-31 22:01",
    "ts": 1798725692000,
    "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "TON Strategy 将于 2027 年 1 月 22 日至 5 月 15 日期间进行股票回购",
+   "url": "https://www.chaincatcher.com/article/2316576",
+   "time": "2026-12-31 21:57",
+   "ts": 1798725450000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "赵长鹏调侃：今年剩下的时间里不会再买入加密货币",
+   "url": "https://www.chaincatcher.com/article/2316574",
+   "time": "2026-12-31 21:54",
+   "ts": 1798725279000,
+   "source": "链捕手",
    "judge": "偏多",
    "kind": "news"
   },
@@ -213,65 +267,11 @@
    "kind": "news"
   },
   {
-   "title": "Wall Street's Bitcoin Bulls Whiffed in 2026 -- WSJ",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUVBKekpOS20xR1lCaV8ydl9IaUNZbUJvdEs1TmlOaFN3NWMxWjFOMUpIeS1VZDEwWXRrc3laNEVrU0U3OEh3XzNmMG14amJQZEhpTjNUS0N4am9CZGdPZ2loYUFDS2UtSzAyQURoMW1NWnF2Z2k4eExFMnZBbWVQRmFNRkttWFd0azJ3dXo3cWM?oc=5",
-   "time": "2026-12-31 21:00",
-   "ts": 1798722000000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "午夜前卖出比特币，荷兰持有者若在1月买回，可能毫无税务收益",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYllHRXBja2U1SXRTLUQxV2Q4b25ONnVCVGVBN0diZjlleUEtNGpPVjJSU1B4N0hxRnVmc05BTjg0T1g5VzByWW1vaVBXYzZwT200MzFjN1hZaG1mS1g1OE9uLTVXVE9QLWVoNjlwcGg5RU54anBHYjBXa05qc0pzazRMRDg0X2txXzVqNnZ1NHNKX2pFWDkwc092ejhQaHZmemlYd0pwTTZHRFJsTzJqQ0F6Qm9JZGVJbGVYSFM1clZFZ1M1akNsVjkzMUhWM09CODRTUkpaS2k3cmFZYkNLYU15M01mZDhLRWc?oc=5",
-   "time": "2026-12-31 20:49",
-   "ts": 1798721396000,
-   "source": "Google News · WEEX",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "拉脱维亚争夺加密牌照枢纽地位，波兰因 MiCA 陷入僵局",
-   "url": "https://www.chaincatcher.com/article/2316563",
-   "time": "2026-12-31 20:35",
-   "ts": 1798720526000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
    "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 20:30",
    "ts": 1798720200000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "年末惊天反弹！比特币突然大涨重返5万，背后发生了什么？",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VWng0UUc1Y2FieUJSZFdWZ2VUYWlTSm9jOFRJem13XzE3R1Z2aUdabERpZXd1MWY4QWhTVmZTeGRhb3lsUURqY1dMU0p3d0JfUmhFRFhhbGMwVFkzdkJveDVDWjZsNUgzcURpdkhISDFPN3l0ZE83Zg?oc=5",
-   "time": "2026-12-31 20:22",
-   "ts": 1798719726000,
-   "source": "Google News · FX168财经",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget 谢家印：托管与交易分离后，交易所靠什么竞争？",
-   "url": "https://www.chaincatcher.com/article/2316559",
-   "time": "2026-12-31 20:18",
-   "ts": 1798719502000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "哈尔·芬尼16年前提出比特币银行构想：可发行兑换BTC的数字货币",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLUtCMjU4RXc1NWV2d3Z5RzNwdG1McVhVc2FuODZ4U01WalNwT1dPRVZmVXhndVFmUlNQRGRBdVV6WkZ3UkhPWmZfT0pXcGoxNlM3UU10Nm4ycDBkbVVhcUE1ejl2VHIxcl9XSkdVN3Ywblk2VjBCaDM0NDduWHJDU0hDMUJhN2tkQ0lTRVJzcEhjSGxxSzhRdQ?oc=5",
-   "time": "2026-12-31 20:03",
-   "ts": 1798718588000,
-   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   },
