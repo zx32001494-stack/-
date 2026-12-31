@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 12:59",
- "generatedAtMs": 1798693140613,
- "lastAttempt": "2026-12-31 12:59",
- "lastAttemptMs": 1798693140613,
+ "generatedAt": "2026-12-31 13:14",
+ "generatedAtMs": 1798694040328,
+ "lastAttempt": "2026-12-31 13:14",
+ "lastAttemptMs": 1798694040328,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 617
+   "count": 616
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 7,
-  "neutral": 13,
+  "bear": 5,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "比特币重返5万美元 2026年仍猛挫逾40% - 财经 - 即时财经",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSRm5Bdk9LSDJrdHczMzlBbGZSRlR4TENwekY3aXg3UlNSZlEzVTAxdjlhSW05bkRMOTJDR0RWTk52SUYxa0ZKbkE2N3RQTmlYS3IxRGVHa25wclQxbzg1emNoMTlTS3c?oc=5",
+   "time": "2026-12-31 13:10",
+   "ts": 1798693840000,
+   "source": "Google News · Sin Chew Daily",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "柬埔寨拘留一名朝鲜男子，涉逾 12 亿美元加密货币诈骗及洗钱",
+   "url": "https://www.chaincatcher.com/article/2316495",
+   "time": "2026-12-31 13:05",
+   "ts": 1798693545000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：某地址 1 小时前抛售 2000 枚 ETH，价值 328 万美元，实质性亏损 80.4 万美元",
    "url": "https://www.chaincatcher.com/article/2316493",
    "time": "2026-12-31 12:46",
@@ -146,6 +164,15 @@
    "time": "2026-12-31 12:20",
    "ts": 1798690820000,
    "source": "Google News · 星島頭條",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币开发者发布三项Waystone量子升级BIP草案",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUngtQkRpbFc4ay1tcTBpWkkzaDkyQzl0TjRrbEY5UEhVYnIybDZkZ3YtZUVURDItREw4MktSUWNtQV82cE0yNmxXN3FMZ2NhRUg3enpyNGdRNHg2MXJ5RERZYjk4Um1EOVJNVXM1YkdoQk9aRzVLa3hoOHNISEN1WmZYQ0hDX2s?oc=5",
+   "time": "2026-12-31 12:07",
+   "ts": 1798690037000,
+   "source": "Google News · Cryptopolitan",
    "judge": "中性",
    "kind": "news"
   },
@@ -227,33 +254,6 @@
    "time": "2026-12-31 11:35",
    "ts": 1798688108000,
    "source": "Google News · CryptoRank",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "超12万人爆仓！比特币，升破51000美元",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeGhSY0VJZnVLVk82enRTNHlsUFZJYlVJamp3M29sYjJNMFlzWWxFZEpDal92N1BWMkdpNE14R0tEbnFBbDdicmRSSjl4eHp4bFktUkxCZWJKS0pvZ01wVzlnVVRTMDZaSzZhR2JYTVo1a3l0cl9XMkZRbmR5M0ZOeFdZM2JSMmFB?oc=5",
-   "time": "2026-12-31 11:21",
-   "ts": 1798687266000,
-   "source": "Google News · 搜狐网",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美国机构警告 AI 或削弱互联网加密，呼吁加快迁移",
-   "url": "https://www.chaincatcher.com/article/2316477",
-   "time": "2026-12-31 11:05",
-   "ts": 1798686314000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "对冲基金撤离92％，加密市场旧引擎熄火了- 科技商业",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5idnkxTUI1RG1LR1lSajF1WEszNjlJM0tORXQ2MTJUMW5WLXQ0dmJ4RHpqdWxnT19XdGc1Ql9ELXRMejdoaHFEclRicm5mTWZ1OFZseWNCQzRkQ3hu?oc=5",
-   "time": "2026-12-31 11:03",
-   "ts": 1798686206000,
-   "source": "Google News · BT财经",
    "judge": "中性",
    "kind": "news"
   },
