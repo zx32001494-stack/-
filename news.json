@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 14:16",
- "generatedAtMs": 1798697775620,
- "lastAttempt": "2026-12-31 14:16",
- "lastAttemptMs": 1798697775620,
+ "generatedAt": "2026-12-31 14:31",
+ "generatedAtMs": 1798698705071,
+ "lastAttempt": "2026-12-31 14:31",
+ "lastAttemptMs": 1798698705071,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 610
+   "count": 611
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -36,11 +36,20 @@
   "overall": "偏多",
   "bull": 4,
   "bear": 1,
-  "neutral": 16,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
+  {
+   "title": "欧易关于 USDT Spark (X Layer 网络) 链上赚币活动延长公告",
+   "url": "https://www.okx.com/zh-hans/help/onchain-earns-usdt-spark-x-layer-reward-campaign-extended",
+   "time": "2026-12-31 14:25",
+   "ts": 1798698329059,
+   "source": "OKX 公告 · 赚币借贷",
+   "judge": "中性",
+   "kind": "okx"
+  },
   {
    "title": "欧易关于 SOPH、LRC 现货下线的公告",
    "url": "https://www.okx.com/zh-hans/help/okx-to-delist-soph-and-lrc-spot-trading-pairs",
@@ -123,13 +132,31 @@
    "kind": "okx"
   },
   {
-   "title": "关于 Butter Network 安全事件的声明",
-   "url": "https://www.okx.com/zh-hans/help/statement-on-the-butter-network-security-incident",
-   "time": "2026-12-25 12:44",
-   "ts": 1798173867346,
-   "source": "OKX 公告 · Web3",
+   "title": "2026 稳定币支付投融资全景",
+   "url": "https://www.chaincatcher.com/article/2316503",
+   "time": "2026-12-31 14:26",
+   "ts": 1798698406000,
+   "source": "链捕手",
    "judge": "中性",
-   "kind": "okx"
+   "kind": "news"
+  },
+  {
+   "title": "比特币重回5万，“抗量子联盟”主导26年最后一天的加密行情",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1B4LURweEgzdEsyQTZTd0tZakJIV0xUc1owSllIZ0NtQ0l6UHQtZ1dYckZ2d2dxUks0bVU2WWotSE5fSUREX0oxZmdTSFMxOFRUYS1ELTlnN0tHMHBWa1pzVmdZazRGQ1RrUlYxaHBfT1hXZUdyOHVuekNjYmx5QkRxak5OWWtSVHF6b1FFUlZmaE9qcVFtMHQyOTE?oc=5",
+   "time": "2026-12-31 14:17",
+   "ts": 1798697869000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "美国 SOL 现货 ETF 昨日总净流入 540.998 万美元",
+   "url": "https://www.chaincatcher.com/article/2316475",
+   "time": "2026-12-31 14:15",
+   "ts": 1798697701000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "比特币跌满 425 天后，机构把 2027 年的目标价从 1 万写到了 20 万",
@@ -246,33 +273,6 @@
    "ts": 1798693747000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "柬埔寨拘留一名朝鲜男子，涉逾 12 亿美元加密货币诈骗及洗钱",
-   "url": "https://www.chaincatcher.com/article/2316495",
-   "time": "2026-12-31 13:05",
-   "ts": 1798693545000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美联储鹰派转向：AI 推高通胀，2027 比特币多空激烈博弈_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XUk5feXNmN0J4b2V1NW9sT2ZKT3BkeWNZMDVDd04tOEhJSUYzeldGTmlIakdzRS05b2RLeEdzcHNOUmNEZDJiVkhMMUgzVVlCQ3dwaE83VVhoRDhGOFZwcQ?oc=5",
-   "time": "2026-12-31 13:05",
-   "ts": 1798693525000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "中国拟禁止比特币矿机制造和销售……这会成为比特币利好吗？",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmTmprZVpDU29lbXFuSDBmZ2tUaVNrdGxDQ1FIWmd2anp5SmlOSUE3Zk8zSlcyQl85VFVONzJjN20xTFV0QWIwb0Mwa09qV3M?oc=5",
-   "time": "2026-12-31 13:04",
-   "ts": 1798693479000,
-   "source": "Google News · 매일경제",
-   "judge": "偏多",
    "kind": "news"
   },
   {
