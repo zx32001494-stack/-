@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 16:37",
- "generatedAtMs": 1798706250292,
- "lastAttempt": "2026-12-31 16:37",
- "lastAttemptMs": 1798706250292,
+ "generatedAt": "2026-12-31 16:47",
+ "generatedAtMs": 1798706875563,
+ "lastAttempt": "2026-12-31 16:47",
+ "lastAttemptMs": 1798706875563,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 605
+   "count": 601
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 3,
-  "bear": 2,
-  "neutral": 18,
+  "bull": 4,
+  "bear": 3,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,21 +132,21 @@
    "kind": "okx"
   },
   {
-   "title": "谢家印：穿越行业周期，坚持做一家有温度的交易所",
-   "url": "https://www.chaincatcher.com/article/2316529",
-   "time": "2026-12-31 16:34",
-   "ts": 1798706055000,
-   "source": "链捕手",
-   "judge": "中性",
+   "title": "国际油价涨超5%，美油涨破80美元，黄金站上3565美元，比特币冲上5.1万美元，加密货币市场近12万人爆仓",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JUmFGLURaQTZuZEp5WlZnSlJYTkhmenRvUG9JdG8zNzByYVBhbWFSS1VmMWo4RGx6REZnRTNQUUZYWENDX0VtMVd2TVVIazAxeTFiU0JfeFNFdExQRVdDSTRn?oc=5",
+   "time": "2026-12-31 16:45",
+   "ts": 1798706742000,
+   "source": "Google News · 同花顺财经",
+   "judge": "偏空",
    "kind": "news"
   },
   {
-   "title": "近12万人爆仓！比特币大涨重返5万美元 抗量子升级取得关键进展",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hVVN5YXdZRzU3TVU5MW9acXg0X2hJUVJVWGpqdHhNbUp5bDBXV2FGdTF2UHJWaE1ZWXNnQzR5dnI1NkNEUW11V29ETXp5d0NsTkJOazhDdXl1bWpfeE5SWWItdzFTclViMnc?oc=5",
-   "time": "2026-12-31 16:30",
-   "ts": 1798705802000,
-   "source": "Google News · 中金在线",
-   "judge": "中性",
+   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-31 16:38",
+   "ts": 1798706309000,
+   "source": "Cointelegraph",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -156,6 +156,15 @@
    "ts": 1798705072000,
    "source": "Google News · 联合早报",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币大涨，近12万人爆仓",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41d2FQTFJocU5BM29GT1FBOWw5TUJQNDJ1STMwVUJDMGNuZmVOeUJxSG9UdFF5ckE5RDIxOVo2OE1CZDlwVmRmZWNFRW91bWtn?oc=5",
+   "time": "2026-12-31 16:16",
+   "ts": 1798705010000,
+   "source": "Google News · 凤凰网",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -282,15 +291,6 @@
    "ts": 1798683245000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "NSA names cryptographic algorithms at risk from AI advances",
-   "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-31 07:26",
-   "ts": 1798673218000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
