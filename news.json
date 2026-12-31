@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 10:35",
- "generatedAtMs": 1798684558731,
- "lastAttempt": "2026-12-31 10:35",
- "lastAttemptMs": 1798684558731,
+ "generatedAt": "2026-12-31 10:52",
+ "generatedAtMs": 1798685525374,
+ "lastAttempt": "2026-12-31 10:52",
+ "lastAttemptMs": 1798685525374,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 620
+   "count": 622
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 2,
+  "overall": "偏空",
+  "bull": 1,
   "bear": 3,
-  "neutral": 16,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：某巨鲸休眠 11 个月后从 Kraken 提取 7390 枚 ETH 和 17.8573 万枚 SOL",
+   "url": "https://www.chaincatcher.com/article/2316464",
+   "time": "2026-12-31 10:38",
+   "ts": 1798684731000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitget 研究院：年末大额除息潮成为检验 TradFi 永续合约底层机制的关键窗口",
+   "url": "https://www.chaincatcher.com/article/2316463",
+   "time": "2026-12-31 10:38",
+   "ts": 1798684709000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "RootData 半导体股票衍生品交易所榜单：Gate、Binance、OKX 位列前三",
+   "url": "https://www.chaincatcher.com/article/2316462",
+   "time": "2026-12-31 10:37",
+   "ts": 1798684634000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：比特币短暂突破 5.1 万美元，空头清算近 3.5 亿美元",
@@ -235,33 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2316449",
    "time": "2026-12-31 09:51",
    "ts": 1798681915000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "The Rollup 创始人：2027 年链上永续合约过半交易量将来自非加密资产",
-   "url": "https://www.chaincatcher.com/article/2316448",
-   "time": "2026-12-31 09:51",
-   "ts": 1798681860000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币(BTC.CC)$正在寻找反弹。我可以现在就告诉你，价格不会再跌了。如果真的跌，那也只是小幅下探而已。",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLTd5Rm5SZzFZdUxSOWxzdDFCb2JFUW9nQS02R0UxMldNb3BrQUpnVE9oU1dlNFRRQS05TG1XenRhS2szdHA5dDA0TGFaYjY0SzNSTnQ0dUVzdHduLW5aYWtMN184VUhyaG5MbWZGckZiU0xjWjc5andIcklKVXZoN2ZleXgwdUhPSUV2bUNlSm1vU2xhdW9qWGo1TVRHOWNNdnl3elVWNDM2aVk?oc=5",
-   "time": "2026-12-31 09:39",
-   "ts": 1798681172000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Ethena 早期投资人地址向 OKX 转入 4518.6 万枚 ENA",
-   "url": "https://www.chaincatcher.com/article/2316446",
-   "time": "2026-12-31 09:37",
-   "ts": 1798681022000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
