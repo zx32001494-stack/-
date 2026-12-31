@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 08:00",
- "generatedAtMs": 1798675213525,
- "lastAttempt": "2026-12-31 08:00",
- "lastAttemptMs": 1798675213525,
+ "generatedAt": "2026-12-31 08:19",
+ "generatedAtMs": 1798676370729,
+ "lastAttempt": "2026-12-31 08:19",
+ "lastAttemptMs": 1798676370729,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 619
+   "count": 620
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 3,
+  "bull": 2,
   "bear": 3,
-  "neutral": 15,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "比特币升破50000美元，日内涨超2%_股市直击",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13OEE4MFpHeVZ3eENHNnhGbk5uSlpUQ01zZjg5YlVDTW1YVHdrZmQ2cVhmV0ZzSUNvZW1lQmZJMWdiRVZ2Nm1sOVZwcms4Ym5jUEtNSFVwUC04UFVMeVhOeGdB?oc=5",
+   "time": "2026-12-31 08:06",
+   "ts": 1798675601000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币为何早早陷入“中年危机”？",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa3gzZ01DYmRBeGxGNGI1QktqRVdMQ21ZMkV3OUlfNVZJVGM4NnR2ZGd0eHRfbEU0Y2lJUXNaMkcwaXNDaHlJWU9qek5CWl8zcVU1LUNsRWVoV2VpVVpQSk1nOGV1UGozR1d0UDZVQ19nX1VDc3did3BTdXFwbm43X1pHN3VKdXZsUkJ3NTZOVmk5VnZQakVKOWdOcFdVc3BxczQyNnVya3ZMeEl6ZHhhaWkzX2tyN2h4OHNteG5FUW1nVEdnYWp0OHBMdTkyR25kdFp6X1d6S3hCNXlvMzhUbmVwT1Uxa25aXzRV?oc=5",
+   "time": "2026-12-31 08:03",
+   "ts": 1798675380000,
+   "source": "Google News · 华尔街日报中文网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Binance 现货 BTC 在 49,888 美元挂出约 748.32 万美元买单，距现价约 0.30%",
+   "url": "https://www.chaincatcher.com/article/2316416",
+   "time": "2026-12-31 08:00",
+   "ts": 1798675235000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "早报｜比特币过去 24 小时上涨 4%；CEX.IO 检测到异常活动后暂停提现",
+   "url": "https://www.chaincatcher.com/article/2316415",
+   "time": "2026-12-31 08:00",
+   "ts": 1798675210000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "数据：ETH 突破 1600 美元",
    "url": "https://www.chaincatcher.com/article/2316413",
    "time": "2026-12-31 07:56",
@@ -142,20 +178,11 @@
   },
   {
    "title": "比特币升破50000美元，日内涨4.01%。",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Ed1ZHQ1Z6cHE1bHBmTnprenRzRXFpTEdhRktBUG5mTXNOQkhYeUFHRUZhVHNpZ09mVmlsV1VES05rcGhpNS1yN3pLTUtNck0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PMHowZElCSEZoanI4emE4bU53VjhLc3hiekg1UTVTRjJRdi1NSjR5MVVFazd5aVlMUi11N2xhU3hxUlI5TWNsa0psYw?oc=5",
    "time": "2026-12-31 07:49",
    "ts": 1798674564000,
    "source": "Google News · 新浪网",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 2026年要点：股票交易、裁员700人以及7.19亿美元利润反弹",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU004ekNMUGFYa1RCVVR0YjFDbXh5Y0lxZXJYVU9LNkU2X19KMHZPZ0ozbWJoQldjMnI4UFdVQkZ2Y2d3aHFvLWZJTEJnWlY1LUI2QmxNRGVybTJOUFMxYnZFczJLZ0gwVG0zZkFfQjBqcnY0S0dDYkMzVl95cHhsM2hsVVlMdWd4ZDhKY2hDRko2bW1yZG40VUxPeVVhNWZjb2pQbTVTQk82cWdNZ3lfWGx2ZVhJQlJNQVZCc2REcHcwZVVFdGRVR3F2V0dJTkMwb0Jr?oc=5",
-   "time": "2026-12-31 07:38",
-   "ts": 1798673890000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -262,33 +289,6 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlVKenZyemFTZzY5UERkVThqV01paXdQVGFJRjF6QUhPVEo2Mjc1MmQyajNsaVNuU1RFNmh5WDI4bVdTQ2o4X3VXaGVUX1ZYU2licUo0NVNrQ3Q3cWRHQ01sLXp3QzdiaXE5Z3htWDhFM3lsbHpqU3ppQ2kxakVYLXhjLTl3ejVVcjRKdXEwekg0eVkzc1RKalBn?oc=5",
    "time": "2026-12-31 06:00",
    "ts": 1798668023000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "AI冲击之年 比特币腰斩 Crypto反而长大了？｜邓进一",
-   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNbTFVNTZzQ3E1LVNQY1BseEFSckVGRlRKUE1GSW1qcFBZTkI4c243Z2U3eEFZV3ZyTXdObXp4eWZsejRyeXBUNmJJcU1KcW5hQ05MM0xzNjE0OHZ5aF9BcENoQ0llYXFfVWozWlpLNENIc2JCaHVmV1JZWjVLMlY3MWtJNTJPY2x1WDlWNFNWY2EzSnM4LWQycDV6cUZCaWx5X3pkdTZkUVEyY3ZPOUdOWGxFSlo3UHZ5cFM1VGRYMGVNTHRtaFRhT0NsS3dNemstOHViNUdJd0dKX09mUlVlZTV1TFR1VXhZYkQyZi1TdkhxOXBDSVRWVWh2cXlpQWo0UVJPLXdYWGdVLW50SWV4Y25QNy1aQjN2dFBneDNFZzY5MzhXUEdCZHFQTGpuSllfVVdkVWNnOW13eXc3dVE?oc=5",
-   "time": "2026-12-31 06:00",
-   "ts": 1798668000000,
-   "source": "Google News · 星島頭條",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "CryptoQuant分析师：比特币市场陷入净未实现亏损",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT3hYd0k1OWQzTWR2RDdCT3FhNk9HcWdQRk15Y3BZQnBiVEV6VTFVbGJfRHdXNjZfV3JlNzN3RmRfZHJWSVV2MzVXc2pKSTRQYWRfR0dVN2c3dW44bVhROGZiSUZJLVVtY282QzEwYzREREJ6a3pCNEwtMUh0SnJYRkNn?oc=5",
-   "time": "2026-12-31 05:48",
-   "ts": 1798667297000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "修订后的以太坊 EIP-8141 方案详述后量子账户",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1RQOG5xU1lReDk2TlcwQ1JXT185ZGd6Z2ZKUEMyakdQVFFTZTFYY2kzZDR3SGFUb1lFb25FTGVLUlNkY2tkQnB6NS1mcmJqWlQyNDdzRWktQld4bXY3eUtTN21kVmFvcncwd2pJbWxmYi1KalVxWEpfemdyaGw0dklLazQ4bzJxTkdpTVBsUmw0SzJ1LUR2bDFJMGFVelE?oc=5",
-   "time": "2026-12-31 05:45",
-   "ts": 1798667100000,
    "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
