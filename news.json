@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 08:19",
- "generatedAtMs": 1798676370729,
- "lastAttempt": "2026-12-31 08:19",
- "lastAttemptMs": 1798676370729,
+ "generatedAt": "2026-12-31 08:39",
+ "generatedAtMs": 1798677598554,
+ "lastAttempt": "2026-12-31 08:39",
+ "lastAttemptMs": 1798677598554,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,12 +132,39 @@
    "kind": "okx"
   },
   {
+   "title": "2026年的以太坊：残酷市场、量子考验与主网回归",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeE5kM1E2TzVlOW5QTWdqWUdvLXNIM18tYzQxUXpiaGJaYlVUaWU0a2dyLUotN3YybXJTOXRpc1RUb3cwc04waGpkQnlpWktoamp5d2FnbC1iaFA1WjdPMmxSZlFmOHloaUg5TnJ1Sk1RQXYwLVJucGVHS0NjdjJEUktaQjdCQVNVV0FVYUtrUmVTaVFFQW5VWUhQTlpOeUZpcFhoY3E1YUVWQ25tcjlWMlhCaW40SEk?oc=5",
+   "time": "2026-12-31 08:16",
+   "ts": 1798676195000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Vitalik披露以太坊执行层原生后量子及AI安全账户升级提案最新进展",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jV2NJSGpMbXlyN3RDZ3ZpeldCWERiMi1zZUJSUGxDeTczbnlJUURaNjA3akttRnVrZS1lOHctbTJpbkpnVUJacGZvaDRwM0cxa1d2X1YxWGRIT0VlODFBcU9GV2lSdw?oc=5",
+   "time": "2026-12-31 08:10",
+   "ts": 1798675810000,
+   "source": "Google News · TradingView",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币升破50000美元，日内涨超2%_股市直击",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13OEE4MFpHeVZ3eENHNnhGbk5uSlpUQ01zZjg5YlVDTW1YVHdrZmQ2cVhmV0ZzSUNvZW1lQmZJMWdiRVZ2Nm1sOVZwcms4Ym5jUEtNSFVwUC04UFVMeVhOeGdB?oc=5",
    "time": "2026-12-31 08:06",
    "ts": 1798675601000,
    "source": "Google News · 证券之星",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "研究人员称：AI辅助攻击削弱比特币拟采用的P-521曲线",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JeDFxVGxJcXlVYU9fUkd2ZTJsbE9OXzdmdDlBNDgyWWUzLTEtNUZkOWpQMlN1R3o4WTl0V3B3SHoxa3pVTTZCbVlvVFVqVW45NGNBQW1GMnJYNW5qM24wbG9PUEdqUkx4blluY3YteUhyYktWbGhRS3IwZ1U?oc=5",
+   "time": "2026-12-31 08:03",
+   "ts": 1798675404000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -222,29 +249,20 @@
    "kind": "news"
   },
   {
+   "title": "Bitcoin.Tax：云密钥泄露致客户数据库疑遭全量窃取",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRG03SHY5aEZPbXRVOGFGaG1wU1dReE9tdXZDWkVfVVRLMFNGNldiTUpJOHZJNVdKeTF0X016eXUzZVlGYXhJSDZxZ3hLeVdJWDN4TU9nNzk4eG9LWmxYZUhxNktfcFE2ZVd0NHlFLS1GX3lQU1JpZ0ZVc0RjQnJJZGZPUVk4cGM?oc=5",
+   "time": "2026-12-31 07:08",
+   "ts": 1798672120000,
+   "source": "Google News · Cryptopolitan",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币今年以来跌幅超过四成 有专家料明年或低见2.5万美元",
    "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQU0xpLTk4UG1LUXVya2lYSGxSekpoZnFUTmVRVUNqMXA0V3RMZmJ5VnVZZURfVmplN1VWc0RuOW15V1M3N21EWXprN3dUUHVtdjd3ZVNURmdfQ2JpTFBEMGdxVTBwNDZNTV9nWUNwc2htdHZjbzc2Rks5ZTM3QUhBbVI2a3NBYmsxdS1qeXpUMEM3TXBTNmpPTDJCdnVnU1hzbFVreU4zRW9GY25wS2dyQ1dRV2JmSVBFcXN2ekp6em1zNHdnTTZ0YzhxdlRhS0d1UjJRREZ4NjA5cXZMUWN2WkNfZi1oRDR1YmctRzB3dzV3eGxJQTE2NlV0MjEzREVKR3BDSTRfZzRKVnJYakpQUlJqamhzb0NUWE9YbUlFVWlaZ1lYWE40cTFGLWJHSFlranA5RzZ2MkxQNUpNaUZXcG1pQ2JQT09ISTg2NFVDbHo3SXlnaUlIcF9VdDN4QVlyWnhMMktYNXVlaERRRjgzMmhkaGg3Zw?oc=5",
    "time": "2026-12-31 07:05",
    "ts": 1798671900000,
    "source": "Google News · TVB",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸疑似清仓 2913 枚 ETH，20 分钟前向币安充值价值 462 万美元的 ETH",
-   "url": "https://www.chaincatcher.com/article/2316406",
-   "time": "2026-12-31 06:53",
-   "ts": 1798671228000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "HashKey因量子计算风险将8,000枚比特币转移至新钱包",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTXFaOFJLSXIxVEJObmgyck81Vk96TjhZVVJPV0pDaFFXYmtWaGNLbkF6TGdMeFo3NWZFQlZ1NmhWOXcxSFdmVXJGZGEtSXplU1ZsRDYzZGJ1VGhKTXpRSDZ4VUZIcmFFZ2RIRG00M1RSVkxGMkZlOXdsbzdrRGRaalhGUUJZeGl2UG5GMHVIT0M0ZDJNTUE?oc=5",
-   "time": "2026-12-31 06:45",
-   "ts": 1798670700000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
@@ -267,29 +285,11 @@
    "kind": "news"
   },
   {
-   "title": "研究者公布 Patoshi 区块清单，估算未花费奖励超 112 万枚 BTC",
-   "url": "https://www.chaincatcher.com/article/2316405",
-   "time": "2026-12-31 06:13",
-   "ts": 1798668826000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
    "time": "2026-12-31 06:00",
    "ts": 1798668042000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美联储会议纪要显示可能进一步加息，比特币变动不大",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlVKenZyemFTZzY5UERkVThqV01paXdQVGFJRjF6QUhPVEo2Mjc1MmQyajNsaVNuU1RFNmh5WDI4bVdTQ2o4X3VXaGVUX1ZYU2licUo0NVNrQ3Q3cWRHQ01sLXp3QzdiaXE5Z3htWDhFM3lsbHpqU3ppQ2kxakVYLXhjLTl3ejVVcjRKdXEwekg0eVkzc1RKalBn?oc=5",
-   "time": "2026-12-31 06:00",
-   "ts": 1798668023000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   }
