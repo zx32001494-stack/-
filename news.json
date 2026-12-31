@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 18:58",
- "generatedAtMs": 1798714731497,
- "lastAttempt": "2026-12-31 18:58",
- "lastAttemptMs": 1798714731497,
+ "generatedAt": "2026-12-31 19:11",
+ "generatedAtMs": 1798715501431,
+ "lastAttempt": "2026-12-31 19:11",
+ "lastAttemptMs": 1798715501431,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "数据：比特币活跃地址七日均值降至 2019 年以来低位",
+   "url": "https://www.chaincatcher.com/article/2316549",
+   "time": "2026-12-31 18:33",
+   "ts": 1798713225000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：若 BTC 跌破 48,261 美元，主流 CEX 累计多单清算强度将达 15.95 亿美元",
+   "url": "https://www.chaincatcher.com/article/2316548",
+   "time": "2026-12-31 18:30",
+   "ts": 1798713028000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Bitcoin Has Flunked Every Test - Heard on the Street -- WSJ",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3RoTGRNalRUcFV1djFhdGpaal9CdFJSR0k4YTJ5X1hQMnNtcGN6M1hBbTNNdWx4TVZ0S0dFUzJ5LXR2M0k0REYyWklPSlhDWXF0OUtiUE4wWWgtVlRIMFNwQ0lMLWpYRm1qR0RXSzlzcVF4Y1pacnRxRjhGT01OLW42bTFYbVd6ODRPYWdJdE1aT3AzNFpMNjZn?oc=5",
    "time": "2026-12-31 18:30",
@@ -254,24 +272,6 @@
    "time": "2026-12-31 17:13",
    "ts": 1798708415000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "国际油价涨超5%，美油涨破80美元，黄金站上3565美元，比特币冲上5.1万美元，加密货币市场近12万人爆仓",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JUmFGLURaQTZuZEp5WlZnSlJYTkhmenRvUG9JdG8zNzByYVBhbWFSS1VmMWo4RGx6REZnRTNQUUZYWENDX0VtMVd2TVVIazAxeTFiU0JfeFNFdExQRVdDSTRn?oc=5",
-   "time": "2026-12-31 16:45",
-   "ts": 1798706742000,
-   "source": "Google News · 同花顺财经",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "从挖比特币到出租AI算力，IREN(IREN.US)何时能为股东“挖出”自由现金流？",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3ItLU9Bamt6WTh1OVl1QnNmOV9JQjA1SmMxbVpSWXVWRlNSOEh6a2diREcwdHFMMnczVDkxOXdWaWRQZUtZeDZPOUJwZHNhQXpTQ2NWTmRua0E4c3FtNkF2OEJQbjhaOHJ0Z05TY3k5Z3FwN1ZoNlgxYnBpUjgwWWFTZzcwVDVSc0RSMVdZWl95Q01GX2pZd1cxNjJrVmFsV3Bya2lmUzRQbl9Z?oc=5",
-   "time": "2026-12-31 16:41",
-   "ts": 1798706466000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
