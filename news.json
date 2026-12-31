@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 06:22",
- "generatedAtMs": 1798755750678,
- "lastAttempt": "2027-01-01 06:22",
- "lastAttemptMs": 1798755750678,
+ "generatedAt": "2027-01-01 06:38",
+ "generatedAtMs": 1798756715589,
+ "lastAttempt": "2027-01-01 06:38",
+ "lastAttemptMs": 1798756715589,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 610
+   "count": 609
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+   "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+   "time": "2027-01-01 06:32",
+   "ts": 1798756333000,
+   "source": "The Block",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Coinbase 可将比特币购买成本列入你的税务表格，但不会向 IRS 报告",
@@ -282,15 +291,6 @@
    "ts": 1798740000000,
    "source": "Cointelegraph",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-   "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2027-01-01 01:32",
-   "ts": 1798738321000,
-   "source": "Cointelegraph",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
