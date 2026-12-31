@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 02:37",
- "generatedAtMs": 1798742237056,
- "lastAttempt": "2027-01-01 02:37",
- "lastAttemptMs": 1798742237056,
+ "generatedAt": "2027-01-01 02:55",
+ "generatedAtMs": 1798743314168,
+ "lastAttempt": "2027-01-01 02:55",
+ "lastAttemptMs": 1798743314168,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 7,
-  "neutral": 15,
+  "bear": 6,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -276,21 +276,21 @@
    "kind": "news"
   },
   {
+   "title": "突发：$比特币(BTC.CC)$低于5万美元且$以太坊(ETH.CC)$逼近1600美元。 过去一小时内，价值...",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYlNOa29rOVE3S3dMRnBkNS0ydVRaZVQxYnNUMV9LeDF6eVRyV1pUN0xuUUtaOUpTazRpV2NLSnpQUDktVGprUTBoM19YZmMxU1B6ZXJYZnlFVUJIeUphZEtQRzI5c0NqMUM4a2tfZTMwTng2Q1E5ZzI4b2VEVWhCU1hMWHpTTjRkZWEwRzViTlk2cGVrVWl6Xy1vczJFcVZXTlVMWmF6YlB4WGc1Q1ZmS21WR1U?oc=5",
+   "time": "2027-01-01 00:06",
+   "ts": 1798733213000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "数据：比特币矿工约 60 分钟内挖出 20 个区块，远超 10 分钟出块均值",
    "url": "https://www.chaincatcher.com/article/2316602",
    "time": "2027-01-01 00:05",
    "ts": 1798733158000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "“新年大屠杀”：债市崩盘拖累比特币，因特朗普批准铜关税并考虑打击伊朗",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSzYtMUtTNF9zcWpMb3NTQjR1ZkZQMnBMdTVFNVlRVHZiQzZubEJ3M3dWaHV1N2FMY3hUMHA5bFFuU0YwR3o3Mk1TdzloMVpJVjlRWjZlMWE0RVI3MVgtR1FxN3F2aXl5MGVJRHp0cF81WE15aGN3ODJZWk9HamRjYy1zYUVfT1ctM2xZaDBxWjNJSjhsNEtLUWszTHMwZDBOQVJyVV9RZHZLQTg?oc=5",
-   "time": "2027-01-01 00:02",
-   "ts": 1798732966000,
-   "source": "Google News · Moomoo",
-   "judge": "偏空",
    "kind": "news"
   }
  ],
