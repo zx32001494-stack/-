@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 18:45",
- "generatedAtMs": 1798713906826,
- "lastAttempt": "2026-12-31 18:45",
- "lastAttemptMs": 1798713906826,
+ "generatedAt": "2026-12-31 18:58",
+ "generatedAtMs": 1798714731497,
+ "lastAttempt": "2026-12-31 18:58",
+ "lastAttemptMs": 1798714731497,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 594
+   "count": 598
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -150,6 +150,33 @@
    "kind": "news"
   },
   {
+   "title": "CryptoQuant：比特币亏损状态下流入币安数量创三年新高，12 月亏损流入占比达 87.6%",
+   "url": "https://www.chaincatcher.com/article/2316546",
+   "time": "2026-12-31 18:21",
+   "ts": 1798712467000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：12 月加密市场融资额环比下降 54.8% 至 2.2 亿美元，Variational 单笔占逾四成",
+   "url": "https://www.chaincatcher.com/article/2316545",
+   "time": "2026-12-31 18:19",
+   "ts": 1798712392000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "25岁朝鲜男子在柬埔寨被羁押，12亿美元比特币从哪来？｜新闻分析",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWHhtOUhRWDd4T3ZES2syaXlJMmNRTWU1QmVHTGhrcEFLVGU5OXdteTQ0YU4wTTNSSDR0Y0psM2VuMXRXNHU0VGp0VThIV0tqMHk0dnZXcUw0MU4wcHJ2ejhTZC1oZXZPam9EdkZCLWFiejhjQ1hYY0dnMkNDWjFqZjVNc3VVUGFiWktMUWktLThLWXY0WVpHc1Bqb1QtcHJJUENUZHZEQ19tMEFqbGJKazZNVXpBcTZzZk8tQ191N1htbm9lY01wZFNPOFo2QQ?oc=5",
+   "time": "2026-12-31 18:16",
+   "ts": 1798712198000,
+   "source": "Google News · 澳洲",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "🚨𝗝𝗨𝗦𝗧 𝗜𝗡: 🇺🇸 以太坊现货 ETF 在 12 月 30 日录得 $2,190万 的净流入。",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWHdaLVFPcFJGNVVnX0JRVGlTWWh2QkRXVEpoX25xVzRhMUpiMFBSdmVqbmxESnJWczFWaDItMjM4ZUs0LUxaMVduU3pocDJMVVNac1A0aFoycG5lcWZUQklUTUlxd2RWNUFWSmxfMWNSVGdrWTdvUU83ekV4UkdfazNuZkVyaGYxYTBuVml6VEQ2UGVjaHc0RGluR2NaNFU3eUZ6OUdMQktfU0tq?oc=5",
    "time": "2026-12-31 18:16",
@@ -254,33 +281,6 @@
    "time": "2026-12-31 16:38",
    "ts": 1798706309000,
    "source": "Cointelegraph",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "谢家印：穿越行业周期，坚持做一家有温度的交易所",
-   "url": "https://www.chaincatcher.com/article/2316529",
-   "time": "2026-12-31 16:34",
-   "ts": 1798706055000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "老牌比特币钱包 Bither 将停止运营",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTjY5M2NpNkh0V280ZWNQa19KTXNWVVhIMnRiUUlMM2RRUktwWlB1SktMQjBTSEtYenFIdW96ZnVGTG5iX2F5cnc4dHBDN2tMTTZnUV9TQVJIOFdCdjVOWGVfVFZRWUNFXzY0ZFJacTdIcjI4bzRocERkbGFiZDdNcGVDVFJoUHFrMVl1Q1ZnTlF4bUE?oc=5",
-   "time": "2026-12-31 16:18",
-   "ts": 1798705092000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "开发者积极提高安全性 比特币价格应声突破5万美元",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBR2lLYkUxN0dQM1NoNTM3RWRmZm5uY3hSRzFHVE5jYTdxWWRBeXB4clg3QTgtenpNX0lFZ0xDa0VscnFMSmZQcVk3U19sQkNDWHppVFFkSGFJRFVDbVZkZWNNVm8wenJXZEN0Z3NBVQ?oc=5",
-   "time": "2026-12-31 16:17",
-   "ts": 1798705072000,
-   "source": "Google News · 联合早报",
    "judge": "偏多",
    "kind": "news"
   },
