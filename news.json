@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 04:46",
- "generatedAtMs": 1798750015668,
- "lastAttempt": "2027-01-01 04:46",
- "lastAttemptMs": 1798750015668,
+ "generatedAt": "2027-01-01 04:59",
+ "generatedAtMs": 1798750746940,
+ "lastAttempt": "2027-01-01 04:59",
+ "lastAttemptMs": 1798750746940,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "比特币年内重挫42%，2027年恐难翻身？美联储加息、量子计算威胁挥之不去，渣打将目标价砍半",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclpRODN3NW5NS2xEMi0zc1FRZEV2aExlWENlUThPRmtMdklJcDRTOVhMUFQ4ei1FcWdEYkxLSldTekE4NnB1WHBRTWl0UjZJOHNIYmZLVkttNlQyZXBNT3hWNU92aFUwaE51QzVzM0RZRldUZURJc2J5azlGaTVNV2lkOHRndGE1Mko3QTdyV0txQXNUNHhWRDdB?oc=5",
+   "time": "2027-01-01 04:48",
+   "ts": 1798750081000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Adam Back：比特币持有者应使用P-521和SHRINCS",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa0tDN0F3enB6SEs0LW9ma2NXSDFWX0taeThITjdvVHk1RENmLTBqQkJwTGZOdnZIeTVUd3pEbzZESG8yR0NhR2tDVG42Q0hfaVJWN0dZLVdrTVZOcnhMNk00OXZlVzQ2V05qSnItd1RwRGtHLWtYcEFpSWdRcXRoWXpHbDJyeUY4UTZKZTFGR1pVNTg?oc=5",
+   "time": "2027-01-01 04:45",
+   "ts": 1798749900000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Want to Invest in 2026's Losers? Consider Gold, Bitcoin, Bonds, Natural Gas. -- Barrons.com",
@@ -267,30 +285,12 @@
    "kind": "news"
   },
   {
-   "title": "Vladimir Putin 已签署法律：自 2028 年起俄罗斯数字资产交易所及经纪商将代扣投资者交易利润所得税",
-   "url": "https://www.chaincatcher.com/article/2316611",
-   "time": "2027-01-01 01:32",
-   "ts": 1798738370000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
    "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2027-01-01 01:32",
    "ts": 1798738321000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "塞勒2140比特币预测：中本聪储备完好，最后比特币挖出，网络更强",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUXBZdW1ZRURZZm0wMnhMRzNnN1BXYnVSd24wN2hqRVBFUDNYelp6OUhUQjlmcWpkajBURGpCTFNXNWdWc1FtMXhjRW52RzMtblpvRjN1TXRKNE9EdnZoblRJXzhpcjhTNHhJbjhzdkpBNHlyQ1ZpbHVmS0N0eXRScDJtMTNqcEdGbE9FZG9RQ2ZKVDcySjhGb0kzMk5yQkRjaE9JOFhqR1dzRkc4Z0RKN1NLNldBWHE2dnJ1QXJBVmRNSHlnbkhyTWxqUlJTak9LWHFlVTRn?oc=5",
-   "time": "2027-01-01 01:21",
-   "ts": 1798737663000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
    "kind": "news"
   }
  ],
