@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 02:55",
- "generatedAtMs": 1798743314168,
- "lastAttempt": "2027-01-01 02:55",
- "lastAttemptMs": 1798743314168,
+ "generatedAt": "2027-01-01 03:09",
+ "generatedAtMs": 1798744147560,
+ "lastAttempt": "2027-01-01 03:09",
+ "lastAttemptMs": 1798744147560,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+   "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+   "time": "2027-01-01 03:01",
+   "ts": 1798743698000,
+   "source": "The Block",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "CleanCore 出售几乎全部 4.63 亿枚 DOGE 套现 3340 万美元，转向 AI 数据中心",
    "url": "https://www.chaincatcher.com/article/2316612",
    "time": "2027-01-01 02:02",
@@ -237,15 +246,6 @@
    "ts": 1798736400000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-   "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2027-01-01 00:59",
-   "ts": 1798736369000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   },
   {
