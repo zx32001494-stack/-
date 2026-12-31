@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 12:11",
- "generatedAtMs": 1798690301351,
- "lastAttempt": "2026-12-31 12:11",
- "lastAttemptMs": 1798690301351,
+ "generatedAt": "2026-12-31 12:29",
+ "generatedAtMs": 1798691398665,
+ "lastAttempt": "2026-12-31 12:29",
+ "lastAttemptMs": 1798691398665,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 623
+   "count": 619
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "比特币重越5.1万关口 开发者更新Waystone量子升级方案",
+   "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQUnRLbWJWaXNXWlN3Z2drQ0t1QmkwSW43VlpDR09rVE1ESnkyY0pNU0lucU1mSjF6dkJMUkJqT3ZycDJOUDlZTlBCRUlPVUJKS3dKX2ZzTS1aUjhqZ3pKV2VaUVdlWXhrbTBpOUlaei03ckw0TVk0N1FEV2ZDVk56OHEtbjl3NkNTZEhxUUhybGxkakhLVGdYbHVBdEwtZFRNR0RQdnF0d3MwbUJHblcydk5jcGl2bmJ4cEpuSzVCTndjNE5tWXdiRHc1NmxobEtwTE5XS2EtX19kZEV3SjJUaVFObGRjdEE2a0xBZlUxQVJVSkZMTVdGSGZYYWp1dTRVSmdSVEM4eWJtU1h6UFUtZThYUXB5ejF4MWFKZ0l6NWdZSGJXNzAwWVVxQTU3b3BqU0pkSUpDLUxmLUxPVzJLdlpCVFcxbzZSbkVhQ2ROZmpaa0s5clFR?oc=5",
+   "time": "2026-12-31 12:20",
+   "ts": 1798690820000,
+   "source": "Google News · 星島頭條",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "SlowMist：攻击者利用闪电贷操纵池储备，耗尽 WhaleBitCES 合约约 10.3 万美元余额",
    "url": "https://www.chaincatcher.com/article/2316489",
    "time": "2026-12-31 12:03",
@@ -244,15 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2316473",
    "time": "2026-12-31 11:00",
    "ts": 1798686000000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸休眠 11 个月后从 Kraken 提取 7390 枚 ETH 和 17.8573 万枚 SOL",
-   "url": "https://www.chaincatcher.com/article/2316464",
-   "time": "2026-12-31 10:38",
-   "ts": 1798684731000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
