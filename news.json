@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 13:30",
- "generatedAtMs": 1798695048537,
- "lastAttempt": "2026-12-31 13:30",
- "lastAttemptMs": 1798695048537,
+ "generatedAt": "2026-12-31 13:42",
+ "generatedAtMs": 1798695757641,
+ "lastAttempt": "2026-12-31 13:42",
+ "lastAttemptMs": 1798695757641,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 612
+   "count": 610
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,9 +33,9 @@
   }
  ],
  "summary": {
-  "overall": "偏空",
-  "bull": 2,
-  "bear": 4,
+  "overall": "中性",
+  "bull": 3,
+  "bear": 3,
   "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "2027 加密世界三大预测",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRUNUZ0RPNHhkYWFTY3RYSVRWTmp1WVJ6NjBLZUVGZVdTZ09XWVRzbFY4NEJQUXNrbWZnQklIdkFwRkRZY2RjTVFTV0M4bU83MXpJMjlEeFp3eE9OSmYzSjdKQmtXc0xpTWVuTUQ4STl0Z1YtdXVPZkxLUDAtUm9SLU9MSUtZZHdacGdr?oc=5",
+   "time": "2026-12-31 13:33",
+   "ts": 1798695188000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "币圈至暗一年：网安冲击、对冲基金撤退、财库模式失灵，比特币旧引擎接连熄火",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15MGw1aVJMcERnV3lLd19lRFB0T3NYMnQ4MWlBZW9SZ3JXMERBS2pvaVdMNTloWGJxaUx1dUl4bUZDLWRrX29nQnJIYVlkWm5rSEh0VklJZF83eE0?oc=5",
+   "time": "2026-12-31 13:33",
+   "ts": 1798695180000,
+   "source": "Google News · ForesightNews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Aave V3 以太坊链上 USDC 追踪债务下降 29%",
    "url": "https://www.chaincatcher.com/article/2316496",
    "time": "2026-12-31 13:25",
@@ -195,6 +213,15 @@
    "kind": "news"
   },
   {
+   "title": "中国拟禁止比特币矿机制造和销售……这会成为比特币利好吗？",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmTmprZVpDU29lbXFuSDBmZ2tUaVNrdGxDQ1FIWmd2anp5SmlOSUE3Zk8zSlcyQl85VFVONzJjN20xTFV0QWIwb0Mwa09qV3M?oc=5",
+   "time": "2026-12-31 13:04",
+   "ts": 1798693479000,
+   "source": "Google News · 매일경제",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "数据：某地址 1 小时前抛售 2000 枚 ETH，价值 328 万美元，实质性亏损 80.4 万美元",
    "url": "https://www.chaincatcher.com/article/2316493",
    "time": "2026-12-31 12:46",
@@ -235,33 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2316488",
    "time": "2026-12-31 12:02",
    "ts": 1798689765000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸 14 小时内从 Binance 提取约 15750 枚 ZEC",
-   "url": "https://www.chaincatcher.com/article/2316487",
-   "time": "2026-12-31 11:58",
-   "ts": 1798689538000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Strive 高管：比特币唯一“修不好”的漏洞，正在被修复",
-   "url": "https://www.chaincatcher.com/article/2316438",
-   "time": "2026-12-31 11:58",
-   "ts": 1798689511000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Coinbase 外流 USDC 1 小时内 96% 转为 ETH、DAI",
-   "url": "https://www.chaincatcher.com/article/2316486",
-   "time": "2026-12-31 11:48",
-   "ts": 1798688919000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
