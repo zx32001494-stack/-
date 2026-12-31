@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 19:22",
- "generatedAtMs": 1798716128176,
- "lastAttempt": "2026-12-31 19:22",
- "lastAttemptMs": 1798716128176,
+ "generatedAt": "2026-12-31 19:36",
+ "generatedAtMs": 1798717010239,
+ "lastAttempt": "2026-12-31 19:36",
+ "lastAttemptMs": 1798717010239,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏多",
   "bull": 7,
-  "bear": 4,
-  "neutral": 12,
+  "bear": 5,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Bitcoin Rises on Signs of Progress to Bolster Security -- WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbDZoLTNocGtXS0JJdFNLVEtJajNfVDJrTzBtaTkzYXI5amJwUEVyYUtmMGxPLV82aU1SZlpzanVLM2Z3N2k4dGtkeXNjVHhReFZqUzJTMWNlTUgtV2JCT1hBUDhzeGdvamM1QU1hNVl3ZTg0Tkc5QmpFVEhfRGRBcjB5bTNqX1lhdU1LZXRKLVFEeHJJbUczQVN4VmhhaXhUX3h0Q1NUcmxud00?oc=5",
+   "time": "2026-12-31 19:15",
+   "ts": 1798715700000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "慢雾：Coinbase 黑客仅用 40.9 万美元循环资金在 66 分钟内通过虚假充值盗走 8756 万美元",
+   "url": "https://www.chaincatcher.com/article/2316551",
+   "time": "2026-12-31 19:01",
+   "ts": 1798714864000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "SOLAI 拟以 80 万美元出售埃塞俄比亚 55 兆瓦加密矿场 95% 股权",
+   "url": "https://www.chaincatcher.com/article/2316550",
+   "time": "2026-12-31 18:54",
+   "ts": 1798714442000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：比特币活跃地址七日均值降至 2019 年以来低位",
@@ -236,33 +263,6 @@
    "time": "2026-12-31 17:43",
    "ts": 1798710180000,
    "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "柬埔寨羁押一名朝鲜籍网络诈骗嫌疑人，涉 1.29 万枚 BTC 交易",
-   "url": "https://www.chaincatcher.com/article/2316537",
-   "time": "2026-12-31 17:37",
-   "ts": 1798709844000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "加密交易所 Flipster International 将逐步停止运营",
-   "url": "https://www.chaincatcher.com/article/2316535",
-   "time": "2026-12-31 17:28",
-   "ts": 1798709294000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：The Smarter Web Company 增持 9.28 枚比特币，总持仓达 2130 枚",
-   "url": "https://www.chaincatcher.com/article/2316533",
-   "time": "2026-12-31 17:13",
-   "ts": 1798708428000,
-   "source": "链捕手",
    "judge": "偏多",
    "kind": "news"
   },
