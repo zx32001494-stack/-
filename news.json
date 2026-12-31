@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 20:25",
- "generatedAtMs": 1798719930070,
- "lastAttempt": "2026-12-31 20:25",
- "lastAttemptMs": 1798719930070,
+ "generatedAt": "2026-12-31 20:41",
+ "generatedAtMs": 1798720890588,
+ "lastAttempt": "2026-12-31 20:41",
+ "lastAttemptMs": 1798720890588,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 592
+   "count": 590
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+   "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-31 20:30",
+   "ts": 1798720200000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "年末惊天反弹！比特币突然大涨重返5万，背后发生了什么？",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VWng0UUc1Y2FieUJSZFdWZ2VUYWlTSm9jOFRJem13XzE3R1Z2aUdabERpZXd1MWY4QWhTVmZTeGRhb3lsUURqY1dMU0p3d0JfUmhFRFhhbGMwVFkzdkJveDVDWjZsNUgzcURpdkhISDFPN3l0ZE83Zg?oc=5",
+   "time": "2026-12-31 20:22",
+   "ts": 1798719726000,
+   "source": "Google News · FX168财经",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "哈尔·芬尼16年前提出比特币银行构想：可发行兑换BTC的数字货币",
@@ -258,15 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "数据：总空头仓位超 1.03 亿美元，盈利 4740 万美元交易员加仓 ETH 与 BTC 空单",
-   "url": "https://www.chaincatcher.com/article/2316540",
-   "time": "2026-12-31 17:43",
-   "ts": 1798710229000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
    "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
    "time": "2026-12-31 17:13",
@@ -282,15 +291,6 @@
    "ts": 1798706309000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-31 14:00",
-   "ts": 1798696800000,
-   "source": "Cointelegraph",
-   "judge": "中性",
    "kind": "news"
   }
  ],
