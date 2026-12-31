@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 17:16",
- "generatedAtMs": 1798708584678,
- "lastAttempt": "2026-12-31 17:16",
- "lastAttemptMs": 1798708584678,
+ "generatedAt": "2026-12-31 17:33",
+ "generatedAtMs": 1798709606705,
+ "lastAttempt": "2026-12-31 17:33",
+ "lastAttemptMs": 1798709606705,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 601
+   "count": 599
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -186,6 +186,15 @@
    "kind": "news"
   },
   {
+   "title": "老牌比特币钱包 Bither 将停止运营",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTjY5M2NpNkh0V280ZWNQa19KTXNWVVhIMnRiUUlMM2RRUktwWlB1SktMQjBTSEtYenFIdW96ZnVGTG5iX2F5cnc4dHBDN2tMTTZnUV9TQVJIOFdCdjVOWGVfVFZRWUNFXzY0ZFJacTdIcjI4bzRocERkbGFiZDdNcGVDVFJoUHFrMVl1Q1ZnTlF4bUE?oc=5",
+   "time": "2026-12-31 16:18",
+   "ts": 1798705092000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "开发者积极提高安全性 比特币价格应声突破5万美元",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBR2lLYkUxN0dQM1NoNTM3RWRmZm5uY3hSRzFHVE5jYTdxWWRBeXB4clg3QTgtenpNX0lFZ0xDa0VscnFMSmZQcVk3U19sQkNDWHppVFFkSGFJRFVDbVZkZWNNVm8wenJXZEN0Z3NBVQ?oc=5",
    "time": "2026-12-31 16:17",
@@ -263,15 +272,6 @@
    "time": "2026-12-31 15:31",
    "ts": 1798702260000,
    "source": "Google News · ForesightNews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "老牌比特币钱包比太宣布 2027 年 1 月 1 日起停止运营及安全维护",
-   "url": "https://www.chaincatcher.com/article/2316520",
-   "time": "2026-12-31 15:26",
-   "ts": 1798701972000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
