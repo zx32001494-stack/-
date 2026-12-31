@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 15:33",
- "generatedAtMs": 1798702427537,
- "lastAttempt": "2026-12-31 15:33",
- "lastAttemptMs": 1798702427537,
+ "generatedAt": "2026-12-31 15:56",
+ "generatedAtMs": 1798703763633,
+ "lastAttempt": "2026-12-31 15:56",
+ "lastAttemptMs": 1798703763633,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 613
+   "count": 614
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 3,
+  "bull": 2,
   "bear": 3,
-  "neutral": 17,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "一周关掉 11 支基金，加密货币 ETF 结束野蛮生长时代",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HTlNHVy1YRldGNE03OVlJTERsSndDWjluNWZrRU5KZHp5T0U4VjlOcjNGWjVLM29vSmduRldRLU9YcGVBbHc5Y2QwV0x1UVYtaENUdHZUV3Vzck0?oc=5",
+   "time": "2026-12-31 15:31",
+   "ts": 1798702260000,
+   "source": "Google News · ForesightNews",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "老牌比特币钱包比太宣布 2027 年 1 月 1 日起停止运营及安全维护",
@@ -246,15 +255,6 @@
    "ts": 1798697869000,
    "source": "Google News · 深潮TechFlow",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国 SOL 现货 ETF 昨日总净流入 540.998 万美元",
-   "url": "https://www.chaincatcher.com/article/2316475",
-   "time": "2026-12-31 14:15",
-   "ts": 1798697701000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
