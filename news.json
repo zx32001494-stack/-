@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 02:20",
- "generatedAtMs": 1798741249680,
- "lastAttempt": "2027-01-01 02:20",
- "lastAttemptMs": 1798741249680,
+ "generatedAt": "2027-01-01 02:37",
+ "generatedAtMs": 1798742237056,
+ "lastAttempt": "2027-01-01 02:37",
+ "lastAttemptMs": 1798742237056,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "CleanCore 出售几乎全部 4.63 亿枚 DOGE 套现 3340 万美元，转向 AI 数据中心",
+   "url": "https://www.chaincatcher.com/article/2316612",
+   "time": "2027-01-01 02:02",
+   "ts": 1798740172000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
    "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2027-01-01 02:00",
@@ -159,6 +168,15 @@
    "kind": "news"
   },
   {
+   "title": "Bitcoin in 2027 Could Rise to Potential High of $99k, CryptoQuant Says -- Market Talk",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTFlTT21WZ0tmM1pFb0dRNjFsazdtSTdXX1plTUNWR1V1OXVwUU10dlluR21EeDFUY1JsekxDVlZvXzQ3X3JxczBENUNlM2N0eG1HbHZqV2lGRnRqMHlONWZIVDlTRnQzUzFTUkxCcVhqT0NUWFYtbGJnLVd4Y1dSTjRwbW5wMTYtcll0UXNNazhwVXp0T1E?oc=5",
+   "time": "2027-01-01 01:33",
+   "ts": 1798738428000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "抗量子安全方案初现共识，比特币2026年收官日短暂重返5万美元关口",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93dzRIckVscF9jbndBcDdFOVJjenVEamNwcTl2bExPRGR5dHF2dURuUVVDWUZXbHlqRkktNHFWUFlMVDZBaktMTm5OSFN6cEt5?oc=5",
    "time": "2027-01-01 01:33",
@@ -183,15 +201,6 @@
    "ts": 1798738321000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin in 2027 Could Rise to Potential High of $99k, CryptoQuant Says -- Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONW15VTI3OVNIQzdza0xVZUtrU2xJYnJLVXB2SFcwQ0RhTjNSYTdGa2RPY19zNmcxTjk2S2NFbG5qYjJBQzFtNk81eDBtWDdfVXhFcUFRQURiWWdFRzlDcHF3cDc4MjY1WnRHdDlzWHBNWGI3cWhGVnZZMFp6TUtDS2hraG85eXFld2dZaXVqX3VCaGwwM29HYnRJWDhpRzN5NXc?oc=5",
-   "time": "2027-01-01 01:24",
-   "ts": 1798737840000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
    "kind": "news"
   },
   {
@@ -255,15 +264,6 @@
    "ts": 1798735888000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "2026年美国加密货币监管十大进展",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmFZakdEVU1jd3JwUmR5eVlNYmZPMklsak0wamhPaHh0OWl4V2hzWXN5em9OUnpyXzZGbkFEYW5UdWk4bmxmMGdJelotejR0d2tmNzJBT20wa2oxUU94b2wzUzJOUWVoR2pSMnU3cGV0MHVtQmxPcV9Hc3RtZW5wOS1uY19PSVI3MWRWMnRGVU9BZC1mNWNtWTZlOVMzaW9yNWhuMXV4eTFTdTg?oc=5",
-   "time": "2027-01-01 00:16",
-   "ts": 1798733805000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
    "kind": "news"
   },
   {
