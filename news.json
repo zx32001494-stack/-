@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 16:27",
- "generatedAtMs": 1798705642994,
- "lastAttempt": "2026-12-31 16:27",
- "lastAttemptMs": 1798705642994,
+ "generatedAt": "2026-12-31 16:37",
+ "generatedAtMs": 1798706250292,
+ "lastAttempt": "2026-12-31 16:37",
+ "lastAttemptMs": 1798706250292,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 2,
+  "bull": 3,
   "bear": 2,
-  "neutral": 19,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,20 @@
    "kind": "okx"
   },
   {
+   "title": "谢家印：穿越行业周期，坚持做一家有温度的交易所",
+   "url": "https://www.chaincatcher.com/article/2316529",
+   "time": "2026-12-31 16:34",
+   "ts": 1798706055000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "近12万人爆仓！比特币大涨重返5万美元 抗量子升级取得关键进展",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wMTB5bHBTY2g1eWZJOUsxS2JQcW1wR0RENnIxTEVObVF3REc4eUltaUNIRExrZXNaNkJuV3J1VmJTeENHZ0tmcDNwR2x1WHVyQ0c1Vm9QY3dlYm5GSnZYOXdmbw?oc=5",
-   "time": "2026-12-31 16:18",
-   "ts": 1798705109000,
-   "source": "Google News · 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hVVN5YXdZRzU3TVU5MW9acXg0X2hJUVJVWGpqdHhNbUp5bDBXV2FGdTF2UHJWaE1ZWXNnQzR5dnI1NkNEUW11V29ETXp5d0NsTkJOazhDdXl1bWpfeE5SWWItdzFTclViMnc?oc=5",
+   "time": "2026-12-31 16:30",
+   "ts": 1798705802000,
+   "source": "Google News · 中金在线",
    "judge": "中性",
    "kind": "news"
   },
@@ -146,6 +155,15 @@
    "time": "2026-12-31 16:17",
    "ts": 1798705072000,
    "source": "Google News · 联合早报",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "为什么比特币价格今日上涨 5.2%？",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONUVSWFhNYlMwUzZtT050djg3Tk00aUhOSmdLcmZGRHl1YTVQUHRDQ1Y1ZWhTMVk3TkM1aHBMLTU4aVlZaW9pQTRMT3VMWERaSFBWTU9VVGcwcHM4elFpRVJ2TEk5aW9KelRRZDc4TzB0Y2ZBQkNKRVpLODdLb0VmVm9XcnhZVFVGb0Yzck9WX1k2ZzZGMG5OUVlZSzVOdDd1SXZqMA?oc=5",
+   "time": "2026-12-31 16:08",
+   "ts": 1798704533000,
+   "source": "Google News · Traders Union",
    "judge": "偏多",
    "kind": "news"
   },
@@ -173,6 +191,15 @@
    "time": "2026-12-31 16:00",
    "ts": 1798704000000,
    "source": "Google News · 香港01",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "中国拟禁止矿机制造和销售……比特币这次也会受益？",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1UUdsVmlORl8zRjhnTmNqdzVFYlNuN2M0cW0tZDdKWm1xajJyY0xzaTFYWlM2aFVINUw3R1VBc1lZZEhUY3Rrcl91MWNkNkk?oc=5",
+   "time": "2026-12-31 15:54",
+   "ts": 1798703666000,
+   "source": "Google News · 매일경제",
    "judge": "中性",
    "kind": "news"
   },
@@ -228,33 +255,6 @@
    "ts": 1798701097000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币重返5万美元开发者距离就安全升级达成共识又近一步- 数字货币/ 区块链",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6anE3NjRWZkhnSy1KZUpCcTVCaC1rQjh4WC1Hdmx3R1g1YVliYnhkMTZ2R29uQ2ZZYTlsTklJdExSNS1jTVl4eXhocFNEOVc3b1RGc0FlX0JYeTlFTmFFZw?oc=5",
-   "time": "2026-12-31 15:07",
-   "ts": 1798700820000,
-   "source": "Google News · cnBeta.COM",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bithumb 将终止 FLUX、PUMPBTC 交易支持",
-   "url": "https://www.chaincatcher.com/article/2316515",
-   "time": "2026-12-31 15:05",
-   "ts": 1798700758000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "链上 MT4/MT5 交易平台 XStable 正式上线跟随交易功能，支持交易信号及 EA 自动化策略",
-   "url": "https://www.chaincatcher.com/article/2316512",
-   "time": "2026-12-31 14:53",
-   "ts": 1798700022000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
