@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 03:50",
- "generatedAtMs": 1798746614282,
- "lastAttempt": "2027-01-01 03:50",
- "lastAttemptMs": 1798746614282,
+ "generatedAt": "2027-01-01 04:04",
+ "generatedAtMs": 1798747483465,
+ "lastAttempt": "2027-01-01 04:04",
+ "lastAttemptMs": 1798747483465,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 608
+   "count": 610
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 6,
-  "neutral": 16,
+  "bear": 5,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -155,6 +155,15 @@
    "time": "2027-01-01 03:30",
    "ts": 1798745400000,
    "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase 提交申请为股票永续合约添加到期日",
+   "url": "https://www.chaincatcher.com/article/2316616",
+   "time": "2027-01-01 03:25",
+   "ts": 1798745128000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -281,15 +290,6 @@
    "time": "2027-01-01 00:51",
    "ts": 1798735915000,
    "source": "Google News · 新浪网",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 跌破 49000 美元",
-   "url": "https://www.chaincatcher.com/article/2316606",
-   "time": "2027-01-01 00:51",
-   "ts": 1798735888000,
-   "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
   }
