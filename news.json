@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 09:13",
- "generatedAtMs": 1798679616952,
- "lastAttempt": "2026-12-31 09:13",
- "lastAttemptMs": 1798679616952,
+ "generatedAt": "2026-12-31 09:24",
+ "generatedAtMs": 1798680255546,
+ "lastAttempt": "2026-12-31 09:24",
+ "lastAttemptMs": 1798680255546,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
-  "bear": 4,
-  "neutral": 14,
+  "overall": "偏多",
+  "bull": 5,
+  "bear": 3,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "美国 HYPE、NEAR 现货 ETF 单日合计净流入 163.50 万美元",
+   "url": "https://www.chaincatcher.com/article/2316440",
+   "time": "2026-12-31 09:14",
+   "ts": 1798679686000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "美国 ZEC 现货 ETF 单日总净流入 2766.88 万美元",
+   "url": "https://www.chaincatcher.com/article/2316439",
+   "time": "2026-12-31 09:14",
+   "ts": 1798679665000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "黄金白银直线跳水，国际油价走势分化，比特币升破50000美元_铂银钯",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBudGtKWENtNGs1RzlsS2dXVTlWYkxRXzA2LUdnM0g3T0Vpc0E5cUhTc1BGeUhqanJSTkpPc2N0ZnNBRDgyWWZvZThuUkNpS0g3ZEZ6MjlSRmxJN01QOGtrVA?oc=5",
+   "time": "2026-12-31 09:12",
+   "ts": 1798679544000,
+   "source": "Google News · 证券之星",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "美股夜盘：比特币回升至51000美元 加密货币概念股Strategy、BMNR升7%",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNblM0MUNNN1c5NWF1YVNzTm1LSkU5VHpOQlBnTDBwaUNRbWFzdEZ1dlpzQlNzNDMyVFY5TXk1NDdIdHExYTZETDlOSVM0V0t1UkF0QWR6VzlUZ3UycFQyS2tOQzQtWEJXaXI5MGVodzhXaDBUR1pka1NxMkpkUzVKM0tCTTNMME1zQzM4R0VKVmhUMWpkQUNwU1NYMDlCVnY5TXRWM3NwdVRuMWJMaUpj?oc=5",
    "time": "2026-12-31 09:07",
@@ -177,21 +204,21 @@
    "kind": "news"
   },
   {
+   "title": "美联储鹰派施压 2027，比特币守 4.8 万关口抗跌",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZm5tRkprelpFTjhQN25Ld2lUanUyNGwtYW1TY29JNmRNQmtWajU0UmFFSS1jX1cxbHFKY29uOUJ3dXFGc1EzNFNEOF92eGJFSUdfOEpubjFTZE1KSXdpVEtDcUtDbFRudHItYkk3VEpremRHUG1vQ2s4QmFPM1R4cm5kMFZOanR1M0EyOWE3X1prX0tETFZQMkQ5clJETVBNNUo0V0VCSXFqQQ?oc=5",
+   "time": "2026-12-31 08:58",
+   "ts": 1798678706000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "链上投资平台 Foco 宣布停运，用户须两周内提取资金",
    "url": "https://www.chaincatcher.com/article/2316431",
    "time": "2026-12-31 08:57",
    "ts": 1798678624000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "黄金白银直线跳水，国际油价走势分化，比特币升破50000美元",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnlxdVI5M0VUS1cwc2xrRUlPYnVaTHdHdWN1a3NSRDRkY0ctR0JHcU1VVWZVR2xRWk9Yc3VQZkY2Q0R3UTdyLVBpUGZSaGJub0QwQTF6aWpubUdHV0JFWDZDU1ZQTXNQcmlxTVhmR0J4MXFSdGk5N21WSXdiRkFxbk1GQS1JN1MzYUVRMg?oc=5",
-   "time": "2026-12-31 08:53",
-   "ts": 1798678380000,
-   "source": "Google News · 21财经",
-   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -228,33 +255,6 @@
    "ts": 1798677418000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase美国比特币永续合约或面临更换清算机构的要求",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ORjZ4WUdQZkhZMEgxTVlWZnJaa1pCTDRpRG4wOWZ2cDhieUhnc1laVWJ5OTkxNVZCTDN2d3EwU3pncGgyTmVDZ0xmbjc5ZzJxeHFOREltak56WjRMcFlkX2E3cWNfdw?oc=5",
-   "time": "2026-12-31 08:34",
-   "ts": 1798677277000,
-   "source": "Google News · TradingView",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "2026年的以太坊：残酷市场、量子考验与主网回归",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeE5kM1E2TzVlOW5QTWdqWUdvLXNIM18tYzQxUXpiaGJaYlVUaWU0a2dyLUotN3YybXJTOXRpc1RUb3cwc04waGpkQnlpWktoamp5d2FnbC1iaFA1WjdPMmxSZlFmOHloaUg5TnJ1Sk1RQXYwLVJucGVHS0NjdjJEUktaQjdCQVNVV0FVYUtrUmVTaVFFQW5VWUhQTlpOeUZpcFhoY3E1YUVWQ25tcjlWMlhCaW40SEk?oc=5",
-   "time": "2026-12-31 08:16",
-   "ts": 1798676195000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币升破50000美元，日内涨超2%_股市直击",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13OEE4MFpHeVZ3eENHNnhGbk5uSlpUQ01zZjg5YlVDTW1YVHdrZmQ2cVhmV0ZzSUNvZW1lQmZJMWdiRVZ2Nm1sOVZwcms4Ym5jUEtNSFVwUC04UFVMeVhOeGdB?oc=5",
-   "time": "2026-12-31 08:06",
-   "ts": 1798675601000,
-   "source": "Google News · 证券之星",
-   "judge": "中性",
    "kind": "news"
   },
   {
