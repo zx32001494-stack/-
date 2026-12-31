@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 11:39",
- "generatedAtMs": 1798688356492,
- "lastAttempt": "2026-12-31 11:39",
- "lastAttemptMs": 1798688356492,
+ "generatedAt": "2026-12-31 11:57",
+ "generatedAtMs": 1798689456480,
+ "lastAttempt": "2026-12-31 11:57",
+ "lastAttemptMs": 1798689456480,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 615
+   "count": 619
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 5,
-  "neutral": 15,
+  "bear": 4,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "数据：Coinbase 外流 USDC 1 小时内 96% 转为 ETH、DAI",
+   "url": "https://www.chaincatcher.com/article/2316486",
+   "time": "2026-12-31 11:48",
+   "ts": 1798688919000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "RootData 数据: SOXL、SOXS、KORU 位列热门股票 ETF 前三，Binance、Bitget、OKX 均进入成交额前三",
+   "url": "https://www.chaincatcher.com/article/2316478",
+   "time": "2026-12-31 11:43",
+   "ts": 1798688629000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：2026 年加密货币黑客攻击总损失超 100 亿美元，创历史新高",
+   "url": "https://www.chaincatcher.com/article/2316484",
+   "time": "2026-12-31 11:39",
+   "ts": 1798688397000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "ABRAXAS CAPITAL 提取价值$2.0865亿的比特币和以太坊在过去16 小时内，Abraxas C...",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdXZRM3RFUHdPXzdwLVctdlBybmlvVmlLNFcwRWgtcHRZbk9zSGMzQlpqY0YxREgzZ3BsWGNieDJaTktESzQ1S2pkWm5JYTNSXzI2dTAzcU5LQmpsaTRGOHdncEhlV19aSUphRzdHVWRBLU9pWGhQY0h3MWlBSGV1ZGZRRjZNX1NnQVV3LVhVZ0g5LTloUFFZYV9BclVhLWdKdUVRT1pWOWVpdEhMdC05NmpB?oc=5",
+   "time": "2026-12-31 11:37",
+   "ts": 1798688224000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Vitalik披露以太坊执行层原生后量子及AI安全账户升级提案最新进展",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOE1id0trR3pNWUpfV0lRdE1EQW9rZzRfYzFEM0JxakwwRVE5RjhCcFNzZXhqa2FvUWhfVEQ0ZFFIRmM1c3E0c255MlhHYlIyaEhwNzlpVEJRQlg0LXdIQjdkbUk2eWJ6Rmx2NWo2YU85b2VFMW5ZVkFMeVVwd280RGxqdw?oc=5",
    "time": "2026-12-31 11:35",
@@ -222,48 +258,12 @@
    "kind": "news"
   },
   {
-   "title": "交易员 1087 万美元 BTC 和 ETH 空单遭清算",
-   "url": "https://www.chaincatcher.com/article/2316458",
-   "time": "2026-12-31 10:20",
-   "ts": 1798683623000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
    "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 10:14",
    "ts": 1798683245000,
    "source": "Cointelegraph",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget UEX 日报｜道指跌破5万点，美联储纪要指向进一步加息，BTC重返5万USDT（2026年12月31日） | Bitget 资讯",
-   "url": "https://www.chaincatcher.com/article/2316452",
-   "time": "2026-12-31 10:04",
-   "ts": 1798682647000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "OKX 永续 ETH 在 1,640.00 美元挂出约 581.38 万美元卖单",
-   "url": "https://www.chaincatcher.com/article/2316455",
-   "time": "2026-12-31 10:02",
-   "ts": 1798682535000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "ETF异动 | 比特币今晨升破5万美元 华夏比特币(03042)涨近5% 嘉实比特币(03439)涨超4%",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzJKekhZbDhfc1A5V29naDM1RjR1Q3pFYUtXaU05NlU4QW5pOHRWU2VDME50R2daWWczRVdYWkp2cm9xeGVfZXBkckh1YzYxbjlqWVZoQTBFLTBSR1dkR3FlWVhJTmRiV1I3SnVIZW5CRFJJV0hZUk1iN3lWRWZWTzktdHhiTVhyWnZKYko0ZmxESmRvMEViOUdtcGR0blctZy1xQzNadw?oc=5",
-   "time": "2026-12-31 10:00",
-   "ts": 1798682432000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
    "kind": "news"
   },
   {
