@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 20:41",
- "generatedAtMs": 1798720890588,
- "lastAttempt": "2026-12-31 20:41",
- "lastAttemptMs": 1798720890588,
+ "generatedAt": "2026-12-31 21:03",
+ "generatedAtMs": 1798722205303,
+ "lastAttempt": "2026-12-31 21:03",
+ "lastAttemptMs": 1798722205303,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 590
+   "count": 591
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 6,
+  "bull": 4,
   "bear": 5,
-  "neutral": 12,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "午夜前卖出比特币，荷兰持有者若在1月买回，可能毫无税务收益",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYllHRXBja2U1SXRTLUQxV2Q4b25ONnVCVGVBN0diZjlleUEtNGpPVjJSU1B4N0hxRnVmc05BTjg0T1g5VzByWW1vaVBXYzZwT200MzFjN1hZaG1mS1g1OE9uLTVXVE9QLWVoNjlwcGg5RU54anBHYjBXa05qc0pzazRMRDg0X2txXzVqNnZ1NHNKX2pFWDkwc092ejhQaHZmemlYd0pwTTZHRFJsTzJqQ0F6Qm9JZGVJbGVYSFM1clZFZ1M1akNsVjkzMUhWM09CODRTUkpaS2k3cmFZYkNLYU15M01mZDhLRWc?oc=5",
+   "time": "2026-12-31 20:49",
+   "ts": 1798721396000,
+   "source": "Google News · WEEX",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币应对量子风险根本不需要CEO。它的开发者们公开辩论、达成妥协，并提前一个月发布了草案提案。 阅读今日狼窝： [...",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSjRKaU9UMkFRYXJCWGg5MTZsNkt1Zi1Da3lKaGQ1Q0Rtc2pPVkxXMnM0a184Y19qRWFCOUhDcHMycVl2VEFIX19XNXF3NDZZOGNGbVU5ZjNuTXY5SGFNYjlFb0J5ZVNLTy00RlZwRGRDbVNETF9hZHNQRllTOGZTZFZrR0ZMWFJRcTRwOW02dWl5VXdZeG9pYjktYWN2enR3R3hpeUVpZDI3YkxBeEE?oc=5",
+   "time": "2026-12-31 20:31",
+   "ts": 1798720272000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
    "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 20:30",
@@ -147,6 +165,15 @@
    "ts": 1798719726000,
    "source": "Google News · FX168财经",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Bitget 谢家印：托管与交易分离后，交易所靠什么竞争？",
+   "url": "https://www.chaincatcher.com/article/2316559",
+   "time": "2026-12-31 20:18",
+   "ts": 1798719502000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -246,33 +273,6 @@
    "ts": 1798712198000,
    "source": "Google News · 澳洲",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "🚨𝗝𝗨𝗦𝗧 𝗜𝗡: 🇺🇸 以太坊现货 ETF 在 12 月 30 日录得 $2,190万 的净流入。",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWHdaLVFPcFJGNVVnX0JRVGlTWWh2QkRXVEpoX25xVzRhMUpiMFBSdmVqbmxESnJWczFWaDItMjM4ZUs0LUxaMVduU3pocDJMVVNac1A0aFoycG5lcWZUQklUTUlxd2RWNUFWSmxfMWNSVGdrWTdvUU83ekV4UkdfazNuZkVyaGYxYTBuVml6VEQ2UGVjaHc0RGluR2NaNFU3eUZ6OUdMQktfU0tq?oc=5",
-   "time": "2026-12-31 18:16",
-   "ts": 1798712193000,
-   "source": "Google News · Moomoo",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊基金会研究员再警告 BN254 风险，建议 Tornado Cash 等隐私协议用户尽快撤资",
-   "url": "https://www.chaincatcher.com/article/2316543",
-   "time": "2026-12-31 18:04",
-   "ts": 1798711471000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币年末报喜收官！站上5万美元，量子威胁为何反成看涨叙事",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51bXY2RlFpVEIzM2dIX0c3R1A3bHFuNjZ1SGxySG9QTFdKSmR6MkROcTItTHA0bFdGWWIyM0dkRDBiLUU1Z2FOVFVPSlNYSDVXdFIxeTVNRjBYOUc4cEhRVW84cUowb1E5S01iQ0p1MnNRUm5HRVFYRzhWR1VTYVU?oc=5",
-   "time": "2026-12-31 17:54",
-   "ts": 1798710883000,
-   "source": "Google News · PANews",
-   "judge": "偏多",
    "kind": "news"
   },
   {
