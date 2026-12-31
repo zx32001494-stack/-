@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 00:20",
- "generatedAtMs": 1798734030983,
- "lastAttempt": "2027-01-01 00:20",
- "lastAttemptMs": 1798734030983,
+ "generatedAt": "2027-01-01 00:32",
+ "generatedAtMs": 1798734735959,
+ "lastAttempt": "2027-01-01 00:32",
+ "lastAttemptMs": 1798734735959,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 600
+   "count": 601
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 8,
-  "neutral": 12,
+  "bear": 9,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -137,6 +137,15 @@
    "time": "2027-01-01 00:02",
    "ts": 1798732966000,
    "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 跌破 50000 美元",
+   "url": "https://www.chaincatcher.com/article/2316600",
+   "time": "2026-12-31 23:52",
+   "ts": 1798732361000,
+   "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
   },
@@ -255,15 +264,6 @@
    "ts": 1798728885000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Solana 联创：后量子方案尚未完成审计，但叠加额外签名风险较低",
-   "url": "https://www.chaincatcher.com/article/2316588",
-   "time": "2026-12-31 22:54",
-   "ts": 1798728858000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
