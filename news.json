@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 06:38",
- "generatedAtMs": 1798756715589,
- "lastAttempt": "2027-01-01 06:38",
- "lastAttemptMs": 1798756715589,
+ "generatedAt": "2027-01-01 07:01",
+ "generatedAtMs": 1798758081466,
+ "lastAttempt": "2027-01-01 07:01",
+ "lastAttemptMs": 1798758081466,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 609
+   "count": 613
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 6,
-  "neutral": 17,
+  "bear": 5,
+  "neutral": 18,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -141,21 +141,21 @@
    "kind": "news"
   },
   {
+   "title": "数据：3iQ 比特币 ETF 6 小时内转移 2016 枚 BTC 至新钱包，追踪地址仍持有 3549 枚 BTC，价值 1.75 亿美元",
+   "url": "https://www.chaincatcher.com/article/2316628",
+   "time": "2027-01-01 06:14",
+   "ts": 1798755288000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Coinbase 可将比特币购买成本列入你的税务表格，但不会向 IRS 报告",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaE15UGZTaGYzVk9ZdXo0dzNkTlNEOEp6eHF3aTF4MF9YSnNpN01wZzRHbWlFZE9Ebll3V281MnJ5bENVTnFrRHVzcERNN0FyV2EtOUc5UlBabUhUbFJhMmg1UDV2Xzlnc01vcmQyUTRBcmFJc3lzNS0yLXdLaWhqejFKR3JCdFpRc3pobkhtT1UtOFNUcFk3MHduMlVwR2poODVNenBWRGF4TzZGdm9IaTBFdGdhanFqYzRuWVBEamxVSGw1bUlLNUR0bVhzY0d4XzVxWkg0dmJ3eUVUU2N5TTEtNm4xaTJ2X1E?oc=5",
    "time": "2027-01-01 05:39",
    "ts": 1798753179000,
    "source": "Google News · WEEX",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bill Miller IV：利用量子计算攻击比特币“还很遥远”",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFRSbllaSFdycmdKRmRQLWRaWXJNR0M0cWF2VGlWbENadFZSWGMtUGlPTEdES0dTZnRObElxOUtKblVkeW14Q0R4Nk53LXFvb2J0bXFKY3RzVlJscFlpU0dMUDlMamlvaWsxMEU3eWN6NW1fZjByWkstVk9Td0ZBZmo1S3BfSmlrQlNVSjh4RW9KaXpDaVZGZQ?oc=5",
-   "time": "2027-01-01 05:15",
-   "ts": 1798751700000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -258,15 +258,6 @@
    "kind": "news"
   },
   {
-   "title": "量子升级达成妥协后，比特币涨势面临51,600美元考验",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2pSakxCekRRYVRHOVFpZ2h2dGNBRHdVdnFZc2ZEc1Jkb09xQTFxaHNZaEgwYnd1aFFNcTQ5OXA1ZmpFRm1XaWRFWEg1QmJ6OVRmZFgxTUtNMTVoVzZkWlVCdzIyaEVkVXNwY2NUWW5EOV92ZEZPSzVQdW1LX2w1ejQ3Zm0ybWoycGdKLXE2TjJUd2l3WjR1cTRB?oc=5",
-   "time": "2027-01-01 03:15",
-   "ts": 1798744500000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
    "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
    "time": "2027-01-01 03:01",
@@ -280,6 +271,15 @@
    "url": "https://www.chaincatcher.com/article/2316614",
    "time": "2027-01-01 03:01",
    "ts": 1798743697000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "CleanCore 出售几乎全部 4.63 亿枚 DOGE 套现 3340 万美元，转向 AI 数据中心",
+   "url": "https://www.chaincatcher.com/article/2316612",
+   "time": "2027-01-01 02:02",
+   "ts": 1798740172000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
