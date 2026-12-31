@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 00:10",
- "generatedAtMs": 1798733425082,
- "lastAttempt": "2027-01-01 00:10",
- "lastAttemptMs": 1798733425082,
+ "generatedAt": "2027-01-01 00:20",
+ "generatedAtMs": 1798734030983,
+ "lastAttempt": "2027-01-01 00:20",
+ "lastAttemptMs": 1798734030983,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 599
+   "count": 600
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
+  "bull": 1,
   "bear": 8,
-  "neutral": 13,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -141,12 +141,30 @@
    "kind": "news"
   },
   {
+   "title": "数据：贝莱德再度向 Coinbase Prime 转移逾 3.24 万枚 ETH，约合 5317 万美元",
+   "url": "https://www.chaincatcher.com/article/2316599",
+   "time": "2026-12-31 23:43",
+   "ts": 1798731809000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "2026年最大加密货币盗窃案，币安创纪录63亿美元损失居首",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTkgyLVNJTFRqX0xnTk5nZjUwVFREQzkxQklUS0YxQ0k3LUVYSE5FbjA4VllJRDZyWWU2ellzSVc0YUFoc19tTXUxMDBjU1BDZlIxS0ZMeXp2M3R1YkJ2Si1NU3BfUHlPV2xaNkdDekNzM293NzNxOTl5VXM3YzYxTW4yU2d5a0s5OGhmRHB3dmFPRElGb2Q3LXBsdnBnVHhMdXRJTFNYcWI2ZUM1TmJjbVlrMkJEOVVQYmpURTBlZnNaQW1oMVdidA?oc=5",
    "time": "2026-12-31 23:39",
    "ts": 1798731559000,
    "source": "Google News · Bitcoin News",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊现货 ETF 昨日总净流入 2198.71 万美元，贝莱德 ETHA 净流入 5644.94 万美元居首",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRlRvRm1OMnEwUlRKcnctRHJsX0UxVXFoQ3ByOTZ2bXE4WE5reWFYV053THZlSUlHRVNLWUNwWWdpMWYtNHRnaU5SckkxeXZLQkpXOW92WTllYUVmeWZNVmlkUkxCRlJqbUxxOEVkbzgtZDdscGNQNV9selVSTG5wY3h5WQ?oc=5",
+   "time": "2026-12-31 23:36",
+   "ts": 1798731373000,
+   "source": "Google News · CryptoRank",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -244,24 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2316588",
    "time": "2026-12-31 22:54",
    "ts": 1798728858000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币这次真的死了吗？英国知名媒体对这种加密货币未来的发问",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOT18wWWJtT1V1aV9relVlWVFmOG1rTkdRcUczVHpxUzRLak1fM1IyZXhoWFNLck5vWmFCd05OLTdkVzRwMTgtakJ4MHUtNHExYjBYMV81WV9sOGRlS0tKYWhldk81LWw4S0tNWlM0ZUNBQ3dsWmFNQ0xJN2Q1MmN1bXNaMTM4YnNjcllScHU5RDhhTXktRkVtelo3eXRwX1A0b1VodTVaSXFqV1VFVWtVQmNhXzVuejd5Ti1pazVpYllLMVNEdlRnb182NlVHS1ZodnVpa1lncE1fRUpoTmtwZFZqR3A4Y0ZFeVU2aXdkdjV2S1E0RmdmdE9nNkRBM2tkdU9JZ3RYZw?oc=5",
-   "time": "2026-12-31 22:46",
-   "ts": 1798728375000,
-   "source": "Google News · WEEX",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "NEAR 联创：2027 年将加速整合 AI 与加密业务，打造统一用户体验",
-   "url": "https://www.chaincatcher.com/article/2316585",
-   "time": "2026-12-31 22:44",
-   "ts": 1798728260000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
