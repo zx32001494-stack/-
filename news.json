@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 05:37",
- "generatedAtMs": 1798753068121,
- "lastAttempt": "2027-01-01 05:37",
- "lastAttemptMs": 1798753068121,
+ "generatedAt": "2027-01-01 05:47",
+ "generatedAtMs": 1798753673008,
+ "lastAttempt": "2027-01-01 05:47",
+ "lastAttemptMs": 1798753673008,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 608
+   "count": 609
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Coinbase 可将比特币购买成本列入你的税务表格，但不会向 IRS 报告",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaE15UGZTaGYzVk9ZdXo0dzNkTlNEOEp6eHF3aTF4MF9YSnNpN01wZzRHbWlFZE9Ebll3V281MnJ5bENVTnFrRHVzcERNN0FyV2EtOUc5UlBabUhUbFJhMmg1UDV2Xzlnc01vcmQyUTRBcmFJc3lzNS0yLXdLaWhqejFKR3JCdFpRc3pobkhtT1UtOFNUcFk3MHduMlVwR2poODVNenBWRGF4TzZGdm9IaTBFdGdhanFqYzRuWVBEamxVSGw1bUlLNUR0bVhzY0d4XzVxWkg0dmJ3eUVUU2N5TTEtNm4xaTJ2X1E?oc=5",
+   "time": "2027-01-01 05:39",
+   "ts": 1798753179000,
+   "source": "Google News · WEEX",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Bill Miller IV：利用量子计算攻击比特币“还很遥远”",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFRSbllaSFdycmdKRmRQLWRaWXJNR0M0cWF2VGlWbENadFZSWGMtUGlPTEdES0dTZnRObElxOUtKblVkeW14Q0R4Nk53LXFvb2J0bXFKY3RzVlJscFlpU0dMUDlMamlvaWsxMEU3eWN6NW1fZjByWkstVk9Td0ZBZmo1S3BfSmlrQlNVSjh4RW9KaXpDaVZGZQ?oc=5",
    "time": "2027-01-01 05:15",
@@ -192,15 +201,6 @@
    "ts": 1798749017000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin 钱包 Bither 将于1月1日停止运营，原因涉及 SPV 局限性",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaWltRkNKaUd0T3BPUHhDMlN5X2drX1kxVXVLVjlTbVNFdnJtZ09DSjlDdThEUzBpN0lXTjFVaEdpb0h1MXYzZ1VvTGhGakhkSTZnVGFSaUpnWERXVGtrWE5Vay1TU0JmaXBZUXpLRGw5SGQycE5UWW53UXcxQzZKYXZzT2lINUt2RU9fNUVLbGliZDU4?oc=5",
-   "time": "2027-01-01 04:00",
-   "ts": 1798747200000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
    "kind": "news"
   },
   {
