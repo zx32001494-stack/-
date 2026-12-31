@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 21:03",
- "generatedAtMs": 1798722205303,
- "lastAttempt": "2026-12-31 21:03",
- "lastAttemptMs": 1798722205303,
+ "generatedAt": "2026-12-31 21:15",
+ "generatedAtMs": 1798722921459,
+ "lastAttempt": "2026-12-31 21:15",
+ "lastAttemptMs": 1798722921459,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,12 +132,30 @@
    "kind": "okx"
   },
   {
+   "title": "Wall Street's Bitcoin Bulls Whiffed in 2026 -- WSJ",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUVBKekpOS20xR1lCaV8ydl9IaUNZbUJvdEs1TmlOaFN3NWMxWjFOMUpIeS1VZDEwWXRrc3laNEVrU0U3OEh3XzNmMG14amJQZEhpTjNUS0N4am9CZGdPZ2loYUFDS2UtSzAyQURoMW1NWnF2Z2k4eExFMnZBbWVQRmFNRkttWFd0azJ3dXo3cWM?oc=5",
+   "time": "2026-12-31 21:00",
+   "ts": 1798722000000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "午夜前卖出比特币，荷兰持有者若在1月买回，可能毫无税务收益",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYllHRXBja2U1SXRTLUQxV2Q4b25ONnVCVGVBN0diZjlleUEtNGpPVjJSU1B4N0hxRnVmc05BTjg0T1g5VzByWW1vaVBXYzZwT200MzFjN1hZaG1mS1g1OE9uLTVXVE9QLWVoNjlwcGg5RU54anBHYjBXa05qc0pzazRMRDg0X2txXzVqNnZ1NHNKX2pFWDkwc092ejhQaHZmemlYd0pwTTZHRFJsTzJqQ0F6Qm9JZGVJbGVYSFM1clZFZ1M1akNsVjkzMUhWM09CODRTUkpaS2k3cmFZYkNLYU15M01mZDhLRWc?oc=5",
    "time": "2026-12-31 20:49",
    "ts": 1798721396000,
    "source": "Google News · WEEX",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "拉脱维亚争夺加密牌照枢纽地位，波兰因 MiCA 陷入僵局",
+   "url": "https://www.chaincatcher.com/article/2316563",
+   "time": "2026-12-31 20:35",
+   "ts": 1798720526000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -255,24 +273,6 @@
    "ts": 1798712467000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：12 月加密市场融资额环比下降 54.8% 至 2.2 亿美元，Variational 单笔占逾四成",
-   "url": "https://www.chaincatcher.com/article/2316545",
-   "time": "2026-12-31 18:19",
-   "ts": 1798712392000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "25岁朝鲜男子在柬埔寨被羁押，12亿美元比特币从哪来？｜新闻分析",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWHhtOUhRWDd4T3ZES2syaXlJMmNRTWU1QmVHTGhrcEFLVGU5OXdteTQ0YU4wTTNSSDR0Y0psM2VuMXRXNHU0VGp0VThIV0tqMHk0dnZXcUw0MU4wcHJ2ejhTZC1oZXZPam9EdkZCLWFiejhjQ1hYY0dnMkNDWjFqZjVNc3VVUGFiWktMUWktLThLWXY0WVpHc1Bqb1QtcHJJUENUZHZEQ19tMEFqbGJKazZNVXpBcTZzZk8tQ191N1htbm9lY01wZFNPOFo2QQ?oc=5",
-   "time": "2026-12-31 18:16",
-   "ts": 1798712198000,
-   "source": "Google News · 澳洲",
-   "judge": "中性",
    "kind": "news"
   },
   {
