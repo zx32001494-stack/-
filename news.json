@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 17:47",
- "generatedAtMs": 1798710453397,
- "lastAttempt": "2026-12-31 17:47",
- "lastAttemptMs": 1798710453397,
+ "generatedAt": "2026-12-31 18:03",
+ "generatedAtMs": 1798711398196,
+ "lastAttempt": "2026-12-31 18:03",
+ "lastAttemptMs": 1798711398196,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 596
+   "count": 597
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "加密交易所 Flipster International 将逐步停止运营",
+   "url": "https://www.chaincatcher.com/article/2316535",
+   "time": "2026-12-31 17:28",
+   "ts": 1798709294000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：The Smarter Web Company 增持 9.28 枚比特币，总持仓达 2130 枚",
@@ -263,15 +272,6 @@
    "time": "2026-12-31 15:54",
    "ts": 1798703666000,
    "source": "Google News · 매일경제",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "全线大涨，近12万人爆仓！比特币，升破51000美元",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yTnNNY0dHeDFWNjJtN2d5RHVRVU92cE90VEJtTWtmb3lseWF5eFh0czA4QkZaS0RuSEVTWHI3WHJYTDcxS1NxNThUVUZjbUZQZTdxM1AySXp3YVF6TC1rNmc2TXJydw?oc=5",
-   "time": "2026-12-31 15:54",
-   "ts": 1798703640000,
-   "source": "Google News · 每日经济新闻",
    "judge": "中性",
    "kind": "news"
   },
