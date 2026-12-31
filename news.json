@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 14:48",
- "generatedAtMs": 1798699722289,
- "lastAttempt": "2026-12-31 14:48",
- "lastAttemptMs": 1798699722289,
+ "generatedAt": "2026-12-31 15:03",
+ "generatedAtMs": 1798700620224,
+ "lastAttempt": "2026-12-31 15:03",
+ "lastAttemptMs": 1798700620224,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 613
+   "count": 614
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -36,11 +36,20 @@
   "overall": "偏多",
   "bull": 4,
   "bear": 2,
-  "neutral": 16,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
+  {
+   "title": "欧易关于 CTC 置换的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-support-ctc-crypto-migration",
+   "time": "2026-12-31 15:00",
+   "ts": 1798700412345,
+   "source": "OKX 公告 · 上新",
+   "judge": "中性",
+   "kind": "okx"
+  },
   {
    "title": "欧易关于 USDT Spark (X Layer 网络) 链上赚币活动延长公告",
    "url": "https://www.okx.com/zh-hans/help/onchain-earns-usdt-spark-x-layer-reward-campaign-extended",
@@ -123,13 +132,13 @@
    "kind": "okx"
   },
   {
-   "title": "关于调整三星电子及部分杠杆 ETF 永续合约及 X 合约资金费率结算周期的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-adjust-funding-intervals-for-samsung-electronics-and-selected-leveraged-etf-perpetual-futures-and-x-perps",
-   "time": "2026-12-27 15:11",
-   "ts": 1798355494203,
-   "source": "OKX 公告 · 交易更新",
+   "title": "链上 MT4/MT5 交易平台 XStable 正式上线跟随交易功能，支持交易信号及 EA 自动化策略",
+   "url": "https://www.chaincatcher.com/article/2316512",
+   "time": "2026-12-31 14:53",
+   "ts": 1798700022000,
+   "source": "链捕手",
    "judge": "中性",
-   "kind": "okx"
+   "kind": "news"
   },
   {
    "title": "乌克兰调查数字化转型部前副部长：其涉嫌收到约 746 万美元加密捐款未申报",
@@ -146,6 +155,15 @@
    "time": "2026-12-31 14:37",
    "ts": 1798699020000,
    "source": "Google News · 马来西亚东方日报",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "分析师：空头挤压推动比特币升破5.1万美元，5万美元成下一考验",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xN3V2N3RhdURyN0Fjc2tiMWdHdDBqbG1oRXJOQTcwS0ZVSW1oaXpObC02aThoeUJOYm5TQXJXcWEzb3JKdklpTzVYQ3lZMUR4YWpINGczd055NVFtazlQWkVnOEY3dw?oc=5",
+   "time": "2026-12-31 14:33",
+   "ts": 1798698817000,
+   "source": "Google News · TradingView",
    "judge": "中性",
    "kind": "news"
   },
@@ -236,24 +254,6 @@
    "time": "2026-12-31 14:05",
    "ts": 1798697100000,
    "source": "Google News · ForesightNews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币技术分析：买方力量持续增强，关注 $53,528 阻力位",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnNuejBQUXZYQVlHaTRoVFVyTVBGdktZZm5jWGZUd0NFMTRKQmhaa2NnZmNqUWNLdTF4WjZNbDVFSkNZRnMtQlA1UFo5ZXUxdEZYR1EyMG51NklPNU5BWkRZMGY2bHV0elE2cDV6VVpGaE0xQkIyaGZYN2lUd2pNdzJwTVRsYWw1VXNvQlpMVVZfODBTSldGUW9YR21PNWVFT0RLNVNWSQ?oc=5",
-   "time": "2026-12-31 14:03",
-   "ts": 1798697024000,
-   "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 地址 0x469e9a...58a5 开出 BTC 多单 596.173 枚，名义价值 3,063.27 万美元",
-   "url": "https://www.chaincatcher.com/article/2316499",
-   "time": "2026-12-31 14:02",
-   "ts": 1798696974000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
