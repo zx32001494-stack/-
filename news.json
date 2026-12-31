@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 10:06",
- "generatedAtMs": 1798682797423,
- "lastAttempt": "2026-12-31 10:06",
- "lastAttemptMs": 1798682797423,
+ "generatedAt": "2026-12-31 10:35",
+ "generatedAtMs": 1798684558731,
+ "lastAttempt": "2026-12-31 10:35",
+ "lastAttemptMs": 1798684558731,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 618
+   "count": 620
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 1,
-  "bear": 2,
+  "bull": 2,
+  "bear": 3,
   "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -43,7 +43,7 @@
  "items": [
   {
    "title": "欧易关于 SOPH、LRC 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-soph-and-lrc-spot-trading-pairs",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-soph-and-lrc-spot-trading-pairs",
    "time": "2026-12-30 18:01",
    "ts": 1798624901372,
    "source": "OKX 公告 · 下线",
@@ -51,85 +51,139 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ZENT、DEGEN、SCR 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
-   "time": "2026-12-24 10:58",
-   "ts": 1798081103726,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
+   "title": "欧易关于现货及合约交易吃单费率调整的公告",
+   "url": "https://www.okx.com/zh-hans/help/advance-notice-spot-and-futures-trading-taker-fee",
+   "time": "2026-12-30 16:47",
+   "ts": 1798620442079,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ZIL 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
-   "time": "2026-12-15 18:35",
-   "ts": 1797330956253,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ACE 异常增发事件的处理公告",
-   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
-   "time": "2026-12-09 18:20",
-   "ts": 1796811611084,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ACE 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
-   "time": "2026-12-09 17:50",
-   "ts": 1796809811163,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
-   "time": "2026-12-02 16:00",
-   "ts": 1796198422056,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 VELODROME 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
-   "time": "2026-10-23 18:30",
-   "ts": 1792751410619,
+   "title": "欧易关于 NGUSD X-合约（X-Perp）正式上线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-ngusd-commodity-x-perps",
+   "time": "2026-12-30 11:00",
+   "ts": 1798599610349,
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "2026 年末礼品公告",
-   "url": "https://www.okx.com/en-us/help/2026",
-   "time": "2026-10-02 20:06",
-   "ts": 1790942784190,
-   "source": "OKX 公告 · 公告",
+   "title": "关于下线第三方聚合器报价的公告",
+   "url": "https://www.okx.com/zh-hans/help/notice-on-the-removal-of-third-party-aggregator-quotes",
+   "time": "2026-12-28 21:13",
+   "ts": 1798463581680,
+   "source": "OKX 公告 · Web3",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 INITUSDT 永续合约下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-perpetual-futures-for-initusdt",
+   "time": "2026-12-28 18:00",
+   "ts": 1798452010568,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 FLEXUSDT 永续合约下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-perpetual-futures-for-flexusdt",
+   "time": "2026-12-28 16:30",
+   "ts": 1798446608263,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 xFLEX 现货下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-xflex-spot-trading-pairs",
+   "time": "2026-12-28 16:30",
+   "ts": 1798446605329,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "[公告] RLUSD 收益提升活动，最高可享 8% 收益",
+   "url": "https://www.okx.com/zh-hans/help/announcement-rlusd-yield-boost-campaign-earn-up-to-8",
+   "time": "2026-12-28 10:52",
+   "ts": 1798426330135,
+   "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易 WebSocket 8443 端口下线公告",
-   "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
-   "time": "2026-09-30 16:53",
-   "ts": 1790758418444,
-   "source": "OKX 公告 · API",
-   "judge": "偏空",
+   "title": "关于调整三星电子及部分杠杆 ETF 永续合约及 X 合约资金费率结算周期的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-adjust-funding-intervals-for-samsung-electronics-and-selected-leveraged-etf-perpetual-futures-and-x-perps",
+   "time": "2026-12-27 15:11",
+   "ts": 1798355494203,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 DORA、ICX、STORJ、ZEUS、ELF 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
-   "time": "2026-09-23 18:00",
-   "ts": 1790157613684,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
+   "title": "关于 Butter Network 安全事件的声明",
+   "url": "https://www.okx.com/zh-hans/help/statement-on-the-butter-network-security-incident",
+   "time": "2026-12-25 12:44",
+   "ts": 1798173867346,
+   "source": "OKX 公告 · Web3",
+   "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：比特币短暂突破 5.1 万美元，空头清算近 3.5 亿美元",
+   "url": "https://www.chaincatcher.com/article/2316461",
+   "time": "2026-12-31 10:33",
+   "ts": 1798684411000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：巨鲸通过两个钱包从 Binance 提出约 4048 万美元资产",
+   "url": "https://www.chaincatcher.com/article/2316460",
+   "time": "2026-12-31 10:32",
+   "ts": 1798684364000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "交易员 1087 万美元 BTC 和 ETH 空单遭清算",
+   "url": "https://www.chaincatcher.com/article/2316458",
+   "time": "2026-12-31 10:20",
+   "ts": 1798683623000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-31 10:14",
+   "ts": 1798683245000,
+   "source": "Cointelegraph",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币开发者拟更新量子升级方案比特币重上5万美元｜即时新闻｜产经｜on.cc东网",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObHVxdVIzcXhCaU5keFQ5cjFVcDJyc1ZpdVdWNHNYaVhieVNIT0x4V0x1bDJtcndPbFZmTXA4cXdZUTh1eE9jZVg4M2FwMUxSZFVLN0FNSVFtTmU2NmNNV3dFX0I5M0hPWmJnYWVSTUV1dmtUbTNXUnh0T1BOdkFMNHhwSEk4M0pDOEJRM18tR0lydnc?oc=5",
+   "time": "2026-12-31 10:12",
+   "ts": 1798683170000,
+   "source": "Google News · on.cc東網",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2027 加密世界三大预测",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wMEsxU1k5UWVVa0NVV0txZXV0OUgxOTI4bjlsU0hFVXNTUDhmNm9weDFRTllFN0VndUN4a2xVZ08zT1kyQlRmcGU3Z2pGaThuMTAxTllfZFJEaHM?oc=5",
+   "time": "2026-12-31 10:10",
+   "ts": 1798683000000,
+   "source": "Google News · ForesightNews",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Bitget UEX 日报｜道指跌破5万点，美联储纪要指向进一步加息，BTC重返5万USDT（2026年12月31日） | Bitget 资讯",
@@ -146,6 +200,15 @@
    "time": "2026-12-31 10:02",
    "ts": 1798682535000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "ETF异动 | 比特币今晨升破5万美元 华夏比特币(03042)涨近5% 嘉实比特币(03439)涨超4%",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzJKekhZbDhfc1A5V29naDM1RjR1Q3pFYUtXaU05NlU4QW5pOHRWU2VDME50R2daWWczRVdYWkp2cm9xeGVfZXBkckh1YzYxbjlqWVZoQTBFLTBSR1dkR3FlWVhJTmRiV1I3SnVIZW5CRFJJV0hZUk1iN3lWRWZWTzktdHhiTVhyWnZKYko0ZmxESmRvMEViOUdtcGR0blctZy1xQzNadw?oc=5",
+   "time": "2026-12-31 10:00",
+   "ts": 1798682432000,
+   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   },
@@ -204,60 +267,6 @@
    "kind": "news"
   },
   {
-   "title": "Adam Back 提议将比特币抗量子备用签名额外开销降至 1 字节",
-   "url": "https://www.chaincatcher.com/article/2316445",
-   "time": "2026-12-31 09:35",
-   "ts": 1798680953000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Robinhood 第四季度加密货币交易量达 482 亿美元",
-   "url": "https://www.chaincatcher.com/article/2316444",
-   "time": "2026-12-31 09:33",
-   "ts": 1798680819000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "从跌破4.1万美元到重回5万：比特币反弹押注抗量子升级共识松动 提供者 智通财经",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PcG5Oa2lKckVMYzZOSld4bTNIR2NZTzh0dmdSRkVQZTFGNVk2clRvZWg2dFBlVWwzMGVPNUEzWVQ2SElaczFtTnBidjRab0F0MzY3RzNHQUhycFBjYnlmLU9JYkJxM190b0RWQWpOeHQ?oc=5",
-   "time": "2026-12-31 09:27",
-   "ts": 1798680420000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "SOL Strategies 再售逾 2 万枚 SOL 支付收购尾款，Tony G Corp 斥资 437 万美元扫货 ZEC 及加密概念股",
-   "url": "https://www.chaincatcher.com/article/2316442",
-   "time": "2026-12-31 09:25",
-   "ts": 1798680345000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "新安全方案现共识迹象，比特币重返5万美元关口",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTENwd3NvbUxRTlpsLTFMSW01LTIwVEF5RE43d0l0eFhCd1dVcTRhV1B2NlBIV05ITUxmbXZQZUZHdEtTNWlmNWNtTzZhWk9JbXJvRjJrejNwNG42OWNJUk15LTYtM0c0MmZQcHBNWEhqUlpCTE95VlNQSDRlRWowQjNNMEpfQ3JfTXNDYi1fUG1HNUhINzFZYXVWZ2J0QnlvWkp0Qw?oc=5",
-   "time": "2026-12-31 09:23",
-   "ts": 1798680217000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "灰度：2026年约26%的代币跑赢比特币，2027年代币选择将更看重基本面",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIX1BuZEpORGVGMk5ENUhpcV9xTUlIWGdTTUctVmg5TmtpWGhmT2U3TjNqRE5LazFremlvbWVJMXVHRWhCT0otSDlyNTdlNlFVT3dEbUNKbGVKaF83OUhUUmhwWjhmdw?oc=5",
-   "time": "2026-12-31 09:21",
-   "ts": 1798680110000,
-   "source": "Google News · TradingView",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "US agencies name cryptographic algorithms at risk from AI advances",
    "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 07:26",
@@ -281,15 +290,6 @@
    "time": "2026-12-31 06:19",
    "ts": 1798669194000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
-   "time": "2026-12-31 06:00",
-   "ts": 1798668042000,
-   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   }
