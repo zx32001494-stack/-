@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 14:05",
- "generatedAtMs": 1798697111875,
- "lastAttempt": "2026-12-31 14:05",
- "lastAttemptMs": 1798697111875,
+ "generatedAt": "2026-12-31 14:16",
+ "generatedAtMs": 1798697775620,
+ "lastAttempt": "2026-12-31 14:16",
+ "lastAttemptMs": 1798697775620,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 609
+   "count": 610
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏多",
   "bull": 4,
-  "bear": 2,
-  "neutral": 15,
+  "bear": 1,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "比特币跌满 425 天后，机构把 2027 年的目标价从 1 万写到了 20 万",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSHhQVGFBTUpfSWhIeXpQeHRZUTI2djlLYXVMR29MOXNkRWhtVlQwa0xpcTd1QjI1TEt4WHNDeUs0MWttdXE5X3kyVFZvNlRFbVFneFVCcE9GQjIydkowSjRveTFYc2FJaUdnQ21zQzh1OGZOWEFpXzFtYVE0UUREMkRmUG5LbklBYjBES2RUY0o2bmZEZzd3?oc=5",
+   "time": "2026-12-31 14:13",
+   "ts": 1798697593000,
+   "source": "Google News · 深潮TechFlow",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Gate 创始人 Dr. Han：未来五年希望服务全球数亿用户，让从未接触过加密资产的人也能受益",
+   "url": "https://www.chaincatcher.com/article/2316500",
+   "time": "2026-12-31 14:09",
+   "ts": 1798697397000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "空单爆仓超 6 亿美元，BTC 低位反弹能走多远？",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55RlVING9BZllWNF9FNzJvSl9tc1ZuRjVfcjdtYktmcVBZRnl6ZU4yLXEwZG10VmtGMzluQXVSUmhLY1N1TnJ0ejlkcEF3RWZTUGxhSDVDUXkzR2M?oc=5",
+   "time": "2026-12-31 14:05",
+   "ts": 1798697100000,
+   "source": "Google News · ForesightNews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Hyperliquid 地址 0x469e9a...58a5 开出 BTC 多单 596.173 枚，名义价值 3,063.27 万美元",
    "url": "https://www.chaincatcher.com/article/2316499",
    "time": "2026-12-31 14:02",
@@ -147,6 +174,15 @@
    "ts": 1798696801000,
    "source": "链捕手",
    "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-31 14:00",
+   "ts": 1798696800000,
+   "source": "Cointelegraph",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -240,33 +276,6 @@
    "kind": "news"
   },
   {
-   "title": "数据：某地址 1 小时前抛售 2000 枚 ETH，价值 328 万美元，实质性亏损 80.4 万美元",
-   "url": "https://www.chaincatcher.com/article/2316493",
-   "time": "2026-12-31 12:46",
-   "ts": 1798692411000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币重越5.1万关口 开发者更新Waystone量子升级方案",
-   "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQUnRLbWJWaXNXWlN3Z2drQ0t1QmkwSW43VlpDR09rVE1ESnkyY0pNU0lucU1mSjF6dkJMUkJqT3ZycDJOUDlZTlBCRUlPVUJKS3dKX2ZzTS1aUjhqZ3pKV2VaUVdlWXhrbTBpOUlaei03ckw0TVk0N1FEV2ZDVk56OHEtbjl3NkNTZEhxUUhybGxkakhLVGdYbHVBdEwtZFRNR0RQdnF0d3MwbUJHblcydk5jcGl2bmJ4cEpuSzVCTndjNE5tWXdiRHc1NmxobEtwTE5XS2EtX19kZEV3SjJUaVFObGRjdEE2a0xBZlUxQVJVSkZMTVdGSGZYYWp1dTRVSmdSVEM4eWJtU1h6UFUtZThYUXB5ejF4MWFKZ0l6NWdZSGJXNzAwWVVxQTU3b3BqU0pkSUpDLUxmLUxPVzJLdlpCVFcxbzZSbkVhQ2ROZmpaa0s5clFR?oc=5",
-   "time": "2026-12-31 12:20",
-   "ts": 1798690820000,
-   "source": "Google News · 星島頭條",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币开发者发布三项Waystone量子升级BIP草案",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUngtQkRpbFc4ay1tcTBpWkkzaDkyQzl0TjRrbEY5UEhVYnIybDZkZ3YtZUVURDItREw4MktSUWNtQV82cE0yNmxXN3FMZ2NhRUg3enpyNGdRNHg2MXJ5RERZYjk4Um1EOVJNVXM1YkdoQk9aRzVLa3hoOHNISEN1WmZYQ0hDX2s?oc=5",
-   "time": "2026-12-31 12:07",
-   "ts": 1798690037000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
    "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 10:14",
@@ -281,15 +290,6 @@
    "time": "2026-12-31 07:26",
    "ts": 1798673218000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
-   "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
-   "time": "2026-12-31 06:31",
-   "ts": 1798669862000,
-   "source": "The Block",
    "judge": "中性",
    "kind": "news"
   }
