@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 07:42",
- "generatedAtMs": 1798674147074,
- "lastAttempt": "2026-12-31 07:42",
- "lastAttemptMs": 1798674147074,
+ "generatedAt": "2026-12-31 08:00",
+ "generatedAtMs": 1798675213525,
+ "lastAttempt": "2026-12-31 08:00",
+ "lastAttemptMs": 1798675213525,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 618
+   "count": 619
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 2,
+  "bull": 3,
   "bear": 3,
-  "neutral": 16,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：ETH 突破 1600 美元",
+   "url": "https://www.chaincatcher.com/article/2316413",
+   "time": "2026-12-31 07:56",
+   "ts": 1798674991000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "比特币升破50000美元，日内涨4.01%。",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Ed1ZHQ1Z6cHE1bHBmTnprenRzRXFpTEdhRktBUG5mTXNOQkhYeUFHRUZhVHNpZ09mVmlsV1VES05rcGhpNS1yN3pLTUtNck0?oc=5",
+   "time": "2026-12-31 07:49",
+   "ts": 1798674564000,
+   "source": "Google News · 新浪网",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Coinbase 2026年要点：股票交易、裁员700人以及7.19亿美元利润反弹",
@@ -272,24 +290,6 @@
    "time": "2026-12-31 05:45",
    "ts": 1798667100000,
    "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币开发者更新初始Waystone昆腾升级提案，“粗略共识”在望",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1ptUWhsTWRaeTYtS251WU9WNmtUQkZPbk90eEtxRm05Z0RvMmxOOVAwRF93WUVhMUFRVzRGc1ZreGpZYlVKU3g5U2NGY1Q4WGUtS0xlaTJrLXIya1VxS0FvZHU4TExobXB2Z2tvc2EyTV9BZGl2d1BHMlN6dElGa0UxLUJ3X0drelFDam9taGV4SWJuN2U0eFRvWWZzUHdER29ucjQ1dXJDbUNLWl8xSkhpeFQtb043Snlz?oc=5",
-   "time": "2026-12-31 05:43",
-   "ts": 1798666983000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币开发者更新 Waystone 抗量子升级初版提案，“大致共识”有望达成",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZUQ5NzU3RE1OQVV5bkZKLS1kSTJYS3ZjTzVMRnhZLWRxaEpIdXNpRTZyOGRVOENEcUZ5U0JMeUdOcFRVa29Zb0J0RGRlRnFqMEJjZmhEUFZyUDlFQ2JCTmRUQ2kyRkJhRzN5dmRIMWc5R1ZZdFhTTm02MGRfSGpQTExVMXloWmx2d1RQRkFaOTZ3T2d5SmNSVW9SZk9aaEdVcU5MWWg4T0RlSEFqNjJqZzFSWkNLaXVER3lXNC1zZ3FsRXpESzBVZE94dU9VX2ptMkhzUE5mOUh2QQ?oc=5",
-   "time": "2026-12-31 05:43",
-   "ts": 1798666983000,
-   "source": "Google News · CoinDesk",
    "judge": "中性",
    "kind": "news"
   }
