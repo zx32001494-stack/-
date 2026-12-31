@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 18:16",
- "generatedAtMs": 1798712165241,
- "lastAttempt": "2026-12-31 18:16",
- "lastAttemptMs": 1798712165241,
+ "generatedAt": "2026-12-31 18:34",
+ "generatedAtMs": 1798713253025,
+ "lastAttempt": "2026-12-31 18:34",
+ "lastAttemptMs": 1798713253025,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 598
+   "count": 596
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏多",
-  "bull": 7,
-  "bear": 2,
-  "neutral": 14,
+  "bull": 8,
+  "bear": 3,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+   "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2026-12-31 18:25",
+   "ts": 1798712750000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币年末报喜收官！站上5万美元，量子威胁为何反成看涨叙事",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51bXY2RlFpVEIzM2dIX0c3R1A3bHFuNjZ1SGxySG9QTFdKSmR6MkROcTItTHA0bFdGWWIyM0dkRDBiLUU1Z2FOVFVPSlNYSDVXdFIxeTVNRjBYOUc4cEhRVW84cUowb1E5S01iQ0p1MnNRUm5HRVFYRzhWR1VTYVU?oc=5",
+   "time": "2026-12-31 17:54",
+   "ts": 1798710883000,
+   "source": "Google News · PANews",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "数据：总空头仓位超 1.03 亿美元，盈利 4740 万美元交易员加仓 ETH 与 BTC 空单",
@@ -267,28 +285,10 @@
    "kind": "news"
   },
   {
-   "title": "ETH 近端买盘更厚，Hyperliquid 永续买盘 1,372.84 万美元，比卖盘多 719.91 万美元",
-   "url": "https://www.chaincatcher.com/article/2316526",
-   "time": "2026-12-31 16:07",
-   "ts": 1798704451000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 14:00",
    "ts": 1798696800000,
-   "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-   "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2026-12-31 13:09",
-   "ts": 1798693747000,
    "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
