@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 11:57",
- "generatedAtMs": 1798689456480,
- "lastAttempt": "2026-12-31 11:57",
- "lastAttemptMs": 1798689456480,
+ "generatedAt": "2026-12-31 12:11",
+ "generatedAtMs": 1798690301351,
+ "lastAttempt": "2026-12-31 12:11",
+ "lastAttemptMs": 1798690301351,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 619
+   "count": 623
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 4,
-  "neutral": 16,
+  "bear": 6,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "SlowMist：攻击者利用闪电贷操纵池储备，耗尽 WhaleBitCES 合约约 10.3 万美元余额",
+   "url": "https://www.chaincatcher.com/article/2316489",
+   "time": "2026-12-31 12:03",
+   "ts": 1798689831000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "BTC 近端买盘更厚，Binance 现货买盘 983.44 万美元，比卖盘多 159.28 万美元",
+   "url": "https://www.chaincatcher.com/article/2316488",
+   "time": "2026-12-31 12:02",
+   "ts": 1798689765000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：某巨鲸 14 小时内从 Binance 提取约 15750 枚 ZEC",
+   "url": "https://www.chaincatcher.com/article/2316487",
+   "time": "2026-12-31 11:58",
+   "ts": 1798689538000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Strive 高管：比特币唯一“修不好”的漏洞，正在被修复",
+   "url": "https://www.chaincatcher.com/article/2316438",
+   "time": "2026-12-31 11:58",
+   "ts": 1798689511000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "数据：Coinbase 外流 USDC 1 小时内 96% 转为 ETH、DAI",
    "url": "https://www.chaincatcher.com/article/2316486",
    "time": "2026-12-31 11:48",
@@ -141,7 +177,7 @@
    "kind": "news"
   },
   {
-   "title": "RootData 数据: SOXL、SOXS、KORU 位列热门股票 ETF 前三，Binance、Bitget、OKX 均进入成交额前三",
+   "title": "RootData 数据：SOXL、SOXS、KORU 位列热门股票 ETF 成交额前三，Binance、Bitget、OKX 包揽各标的前三",
    "url": "https://www.chaincatcher.com/article/2316478",
    "time": "2026-12-31 11:43",
    "ts": 1798688629000,
@@ -217,42 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2316464",
    "time": "2026-12-31 10:38",
    "ts": 1798684731000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitget 研究院：年末大额除息潮成为检验 TradFi 永续合约底层机制的关键窗口",
-   "url": "https://www.chaincatcher.com/article/2316463",
-   "time": "2026-12-31 10:38",
-   "ts": 1798684709000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData 半导体股票衍生品交易所榜单：Gate、Binance、OKX 位列前三",
-   "url": "https://www.chaincatcher.com/article/2316462",
-   "time": "2026-12-31 10:37",
-   "ts": 1798684634000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：比特币短暂突破 5.1 万美元，空头清算近 3.5 亿美元",
-   "url": "https://www.chaincatcher.com/article/2316461",
-   "time": "2026-12-31 10:33",
-   "ts": 1798684411000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：巨鲸通过两个钱包从 Binance 提出约 4048 万美元资产",
-   "url": "https://www.chaincatcher.com/article/2316460",
-   "time": "2026-12-31 10:32",
-   "ts": 1798684364000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
