@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 21:15",
- "generatedAtMs": 1798722921459,
- "lastAttempt": "2026-12-31 21:15",
- "lastAttemptMs": 1798722921459,
+ "generatedAt": "2026-12-31 21:31",
+ "generatedAtMs": 1798723888434,
+ "lastAttempt": "2026-12-31 21:31",
+ "lastAttemptMs": 1798723888434,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 591
+   "count": 589
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Bitcoin Could Struggle to Sustain Rally -- Market Talk",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3lMUmNNVFl2YWFUV2FCR0FzMVV5MXVsQ3Q1b3ZWMlBBOHQwRFZKbWNTN2RhT1lHbTg5Q19EbVJBd0E1RTVaZTZYczRHVFhvVTkxYUZvQ2E2VHF2LVlYZzBGckdnVjMtLUtWa00wdEpzY2hfc0U2TURIYTBab1FrUU4wSVdDNHUtODVqd0x5b0xYT3lEZkhHbVFycUwwM3BjQ2c?oc=5",
+   "time": "2026-12-31 21:19",
+   "ts": 1798723140000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "Wall Street's Bitcoin Bulls Whiffed in 2026 -- WSJ",
@@ -264,15 +273,6 @@
    "ts": 1798712750000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "CryptoQuant：比特币亏损状态下流入币安数量创三年新高，12 月亏损流入占比达 87.6%",
-   "url": "https://www.chaincatcher.com/article/2316546",
-   "time": "2026-12-31 18:21",
-   "ts": 1798712467000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
