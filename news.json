@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 15:56",
- "generatedAtMs": 1798703763633,
- "lastAttempt": "2026-12-31 15:56",
- "lastAttemptMs": 1798703763633,
+ "generatedAt": "2026-12-31 16:09",
+ "generatedAtMs": 1798704566727,
+ "lastAttempt": "2026-12-31 16:09",
+ "lastAttemptMs": 1798704566727,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 614
+   "count": 611
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 2,
+  "overall": "偏空",
+  "bull": 1,
   "bear": 3,
-  "neutral": 18,
+  "neutral": 19,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "币安借币将下架 REQ、TUSD 抵押物",
+   "url": "https://www.chaincatcher.com/article/2316525",
+   "time": "2026-12-31 16:03",
+   "ts": 1798704180000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2026回顾｜比特币重返5万美元 开发者距离安全升级达共识近一步",
+   "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxORmo1ajFObmdwUnlOVHhzc3h0WnFZcTNoSWVPM1c5S05EczlmM1ZUYWpPSXE1QVMtdnFKY0ZXbVU1anFIdXFFek1pNVRFWHZHTUZHTnpwdk1XM3J5TEdvRFN1OGJBWS0xaTZFTURKNmpLb201R0tsZndVb1BseWxFbWxqdFYyMldBQkhra1d1YkFrSVY1bHlrQ0E4QktKRGdIZzl6b2NUcTlwaTN6bHM5bGIzSGR6SnZGSW9Fa2sxdVpDVExUUmlzYlZIZjhTcnZCbWFLdFRoNmMyenQ4eUZwY0J2WmRneF9KZmFFbHlIdG9Ud0VNV1hna3RQX3Uwdm5pNkNhcllTcndWbDRSOE81SERsV2hYcndyRmxYb3F0dm1RakpqUWFicXNPcVNzNFBfTVpQMDg2VU8tQnpVdU9kYVFwWXE5WW0zY3dIWE1HSnhpb2hxWjBTbXZFbjJSMDdocTRucUtBdDdnd2dlRFR0cHI1NDc3WHRlUGF5Q3JhcHdwVmdpeURhdzA0M0YyaVItRGZucUtGN05Oc0kzNEtUV09EVDh3WUdwazQyNGk5cw?oc=5",
+   "time": "2026-12-31 16:00",
+   "ts": 1798704000000,
+   "source": "Google News · 香港01",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "全线大涨，近12万人爆仓！比特币，升破51000美元",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zeGJSUzZKQndPbjRiUkhPMFRRdHNDOFh3VGNCZHF4dktKWHd6N2xuWnRXSkdYTk1UakVhUDdQR3ZjbDdBTDNwSUIySloxbTJ3al9NZGlpa0c2NWZfeU4xQ2d5WnhVUQ?oc=5",
+   "time": "2026-12-31 15:54",
+   "ts": 1798703640000,
+   "source": "Google News · www.mrjjxw.com",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "一周关掉 11 支基金，加密货币 ETF 结束野蛮生长时代",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HTlNHVy1YRldGNE03OVlJTERsSndDWjluNWZrRU5KZHp5T0U4VjlOcjNGWjVLM29vSmduRldRLU9YcGVBbHc5Y2QwV0x1UVYtaENUdHZUV3Vzck0?oc=5",
    "time": "2026-12-31 15:31",
@@ -146,6 +173,15 @@
    "time": "2026-12-31 15:26",
    "ts": 1798701972000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "研究者推测中本聪早期或曾用一台PS3挖比特币链上记录无法证实- 数字货币/ 区块链",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MLXl1VnJHazYwblg4YkhtYXlqTEtidHVTQ01scFpiOTZOTm5TQmFYdmdvSHJQRTQ3X1RmTlFDTzdHUUlISlY1TmJQVGRfSXNNUFJSck9rbm42WDhfUU1DTw?oc=5",
+   "time": "2026-12-31 15:26",
+   "ts": 1798701960000,
+   "source": "Google News · cnBeta.COM",
    "judge": "中性",
    "kind": "news"
   },
@@ -165,6 +201,15 @@
    "ts": 1798701097000,
    "source": "链捕手",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币重返5万美元开发者距离就安全升级达成共识又近一步- 数字货币/ 区块链",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6anE3NjRWZkhnSy1KZUpCcTVCaC1rQjh4WC1Hdmx3R1g1YVliYnhkMTZ2R29uQ2ZZYTlsTklJdExSNS1jTVl4eXhocFNEOVc3b1RGc0FlX0JYeTlFTmFFZw?oc=5",
+   "time": "2026-12-31 15:07",
+   "ts": 1798700820000,
+   "source": "Google News · cnBeta.COM",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -209,51 +254,6 @@
    "time": "2026-12-31 14:33",
    "ts": 1798698817000,
    "source": "Google News · TradingView",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币突破$51,000，抗量子安全升级进展推动年末反弹 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11eWwzcjlNUGJzclN0RHdVc2tKMlpMUERBaGx3Q212Q1pfOW5SNnMxcUNUTFRDZG5hRWhESWxMRlQyYnZ6ME1BT2tlRjRxSDhYZGZ5aVF4T2hPYVQ4c3N0SUN6cDVET2JxRGV5VWRBWlRSOVk?oc=5",
-   "time": "2026-12-31 14:32",
-   "ts": 1798698720000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：监测到 5,000 万 USDT 转出 Binance",
-   "url": "https://www.chaincatcher.com/article/2316507",
-   "time": "2026-12-31 14:30",
-   "ts": 1798698606000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026 稳定币支付投融资全景",
-   "url": "https://www.chaincatcher.com/article/2316503",
-   "time": "2026-12-31 14:26",
-   "ts": 1798698406000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币重返5万美元 2026年仍猛挫逾40% - 财经 - 即时财经",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSRm5Bdk9LSDJrdHczMzlBbGZSRlR4TENwekY3aXg3UlNSZlEzVTAxdjlhSW05bkRMOTJDR0RWTk52SUYxa0ZKbkE2N3RQTmlYS3IxRGVHa25wclQxbzg1emNoMTlTS3c?oc=5",
-   "time": "2026-12-31 14:18",
-   "ts": 1798697883000,
-   "source": "Google News · Sin Chew Daily",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币重回5万，“抗量子联盟”主导26年最后一天的加密行情",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1B4LURweEgzdEsyQTZTd0tZakJIV0xUc1owSllIZ0NtQ0l6UHQtZ1dYckZ2d2dxUks0bVU2WWotSE5fSUREX0oxZmdTSFMxOFRUYS1ELTlnN0tHMHBWa1pzVmdZazRGQ1RrUlYxaHBfT1hXZUdyOHVuekNjYmx5QkRxak5OWWtSVHF6b1FFUlZmaE9qcVFtMHQyOTE?oc=5",
-   "time": "2026-12-31 14:17",
-   "ts": 1798697869000,
-   "source": "Google News · 深潮TechFlow",
    "judge": "中性",
    "kind": "news"
   },
