@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 01:44",
- "generatedAtMs": 1798739081963,
- "lastAttempt": "2027-01-01 01:44",
- "lastAttemptMs": 1798739081963,
+ "generatedAt": "2027-01-01 01:58",
+ "generatedAtMs": 1798739926273,
+ "lastAttempt": "2027-01-01 01:58",
+ "lastAttemptMs": 1798739926273,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 9,
-  "neutral": 14,
+  "bear": 8,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "比特币重回5万，“抗量子联盟”主导26年最后一天的加密行情",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5EWDJfYTRKS25va2NuNFFGVmt1YUZvM1ZUNkIyRURMZ3pXak1CTHZWZ24tZExHWXVJbERQVEk2N2V1eHlxazdiWml3?oc=5",
+   "time": "2027-01-01 01:54",
+   "ts": 1798739693000,
+   "source": "Google News · 区块周刊BlockWeeks",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币密码学升级提案Waystone将增加对独立使用secp256k1曲线的支持",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV09WWk5MYXFDTDhtbXViNXRHRXFBUFE2WU5FeGVyNUQ5N1B0ZV9kX3BBdi1GT1Nac1dNYzVGYkVMdDZNTEQ4Z1FVWERjQk05bzRrU1h6eVpNc1hxVTVpRXNXMmNjSERtM0dEbGdHaXdsdUZZNF9SV1EtMGk3UlRScUtNYw?oc=5",
+   "time": "2027-01-01 01:52",
+   "ts": 1798739574000,
+   "source": "Google News · CryptoRank",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "抗量子安全方案初现共识，比特币2026年收官日短暂重返5万美元关口",
@@ -263,24 +281,6 @@
    "time": "2027-01-01 00:02",
    "ts": 1798732966000,
    "source": "Google News · Moomoo",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Eleanor Terrett：CFTC 就股票永续合约争议提出上诉",
-   "url": "https://www.chaincatcher.com/article/2316601",
-   "time": "2027-01-01 00:00",
-   "ts": 1798732846000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：BTC 跌破 50000 美元",
-   "url": "https://www.chaincatcher.com/article/2316600",
-   "time": "2026-12-31 23:52",
-   "ts": 1798732361000,
-   "source": "链捕手",
    "judge": "偏空",
    "kind": "news"
   },
