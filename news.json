@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 08:39",
- "generatedAtMs": 1798677598554,
- "lastAttempt": "2026-12-31 08:39",
- "lastAttemptMs": 1798677598554,
+ "generatedAt": "2026-12-31 08:50",
+ "generatedAtMs": 1798678205296,
+ "lastAttempt": "2026-12-31 08:50",
+ "lastAttemptMs": 1798678205296,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 620
+   "count": 619
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "中性",
-  "bull": 2,
+  "bull": 3,
   "bear": 3,
-  "neutral": 16,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · Web3",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：ETH 全网合约持仓量 24h 增长 5.61%",
+   "url": "https://www.chaincatcher.com/article/2316426",
+   "time": "2026-12-31 08:42",
+   "ts": 1798677725000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币升破51000美元，日内涨2.02%。",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OODdXaFRzLWwydERYTFRHOUI2bFhySmZmZDFDa191NjlUeURNMVNEUWZocVI4Z3dQQ2ZNVHJ3eDdLTlBycnQ4alE1VQ?oc=5",
+   "time": "2026-12-31 08:37",
+   "ts": 1798677434000,
+   "source": "Google News · 新浪网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：BTC 突破 51000 美元",
+   "url": "https://www.chaincatcher.com/article/2316425",
+   "time": "2026-12-31 08:36",
+   "ts": 1798677418000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "2026年的以太坊：残酷市场、量子考验与主网回归",
@@ -231,38 +258,11 @@
    "kind": "news"
   },
   {
-   "title": "CryptoQuant：2027 年比特币高点或在 7.4 万至 9.9 万美元",
-   "url": "https://www.chaincatcher.com/article/2316408",
-   "time": "2026-12-31 07:28",
-   "ts": 1798673329000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "US agencies name cryptographic algorithms at risk from AI advances",
    "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 07:26",
    "ts": 1798673218000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin.Tax：云密钥泄露致客户数据库疑遭全量窃取",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRG03SHY5aEZPbXRVOGFGaG1wU1dReE9tdXZDWkVfVVRLMFNGNldiTUpJOHZJNVdKeTF0X016eXUzZVlGYXhJSDZxZ3hLeVdJWDN4TU9nNzk4eG9LWmxYZUhxNktfcFE2ZVd0NHlFLS1GX3lQU1JpZ0ZVc0RjQnJJZGZPUVk4cGM?oc=5",
-   "time": "2026-12-31 07:08",
-   "ts": 1798672120000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币今年以来跌幅超过四成 有专家料明年或低见2.5万美元",
-   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQU0xpLTk4UG1LUXVya2lYSGxSekpoZnFUTmVRVUNqMXA0V3RMZmJ5VnVZZURfVmplN1VWc0RuOW15V1M3N21EWXprN3dUUHVtdjd3ZVNURmdfQ2JpTFBEMGdxVTBwNDZNTV9nWUNwc2htdHZjbzc2Rks5ZTM3QUhBbVI2a3NBYmsxdS1qeXpUMEM3TXBTNmpPTDJCdnVnU1hzbFVreU4zRW9GY25wS2dyQ1dRV2JmSVBFcXN2ekp6em1zNHdnTTZ0YzhxdlRhS0d1UjJRREZ4NjA5cXZMUWN2WkNfZi1oRDR1YmctRzB3dzV3eGxJQTE2NlV0MjEzREVKR3BDSTRfZzRKVnJYakpQUlJqamhzb0NUWE9YbUlFVWlaZ1lYWE40cTFGLWJHSFlranA5RzZ2MkxQNUpNaUZXcG1pQ2JQT09ISTg2NFVDbHo3SXlnaUlIcF9VdDN4QVlyWnhMMktYNXVlaERRRjgzMmhkaGg3Zw?oc=5",
-   "time": "2026-12-31 07:05",
-   "ts": 1798671900000,
-   "source": "Google News · TVB",
    "judge": "中性",
    "kind": "news"
   },
