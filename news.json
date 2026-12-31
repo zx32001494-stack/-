@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 23:15",
- "generatedAtMs": 1798730132755,
- "lastAttempt": "2026-12-31 23:15",
- "lastAttemptMs": 1798730132755,
+ "generatedAt": "2026-12-31 23:32",
+ "generatedAtMs": 1798731162180,
+ "lastAttempt": "2026-12-31 23:32",
+ "lastAttemptMs": 1798731162180,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 593
+   "count": 594
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 4,
-  "bear": 3,
-  "neutral": 16,
+  "overall": "偏空",
+  "bull": 3,
+  "bear": 5,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,38 @@
    "kind": "okx"
   },
   {
+   "title": "💥突发： 在2026年期间，比特币已完全跌破彩虹图。 模型崩了。",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONDc2akUyX3FZUFk3al9Jd0hhVklrX1BxSUwtc1VPekpJeVQyR3RaenVFb0d6dENOd3RaVHF6ZFZpRFZYUWVLN2ZaSW9KQ0pRV3g0ODhyNUxiRGNPeDBLUURzdzlMWC1IV2l5UlB5eEtRVlR1LXJrT2JUNjBkelZGZkNCX0hRSXlyUGdVM3FZcDBjVmdfMzF1M0lYTm40VW1MNkphdHAteFkxazdSaFN6YlFGZ1NWZl9VdFFnTUlyVzRsVmpnamZv?oc=5",
+   "time": "2026-12-31 23:22",
+   "ts": 1798730531000,
+   "source": "Google News · Moomoo",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币ETF净流出73亿美元，料将迎来首个年度净流出",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVlA3b2hrQWRvN1FrWDdXbjVOemJWelZHSk1fZjQyVTRwTFNUZDdkX1daM0VRWTBBbXBkQl9icUxfUUJzaVg5X0RvMml2VEs4MFlIaG5Ma0dmRUU2RzJQSWhfdDExSGFrYU43NnRoRENhcDVhSjBrWVFXQmRseGJnM1JCLUhPdDhSbTFWREVKMA?oc=5",
+   "time": "2026-12-31 23:15",
+   "ts": 1798730100000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "Bitcoin Market Cap Pushes Back Over $1T -- Market Talk",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM052cVJzQmpOa01yN190eUloTVJtYzhEOXEwa0RBMmZkTC1uOUJweGFTblVoSGdyLW5nUVc2bVV3NkNYMXZDTnNQZDZyZEtiMFBRcjJXdF85RW5OeUloeWdjbFVNUVN0T0pzRXlxcFk3cWJqX2tYSWdlOEljU1AyLUc4eG5sa25SZ1BfX1JaVEpwS2lTYzJUSUFpU2hiSU5J?oc=5",
    "time": "2026-12-31 22:59",
    "ts": 1798729160000,
    "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Lido 发布以太坊后量子验证者密钥生成工具 pqkeygen 早期版本",
+   "url": "https://www.chaincatcher.com/article/2316589",
+   "time": "2026-12-31 22:56",
+   "ts": 1798728981000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -147,6 +174,15 @@
    "ts": 1798728885000,
    "source": "The Block",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Solana 联创：后量子方案尚未完成审计，但叠加额外签名风险较低",
+   "url": "https://www.chaincatcher.com/article/2316588",
+   "time": "2026-12-31 22:54",
+   "ts": 1798728858000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -222,15 +258,6 @@
    "kind": "news"
   },
   {
-   "title": "在以太坊上进行一笔代币转账的网络费用，足以支付Polygon 上的37 笔转账。 2026 年，Polygon 上...",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTDZGRjgyay1LV0g2TkdoaXJpU1RtVm9zSy1IZFJJQlo1TjhyVmptb2pCakxWVFd0dk9pbzNMS0FBN05LaVZVT0drYVRydzFqRmIwQjNsS09JUWNTNVBBc2t4T3M0YlJGVnRxVWlLU0RMWTcxLUFxSmh1aG8tMGw5LXE4ZW5ZbzVDNU1JOVptZzd6YVhTOWF6U1ZkSC1zVVhZZ3A1RjFVblYzSWdOZnI2eHRSdEloUQ?oc=5",
-   "time": "2026-12-31 22:01",
-   "ts": 1798725694000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "12月31日更新： #比特币ETF： 1日净流入：+987 $比特币(BTC.CC)$(+$5,019万)🟢 7日...",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmRGYXB5Q3B1eXBxNEJ6cm5TMTBsSDVOT0pyVW8xQWFfQmM3SDNHMmdPWHB1N1gzUjF4VUYwTmRZNHNIM0JYcXhHMzJvTmZSLWhuc29TMEdhVkRoekxPNVhZLWZUME9feDNRa1lXMVNrUWRqZGZ2X1ZKSkxFcm5LVG9nOExXcmZ0RUNURzJrWEtJM2hQUWJhTUJVMDZpUjFLTHJSYVJZb2phbjluTE1LOUFR?oc=5",
    "time": "2026-12-31 22:01",
@@ -246,33 +273,6 @@
    "ts": 1798725450000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "赵长鹏调侃：今年剩下的时间里不会再买入加密货币",
-   "url": "https://www.chaincatcher.com/article/2316574",
-   "time": "2026-12-31 21:54",
-   "ts": 1798725279000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "塞勒2140比特币预测：中本聪储备完好，最后比特币挖出，网络更强",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUXBZdW1ZRURZZm0wMnhMRzNnN1BXYnVSd24wN2hqRVBFUDNYelp6OUhUQjlmcWpkajBURGpCTFNXNWdWc1FtMXhjRW52RzMtblpvRjN1TXRKNE9EdnZoblRJXzhpcjhTNHhJbjhzdkpBNHlyQ1ZpbHVmS0N0eXRScDJtMTNqcEdGbE9FZG9RQ2ZKVDcySjhGb0kzMk5yQkRjaE9JOFhqR1dzRkc4Z0RKN1NLNldBWHE2dnJ1QXJBVmRNSHlnbkhyTWxqUlJTak9LWHFlVTRn?oc=5",
-   "time": "2026-12-31 21:39",
-   "ts": 1798724370000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Miller Value Partners 董事长：量子计算机破解 Bitcoin 还为时尚早",
-   "url": "https://www.chaincatcher.com/article/2316573",
-   "time": "2026-12-31 21:33",
-   "ts": 1798724028000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
