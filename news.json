@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31 14:31",
- "generatedAtMs": 1798698705071,
- "lastAttempt": "2026-12-31 14:31",
- "lastAttemptMs": 1798698705071,
+ "generatedAt": "2026-12-31 14:48",
+ "generatedAtMs": 1798699722289,
+ "lastAttempt": "2026-12-31 14:48",
+ "lastAttemptMs": 1798699722289,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 611
+   "count": 613
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏多",
   "bull": 4,
-  "bear": 1,
-  "neutral": 17,
+  "bear": 2,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,56 @@
    "kind": "okx"
   },
   {
+   "title": "乌克兰调查数字化转型部前副部长：其涉嫌收到约 746 万美元加密捐款未申报",
+   "url": "https://www.chaincatcher.com/article/2316509",
+   "time": "2026-12-31 14:41",
+   "ts": 1798699308000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "接连遭遇四重击 比特币至暗一年",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tZnpYbkFhUUFVUENySlExSG9OMzNmQzdwaXBrUmpRYjJhNU91ZXQzZXA3R3lGQWlwSlplYUZWN05FbzIxUmdmZjZfSzZpdTltSHJibXBRWmM2R0xzZDRjWnRJZ1Ztb1d2WFJiYWE1UHc1dw?oc=5",
+   "time": "2026-12-31 14:37",
+   "ts": 1798699020000,
+   "source": "Google News · 马来西亚东方日报",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币突破$51,000，抗量子安全升级进展推动年末反弹 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11eWwzcjlNUGJzclN0RHdVc2tKMlpMUERBaGx3Q212Q1pfOW5SNnMxcUNUTFRDZG5hRWhESWxMRlQyYnZ6ME1BT2tlRjRxSDhYZGZ5aVF4T2hPYVQ4c3N0SUN6cDVET2JxRGV5VWRBWlRSOVk?oc=5",
+   "time": "2026-12-31 14:32",
+   "ts": 1798698720000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：监测到 5,000 万 USDT 转出 Binance",
+   "url": "https://www.chaincatcher.com/article/2316507",
+   "time": "2026-12-31 14:30",
+   "ts": 1798698606000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "2026 稳定币支付投融资全景",
    "url": "https://www.chaincatcher.com/article/2316503",
    "time": "2026-12-31 14:26",
    "ts": 1798698406000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币重返5万美元 2026年仍猛挫逾40% - 财经 - 即时财经",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSRm5Bdk9LSDJrdHczMzlBbGZSRlR4TENwekY3aXg3UlNSZlEzVTAxdjlhSW05bkRMOTJDR0RWTk52SUYxa0ZKbkE2N3RQTmlYS3IxRGVHa25wclQxbzg1emNoMTlTS3c?oc=5",
+   "time": "2026-12-31 14:18",
+   "ts": 1798697883000,
+   "source": "Google News · Sin Chew Daily",
    "judge": "中性",
    "kind": "news"
   },
@@ -155,6 +200,15 @@
    "time": "2026-12-31 14:15",
    "ts": 1798697701000,
    "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊价格预测：看涨格局，关注上探 1,682 美元阻力位",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQV9qRlN2cUJEU3dfTGo2dE1xTXhkZUtGRG1McXgzcXphX2M0ZkxTZE9qRDBYNlRkSFp5TGlHWmRMV2V0S2FhQlNhNGo1b2ZDU3k1MGs4UERJV1NBaU8xdnBwTjhtZDZLSklFRVk2RmJ5SlA3TXMtSWZKTW9IZGhWV00tekR1Qy1ZQk11ZFRhUWZtNWg2VnRXX0YyZGpVUlp1bkpGNQ?oc=5",
+   "time": "2026-12-31 14:13",
+   "ts": 1798697626000,
+   "source": "Google News · Traders Union",
    "judge": "偏多",
    "kind": "news"
   },
@@ -186,6 +240,15 @@
    "kind": "news"
   },
   {
+   "title": "比特币技术分析：买方力量持续增强，关注 $53,528 阻力位",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnNuejBQUXZYQVlHaTRoVFVyTVBGdktZZm5jWGZUd0NFMTRKQmhaa2NnZmNqUWNLdTF4WjZNbDVFSkNZRnMtQlA1UFo5ZXUxdEZYR1EyMG51NklPNU5BWkRZMGY2bHV0elE2cDV6VVpGaE0xQkIyaGZYN2lUd2pNdzJwTVRsYWw1VXNvQlpMVVZfODBTSldGUW9YR21PNWVFT0RLNVNWSQ?oc=5",
+   "time": "2026-12-31 14:03",
+   "ts": 1798697024000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Hyperliquid 地址 0x469e9a...58a5 开出 BTC 多单 596.173 枚，名义价值 3,063.27 万美元",
    "url": "https://www.chaincatcher.com/article/2316499",
    "time": "2026-12-31 14:02",
@@ -195,74 +258,11 @@
    "kind": "news"
   },
   {
-   "title": "比特币现货 ETF 昨日总净流入 5320 万美元，富达 FBTC 净流入 5670 万美元居首",
-   "url": "https://www.chaincatcher.com/article/2316472",
-   "time": "2026-12-31 14:00",
-   "ts": 1798696801000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
    "title": "Here’s what happened in crypto today",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2026-12-31 14:00",
    "ts": 1798696800000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币抗量子升级迎来关键进展：两大提案分歧收窄，三重密码学防护有望落地",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN3RJQUo1bHpnTmlTMzZiMnRlMDluNEE5U0xBWVl6Rk5UcUpiVWpOREZXX1JGTThDc1k4b0twSE4xcEgzemgzT2lqb1Y5NXI4b19kTEViNXhiZFZfdUE2d0JmS3l5bExhdmZrTGpQUGVETWZOcWRteHVGeTQ5WXBwNmNkZ2s0NlFhbGMwTTI2NWRRNU1Od2NfTHBfd2lXallQeVJnSV9VSFEteFEx?oc=5",
-   "time": "2026-12-31 13:48",
-   "ts": 1798696090000,
-   "source": "Google News · 深潮TechFlow",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "币圈至暗一年：网安冲击、对冲基金撤退、财库模式失灵，比特币旧引擎接连熄火",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15MGw1aVJMcERnV3lLd19lRFB0T3NYMnQ4MWlBZW9SZ3JXMERBS2pvaVdMNTloWGJxaUx1dUl4bUZDLWRrX29nQnJIYVlkWm5rSEh0VklJZF83eE0?oc=5",
-   "time": "2026-12-31 13:33",
-   "ts": 1798695180000,
-   "source": "Google News · ForesightNews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Aave V3 以太坊链上 USDC 追踪债务下降 29%",
-   "url": "https://www.chaincatcher.com/article/2316496",
-   "time": "2026-12-31 13:25",
-   "ts": 1798694730000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$以太坊 (ETH.CC)$$比特币 (BTC.CC)$$Strategy (MSTR.US)$ 以太币回归趋势线内、大环境逐渐修复",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNWhqMmRwRGc4cFN0TmpJOUFuNTMxZENvNTNTY3ctanFuZ0Z6UEhEalB2RWpwTnhKbUc3SkJkTk5Wc1hNZEFESmdDdmlyQzNmQVZaTHRDWXZ3YktBUjlZZUJLNUR4ZnRuZkNXaGVNTk13OU56UnAxa2ZkeXViMDYwVFd0MGZBTVQ4ZXNHTUl6V182THBFbnJVM3RWVlMwYVNKMkJWa0VwNkFsMkFUSXpoX1lwRVU?oc=5",
-   "time": "2026-12-31 13:16",
-   "ts": 1798694166000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊现货 ETF 昨日总净流入 2190 万美元，贝莱德 ETHA 净流入 5640 万美元居首",
-   "url": "https://www.chaincatcher.com/article/2316474",
-   "time": "2026-12-31 13:15",
-   "ts": 1798694102000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币重返5万美元 2026年仍猛挫逾40%",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVGpONExReW9GUi1DSXBrY2Y2X09BaklMRmdWRE5mSGhEMDBBcjdMRUpPbVh2VTFybUlRb2d5OHhoMUM0dEpwb3pQdFFKRUxBTHRrZlNfc2Z3U0pGa3c5aDdabGhHMEpGRk5WLVMxSVByYk1iYV9XVW5QeThSdHNmMFhBX1hWNlR4YldGSUtBWFNfZlZmeXNDeXA5amx2VUtsNExPZVViSnpUU3l5WjZNXzdQejFoVEpIS3didkQxSDI3Y05raWFFMTVWejd1Wl9zS0E1THpwcXQtREJLS2JJVm9ObG4yYmVtSkViT25ENWpsVW52WF80SHNOeG1kLW0zQTFiemVn?oc=5",
-   "time": "2026-12-31 13:10",
-   "ts": 1798693800000,
-   "source": "Google News · KLSE Screener",
    "judge": "中性",
    "kind": "news"
   },
