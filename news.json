@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 10:37",
- "generatedAtMs": 1798771050296,
- "lastAttempt": "2027-01-01 10:37",
- "lastAttemptMs": 1798771050296,
+ "generatedAt": "2027-01-01 10:47",
+ "generatedAtMs": 1798771654798,
+ "lastAttempt": "2027-01-01 10:47",
+ "lastAttemptMs": 1798771654798,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
+  "bull": 1,
   "bear": 5,
-  "neutral": 14,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 公告",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：三个地址收到逾 4.6 万枚 ETH，部分资金随后转出",
+   "url": "https://www.chaincatcher.com/article/2316670",
+   "time": "2027-01-01 10:11",
+   "ts": 1798769506000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Hyperliquid 永续 ETH 在 1,589.10 美元挂出约 551.1 万美元卖单",
@@ -246,15 +255,6 @@
    "ts": 1798762959000,
    "source": "Google News · Odaily星球日报",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：比特币 30 日年化实际波动率升至 93.6%，创 2022 年 7 月以来新高",
-   "url": "https://www.chaincatcher.com/article/2316640",
-   "time": "2027-01-01 08:17",
-   "ts": 1798762676000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
