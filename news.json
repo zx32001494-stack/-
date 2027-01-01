@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 15:08",
- "generatedAtMs": 1798787302922,
- "lastAttempt": "2027-01-01 15:08",
- "lastAttemptMs": 1798787302922,
+ "generatedAt": "2027-01-01 15:30",
+ "generatedAtMs": 1798788652673,
+ "lastAttempt": "2027-01-01 15:30",
+ "lastAttemptMs": 1798788652673,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 597
+   "count": 598
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,11 +132,29 @@
    "kind": "okx"
   },
   {
+   "title": "Adam Back：部分山寨币自称技术优于比特币，却忽视潜在安全风险",
+   "url": "https://www.chaincatcher.com/article/2316711",
+   "time": "2027-01-01 14:56",
+   "ts": 1798786582000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "FT Cboe Vest Bitcoin Strategy & Target Income ETF将于2027年1月4日除权除息，1股派股息0.1236USD",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOellxZGVwODFtUnJIRHctVkM3bWRyY2dYa3Z1TGlQanliUnpYY1hQTHVrTnR6aWo5TVp0RUJHSGpPRmpUcF93a2l2Tk5YYTRtdm5Tc3FUM2JxMWhGM0pZV200czFvejhDNXhnZVpobDhQRW5yVjlkMi13clVUYjBmMWZQTV95VXc2ZWk3VUE1bzFMNnV2TllVSnRIRlV4ZHZOczVWQQ?oc=5",
    "time": "2027-01-01 14:51",
    "ts": 1798786277000,
    "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Hyperliquid 2026 年总结：用户从 140 万增至 370 万，未平仓合约峰值达 180 亿美元",
+   "url": "https://www.chaincatcher.com/article/2316708",
+   "time": "2027-01-01 14:39",
+   "ts": 1798785564000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -237,24 +255,6 @@
    "ts": 1798777846000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "付鹏：2027年买黄金还是比特币，美股还是港股？",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMlU4Nks2VS1kaFUzTmY2UFZGcjA0MGV1TDVwRFVuMTlEeTNvQ2RSdi1ZRHkwM3hlWmRTb2xMSDNRRUFONkJFTEZLQkF0cjRzUFlibDhCT2J1ZWFtRnRsbVFkeWEzT0xCaTdfS1QwTHlIWVBmX1R6aHJaRmFpSHpGODdVbUk?oc=5",
-   "time": "2027-01-01 12:25",
-   "ts": 1798777540000,
-   "source": "Google News · 新浪网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "ETH 近端卖盘更厚，Binance 永续卖盘 4,041.74 万美元，比买盘多 13.13 万美元",
-   "url": "https://www.chaincatcher.com/article/2316693",
-   "time": "2027-01-01 12:06",
-   "ts": 1798776416000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
