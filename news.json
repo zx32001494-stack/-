@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 14:21",
- "generatedAtMs": 1798784487595,
- "lastAttempt": "2027-01-01 14:21",
- "lastAttemptMs": 1798784487595,
+ "generatedAt": "2027-01-01 14:48",
+ "generatedAtMs": 1798786131073,
+ "lastAttempt": "2027-01-01 14:48",
+ "lastAttemptMs": 1798786131073,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 595
+   "count": 598
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,12 +132,48 @@
    "kind": "okx"
   },
   {
+   "title": "重磅消息：比特币历史上首次连续两年收跌。",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVVlLZnY3c2dfbF9ybEpkSDlZNE9Nak4zaE96bHBJSVNBR1R2QXBrQ01URHlKaE1nVUZFN21QUWgyaXVQR29qZ09OTEVqNUpUVmxmcUlURzNRdGozZ3Y1anMyWWQzRHQ5NEE5ZnI2R1hISm10Q3FmRkozaWpPZ2d3Z1VBMTc1c2NXR0RLVEtyLWdLOF91QXUtUzQtSHd4UEp0WFFTWDYwaE5vT1NkZFVsVDhDdV8?oc=5",
+   "time": "2027-01-01 14:16",
+   "ts": 1798784182000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Hyperliquid 地址 0x3ff54f...f705 当前持有 BTC 空单 1,453.302 枚，名义价值 7,146.32 万美元",
+   "url": "https://www.chaincatcher.com/article/2316704",
+   "time": "2027-01-01 14:11",
+   "ts": 1798783902000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币技术分析：卖方主导动能，支撑位承压加剧",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcjBNaE4tTkNfdE5wRk1XbGFHdDNRM1gxVmhvaTRKY3JFUXMtQnkwajhyb0ZSUC1Za0hnbGZoTV9RVDlqelZRZ1pobDRRYThZWjdHa3RWU2cwdkowQ3JkNnFTQnZ5ZUhsV1VVZzg4MXhjRy0teTZIZlk1R1NMM19ZOTJ6Mmx5Z1k5QkRINmFNc2Q2bUx2dU1Qd3AtNFhKZlN5TzVzMHdrWlM?oc=5",
    "time": "2027-01-01 14:08",
    "ts": 1798783731000,
    "source": "Google News · Traders Union",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：监测到 1 亿 USDT 转出 Binance",
+   "url": "https://www.chaincatcher.com/article/2316703",
+   "time": "2027-01-01 14:06",
+   "ts": 1798783566000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊现货 ETF 昨日总净流出 1510 万美元",
+   "url": "https://www.chaincatcher.com/article/2316683",
+   "time": "2027-01-01 14:00",
+   "ts": 1798783202000,
+   "source": "链捕手",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -217,42 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2316692",
    "time": "2027-01-01 11:48",
    "ts": 1798775336000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026 年加密概念股表现分化，Coinbase 下跌约 60%，Gemini 跌超 90%",
-   "url": "https://www.chaincatcher.com/article/2316691",
-   "time": "2027-01-01 11:35",
-   "ts": 1798774509000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "“中本聪的比特币发生转移的概率”说明了什么｜HashHub Research：预测市场如何为加密技术被攻破的担忧定价",
-   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNRXJiamRRY0hwT0FESzRhelFCQlY5clJreXE2cG9XQ3JybHZLY2lqSXk4UWlfQ2pDNXZzMmhZdHk5cjZBbDdqbzk3cEJGT2ZKZVl1ajE3OF9tZkFQMTkwQk5UQ194dGJrVkczckI0SG0xUjFZNVVhSXNaOVJnLURSYzdiZ3g4OHdxR0Q1VEZCQWpuam5QckwwRDBHWFRJeEpwU09TOHFBcXlUZFpEQUJObmxvUjhaaTU3VzZxVW9qbERQMU9Qa21UOUJnSlN6VjFtaUEzaV9fd0RtMHRTczBRYldDb2pIdGU4aEZ6MzFIY2JsNUc5amNPZ28xVC1jUXFhLVlBS0g4ZWtHM0pQeU1ybWFkSmN1Ulg3elAwbVkzdmpvRXd5dlpVTXAxQ19EcHRiT0VLOHVGbXpZb3Vf?oc=5",
-   "time": "2027-01-01 11:28",
-   "ts": 1798774115000,
-   "source": "Google News · WEEX",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Brasil Bitcoin 更新安全事件进展：未给客户造成损失，平台仍处于服务不可用状态",
-   "url": "https://www.chaincatcher.com/article/2316688",
-   "time": "2027-01-01 11:16",
-   "ts": 1798773404000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Polymarket US 加密市场六周交易量超 10 亿美元",
-   "url": "https://www.chaincatcher.com/article/2316687",
-   "time": "2027-01-01 11:14",
-   "ts": 1798773291000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
