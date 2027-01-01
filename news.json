@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-02 00:03",
- "generatedAtMs": 1798819393190,
- "lastAttempt": "2027-01-02 00:03",
- "lastAttemptMs": 1798819393190,
+ "generatedAt": "2027-01-02 00:13",
+ "generatedAtMs": 1798819997094,
+ "lastAttempt": "2027-01-02 00:13",
+ "lastAttemptMs": 1798819997094,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 574
+   "count": 573
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,20 +132,20 @@
    "kind": "okx"
   },
   {
+   "title": "$比特币 (BTC.CC)$ 连续第二年收跌。 2027年会是比特币回归之年吗？",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbzFjQlFOQ2NJNU9UemZValdObVoxaF9MTC1DX2VLYk9WVDNpYlB5eUhKVUM4LU5pN3ZiR3ItRi00ZVpIUURUX1FNZjYyZkNRbGRMc0tUdFRfdV9wVmlzN3BESHBSdS1MdTRKMFZDVFRpZmxFYnpIQ3IwRV80U2VsblViV1hNdml5djVuY3p6MDlENnNlRTN5N0pZUjZSMmZSSmREN0F4bEV2X0JaVVIxaEt2Y3RDUQ?oc=5",
+   "time": "2027-01-02 00:01",
+   "ts": 1798819291000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "2026年加密寒冬的牺牲品：数百项目销声匿迹",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUtSSmRFWEtFeENVVU9zdGxQYVk3X0ZSUHRIcjlEczZtSHVvalluMU84M1VlTEdMaHRGVWVTQWM4UGxteHkyODl2c2E4NV9ZUFlmTnlfZThZeklBRFBWbW1QcjJJOTlmTC1XY2xxZ3VXQ0VFc1Q2N2VXMjFSejJzQjVvTmE0aWJKaVNVSGM1VTFQWTFFdzdVbHBkV0FOV2pRUEdIcGdYb0Q?oc=5",
    "time": "2027-01-01 23:28",
    "ts": 1798817326000,
    "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币(BTC.CC)$ 把4小时图换成日线图。本来想找个好例子，说明咱们怎么把握超短线的安全入场时机。哈哈",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xX0lMalNOZS00WjR3Zi1ZeVRzTncyUmJyNVVkQ2t5aUJ4UHgtbzB2aFo2RnRnTFdmNW00TFV3ZHJ5dWhZREN3b0YtOXdnR0RJaWJvSGppajU4SzlzYjlNZk13UmZRbnZEaVpwczhvUHg2SmN4cDBwc1dYN1ZCdw?oc=5",
-   "time": "2027-01-01 23:24",
-   "ts": 1798817073000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
