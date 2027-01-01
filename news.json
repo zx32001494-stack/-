@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 08:42",
- "generatedAtMs": 1798764125967,
- "lastAttempt": "2027-01-01 08:42",
- "lastAttemptMs": 1798764125967,
+ "generatedAt": "2027-01-01 09:02",
+ "generatedAtMs": 1798765356095,
+ "lastAttempt": "2027-01-01 09:02",
+ "lastAttemptMs": 1798765356095,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 598
+   "count": 600
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 2,
   "bear": 5,
-  "neutral": 17,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -141,6 +141,15 @@
    "kind": "news"
   },
   {
+   "title": "数据：Coinbase 比特币溢价指数连续 100 日录得负值，续创最长纪录",
+   "url": "https://www.chaincatcher.com/article/2316643",
+   "time": "2027-01-01 08:23",
+   "ts": 1798763030000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Coinbase 比特币溢价指数连续 100 日录得负值，续创最长纪录",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jbXplOU5yMUZzenpKb3F2SW1oN3JXTmwzSFRjOVFhRzRLaFlrdTdwM05yNHZVbmtCT0JjazMxYkNXZ2xFX05BSVlTQTJ4a1pZUkw2Y2VhWEZsUQ?oc=5",
    "time": "2027-01-01 08:22",
@@ -150,11 +159,38 @@
    "kind": "news"
   },
   {
+   "title": "数据：比特币 30 日年化实际波动率升至 93.6%，创 2022 年 7 月以来新高",
+   "url": "https://www.chaincatcher.com/article/2316640",
+   "time": "2027-01-01 08:17",
+   "ts": 1798762676000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "萨尔瓦多比特币储备两个月增加 89 枚：政府每日购币说法未获证实",
+   "url": "https://www.chaincatcher.com/article/2316638",
+   "time": "2027-01-01 08:11",
+   "ts": 1798762260000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "以太坊计划逐步淘汰 0x00 验证者提款凭证",
    "url": "https://www.chaincatcher.com/article/2316636",
    "time": "2027-01-01 08:09",
    "ts": 1798762170000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "突发：比特币历史上首次连续两年收跌。",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUXptZV9KemNFRXcxd0lYVGg0U0FYODNqa2F4NWR5NzZucGpYVjYtWWk3MHROcmdqTS1uZ2ZFREJEcmhvaFV0ZmIwTDdfdEFDUk5Wd0NVY19LZXNWbzAtejNfblZSUElCN2RUQTFYMVV5a2xIVHlDc2c5Y0NQZ0sxN3Fyc1IzWHBUQnNtRnQ3aFRZazRNZ044TGI2Q1dLdjU3dXBMRGJBYUxyRmc2bzJYcnBVX1VKelllLWZr?oc=5",
+   "time": "2027-01-01 08:05",
+   "ts": 1798761942000,
+   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -227,42 +263,6 @@
    "time": "2027-01-01 04:47",
    "ts": 1798750071000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币年内重挫42%，2027年恐难翻身？美联储加息、量子计算威胁挥之不去，渣打将目标价砍半",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclpRODN3NW5NS2xEMi0zc1FRZEV2aExlWENlUThPRmtMdklJcDRTOVhMUFQ4ei1FcWdEYkxLSldTekE4NnB1WHBRTWl0UjZJOHNIYmZLVkttNlQyZXBNT3hWNU92aFUwaE51QzVzM0RZRldUZURJc2J5azlGaTVNV2lkOHRndGE1Mko3QTdyV0txQXNUNHhWRDdB?oc=5",
-   "time": "2027-01-01 04:45",
-   "ts": 1798749900000,
-   "source": "Google News · 富途牛牛",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Adam Back：比特币持有者应使用P-521和SHRINCS",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa0tDN0F3enB6SEs0LW9ma2NXSDFWX0taeThITjdvVHk1RENmLTBqQkJwTGZOdnZIeTVUd3pEbzZESG8yR0NhR2tDVG42Q0hfaVJWN0dZLVdrTVZOcnhMNk00OXZlVzQ2V05qSnItd1RwRGtHLWtYcEFpSWdRcXRoWXpHbDJyeUY4UTZKZTFGR1pVNTg?oc=5",
-   "time": "2027-01-01 04:45",
-   "ts": 1798749900000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "美国立法草案拟将链上 DNS 导入直接路由至 ENSv2",
-   "url": "https://www.chaincatcher.com/article/2316618",
-   "time": "2027-01-01 04:35",
-   "ts": 1798749325000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Want to Invest in 2026's Losers? Consider Gold, Bitcoin, Bonds, Natural Gas. -- Barrons.com",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTg1LWtlM1hwTnduVmYtV1FSc2hWODFKdXFOM01oN0tlY0toUEMtT3E5SnJUV1R6ZnhaY0pFS2NXXzFodGxtNlNYMVhDWF9Fc3ltY2FVMTI3Z2dBU0d1cllKWDFOQUNpREt3LXRTUUVyMHFOZTEtcmp6LS1Rdk1LbG1vOVB0ZkdTV3NMd3lkVjhpcld2RHNZSw?oc=5",
-   "time": "2027-01-01 04:34",
-   "ts": 1798749267000,
-   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   },
