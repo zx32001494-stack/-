@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 20:42",
- "generatedAtMs": 1798807330013,
- "lastAttempt": "2027-01-01 20:42",
- "lastAttemptMs": 1798807330013,
+ "generatedAt": "2027-01-01 21:05",
+ "generatedAtMs": 1798808700096,
+ "lastAttempt": "2027-01-01 21:05",
+ "lastAttemptMs": 1798808700096,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 588
+   "count": 589
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Glassnode：比特币连续两年年度收跌，历史上首次未能在下跌年份后迎来上涨",
+   "url": "https://www.chaincatcher.com/article/2316750",
+   "time": "2027-01-01 20:23",
+   "ts": 1798806208000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
    "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2027-01-01 20:20",
@@ -165,15 +174,6 @@
    "ts": 1798804307000,
    "source": "Google News · Traders Union",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "💥突发： 这只鲸鱼刚刚开了一笔40 倍杠杆的 $比特币 (BTC.CC)$ 做多价值 他的胜率高达 他知道什么？",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWtDX0d4VGdGZElZa0FKUlAxLUtITG9temVqWXAwUGJ0cDNkR3ZuNEZTeGlKd2dFX0N1VGlzd2ljcW0wSk44QlF0YTVXc3Z0Yk1XUGJfLUxvc2tQMjQ0X0pqVURybmdkbGx4SkRscTZhVEtvdEVneXVVak51NTB0dWVoN25TZjR0WExFb0RySnF0U3NQU0VlRFo4UnEyMFBjUXB0OVBVcFVqd3RpODc2VTUyLTlnSDZmWHc?oc=5",
-   "time": "2027-01-01 19:37",
-   "ts": 1798803421000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
    "kind": "news"
   },
   {
