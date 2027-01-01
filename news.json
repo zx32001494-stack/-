@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 14:07",
- "generatedAtMs": 1798783643624,
- "lastAttempt": "2027-01-01 14:07",
- "lastAttemptMs": 1798783643624,
+ "generatedAt": "2027-01-01 14:21",
+ "generatedAtMs": 1798784487595,
+ "lastAttempt": "2027-01-01 14:21",
+ "lastAttemptMs": 1798784487595,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 597
+   "count": 595
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 5,
+  "bull": 0,
+  "bear": 6,
   "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 公告",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "比特币技术分析：卖方主导动能，支撑位承压加剧",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcjBNaE4tTkNfdE5wRk1XbGFHdDNRM1gxVmhvaTRKY3JFUXMtQnkwajhyb0ZSUC1Za0hnbGZoTV9RVDlqelZRZ1pobDRRYThZWjdHa3RWU2cwdkowQ3JkNnFTQnZ5ZUhsV1VVZzg4MXhjRy0teTZIZlk1R1NMM19ZOTJ6Mmx5Z1k5QkRINmFNc2Q2bUx2dU1Qd3AtNFhKZlN5TzVzMHdrWlM?oc=5",
+   "time": "2027-01-01 14:08",
+   "ts": 1798783731000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币市值跌破万亿，抗量子升级方案能否扭转跌势？_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWbDUzU3BOOFd0MU8xeVdsS2ZKbGNNckpHUFNqWjdleWJZWjRqaE1kZW4tbUxvZzJsaE5kc0Y3bGl0QVhsdm41bHlDVm9GNUkza211T01YbnF1c3dEUzNBbQ?oc=5",
+   "time": "2027-01-01 13:43",
+   "ts": 1798782186000,
+   "source": "Google News · 证券之星",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "某巨鲸平仓 1,511 枚 BTC 多单获利 897 万美元，反手以 20 倍做多 23,668 枚 ETH",
@@ -237,24 +255,6 @@
    "ts": 1798773291000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "RootData：STABLE 将于一周后解锁价值约 2361 万美元的代币",
-   "url": "https://www.chaincatcher.com/article/2316685",
-   "time": "2027-01-01 11:00",
-   "ts": 1798772405000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "10x Research：山寨币季节指标转看涨，行情仍分化",
-   "url": "https://www.chaincatcher.com/article/2316678",
-   "time": "2027-01-01 10:58",
-   "ts": 1798772281000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
