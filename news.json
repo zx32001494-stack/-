@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 16:25",
- "generatedAtMs": 1798791959869,
- "lastAttempt": "2027-01-01 16:25",
- "lastAttemptMs": 1798791959869,
+ "generatedAt": "2027-01-01 16:38",
+ "generatedAtMs": 1798792731248,
+ "lastAttempt": "2027-01-01 16:38",
+ "lastAttemptMs": 1798792731248,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 599
+   "count": 597
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 5,
-  "neutral": 17,
+  "bear": 6,
+  "neutral": 16,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "数据：比特币2026年深度回撤，多空阵营全年爆仓均超200亿美元规模接近",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0VpTTJnV1d0U01LcTczOVo1ZU9mQ0l2Q3l1cWZiQ2VqQkl4eGVHdWdPQngzdHRNU0xBWGJqdHBoNEFSbDB2SmFJSERzS2hkSHc1dTZkWGVFRTlyNmdsNmtDODcybTNQZnVlVnUtOWw0aHNxTFd4YnZxSWZaVVZ3NWFRa3MxZ2lGanJpaENZRnFGcjI3NEVoMHVyT05FV25BLXBB?oc=5",
+   "time": "2027-01-01 16:20",
+   "ts": 1798791655000,
+   "source": "Google News · 富途牛牛",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "数据：ETH 全网合约持仓量 24h 减少 6.58%",
    "url": "https://www.chaincatcher.com/article/2316717",
    "time": "2027-01-01 15:42",
@@ -173,15 +182,6 @@
    "time": "2027-01-01 14:39",
    "ts": 1798785564000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "重磅消息：比特币历史上首次连续两年收跌。",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVVlLZnY3c2dfbF9ybEpkSDlZNE9Nak4zaE96bHBJSVNBR1R2QXBrQ01URHlKaE1nVUZFN21QUWgyaXVQR29qZ09OTEVqNUpUVmxmcUlURzNRdGozZ3Y1anMyWWQzRHQ5NEE5ZnI2R1hISm10Q3FmRkozaWpPZ2d3Z1VBMTc1c2NXR0RLVEtyLWdLOF91QXUtUzQtSHd4UEp0WFFTWDYwaE5vT1NkZFVsVDhDdV8?oc=5",
-   "time": "2027-01-01 14:16",
-   "ts": 1798784182000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -231,6 +231,15 @@
    "kind": "news"
   },
   {
+   "title": "4.2万美元$比特币(BTC.CC)$“Bottom Buyer”已平仓全部1,511手$比特币(BTC.CC)$（...",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFhVbHA5NmE4OERrS3RFOXN3VG56MGxxeDBoeVAwSXNCOHZsdzJXLTBUQXZtN0tqd1lLX1BlOXYyMjk3cGlzUVM4LTh2QkJVVU52U2dfWlVkRmlxTFZqTkRhUWh3cEFWSG5Va2FOUDAyQlBOY2FHeF93NFk5U01RWkxrQkhVclJ3SHNoTlZtU2dJLTlyMDNETWlnd0RJcm5tMDQ0N1RlMTFObzhpVVE?oc=5",
+   "time": "2027-01-01 13:21",
+   "ts": 1798780894000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "某巨鲸平仓 1,511 枚 BTC 多单获利 897 万美元，反手以 20 倍做多 23,668 枚 ETH",
    "url": "https://www.chaincatcher.com/article/2316700",
    "time": "2027-01-01 13:15",
@@ -244,15 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2316699",
    "time": "2027-01-01 13:00",
    "ts": 1798779631000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Garrett 从币安提取 100 枚 PAXG，价值 35.5 万美元",
-   "url": "https://www.chaincatcher.com/article/2316698",
-   "time": "2027-01-01 12:58",
-   "ts": 1798779528000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
