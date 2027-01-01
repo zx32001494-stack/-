@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 14:48",
- "generatedAtMs": 1798786131073,
- "lastAttempt": "2027-01-01 14:48",
- "lastAttemptMs": 1798786131073,
+ "generatedAt": "2027-01-01 15:08",
+ "generatedAtMs": 1798787302922,
+ "lastAttempt": "2027-01-01 15:08",
+ "lastAttemptMs": 1798787302922,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 598
+   "count": 597
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "FT Cboe Vest Bitcoin Strategy & Target Income ETF将于2027年1月4日除权除息，1股派股息0.1236USD",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOellxZGVwODFtUnJIRHctVkM3bWRyY2dYa3Z1TGlQanliUnpYY1hQTHVrTnR6aWo5TVp0RUJHSGpPRmpUcF93a2l2Tk5YYTRtdm5Tc3FUM2JxMWhGM0pZV200czFvejhDNXhnZVpobDhQRW5yVjlkMi13clVUYjBmMWZQTV95VXc2ZWk3VUE1bzFMNnV2TllVSnRIRlV4ZHZOczVWQQ?oc=5",
+   "time": "2027-01-01 14:51",
+   "ts": 1798786277000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "重磅消息：比特币历史上首次连续两年收跌。",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVVlLZnY3c2dfbF9ybEpkSDlZNE9Nak4zaE96bHBJSVNBR1R2QXBrQ01URHlKaE1nVUZFN21QUWgyaXVQR29qZ09OTEVqNUpUVmxmcUlURzNRdGozZ3Y1anMyWWQzRHQ5NEE5ZnI2R1hISm10Q3FmRkozaWpPZ2d3Z1VBMTc1c2NXR0RLVEtyLWdLOF91QXUtUzQtSHd4UEp0WFFTWDYwaE5vT1NkZFVsVDhDdV8?oc=5",
    "time": "2027-01-01 14:16",
@@ -244,15 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2316693",
    "time": "2027-01-01 12:06",
    "ts": 1798776416000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：2026 年全球记录 177 起针对加密持有者的线下暴力抢劫，涉及 44 个国家和地区",
-   "url": "https://www.chaincatcher.com/article/2316692",
-   "time": "2027-01-01 11:48",
-   "ts": 1798775336000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
