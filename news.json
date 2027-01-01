@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 22:34",
- "generatedAtMs": 1798814072310,
- "lastAttempt": "2027-01-01 22:34",
- "lastAttemptMs": 1798814072310,
+ "generatedAt": "2027-01-01 22:45",
+ "generatedAtMs": 1798814757485,
+ "lastAttempt": "2027-01-01 22:45",
+ "lastAttemptMs": 1798814757485,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "美国司法部：拟没收 806 万美元加密资产，涉及 2024 年 XRP 盗窃事件",
+   "url": "https://www.chaincatcher.com/article/2316763",
+   "time": "2027-01-01 22:03",
+   "ts": 1798812229000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币现货 ETF 昨日净流出 3233.69 万美元，十二支 ETF 无一净流入",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XX3RjMzMtQzhxYjh1M183VGYtV0x4Q3pzOERoZ0ZrLTVXRlBpbkI3UzF1U1lrOTZmanlOWTNCcDRHREQzbXdBanZSaTgtcTl1aFhBZk92dVpMU25mTmZLd0tNWGcwRlVQQWtjME9aNk03Wnh5MWIzMFpSNm1Dd2s?oc=5",
    "time": "2027-01-01 22:02",
@@ -155,6 +164,15 @@
    "time": "2027-01-01 21:51",
    "ts": 1798811475000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2026年比特币全网新增发行约16.43万枚，年末算力与挖矿难度同步下滑",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXRlJZRGhhLWxST01CVTBLSmczV2lLOTA3VlF1Y2l1ckNNUEliWElaeE8xaFdmdUtaTlRaTmhpYXhJbTdFdm9ha0hMelZDSWhxWE51UkhB?oc=5",
+   "time": "2027-01-01 21:47",
+   "ts": 1798811271000,
+   "source": "Google News · BlockBeats",
    "judge": "中性",
    "kind": "news"
   },
@@ -258,30 +276,12 @@
    "kind": "news"
   },
   {
-   "title": "Glassnode：比特币连续两年年度收跌，历史上首次未能在下跌年份后迎来上涨",
-   "url": "https://www.chaincatcher.com/article/2316750",
-   "time": "2027-01-01 20:23",
-   "ts": 1798806208000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
    "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2027-01-01 20:20",
    "ts": 1798806041000,
    "source": "Cointelegraph",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Neoxa 生态交易所宣布停运，人工提现开放至 2027 年 6 月",
-   "url": "https://www.chaincatcher.com/article/2316749",
-   "time": "2027-01-01 20:08",
-   "ts": 1798805307000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
