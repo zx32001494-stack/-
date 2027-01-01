@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 23:14",
- "generatedAtMs": 1798816493189,
- "lastAttempt": "2027-01-01 23:14",
- "lastAttemptMs": 1798816493189,
+ "generatedAt": "2027-01-01 23:24",
+ "generatedAtMs": 1798817097038,
+ "lastAttempt": "2027-01-01 23:24",
+ "lastAttemptMs": 1798817097038,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 579
+   "count": 577
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 4,
-  "bear": 6,
-  "neutral": 10,
+  "bear": 7,
+  "neutral": 9,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 公告",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "glassnode：比特币ETF在2026年首次以净卖出收官，约流出80亿美元",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1T2lNRFBQUWpDX01MNFU3RWdmSVJjMi1EVXRwWllqeTRWLTRndXhwZWRNMmlZQVJoakxRU0Z2UHYyZUl6Rnh2U3FpWUpMZHV2M0ZIMEFyN0toaXBUNloxQnpoaFlWc1NuYnV0LS1MNU51aWFpb0JBWVNFTjNBZTA?oc=5",
+   "time": "2027-01-01 23:01",
+   "ts": 1798815671000,
+   "source": "Google News · PANews",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "$比特币 (BTC.CC)$ 影线不是突破",
@@ -263,15 +272,6 @@
    "time": "2027-01-01 21:04",
    "ts": 1798808691000,
    "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2027年的比特币：重要事件、日期与价格预测",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMEpoazQwVkdhdUw4ZHRUckpRNFNncXptU3NyQ1hFdjVEUXFWemtLekZNbFAwSFJwYmFTYVlkMVM1TGh1QjJRVFlXWVRlOUp2eGkwX2tVb0dDaXJRWGFVblJ1QVYzUmVEbWtEa1FkRURrclVSWHZQbTl3ZV93anIyQUVfaUljcjhLdUkwMUtKNA?oc=5",
-   "time": "2027-01-01 21:00",
-   "ts": 1798808400000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
