@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 21:17",
- "generatedAtMs": 1798809432071,
- "lastAttempt": "2027-01-01 21:17",
- "lastAttemptMs": 1798809432071,
+ "generatedAt": "2027-01-01 21:32",
+ "generatedAtMs": 1798810361805,
+ "lastAttempt": "2027-01-01 21:32",
+ "lastAttemptMs": 1798810361805,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 9,
-  "neutral": 10,
+  "bull": 2,
+  "bear": 6,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "以太坊现货 ETF 昨日净流出 1943.36 万美元，十支 ETF 无一净流入",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MTnZpMVlQemhMMlZHUVloS3p3MWJyRldLZTVrVGRNUExGbkZQc0Z5VG41ek9wTjhhbnJMUG5FMHRCb3U4emVwTGtjcm5MM1hlSEFuSlJVZmI2eVcwZ09QTHRVQ1Nfd0VIRW9CdlV0WG1QblR6VDBEbE1fbzRKdU0?oc=5",
+   "time": "2027-01-01 21:04",
+   "ts": 1798808691000,
+   "source": "Google News · PANews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2027年的比特币：重要事件、日期与价格预测",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMEpoazQwVkdhdUw4ZHRUckpRNFNncXptU3NyQ1hFdjVEUXFWemtLekZNbFAwSFJwYmFTYVlkMVM1TGh1QjJRVFlXWVRlOUp2eGkwX2tVb0dDaXJRWGFVblJ1QVYzUmVEbWtEa1FkRURrclVSWHZQbTl3ZV93anIyQUVfaUljcjhLdUkwMUtKNA?oc=5",
+   "time": "2027-01-01 21:00",
+   "ts": 1798808400000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币连续第二年年度收跌，打破历史反弹规律，价格退回五年前水平",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05OVVCSFNPdDVWcWF4Wm5wUFN5anZDSVBBb051UEFuYldtR0thRmw5OVc2NE8yY190SDU4YmNrVEgyQVZJYWpZREdNTklnb3NMZThydVFn?oc=5",
+   "time": "2027-01-01 20:41",
+   "ts": 1798807261000,
+   "source": "Google News · BlockBeats",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "分析师：XRP 跌至 0.74 美元附近，散户交易活动与 ETF 资金需求同步降温",
@@ -237,33 +264,6 @@
    "ts": 1798798380000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "韩国警方：就 Bithumb 涉嫌未注册开展加密借贷业务展开调查",
-   "url": "https://www.chaincatcher.com/article/2316740",
-   "time": "2027-01-01 18:10",
-   "ts": 1798798256000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美国 HYPE 现货 ETF 单日总净流出 125.80 万美元",
-   "url": "https://www.chaincatcher.com/article/2316738",
-   "time": "2027-01-01 18:00",
-   "ts": 1798797648000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美国 ZEC、NEAR 现货 ETF 单日合计净流出 159.54 万美元",
-   "url": "https://www.chaincatcher.com/article/2316737",
-   "time": "2027-01-01 18:00",
-   "ts": 1798797648000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
