@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 08:29",
- "generatedAtMs": 1798763371687,
- "lastAttempt": "2027-01-01 08:29",
- "lastAttemptMs": 1798763371687,
+ "generatedAt": "2027-01-01 08:42",
+ "generatedAtMs": 1798764125967,
+ "lastAttempt": "2027-01-01 08:42",
+ "lastAttemptMs": 1798764125967,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,8 +34,8 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
-  "bear": 6,
+  "bull": 1,
+  "bear": 5,
   "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
@@ -132,11 +132,11 @@
    "kind": "okx"
   },
   {
-   "title": "以太坊计划逐步淘汰 0x00 验证者提款凭证",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWS04cjcxbk9ZeFBMUjJ6ZXBPa3psS0tBeFZiZjIwMm8yNjlXNHdCYjlRYUZsMGhQcks3NV9XcXN3ZE9LSzR6anFwN01ObDItWHg2T0xpUm1TekJzdWt1MXBpRlA0QTVLYzJzY2ExaU83czllTGZZRmdnRjVCS1JCMXplU1BQYzRMQ3p5SEwtN3JrRFRpaFhVNkdnMi1TR1ZYSkt5Vm9icnRrczZSbHF5X1piTUdfd3c?oc=5",
-   "time": "2027-01-01 08:24",
-   "ts": 1798763070000,
-   "source": "Google News · 富途牛牛",
+   "title": "买比特币先考试：俄罗斯银行正式进入加密货币市场",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMDVkN1ZhektjNkxYa01KOVlTbTF5SXNyX1lRelBPYkZvUEY4clJfNDFXOEd0UTg5OHg5Ni1UWG5CeTlVR1B3c3pUS2tNWS1OS1NhNmZaMzZiTG4zd01xb3p0cExJUjBLVnI2dUprazFVUjRIazItZ3hMenptcF81czAwemJjbWQxQjJ2Q0Zn?oc=5",
+   "time": "2027-01-01 08:34",
+   "ts": 1798763640000,
+   "source": "Google News · 吴说",
    "judge": "中性",
    "kind": "news"
   },
@@ -147,6 +147,42 @@
    "ts": 1798762959000,
    "source": "Google News · Odaily星球日报",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊计划逐步淘汰 0x00 验证者提款凭证",
+   "url": "https://www.chaincatcher.com/article/2316636",
+   "time": "2027-01-01 08:09",
+   "ts": 1798762170000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "巨鲸从 Coinbase Prime 提出约 13.05 万枚 HYPE",
+   "url": "https://www.chaincatcher.com/article/2316634",
+   "time": "2027-01-01 08:02",
+   "ts": 1798761778000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Hyperliquid 地址 0xecb63c...2b00 加仓 BTC 空单 602.636 枚，名义价值 2,975.28 万美元",
+   "url": "https://www.chaincatcher.com/article/2316632",
+   "time": "2027-01-01 08:00",
+   "ts": 1798761622000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "早报｜比特币过去 24 小时下跌 1.2%；美国中央司令部扣押近 4.75 亿美元伊朗相关加密资产",
+   "url": "https://www.chaincatcher.com/article/2316631",
+   "time": "2027-01-01 08:00",
+   "ts": 1798761616000,
+   "source": "链捕手",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -231,48 +267,12 @@
    "kind": "news"
   },
   {
-   "title": "数据：多个代币出现冲高回落，REQ 等触及今日新低",
-   "url": "https://www.chaincatcher.com/article/2316617",
-   "time": "2027-01-01 04:30",
-   "ts": 1798749017000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "美联储会议纪要暗示将加息，比特币需求走弱",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNi1PSm1WY3FwMDJieGlOOTViOFdvYWxEdmdRYzJuTHdEdElVVzZyLVlRSGVTWHpjamZjYS1sRVBZUThuNko2bUdvcnMzSERyeFp3Tlg5UU5EenNkdkZCZDJYYzBqeTRGN3NXOEp1amI5bWNZaFc2c1A0UTZGbnlmTWV0UQ?oc=5",
-   "time": "2027-01-01 03:46",
-   "ts": 1798746405000,
-   "source": "Google News · Cryptopolitan",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026年的Bitmine：610万ETH、63亿美元亏损以及向质押业务的转型",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb3dLMnVsSTh6YTk2bmRZOVVZa2dyM3pMY24wR1BsMXM0REdBR2lvbDU0a1UyUzlDTkEwb2JpZWQwYlAyVXM0b2tqcmtIcnF4bDcxQ0lMV2g3RE9rQXZWeXBpRkNWUVhzSlhlU0RCZWtGaUQ2eGNrVFVZUXBRLUlJanVBWHFpd1JFU2xvYTZhUlpvd3FlUERqbTVfaGRidEFyaklrQ29qRHdVOGM1VTJuTmtSMWo2Z3R0UC10MENLcGx5eGZ6RGtLOXZsb3Y?oc=5",
-   "time": "2027-01-01 03:38",
-   "ts": 1798745911000,
-   "source": "Google News · Bitcoin News",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
    "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
    "time": "2027-01-01 03:31",
    "ts": 1798745462000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币价格信号改善之际，钱包转移令数据失真",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZkJBWWJBZU9YSFVBa2hsb1B4R2VHMzFrZGRyZVdiNnVOVDA3cUpWeHYxWHhjM0FydW00V0NiZndkZld0eXVFdGs3OGdMVUxVS3JBUUFSSmJHQUtXbUg2SkJiMUJkSEFEb04tSzNUNER6eEE0WjZFSk1jRG9wanpWUnl4Qlk?oc=5",
-   "time": "2027-01-01 03:30",
-   "ts": 1798745400000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
    "kind": "news"
   },
   {
