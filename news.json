@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 16:59",
- "generatedAtMs": 1798793974733,
- "lastAttempt": "2027-01-01 16:59",
- "lastAttemptMs": 1798793974733,
+ "generatedAt": "2027-01-01 17:09",
+ "generatedAtMs": 1798794578773,
+ "lastAttempt": "2027-01-01 17:09",
+ "lastAttemptMs": 1798794578773,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 598
+   "count": 597
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -141,6 +141,15 @@
    "kind": "news"
   },
   {
+   "title": "ZachXBT：Relay Protocol 在 EVM 链上疑似遭遇攻击，损失约 1090 万美元",
+   "url": "https://www.chaincatcher.com/article/2316723",
+   "time": "2027-01-01 16:27",
+   "ts": 1798792076000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "数据：比特币2026年深度回撤，多空阵营全年爆仓均超200亿美元规模接近",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0VpTTJnV1d0U01LcTczOVo1ZU9mQ0l2Q3l1cWZiQ2VqQkl4eGVHdWdPQngzdHRNU0xBWGJqdHBoNEFSbDB2SmFJSERzS2hkSHc1dTZkWGVFRTlyNmdsNmtDODcybTNQZnVlVnUtOWw0aHNxTFd4YnZxSWZaVVZ3NWFRa3MxZ2lGanJpaENZRnFGcjI3NEVoMHVyT05FV25BLXBB?oc=5",
    "time": "2027-01-01 16:20",
@@ -246,15 +255,6 @@
    "ts": 1798783566000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "以太坊现货 ETF 昨日总净流出 1510 万美元",
-   "url": "https://www.chaincatcher.com/article/2316683",
-   "time": "2027-01-01 14:00",
-   "ts": 1798783202000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
