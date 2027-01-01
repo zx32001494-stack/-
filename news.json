@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 12:26",
- "generatedAtMs": 1798777594184,
- "lastAttempt": "2027-01-01 12:26",
- "lastAttemptMs": 1798777594184,
+ "generatedAt": "2027-01-01 12:41",
+ "generatedAtMs": 1798778517644,
+ "lastAttempt": "2027-01-01 12:41",
+ "lastAttemptMs": 1798778517644,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 597
+   "count": 598
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 6,
-  "neutral": 13,
+  "bear": 5,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -137,6 +137,15 @@
    "time": "2027-01-01 12:25",
    "ts": 1798777540000,
    "source": "Google News · 新浪网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "ETH 近端卖盘更厚，Binance 永续卖盘 4,041.74 万美元，比买盘多 13.13 万美元",
+   "url": "https://www.chaincatcher.com/article/2316693",
+   "time": "2027-01-01 12:06",
+   "ts": 1798776416000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -246,15 +255,6 @@
    "ts": 1798768967000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitmine 2026 财年净亏损 63.1 亿美元，ETH 持仓达 611.6 万枚",
-   "url": "https://www.chaincatcher.com/article/2316665",
-   "time": "2027-01-01 09:43",
-   "ts": 1798767793000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
