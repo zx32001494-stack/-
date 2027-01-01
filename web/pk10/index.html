@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<title>十号 · 市场观察台因子纯代码纸面盘</title>
+<title>十号 · OKX 实盘交易盘（50U子账户）</title>
 <style>
 :root{
   --bg:#090d16;--panel:#111827;--panel2:#151f32;--border:#1f2d47;--border2:#2b3d5e;
@@ -198,9 +198,11 @@ a{color:var(--accent)}
 <div class="wrap">
   <div class="hdr">
     <div class="hdr-left">
-      <h1>十号 · 市场观察台因子纯代码盘</h1>
+      <h1 id="pageTitle">十号 · OKX 实盘交易盘（50U子账户）</h1>
       <span class="badge green"><i class="pulse"></i> 实时运行</span>
+      <span class="badge" id="modeBadge" style="background:rgba(255,59,127,.16);border-color:rgba(255,59,127,.55);color:#ff6b9d;font-weight:700">实盘模式 · OKX子账户 50U上限</span>
       <span class="badge blue">纯代码 0 AI</span>
+      <span class="badge" id="algoBadge">交易所挂单 —</span>
       <span class="badge" id="cfgBadge">1H · 全仓 8x · 25%滑点 · 不滚仓</span>
     </div>
     <div class="hdr-right">
@@ -212,7 +214,7 @@ a{color:var(--accent)}
   <div class="ticker-bar" id="tickerBar"></div>
 
   <div class="kpi-grid">
-    <div class="card"><div class="card-title"><span>账户净值</span><span>初始 100U</span></div><div class="kpi-val" id="kEq">—</div><div class="kpi-sub" id="kPeak">峰值 —</div></div>
+    <div class="card"><div class="card-title"><span>账户净值</span><span id="kBase">初始 50U</span></div><div class="kpi-val" id="kEq">—</div><div class="kpi-sub" id="kPeak">峰值 —</div></div>
     <div class="card"><div class="card-title"><span>净利 / 收益率</span><span>扣双边0.10%</span></div><div class="kpi-val" id="kNet">—</div><div class="kpi-sub" id="kRet">收益率 —</div></div>
     <div class="card"><div class="card-title"><span>最大回撤</span><span>全仓风控</span></div><div class="kpi-val" id="kDd">—</div><div class="kpi-sub" id="kLiq">强平 —</div></div>
     <div class="card"><div class="card-title"><span>可用 / 占用保证金</span><span>25%滑点</span></div><div class="kpi-val" id="kAv">—</div><div class="kpi-sub" id="kUsed">占用 —</div></div>
@@ -711,7 +713,7 @@ function ensureEqChart(){
     tip.style.display="block";
   });
 }
-function drawEquity(hist){
+function drawEquity(hist, baseVal){
   ensureEqChart();
   if(!eqSeries)return;
   const seen=new Map();
@@ -723,18 +725,18 @@ function drawEquity(hist){
   if(!pts.length){
     eqSeries.setData([]);
     showMsg("eqMsg","等待净值记录");
-    $("eqSub").textContent="初始 100U";
+    const b0=Number(baseVal||50);$("eqSub").textContent="初始 "+fmt(b0,2)+"U";
     return;
   }
   showMsg("eqMsg","");
-  const last=pts[pts.length-1].value, up=last>=100;
+  const b0=Number(baseVal||50), last=pts[pts.length-1].value, up=last>=b0;
   eqSeries.applyOptions({lineColor:up?"#00f5a0":"#ff3b7f",topColor:up?"rgba(0,245,160,.30)":"rgba(255,59,127,.28)",bottomColor:up?"rgba(0,245,160,.02)":"rgba(255,59,127,.02)"});
   eqSeries.setData(pts);
   eqLastT=pts.length?pts[pts.length-1].time:null; eqLiveAppended=false;
   if(eqBaseLine){try{eqSeries.removePriceLine(eqBaseLine);}catch(_){}}
-  eqBaseLine=eqSeries.createPriceLine({price:100,color:"#94a3b8",lineWidth:1,lineStyle:2,axisLabelVisible:true,title:"100U"});
+  eqBaseLine=eqSeries.createPriceLine({price:b0,color:"#94a3b8",lineWidth:1,lineStyle:2,axisLabelVisible:true,title:fmt(b0,0)+"U"});
   if(!eqFitted){try{eqChart.timeScale().fitContent();}catch(_){} eqFitted=true;}
-  $("eqSub").textContent="当前 "+fmt(last,2)+"U · 采样 "+pts.length+" 点 · 基准 100U";
+  $("eqSub").textContent="当前 "+fmt(last,2)+"U · 采样 "+pts.length+" 点 · 基准 "+fmt(b0,2)+"U";
 }
 
 function renderSectors(obs){
@@ -782,6 +784,17 @@ function render(d){
   SNAP=d;
   $("updateTime").textContent="北京 "+esc(d.generatedAt||"—");
   $("srcMode").textContent=window.PK10&&window.PK10.local?"本地 18805":"GitHub 实时快照";
+  if(d.title){ $("pageTitle").textContent=d.title; document.title=d.title; }
+  if(d.base){ $("kBase").textContent=(d.live?"实盘初始 ":"初始 ")+fmt(d.base,2)+"U"; }
+  const mb=$("modeBadge"), ab=$("algoBadge");
+  if(d.live && d.liveAccount){
+    const la=d.liveAccount;
+    mb.textContent=`实盘模式 · OKX${la.isSubaccount?"子账户":""} ${fmt(la.capitalCap||50,0)}U上限`;
+    ab.textContent=`交易所SL/TP挂单 ${la.pendingAlgoCount??0} 笔 · ${la.posMode==="long_short_mode"?"双向":"单向"}`;
+  } else {
+    mb.textContent="纸面模式";
+    ab.textContent="模拟挂单";
+  }
   if(d.config){
     $("cfgBadge").textContent=`${d.config.timeframe} · 全仓 ${d.config.leverage}x · ${d.config.sliderPct}%滑点 · 不滚仓`;
   }
@@ -896,7 +909,7 @@ function render(d){
   // K-line & Equity
   renderTabs();
   loadKline(false);
-  drawEquity(d.equityHistory||[]);
+  drawEquity(d.equityHistory||[], d.base);
 
   // Backtest summary
   const bt=d.backtest&&d.backtest.results?d.backtest.results:null;
@@ -927,7 +940,7 @@ function render(d){
       <td class="num">${px(p.entry)}</td><td class="num">${px(p.mark)}</td>
       <td class="num">${fmt(p.margin,2)}U</td>
       <td class="num ${cls(p.upl)}">${sfmt(p.upl,2,"U")} (${sfmt(p.uplPct,1,"%")})</td>
-      <td class="num">${px(p.sl)} / ${px(p.tp1)}</td>
+      <td class="num">${px(p.sl)} / ${px(p.tp1)}${p.slAlgoId?' <span class="obs-pill live" style="font-size:10px;padding:1px 5px">交易所SL</span>':''}${(p.tp1AlgoId||p.tp2AlgoId)?' <span class="obs-pill" style="font-size:10px;padding:1px 5px">TP</span>':''}${p.szStr?' <span class="muted" style="font-size:10px">('+esc(p.szStr)+'张)</span>':''}</td>
       <td class="muted">${esc(p.entryReason||p.entryKind)}</td>
     </tr>`).join(""):'<tr><td class="empty" colspan="8">当前空仓，等待观察台信号触发</td></tr>')+"</tbody>";
 
