@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 16:38",
- "generatedAtMs": 1798792731248,
- "lastAttempt": "2027-01-01 16:38",
- "lastAttemptMs": 1798792731248,
+ "generatedAt": "2027-01-01 16:48",
+ "generatedAtMs": 1798793336014,
+ "lastAttempt": "2027-01-01 16:48",
+ "lastAttemptMs": 1798793336014,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 597
+   "count": 600
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 6,
-  "neutral": 16,
+  "bear": 7,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -141,6 +141,33 @@
    "kind": "news"
   },
   {
+   "title": "数据：某地址平仓 800 枚 BTC 多单，获利约 107 万美元",
+   "url": "https://www.chaincatcher.com/article/2316721",
+   "time": "2027-01-01 16:14",
+   "ts": 1798791284000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Binance 永续 BTC 在 49,310 美元挂出约 1,724 万美元买单",
+   "url": "https://www.chaincatcher.com/article/2316720",
+   "time": "2027-01-01 16:12",
+   "ts": 1798791140000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Darkfost ：比特币 2026 年回撤 67.6%，空头爆仓 200 亿美元",
+   "url": "https://www.chaincatcher.com/article/2316719",
+   "time": "2027-01-01 16:11",
+   "ts": 1798791105000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "数据：ETH 全网合约持仓量 24h 减少 6.58%",
    "url": "https://www.chaincatcher.com/article/2316717",
    "time": "2027-01-01 15:42",
@@ -228,33 +255,6 @@
    "ts": 1798782186000,
    "source": "Google News · 证券之星",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "4.2万美元$比特币(BTC.CC)$“Bottom Buyer”已平仓全部1,511手$比特币(BTC.CC)$（...",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFhVbHA5NmE4OERrS3RFOXN3VG56MGxxeDBoeVAwSXNCOHZsdzJXLTBUQXZtN0tqd1lLX1BlOXYyMjk3cGlzUVM4LTh2QkJVVU52U2dfWlVkRmlxTFZqTkRhUWh3cEFWSG5Va2FOUDAyQlBOY2FHeF93NFk5U01RWkxrQkhVclJ3SHNoTlZtU2dJLTlyMDNETWlnd0RJcm5tMDQ0N1RlMTFObzhpVVE?oc=5",
-   "time": "2027-01-01 13:21",
-   "ts": 1798780894000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "某巨鲸平仓 1,511 枚 BTC 多单获利 897 万美元，反手以 20 倍做多 23,668 枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2316700",
-   "time": "2027-01-01 13:15",
-   "ts": 1798780502000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "链游 E4C 宣布关闭并停止代币支持，近百万次下载未换来可持续收入",
-   "url": "https://www.chaincatcher.com/article/2316699",
-   "time": "2027-01-01 13:00",
-   "ts": 1798779631000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
