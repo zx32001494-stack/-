@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 21:05",
- "generatedAtMs": 1798808700096,
- "lastAttempt": "2027-01-01 21:05",
- "lastAttemptMs": 1798808700096,
+ "generatedAt": "2027-01-01 21:17",
+ "generatedAtMs": 1798809432071,
+ "lastAttempt": "2027-01-01 21:17",
+ "lastAttemptMs": 1798809432071,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 589
+   "count": 584
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "分析师：XRP 跌至 0.74 美元附近，散户交易活动与 ETF 资金需求同步降温",
+   "url": "https://www.chaincatcher.com/article/2316752",
+   "time": "2027-01-01 20:34",
+   "ts": 1798806890000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Glassnode：比特币连续两年年度收跌，历史上首次未能在下跌年份后迎来上涨",
@@ -255,15 +264,6 @@
    "ts": 1798797648000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币 Ahr999 指标连续第 44 日低于关键阈值 0.3，现报 0.1888",
-   "url": "https://www.chaincatcher.com/article/2316736",
-   "time": "2027-01-01 17:58",
-   "ts": 1798797483000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
