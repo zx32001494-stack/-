@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 17:09",
- "generatedAtMs": 1798794578773,
- "lastAttempt": "2027-01-01 17:09",
- "lastAttemptMs": 1798794578773,
+ "generatedAt": "2027-01-01 17:29",
+ "generatedAtMs": 1798795779990,
+ "lastAttempt": "2027-01-01 17:29",
+ "lastAttemptMs": 1798795779990,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 597
+   "count": 596
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 0,
+  "bull": 1,
   "bear": 6,
-  "neutral": 15,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -138,6 +138,15 @@
    "ts": 1798793520000,
    "source": "Google News · 英为财情 Investing.com",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "“1011 内幕巨鲸”代理人 Garrett Jin 回应翻译误解：2027 年看涨加密市场",
+   "url": "https://www.chaincatcher.com/article/2316726",
+   "time": "2027-01-01 16:44",
+   "ts": 1798793094000,
+   "source": "链捕手",
+   "judge": "偏多",
    "kind": "news"
   },
   {
@@ -245,15 +254,6 @@
    "time": "2027-01-01 14:08",
    "ts": 1798783731000,
    "source": "Google News · Traders Union",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：监测到 1 亿 USDT 转出 Binance",
-   "url": "https://www.chaincatcher.com/article/2316703",
-   "time": "2027-01-01 14:06",
-   "ts": 1798783566000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
