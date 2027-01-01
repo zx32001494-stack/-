@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 21:32",
- "generatedAtMs": 1798810361805,
- "lastAttempt": "2027-01-01 21:32",
- "lastAttemptMs": 1798810361805,
+ "generatedAt": "2027-01-01 21:42",
+ "generatedAtMs": 1798810975603,
+ "lastAttempt": "2027-01-01 21:42",
+ "lastAttemptMs": 1798810975603,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 584
+   "count": 583
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2027-01-01 21:33",
+   "ts": 1798810383000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2027-01-01 21:31",
+   "ts": 1798810263000,
+   "source": "Cointelegraph",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "以太坊现货 ETF 昨日净流出 1943.36 万美元，十支 ETF 无一净流入",
@@ -273,24 +291,6 @@
    "ts": 1798756333000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
-   "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
-   "time": "2027-01-01 03:31",
-   "ts": 1798745462000,
-   "source": "The Block",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
-   "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
-   "time": "2027-01-01 03:01",
-   "ts": 1798743698000,
-   "source": "The Block",
-   "judge": "中性",
    "kind": "news"
   }
  ],
