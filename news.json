@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 20:21",
- "generatedAtMs": 1798806082138,
- "lastAttempt": "2027-01-01 20:21",
- "lastAttemptMs": 1798806082138,
+ "generatedAt": "2027-01-01 20:31",
+ "generatedAtMs": 1798806686080,
+ "lastAttempt": "2027-01-01 20:31",
+ "lastAttemptMs": 1798806686080,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 589
+   "count": 586
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 7,
-  "neutral": 12,
+  "bear": 8,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+   "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "time": "2027-01-01 20:20",
+   "ts": 1798806041000,
+   "source": "Cointelegraph",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "Bitcoin Cash买方未能确认突破：周度分析",
@@ -240,20 +249,20 @@
    "kind": "news"
   },
   {
-   "title": "一枚2011年发行的Casascius实体比特币今日完成兑付，内含10枚BTC",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMEVYUkJ6M1Y3U2Uzb08wOUpjczdKVEptMEVoNnd1SkM1bk9XMmVUN2V3RHJBdkhqM081WmZxdmJFRnBlUDYzdlJFTDF6c2hsRmNsQmNXU0xkSWh5bFlfMUtZQjFObGdBM2REN2lNeGFPU0NSOWdKcjZuX0JJMTNVWENJTQ?oc=5",
-   "time": "2027-01-01 17:45",
-   "ts": 1798796713000,
-   "source": "Google News · CryptoRank",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "BTC 落后摩根大通(JPM.US)预测 42%：十年期展望面临严峻考验_全球市场_财经",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjZmNrejRocnhvOFhiWS1LVXZOeFY1NFVWUzUyZGRTTmhxQ3Z1TXZRX0dCdXVDOUk2Zzh0SGZYcEZjcHFGalVMVHctVTVaQXJsSlh6NVlzREEtTVhELXhvMw?oc=5",
    "time": "2027-01-01 17:30",
    "ts": 1798795852000,
    "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Michael Saylor：股权与信贷正使 BTC 避免跌至 3 万美元",
+   "url": "https://www.chaincatcher.com/article/2316729",
+   "time": "2027-01-01 17:19",
+   "ts": 1798795188000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -281,15 +290,6 @@
    "time": "2027-01-01 03:01",
    "ts": 1798743698000,
    "source": "The Block",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-   "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "time": "2027-01-01 02:00",
-   "ts": 1798740000000,
-   "source": "Cointelegraph",
    "judge": "中性",
    "kind": "news"
   }
