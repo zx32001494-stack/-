@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 19:23",
- "generatedAtMs": 1798802603199,
- "lastAttempt": "2027-01-01 19:23",
- "lastAttemptMs": 1798802603199,
+ "generatedAt": "2027-01-01 19:45",
+ "generatedAtMs": 1798803907083,
+ "lastAttempt": "2027-01-01 19:45",
+ "lastAttemptMs": 1798803907083,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 598
+   "count": 596
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
-  "bear": 7,
-  "neutral": 12,
+  "bull": 0,
+  "bear": 6,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,38 @@
    "kind": "okx"
   },
   {
+   "title": "💥突发： 这只鲸鱼刚刚开了一笔40 倍杠杆的 $比特币 (BTC.CC)$ 做多价值 他的胜率高达 他知道什么？",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWtDX0d4VGdGZElZa0FKUlAxLUtITG9temVqWXAwUGJ0cDNkR3ZuNEZTeGlKd2dFX0N1VGlzd2ljcW0wSk44QlF0YTVXc3Z0Yk1XUGJfLUxvc2tQMjQ0X0pqVURybmdkbGx4SkRscTZhVEtvdEVneXVVak51NTB0dWVoN25TZjR0WExFb0RySnF0U3NQU0VlRFo4UnEyMFBjUXB0OVBVcFVqd3RpODc2VTUyLTlnSDZmWHc?oc=5",
+   "time": "2027-01-01 19:37",
+   "ts": 1798803421000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "业界领袖称，2027年将是稳定币面临的最大现实考验",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWnBzMTJONU56SXF2YWItYXgxbDAtUEFPbnM1Q2lGaFYzV0lpSVNYaXRPc3N0bms3VngwNktJd1lnaXlSRlRnNVRVMXBBZ2NvV0pNbFlmZjExYW5rbEo3Qkd6Q2xaU3gzT2dua3V5Qy03WWNTd1h0ZXRLUlBjNEpPOGY3S1dUUUdCOW8zdzluck1pRjdVY1dIdnJLVjM0c3FkZ1dZM09FZ01KSnprdXR3UG9YNURua2s?oc=5",
+   "time": "2027-01-01 19:32",
+   "ts": 1798803120000,
+   "source": "Google News · Bitcoin News",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "比特币在2027年站稳5万美元上方需要什么条件？",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5QUV0bk80REpsZ2paSW9Pc01fdUpCY2M0THNzWjNpaFcybnZaaHVlRUdXMTZDNDZKMVU2MDI2ZVFxY2Etc195X09ud3hmQW5lTW13Y0swUU4xWHVyY0h6emRKdkdyWlVlYWxEb2pTRlM3WERZNjZHRHE5QTY?oc=5",
    "time": "2027-01-01 19:00",
    "ts": 1798801200000,
    "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：监测到 8,357.5 万 USDT 转入 Binance",
+   "url": "https://www.chaincatcher.com/article/2316746",
+   "time": "2027-01-01 18:57",
+   "ts": 1798801027000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -228,33 +255,6 @@
    "ts": 1798795188000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Relay Protocol 回应攻击事件：已暂停链上服务，用户资金不存在风险",
-   "url": "https://www.chaincatcher.com/article/2316728",
-   "time": "2027-01-01 17:14",
-   "ts": 1798794875000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币徘徊于$50,000下方，2027年加息阴云持续笼罩 提供者 Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jNEwwb1VNc0xjRDktWkY5WlFCMllpczJvOG10V25pcDZKNVBlX1hhSjNxQ09HYXAxZmhmS1A0bWpiYVNqeDBELXY1aTd1a1FBZ1FYWDdOODFROGVyekp6b29SSlYxbXZHZU9BMnlaSjN5Rkk?oc=5",
-   "time": "2027-01-01 16:52",
-   "ts": 1798793520000,
-   "source": "Google News · 英为财情 Investing.com",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "“1011 内幕巨鲸”代理人 Garrett Jin 回应翻译误解：2027 年看涨加密市场",
-   "url": "https://www.chaincatcher.com/article/2316726",
-   "time": "2027-01-01 16:44",
-   "ts": 1798793094000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
