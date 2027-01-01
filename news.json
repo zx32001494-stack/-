@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 23:04",
- "generatedAtMs": 1798815887962,
- "lastAttempt": "2027-01-01 23:04",
- "lastAttemptMs": 1798815887962,
+ "generatedAt": "2027-01-01 23:14",
+ "generatedAtMs": 1798816493189,
+ "lastAttempt": "2027-01-01 23:14",
+ "lastAttemptMs": 1798816493189,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 582
+   "count": 579
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,16 +34,25 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 3,
+  "bull": 4,
   "bear": 6,
-  "neutral": 11,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
+   "title": "欧易关于现货及合约交易吃单费率调整的公告 (1)",
+   "url": "https://www.okx.com/en-us/help/updates-to-us-spot-trading-taker-fee",
+   "time": "2026-12-31 23:48",
+   "ts": 1798732124278,
+   "source": "OKX 公告 · 公告",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
    "title": "欧易关于 CTC 置换的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-support-ctc-crypto-migration",
+   "url": "https://www.okx.com/en-us/help/okx-to-support-ctc-crypto-migration",
    "time": "2026-12-31 15:00",
    "ts": 1798700412345,
    "source": "OKX 公告 · 上新",
@@ -51,17 +60,8 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于 USDT Spark (X Layer 网络) 链上赚币活动延长公告",
-   "url": "https://www.okx.com/zh-hans/help/onchain-earns-usdt-spark-x-layer-reward-campaign-extended",
-   "time": "2026-12-31 14:25",
-   "ts": 1798698329059,
-   "source": "OKX 公告 · 赚币借贷",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
    "title": "欧易关于 SOPH、LRC 现货下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-soph-and-lrc-spot-trading-pairs",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-soph-and-lrc-spot-trading-pairs",
    "time": "2026-12-30 18:01",
    "ts": 1798624901372,
    "source": "OKX 公告 · 下线",
@@ -69,67 +69,85 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于现货及合约交易吃单费率调整的公告",
-   "url": "https://www.okx.com/zh-hans/help/advance-notice-spot-and-futures-trading-taker-fee",
-   "time": "2026-12-30 16:47",
-   "ts": 1798620442079,
-   "source": "OKX 公告 · 交易更新",
-   "judge": "中性",
+   "title": "欧易关于 ZENT、DEGEN、SCR 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
+   "time": "2026-12-24 10:58",
+   "ts": 1798081103726,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 NGUSD X-合约（X-Perp）正式上线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-list-ngusd-commodity-x-perps",
-   "time": "2026-12-30 11:00",
-   "ts": 1798599610349,
+   "title": "欧易关于 ZIL 置换的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
+   "time": "2026-12-15 18:35",
+   "ts": 1797330956253,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 ACE 异常增发事件的处理公告",
+   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
+   "time": "2026-12-09 18:20",
+   "ts": 1796811611084,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 ACE 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
+   "time": "2026-12-09 17:50",
+   "ts": 1796809811163,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
+   "time": "2026-12-02 16:00",
+   "ts": 1796198422056,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 VELODROME 置换的公告",
+   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
+   "time": "2026-10-23 18:30",
+   "ts": 1792751410619,
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "关于下线第三方聚合器报价的公告",
-   "url": "https://www.okx.com/zh-hans/help/notice-on-the-removal-of-third-party-aggregator-quotes",
-   "time": "2026-12-28 21:13",
-   "ts": 1798463581680,
-   "source": "OKX 公告 · Web3",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 INITUSDT 永续合约下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-perpetual-futures-for-initusdt",
-   "time": "2026-12-28 18:00",
-   "ts": 1798452010568,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 FLEXUSDT 永续合约下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-perpetual-futures-for-flexusdt",
-   "time": "2026-12-28 16:30",
-   "ts": 1798446608263,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 xFLEX 现货下线的公告",
-   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-xflex-spot-trading-pairs",
-   "time": "2026-12-28 16:30",
-   "ts": 1798446605329,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "[公告] RLUSD 收益提升活动，最高可享 8% 收益",
-   "url": "https://www.okx.com/zh-hans/help/announcement-rlusd-yield-boost-campaign-earn-up-to-8",
-   "time": "2026-12-28 10:52",
-   "ts": 1798426330135,
-   "source": "OKX 公告 · 赚币借贷",
+   "title": "2026 年末礼品公告",
+   "url": "https://www.okx.com/en-us/help/2026",
+   "time": "2026-10-02 20:06",
+   "ts": 1790942784190,
+   "source": "OKX 公告 · 公告",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "$比特币 (BTC.CC)$ 影线不是突破",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbmRFbjZaWVUzRE4ydS12S3g2NnZBZDZCZU9uaVBoVmRyX09WX3FNZ3JVRHJIOTl3alZOMnlscTVKb0tyblQwRW5UVXYybUVXM2NPdl9FRDNOMzJZbTRNNHlhRjctdFQxWDV6ZDhETnY3dzRlRjRSR0xvRHViVWdVOHFjS3BqUFVWSF8yTXV3VWlCNXdMZ0Rv?oc=5",
+   "time": "2027-01-01 23:00",
+   "ts": 1798815646000,
+   "source": "Google News · Moomoo",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
+   "title": "数据：WLFI 涨超 6%，多个代币触及今日新高",
+   "url": "https://www.chaincatcher.com/article/2316769",
+   "time": "2027-01-01 22:30",
+   "ts": 1798813816000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "数据：美国 XRP 现货 ETF 单日总净流出 164.92 万美元",
@@ -155,15 +173,6 @@
    "time": "2027-01-01 22:02",
    "ts": 1798812170000,
    "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "$比特币(BTC.CC)$ 你懂的咱们现在啥情况。时间不重要，咱们的图表永远会告诉咱们谁才是老大。",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0g5eS1KaGtIdFV3SXRkRWZXc0Q2M0R5RG4yb3VwbEJVUjBfTEwyTkZScWZadDdpLV9FTHVnVjFHdnVJN0U1VFNjcW5QTXc4TkdpcWcyNlJoSjdDTlFES3VKYjZyUDlJV1l6Nm5UcEpZSTd6dGJDNXNfU1pGM3FSTUQ2alhqRHZubFRKS3lrNFVBdDMzV3Q5WWR3?oc=5",
-   "time": "2027-01-01 22:00",
-   "ts": 1798812033000,
-   "source": "Google News · Moomoo",
    "judge": "中性",
    "kind": "news"
   },
@@ -264,15 +273,6 @@
    "ts": 1798808400000,
    "source": "Google News · CoinMarketCap",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币连续第二年年度收跌，打破历史反弹规律，价格退回五年前水平",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05OVVCSFNPdDVWcWF4Wm5wUFN5anZDSVBBb051UEFuYldtR0thRmw5OVc2NE8yY190SDU4YmNrVEgyQVZJYWpZREdNTklnb3NMZThydVFn?oc=5",
-   "time": "2027-01-01 20:41",
-   "ts": 1798807261000,
-   "source": "Google News · BlockBeats",
-   "judge": "偏多",
    "kind": "news"
   },
   {
