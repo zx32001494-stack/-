@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-02 01:32",
- "generatedAtMs": 1798824751679,
- "lastAttempt": "2027-01-02 01:32",
- "lastAttemptMs": 1798824751679,
+ "generatedAt": "2027-01-02 01:42",
+ "generatedAtMs": 1798825356206,
+ "lastAttempt": "2027-01-02 01:42",
+ "lastAttemptMs": 1798825356206,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -150,6 +150,15 @@
    "kind": "news"
   },
   {
+   "title": "NEAR 计划弃用智能合约中的加密函数",
+   "url": "https://www.chaincatcher.com/article/2316778",
+   "time": "2027-01-02 01:05",
+   "ts": 1798823126000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "2026年加密寒冬的牺牲品：数百项目销声匿迹",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUtSSmRFWEtFeENVVU9zdGxQYVk3X0ZSUHRIcjlEczZtSHVvalluMU84M1VlTEdMaHRGVWVTQWM4UGxteHkyODl2c2E4NV9ZUFlmTnlfZThZeklBRFBWbW1QcjJJOTlmTC1XY2xxZ3VXQ0VFc1Q2N2VXMjFSejJzQjVvTmE0aWJKaVNVSGM1VTFQWTFFdzdVbHBkV0FOV2pRUEdIcGdYb0Q?oc=5",
    "time": "2027-01-02 00:17",
@@ -263,15 +272,6 @@
    "time": "2027-01-01 22:03",
    "ts": 1798812229000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币现货 ETF 昨日净流出 3233.69 万美元，十二支 ETF 无一净流入",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XX3RjMzMtQzhxYjh1M183VGYtV0x4Q3pzOERoZ0ZrLTVXRlBpbkI3UzF1U1lrOTZmanlOWTNCcDRHREQzbXdBanZSaTgtcTl1aFhBZk92dVpMU25mTmZLd0tNWGcwRlVQQWtjME9aNk03Wnh5MWIzMFpSNm1Dd2s?oc=5",
-   "time": "2027-01-01 22:02",
-   "ts": 1798812170000,
-   "source": "Google News · PANews",
    "judge": "中性",
    "kind": "news"
   },
