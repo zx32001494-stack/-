@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 19:11",
- "generatedAtMs": 1798801918984,
- "lastAttempt": "2027-01-01 19:11",
- "lastAttemptMs": 1798801918984,
+ "generatedAt": "2027-01-01 19:23",
+ "generatedAtMs": 1798802603199,
+ "lastAttempt": "2027-01-01 19:23",
+ "lastAttemptMs": 1798802603199,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 8,
-  "neutral": 11,
+  "bear": 7,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 公告",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "比特币在2027年站稳5万美元上方需要什么条件？",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5QUV0bk80REpsZ2paSW9Pc01fdUpCY2M0THNzWjNpaFcybnZaaHVlRUdXMTZDNDZKMVU2MDI2ZVFxY2Etc195X09ud3hmQW5lTW13Y0swUU4xWHVyY0h6emRKdkdyWlVlYWxEb2pTRlM3WERZNjZHRHE5QTY?oc=5",
+   "time": "2027-01-01 19:00",
+   "ts": 1798801200000,
+   "source": "Google News · CoinMarketCap",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币现货 ETF 昨日总净流出 2565.743 万美元",
+   "url": "https://www.chaincatcher.com/article/2316682",
+   "time": "2027-01-01 18:45",
+   "ts": 1798800301000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "数据：若 ETH 突破 1,694 美元，主流 CEX 累计空单清算强度将达 4.61 亿美元",
@@ -237,24 +255,6 @@
    "ts": 1798793094000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "ZachXBT：Relay Protocol 在 EVM 链上疑似遭遇攻击，损失约 1090 万美元",
-   "url": "https://www.chaincatcher.com/article/2316723",
-   "time": "2027-01-01 16:27",
-   "ts": 1798792076000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：比特币2026年深度回撤，多空阵营全年爆仓均超200亿美元规模接近",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0VpTTJnV1d0U01LcTczOVo1ZU9mQ0l2Q3l1cWZiQ2VqQkl4eGVHdWdPQngzdHRNU0xBWGJqdHBoNEFSbDB2SmFJSERzS2hkSHc1dTZkWGVFRTlyNmdsNmtDODcybTNQZnVlVnUtOWw0aHNxTFd4YnZxSWZaVVZ3NWFRa3MxZ2lGanJpaENZRnFGcjI3NEVoMHVyT05FV25BLXBB?oc=5",
-   "time": "2027-01-01 16:20",
-   "ts": 1798791655000,
-   "source": "Google News · 富途牛牛",
-   "judge": "偏空",
    "kind": "news"
   },
   {
