@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 10:57",
- "generatedAtMs": 1798772259752,
- "lastAttempt": "2027-01-01 10:57",
- "lastAttemptMs": 1798772259752,
+ "generatedAt": "2027-01-01 11:07",
+ "generatedAtMs": 1798772864265,
+ "lastAttempt": "2027-01-01 11:07",
+ "lastAttemptMs": 1798772864265,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 1,
+  "bull": 2,
   "bear": 5,
-  "neutral": 15,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 公告",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "标普 500 两位数涨幅与比特币连跌三年的 2027 市场悖论",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY05KX2t5TEdjUW9vbGZNTklVOUZWZE41Y0Y0Q0ptQXNqZjY0OEVjejJhOGFzYUR0MEtQOGwtVmJnQWFLUmV2UVROcTQzRDByVmJsN1o0d2xnSVo4elhVZWE5dDBUZ2RCeURQYU01OW9Ka01MZkdsNWRWSWd5ZFROTG12OWdKSVMzQjBkRUc1YnBOYV9fY2s4?oc=5",
+   "time": "2027-01-01 10:42",
+   "ts": 1798771352000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "四个巨鲸累计提取或买入约 5.3 万枚 ETH，约合 8453 万美元",
+   "url": "https://www.chaincatcher.com/article/2316671",
+   "time": "2027-01-01 10:26",
+   "ts": 1798770404000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
   },
   {
    "title": "数据：三个地址收到逾 4.6 万枚 ETH，部分资金随后转出",
@@ -236,24 +254,6 @@
    "time": "2027-01-01 08:34",
    "ts": 1798763640000,
    "source": "Google News · 吴说",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Coinbase 比特币溢价指数连续 100 日录得负值，续创最长纪录",
-   "url": "https://www.chaincatcher.com/article/2316643",
-   "time": "2027-01-01 08:23",
-   "ts": 1798763030000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 比特币溢价指数连续 100 日录得负值，续创最长纪录",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jbXplOU5yMUZzenpKb3F2SW1oN3JXTmwzSFRjOVFhRzRLaFlrdTdwM05yNHZVbmtCT0JjazMxYkNXZ2xFX05BSVlTQTJ4a1pZUkw2Y2VhWEZsUQ?oc=5",
-   "time": "2027-01-01 08:22",
-   "ts": 1798762959000,
-   "source": "Google News · Odaily星球日报",
    "judge": "中性",
    "kind": "news"
   },
