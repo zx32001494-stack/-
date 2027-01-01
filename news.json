@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 22:11",
- "generatedAtMs": 1798812692258,
- "lastAttempt": "2027-01-01 22:11",
- "lastAttemptMs": 1798812692258,
+ "generatedAt": "2027-01-01 22:34",
+ "generatedAtMs": 1798814072310,
+ "lastAttempt": "2027-01-01 22:34",
+ "lastAttemptMs": 1798814072310,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 586
+   "count": 583
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 4,
-  "bear": 6,
-  "neutral": 10,
+  "bull": 3,
+  "bear": 5,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,48 @@
    "kind": "okx"
   },
   {
+   "title": "比特币现货 ETF 昨日净流出 3233.69 万美元，十二支 ETF 无一净流入",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XX3RjMzMtQzhxYjh1M183VGYtV0x4Q3pzOERoZ0ZrLTVXRlBpbkI3UzF1U1lrOTZmanlOWTNCcDRHREQzbXdBanZSaTgtcTl1aFhBZk92dVpMU25mTmZLd0tNWGcwRlVQQWtjME9aNk03Wnh5MWIzMFpSNm1Dd2s?oc=5",
+   "time": "2027-01-01 22:02",
+   "ts": 1798812170000,
+   "source": "Google News · PANews",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "$比特币(BTC.CC)$ 你懂的咱们现在啥情况。时间不重要，咱们的图表永远会告诉咱们谁才是老大。",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0g5eS1KaGtIdFV3SXRkRWZXc0Q2M0R5RG4yb3VwbEJVUjBfTEwyTkZScWZadDdpLV9FTHVnVjFHdnVJN0U1VFNjcW5QTXc4TkdpcWcyNlJoSjdDTlFES3VKYjZyUDlJV1l6Nm5UcEpZSTd6dGJDNXNfU1pGM3FSTUQ2alhqRHZubFRKS3lrNFVBdDMzV3Q5WWR3?oc=5",
    "time": "2027-01-01 22:00",
    "ts": 1798812033000,
    "source": "Google News · Moomoo",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2026 年比特币全网新增发行约 16.4 万枚，年末算力与难度下滑",
+   "url": "https://www.chaincatcher.com/article/2316761",
+   "time": "2027-01-01 21:51",
+   "ts": 1798811475000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin Core 发布 32.2 版本，修复多签交易导出问题",
+   "url": "https://www.chaincatcher.com/article/2316760",
+   "time": "2027-01-01 21:45",
+   "ts": 1798811130000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：美国比特币现货 ETF 2026 年净流出 72.9 亿美元",
+   "url": "https://www.chaincatcher.com/article/2316759",
+   "time": "2027-01-01 21:40",
+   "ts": 1798810831000,
+   "source": "链捕手",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -245,42 +281,6 @@
    "time": "2027-01-01 20:08",
    "ts": 1798805307000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Relay 被盗资金已被兑换为 6662.8 枚 ETH",
-   "url": "https://www.chaincatcher.com/article/2316748",
-   "time": "2027-01-01 20:05",
-   "ts": 1798805159000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Cash买方未能确认突破：周度分析",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaEtvY2lJSElMbWpadkJ2YjNNeWN6WmVNdFJqWWExa0xpQ0U3dmZIY0pDTXN1QllIOEVCSXg4YzRqR19Vc3RobkNaX0w1Y0RTaWZrZS10UzRzMi1HdGkyS0VveHZBX3VsLV96UG1sXzliQ1dTY2NqSW02Nm9uOThDVWJJWEtnMnI4RVJycHIwT1NkbDlDWmItaVdBQ25NcUg1QVMtejZ3?oc=5",
-   "time": "2027-01-01 19:51",
-   "ts": 1798804307000,
-   "source": "Google News · Traders Union",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸向币安充值 4162 亿枚 PEPE，若卖出将亏损 10.8 万美元",
-   "url": "https://www.chaincatcher.com/article/2316747",
-   "time": "2027-01-01 19:28",
-   "ts": 1798802923000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币在2027年站稳5万美元上方需要什么条件？",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5QUV0bk80REpsZ2paSW9Pc01fdUpCY2M0THNzWjNpaFcybnZaaHVlRUdXMTZDNDZKMVU2MDI2ZVFxY2Etc195X09ud3hmQW5lTW13Y0swUU4xWHVyY0h6emRKdkdyWlVlYWxEb2pTRlM3WERZNjZHRHE5QTY?oc=5",
-   "time": "2027-01-01 19:00",
-   "ts": 1798801200000,
-   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
