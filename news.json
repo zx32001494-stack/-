@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 16:48",
- "generatedAtMs": 1798793336014,
- "lastAttempt": "2027-01-01 16:48",
- "lastAttemptMs": 1798793336014,
+ "generatedAt": "2027-01-01 16:59",
+ "generatedAtMs": 1798793974733,
+ "lastAttempt": "2027-01-01 16:59",
+ "lastAttemptMs": 1798793974733,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 600
+   "count": 598
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 7,
-  "neutral": 14,
+  "bear": 6,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "比特币徘徊于$50,000下方，2027年加息阴云持续笼罩 提供者 Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jNEwwb1VNc0xjRDktWkY5WlFCMllpczJvOG10V25pcDZKNVBlX1hhSjNxQ09HYXAxZmhmS1A0bWpiYVNqeDBELXY1aTd1a1FBZ1FYWDdOODFROGVyekp6b29SSlYxbXZHZU9BMnlaSjN5Rkk?oc=5",
+   "time": "2027-01-01 16:52",
+   "ts": 1798793520000,
+   "source": "Google News · 英为财情 Investing.com",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：比特币2026年深度回撤，多空阵营全年爆仓均超200亿美元规模接近",
@@ -245,15 +254,6 @@
    "time": "2027-01-01 14:00",
    "ts": 1798783202000,
    "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "比特币市值跌破万亿，抗量子升级方案能否扭转跌势？_滚动新闻_财经",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWbDUzU3BOOFd0MU8xeVdsS2ZKbGNNckpHUFNqWjdleWJZWjRqaE1kZW4tbUxvZzJsaE5kc0Y3bGl0QVhsdm41bHlDVm9GNUkza211T01YbnF1c3dEUzNBbQ?oc=5",
-   "time": "2027-01-01 13:43",
-   "ts": 1798782186000,
-   "source": "Google News · 证券之星",
    "judge": "偏空",
    "kind": "news"
   },
