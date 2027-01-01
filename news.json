@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 13:09",
- "generatedAtMs": 1798780157626,
- "lastAttempt": "2027-01-01 13:09",
- "lastAttemptMs": 1798780157626,
+ "generatedAt": "2027-01-01 13:37",
+ "generatedAtMs": 1798781833177,
+ "lastAttempt": "2027-01-01 13:37",
+ "lastAttemptMs": 1798781833177,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -34,9 +34,9 @@
  ],
  "summary": {
   "overall": "偏空",
-  "bull": 2,
-  "bear": 6,
-  "neutral": 13,
+  "bull": 1,
+  "bear": 5,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,33 @@
    "source": "OKX 公告 · 公告",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "链游 E4C 宣布关闭并停止代币支持，近百万次下载未换来可持续收入",
+   "url": "https://www.chaincatcher.com/article/2316699",
+   "time": "2027-01-01 13:00",
+   "ts": 1798779631000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Garrett 从币安提取 100 枚 PAXG，价值 35.5 万美元",
+   "url": "https://www.chaincatcher.com/article/2316698",
+   "time": "2027-01-01 12:58",
+   "ts": 1798779528000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "2026年全球主要资产涨跌榜：美光涨超138%居首，比特币跑输标普500近50个百分点，Strategy跌近58%垫底",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94Wk5GSlo3eVNhdWs4OUduWW9pMjdrMmI1X3IzeDhLOXdtbU16WWlyU1FNNXhPOGJTUFBIOWRVM2xvVlJ0UUhCamxQMFowSzM5NEdoNktR?oc=5",
+   "time": "2027-01-01 12:34",
+   "ts": 1798778059000,
+   "source": "Google News · BlockBeats",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "数据：当前加密恐慌贪婪指数为 18，处于极度恐慌状态",
@@ -227,33 +254,6 @@
    "time": "2027-01-01 10:42",
    "ts": 1798771352000,
    "source": "Google News · 证券之星",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "PeckShield：加密行业 12 月遭攻击损失 2.06 亿美元，环比下降 25%",
-   "url": "https://www.chaincatcher.com/article/2316674",
-   "time": "2027-01-01 10:40",
-   "ts": 1798771248000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "四个巨鲸累计提取或买入约 5.3 万枚 ETH，约合 8453 万美元",
-   "url": "https://www.chaincatcher.com/article/2316671",
-   "time": "2027-01-01 10:26",
-   "ts": 1798770404000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "数据：三个地址收到逾 4.6 万枚 ETH，部分资金随后转出",
-   "url": "https://www.chaincatcher.com/article/2316670",
-   "time": "2027-01-01 10:11",
-   "ts": 1798769506000,
-   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
