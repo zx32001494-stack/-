@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-02 00:39",
- "generatedAtMs": 1798821540450,
- "lastAttempt": "2027-01-02 00:39",
- "lastAttemptMs": 1798821540450,
+ "generatedAt": "2027-01-02 01:02",
+ "generatedAtMs": 1798822934156,
+ "lastAttempt": "2027-01-02 01:02",
+ "lastAttemptMs": 1798822934156,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 571
+   "count": 572
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 6,
-  "neutral": 11,
+  "bear": 7,
+  "neutral": 10,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Bitcoin挖矿难度首次出现年度下降，降幅接近15%，此前矿场纷纷转向承接AI业务",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2hCeENXd21lRWpTd005OWQxRkJmRlRZMGQ1SkttWXF5R2RGZU1fZkJWTXAwTGcwdXFlaHhsZG9LNDhTNzIwT1hhRDc3dmJ5RFdMcmtSaEIzY2N6S1NFTVRuNy1uRWRwVE5rcHptX1R6d0FUWC11UTladWJqSHBEVXBjX3Z2cUh1Y3ZKMm5LVlRRdw?oc=5",
+   "time": "2027-01-02 00:26",
+   "ts": 1798820802000,
+   "source": "Google News · Siam Blockchain",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "2026年加密寒冬的牺牲品：数百项目销声匿迹",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUtSSmRFWEtFeENVVU9zdGxQYVk3X0ZSUHRIcjlEczZtSHVvalluMU84M1VlTEdMaHRGVWVTQWM4UGxteHkyODl2c2E4NV9ZUFlmTnlfZThZeklBRFBWbW1QcjJJOTlmTC1XY2xxZ3VXQ0VFc1Q2N2VXMjFSejJzQjVvTmE0aWJKaVNVSGM1VTFQWTFFdzdVbHBkV0FOV2pRUEdIcGdYb0Q?oc=5",
    "time": "2027-01-02 00:17",
@@ -147,6 +156,33 @@
    "ts": 1798820053000,
    "source": "Cointelegraph",
    "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "美国Bitcoin ETF迎来了全年首次净流出，11月单月流失超过60亿美元",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR1pHUGhrWjhrc09GdW84VEJlNVVnSnV2UjFjOU1RcjNVOGJCcHlnSGJmLVZad0lBa3J6Y0ZxdS00bW5TX21UOTBsYkdOWV9rcDJZQlpBc3ItcE5GZk1hVlhBV2hiZmFLT2hNbm5qRnZkQV9uLVdGdDNTT1dpVmx6SXcyenlHWHczSC1JQUpuRFZLTzBoMDVxUFlsci0?oc=5",
+   "time": "2027-01-02 00:08",
+   "ts": 1798819704000,
+   "source": "Google News · Siam Blockchain",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "富兰克林加密部门 2027 年预测：AI 将揭开中本聪身份，超百万枚 BTC 迁至抗量子地址",
+   "url": "https://www.chaincatcher.com/article/2316777",
+   "time": "2027-01-02 00:07",
+   "ts": 1798819638000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "以太坊主网 2026 年日均中位手续费降至 3.5 美分",
+   "url": "https://www.chaincatcher.com/article/2316776",
+   "time": "2027-01-02 00:05",
+   "ts": 1798819542000,
+   "source": "链捕手",
+   "judge": "中性",
    "kind": "news"
   },
   {
@@ -226,42 +262,6 @@
    "url": "https://www.chaincatcher.com/article/2316763",
    "time": "2027-01-01 22:03",
    "ts": 1798812229000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币现货 ETF 昨日净流出 3233.69 万美元，十二支 ETF 无一净流入",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XX3RjMzMtQzhxYjh1M183VGYtV0x4Q3pzOERoZ0ZrLTVXRlBpbkI3UzF1U1lrOTZmanlOWTNCcDRHREQzbXdBanZSaTgtcTl1aFhBZk92dVpMU25mTmZLd0tNWGcwRlVQQWtjME9aNk03Wnh5MWIzMFpSNm1Dd2s?oc=5",
-   "time": "2027-01-01 22:02",
-   "ts": 1798812170000,
-   "source": "Google News · PANews",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026 年比特币全网新增发行约 16.4 万枚，年末算力与难度下滑",
-   "url": "https://www.chaincatcher.com/article/2316761",
-   "time": "2027-01-01 21:51",
-   "ts": 1798811475000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026年比特币全网新增发行约16.43万枚，年末算力与挖矿难度同步下滑",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXRlJZRGhhLWxST01CVTBLSmczV2lLOTA3VlF1Y2l1ckNNUEliWElaeE8xaFdmdUtaTlRaTmhpYXhJbTdFdm9ha0hMelZDSWhxWE51UkhB?oc=5",
-   "time": "2027-01-01 21:47",
-   "ts": 1798811271000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Core 发布 32.2 版本，修复多签交易导出问题",
-   "url": "https://www.chaincatcher.com/article/2316760",
-   "time": "2027-01-01 21:45",
-   "ts": 1798811130000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
