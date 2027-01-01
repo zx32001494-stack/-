@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 09:18",
- "generatedAtMs": 1798766322179,
- "lastAttempt": "2027-01-01 09:18",
- "lastAttemptMs": 1798766322179,
+ "generatedAt": "2027-01-01 09:29",
+ "generatedAtMs": 1798766951190,
+ "lastAttempt": "2027-01-01 09:29",
+ "lastAttemptMs": 1798766951190,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 599
+   "count": 601
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 5,
-  "neutral": 16,
+  "bear": 4,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,24 @@
    "kind": "okx"
   },
   {
+   "title": "比特币未能通过任何一项考验",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaFhQRVJCQ21veFBwR3RIRFhYOFFNTXdPQlVJbXFQR2hqSmZOdnZoZm9IVmd5OC0tT3dEZWwyb3Q4Ty0tS01UVEs4Vm9hdjE5MHpUMzBOMkNRT25GYlFYTW1vUTB0TG9obXl5LS0wZi1xd2REdkZ1MHN6VjFpY3UzYmlxcVB3Y2VVNkZ1dGRrR2I5MExDdTVkQXNGeE1MNTBIOFdyX2wxOGxMLWZtcW1wS2gtaDc2UEJoRlo0cnBGQng0SU9yeGhROUVfazFFZ2V4VHdpN1Y5cm5lc0Z0X2RfU2JlanRxdmhKTFE?oc=5",
+   "time": "2027-01-01 09:24",
+   "ts": 1798766640000,
+   "source": "Google News · 华尔街日报中文网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "比特币 2026 年回报率 -43.64% 为历史第四低，以太坊 -46.15%，为历史第三差",
+   "url": "https://www.chaincatcher.com/article/2316651",
+   "time": "2027-01-01 08:49",
+   "ts": 1798764590000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "买比特币先考试：俄罗斯银行正式进入加密货币市场",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMDVkN1ZhektjNkxYa01KOVlTbTF5SXNyX1lRelBPYkZvUEY4clJfNDFXOEd0UTg5OHg5Ni1UWG5CeTlVR1B3c3pUS2tNWS1OS1NhNmZaMzZiTG4zd01xb3p0cExJUjBLVnI2dUprazFVUjRIazItZ3hMenptcF81czAwemJjbWQxQjJ2Q0Zn?oc=5",
    "time": "2027-01-01 08:34",
@@ -186,6 +204,15 @@
    "kind": "news"
   },
   {
+   "title": "突发：比特币历史上首次连续两年收跌。",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUXptZV9KemNFRXcxd0lYVGg0U0FYODNqa2F4NWR5NzZucGpYVjYtWWk3MHROcmdqTS1uZ2ZFREJEcmhvaFV0ZmIwTDdfdEFDUk5Wd0NVY19LZXNWbzAtejNfblZSUElCN2RUQTFYMVV5a2xIVHlDc2c5Y0NQZ0sxN3Fyc1IzWHBUQnNtRnQ3aFRZazRNZ044TGI2Q1dLdjU3dXBMRGJBYUxyRmc2bzJYcnBVX1VKelllLWZr?oc=5",
+   "time": "2027-01-01 08:05",
+   "ts": 1798761942000,
+   "source": "Google News · Moomoo",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "巨鲸从 Coinbase Prime 提出约 13.05 万枚 HYPE",
    "url": "https://www.chaincatcher.com/article/2316634",
    "time": "2027-01-01 08:02",
@@ -236,33 +263,6 @@
    "time": "2027-01-01 05:39",
    "ts": 1798753179000,
    "source": "Google News · WEEX",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bill Miller IV：利用量子计算攻击比特币“还很遥远”",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFRSbllaSFdycmdKRmRQLWRaWXJNR0M0cWF2VGlWbENadFZSWGMtUGlPTEdES0dTZnRObElxOUtKblVkeW14Q0R4Nk53LXFvb2J0bXFKY3RzVlJscFlpU0dMUDlMamlvaWsxMEU3eWN6NW1fZjByWkstVk9Td0ZBZmo1S3BfSmlrQlNVSjh4RW9KaXpDaVZGZQ?oc=5",
-   "time": "2027-01-01 05:15",
-   "ts": 1798751700000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin News：自 2027 年起美国加密货币交易所将对未提供有效税号的比特币销售预扣 24% 税款",
-   "url": "https://www.chaincatcher.com/article/2316619",
-   "time": "2027-01-01 04:47",
-   "ts": 1798750071000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币年内重挫42%，2027年恐难翻身？美联储加息、量子计算威胁挥之不去，渣打将目标价砍半",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclpRODN3NW5NS2xEMi0zc1FRZEV2aExlWENlUThPRmtMdklJcDRTOVhMUFQ4ei1FcWdEYkxLSldTekE4NnB1WHBRTWl0UjZJOHNIYmZLVkttNlQyZXBNT3hWNU92aFUwaE51QzVzM0RZRldUZURJc2J5azlGaTVNV2lkOHRndGE1Mko3QTdyV0txQXNUNHhWRDdB?oc=5",
-   "time": "2027-01-01 04:45",
-   "ts": 1798749900000,
-   "source": "Google News · 富途牛牛",
    "judge": "中性",
    "kind": "news"
   },
