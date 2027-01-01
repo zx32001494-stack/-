@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 11:07",
- "generatedAtMs": 1798772864265,
- "lastAttempt": "2027-01-01 11:07",
- "lastAttemptMs": 1798772864265,
+ "generatedAt": "2027-01-01 11:17",
+ "generatedAtMs": 1798773468358,
+ "lastAttempt": "2027-01-01 11:17",
+ "lastAttemptMs": 1798773468358,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 5,
-  "neutral": 14,
+  "bear": 6,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,12 +132,21 @@
    "kind": "okx"
   },
   {
-   "title": "标普 500 两位数涨幅与比特币连跌三年的 2027 市场悖论",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY05KX2t5TEdjUW9vbGZNTklVOUZWZE41Y0Y0Q0ptQXNqZjY0OEVjejJhOGFzYUR0MEtQOGwtVmJnQWFLUmV2UVROcTQzRDByVmJsN1o0d2xnSVo4elhVZWE5dDBUZ2RCeURQYU01OW9Ka01MZkdsNWRWSWd5ZFROTG12OWdKSVMzQjBkRUc1YnBOYV9fY2s4?oc=5",
+   "title": "标普500 两位数涨幅与比特币连跌三年的2027 市场悖论_滚动新闻_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VdThiNlZPb09vVDdMTnBEZWxJQTJqeEtSU0o3NUhaQVp2TFFTd1F0Y0pWS3lqSFFiQlNOT0Z1ZE42ZTZBakJ3YVNUd3N0eGJEcjhQakdDZnlncF93VUVCdQ?oc=5",
    "time": "2027-01-01 10:42",
    "ts": 1798771352000,
-   "source": "Google News · 富途牛牛",
+   "source": "Google News · 证券之星",
    "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "PeckShield：加密行业 12 月遭攻击损失 2.06 亿美元，环比下降 25%",
+   "url": "https://www.chaincatcher.com/article/2316674",
+   "time": "2027-01-01 10:40",
+   "ts": 1798771248000,
+   "source": "链捕手",
+   "judge": "偏空",
    "kind": "news"
   },
   {
@@ -245,15 +254,6 @@
    "time": "2027-01-01 08:49",
    "ts": 1798764590000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "买比特币先考试：俄罗斯银行正式进入加密货币市场",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMDVkN1ZhektjNkxYa01KOVlTbTF5SXNyX1lRelBPYkZvUEY4clJfNDFXOEd0UTg5OHg5Ni1UWG5CeTlVR1B3c3pUS2tNWS1OS1NhNmZaMzZiTG4zd01xb3p0cExJUjBLVnI2dUprazFVUjRIazItZ3hMenptcF81czAwemJjbWQxQjJ2Q0Zn?oc=5",
-   "time": "2027-01-01 08:34",
-   "ts": 1798763640000,
-   "source": "Google News · 吴说",
    "judge": "中性",
    "kind": "news"
   },
