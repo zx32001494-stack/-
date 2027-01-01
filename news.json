@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 17:43",
- "generatedAtMs": 1798796611540,
- "lastAttempt": "2027-01-01 17:43",
- "lastAttemptMs": 1798796611540,
+ "generatedAt": "2027-01-01 18:04",
+ "generatedAtMs": 1798797879331,
+ "lastAttempt": "2027-01-01 18:04",
+ "lastAttemptMs": 1798797879331,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 594
+   "count": 592
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -36,7 +36,7 @@
   "overall": "偏空",
   "bull": 1,
   "bear": 6,
-  "neutral": 14,
+  "neutral": 13,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,42 @@
    "kind": "okx"
   },
   {
+   "title": "一枚2011年发行的Casascius实体比特币今日完成兑付，内含10枚BTC",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMEVYUkJ6M1Y3U2Uzb08wOUpjczdKVEptMEVoNnd1SkM1bk9XMmVUN2V3RHJBdkhqM081WmZxdmJFRnBlUDYzdlJFTDF6c2hsRmNsQmNXU0xkSWh5bFlfMUtZQjFObGdBM2REN2lNeGFPU0NSOWdKcjZuX0JJMTNVWENJTQ?oc=5",
+   "time": "2027-01-01 17:45",
+   "ts": 1798796713000,
+   "source": "Google News · CryptoRank",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BTC 落后摩根大通(JPM.US)预测 42%：十年期展望面临严峻考验_全球市场_财经",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjZmNrejRocnhvOFhiWS1LVXZOeFY1NFVWUzUyZGRTTmhxQ3Z1TXZRX0dCdXVDOUk2Zzh0SGZYcEZjcHFGalVMVHctVTVaQXJsSlh6NVlzREEtTVhELXhvMw?oc=5",
+   "time": "2027-01-01 17:30",
+   "ts": 1798795852000,
+   "source": "Google News · 证券之星",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Michael Saylor：股权与信贷正使 BTC 避免跌至 3 万美元",
+   "url": "https://www.chaincatcher.com/article/2316729",
+   "time": "2027-01-01 17:19",
+   "ts": 1798795188000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Relay Protocol 回应攻击事件：已暂停链上服务，用户资金不存在风险",
+   "url": "https://www.chaincatcher.com/article/2316728",
+   "time": "2027-01-01 17:14",
+   "ts": 1798794875000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "比特币徘徊于$50,000下方，2027年加息阴云持续笼罩 提供者 Investing.com",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jNEwwb1VNc0xjRDktWkY5WlFCMllpczJvOG10V25pcDZKNVBlX1hhSjNxQ09HYXAxZmhmS1A0bWpiYVNqeDBELXY1aTd1a1FBZ1FYWDdOODFROGVyekp6b29SSlYxbXZHZU9BMnlaSjN5Rkk?oc=5",
    "time": "2027-01-01 16:52",
@@ -218,42 +254,6 @@
    "time": "2027-01-01 14:56",
    "ts": 1798786582000,
    "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "FT Cboe Vest Bitcoin Strategy & Target Income ETF将于2027年1月4日除权除息，1股派股息0.1236USD",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOellxZGVwODFtUnJIRHctVkM3bWRyY2dYa3Z1TGlQanliUnpYY1hQTHVrTnR6aWo5TVp0RUJHSGpPRmpUcF93a2l2Tk5YYTRtdm5Tc3FUM2JxMWhGM0pZV200czFvejhDNXhnZVpobDhQRW5yVjlkMi13clVUYjBmMWZQTV95VXc2ZWk3VUE1bzFMNnV2TllVSnRIRlV4ZHZOczVWQQ?oc=5",
-   "time": "2027-01-01 14:51",
-   "ts": 1798786277000,
-   "source": "Google News · Moomoo",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 2026 年总结：用户从 140 万增至 370 万，未平仓合约峰值达 180 亿美元",
-   "url": "https://www.chaincatcher.com/article/2316708",
-   "time": "2027-01-01 14:39",
-   "ts": 1798785564000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 地址 0x3ff54f...f705 当前持有 BTC 空单 1,453.302 枚，名义价值 7,146.32 万美元",
-   "url": "https://www.chaincatcher.com/article/2316704",
-   "time": "2027-01-01 14:11",
-   "ts": 1798783902000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "比特币技术分析：卖方主导动能，支撑位承压加剧",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcjBNaE4tTkNfdE5wRk1XbGFHdDNRM1gxVmhvaTRKY3JFUXMtQnkwajhyb0ZSUC1Za0hnbGZoTV9RVDlqelZRZ1pobDRRYThZWjdHa3RWU2cwdkowQ3JkNnFTQnZ5ZUhsV1VVZzg4MXhjRy0teTZIZlk1R1NMM19ZOTJ6Mmx5Z1k5QkRINmFNc2Q2bUx2dU1Qd3AtNFhKZlN5TzVzMHdrWlM?oc=5",
-   "time": "2027-01-01 14:08",
-   "ts": 1798783731000,
-   "source": "Google News · Traders Union",
    "judge": "中性",
    "kind": "news"
   },
