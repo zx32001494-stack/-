@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 15:40",
- "generatedAtMs": 1798789256870,
- "lastAttempt": "2027-01-01 15:40",
- "lastAttemptMs": 1798789256870,
+ "generatedAt": "2027-01-01 16:15",
+ "generatedAtMs": 1798791355812,
+ "lastAttempt": "2027-01-01 16:15",
+ "lastAttemptMs": 1798791355812,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,24 +35,15 @@
  "summary": {
   "overall": "偏空",
   "bull": 0,
-  "bear": 6,
-  "neutral": 15,
+  "bear": 5,
+  "neutral": 17,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
  "items": [
   {
-   "title": "欧易关于现货及合约交易吃单费率调整的公告 (1)",
-   "url": "https://www.okx.com/en-us/help/updates-to-us-spot-trading-taker-fee",
-   "time": "2026-12-31 23:48",
-   "ts": 1798732124278,
-   "source": "OKX 公告 · 公告",
-   "judge": "中性",
-   "kind": "okx"
-  },
-  {
    "title": "欧易关于 CTC 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-ctc-crypto-migration",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-support-ctc-crypto-migration",
    "time": "2026-12-31 15:00",
    "ts": 1798700412345,
    "source": "OKX 公告 · 上新",
@@ -60,8 +51,17 @@
    "kind": "okx"
   },
   {
+   "title": "欧易关于 USDT Spark (X Layer 网络) 链上赚币活动延长公告",
+   "url": "https://www.okx.com/zh-hans/help/onchain-earns-usdt-spark-x-layer-reward-campaign-extended",
+   "time": "2026-12-31 14:25",
+   "ts": 1798698329059,
+   "source": "OKX 公告 · 赚币借贷",
+   "judge": "中性",
+   "kind": "okx"
+  },
+  {
    "title": "欧易关于 SOPH、LRC 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-soph-and-lrc-spot-trading-pairs",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-soph-and-lrc-spot-trading-pairs",
    "time": "2026-12-30 18:01",
    "ts": 1798624901372,
    "source": "OKX 公告 · 下线",
@@ -69,67 +69,85 @@
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ZENT、DEGEN、SCR 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
-   "time": "2026-12-24 10:58",
-   "ts": 1798081103726,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
+   "title": "欧易关于现货及合约交易吃单费率调整的公告",
+   "url": "https://www.okx.com/zh-hans/help/advance-notice-spot-and-futures-trading-taker-fee",
+   "time": "2026-12-30 16:47",
+   "ts": 1798620442079,
+   "source": "OKX 公告 · 交易更新",
+   "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "欧易关于 ZIL 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
-   "time": "2026-12-15 18:35",
-   "ts": 1797330956253,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ACE 异常增发事件的处理公告",
-   "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
-   "time": "2026-12-09 18:20",
-   "ts": 1796811611084,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ACE 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
-   "time": "2026-12-09 17:50",
-   "ts": 1796809811163,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 ZKJ、NAVX、SD、RVN 现货下线的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
-   "time": "2026-12-02 16:00",
-   "ts": 1796198422056,
-   "source": "OKX 公告 · 下线",
-   "judge": "偏空",
-   "kind": "okx"
-  },
-  {
-   "title": "欧易关于 VELODROME 置换的公告",
-   "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
-   "time": "2026-10-23 18:30",
-   "ts": 1792751410619,
+   "title": "欧易关于 NGUSD X-合约（X-Perp）正式上线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-list-ngusd-commodity-x-perps",
+   "time": "2026-12-30 11:00",
+   "ts": 1798599610349,
    "source": "OKX 公告 · 上新",
    "judge": "中性",
    "kind": "okx"
   },
   {
-   "title": "2026 年末礼品公告",
-   "url": "https://www.okx.com/en-us/help/2026",
-   "time": "2026-10-02 20:06",
-   "ts": 1790942784190,
-   "source": "OKX 公告 · 公告",
+   "title": "关于下线第三方聚合器报价的公告",
+   "url": "https://www.okx.com/zh-hans/help/notice-on-the-removal-of-third-party-aggregator-quotes",
+   "time": "2026-12-28 21:13",
+   "ts": 1798463581680,
+   "source": "OKX 公告 · Web3",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 INITUSDT 永续合约下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-perpetual-futures-for-initusdt",
+   "time": "2026-12-28 18:00",
+   "ts": 1798452010568,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 FLEXUSDT 永续合约下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-perpetual-futures-for-flexusdt",
+   "time": "2026-12-28 16:30",
+   "ts": 1798446608263,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "欧易关于 xFLEX 现货下线的公告",
+   "url": "https://www.okx.com/zh-hans/help/okx-to-delist-xflex-spot-trading-pairs",
+   "time": "2026-12-28 16:30",
+   "ts": 1798446605329,
+   "source": "OKX 公告 · 下线",
+   "judge": "偏空",
+   "kind": "okx"
+  },
+  {
+   "title": "[公告] RLUSD 收益提升活动，最高可享 8% 收益",
+   "url": "https://www.okx.com/zh-hans/help/announcement-rlusd-yield-boost-campaign-earn-up-to-8",
+   "time": "2026-12-28 10:52",
+   "ts": 1798426330135,
+   "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "数据：ETH 全网合约持仓量 24h 减少 6.58%",
+   "url": "https://www.chaincatcher.com/article/2316717",
+   "time": "2027-01-01 15:42",
+   "ts": 1798789324000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "巴西加密资产转账新规生效：超 1 万美元须接受 24 小时审查",
+   "url": "https://www.chaincatcher.com/article/2316716",
+   "time": "2027-01-01 15:41",
+   "ts": 1798789305000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Adam Back：部分山寨币自称技术优于比特币，却忽视潜在安全风险",
@@ -237,24 +255,6 @@
    "ts": 1798779528000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026年全球主要资产涨跌榜：美光涨超138%居首，比特币跑输标普500近50个百分点，Strategy跌近58%垫底",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94Wk5GSlo3eVNhdWs4OUduWW9pMjdrMmI1X3IzeDhLOXdtbU16WWlyU1FNNXhPOGJTUFBIOWRVM2xvVlJ0UUhCamxQMFowSzM5NEdoNktR?oc=5",
-   "time": "2027-01-01 12:34",
-   "ts": 1798778059000,
-   "source": "Google News · BlockBeats",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：当前加密恐慌贪婪指数为 18，处于极度恐慌状态",
-   "url": "https://www.chaincatcher.com/article/2316697",
-   "time": "2027-01-01 12:30",
-   "ts": 1798777846000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
