@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 11:38",
- "generatedAtMs": 1798774708265,
- "lastAttempt": "2027-01-01 11:38",
- "lastAttemptMs": 1798774708265,
+ "generatedAt": "2027-01-01 12:10",
+ "generatedAtMs": 1798776641778,
+ "lastAttempt": "2027-01-01 12:10",
+ "lastAttemptMs": 1798776641778,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 598
+   "count": 600
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 6,
-  "neutral": 13,
+  "bear": 7,
+  "neutral": 12,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,11 +132,38 @@
    "kind": "okx"
   },
   {
+   "title": "2026 年加密概念股表现分化，Coinbase 下跌约 60%，Gemini 跌超 90%",
+   "url": "https://www.chaincatcher.com/article/2316691",
+   "time": "2027-01-01 11:35",
+   "ts": 1798774509000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
    "title": "“中本聪的比特币发生转移的概率”说明了什么｜HashHub Research：预测市场如何为加密技术被攻破的担忧定价",
    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNRXJiamRRY0hwT0FESzRhelFCQlY5clJreXE2cG9XQ3JybHZLY2lqSXk4UWlfQ2pDNXZzMmhZdHk5cjZBbDdqbzk3cEJGT2ZKZVl1ajE3OF9tZkFQMTkwQk5UQ194dGJrVkczckI0SG0xUjFZNVVhSXNaOVJnLURSYzdiZ3g4OHdxR0Q1VEZCQWpuam5QckwwRDBHWFRJeEpwU09TOHFBcXlUZFpEQUJObmxvUjhaaTU3VzZxVW9qbERQMU9Qa21UOUJnSlN6VjFtaUEzaV9fd0RtMHRTczBRYldDb2pIdGU4aEZ6MzFIY2JsNUc5amNPZ28xVC1jUXFhLVlBS0g4ZWtHM0pQeU1ybWFkSmN1Ulg3elAwbVkzdmpvRXd5dlpVTXAxQ19EcHRiT0VLOHVGbXpZb3Vf?oc=5",
    "time": "2027-01-01 11:28",
    "ts": 1798774115000,
    "source": "Google News · WEEX",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Brasil Bitcoin 更新安全事件进展：未给客户造成损失，平台仍处于服务不可用状态",
+   "url": "https://www.chaincatcher.com/article/2316688",
+   "time": "2027-01-01 11:16",
+   "ts": 1798773404000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "数据：Polymarket US 加密市场六周交易量超 10 亿美元",
+   "url": "https://www.chaincatcher.com/article/2316687",
+   "time": "2027-01-01 11:14",
+   "ts": 1798773291000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -222,39 +249,12 @@
    "kind": "news"
   },
   {
-   "title": "比特币未能通过任何一项考验",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaFhQRVJCQ21veFBwR3RIRFhYOFFNTXdPQlVJbXFQR2hqSmZOdnZoZm9IVmd5OC0tT3dEZWwyb3Q4Ty0tS01UVEs4Vm9hdjE5MHpUMzBOMkNRT25GYlFYTW1vUTB0TG9obXl5LS0wZi1xd2REdkZ1MHN6VjFpY3UzYmlxcVB3Y2VVNkZ1dGRrR2I5MExDdTVkQXNGeE1MNTBIOFdyX2wxOGxMLWZtcW1wS2gtaDc2UEJoRlo0cnBGQng0SU9yeGhROUVfazFFZ2V4VHdpN1Y5cm5lc0Z0X2RfU2JlanRxdmhKTFE?oc=5",
-   "time": "2027-01-01 09:25",
-   "ts": 1798766733000,
-   "source": "Google News · 华尔街日报中文网",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
    "title": "某黑客昨日平多 ETH 获利 53 万美元后，今日开空 275 枚 BTC",
    "url": "https://www.chaincatcher.com/article/2316662",
    "time": "2027-01-01 09:24",
    "ts": 1798766695000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin Treasuries：上市公司比特币持仓 2026 年新年前夜达 123 万枚",
-   "url": "https://www.chaincatcher.com/article/2316661",
-   "time": "2027-01-01 09:24",
-   "ts": 1798766688000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "罗马尼亚金融监管局：加密资产服务商许可及监管制度建立",
-   "url": "https://www.chaincatcher.com/article/2316660",
-   "time": "2027-01-01 09:21",
-   "ts": 1798766509000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
