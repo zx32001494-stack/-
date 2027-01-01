@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 08:08",
- "generatedAtMs": 1798762116101,
- "lastAttempt": "2027-01-01 08:08",
- "lastAttemptMs": 1798762116101,
+ "generatedAt": "2027-01-01 08:18",
+ "generatedAtMs": 1798762720449,
+ "lastAttempt": "2027-01-01 08:18",
+ "lastAttemptMs": 1798762720449,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 605
+   "count": 601
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,15 +130,6 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
-  },
-  {
-   "title": "瑞波丰收年：银行牌照、Robinhood合作与30亿美元稳定币",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUHdsZS1XTUR3dUdNTWNVU2tJTW9ZcmpKNGNscnZUOXZZTzdzTERHOV9ZbGtWajRXUF9ONXRxSFBmTk1uRUNNSXg1bkVKR2NQTXNIUi1McjFMa0liMDJoWTFtcXRSSmtucDdfTVhHQXJUZ2Y2X0FiMmozdkFQXzg0MTRsb1BmNHZzUUw1VkJZN3czVHo0bV9tMTJfSlBKWHhtcXJpc2FWT1ZFWkNBQVRTZm1leC0wd3ZqR0hHRlVyTmpJZw?oc=5",
-   "time": "2027-01-01 07:35",
-   "ts": 1798760110000,
-   "source": "Google News · Bitcoin News",
-   "judge": "中性",
-   "kind": "news"
   },
   {
    "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
@@ -272,6 +263,15 @@
    "time": "2027-01-01 03:25",
    "ts": 1798745128000,
    "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "量子升级达成妥协后，比特币涨势面临51,600美元考验",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2pSakxCekRRYVRHOVFpZ2h2dGNBRHdVdnFZc2ZEc1Jkb09xQTFxaHNZaEgwYnd1aFFNcTQ5OXA1ZmpFRm1XaWRFWEg1QmJ6OVRmZFgxTUtNMTVoVzZkWlVCdzIyaEVkVXNwY2NUWW5EOV92ZEZPSzVQdW1LX2w1ejQ3Zm0ybWoycGdKLXE2TjJUd2l3WjR1cTRB?oc=5",
+   "time": "2027-01-01 03:15",
+   "ts": 1798744500000,
+   "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
   },
