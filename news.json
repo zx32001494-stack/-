@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 09:47",
- "generatedAtMs": 1798768025650,
- "lastAttempt": "2027-01-01 09:47",
- "lastAttemptMs": 1798768025650,
+ "generatedAt": "2027-01-01 09:57",
+ "generatedAtMs": 1798768631888,
+ "lastAttempt": "2027-01-01 09:57",
+ "lastAttemptMs": 1798768631888,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 599
+   "count": 601
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -33,10 +33,10 @@
   }
  ],
  "summary": {
-  "overall": "中性",
-  "bull": 3,
+  "overall": "偏空",
+  "bull": 2,
   "bear": 4,
-  "neutral": 14,
+  "neutral": 15,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -134,9 +134,45 @@
   {
    "title": "比特币未能通过任何一项考验",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaFhQRVJCQ21veFBwR3RIRFhYOFFNTXdPQlVJbXFQR2hqSmZOdnZoZm9IVmd5OC0tT3dEZWwyb3Q4Ty0tS01UVEs4Vm9hdjE5MHpUMzBOMkNRT25GYlFYTW1vUTB0TG9obXl5LS0wZi1xd2REdkZ1MHN6VjFpY3UzYmlxcVB3Y2VVNkZ1dGRrR2I5MExDdTVkQXNGeE1MNTBIOFdyX2wxOGxMLWZtcW1wS2gtaDc2UEJoRlo0cnBGQng0SU9yeGhROUVfazFFZ2V4VHdpN1Y5cm5lc0Z0X2RfU2JlanRxdmhKTFE?oc=5",
-   "time": "2027-01-01 09:24",
-   "ts": 1798766640000,
+   "time": "2027-01-01 09:25",
+   "ts": 1798766733000,
    "source": "Google News · 华尔街日报中文网",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "某黑客昨日平多 ETH 获利 53 万美元后，今日开空 275 枚 BTC",
+   "url": "https://www.chaincatcher.com/article/2316662",
+   "time": "2027-01-01 09:24",
+   "ts": 1798766695000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "Bitcoin Treasuries：上市公司比特币持仓 2026 年新年前夜达 123 万枚",
+   "url": "https://www.chaincatcher.com/article/2316661",
+   "time": "2027-01-01 09:24",
+   "ts": 1798766688000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "罗马尼亚金融监管局：加密资产服务商许可及监管制度建立",
+   "url": "https://www.chaincatcher.com/article/2316660",
+   "time": "2027-01-01 09:21",
+   "ts": 1798766509000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "BTC、ETH 2026 年回报率分别为 -43.64% 和 -46.15%",
+   "url": "https://www.chaincatcher.com/article/2316659",
+   "time": "2027-01-01 09:21",
+   "ts": 1798766479000,
+   "source": "链捕手",
    "judge": "中性",
    "kind": "news"
   },
@@ -222,48 +258,12 @@
    "kind": "news"
   },
   {
-   "title": "巨鲸从 Coinbase Prime 提出约 13.05 万枚 HYPE",
-   "url": "https://www.chaincatcher.com/article/2316634",
-   "time": "2027-01-01 08:02",
-   "ts": 1798761778000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Hyperliquid 地址 0xecb63c...2b00 加仓 BTC 空单 602.636 枚，名义价值 2,975.28 万美元",
-   "url": "https://www.chaincatcher.com/article/2316632",
-   "time": "2027-01-01 08:00",
-   "ts": 1798761622000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "早报｜比特币过去 24 小时下跌 1.2%；美国中央司令部扣押近 4.75 亿美元伊朗相关加密资产",
-   "url": "https://www.chaincatcher.com/article/2316631",
-   "time": "2027-01-01 08:00",
-   "ts": 1798761616000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
    "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
    "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
    "time": "2027-01-01 06:32",
    "ts": 1798756333000,
    "source": "The Block",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：3iQ 比特币 ETF 6 小时内转移 2016 枚 BTC 至新钱包，追踪地址仍持有 3549 枚 BTC，价值 1.75 亿美元",
-   "url": "https://www.chaincatcher.com/article/2316628",
-   "time": "2027-01-01 06:14",
-   "ts": 1798755288000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
