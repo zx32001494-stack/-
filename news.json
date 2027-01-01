@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-02 00:23",
- "generatedAtMs": 1798820625940,
- "lastAttempt": "2027-01-02 00:23",
- "lastAttemptMs": 1798820625940,
+ "generatedAt": "2027-01-02 00:39",
+ "generatedAtMs": 1798821540450,
+ "lastAttempt": "2027-01-02 00:39",
+ "lastAttemptMs": 1798821540450,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 3,
-  "bear": 7,
-  "neutral": 10,
+  "bear": 6,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -159,6 +159,15 @@
    "kind": "news"
   },
   {
+   "title": "以太坊抗量子测试网 orb-devnet-2 上线，目前运行 200 个节点",
+   "url": "https://www.chaincatcher.com/article/2316775",
+   "time": "2027-01-01 23:56",
+   "ts": 1798818971000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "2026全年Strategy累计买入18.94万枚BTC，系历史第三大增持年份",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLWtSLWdEam16allxNFpreVdTS1BHNkJtZElXandqblhla1VnQ0tkblF0RE9CZElZT19sX1hHM1lwREhfMWR0OUZkQXphcnVwbzM0TmEtVEs4YkhEYkUwN2FkRDlKSGg2V1JzNEZwWG94MV9JV1ZpRlNCeVppN2hCQklYQzczdzI5bGc?oc=5",
    "time": "2027-01-01 23:15",
@@ -255,15 +264,6 @@
    "ts": 1798811130000,
    "source": "链捕手",
    "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：美国比特币现货 ETF 2026 年净流出 72.9 亿美元",
-   "url": "https://www.chaincatcher.com/article/2316759",
-   "time": "2027-01-01 21:40",
-   "ts": 1798810831000,
-   "source": "链捕手",
-   "judge": "偏空",
    "kind": "news"
   },
   {
