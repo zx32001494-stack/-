@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 11:27",
- "generatedAtMs": 1798774072651,
- "lastAttempt": "2027-01-01 11:27",
- "lastAttemptMs": 1798774072651,
+ "generatedAt": "2027-01-01 11:38",
+ "generatedAtMs": 1798774708265,
+ "lastAttempt": "2027-01-01 11:38",
+ "lastAttemptMs": 1798774708265,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 596
+   "count": 598
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,33 @@
    "kind": "okx"
   },
   {
+   "title": "“中本聪的比特币发生转移的概率”说明了什么｜HashHub Research：预测市场如何为加密技术被攻破的担忧定价",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNRXJiamRRY0hwT0FESzRhelFCQlY5clJreXE2cG9XQ3JybHZLY2lqSXk4UWlfQ2pDNXZzMmhZdHk5cjZBbDdqbzk3cEJGT2ZKZVl1ajE3OF9tZkFQMTkwQk5UQ194dGJrVkczckI0SG0xUjFZNVVhSXNaOVJnLURSYzdiZ3g4OHdxR0Q1VEZCQWpuam5QckwwRDBHWFRJeEpwU09TOHFBcXlUZFpEQUJObmxvUjhaaTU3VzZxVW9qbERQMU9Qa21UOUJnSlN6VjFtaUEzaV9fd0RtMHRTczBRYldDb2pIdGU4aEZ6MzFIY2JsNUc5amNPZ28xVC1jUXFhLVlBS0g4ZWtHM0pQeU1ybWFkSmN1Ulg3elAwbVkzdmpvRXd5dlpVTXAxQ19EcHRiT0VLOHVGbXpZb3Vf?oc=5",
+   "time": "2027-01-01 11:28",
+   "ts": 1798774115000,
+   "source": "Google News · WEEX",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "RootData：STABLE 将于一周后解锁价值约 2361 万美元的代币",
+   "url": "https://www.chaincatcher.com/article/2316685",
+   "time": "2027-01-01 11:00",
+   "ts": 1798772405000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "10x Research：山寨币季节指标转看涨，行情仍分化",
+   "url": "https://www.chaincatcher.com/article/2316678",
+   "time": "2027-01-01 10:58",
+   "ts": 1798772281000,
+   "source": "链捕手",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "标普500 两位数涨幅与比特币连跌三年的2027 市场悖论_滚动新闻_财经",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VdThiNlZPb09vVDdMTnBEZWxJQTJqeEtSU0o3NUhaQVp2TFFTd1F0Y0pWS3lqSFFiQlNOT0Z1ZE42ZTZBakJ3YVNUd3N0eGJEcjhQakdDZnlncF93VUVCdQ?oc=5",
    "time": "2027-01-01 10:42",
@@ -226,33 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2316660",
    "time": "2027-01-01 09:21",
    "ts": 1798766509000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "2026 年加密初创公司融资超 120 亿美元，同比下降约 40%，预测市场占 27%",
-   "url": "https://www.chaincatcher.com/article/2316657",
-   "time": "2027-01-01 09:07",
-   "ts": 1798765621000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "数据：某巨鲸通过 Bitfinex 买入 6,097 枚 ETH，约合 975 万美元",
-   "url": "https://www.chaincatcher.com/article/2316656",
-   "time": "2027-01-01 09:05",
-   "ts": 1798765554000,
-   "source": "链捕手",
-   "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "比特币 2026 年回报率 -43.64% 为历史第四低，以太坊 -46.15%，为历史第三差",
-   "url": "https://www.chaincatcher.com/article/2316651",
-   "time": "2027-01-01 08:49",
-   "ts": 1798764590000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
