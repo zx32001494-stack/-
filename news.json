@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-02 01:22",
- "generatedAtMs": 1798824145979,
- "lastAttempt": "2027-01-02 01:22",
- "lastAttemptMs": 1798824145979,
+ "generatedAt": "2027-01-02 01:32",
+ "generatedAtMs": 1798824751679,
+ "lastAttempt": "2027-01-02 01:32",
+ "lastAttemptMs": 1798824751679,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -132,20 +132,20 @@
    "kind": "okx"
   },
   {
+   "title": "美国与古巴局势升级可能加剧比特币投资者面临的地缘政治风险",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVmQxUFpWTERJeV9XMWpaNktKS0pYTGFZT01TV0l1dFhiemE3WjA1NjNMbEJQSTFLdkZ4Qm9sY05wbTdGT0pyTnhQN3ZpdlcwUm1LZ1FSZHFmYU1SRjFkU3hyMGh4V1VRUDdXdkhjR0JocmdJQlVUTksxSFNodDdOMjctNVhzUURrT0VSNDFqTnliblNKTFZoaDhKMGJjZzdNT0pBZGppSTc?oc=5",
+   "time": "2027-01-02 01:15",
+   "ts": 1798823752000,
+   "source": "Google News · Traders Union",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Where crypto’s biggest predictions went wrong in 2026",
    "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "time": "2027-01-02 01:13",
    "ts": 1798823619000,
    "source": "Cointelegraph",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Bitcoin挖矿难度首次出现年度下降，降幅接近15%，此前矿场纷纷转向承接AI业务",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2hCeENXd21lRWpTd005OWQxRkJmRlRZMGQ1SkttWXF5R2RGZU1fZkJWTXAwTGcwdXFlaHhsZG9LNDhTNzIwT1hhRDc3dmJ5RFdMcmtSaEIzY2N6S1NFTVRuNy1uRWRwVE5rcHptX1R6d0FUWC11UTladWJqSHBEVXBjX3Z2cUh1Y3ZKMm5LVlRRdw?oc=5",
-   "time": "2027-01-02 00:26",
-   "ts": 1798820802000,
-   "source": "Google News · Siam Blockchain",
    "judge": "中性",
    "kind": "news"
   },
