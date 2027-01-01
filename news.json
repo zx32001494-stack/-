@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 18:28",
- "generatedAtMs": 1798799294909,
- "lastAttempt": "2027-01-01 18:28",
- "lastAttemptMs": 1798799294909,
+ "generatedAt": "2027-01-01 18:45",
+ "generatedAtMs": 1798800337415,
+ "lastAttempt": "2027-01-01 18:45",
+ "lastAttemptMs": 1798800337415,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 594
+   "count": 596
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 1,
-  "bear": 6,
-  "neutral": 13,
+  "bear": 8,
+  "neutral": 11,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -132,6 +132,51 @@
    "kind": "okx"
   },
   {
+   "title": "BTC 近端买盘更厚，Coinbase 现货买盘 2,568 万美元，比卖盘多 1,765.75 万美元",
+   "url": "https://www.chaincatcher.com/article/2316741",
+   "time": "2027-01-01 18:13",
+   "ts": 1798798380000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "韩国警方：就 Bithumb 涉嫌未注册开展加密借贷业务展开调查",
+   "url": "https://www.chaincatcher.com/article/2316740",
+   "time": "2027-01-01 18:10",
+   "ts": 1798798256000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "美国 HYPE 现货 ETF 单日总净流出 125.80 万美元",
+   "url": "https://www.chaincatcher.com/article/2316738",
+   "time": "2027-01-01 18:00",
+   "ts": 1798797648000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "美国 ZEC、NEAR 现货 ETF 单日合计净流出 159.54 万美元",
+   "url": "https://www.chaincatcher.com/article/2316737",
+   "time": "2027-01-01 18:00",
+   "ts": 1798797648000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
+  },
+  {
+   "title": "比特币 Ahr999 指标连续第 44 日低于关键阈值 0.3，现报 0.1888",
+   "url": "https://www.chaincatcher.com/article/2316736",
+   "time": "2027-01-01 17:58",
+   "ts": 1798797483000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "一枚2011年发行的Casascius实体比特币今日完成兑付，内含10枚BTC",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMEVYUkJ6M1Y3U2Uzb08wOUpjczdKVEptMEVoNnd1SkM1bk9XMmVUN2V3RHJBdkhqM081WmZxdmJFRnBlUDYzdlJFTDF6c2hsRmNsQmNXU0xkSWh5bFlfMUtZQjFObGdBM2REN2lNeGFPU0NSOWdKcjZuX0JJMTNVWENJTQ?oc=5",
    "time": "2027-01-01 17:45",
@@ -208,51 +253,6 @@
    "url": "https://www.chaincatcher.com/article/2316721",
    "time": "2027-01-01 16:14",
    "ts": 1798791284000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Binance 永续 BTC 在 49,310 美元挂出约 1,724 万美元买单",
-   "url": "https://www.chaincatcher.com/article/2316720",
-   "time": "2027-01-01 16:12",
-   "ts": 1798791140000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Darkfost ：比特币 2026 年回撤 67.6%，空头爆仓 200 亿美元",
-   "url": "https://www.chaincatcher.com/article/2316719",
-   "time": "2027-01-01 16:11",
-   "ts": 1798791105000,
-   "source": "链捕手",
-   "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：ETH 全网合约持仓量 24h 减少 6.58%",
-   "url": "https://www.chaincatcher.com/article/2316717",
-   "time": "2027-01-01 15:42",
-   "ts": 1798789324000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "巴西加密资产转账新规生效：超 1 万美元须接受 24 小时审查",
-   "url": "https://www.chaincatcher.com/article/2316716",
-   "time": "2027-01-01 15:41",
-   "ts": 1798789305000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Adam Back：部分山寨币自称技术优于比特币，却忽视潜在安全风险",
-   "url": "https://www.chaincatcher.com/article/2316711",
-   "time": "2027-01-01 14:56",
-   "ts": 1798786582000,
    "source": "链捕手",
    "judge": "中性",
    "kind": "news"
