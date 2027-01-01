@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 10:07",
- "generatedAtMs": 1798769235823,
- "lastAttempt": "2027-01-01 10:07",
- "lastAttemptMs": 1798769235823,
+ "generatedAt": "2027-01-01 10:17",
+ "generatedAtMs": 1798769840573,
+ "lastAttempt": "2027-01-01 10:17",
+ "lastAttemptMs": 1798769840573,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 602
+   "count": 599
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -35,8 +35,8 @@
  "summary": {
   "overall": "偏空",
   "bull": 2,
-  "bear": 4,
-  "neutral": 15,
+  "bear": 5,
+  "neutral": 14,
   "window": "近 48 小时",
   "method": "按标题关键词规则判断（偏多/偏空/中性），仅供参考，不构成交易信号"
  },
@@ -130,6 +130,15 @@
    "source": "OKX 公告 · 公告",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "Bitmine 2026 财年净亏损 63.1 亿美元，ETH 持仓达 611.6 万枚",
+   "url": "https://www.chaincatcher.com/article/2316665",
+   "time": "2027-01-01 09:43",
+   "ts": 1798767793000,
+   "source": "链捕手",
+   "judge": "偏空",
+   "kind": "news"
   },
   {
    "title": "加纳央行与 SEC 发布三项加密监管指南：托管机构须将至少 70% 客户资产存入冷钱包",
@@ -246,15 +255,6 @@
    "ts": 1798762676000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "萨尔瓦多比特币储备两个月增加 89 枚：政府每日购币说法未获证实",
-   "url": "https://www.chaincatcher.com/article/2316638",
-   "time": "2027-01-01 08:11",
-   "ts": 1798762260000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
