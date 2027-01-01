@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 10:27",
- "generatedAtMs": 1798770444639,
- "lastAttempt": "2027-01-01 10:27",
- "lastAttemptMs": 1798770444639,
+ "generatedAt": "2027-01-01 10:37",
+ "generatedAtMs": 1798771050296,
+ "lastAttempt": "2027-01-01 10:37",
+ "lastAttemptMs": 1798771050296,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 598
+   "count": 599
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -132,6 +132,15 @@
    "kind": "okx"
   },
   {
+   "title": "Hyperliquid 永续 ETH 在 1,589.10 美元挂出约 551.1 万美元卖单",
+   "url": "https://www.chaincatcher.com/article/2316669",
+   "time": "2027-01-01 10:02",
+   "ts": 1798768967000,
+   "source": "链捕手",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
    "title": "Bitmine 2026 财年净亏损 63.1 亿美元，ETH 持仓达 611.6 万枚",
    "url": "https://www.chaincatcher.com/article/2316665",
    "time": "2027-01-01 09:43",
@@ -246,15 +255,6 @@
    "ts": 1798762676000,
    "source": "链捕手",
    "judge": "偏多",
-   "kind": "news"
-  },
-  {
-   "title": "萨尔瓦多比特币储备两个月增加 89 枚：政府每日购币说法未获证实",
-   "url": "https://www.chaincatcher.com/article/2316638",
-   "time": "2027-01-01 08:11",
-   "ts": 1798762260000,
-   "source": "链捕手",
-   "judge": "中性",
    "kind": "news"
   },
   {
