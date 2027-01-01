@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 08:18",
- "generatedAtMs": 1798762720449,
- "lastAttempt": "2027-01-01 08:18",
- "lastAttemptMs": 1798762720449,
+ "generatedAt": "2027-01-01 08:29",
+ "generatedAtMs": 1798763371687,
+ "lastAttempt": "2027-01-01 08:29",
+ "lastAttemptMs": 1798763371687,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -14,7 +14,7 @@
   {
    "name": "链捕手 ChainCatcher",
    "ok": true,
-   "count": 601
+   "count": 598
   },
   {
    "name": "Google News 中文（OKX/比特币/以太坊）",
@@ -130,6 +130,24 @@
    "source": "OKX 公告 · 赚币借贷",
    "judge": "中性",
    "kind": "okx"
+  },
+  {
+   "title": "以太坊计划逐步淘汰 0x00 验证者提款凭证",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWS04cjcxbk9ZeFBMUjJ6ZXBPa3psS0tBeFZiZjIwMm8yNjlXNHdCYjlRYUZsMGhQcks3NV9XcXN3ZE9LSzR6anFwN01ObDItWHg2T0xpUm1TekJzdWt1MXBpRlA0QTVLYzJzY2ExaU83czllTGZZRmdnRjVCS1JCMXplU1BQYzRMQ3p5SEwtN3JrRFRpaFhVNkdnMi1TR1ZYSkt5Vm9icnRrczZSbHF5X1piTUdfd3c?oc=5",
+   "time": "2027-01-01 08:24",
+   "ts": 1798763070000,
+   "source": "Google News · 富途牛牛",
+   "judge": "中性",
+   "kind": "news"
+  },
+  {
+   "title": "Coinbase 比特币溢价指数连续 100 日录得负值，续创最长纪录",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jbXplOU5yMUZzenpKb3F2SW1oN3JXTmwzSFRjOVFhRzRLaFlrdTdwM05yNHZVbmtCT0JjazMxYkNXZ2xFX05BSVlTQTJ4a1pZUkw2Y2VhWEZsUQ?oc=5",
+   "time": "2027-01-01 08:22",
+   "ts": 1798762959000,
+   "source": "Google News · Odaily星球日报",
+   "judge": "中性",
+   "kind": "news"
   },
   {
    "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
@@ -253,24 +271,6 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZkJBWWJBZU9YSFVBa2hsb1B4R2VHMzFrZGRyZVdiNnVOVDA3cUpWeHYxWHhjM0FydW00V0NiZndkZld0eXVFdGs3OGdMVUxVS3JBUUFSSmJHQUtXbUg2SkJiMUJkSEFEb04tSzNUNER6eEE0WjZFSk1jRG9wanpWUnl4Qlk?oc=5",
    "time": "2027-01-01 03:30",
    "ts": 1798745400000,
-   "source": "Google News · CoinMarketCap",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "Coinbase 提交申请为股票永续合约添加到期日",
-   "url": "https://www.chaincatcher.com/article/2316616",
-   "time": "2027-01-01 03:25",
-   "ts": 1798745128000,
-   "source": "链捕手",
-   "judge": "中性",
-   "kind": "news"
-  },
-  {
-   "title": "量子升级达成妥协后，比特币涨势面临51,600美元考验",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2pSakxCekRRYVRHOVFpZ2h2dGNBRHdVdnFZc2ZEc1Jkb09xQTFxaHNZaEgwYnd1aFFNcTQ5OXA1ZmpFRm1XaWRFWEg1QmJ6OVRmZFgxTUtNMTVoVzZkWlVCdzIyaEVkVXNwY2NUWW5EOV92ZEZPSzVQdW1LX2w1ejQ3Zm0ybWoycGdKLXE2TjJUd2l3WjR1cTRB?oc=5",
-   "time": "2027-01-01 03:15",
-   "ts": 1798744500000,
    "source": "Google News · CoinMarketCap",
    "judge": "中性",
    "kind": "news"
