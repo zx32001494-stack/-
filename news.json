@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01 23:43",
- "generatedAtMs": 1798818183175,
- "lastAttempt": "2027-01-01 23:43",
- "lastAttemptMs": 1798818183175,
+ "generatedAt": "2027-01-01 23:53",
+ "generatedAtMs": 1798818788633,
+ "lastAttempt": "2027-01-01 23:53",
+ "lastAttemptMs": 1798818788633,
  "fetchOk": true,
  "partial": false,
  "sources": [
@@ -150,6 +150,15 @@
    "kind": "news"
   },
   {
+   "title": "2026全年Strategy累计买入18.94万枚BTC，系历史第三大增持年份",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLWtSLWdEam16allxNFpreVdTS1BHNkJtZElXandqblhla1VnQ0tkblF0RE9CZElZT19sX1hHM1lwREhfMWR0OUZkQXphcnVwbzM0TmEtVEs4YkhEYkUwN2FkRDlKSGg2V1JzNEZwWG94MV9JV1ZpRlNCeVppN2hCQklYQzczdzI5bGc?oc=5",
+   "time": "2027-01-01 23:15",
+   "ts": 1798816500000,
+   "source": "Google News · AASTOCKS.com",
+   "judge": "偏多",
+   "kind": "news"
+  },
+  {
    "title": "Galaxy 研究主管：2026 年比特币开源开发创历史新高，1140 人贡献 44510 次代码提交",
    "url": "https://www.chaincatcher.com/article/2316772",
    "time": "2027-01-01 23:05",
@@ -246,15 +255,6 @@
    "ts": 1798810831000,
    "source": "链捕手",
    "judge": "偏空",
-   "kind": "news"
-  },
-  {
-   "title": "数据：Solana 生态 Meme 币 SIR 市值突破 180 万美元，24H 涨超 420%",
-   "url": "https://www.chaincatcher.com/article/2316757",
-   "time": "2027-01-01 21:38",
-   "ts": 1798810727000,
-   "source": "链捕手",
-   "judge": "偏多",
    "kind": "news"
   },
   {
