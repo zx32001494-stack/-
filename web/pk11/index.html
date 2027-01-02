@@ -200,7 +200,7 @@ a{color:var(--accent)}
     <div class="hdr-left">
       <h1 id="pageTitle">十一号 · 五主流突破回踩趋势纸面盘（20x · 100U）</h1>
       <span class="badge green"><i class="pulse"></i> 实时运行</span>
-      <span class="badge" id="modeBadge" style="background:rgba(255,59,127,.16);border-color:rgba(255,59,127,.55);color:#ff6b9d;font-weight:700">实盘模式 · OKX子账户 50U上限</span>
+      <span class="badge" id="modeBadge" style="background:rgba(255,59,127,.16);border-color:rgba(255,59,127,.55);color:#ff6b9d;font-weight:700">纸面模式 · 纯模拟 100U</span>
       <span class="badge blue">纯代码 0 AI</span>
       <span class="badge" id="algoBadge">交易所挂单 —</span>
       <span class="badge" id="cfgBadge">4H+1H · 全仓 20x · 25%滑点 · 不滚仓</span>
@@ -1010,3 +1010,180 @@ async function load(){
       d=await fetch("/api/snapshot?_="+Date.now()).then(r=>r.json());
     } else {
       try{
+        d=await fetch(window.PK10.rawURL+"?_="+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json();});
+      }catch(_){
+        const j=await fetch(window.PK10.contentsURL).then(r=>r.json());
+        d=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,"")),c=>c.charCodeAt(0))));
+      }
+    }
+    if(d&&d.name==="十一号") render(d);
+  }catch(e){
+    console.error("load err:",e);
+  }
+}
+
+document.querySelectorAll("#tfTabs .tab").forEach(b=>b.addEventListener("click",()=>setTf(b.dataset.tf)));
+// ---- 浏览器端实时价格：优先 OKX 公共 WebSocket（tickers），3 秒 REST 兜底；失败时保留快照值 ----
+let LIVE_PX={}, liveOk=false, liveAt=0, liveSrc="";
+let okxWs=null, wsLastMsg=0, wsRetry=0, wsPingTimer=null, liveRaf=0;
+const FLASH_PREV=new WeakMap();
+function flashTick(el,val){
+  if(!el||!Number.isFinite(val))return;
+  const prev=FLASH_PREV.get(el);
+  FLASH_PREV.set(el,val);
+  if(prev===undefined||prev===val)return;
+  el.classList.remove("tick-up","tick-dn");
+  void el.offsetWidth;
+  el.classList.add(val>prev?"tick-up":"tick-dn");
+}
+function applyLiveMarks(){
+  if(!SNAP||!liveOk)return;
+  const ops=SNAP.open||[];
+  let snapU=0, liveU=0, allKnown=true;
+  ops.forEach(p=>{
+    const lp=LIVE_PX[p.symbol];
+    const has=Number.isFinite(lp)&&lp>0;
+    const mark=has?lp:Number(p.mark);
+    const canCalc=ok(p.dir)&&ok(p.entry)&&ok(p.qty)&&Number.isFinite(mark);
+    const upl=has&&canCalc?Number(p.dir)*(mark-Number(p.entry))*Number(p.qty):(ok(p.upl)?Number(p.upl):null);
+    if(ok(p.upl))snapU+=Number(p.upl); else allKnown=false;
+    if(ok(upl))liveU+=Number(upl); else allKnown=false;
+    const tr=document.querySelector('#tOpen tbody tr[data-open-sym="'+p.symbol+'"]');
+    if(!tr||tr.children.length<6)return;
+    if(has){tr.children[3].textContent=px(mark);flashTick(tr.children[3],mark);}
+    if(ok(upl)){
+      const pct=ok(p.margin)&&Number(p.margin)?upl/Number(p.margin)*100:(ok(p.uplPct)?Number(p.uplPct):null);
+      tr.children[5].className="num "+cls(upl);
+      tr.children[5].textContent=sfmt(upl,2,"U")+" ("+sfmt(pct,1,"%")+")";
+      flashTick(tr.children[5],upl);
+    }
+  });
+  if(allKnown&&ok(SNAP.equity)){
+    const liveEq=Number(SNAP.equity)-snapU+liveU;
+    const base=ok(SNAP.base)?Number(SNAP.base):100;
+    const net=liveEq-base;
+    $("kEq").textContent=fmt(liveEq,2)+" U";
+    flashTick($("kEq"),liveEq);
+    $("kNet").innerHTML='<span class="'+cls(net)+'">'+sfmt(net,2," U")+'</span>';
+    $("kRet").textContent="收益率 "+sfmt(base?net/base*100:null,2,"%");
+    if(ok(SNAP.usedMargin))$("kAv").textContent=fmt(Math.max(0,liveEq-Number(SNAP.usedMargin)),2)+" U";
+    updateLiveEquityPoint(liveEq);
+  }
+  document.querySelectorAll(".tk").forEach(el=>{
+    const v=LIVE_PX[el.dataset.sym];
+    if(!Number.isFinite(v)||v<=0)return;
+    const pxEl=el.querySelector(".tk-px");
+    if(pxEl){pxEl.textContent=px(v);flashTick(pxEl,v);}
+  });
+  updateLiveCandle(LIVE_PX[curSym]);
+}
+function scheduleLiveApply(){
+  if(liveRaf)return;
+  liveRaf=requestAnimationFrame(()=>{liveRaf=0;applyLiveMarks();});
+}
+function updateLiveCandle(price){
+  if(!kSeries||!kLive||kLive.sym!==curSym||kLive.tf!==curTf)return;
+  if(!Number.isFinite(price)||price<=0)return;
+  const tfSec={"15m":900,"1H":3600,"4H":14400}[curTf];
+  if(!tfSec)return;
+  const bars=kLive.bars;
+  const last=bars[bars.length-1];
+  if(!last)return;
+  const bucket=Math.floor(Date.now()/1000/tfSec)*tfSec;
+  try{
+    if(bucket===last.t){
+      last.c=price; last.h=Math.max(last.h,price); last.l=Math.min(last.l,price);
+    }else if(bucket>last.t&&bucket-last.t<tfSec*3){
+      bars.push({t:bucket,o:price,h:price,l:price,c:price});
+    }else return;
+    const b=bars[bars.length-1];
+    kSeries.update({time:b.t,open:b.o,high:b.h,low:b.l,close:b.c});
+    if(emaSeries&&bars.length>=21){
+      const k=2/22;
+      let e;
+      if(bars.length===21){e=0;for(let i=0;i<21;i++)e+=bars[i].c;e/=21;}
+      else{
+        const n=bars.length-1; let s0=0; for(let i=0;i<21;i++)s0+=bars[i].c; e=s0/21;
+        for(let i=21;i<n;i++)e=bars[i].c*k+e*(1-k);
+        e=b.c*k+e*(1-k);
+      }
+      emaSeries.update({time:b.t,value:e});
+    }
+  }catch(_){}
+}
+function updateLiveEquityPoint(eq){
+  if(!eqSeries||!Number.isFinite(eq))return;
+  const t=Math.floor(Date.now()/1000);
+  try{
+    if(eqLastT===null||t>eqLastT){eqSeries.update({time:t,value:eq});eqLastT=t;eqLiveAppended=true;}
+    else if(t===eqLastT){eqSeries.update({time:t,value:eq});}
+  }catch(_){}
+}
+async function pollLiveTickers(){
+  try{
+    const r=await fetch("https://www.okx.com/api/v5/market/tickers?instType=SWAP",{cache:"no-store"});
+    if(!r.ok)throw new Error(r.status);
+    const j=await r.json();
+    if(!j||j.code!=="0"||!Array.isArray(j.data))throw new Error("okx");
+    const m={};
+    for(const x of j.data){
+      if(!x.instId||!x.instId.endsWith("-USDT-SWAP"))continue;
+      const v=Number(x.last);
+      if(Number.isFinite(v)&&v>0)m[x.instId.slice(0,-10)]=v;
+    }
+    if(Object.keys(m).length){Object.assign(LIVE_PX,m);liveOk=true;liveAt=Date.now();liveSrc="REST";scheduleLiveApply();}
+  }catch(_){
+    // 网络或 CORS 失败：保留最近一次成功价格；从未成功则继续显示快照值
+  }
+}
+function wsSubscribeAll(){
+  if(!okxWs||okxWs.readyState!==1)return;
+  const args=universeSyms().map(x=>({channel:"tickers",instId:x+"-USDT-SWAP"}));
+  try{okxWs.send(JSON.stringify({op:"subscribe",args}));}catch(_){}
+}
+function connectOkxWs(){
+  if(typeof WebSocket==="undefined")return;
+  try{okxWs=new WebSocket("wss://ws.okx.com:8443/ws/v5/public");}catch(_){okxWs=null;return;}
+  const sock=okxWs;
+  sock.onopen=()=>{wsRetry=0;wsLastMsg=Date.now();wsSubscribeAll();
+    clearInterval(wsPingTimer);
+    wsPingTimer=setInterval(()=>{if(sock.readyState===1){try{sock.send("ping");}catch(_){}}},20000);
+  };
+  sock.onmessage=ev=>{
+    wsLastMsg=Date.now();
+    if(ev.data==="pong")return;
+    let j; try{j=JSON.parse(ev.data);}catch(_){return;}
+    if(!j||!Array.isArray(j.data)||!j.arg||j.arg.channel!=="tickers")return;
+    let got=false;
+    for(const x of j.data){
+      if(!x.instId||!x.instId.endsWith("-USDT-SWAP"))continue;
+      const v=Number(x.last);
+      if(Number.isFinite(v)&&v>0){LIVE_PX[x.instId.slice(0,-10)]=v;got=true;}
+    }
+    if(got){liveOk=true;liveAt=Date.now();liveSrc="WS";scheduleLiveApply();}
+  };
+  sock.onclose=()=>{
+    if(okxWs===sock)okxWs=null;
+    clearInterval(wsPingTimer);
+    const delay=Math.min(30000,2000*Math.pow(1.6,wsRetry++));
+    setTimeout(connectOkxWs,delay);
+  };
+  sock.onerror=()=>{try{sock.close();}catch(_){}};
+}
+const _renderSnapshot=render;
+render=function(d){_renderSnapshot(d);applyLiveMarks();};
+connectOkxWs();
+pollLiveTickers();
+setInterval(()=>{
+  const wsHealthy=okxWs&&okxWs.readyState===1&&Date.now()-wsLastMsg<10000;
+  if(!wsHealthy)pollLiveTickers();
+  if(okxWs&&okxWs.readyState===1&&Date.now()-wsLastMsg>30000){try{okxWs.close();}catch(_){}}
+},3000);
+setInterval(()=>{ if(SNAP&&(!okxWs||okxWs.readyState!==1)) wsSubscribeAll(); },60000);
+
+window.addEventListener("resize",()=>{if(SNAP)render(SNAP);});
+load();
+setInterval(load, window.PK10&&window.PK10.local ? 10000 : 30000);
+</script>
+</body>
+</html>
