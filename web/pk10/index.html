@@ -213,130 +213,21 @@ a{color:var(--accent)}
 
   <div class="ticker-bar" id="tickerBar"></div>
 
-  <div class="kpi-grid">
-    <div class="card"><div class="card-title"><span>账户净值</span><span id="kBase">初始 50U</span></div><div class="kpi-val" id="kEq">—</div><div class="kpi-sub" id="kPeak">峰值 —</div></div>
-    <div class="card"><div class="card-title"><span>净利 / 收益率</span><span>扣双边0.10%</span></div><div class="kpi-val" id="kNet">—</div><div class="kpi-sub" id="kRet">收益率 —</div></div>
-    <div class="card"><div class="card-title"><span>最大回撤</span><span>全仓风控</span></div><div class="kpi-val" id="kDd">—</div><div class="kpi-sub" id="kLiq">强平 —</div></div>
-    <div class="card"><div class="card-title"><span>可用 / 占用保证金</span><span>25%滑点</span></div><div class="kpi-val" id="kAv">—</div><div class="kpi-sub" id="kUsed">占用 —</div></div>
-    <div class="card"><div class="card-title"><span>胜率 / 平仓笔数</span><span>持仓中 <b id="kOpenCnt">0</b></span></div><div class="kpi-val" id="kWr">—</div><div class="kpi-sub" id="kWL">胜 — / 负 —</div></div>
-    <div class="card"><div class="card-title"><span>累计手续费</span><span>实盘费率</span></div><div class="kpi-val" id="kFee">—</div><div class="kpi-sub" id="kRule">最多3仓 / 同向≤2</div></div>
-  </div>
 
   <div class="sec-hdr">
-    <h2>📡 市场观察台实时因子（SunspotAlgo 风格）</h2>
-    <span class="tag" id="obsMeta">实时拉取公开接口 · 缺失项严格显示 —</span>
+    <h2>六币突破回踩趋势矩阵</h2>
+    <span class="tag">BTC / ETH / BNB / SOL / DOGE / UNI · 只显示真实计算值，缺失为 —</span>
+  </div>
+  <div class="card" style="margin-bottom:12px">
+    <div class="chart-head"><h3>六币突破回踩趋势矩阵（BTC / ETH / BNB / SOL / DOGE / UNI）</h3><span class="chart-sub">4H方向 · ADX · EMA20/ATR · 突破位 · 回踩状态 · 缺失显示 —</span></div>
+    <div class="tbl-wrap"><table id="tWatch"></table></div>
   </div>
 
-  <div class="obs-kpis">
-    <div class="obs-card">
-      <div class="obs-head"><span>Coinbase BTC 溢价 & 机构流向</span><span class="obs-pill live">策略生效</span></div>
-      <div class="kv-row"><span class="k">Coinbase BTC-USD</span><span class="v" id="oCbPx">—</span></div>
-      <div class="kv-row"><span class="k">原始溢价 (vs Binance)</span><span class="v" id="oCbRaw">—</span></div>
-      <div class="kv-row"><span class="k">USDT 调整后溢价</span><span class="v" id="oCbAdj">—</span></div>
-      <div class="kv-row"><span class="k">48h 溢价 Z-Score / 策略流向分</span><span class="v" id="oCbFlow">—</span></div>
-    </div>
-    <div class="obs-card">
-      <div class="obs-head"><span>Binance 大户 vs 散户多空剪刀差</span><span class="obs-pill live">策略生效</span></div>
-      <div class="kv-row"><span class="k">BTC 大户多头 / 散户多头</span><span class="v" id="oBnLS">—</span></div>
-      <div class="kv-row"><span class="k">剪刀差 (大户 - 散户)</span><span class="v" id="oBnGap">—</span></div>
-      <div class="kv-row"><span class="k">BTC 15m 主动买卖比 (Taker)</span><span class="v" id="oBnTaker">—</span></div>
-      <div class="kv-row"><span class="k">OKX 散户多空比 / OI 6h变化</span><span class="v" id="oOkxLS">—</span></div>
-    </div>
-    <div class="obs-card">
-      <div class="obs-head"><span>资金费率 & 市场宽度</span><span class="obs-pill live">策略生效</span></div>
-      <div class="kv-row"><span class="k">OKX 加密负费率占比 / 均值</span><span class="v" id="oFund">—</span></div>
-      <div class="kv-row"><span class="k">全市场涨跌 (≥500万U)</span><span class="v" id="oBreadth">—</span></div>
-      <div class="kv-row"><span class="k">20币站上 EMA21 占比</span><span class="v" id="oEmaBr">—</span></div>
-      <div class="kv-row"><span class="k">24h 中位数涨跌幅</span><span class="v" id="oMed24">—</span></div>
-    </div>
-    <div class="obs-card">
-      <div class="obs-head"><span>OKX 永续爆仓统计 (6主流币)</span><span class="obs-pill ctx">看板实时</span></div>
-      <div class="kv-row"><span class="k">1h 多空爆仓</span><span class="v" id="oLiq1">—</span></div>
-      <div class="kv-row"><span class="k">4h 多空爆仓</span><span class="v" id="oLiq4">—</span></div>
-      <div class="kv-row"><span class="k">24h 总爆仓 (多 / 空)</span><span class="v" id="oLiq24">—</span></div>
-      <div class="split-bar" id="oLiqBar"><div class="l" style="width:50%"></div><div class="s" style="width:50%"></div></div>
-    </div>
-    <div class="obs-card">
-      <div class="obs-head"><span>Deribit 期权 · DVOL & 最大痛点</span><span class="obs-pill ctx">看板实时</span></div>
-      <div class="kv-row"><span class="k">BTC / ETH DVOL 波动率</span><span class="v" id="oDvol">—</span></div>
-      <div class="kv-row"><span class="k">BTC Put/Call OI · 25D 偏度</span><span class="v" id="oPcSkew">—</span></div>
-      <div class="kv-row"><span class="k">BTC 周 / 月最大痛点 (Max Pain)</span><span class="v" id="oMpBtc">—</span></div>
-      <div class="kv-row"><span class="k">ETH 周 / 月最大痛点</span><span class="v" id="oMpEth">—</span></div>
-    </div>
-    <div class="obs-card">
-      <div class="obs-head"><span>CME 期货基差/缺口 & Polymarket</span><span class="obs-pill ctx">看板实时</span></div>
-      <div class="kv-row"><span class="k">CME BTC 价格 / 基差 (年化)</span><span class="v" id="oCme">—</span></div>
-      <div class="kv-row"><span class="k">最近周末缺口 / 未补缺口数</span><span class="v" id="oCmeGap">—</span></div>
-      <div id="oPoly" style="margin-top:2px"></div>
-    </div>
-  </div>
-
-  <div class="chart-card" id="hlCard" style="margin-bottom:12px">
-    <div class="chart-head"><h3>Hyperliquid 链上数据 · 聪明钱持仓 / 资金费率 / 爆仓价地图</h3><span class="chart-sub" id="hlMeta">仅观察记录 · 不参与开仓 · 缺失显示 —</span></div>
-    <div style="overflow-x:auto"><table id="hlTable" style="width:100%;font-size:12px"><tbody><tr><td class="empty">Hyperliquid 数据读取中…</td></tr></tbody></table></div>
-    <div class="muted" style="font-size:11px;margin-top:6px">聪明钱 = Hyperliquid 排行榜持续盈利钱包（账户≥10万U、历史与近30天盈利，最多80个）；净多空 = 多单名义价值 − 空单名义价值；爆仓簇为这些钱包爆仓价按 0.5% 聚类，仅统计距现价 50% 以内。</div>
-  </div>
-
-  <div class="vis-grid">
-    <div class="chart-card">
-      <div class="chart-head"><h3>恐慌与贪婪指数 (Fear & Greed)</h3><span class="chart-sub" id="fngSub">—</span></div>
-      <div class="fng-wrap" id="fngGauge"></div>
-    </div>
-    <div class="chart-card">
-      <div class="chart-head"><h3>24h Coinbase BTC 溢价柱状图 (bps)</h3><span class="chart-sub" id="cbChartSub">—</span></div>
-      <div class="canvas-box"><canvas id="cCbPrem"></canvas></div>
-    </div>
-    <div class="chart-card">
-      <div class="chart-head"><h3>24h Binance 大户 vs 散户多空曲线 (%)</h3><span class="chart-sub" id="bnChartSub">—</span></div>
-      <div class="canvas-box"><canvas id="cBnLs"></canvas></div>
-    </div>
-  </div>
-
-  <div class="vis-grid-2">
-    <div class="chart-card">
-      <div class="chart-head"><h3>7 大板块 24h 轮动热力图 (DeFi / Meme / SOL / L1 / L2 / AI / RWA)</h3><span class="chart-sub" id="secSub">—</span></div>
-      <div class="heatmap" id="sectorHeatmap"></div>
-      <div style="margin-top:10px">
-        <div class="kv-row" style="font-size:11.5px;margin-bottom:3px"><span class="k">OKX 24h 多空爆仓比例</span><span class="v" id="liqSplitTxt">—</span></div>
-        <div class="split-bar" style="height:10px" id="liqSplitBar2"><div class="l" style="width:50%"></div><div class="s" style="width:50%"></div></div>
-      </div>
-    </div>
-    <div class="chart-card">
-      <div class="chart-head"><h3>Deribit BTC 关键行权价 Gamma / Max Pain & 24h DVOL</h3><span class="chart-sub" id="gammaSub">—</span></div>
-      <div class="canvas-box"><canvas id="cGamma"></canvas></div>
-    </div>
-  </div>
 
   <div class="sec-hdr">
-    <h2>📈 实时 K 线与账户走势</h2>
-    <span class="tag">点击顶部行情条或标签切换币种 · 持仓自动叠加开仓/止损/止盈线</span>
+    <h2>持仓与订单</h2>
+    <span class="tag">当前持仓 · 历史平仓 · 运行日志</span>
   </div>
-
-  <div class="main-charts">
-    <div class="chart-card">
-      <div class="chart-head">
-        <div class="tabs" id="klineTabs"></div>
-        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-          <div class="tf-tabs" id="tfTabs">
-            <button class="tab" type="button" data-tf="15m">15m</button>
-            <button class="tab active" type="button" data-tf="1H">1H</button>
-            <button class="tab" type="button" data-tf="4H">4H</button>
-          </div>
-          <span class="chart-sub" id="klineInfo">1H K线 · EMA21</span>
-        </div>
-      </div>
-      <div class="tv-box" id="tvKline"><div class="tv-tip" id="kTip"></div><div class="tv-msg" id="kMsg"></div></div>
-    </div>
-    <div class="chart-card">
-      <div class="chart-head"><h3>十号账户净值曲线 (U)</h3><span class="chart-sub" id="eqSub">初始 100U</span></div>
-      <div class="tv-box eq" id="tvEquity"><div class="tv-tip" id="eqTip"></div><div class="tv-msg" id="eqMsg"></div></div>
-      <div style="margin-top:10px">
-        <div style="font-size:12px;font-weight:700;color:#cbd5e1">严格样本外 (OOS) 回测验证（25%滑点 · 0.10% / 0.12%费率 · 0强平）</div>
-        <div class="bt-grid" id="btGrid"></div>
-      </div>
-    </div>
-  </div>
-
   <div class="two-col">
     <div class="card">
       <div class="chart-head"><h3>当前持仓</h3><span class="chart-sub" id="openSub">0 笔</span></div>
@@ -353,22 +244,56 @@ a{color:var(--accent)}
     <div class="tbl-wrap"><table id="tClosed"></table></div>
   </div>
 
-  <div class="card" style="margin-bottom:12px">
-    <div class="chart-head"><h3>20 币观察台信号矩阵（按 24h 成交额排序 · 前 16 龙头可开仓）</h3><span class="chart-sub">偏离 ≥1.8 ATR + RSI 极值 + 反转确认 + 机构流向过滤</span></div>
-    <div class="tbl-wrap"><table id="tWatch"></table></div>
-  </div>
 
   <div class="sec-hdr">
-    <h2>🏆 纸面机器人横向对比（只读汇总一号 ~ 十号）</h2>
-    <span class="tag" id="compTime">—</span>
+    <h2>账户与净值曲线</h2>
+    <span class="tag">余额 / 净值 / 盈亏 / 回撤 / 杠杆 / 滑块 / 资金上限</span>
   </div>
-  <div class="comp-grid" id="compGrid"></div>
-</div>
+  <div class="kpi-grid">
+    <div class="card"><div class="card-title"><span>账户净值</span><span id="kBase">初始 50U</span></div><div class="kpi-val" id="kEq">—</div><div class="kpi-sub" id="kPeak">峰值 —</div></div>
+    <div class="card"><div class="card-title"><span>净利 / 收益率</span><span>扣双边0.10%</span></div><div class="kpi-val" id="kNet">—</div><div class="kpi-sub" id="kRet">收益率 —</div></div>
+    <div class="card"><div class="card-title"><span>最大回撤</span><span>全仓风控</span></div><div class="kpi-val" id="kDd">—</div><div class="kpi-sub" id="kLiq">强平 —</div></div>
+    <div class="card"><div class="card-title"><span>可用 / 占用保证金</span><span>25%滑点</span></div><div class="kpi-val" id="kAv">—</div><div class="kpi-sub" id="kUsed">占用 —</div></div>
+    <div class="card"><div class="card-title"><span>胜率 / 平仓笔数</span><span>持仓中 <b id="kOpenCnt">0</b></span></div><div class="kpi-val" id="kWr">—</div><div class="kpi-sub" id="kWL">胜 — / 负 —</div></div>
+    <div class="card"><div class="card-title"><span>累计手续费</span><span>实盘费率</span></div><div class="kpi-val" id="kFee">—</div><div class="kpi-sub" id="kRule"><span id="kRuleTxt">最多2仓 / 同向≤1 · 5x · 25%滑块 · 上限50U</span></div></div>
+  </div>
 
+  <div class="main-charts">
+<div class="chart-card">
+      <div class="chart-head"><h3>十号账户净值曲线 (U)</h3><span class="chart-sub" id="eqSub">初始 100U</span></div>
+      <div class="tv-box eq" id="tvEquity"><div class="tv-tip" id="eqTip"></div><div class="tv-msg" id="eqMsg"></div></div>
+    </div>
+  </div>
+
+
+  <div class="sec-hdr">
+    <h2>K 线</h2>
+    <span class="tag">点击顶部行情条或标签切换币种 · 持仓叠加开仓/止损/止盈线</span>
+  </div>
+
+<div class="main-charts">
+    <div class="chart-card">
+      <div class="chart-head">
+        <div class="tabs" id="klineTabs"></div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <div class="tf-tabs" id="tfTabs">
+            <button class="tab" type="button" data-tf="15m">15m</button>
+            <button class="tab active" type="button" data-tf="1H">1H</button>
+            <button class="tab" type="button" data-tf="4H">4H</button>
+          </div>
+          <span class="chart-sub" id="klineInfo">1H K线 · EMA21</span>
+        </div>
+      </div>
+      <div class="tv-box" id="tvKline"><div class="tv-tip" id="kTip"></div><div class="tv-msg" id="kMsg"></div></div>
+    </div>
+      </div>
+</div>
 <script src="./config.js"></script>
 <script src="./vendor/lightweight-charts-5.0.9.global.js"></script>
 <script>
-const $=id=>document.getElementById(id);
+const _$=id=>document.getElementById(id);
+const __noopEl={style:{},dataset:{},classList:{toggle(){},add(){},remove(){}},children:[],set textContent(v){},get textContent(){return ""},set innerHTML(v){},get innerHTML(){return ""},querySelector(){return null}};
+const $=id=>_$(id)||__noopEl;
 const ok=v=>v!==null&&v!==undefined&&Number.isFinite(Number(v));
 const fmt=(v,d=2)=>ok(v)?Number(v).toFixed(d):"—";
 const sfmt=(v,d=2,s="")=>ok(v)?(Number(v)>0?"+":"")+Number(v).toFixed(d)+s:"—";
@@ -549,8 +474,7 @@ function bjFromSec(t){
 }
 function universeSyms(){
   const w=((SNAP&&SNAP.watchlist)||[]).map(x=>x&&x.symbol).filter(Boolean);
-  const out=[...w];
-  for(const x of TV_UNIVERSE) if(!out.includes(x)) out.push(x);
+  const out=w.length?[...w]:["BTC","ETH","BNB","SOL","DOGE","UNI"];
   for(const x of ((SNAP&&SNAP.open)||[]).map(p=>p.symbol)) if(x&&!out.includes(x)) out.push(x);
   return out;
 }
@@ -819,6 +743,10 @@ function render(d){
   $("kWr").textContent=tot?fmt(d.wins/tot*100,1)+"%":"—";
   $("kWL").textContent=`胜 ${d.wins??0} / 负 ${d.losses??0} (共${tot}笔)`;
   $("kFee").textContent=fmt(d.fees,3)+" U";
+  if(d.config){
+    const mp=d.config.maxPositions, sd=d.config.maxSameDir, lev=d.config.leverage, sl=d.config.sliderPct, cap=d.config.capitalCap??d.config.liveCapitalCap;
+    $("kRule").textContent=`最多${mp??"—"}仓 / 同向≤${sd??"—"} · ${lev??"—"}x · ${sl??"—"}%滑块 · 上限${cap??"—"}U`;
+  }
 
   // Observation KPIs
   const sf=d.strategyFactors||{};
@@ -957,19 +885,33 @@ function render(d){
       <td class="muted">${esc(p.closeReason)}</td>
     </tr>`).join(""):'<tr><td class="empty" colspan="8">暂无历史平仓记录</td></tr>')+"</tbody>";
 
-  // Watchlist
+  // Watchlist: six-coin breakout-pullback matrix. Missing values stay as —.
   const wl=d.watchlist||[];
-  $("tWatch").innerHTML="<thead><tr><th>#</th><th>币种</th><th class='num'>现价</th><th class='num'>24h涨跌</th><th class='num'>偏离EMA21(ATR)</th><th class='num'>RSI14</th><th class='num'>资金费率</th><th class='num'>24h成交额(M)</th><th>状态</th></tr></thead><tbody>"+
-    wl.map(w=>`<tr onclick="selectSym('${w.symbol}')" style="cursor:pointer">
-      <td class="muted">${w.rank}</td><td><b>${w.symbol}</b>${w.inTop?'':' <span class="muted" style="font-size:10px">非前14</span>'}</td>
-      <td class="num">${px(w.price)}</td>
-      <td class="num ${cls(w.chg24h)}">${sfmt(w.chg24h,2,"%")}</td>
-      <td class="num ${Math.abs(w.distAtr||0)>=1.8?'warn':''}">${sfmt(w.distAtr,2)}</td>
-      <td class="num ${w.rsi14<=38?'pos':w.rsi14>=62?'neg':''}">${fmt(w.rsi14,1)}</td>
-      <td class="num ${cls(w.fundingPct)}">${sfmt(w.fundingPct,4,"%")}</td>
-      <td class="num">${fmt(w.vol24hM,1)}</td>
-      <td><span class="${w.status==='持仓中'?'accent':w.status.includes('待确认')?'warn':'muted'}">${esc(w.status)}</span></td>
-    </tr>`).join("")+"</tbody>";
+  const num=(v,dgt)=>ok(v)?Number(v).toFixed(dgt):"—";
+  $("tWatch").innerHTML="<thead><tr><th>币种</th><th class='num'>现价</th><th>4H方向</th><th class='num'>4H ADX</th><th class='num'>4H EMA20</th><th class='num'>1H EMA20</th><th class='num'>1H ATR</th><th class='num'>突破高/低</th><th>回踩状态</th><th>状态</th></tr></thead><tbody>"+
+    (wl.length?wl.map(w=>{
+      const trCls=w.trend4h===1?'pos':w.trend4h===-1?'neg':'muted';
+      const setup=w.setup||null;
+      let pb="—";
+      if(setup){
+        pb=(setup.pbSeen?"已回踩":"待回踩")+" · 突破位 "+(ok(setup.boLvl)?px(setup.boLvl):"—")+" · 前结构 "+(ok(setup.priorSw)?px(setup.priorSw):"—")+" · "+(setup.age??"—")+"/"+(setup.maxPb??"—")+"H";
+      } else if(w.status){
+        pb=w.status;
+      }
+      const bo=(ok(w.hh24)?px(w.hh24):"—")+" / "+(ok(w.ll24)?px(w.ll24):"—");
+      return `<tr onclick="selectSym('${esc(w.symbol)}')" style="cursor:pointer">
+        <td><b>${esc(w.symbol)}</b></td>
+        <td class="num">${px(w.price)}</td>
+        <td class="${trCls}">${esc(w.trend4hLabel||"—")}</td>
+        <td class="num">${num(w.adx4h,1)}</td>
+        <td class="num">${ok(w.ema20_4h)?px(w.ema20_4h):"—"}</td>
+        <td class="num">${ok(w.ema20_1h)?px(w.ema20_1h):"—"}</td>
+        <td class="num">${ok(w.atr14_1h)?px(w.atr14_1h):"—"}</td>
+        <td class="num">${bo}</td>
+        <td class="muted">${esc(pb)}</td>
+        <td><span class="${w.status==='持仓中'?'accent':(w.status&&(String(w.status).includes('待确认')||String(w.status).includes('待回踩')))?'warn':'muted'}">${esc(w.status||"—")}</span></td>
+      </tr>`;
+    }).join(""):'<tr><td class="empty" colspan="10">暂无趋势矩阵数据</td></tr>')+"</tbody>";
 
   // Logs
   $("logList").innerHTML=(d.logs||[]).map(l=>`<div class="log-item"><span class="log-t">${esc((l.t||"").slice(5))}</span><span>${esc(l.msg)}</span></div>`).join("")||'<div class="empty">暂无日志</div>';
