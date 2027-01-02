@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<title>十一号 · 防挤空优化纸面盘（100U）</title>
+<title>十一号 · 五主流突破回踩趋势纸面盘（20x · 100U）</title>
 <style>
 :root{
   --bg:#090d16;--panel:#111827;--panel2:#151f32;--border:#1f2d47;--border2:#2b3d5e;
@@ -198,12 +198,12 @@ a{color:var(--accent)}
 <div class="wrap">
   <div class="hdr">
     <div class="hdr-left">
-      <h1 id="pageTitle">十一号 · 防挤空优化纸面盘（100U）</h1>
+      <h1 id="pageTitle">十一号 · 五主流突破回踩趋势纸面盘（20x · 100U）</h1>
       <span class="badge green"><i class="pulse"></i> 实时运行</span>
       <span class="badge" id="modeBadge" style="background:rgba(255,59,127,.16);border-color:rgba(255,59,127,.55);color:#ff6b9d;font-weight:700">实盘模式 · OKX子账户 50U上限</span>
       <span class="badge blue">纯代码 0 AI</span>
       <span class="badge" id="algoBadge">交易所挂单 —</span>
-      <span class="badge" id="cfgBadge">1H · 全仓 8x · 25%滑点 · 不滚仓</span>
+      <span class="badge" id="cfgBadge">4H+1H · 全仓 20x · 25%滑点 · 不滚仓</span>
     </div>
     <div class="hdr-right">
       <span id="updateTime">更新中…</span>
@@ -219,7 +219,7 @@ a{color:var(--accent)}
     <div class="card"><div class="card-title"><span>最大回撤</span><span>全仓风控</span></div><div class="kpi-val" id="kDd">—</div><div class="kpi-sub" id="kLiq">强平 —</div></div>
     <div class="card"><div class="card-title"><span>可用 / 占用保证金</span><span>25%滑点</span></div><div class="kpi-val" id="kAv">—</div><div class="kpi-sub" id="kUsed">占用 —</div></div>
     <div class="card"><div class="card-title"><span>胜率 / 平仓笔数</span><span>持仓中 <b id="kOpenCnt">0</b></span></div><div class="kpi-val" id="kWr">—</div><div class="kpi-sub" id="kWL">胜 — / 负 —</div></div>
-    <div class="card"><div class="card-title"><span>累计手续费</span><span>0.05%/边</span></div><div class="kpi-val" id="kFee">—</div><div class="kpi-sub" id="kRule">最多3仓 / 同向≤2</div></div>
+    <div class="card"><div class="card-title"><span>累计手续费</span><span>0.05%/边</span></div><div class="kpi-val" id="kFee">—</div><div class="kpi-sub" id="kRule">最多2仓 / 同向≤1</div></div>
   </div>
 
   <div class="sec-hdr">
@@ -229,21 +229,21 @@ a{color:var(--accent)}
 
   <div class="obs-kpis">
     <div class="obs-card">
-      <div class="obs-head"><span>Coinbase BTC 溢价 & 机构流向</span><span class="obs-pill live">策略生效</span></div>
+      <div class="obs-head"><span>Coinbase BTC 溢价 & 机构流向</span><span class="obs-pill ctx">观察参考</span></div>
       <div class="kv-row"><span class="k">Coinbase BTC-USD</span><span class="v" id="oCbPx">—</span></div>
       <div class="kv-row"><span class="k">原始溢价 (vs Binance)</span><span class="v" id="oCbRaw">—</span></div>
       <div class="kv-row"><span class="k">USDT 调整后溢价</span><span class="v" id="oCbAdj">—</span></div>
       <div class="kv-row"><span class="k">48h 溢价 Z-Score / 策略流向分</span><span class="v" id="oCbFlow">—</span></div>
     </div>
     <div class="obs-card">
-      <div class="obs-head"><span>Binance 大户 vs 散户多空剪刀差</span><span class="obs-pill live">策略生效</span></div>
+      <div class="obs-head"><span>Binance 大户 vs 散户多空剪刀差</span><span class="obs-pill ctx">观察参考</span></div>
       <div class="kv-row"><span class="k">BTC 大户多头 / 散户多头</span><span class="v" id="oBnLS">—</span></div>
       <div class="kv-row"><span class="k">剪刀差 (大户 - 散户)</span><span class="v" id="oBnGap">—</span></div>
       <div class="kv-row"><span class="k">BTC 15m 主动买卖比 (Taker)</span><span class="v" id="oBnTaker">—</span></div>
       <div class="kv-row"><span class="k">OKX 散户多空比 / OI 6h变化</span><span class="v" id="oOkxLS">—</span></div>
     </div>
     <div class="obs-card">
-      <div class="obs-head"><span>资金费率 & 市场宽度</span><span class="obs-pill live">策略生效</span></div>
+      <div class="obs-head"><span>资金费率 & 市场宽度</span><span class="obs-pill ctx">观察参考</span></div>
       <div class="kv-row"><span class="k">OKX 加密负费率占比 / 均值</span><span class="v" id="oFund">—</span></div>
       <div class="kv-row"><span class="k">全市场涨跌 (≥500万U)</span><span class="v" id="oBreadth">—</span></div>
       <div class="kv-row"><span class="k">20币站上 EMA21 占比</span><span class="v" id="oEmaBr">—</span></div>
@@ -354,7 +354,7 @@ a{color:var(--accent)}
   </div>
 
   <div class="card" style="margin-bottom:12px">
-    <div class="chart-head"><h3>20 币观察台信号矩阵（按 24h 成交额排序 · 前 16 龙头可开仓）</h3><span class="chart-sub">偏离 ≥1.8 ATR + RSI 极值 + 反转确认 + 机构流向过滤</span></div>
+    <div class="chart-head"><h3>五主流突破回踩趋势矩阵（BTC / ETH / BNB / SOL / DOGE）</h3><span class="chart-sub">4H严格顺势(EMA20&gt;EMA50且抬升·ADX≥18) + 1H突破24H高低点 + 16H内回踩不破18H前结构 + 吞没确认</span></div>
     <div class="tbl-wrap"><table id="tWatch"></table></div>
   </div>
 
@@ -796,7 +796,8 @@ function render(d){
     ab.textContent="模拟挂单";
   }
   if(d.config){
-    $("cfgBadge").textContent=`${d.config.timeframe} · 全仓 ${d.config.leverage}x · ${d.config.sliderPct}%滑点 · 不滚仓`;
+    $("cfgBadge").textContent=`${d.config.htfTimeframe||'4H'}+${d.config.timeframe} · 全仓 ${d.config.leverage}x · ${d.config.sliderPct}%滑点 · 不滚仓`;
+    if($("kRule")) $("kRule").textContent=`最多${d.config.maxPositions??2}仓 / 同向≤${d.config.maxSameDir??1}`;
   }
   // Ticker bar
   $("tickerBar").innerHTML=(d.tickerBar||[]).map(t=>`<div class="tk ${t.symbol===curSym?'active':''}" data-sym="${t.symbol}" onclick="selectSym('${t.symbol}')">
@@ -942,7 +943,7 @@ function render(d){
       <td class="num ${cls(p.upl)}">${sfmt(p.upl,2,"U")} (${sfmt(p.uplPct,1,"%")})</td>
       <td class="num">${px(p.sl)} / ${px(p.tp1)}${p.slAlgoId?' <span class="obs-pill live" style="font-size:10px;padding:1px 5px">交易所SL</span>':''}${(p.tp1AlgoId||p.tp2AlgoId)?' <span class="obs-pill" style="font-size:10px;padding:1px 5px">TP</span>':''}${p.szStr?' <span class="muted" style="font-size:10px">('+esc(p.szStr)+'张)</span>':''}</td>
       <td class="muted">${esc(p.entryReason||p.entryKind)}</td>
-    </tr>`).join(""):'<tr><td class="empty" colspan="8">当前空仓，等待观察台信号触发</td></tr>')+"</tbody>";
+    </tr>`).join(""):'<tr><td class="empty" colspan="8">当前空仓，等待 4H 顺势 + 1H 突破回踩确认信号</td></tr>')+"</tbody>";
 
   // Closed trades
   const clsRows=d.closed||[];
@@ -957,19 +958,30 @@ function render(d){
       <td class="muted">${esc(p.closeReason)}</td>
     </tr>`).join(""):'<tr><td class="empty" colspan="8">暂无历史平仓记录</td></tr>')+"</tbody>";
 
-  // Watchlist
+  // Watchlist (5-Mainstream Breakout + Pullback Trend Matrix; missing values strictly display "-")
   const wl=d.watchlist||[];
-  $("tWatch").innerHTML="<thead><tr><th>#</th><th>币种</th><th class='num'>现价</th><th class='num'>24h涨跌</th><th class='num'>偏离EMA21(ATR)</th><th class='num'>RSI14</th><th class='num'>资金费率</th><th class='num'>24h成交额(M)</th><th>状态</th></tr></thead><tbody>"+
-    wl.map(w=>`<tr onclick="selectSym('${w.symbol}')" style="cursor:pointer">
-      <td class="muted">${w.rank}</td><td><b>${w.symbol}</b>${w.inTop?'':' <span class="muted" style="font-size:10px">非前14</span>'}</td>
-      <td class="num">${px(w.price)}</td>
-      <td class="num ${cls(w.chg24h)}">${sfmt(w.chg24h,2,"%")}</td>
-      <td class="num ${Math.abs(w.distAtr||0)>=1.8?'warn':''}">${sfmt(w.distAtr,2)}</td>
-      <td class="num ${w.rsi14<=38?'pos':w.rsi14>=62?'neg':''}">${fmt(w.rsi14,1)}</td>
-      <td class="num ${cls(w.fundingPct)}">${sfmt(w.fundingPct,4,"%")}</td>
-      <td class="num">${fmt(w.vol24hM,1)}</td>
-      <td><span class="${w.status==='持仓中'?'accent':w.status.includes('待确认')?'warn':'muted'}">${esc(w.status)}</span></td>
-    </tr>`).join("")+"</tbody>";
+  const fmtDash=(v,d=2)=>ok(v)?Number(v).toFixed(d):"-";
+  const sfmtDash=(v,d=2,s="")=>ok(v)?(Number(v)>0?"+":"")+Number(v).toFixed(d)+s:"-";
+  const pxDash=(v)=>ok(v)?px(v):"-";
+  $("tWatch").innerHTML="<thead><tr><th>#</th><th>币种</th><th class='num'>现价</th><th class='num'>24h涨跌</th><th>4H 顺势</th><th class='num'>4H ADX(14)</th><th class='num'>1H EMA20</th><th class='num'>1H ATR14</th><th class='num'>24H 突破区间</th><th class='num'>资金费率</th><th>回踩形态 / 状态</th></tr></thead><tbody>"+
+    wl.map(w=>{
+      const trCls=w.trend4h===1?'pos':w.trend4h===-1?'neg':'muted';
+      const adxCls=ok(w.adx4h)&&Number(w.adx4h)>=18?'accent':'muted';
+      const stCls=w.status==='持仓中'?'accent':(w.status&&(w.status.includes('待确认')||w.status.includes('待回踩')))?'warn':'muted';
+      const boTxt=(ok(w.ll24)&&ok(w.hh24))?(px(w.ll24)+" ~ "+px(w.hh24)):"-";
+      return `<tr onclick="selectSym('${w.symbol}')" style="cursor:pointer">
+      <td class="muted">${w.rank}</td><td><b>${w.symbol}</b></td>
+      <td class="num">${pxDash(w.price)}</td>
+      <td class="num ${cls(w.chg24h)}">${sfmtDash(w.chg24h,2,"%")}</td>
+      <td class="${trCls}">${esc(w.trend4hLabel||"-")}</td>
+      <td class="num ${adxCls}">${fmtDash(w.adx4h,1)}</td>
+      <td class="num">${pxDash(w.ema20_1h)}</td>
+      <td class="num">${pxDash(w.atr14_1h)}</td>
+      <td class="num muted" style="font-size:11px">${boTxt}</td>
+      <td class="num ${cls(w.fundingPct)}">${sfmtDash(w.fundingPct,4,"%")}</td>
+      <td><span class="${stCls}">${esc(w.status||"-")}</span></td>
+    </tr>`;
+    }).join("")+"</tbody>";
 
   // Logs
   $("logList").innerHTML=(d.logs||[]).map(l=>`<div class="log-item"><span class="log-t">${esc((l.t||"").slice(5))}</span><span>${esc(l.msg)}</span></div>`).join("")||'<div class="empty">暂无日志</div>';
@@ -998,180 +1010,3 @@ async function load(){
       d=await fetch("/api/snapshot?_="+Date.now()).then(r=>r.json());
     } else {
       try{
-        d=await fetch(window.PK10.rawURL+"?_="+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json();});
-      }catch(_){
-        const j=await fetch(window.PK10.contentsURL).then(r=>r.json());
-        d=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,"")),c=>c.charCodeAt(0))));
-      }
-    }
-    if(d&&d.name==="十一号") render(d);
-  }catch(e){
-    console.error("load err:",e);
-  }
-}
-
-document.querySelectorAll("#tfTabs .tab").forEach(b=>b.addEventListener("click",()=>setTf(b.dataset.tf)));
-// ---- 浏览器端实时价格：优先 OKX 公共 WebSocket（tickers），3 秒 REST 兜底；失败时保留快照值 ----
-let LIVE_PX={}, liveOk=false, liveAt=0, liveSrc="";
-let okxWs=null, wsLastMsg=0, wsRetry=0, wsPingTimer=null, liveRaf=0;
-const FLASH_PREV=new WeakMap();
-function flashTick(el,val){
-  if(!el||!Number.isFinite(val))return;
-  const prev=FLASH_PREV.get(el);
-  FLASH_PREV.set(el,val);
-  if(prev===undefined||prev===val)return;
-  el.classList.remove("tick-up","tick-dn");
-  void el.offsetWidth;
-  el.classList.add(val>prev?"tick-up":"tick-dn");
-}
-function applyLiveMarks(){
-  if(!SNAP||!liveOk)return;
-  const ops=SNAP.open||[];
-  let snapU=0, liveU=0, allKnown=true;
-  ops.forEach(p=>{
-    const lp=LIVE_PX[p.symbol];
-    const has=Number.isFinite(lp)&&lp>0;
-    const mark=has?lp:Number(p.mark);
-    const canCalc=ok(p.dir)&&ok(p.entry)&&ok(p.qty)&&Number.isFinite(mark);
-    const upl=has&&canCalc?Number(p.dir)*(mark-Number(p.entry))*Number(p.qty):(ok(p.upl)?Number(p.upl):null);
-    if(ok(p.upl))snapU+=Number(p.upl); else allKnown=false;
-    if(ok(upl))liveU+=Number(upl); else allKnown=false;
-    const tr=document.querySelector('#tOpen tbody tr[data-open-sym="'+p.symbol+'"]');
-    if(!tr||tr.children.length<6)return;
-    if(has){tr.children[3].textContent=px(mark);flashTick(tr.children[3],mark);}
-    if(ok(upl)){
-      const pct=ok(p.margin)&&Number(p.margin)?upl/Number(p.margin)*100:(ok(p.uplPct)?Number(p.uplPct):null);
-      tr.children[5].className="num "+cls(upl);
-      tr.children[5].textContent=sfmt(upl,2,"U")+" ("+sfmt(pct,1,"%")+")";
-      flashTick(tr.children[5],upl);
-    }
-  });
-  if(allKnown&&ok(SNAP.equity)){
-    const liveEq=Number(SNAP.equity)-snapU+liveU;
-    const base=ok(SNAP.base)?Number(SNAP.base):100;
-    const net=liveEq-base;
-    $("kEq").textContent=fmt(liveEq,2)+" U";
-    flashTick($("kEq"),liveEq);
-    $("kNet").innerHTML='<span class="'+cls(net)+'">'+sfmt(net,2," U")+'</span>';
-    $("kRet").textContent="收益率 "+sfmt(base?net/base*100:null,2,"%");
-    if(ok(SNAP.usedMargin))$("kAv").textContent=fmt(Math.max(0,liveEq-Number(SNAP.usedMargin)),2)+" U";
-    updateLiveEquityPoint(liveEq);
-  }
-  document.querySelectorAll(".tk").forEach(el=>{
-    const v=LIVE_PX[el.dataset.sym];
-    if(!Number.isFinite(v)||v<=0)return;
-    const pxEl=el.querySelector(".tk-px");
-    if(pxEl){pxEl.textContent=px(v);flashTick(pxEl,v);}
-  });
-  updateLiveCandle(LIVE_PX[curSym]);
-}
-function scheduleLiveApply(){
-  if(liveRaf)return;
-  liveRaf=requestAnimationFrame(()=>{liveRaf=0;applyLiveMarks();});
-}
-function updateLiveCandle(price){
-  if(!kSeries||!kLive||kLive.sym!==curSym||kLive.tf!==curTf)return;
-  if(!Number.isFinite(price)||price<=0)return;
-  const tfSec={"15m":900,"1H":3600,"4H":14400}[curTf];
-  if(!tfSec)return;
-  const bars=kLive.bars;
-  const last=bars[bars.length-1];
-  if(!last)return;
-  const bucket=Math.floor(Date.now()/1000/tfSec)*tfSec;
-  try{
-    if(bucket===last.t){
-      last.c=price; last.h=Math.max(last.h,price); last.l=Math.min(last.l,price);
-    }else if(bucket>last.t&&bucket-last.t<tfSec*3){
-      bars.push({t:bucket,o:price,h:price,l:price,c:price});
-    }else return;
-    const b=bars[bars.length-1];
-    kSeries.update({time:b.t,open:b.o,high:b.h,low:b.l,close:b.c});
-    if(emaSeries&&bars.length>=21){
-      const k=2/22;
-      let e;
-      if(bars.length===21){e=0;for(let i=0;i<21;i++)e+=bars[i].c;e/=21;}
-      else{
-        const n=bars.length-1; let s0=0; for(let i=0;i<21;i++)s0+=bars[i].c; e=s0/21;
-        for(let i=21;i<n;i++)e=bars[i].c*k+e*(1-k);
-        e=b.c*k+e*(1-k);
-      }
-      emaSeries.update({time:b.t,value:e});
-    }
-  }catch(_){}
-}
-function updateLiveEquityPoint(eq){
-  if(!eqSeries||!Number.isFinite(eq))return;
-  const t=Math.floor(Date.now()/1000);
-  try{
-    if(eqLastT===null||t>eqLastT){eqSeries.update({time:t,value:eq});eqLastT=t;eqLiveAppended=true;}
-    else if(t===eqLastT){eqSeries.update({time:t,value:eq});}
-  }catch(_){}
-}
-async function pollLiveTickers(){
-  try{
-    const r=await fetch("https://www.okx.com/api/v5/market/tickers?instType=SWAP",{cache:"no-store"});
-    if(!r.ok)throw new Error(r.status);
-    const j=await r.json();
-    if(!j||j.code!=="0"||!Array.isArray(j.data))throw new Error("okx");
-    const m={};
-    for(const x of j.data){
-      if(!x.instId||!x.instId.endsWith("-USDT-SWAP"))continue;
-      const v=Number(x.last);
-      if(Number.isFinite(v)&&v>0)m[x.instId.slice(0,-10)]=v;
-    }
-    if(Object.keys(m).length){Object.assign(LIVE_PX,m);liveOk=true;liveAt=Date.now();liveSrc="REST";scheduleLiveApply();}
-  }catch(_){
-    // 网络或 CORS 失败：保留最近一次成功价格；从未成功则继续显示快照值
-  }
-}
-function wsSubscribeAll(){
-  if(!okxWs||okxWs.readyState!==1)return;
-  const args=universeSyms().map(x=>({channel:"tickers",instId:x+"-USDT-SWAP"}));
-  try{okxWs.send(JSON.stringify({op:"subscribe",args}));}catch(_){}
-}
-function connectOkxWs(){
-  if(typeof WebSocket==="undefined")return;
-  try{okxWs=new WebSocket("wss://ws.okx.com:8443/ws/v5/public");}catch(_){okxWs=null;return;}
-  const sock=okxWs;
-  sock.onopen=()=>{wsRetry=0;wsLastMsg=Date.now();wsSubscribeAll();
-    clearInterval(wsPingTimer);
-    wsPingTimer=setInterval(()=>{if(sock.readyState===1){try{sock.send("ping");}catch(_){}}},20000);
-  };
-  sock.onmessage=ev=>{
-    wsLastMsg=Date.now();
-    if(ev.data==="pong")return;
-    let j; try{j=JSON.parse(ev.data);}catch(_){return;}
-    if(!j||!Array.isArray(j.data)||!j.arg||j.arg.channel!=="tickers")return;
-    let got=false;
-    for(const x of j.data){
-      if(!x.instId||!x.instId.endsWith("-USDT-SWAP"))continue;
-      const v=Number(x.last);
-      if(Number.isFinite(v)&&v>0){LIVE_PX[x.instId.slice(0,-10)]=v;got=true;}
-    }
-    if(got){liveOk=true;liveAt=Date.now();liveSrc="WS";scheduleLiveApply();}
-  };
-  sock.onclose=()=>{
-    if(okxWs===sock)okxWs=null;
-    clearInterval(wsPingTimer);
-    const delay=Math.min(30000,2000*Math.pow(1.6,wsRetry++));
-    setTimeout(connectOkxWs,delay);
-  };
-  sock.onerror=()=>{try{sock.close();}catch(_){}};
-}
-const _renderSnapshot=render;
-render=function(d){_renderSnapshot(d);applyLiveMarks();};
-connectOkxWs();
-pollLiveTickers();
-setInterval(()=>{
-  const wsHealthy=okxWs&&okxWs.readyState===1&&Date.now()-wsLastMsg<10000;
-  if(!wsHealthy)pollLiveTickers();
-  if(okxWs&&okxWs.readyState===1&&Date.now()-wsLastMsg>30000){try{okxWs.close();}catch(_){}}
-},3000);
-setInterval(()=>{ if(SNAP&&(!okxWs||okxWs.readyState!==1)) wsSubscribeAll(); },60000);
-
-window.addEventListener("resize",()=>{if(SNAP)render(SNAP);});
-load();
-setInterval(load, window.PK10&&window.PK10.local ? 10000 : 30000);
-</script>
-</body>
-</html>
